@@ -349,6 +349,96 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94041', 'Ivry-sur-Seine'), wiki('Ivry-sur-Seine', 'quartiers, logement, Renaudie, Charles-Foix, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Champigny-sur-Marne (94500) ═══ (28/11/2026) Sources lues : geo.api (94017), Wikipédia « Champigny-sur-Marne »
+  // (8 quartiers, propriétaires 44,9 %, logements sociaux 37,0 % en 2018, Tour Rodin et Bois-l'Abbé quartier prioritaire,
+  // RER A, RER E, ligne 15 à Champigny Centre en 2027, bords de Marne). Chantier : cryogénie dans un établissement de tout-petits.
+  'champigny-sur-marne': {
+    maj: '2026-11-28',
+    accroche: 'Bords de Marne, quartiers pavillonnaires, grands ensembles du Bois-l’Abbé, futur métro 15 : à Champigny-sur-Marne, nous traitons les punaises de lit dans les maisons comme dans les tours, et jusque dans les établissements qui accueillent des tout-petits, sans produit chimique.',
+    societe: {
+      titre: 'Société de désinsectisation à Champigny-sur-Marne (94500) : maisons, tours et établissements d’enfants',
+      paras: [
+        'Champigny-sur-Marne compte **78 072 habitants** sur **11,3 km²** (Insee), ce qui en fait l’une des plus grandes villes du Val-de-Marne. Son habitat est très mélangé : selon les chiffres du logement repris par Wikipédia, **44,9 %** des habitants sont propriétaires, et les **logements sociaux** représentaient **37 % des résidences principales** en 2018. On y trouve donc à la fois des **pavillons** avec jardin et de **grands ensembles**, où les punaises de lit se propagent différemment.',
+        'Notre **société de désinsectisation** est installée à Saint-Maurice, de l’autre côté de la Marne : nous intervenons à Champigny **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**. À Champigny, nous avons traité un **établissement accueillant des enfants en bas âge**, infesté de punaises de lit : **cryogénie** à environ −78 °C sur les **lits à barreaux**, sans aucun produit chimique. La vidéo est en haut de cette page.',
+        'Nos autres pages pour la ville : [dératisation à Champigny-sur-Marne](/deratisation/champigny-sur-marne), [souris à Champigny-sur-Marne](/souris/champigny-sur-marne), [fourmis à Champigny-sur-Marne](/fourmis/champigny-sur-marne), [puces à Champigny-sur-Marne](/puces/champigny-sur-marne), [chenilles processionnaires à Champigny-sur-Marne](/chenilles-processionnaires/champigny-sur-marne).',
+      ],
+    },
+    chiffres: [
+      { valeur: '37 %', texte: 'des résidences principales de Champigny-sur-Marne étaient des logements sociaux en 2018 (11 241 logements) : beaucoup d’habitat collectif, où les punaises passent d’un logement à l’autre.', source: wiki('Champigny-sur-Marne', 'logement, d’après l’Insee') },
+      { valeur: '78 072', texte: 'habitants à Champigny-sur-Marne sur 11,3 km² : une grande ville où cohabitent pavillons, petits immeubles et grands ensembles.', source: geo('94017', 'Champigny-sur-Marne') },
+      C_FOYERS,
+      C_LOCATAIRES,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Champigny-sur-Marne : nos interventions, des bords de Marne au Bois-l’Abbé',
+      intro: 'Champigny compte **huit quartiers** : Tremblay-Polangis-Plant, Maroc, Centre-Ville-Coteaux, Quatre-Cités-Simonettes, Plateau, Cœuilly-Village Parisien, Les Mordacs et Le Bois-l’Abbé. Des pavillons aux tours, voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Le Centre-ville et les Coteaux',
+          texte: 'Autour de l’**hôtel de ville**, rue Louis-Talamoni, immeubles et commerces se mêlent aux maisons des **Coteaux**. Dans les petits immeubles anciens, les punaises s’installent dans les **parquets** et les **plinthes** ; dans les logements récents, plutôt dans la **literie** et les **canapés**. Nous adaptons la méthode : vapeur sèche sur le bois, cryogénie sur la literie.',
+          photo: { src: '/villes/champigny-sur-marne/hotel-de-ville.jpg', alt: 'La façade de l’hôtel de ville de Champigny-sur-Marne', legende: 'L’**hôtel de ville** de Champigny-sur-Marne : autour, immeubles et maisons anciennes aux planchers riches en fentes.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_ville_Champigny_Marne_8.jpg' },
+        },
+        {
+          nom: 'Le Bois-l’Abbé et les grands ensembles',
+          texte: 'Le **Bois-l’Abbé**, quartier prioritaire de la politique de la ville marqué par la **Tour Rodin**, et les autres ensembles de Champigny comptent de nombreux **logements sociaux**. Les punaises y circulent par les **paliers**, les **gaines** et les **plinthes**. Locataire, prévenez votre **bailleur** par écrit : c’est à lui de faire traiter, et un traitement coordonné des logements voisins évite les retours.',
+          photo: { src: '/villes/champigny-sur-marne/tour-rodin-bois-l-abbe.jpg', alt: 'La Tour Rodin dans le quartier du Bois-l’Abbé à Champigny-sur-Marne', legende: 'La **Tour Rodin**, au Bois-l’Abbé : en habitat collectif, un traitement coordonné avec le bailleur est le plus efficace.', credit: 'Siciliathisma', licence: 'CC BY-SA 4.0', page: W + 'Tour_Rodin.png' },
+        },
+        {
+          nom: 'Les quartiers pavillonnaires',
+          texte: 'À **Cœuilly**, sur le **Plateau** ou aux **Mordacs**, beaucoup de familles vivent en **pavillon**. Une maison infestée demande d’inspecter toutes les chambres, les **canapés**, les **chambres d’amis** et parfois le **sous-sol** aménagé. Les punaises y arrivent surtout avec les **voyages**, les **meubles d’occasion** et les visites de proches.',
+          photo: { src: '/villes/champigny-sur-marne/rue-des-pavillons-fleuris.jpg', alt: 'Une rue de pavillons à Champigny-sur-Marne', legende: 'La **rue des Pavillons-Fleuris** : dans une maison, toutes les chambres et les canapés doivent être inspectés.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Pavillons_Fleuris_-_Champigny-sur-Marne_(FR94)_-_2021-05-05_-_1.jpg' },
+        },
+        {
+          nom: 'Les bords de Marne, Tremblay et Polangis',
+          texte: 'Le long de la **Marne**, de **Tremblay-Polangis-Plant** aux abords du pont, maisons anciennes, petites résidences et **locations meublées** se succèdent. Les visiteurs des bords de Marne et les locations de courte durée peuvent apporter des punaises dans leurs bagages : pour un hôte, une inspection à chaque changement de voyageurs et une **housse intégrale** sur le matelas sont de bons réflexes.',
+          photo: { src: '/villes/champigny-sur-marne/pont-de-champigny.jpg', alt: 'Le pont de Champigny sur la Marne', legende: 'Le **pont de Champigny**, sur la Marne : maisons, résidences et locations meublées le long de la rivière.', credit: 'Lecheminlu', licence: 'Domaine public', page: W + 'Pont_de_Champigny.jpg' },
+        },
+        {
+          nom: 'Le vieux bourg et l’église Saint-Saturnin',
+          texte: 'Autour de l’**église Saint-Saturnin**, le vieux Champigny garde des maisons et des petits immeubles anciens. Les **boiseries**, les **planchers** et les **lits en bois** offrent beaucoup de fentes aux punaises pour pondre. Le traitement doit y être minutieux : démontage du lit si besoin, vapeur sèche fente par fente, puis second passage.',
+          photo: { src: '/villes/champigny-sur-marne/eglise-saint-saturnin.jpg', alt: 'L’église Saint-Saturnin de Champigny-sur-Marne', legende: 'L’**église Saint-Saturnin**, au cœur du vieux Champigny : dans le bâti ancien, boiseries et planchers abritent les œufs.', credit: 'Gabriel y Galan', licence: 'CC BY-SA 3.0', page: W + 'Champigny-sur-Marne_(94)_%C3%89glise_Saint-Saturnin.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Champigny-sur-Marne en pratique : crèches, écoles, transports et familles',
+      paras: [
+        'Dans un **établissement accueillant des enfants** (crèche, école maternelle, accueil de loisirs, foyer), une infestation de punaises de lit demande une réponse rapide et **sans produit chimique**. À Champigny, nous avons traité un établissement de tout-petits par **cryogénie**, lit à barreaux par lit à barreaux : le froid à environ −78 °C tue les punaises et leurs œufs au contact, sans résidu, et les enfants peuvent revenir sans délai d’aération. Nous remettons une **attestation** à la direction, utile pour les familles et l’organisme gestionnaire.',
+        'Pour les familles, les punaises arrivent souvent par les **vacances**, les **colonies**, les **séjours chez des proches** ou un **meuble d’occasion**. Au retour, lavez le linge à 60 °C ou passez-le au sèche-linge, ouvrez les valises loin des chambres, et inspectez les lits des enfants pendant quelques semaines.',
+        'Champigny est desservie par le **RER A** et par le **RER E** (gare des Boullereaux-Champigny), et doit accueillir la **ligne 15** du Grand Paris Express à **Champigny Centre**. Davantage de voyageurs, ce sont aussi davantage d’occasions de transporter des punaises dans un sac : gardez-le sur les genoux plutôt qu’au sol ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Avec **plus d’un tiers de logements sociaux**, beaucoup de Campinois sont locataires d’un bailleur. La démarche est simple : signalez les punaises **par écrit** (courriel ou lettre recommandée), avec **photos** des traces et des piqûres, et la date des premiers signes. Le bailleur doit faire traiter le logement, et souvent les logements voisins. Gardez une copie de vos échanges ; sans réponse, le service Info logement indigne répond au **0806 706 806**.',
+        'Enfin, Champigny touche **Saint-Maur-des-Fossés**, **Chennevières-sur-Marne**, **Villiers-sur-Marne** et **Bry-sur-Marne**, où notre **entreprise de désinsectisation** intervient aussi chaque semaine. Si des proches sont touchés dans ces villes, notre **exterminateur de punaises de lit** peut coordonner les traitements, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Champigny-sur-Marne', '94500'),
+    cas: PU_CAS('à Champigny-sur-Marne', '94500', { t: 'Établissement de tout-petits, lits à barreaux', x: 'À Champigny, un établissement accueillant des **enfants en bas âge** était infesté : nous avons traité par **cryogénie** chaque lit à barreaux, sans produit chimique, pour que les enfants puissent revenir sans risque. La vidéo est en haut de cette page ; voir aussi [la cryogénie dans un foyer pour enfants](/blog/cryogenie-punaises-de-lit-foyer-enfants).' }),
+    quiPaie: PU_QUI_PAIE('à Champigny-sur-Marne', 'Champigny-sur-Marne', [['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['chennevieres-sur-marne', 'Chennevières-sur-Marne'], ['villiers-sur-marne', 'Villiers-sur-Marne'], ['bry-sur-marne', 'Bry-sur-Marne'], ['le-plessis-trevise', 'Le Plessis-Trévise'], ['joinville-le-pont', 'Joinville-le-Pont']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Champigny-sur-Marne ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour une maison, un grand appartement ou un établissement, le prix est donné sur devis gratuit, avant l’intervention, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous rapidement à Champigny-sur-Marne ?', a: 'Oui : notre base de Saint-Maurice est de l’autre côté de la Marne. Nous intervenons **7 jours sur 7**, en **urgence** si besoin. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19**.' },
+      { q: 'Une crèche ou une école de Champigny a des punaises de lit : que faites-vous ?', a: 'Nous traitons par **cryogénie**, sans produit chimique, chaque lit et chaque recoin, comme dans l’établissement de tout-petits que nous avons traité à Champigny (vidéo en haut de page). Les enfants peuvent revenir sans délai d’aération, et nous remettons une attestation à la direction.' },
+      { q: 'J’habite au Bois-l’Abbé ou dans un grand ensemble : que faire ?', a: 'Prévenez votre **bailleur** par écrit, avec photos : il doit fournir un logement exempt de nuisibles et payer le traitement. En habitat collectif, demandez aussi la vérification des logements voisins pour éviter les retours.' },
+      { q: 'Ma maison de Champigny est infestée : faut-il traiter toutes les pièces ?', a: 'Pas forcément, mais il faut toutes les **inspecter** : chambres, chambre d’amis, canapés, sous-sol aménagé. Nous traitons les pièces touchées et celles où l’on dort, en 2 passages.' },
+      { q: 'Mon enfant est revenu de colonie avec des piqûres : est-ce des punaises de lit ?', a: 'Peut-être. Lavez tout son linge à 60 °C ou au sèche-linge, ouvrez la valise loin des chambres, et inspectez son lit à la lampe les semaines suivantes : taches noires, peaux de mue, petits insectes bruns. Envoyez-nous une photo pour identification gratuite.' },
+      { q: 'Je loue un meublé en bord de Marne : comment éviter les punaises ?', a: 'Inspectez le lit à chaque changement de voyageurs, posez une housse intégrale sur le matelas et réagissez dès le premier signalement. Nous traitons rapidement entre deux séjours ([punaises de lit en location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER A ou le RER E ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie de Champigny-sur-Marne traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, comme le service Info logement indigne au **0806 706 806**. Le traitement est à la charge du propriétaire ou de l’occupant.' },
+      { q: 'Qui paie le traitement dans un logement loué ?', a: 'En principe le **propriétaire** : la loi du 6 juillet 1989 (article 6) impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le bailleur paie la désinfestation ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'La cryogénie est-elle vraiment efficace ?', a: 'Oui, au contact : la neige carbonique, à environ −78 °C, tue les punaises et leurs œufs sans produit ni eau. Elle s’utilise sur la literie, les meubles et les appareils, seule ou avec un insecticide ciblé ([la cryogénie](/services/cryogenie-punaises-de-lit)).' },
+      { q: 'Pourquoi faut-il deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer la maison avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lits et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce. Tout est dans [notre check-list](/blog/preparer-logement-traitement-punaises-de-lit).' },
+      { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, chacun dort dans son lit.' },
+      { q: 'Faut-il jeter les matelas des enfants ?', a: 'Rarement : un matelas se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si la maison reste vide pendant les vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé.' },
+      { q: 'Les sprays et fumigènes du commerce suffisent-ils ?', a: 'Non : l’État les juge inefficaces contre les punaises de lit, et ils dispersent les insectes dans les autres pièces. Certains produits vendus illégalement sont dangereux, surtout avec des enfants ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Proposez-vous la détection canine à Champigny ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour vérifier une maison entière ou un établissement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. Pour un établissement, nous pouvons prévoir des contrôles réguliers.' },
+    ],
+    sources: [geo('94017', 'Champigny-sur-Marne'), wiki('Champigny-sur-Marne', 'quartiers, logement, Bois-l’Abbé, transports, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
