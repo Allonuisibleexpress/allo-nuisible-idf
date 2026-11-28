@@ -2023,6 +2023,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94042', 'Joinville-le-Pont'), wiki('Joinville-le-Pont', 'logement, quartiers, île Fanac, RER A'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Le Kremlin-Bicêtre (94270) ═══ (29/11/2026) Sources lues : geo.api (94043 : 24 110 hab., 154,09 ha), Wikipédia
+  // « Le Kremlin-Bicêtre » (logement 2020 : 93,6 % d'appartements, 5,5 % de maisons, 3 % de résidences secondaires ;
+  // 3 612 logements HLM en 2020, 31,2 % ; logements sociaux gérés depuis le 1er janvier 2024 par une coopérative de la ville ;
+  // près de 17 000 habitants au km² ; ligne 7 station Le Kremlin-Bicêtre, ligne 14 station Hôpital Bicêtre ; hôpital Bicêtre,
+  // premier employeur, CHU, faculté de médecine Paris-Saclay ; EPITA). Photo ajoutée : bâtiment Bourneville de l'hôpital
+  // Bicêtre (Chabe01, CC BY-SA 4.0).
+  'le-kremlin-bicetre': {
+    maj: '2026-11-29',
+    accroche: 'Près de 17 000 habitants au km², 94 % d’appartements, un grand CHU, une faculté de médecine, une école d’ingénieurs et deux lignes de métro : au Kremlin-Bicêtre, les punaises de lit voyagent et passent vite d’un logement à l’autre. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation au Kremlin-Bicêtre (94270) : une ville très dense autour de l’hôpital',
+      paras: [
+        'Le Kremlin-Bicêtre compte **24 110 habitants** sur **1,5 km²** (Insee), soit près de **17 000 habitants au km²**, alors même que l’hôpital et le fort occupent une grande partie du territoire. Selon les chiffres du logement repris par Wikipédia, **93,6 %** des logements sont des **appartements** (2020) et la ville compte **3 612 logements HLM** (31,2 %). Or l’Anses range le fait de vivre en appartement et d’être locataire parmi les facteurs de risque d’infestation.',
+        'La ville vit autour de l’**hôpital Bicêtre**, son premier employeur, avec la **faculté de médecine** et une **école d’ingénieurs**, l’**EPITA** : soignants, patients, visiteurs, étudiants. Beaucoup de **studios**, de **colocations**, de **déménagements** et de valises : autant d’occasions pour les punaises de lit de s’installer.',
+        'Notre **société de désinsectisation** intervient au Kremlin-Bicêtre depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation au Kremlin-Bicêtre](/deratisation/le-kremlin-bicetre), [souris au Kremlin-Bicêtre](/souris/le-kremlin-bicetre), [fourmis au Kremlin-Bicêtre](/fourmis/le-kremlin-bicetre).',
+      ],
+    },
+    chiffres: [
+      { valeur: '93,6 %', texte: 'des logements du Kremlin-Bicêtre sont des appartements (2020) : en immeuble, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Le Kremlin-Bicêtre', 'logement, d’après l’Insee') },
+      { valeur: '31,2 %', texte: 'des résidences principales sont des logements HLM (3 612 en 2020) : en location, c’est en principe au bailleur de faire traiter.', source: wiki('Le Kremlin-Bicêtre', 'logement social') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit au Kremlin-Bicêtre : nos interventions, de l’hôpital à l’avenue de Fontainebleau',
+      intro: 'Petite par la surface, très dense par la population, la ville s’organise autour de l’**hôpital Bicêtre**, de l’**avenue de Fontainebleau** et de ses deux stations de métro, **Le Kremlin-Bicêtre** (ligne 7) et **Hôpital Bicêtre** (ligne 14). Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'L’hôpital Bicêtre et la faculté de médecine',
+          texte: 'Premier employeur de la ville, l’**hôpital Bicêtre** est un **CHU** qui accueille aussi la **faculté de médecine** de l’université Paris-Saclay. Soignants en horaires décalés, internes et étudiants peuvent loger tout près, en **studio** ou en **colocation**. Nous adaptons nos créneaux aux gardes et aux horaires de nuit. Un studio se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/le-kremlin-bicetre/hopital-bicetre.jpg', alt: 'Le bâtiment Bourneville de l’hôpital Bicêtre au Kremlin-Bicêtre', legende: 'Le **bâtiment Bourneville** de l’hôpital Bicêtre : autour, soignants et étudiants en studio, avec des créneaux adaptés aux horaires de garde.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'B%C3%A2timent_D%C3%A9sir%C3%A9e_Magloire_Bourneville_H%C3%B4pital_Bic%C3%AAtre_-_Le_Kremlin-Bic%C3%AAtre_(FR94)_-_2026-10-04_-_1.jpg' },
+        },
+        {
+          nom: 'Les stations Hôpital Bicêtre (ligne 14) et Le Kremlin-Bicêtre (ligne 7)',
+          texte: 'Depuis 2024, la **ligne 14** s’arrête à **Hôpital Bicêtre**, et la **ligne 7** dessert la station **Le Kremlin-Bicêtre**. Orly est désormais à quelques minutes : beaucoup de **valises** passent par la ville. Les punaises de lit ne volent pas et ne sautent pas, elles voyagent dans les **sacs** et les **vêtements**. Au retour d’un voyage, ouvrez la valise dans la salle de bains, jamais sur le lit.',
+          photo: { src: '/villes/le-kremlin-bicetre/station-hopital-bicetre.jpg', alt: 'La station Hôpital Bicêtre de la ligne 14 au Kremlin-Bicêtre', legende: 'La **station Hôpital Bicêtre**, ligne 14 : avec Orly à quelques minutes, beaucoup de valises passent par la ville.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Station_H%C3%B4pital_Bic%C3%AAtre_M%C3%A9tro_Paris_-_Le_Kremlin-Bic%C3%AAtre_(FR94)_-_2024-06-26_-_1.jpg' },
+        },
+        {
+          nom: 'L’avenue de Fontainebleau et le centre',
+          texte: 'Le long de l’**avenue de Fontainebleau**, l’artère commerçante de la ville, immeubles anciens et **copropriétés** se succèdent. Les vieux planchers ont des **fentes** où les punaises pondent : nous les traitons à la **vapeur sèche**, fente par fente, et la literie par **cryogénie**. En copropriété, prévenez le **syndic** si les piqûres reviennent.',
+          photo: { src: '/villes/le-kremlin-bicetre/avenue-de-fontainebleau.jpg', alt: 'L’avenue de Fontainebleau au Kremlin-Bicêtre', legende: 'L’**avenue de Fontainebleau** : immeubles anciens et copropriétés aux planchers riches en fentes.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Avenue_Fontainebleau_-_Le_Kremlin-Bic%C3%AAtre_(FR94)_-_2021-10-24_-_1.jpg' },
+        },
+        {
+          nom: 'Les résidences HLM et la mairie',
+          texte: 'Avec **3 612 logements HLM**, près d’un tiers des résidences principales, beaucoup d’habitants sont **locataires**. Depuis 2024, ces logements sociaux sont gérés par une **coopérative** associant la ville. Locataire, prévenez votre **bailleur par écrit**, avec photos et dates : c’est à lui de faire traiter, et un traitement **coordonné** des logements voisins évite les retours.',
+          photo: { src: '/villes/le-kremlin-bicetre/mairie-et-jardin.jpg', alt: 'La mairie du Kremlin-Bicêtre et son jardin', legende: 'La **mairie** et son jardin : près d’un tiers des résidences principales de la ville sont des logements HLM.', credit: 'Guillaume « Frozman » Calas', licence: 'CC BY 2.5', page: W + 'Kremlin-bicetre-france-mairie-02.jpg' },
+        },
+        {
+          nom: 'L’EPITA, les étudiants et les colocations',
+          texte: 'L’**EPITA**, école d’ingénieurs en informatique, et la faculté de médecine attirent de nombreux **étudiants**. Retour de vacances, meuble récupéré, matelas d’occasion : en **colocation**, prévenez vos colocataires dès les premières piqûres, car un traitement chambre par chambre échoue presque toujours.',
+        },
+      ],
+    },
+    local: {
+      titre: 'Le Kremlin-Bicêtre en pratique : lignes 7 et 14, hôpital, étudiants et locataires',
+      paras: [
+        'Avec la **ligne 7** et, depuis 2024, la **ligne 14**, Le Kremlin-Bicêtre est à quelques minutes du centre de Paris et de l’**aéroport d’Orly**. Plus de voyageurs, c’est plus d’occasions de transporter une punaise dans un sac. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Après une **hospitalisation** ou une visite prolongée à l’hôpital, lavez les vêtements à **60 °C**, passez le reste au sèche-linge et inspectez le sac avant de le ranger. Le risque est faible mais réel, comme après tout séjour hors de chez soi : mieux vaut un geste simple qu’une infestation à traiter.',
+        'Pour les **étudiants**, la rentrée et le retour des vacances sont les moments à risque. Avant d’accepter un **meuble** ou un **matelas d’occasion**, inspectez coutures, jointures et dessous ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)). Locataire d’un studio, prévenez votre propriétaire par écrit : c’est en principe à lui de faire traiter.',
+        '**Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec **photos** et **dates**, et demandez la vérification des logements voisins ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans un immeuble, les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, fermez les sacs et **ne dormez pas ailleurs**. Prévenez vos **voisins de palier** : un traitement isolé échoue souvent quand plusieurs logements sont touchés ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** au Kremlin-Bicêtre ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Gentilly**, **Villejuif**, **Arcueil**, **Ivry-sur-Seine** et dans le **13e arrondissement** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('au Kremlin-Bicêtre', '94270'),
+    cas: PU_CAS('au Kremlin-Bicêtre', '94270', { t: 'Soignant ou étudiant en studio, horaires décalés', x: 'Au Kremlin-Bicêtre, nous traitons des **studios** de soignants, d’internes ou d’étudiants, qui rentrent de garde ou de vacances avec des piqûres. Nous calons le créneau sur les horaires, traitons en **2 passages**, **dès 290 € TTC**, et remettons une **attestation** pour le propriétaire.' }),
+    quiPaie: PU_QUI_PAIE('au Kremlin-Bicêtre', 'Le Kremlin-Bicêtre', [['gentilly', 'Gentilly'], ['villejuif', 'Villejuif'], ['arcueil', 'Arcueil'], ['ivry-sur-seine', 'Ivry-sur-Seine'], ['cachan', 'Cachan'], ['paris-13', 'Paris 13e']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit au Kremlin-Bicêtre ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence au Kremlin-Bicêtre ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Je travaille à l’hôpital en horaires de nuit : pouvez-vous venir après ma garde ?', a: 'Oui : nous adaptons le créneau à vos horaires, tôt le matin, en fin de journée ou le week-end, sans majoration.' },
+      { q: 'Je suis étudiant à l’EPITA ou en médecine : que faire si j’ai des punaises ?', a: 'Prévenez votre propriétaire ou votre résidence par écrit, avec photos : c’est en principe à eux de faire traiter. Lavez votre linge à 60 °C, ne partez pas dormir chez un ami, et envoyez-nous une photo pour un diagnostic gratuit.' },
+      { q: 'Nous sommes en colocation : faut-il traiter tout l’appartement ?', a: 'Oui : les punaises passent d’une chambre à l’autre, et un traitement partiel échoue souvent. Chaque colocataire prépare sa chambre (linge à 60 °C, sacs fermés) et nous traitons tout l’appartement, en 2 passages.' },
+      { q: 'Je loue un logement HLM : qui doit payer le traitement ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Je rentre d’une hospitalisation : dois-je craindre les punaises de lit ?', a: 'Le risque est faible mais réel, comme après tout séjour hors de chez soi. Lavez les vêtements à **60 °C**, passez le reste au sèche-linge et inspectez le sac avant de le ranger.' },
+      { q: 'Peut-on attraper des punaises de lit dans la ligne 7 ou la ligne 14 ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie du Kremlin-Bicêtre traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Si je pars en vacances, les punaises vont-elles mourir ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent vers les voisins. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine au Kremlin-Bicêtre ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94043', 'Le Kremlin-Bicêtre'), wiki('Le Kremlin-Bicêtre', 'logement, logement social, hôpital, enseignement, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
