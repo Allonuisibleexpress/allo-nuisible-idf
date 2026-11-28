@@ -2,8 +2,8 @@ import { parNom } from '@/lib/tri-villes'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import { refontePunaises } from '@/lib/refonte-punaises'
 import { faqLongueTrainePunaises } from '@/lib/faq-longue-traine-punaises'
-import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie } from '@/components/RefontePunaises'
-import { PunEssentiel, PunSignes, PunMethodes, PunEnAttendant } from '@/components/PunEnrichi'
+import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal } from '@/components/RefontePunaises'
+import { PunEssentiel, PunSignes, PunMethodes, PunEnAttendant, PunLiensCles, PunPourquoi, PunGarantie, PunPros, PunPrevention, PunMairie } from '@/components/PunEnrichi'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { notFound } from 'next/navigation'
 import MaillageVille from '@/components/MaillageVille'
@@ -221,9 +221,11 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
         {r ? (
           <>
             <PunEssentiel slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />
+            <PunLiensCles slug={v.slug} a={v.a} nom={v.nom} dep={depDeCode(v.code)} />
             <PunSociete r={r} />
             <PunQuartiers r={r} />
             <PunSignes slug={v.slug} a={v.a} nom={v.nom} />
+            <PunLocal r={r} />
           </>
         ) : (
           <>
@@ -279,6 +281,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
             <PunMethodes slug={v.slug} a={v.a} nom={v.nom} />
             <PunIntervention r={r} />
             <PunCas r={r} />
+            <PunPourquoi slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />
             <PunEnAttendant slug={v.slug} a={v.a} nom={v.nom} />
           </>
         ) : <ProtocoleCondense p={PROTOCOLE_PUNAISES} a={v.a} />}
@@ -308,6 +311,13 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
           </section>
         )}
 
+        {r && (
+          <>
+            <PunGarantie slug={v.slug} a={v.a} nom={v.nom} />
+            <PunPros slug={v.slug} a={v.a} nom={v.nom} />
+            <PunPrevention slug={v.slug} a={v.a} nom={v.nom} />
+          </>
+        )}
         {/* 28/11/2026 : urgence, traitement, société de désinsectisation, exterminateur (mots-clés demandés) */}
         <UrgenceNuisible famille="punaises" slug={v.slug} a={v.a} cp={codePostal(v.slug)} />
 
@@ -334,7 +344,12 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
 
         {!r && <ContenuNuisible data={CONTENU_PUNAISES} slug={v.slug} a={v.a} nom={v.nom} partie={3} />}
 
-        {r ? <PunQuiPaie r={r} /> : <ContactMairie slug={v.slug} service="punaises" a={v.a} />}
+        {r ? (
+          <>
+            <PunQuiPaie r={r} />
+            <PunMairie slug={v.slug} a={v.a} nom={v.nom} />
+          </>
+        ) : <ContactMairie slug={v.slug} service="punaises" a={v.a} />}
 
         {/* ── FAQ ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#111' }}>

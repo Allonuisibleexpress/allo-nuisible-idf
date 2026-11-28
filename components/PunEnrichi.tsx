@@ -4,6 +4,7 @@
 // identique. Faits déjà publiés et sourcés (EPA, université du Kentucky, stop-punaises.gouv.fr, Anses). Pas de tiret long.
 import { Check } from 'lucide-react'
 import { enrichi } from '@/components/ArticleService'
+import { MAIRIES } from '@/lib/mairies'
 
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 const O = '#F0562A'
@@ -126,6 +127,142 @@ export function PunEnAttendant({ slug, a }: Ctx) {
           ))}
         </div>
         <p className="mt-6 text-white/70">{enrichi('La check-list complète : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).')}</p>
+      </div>
+    </section>
+  )
+}
+
+// ── Ajouts du 28/11/2026 (demande de l'utilisateur : plus de contenu, liens vers la page département et la page service,
+// inspiration de la structure d'Express : pourquoi nous choisir, garantie, professionnels, prévention, contact mairie) ──
+type Dep = { slug: string; dans: string }
+
+export function PunLiensCles({ slug, a, dep }: Ctx & { dep?: Dep }) {
+  const intro = choix(slug, 81, [`Tout ce qu’il faut savoir pour traiter les punaises de lit ${a}, en un coup d’œil :`, `Nos pages utiles pour vous débarrasser des punaises de lit ${a} :`, `Avant d’aller plus loin, les pages qui répondent à vos questions ${a} :`])
+  const liens: [string, string][] = [
+    ['/services/punaises-de-lit', 'Traitement des punaises de lit en Île-de-France'],
+    ...(dep ? [[`/punaises-de-lit/${dep.slug}`, `Punaises de lit ${dep.dans} : toutes nos villes`] as [string, string]] : []),
+    ['/tarifs/punaises-de-lit', 'Prix d’un traitement des punaises de lit'],
+    ['/services/cryogenie-punaises-de-lit', 'Cryogénie : traitement sans insecticide'],
+    ['/blog/preparer-logement-traitement-punaises-de-lit', 'Préparer son logement avant le traitement'],
+    ['/barometre-des-nuisibles-punaises-de-lit-deratisation-2026', 'Baromètre des nuisibles 2026 : les chiffres'],
+  ]
+  return (
+    <nav aria-label="Pages utiles punaises de lit" className="px-4 pb-10" style={{ background: '#080808' }}>
+      <div className="max-w-4xl mx-auto text-center">
+        <p className="text-white/70 mb-4">{intro}</p>
+        <ul className="flex flex-wrap justify-center gap-2 list-none p-0 m-0">
+          {liens.map(([href, l]) => (
+            <li key={href}><a href={href} className="inline-block rounded-full px-4 py-2 text-sm font-bold text-white/90 hover:text-white hover:bg-white/10" style={{ border: '1px solid rgba(232,68,26,0.45)' }}>{l}</a></li>
+          ))}
+        </ul>
+      </div>
+    </nav>
+  )
+}
+
+export function PunPourquoi({ slug, a, cp }: Ctx) {
+  const ou = cp ? `${a} (${cp})` : a
+  const titre = choix(slug, 243, [`Pourquoi choisir notre société de désinsectisation ${ou} ?`, `Exterminateur de punaises de lit ${ou} : pourquoi nous faire confiance`, `Ce qui fait la différence ${ou} : notre engagement contre les punaises de lit`])
+  const raisons = [
+    { t: 'Prix connu avant de venir', x: 'Dès **290 € TTC** pour un studio ou un T1, devis gratuit sur photo ou par téléphone. Pas de supplément découvert sur place, pas de majoration le soir, le week-end ni les jours fériés.' },
+    { t: 'Deux passages toujours inclus', x: 'Le second passage, 10 à 15 jours après, élimine les jeunes punaises sorties des œufs. C’est ce qui évite de payer deux fois.' },
+    { t: 'Avec ou sans insecticide', x: '**Cryogénie** et **vapeur sèche** sans produit, **insecticide professionnel** ciblé quand l’infestation l’exige : la méthode est choisie avec vous, selon le logement et les occupants.' },
+    { t: 'Techniciens certifiés Certibiocide', x: 'La certification obligatoire pour utiliser des insecticides professionnels, uniquement des produits autorisés en France. Jamais de produit interdit.' },
+    { t: 'Garantie 1 an et attestation', x: 'Si les punaises reviennent pendant la garantie, nous revenons. L’**attestation d’intervention** sert auprès du bailleur, du syndic, de l’assurance ou d’une plateforme de location.' },
+    { t: 'Basés à côté, à Saint-Maurice', x: `Notre équipe est installée à Saint-Maurice (94) : nous connaissons les logements du secteur et intervenons ${a} 7j/7, souvent rapidement.` },
+  ]
+  return (
+    <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
+      <div className="max-w-5xl mx-auto text-center">
+        {surtitre('Nos engagements')}
+        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">{titre}</h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
+          {raisons.map((r) => (
+            <div key={r.t} className="rounded-2xl p-5" style={card}>
+              <h3 className="text-white font-black mb-2">{r.t}</h3>
+              <p className="text-white/70 text-sm leading-relaxed">{enrichi(r.x)}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export function PunGarantie({ slug, a }: Ctx) {
+  const titre = choix(slug, 729, [`Si les punaises de lit reviennent ${a} : notre garantie 1 an`, `Punaises de lit de retour ${a} ? Ce que couvre notre garantie`, `Garantie 1 an ${a} : que se passe-t-il si les punaises reviennent ?`])
+  return (
+    <section className="py-14 md:py-20 px-4" style={{ background: '#080808' }}>
+      <div className="max-w-4xl mx-auto text-center">
+        {surtitre('Garantie')}
+        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-6">{titre}</h2>
+        <div className="space-y-4 text-white/75 leading-relaxed text-left md:text-center">
+          <p>{enrichi('Un retour de punaises après un traitement vient presque toujours de l’une de ces trois causes : un **second passage manqué** ou une préparation incomplète, une **réinfestation par un logement voisin**, ou des punaises **ramenées de l’extérieur** (voyage, meuble d’occasion, transports). Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, prévenez-nous, nous revenons constater et traiter.')}</p>
+          <p>{enrichi('Pour que la garantie joue pleinement, suivez nos consignes de préparation, continuez à dormir dans votre lit entre les deux passages et signalez-nous tout signe nouveau rapidement. En immeuble, si les voisins sont touchés, un traitement coordonné avec le **syndic** ou le **bailleur** évite les allers-retours. Voir [pourquoi les punaises reviennent et combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser).')}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export function PunPros({ slug, a }: Ctx) {
+  const titre = choix(slug, 2187, [`Hôtels, locations, bailleurs ${a} : traitement des punaises de lit pour les professionnels`, `Professionnels ${a} : hôtels, résidences, locations courte durée`, `Punaises de lit en établissement ${a} : notre offre pour les professionnels`])
+  const pros = [
+    { t: 'Hôtels et résidences', x: 'Intervention discrète, chambre par chambre, en dehors des arrivées. Nous inspectons aussi les chambres voisines, les goulottes et les têtes de lit : voir [la cachette filmée dans un hôtel de Paris 1er](/blog/punaises-de-lit-introuvables-goulotte-hotel).' },
+    { t: 'Locations courte durée', x: 'Traitement rapide entre deux séjours, attestation pour la plateforme ou l’assurance, conseils pour les draps et les housses. Voir [punaises de lit en location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree).' },
+    { t: 'Bailleurs, syndics, foyers', x: 'Traitement de plusieurs logements, vérification des appartements voisins, attestation pour chaque logement, et cryogénie dans les établissements accueillant des enfants ([notre intervention dans un foyer](/blog/cryogenie-punaises-de-lit-foyer-enfants)). Voir [nos contrats pour les professionnels](/professionnels).' },
+  ]
+  return (
+    <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
+      <div className="max-w-5xl mx-auto text-center">
+        {surtitre('Professionnels')}
+        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">{titre}</h2>
+        <div className="grid md:grid-cols-3 gap-4 text-left">
+          {pros.map((p) => (
+            <div key={p.t} className="rounded-2xl p-5" style={card}>
+              <h3 className="text-white font-black mb-2">{p.t}</h3>
+              <p className="text-white/70 text-sm leading-relaxed">{enrichi(p.x)}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export function PunPrevention({ slug, a }: Ctx) {
+  const titre = choix(slug, 6561, [`Éviter le retour des punaises de lit ${a} : nos conseils de prévention`, `Prévenir les punaises de lit ${a} : voyages, meubles, transports`, `Ne plus jamais ramener de punaises de lit ${a} : 6 réflexes`])
+  const conseils = [
+    '**Au retour de voyage**, ouvrez la valise sur un sol carrelé, loin des chambres, et lavez tout le linge à 60 °C ou passez-le au sèche-linge.',
+    '**À l’hôtel**, posez la valise sur un porte-bagages métallique et inspectez la tête de lit et les coutures du matelas avant de vous installer.',
+    '**Meuble, matelas ou canapé d’occasion** : inspection à la lampe avant de le monter chez vous ; ne récupérez jamais un matelas sur le trottoir.',
+    '**Dans les transports**, ne posez pas votre sac par terre ni sur les sièges ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+    '**Housse intégrale** sur le matelas après un traitement, à garder plusieurs mois.',
+    '**Inspection régulière** du lit si vous voyagez souvent ou recevez beaucoup : coutures, lattes, tête de lit.',
+  ]
+  return (
+    <section className="py-14 md:py-20 px-4" style={{ background: '#080808' }}>
+      <div className="max-w-4xl mx-auto text-center">
+        {surtitre('Prévention')}
+        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-8">{titre}</h2>
+        <ul className="grid md:grid-cols-2 gap-3 text-left list-none p-0 m-0">
+          {conseils.map((c) => <li key={c.slice(0, 20)} className="rounded-2xl p-4 text-white/75 leading-relaxed" style={card}>{enrichi(c)}</li>)}
+        </ul>
+        <p className="mt-6 text-white/70">{enrichi('Pour comprendre d’où elles viennent : [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit) et [punaises de lit au cinéma](/blog/punaises-de-lit-cinema).')}</p>
+      </div>
+    </section>
+  )
+}
+
+export function PunMairie({ slug, a }: Ctx) {
+  const m = MAIRIES[slug]
+  if (!m) return null
+  return (
+    <section className="pb-14 px-4" style={{ background: '#0d0d0d' }}>
+      <div className="max-w-2xl mx-auto rounded-2xl p-6 text-center" style={{ background: 'rgba(232,68,26,0.08)', border: '1px solid rgba(232,68,26,0.3)' }}>
+        <h3 className="text-white font-black text-lg mb-2">Joindre la {m.mairie.charAt(0).toLowerCase() + m.mairie.slice(1)}</h3>
+        <p className="text-white/75 text-sm leading-relaxed">{m.mairie}, {m.adresse}. Téléphone : <a href={`tel:+33${m.tel.replace(/\s/g, '').slice(1)}`} className="underline font-bold">{m.tel}</a>. <a href={m.site} target="_blank" rel="noopener noreferrer nofollow" className="underline" style={{ color: O }}>Site de la mairie</a>.</p>
+        <p className="text-white/60 text-xs mt-3">La mairie et l’ARS peuvent orienter en cas de logement indigne ; le traitement d’un logement reste à la charge du propriétaire ou de l’occupant. Info logement indigne : 0806 706 806.</p>
       </div>
     </section>
   )

@@ -16,6 +16,7 @@ export type RefontePun = {
   intervention: { titre: string; etapes: { t: string; x: string }[] }
   cas: { titre: string; cas: { t: string; x: string }[] } // « Exterminateur de punaises de lit à … : les cas les plus fréquents »
   quiPaie: { titre: string; paras: string[] }
+  local?: { titre: string; paras: string[] } // partie 100 % locale (transports, lieux de passage, logement)
   faq: { q: string; a: string }[]
   sources: Source[]
 }
@@ -58,12 +59,12 @@ export const PU_CAS = (a: string, cp: string, local: { t: string; x: string }) =
   ],
 })
 
-export const PU_QUI_PAIE = (a: string, nom: string, voisins: [string, string][]) => ({
+export const PU_QUI_PAIE = (a: string, nom: string, voisins: [string, string][], dep: { slug: string; dans: string }) => ({
   titre: `Société de désinsectisation, propriétaire, syndic : qui paie les punaises de lit ${a}`,
   paras: [
     `En location, c’est en principe le **propriétaire** qui paie : depuis la loi Élan de 2018, l’article 6 de la loi du 6 juillet 1989 impose un logement décent, **exempt de toute infestation d’espèces nuisibles et parasites**. La plateforme officielle **stop-punaises.gouv.fr** précise que le bailleur paie la détection et la désinfestation.`,
     `Locataire ${a}, prévenez votre propriétaire **par écrit**, avec photos et dates. S’il refuse d’agir, vous pouvez faire intervenir une entreprise et demander le remboursement ou la déduction du loyer, saisir la commission départementale de conciliation, et vous renseigner au **0806 706 806** (Info logement indigne). Tout le détail dans [qui paie en location et en copropriété](/blog/nuisibles-location-copropriete-qui-paie).`,
-    `Nous intervenons aussi dans les villes voisines de ${nom} : ${voisins.map(([s, n]) => `[punaises de lit à ${n}](/punaises-de-lit/${s})`).join(', ')}, et dans tout le département ([punaises de lit dans le Val-de-Marne](/punaises-de-lit/val-de-marne)).`,
+    `Nous intervenons aussi dans les villes voisines de ${nom} : ${voisins.map(([s, n]) => `[punaises de lit à ${n}](/punaises-de-lit/${s})`).join(', ')}, et dans tout le département : [punaises de lit ${dep.dans}](/punaises-de-lit/${dep.slug}). Méthodes, prix et garanties sont détaillés sur notre page [traitement des punaises de lit en Île-de-France](/services/punaises-de-lit).`,
   ],
 })
 
@@ -74,6 +75,8 @@ export const PU_FAQ = (a: string, local: { q: string; a: string }[]) => [
   { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
   { q: 'Faut-il jeter son matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
 ]
+
+export const DEP_94 = { slug: 'val-de-marne', dans: 'dans le Val-de-Marne' }
 
 // ═══ Créteil (94000) ═══
 const CRE_GEO = geo('94028', 'Créteil')
@@ -129,13 +132,24 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         },
       ],
     },
+    local: {
+      titre: 'Créteil, ville de passages : métro, RER, téléphérique et punaises de lit',
+      paras: [
+        'Les punaises de lit ne volent pas et ne sautent pas : elles **voyagent avec nous**, dans un sac posé sur un siège, une valise, un manteau. Créteil est traversée par la **ligne 8 du métro**, en aérien, avec **quatre stations** sur la commune (L’Échat, Université, Préfecture, et Pointe du Lac, ouverte en 2011), reliée depuis 2025 au **téléphérique Câble 1**. Au sud, la gare de **Créteil-Pompadour** est desservie par le **RER D**, et la gare **Saint-Maur-Créteil** du RER A est toute proche. Le **TVM** relie ces pôles entre eux.',
+        'Sur ces trajets quotidiens, quelques gestes limitent le risque : ne pas poser son sac par terre ni sur les sièges, et, au retour d’un voyage ou d’un séjour à l’hôpital, ouvrir sa valise sur un sol carrelé et laver le linge à 60 °C. Voir [punaises de lit dans les transports en commun](/blog/punaises-de-lit-transports-en-commun).',
+        'À Créteil, nous voyons aussi beaucoup de **déménagements** : étudiants qui arrivent à la rentrée, familles qui changent de logement, logements remis en location. Un meuble ou un matelas d’occasion, un logement mal vérifié entre deux locataires suffisent. Avant d’emménager, inspectez le lit et les plinthes ; si le logement était infesté, c’est au **bailleur** de le faire traiter ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Le **Grand Paris Express** doit desservir Créteil avec la **ligne 15 sud**, à la station L’Échat : encore plus de voyageurs de passage, et donc l’intérêt de bons réflexes. Pour les établissements qui accueillent du public (hôtels, résidences, foyers, cabinets), nous proposons des inspections régulières et une [détection canine](/blog/detection-canine-punaises-de-lit) sur devis.',
+      ],
+    },
     intervention: PU_INTERVENTION('à Créteil', '94000'),
     cas: PU_CAS('à Créteil', '94000', { t: 'Sommier à lattes, cadre de lit en bois', x: 'À Créteil, nous avons trouvé les punaises **dans les trous des lattes** d’un sommier, là où une première société n’avait rien vu : le récit complet et la vidéo sont dans [punaises de lit à Créteil : trouvées dans les sommiers](/blog/punaises-de-lit-creteil-sommier-lattes).' }),
-    quiPaie: PU_QUI_PAIE('à Créteil', 'Créteil', [['maisons-alfort', 'Maisons-Alfort'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['bonneuil-sur-marne', 'Bonneuil-sur-Marne'], ['alfortville', 'Alfortville'], ['choisy-le-roi', 'Choisy-le-Roi'], ['limeil-brevannes', 'Limeil-Brévannes']]),
+    quiPaie: PU_QUI_PAIE('à Créteil', 'Créteil', [['maisons-alfort', 'Maisons-Alfort'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['bonneuil-sur-marne', 'Bonneuil-sur-Marne'], ['alfortville', 'Alfortville'], ['choisy-le-roi', 'Choisy-le-Roi'], ['limeil-brevannes', 'Limeil-Brévannes']], DEP_94),
     faq: PU_FAQ('à Créteil', [
       { q: 'Intervenez-vous dans les logements étudiants de Créteil ?', a: 'Oui, studios, colocations et résidences, près de l’université Paris-Est Créteil comme ailleurs dans la ville. Un studio se traite dès 290 € TTC, deux passages compris.' },
       { q: 'J’habite aux Choux ou dans un grand ensemble : faut-il prévenir le bailleur ?', a: 'Oui, par écrit : en habitat collectif, les punaises peuvent passer par les gaines et les paliers. Le bailleur doit fournir un logement exempt de nuisibles et peut organiser un traitement des logements voisins.' },
       { q: 'Combien de temps pour venir à Créteil ?', a: 'Notre base de Saint-Maurice est à quelques minutes : nous intervenons 7j/7, souvent rapidement, sans majoration le soir ni le week-end.' },
+      { q: 'Peut-on attraper des punaises de lit dans le métro ou le RER à Créteil ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Ne posez pas votre sac sur les sièges et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'J’emménage à Créteil dans un logement infesté : que faire ?', a: 'Prévenez le propriétaire par écrit avec photos : il doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989) et payer le traitement. Ne montez pas vos meubles avant le traitement si possible.' },
     ]),
     sources: [CRE_GEO, CRE_WIKI, ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },

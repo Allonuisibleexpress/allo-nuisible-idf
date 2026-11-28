@@ -119,3 +119,18 @@ export function PunQuiPaie({ r }: { r: RefontePun }) {
     </section>
   )
 }
+
+export function PunLocal({ r }: { r: RefontePun }) {
+  if (!r.local) return null
+  return (
+    <section className="py-14 md:py-20 px-4" style={{ background: '#080808' }}>
+      <div className="max-w-4xl mx-auto text-center">
+        {surtitre('La ville en pratique')}
+        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-6">{r.local.titre}</h2>
+        <div className="space-y-4 text-white/75 leading-relaxed text-left md:text-center">
+          {r.local.paras.map((p) => <p key={p.slice(0, 30)}>{enrichi(p)}</p>)}
+        </div>
+      </div>
+    </section>
+  )
+}
