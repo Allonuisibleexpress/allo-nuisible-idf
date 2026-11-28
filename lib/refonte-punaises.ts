@@ -1740,6 +1740,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94033', 'Fontenay-sous-Bois'), wiki('Fontenay-sous-Bois', 'logement, quartiers, Val de Fontenay, gares'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Fresnes (94260) ═══ (29/11/2026) Sources lues : geo.api (94034 : 29 528 hab., 355,15 ha), Wikipédia « Fresnes
+  // (Val-de-Marne) » (logement 2019 : 85,4 % d'appartements, 13,2 % de maisons, 0,9 % de résidences secondaires ; nombreux
+  // grands ensembles : Clos La Garenne, Val de Bièvre « Les 32 », Thibaudes, Toit & Joie, Sablonière, Cerisaie, Peupleraie,
+  // Anémones, Gémeaux, Tourvoies, Fosse aux Loups, Lutèce, Vallée aux Renards, Charcot-Zola, Groux, Bergonié-Frères Lumière,
+  // Corsaires ; Peupleraie et Moulin de Berny construits dans les années 1960-1970 sur les prairies de la Bièvre ; écoquartier
+  // de la Cerisaie habité depuis fin 2014 ; territoire coupé par l'A6 et l'A86 ; pas de gare : RER B et C à Antony).
+  // Photo ajoutée : domaine de la Peupleraie (Chabe01, CC BY-SA 4.0).
+  fresnes: {
+    maj: '2026-11-29',
+    accroche: 'Plus de 85 % d’appartements, une quinzaine de grands ensembles, un écoquartier et les gares du RER à Antony : à Fresnes, les punaises de lit passent d’un logement à l’autre par les gaines et les paliers. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Fresnes (94260) : une ville de grands ensembles',
+      paras: [
+        'Fresnes compte **29 528 habitants** sur **3,6 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **85,4 %** de ses logements sont des **appartements** et **13,2 %** seulement des maisons (2019). La ville compte une quinzaine de **grands ensembles**, du **Clos La Garenne** aux **Tourvoies**, de la **Peupleraie** aux **Groux**. Or l’Anses range le fait de vivre en appartement parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'En résidence, une punaise de lit ne reste pas forcément chez vous : elle longe les **plinthes**, passe par les **gaines techniques**, les **prises** et les **colonnes**, et peut gagner l’appartement voisin. À Fresnes, un traitement réussi tient donc compte de l’immeuble : prévenir le **bailleur** ou le **syndic**, faire vérifier les logements voisins si les piqûres reviennent.',
+        'Notre **société de désinsectisation** intervient à Fresnes depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Fresnes](/deratisation/fresnes), [souris à Fresnes](/souris/fresnes), [fourmis à Fresnes](/fourmis/fresnes).',
+      ],
+    },
+    chiffres: [
+      { valeur: '85,4 %', texte: 'des logements de Fresnes sont des appartements (2019) : en résidence, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Fresnes (Val-de-Marne)', 'logement, d’après l’Insee') },
+      { valeur: '17', texte: 'grands ensembles recensés dans la ville, du Clos La Garenne aux Corsaires : un traitement coordonné avec le bailleur évite les retours.', source: wiki('Fresnes (Val-de-Marne)', 'quartiers') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Fresnes : nos interventions, de la Peupleraie aux Groux',
+      intro: 'Coupée par l’**A6** et l’**A86**, Fresnes se partage entre le **centre-ville**, les **quartiers Nord**, **Sud** et **Ouest**, et l’**écoquartier de la Cerisaie**. Voici ce que nous voyons sur le terrain, secteur par secteur.',
+      zones: [
+        {
+          nom: 'La Peupleraie et le Moulin de Berny',
+          texte: 'Construits dans les années 1960-1970 sur les anciennes prairies de la **Bièvre**, le **domaine de la Peupleraie** et le **domaine du Moulin de Berny** sont des ensembles d’**immeubles collectifs** entourés de verdure. Les logements partagent **paliers**, **gaines** et **colonnes** : quand un appartement est touché, prévenez le **syndic** ou le **bailleur** pour faire vérifier les logements voisins.',
+          photo: { src: '/villes/fresnes/domaine-de-la-peupleraie.jpg', alt: 'Pelouses et immeuble du domaine de la Peupleraie à Fresnes', legende: 'Le **domaine de la Peupleraie** : en résidence, un traitement coordonné des logements voisins évite les retours.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Domaine_Peupleraie_-_Fresnes_(FR94)_-_2022-05-29_-_1.jpg' },
+        },
+        {
+          nom: 'Le centre-ville : Clos La Garenne et Val de Bièvre',
+          texte: 'Au centre, les ensembles du **Clos La Garenne** et du **Val de Bièvre** (« Les 32 ») côtoient le parc **André-Villette** et les commerces. Locataire, prévenez votre **bailleur par écrit**, avec photos et dates : c’est à lui de faire traiter. Un **studio** se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/fresnes/parc-andre-villette.jpg', alt: 'Le parc André-Villette à Fresnes', legende: 'Le **parc André-Villette**, au centre : autour, les ensembles du Clos La Garenne et du Val de Bièvre.', credit: 'Lionel Allorge', licence: 'CC BY-SA 3.0', page: W + 'Fresnes_Parc_Andre_Villette_01.jpg' },
+        },
+        {
+          nom: 'Les quartiers Nord : Charcot-Zola, les Groux, les Corsaires',
+          texte: 'Au nord, de **Charcot-Zola** aux **Groux**, de la **Fosse aux Loups** aux **Corsaires**, les résidences se succèdent ; la ZAC Charcot-Zola a créé la **place Charcot**, et le quartier des **Frères-Lumière** a accueilli de nouveaux logements. **Emménagement**, cartons, meubles : inspectez votre literie et vos meubles avant de les installer, surtout s’ils viennent d’un logement touché.',
+        },
+        {
+          nom: 'Les quartiers Sud et l’écoquartier de la Cerisaie',
+          texte: 'Dans les quartiers Sud, les **Thibaudes**, **Toit & Joie**, la **Sablonière**, les **Gémeaux** et les **Tourvoies**, et l’**écoquartier de la Cerisaie**, habité depuis fin 2014. Dans un logement neuf, ce sont nos meubles et nos valises qui apportent les punaises, pas le bâtiment. Dans les familles, **chambres d’enfants** et **lits superposés** sont à inspecter en priorité ; nous les traitons **sans produit**.',
+        },
+        {
+          nom: 'Les bords de Bièvre et les maisons',
+          texte: 'Le long de la **Bièvre**, au **parc des Prés de la Bièvre**, et dans les quelques rues de **maisons** de la ville (13 % des logements), les punaises gagnent plusieurs chambres, la **chambre d’amis** et le **canapé-lit**. Nous inspectons toutes les pièces où l’on dort avant de traiter, et donnons le prix sur **devis gratuit**.',
+          photo: { src: '/villes/fresnes/bievre-pres-de-la-bievre.jpg', alt: 'La Bièvre dans le parc des Prés de la Bièvre à Fresnes', legende: 'La **Bièvre**, au parc des Prés de la Bièvre : dans les maisons voisines, nous inspectons toutes les chambres.', credit: 'VVVCFFrance', licence: 'CC BY-SA 4.0', page: W + 'Fresnes_Bi%C3%A8vre_dans_le_parc_des_pr%C3%A9s_de_la_Bi%C3%A8vre.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Fresnes en pratique : bus, RER à Antony, résidences et bailleurs',
+      paras: [
+        'Fresnes n’a **pas de gare** : ses habitants rejoignent en bus les gares d’**Antony** et de **La Croix de Berny** (RER B) ou du **Chemin d’Antony** (RER C), et la **ligne 14** passe tout près, à L’Haÿ-les-Roses et Chevilly-Larue. Bus, métro, RER : les punaises de lit ne volent pas et ne sautent pas, elles voyagent dans les **sacs** et les **vêtements**. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Dans une ville de grands ensembles, la règle d’or est la **coordination**. Si vous voyez des punaises chez vous, prévenez vos **voisins de palier**, ceux du **dessus** et du **dessous**, et le **gardien** : le bailleur ou le syndic doit organiser un traitement coordonné. Un traitement isolé, dans un seul logement, échoue souvent quand plusieurs appartements sont touchés.',
+        '**Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec **photos** et **dates**, et gardez une copie. En copropriété, chaque propriétaire paie son lot, sauf si les **parties communes** sont touchées ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : vous emporteriez les punaises dans une autre pièce ou chez un proche ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Les **meubles et matelas d’occasion**, déposés au pied des immeubles ou achetés en ligne, sont une porte d’entrée fréquente : refusez un matelas récupéré, et inspectez coutures, jointures et dessous d’un meuble avant de le rentrer chez vous ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Fresnes ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **L’Haÿ-les-Roses**, **Chevilly-Larue**, **Rungis**, **Cachan** et, dans les Hauts-de-Seine, à **Antony** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Fresnes', '94260'),
+    cas: PU_CAS('à Fresnes', '94260', { t: 'Résidence : plusieurs logements touchés', x: 'À Fresnes, nous intervenons souvent dans une résidence où plusieurs appartements d’une même cage d’escalier sont touchés. À la demande du **bailleur** ou du **syndic**, nous traitons les logements concernés en **2 passages**, avec une **attestation** pour chacun, pour que les punaises ne reviennent pas par les gaines.' }),
+    quiPaie: PU_QUI_PAIE('à Fresnes', 'Fresnes', [['l-hay-les-roses', 'L’Haÿ-les-Roses'], ['chevilly-larue', 'Chevilly-Larue'], ['rungis', 'Rungis'], ['cachan', 'Cachan'], ['antony', 'Antony'], ['villejuif', 'Villejuif']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Fresnes ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Fresnes ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'J’habite la Peupleraie ou le Moulin de Berny : qui prévenir ?', a: 'Si vous êtes locataire, votre **bailleur** ; si vous êtes copropriétaire, le **syndic**, pour faire vérifier les logements voisins. Dans ces résidences, les punaises passent par les gaines et les plinthes.' },
+      { q: 'Mes voisins ont des punaises : que faire pour ne pas en avoir ?', a: 'Inspectez votre lit chaque semaine, posez des bandes adhésives double face au pied du lit, bouchez les passages de câbles et prévenez le bailleur pour un traitement coordonné.' },
+      { q: 'Pouvez-vous traiter plusieurs appartements d’une même résidence ?', a: 'Oui : à la demande du bailleur ou du syndic, nous traitons plusieurs logements, en **2 passages**, avec une **attestation** pour chacun. C’est la meilleure façon d’éviter les retours.' },
+      { q: 'J’emménage à la Cerisaie : un logement neuf peut-il avoir des punaises ?', a: 'Le bâtiment n’y est pour rien : ce sont les meubles et les valises qui les apportent. Inspectez votre literie et vos meubles avant de les installer, surtout s’ils viennent d’un logement touché.' },
+      { q: 'Sans gare à Fresnes, comment arrivent les punaises de lit ?', a: 'Elles voyagent avec nous : bus, RER à Antony, métro, valises, meubles d’occasion, visites. Une seule femelle fécondée suffit à démarrer une infestation ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).' },
+      { q: 'J’ai trouvé un matelas au pied de l’immeuble : puis-je le récupérer ?', a: 'Non : un matelas abandonné est souvent jeté justement parce qu’il est infesté. Ne récupérez ni matelas, ni sommier, ni canapé sans l’avoir inspecté de près.' },
+      { q: 'La mairie de Fresnes traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent vers les voisins. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Fresnes ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour savoir quels logements d’une résidence sont touchés, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En résidence, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94034', 'Fresnes'), wiki('Fresnes (Val-de-Marne)', 'logement, grands ensembles, quartiers, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
