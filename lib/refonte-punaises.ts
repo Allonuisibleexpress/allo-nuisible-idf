@@ -1457,6 +1457,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94019', 'Chennevières-sur-Marne'), wiki('Chennevières-sur-Marne', 'logement, quartiers, transports, Terrasse'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Chevilly-Larue (94550) ═══ (29/11/2026) Sources lues : geo.api (94021 : 19 826 hab., 422,39 ha), Wikipédia
+  // « Chevilly-Larue » (logement 2022 : 9 188 logements, 80,1 % d'appartements, 15,1 % de maisons, 3,2 % de résidences
+  // secondaires, au-dessus du département ; quartiers Larue, Centre, Sorbiers Saussaie, La Guinet, Bretagne ; quartier
+  // prioritaire Les Sorbiers-Lallier, 3 619 habitants sur 13 ha en 2020 ; écoquartier Anatole-Les Meuniers, premières
+  // résidences fin 2016 ; ligne 14 (Chevilly-Larue, L'Haÿ-les-Roses) depuis 2024 ; T7, 5 stations ; TVM ; moitié nord du MIN
+  // de Rungis ; cités ouvrières rachetées par Valophis). Photo ajoutée : vue nocturne (Valentin Ottone, CC BY 2.0).
+  'chevilly-larue': {
+    maj: '2026-11-29',
+    accroche: 'La ligne 14 et le tramway T7, des cités et des pavillons de part et d’autre du marché de Rungis, un écoquartier tout neuf : à Chevilly-Larue, les punaises de lit voyagent avec les habitants et se traitent aussi bien en appartement qu’en maison. Nous intervenons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Chevilly-Larue (94550) : de part et d’autre du marché de Rungis',
+      paras: [
+        'Chevilly-Larue compte **19 826 habitants** sur **4,2 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **80,1 %** de ses logements sont des **appartements** et **15,1 %** des maisons (2022). Le quartier des **Sorbiers-Lallier**, classé prioritaire, compte à lui seul **3 619 habitants sur 13 hectares**. Or l’Anses range le fait de vivre en appartement et d’être locataire parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'La commune a une géographie singulière : au centre, la moitié nord du **marché d’intérêt national de Rungis** ; à l’ouest, **Larue**, à dominante pavillonnaire ; à l’est, **Chevilly**, avec ses cités au nord et ses pavillons au sud. Une même **société de désinsectisation** y traite donc des studios, des appartements de cité et des maisons familiales.',
+        'Nous intervenons à Chevilly-Larue depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Chevilly-Larue](/deratisation/chevilly-larue), [souris à Chevilly-Larue](/souris/chevilly-larue), [fourmis à Chevilly-Larue](/fourmis/chevilly-larue).',
+      ],
+    },
+    chiffres: [
+      { valeur: '80,1 %', texte: 'des logements de Chevilly-Larue sont des appartements (2022) : en immeuble, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Chevilly-Larue', 'logement, d’après l’Insee') },
+      { valeur: '3 619', texte: 'habitants sur 13 hectares dans le quartier prioritaire des Sorbiers-Lallier (2020) : en habitat collectif, le bailleur doit être prévenu.', source: wiki('Chevilly-Larue', 'quartier prioritaire') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Chevilly-Larue : nos interventions, de Larue aux Sorbiers',
+      intro: 'Chevilly-Larue compte cinq quartiers : **Larue**, le **Centre**, **Sorbiers Saussaie**, **La Guinet** et **Bretagne**, autour du **marché de Rungis**. Voici ce que nous voyons sur le terrain, secteur par secteur.',
+      zones: [
+        {
+          nom: 'Les Sorbiers, la Saussaie et Lallier',
+          texte: 'Au nord de Chevilly, les cités des **Sorbiers** et de la **Saussaie** rassemblent beaucoup de logements sur peu d’espace : **3 619 habitants sur 13 hectares** pour le quartier prioritaire. Les logements partagent **paliers**, **gaines** et **colonnes**. Locataire, prévenez votre **bailleur par écrit**, avec photos et dates ; un traitement **coordonné** des logements voisins est la meilleure garantie contre les retours.',
+          photo: { src: '/villes/chevilly-larue/vue-nocturne.jpg', alt: 'Vue nocturne des immeubles de Chevilly-Larue', legende: '**Chevilly-Larue de nuit** : dans les cités, un traitement coordonné avec le bailleur évite que les punaises reviennent par les gaines.', credit: 'Valentin Ottone', licence: 'CC BY 2.0', page: W + 'Chevilly-Larue_Vue_nocturne.jpg' },
+        },
+        {
+          nom: 'La ligne 14, le T7 et le nouveau quartier',
+          texte: 'Depuis 2024, la **ligne 14** s’arrête à **Chevilly-Larue**, en correspondance avec le **tramway T7**, qui dessert cinq stations dans la commune. Autour, l’écoquartier **Anatole-Les Meuniers** accueille de nouveaux habitants depuis 2016. **Emménagement**, cartons, meubles : inspectez votre literie et vos meubles avant de les installer, surtout s’ils viennent d’un logement touché. Un studio se traite **dès 290 € TTC**.',
+          photo: { src: '/villes/chevilly-larue/metro-14-tramway-t7.jpg', alt: 'La station Chevilly-Larue de la ligne 14 et le tramway T7', legende: 'La **station Chevilly-Larue**, ligne 14 et T7 : plus de voyageurs, plus d’occasions de transporter une punaise dans un sac.', credit: 'Idris2000', licence: 'CC BY 4.0', page: W + 'Chevilly-Larue_M%C3%A9tro_14_Tramway_T7_2024_07.jpg' },
+        },
+        {
+          nom: 'Le Centre et le vieux village',
+          texte: 'Autour de l’**église Sainte-Colombe**, le vieux village de Chevilly garde des maisons anciennes aux **parquets**, **plinthes** et **boiseries** pleins de fentes. Les punaises y pondent à l’abri : nous traitons fente par fente à la **vapeur sèche**, et la literie par **cryogénie**, sans produit.',
+          photo: { src: '/villes/chevilly-larue/eglise-sainte-colombe.jpg', alt: 'L’église Sainte-Colombe de Chevilly-Larue', legende: 'L’**église Sainte-Colombe**, au cœur du vieux village : un bâti ancien aux planchers et boiseries riches en fentes.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Ste_Colombe_Chevilly_Larue_16.jpg' },
+        },
+        {
+          nom: 'Larue, Bretagne et La Guinet : les pavillons',
+          texte: 'À l’ouest, **Larue** est à dominante **pavillonnaire**, comme le sud de Chevilly avec le quartier de villas **Bretagne**. Dans une maison, les punaises gagnent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter, et donnons le prix sur **devis gratuit**. Pour les **chambres d’enfants**, nous traitons sans produit.',
+          photo: { src: '/villes/chevilly-larue/chapelle-des-spiritains.jpg', alt: 'La chapelle des Spiritains à Chevilly-Larue', legende: 'La **chapelle des Spiritains**, à Chevilly-Larue : autour des grands domaines, quartiers de pavillons et de villas.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Chapelle_Spiritains_Chevilly_Larue_5.jpg' },
+        },
+        {
+          nom: 'Le marché de Rungis et les entreprises',
+          texte: 'La moitié nord du **marché de Rungis** est sur la commune : des milliers de salariés, de chauffeurs et de livreurs y passent chaque nuit. Pour les **professionnels**, nous traitons **vestiaires**, **salles de repos** et **cabines couchettes** de poids lourds, avec **attestation** et facture, en dehors des heures d’activité si besoin.',
+        },
+      ],
+    },
+    local: {
+      titre: 'Chevilly-Larue en pratique : ligne 14, T7, Rungis et locataires',
+      paras: [
+        'Avec la **ligne 14**, Chevilly-Larue est à quelques minutes de Paris et de l’**aéroport d’Orly**, et le **tramway T7** la relie à Villejuif et Athis-Mons. Le **Trans-Val-de-Marne** longe aussi la RN 186. Valises, sacs, manteaux : les punaises de lit ne volent pas et ne sautent pas, elles voyagent avec nous. Au retour d’un voyage, ouvrez la valise dans la salle de bains, jamais sur le lit, et lavez le linge à **60 °C** ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Chevilly compte **3,2 %** de **résidences secondaires et logements occasionnels**, plus que la moyenne du Val-de-Marne. Un logement occupé par intermittence ou loué pour de **courts séjours** voit passer beaucoup de **valises** : c’est un terrain favorable aux punaises. Inspectez la literie entre deux occupants, et faites traiter dès le premier signalement ([location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).',
+        'Les anciennes **cités ouvrières** de la commune sont gérées par des bailleurs comme **Valophis**. **Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec **photos** et **dates** ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans un immeuble, les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs**. Prévenez vos **voisins de palier** : un traitement isolé échoue souvent quand plusieurs logements sont touchés ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Les **meubles et matelas d’occasion** sont l’autre grande porte d’entrée : refusez un matelas récupéré, et inspectez coutures, jointures et dessous d’un meuble avant de le rentrer chez vous ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Chevilly-Larue ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **L’Haÿ-les-Roses**, **Villejuif**, **Vitry-sur-Seine**, **Thiais**, **Rungis** et **Fresnes** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Chevilly-Larue', '94550'),
+    cas: PU_CAS('à Chevilly-Larue', '94550', { t: 'Salarié de nuit, punaises rapportées à la maison', x: 'Le marché de Rungis et l’aéroport d’Orly, tout proches, emploient beaucoup de salariés en horaires décalés. Nous adaptons le créneau à vos horaires, traitons le logement en **2 passages**, et pouvons traiter aussi le **vestiaire** ou la **cabine** de l’entreprise si les punaises y circulent, avec **attestation**.' }),
+    quiPaie: PU_QUI_PAIE('à Chevilly-Larue', 'Chevilly-Larue', [['l-hay-les-roses', 'L’Haÿ-les-Roses'], ['villejuif', 'Villejuif'], ['vitry-sur-seine', 'Vitry-sur-Seine'], ['thiais', 'Thiais'], ['rungis', 'Rungis'], ['fresnes', 'Fresnes']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Chevilly-Larue ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand ou un pavillon, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Chevilly-Larue ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'J’habite aux Sorbiers ou à la Saussaie : qui doit payer ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates, et demandez la vérification des logements voisins ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Je travaille de nuit au marché de Rungis : pouvez-vous venir en journée ?', a: 'Oui : nous adaptons le créneau à vos horaires, y compris tôt le matin ou en fin de journée, et le week-end sans majoration.' },
+      { q: 'Traitez-vous les vestiaires et cabines des entreprises du marché ?', a: 'Oui : vestiaires, salles de repos, cabines couchettes de poids lourds, avec **attestation** et facture, en dehors des heures d’activité si besoin.' },
+      { q: 'Je viens d’emménager dans l’écoquartier : peut-il y avoir des punaises ?', a: 'Le bâtiment neuf n’y est pour rien : ce sont les meubles et les valises qui apportent les punaises. Inspectez votre literie et vos meubles avant de les installer, surtout s’ils viennent d’un logement touché.' },
+      { q: 'Peut-on attraper des punaises de lit dans la ligne 14 ou le T7 ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'Traitez-vous les pavillons de Larue et de Bretagne ?', a: 'Oui : nous inspectons toutes les pièces où l’on dort (chambres, chambre d’amis, canapé-lit), puis traitons en **2 passages**. Le prix d’une maison est donné sur devis gratuit, selon le nombre de chambres touchées.' },
+      { q: 'La mairie de Chevilly-Larue traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Chevilly-Larue ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94021', 'Chevilly-Larue'), wiki('Chevilly-Larue', 'logement, quartiers, quartier prioritaire, ligne 14, T7, marché de Rungis'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
