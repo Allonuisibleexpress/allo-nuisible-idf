@@ -2212,6 +2212,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94058', 'Le Perreux-sur-Marne'), wiki('Le Perreux-sur-Marne', 'logement, logement social, le Parc, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Le Plessis-Trévise (94420) ═══ (29/11/2026) Sources lues : geo.api (94059 : 21 112 hab., 431,92 ha), Wikipédia
+  // « Le Plessis-Trévise » (logement 2018 : 32 % de maisons, 67,7 % d'appartements, 0,7 % de résidences secondaires ;
+  // commune créée le 7 juillet 1899 ; urbanisation à partir des années 1950, cité d'urgence « Cité de la joie » après l'appel de
+  // l'abbé Pierre en 1954 ; nombreux lotissements pavillonnaires dans les années 1970 ; centre-ville à partir de 1984 ; une
+  // partie du bois Saint-Martin ; pas de gare : bus vers RER E Villiers-sur-Marne-Le Plessis-Trévise, RER A Noisy-le-Grand,
+  // RER E Émerainville, RER A Saint-Maur-Champigny). Photo ajoutée : hôtel de ville (Chabe01, CC BY-SA 4.0).
+  'le-plessis-trevise': {
+    maj: '2026-11-29',
+    accroche: 'Une ville jeune, née en 1899, faite de lotissements pavillonnaires, de résidences et d’un centre-ville des années 1980, aux portes du bois Saint-Martin : au Plessis-Trévise, les punaises de lit se traitent autant en maison qu’en appartement. Nous intervenons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation au Plessis-Trévise (94420) : pavillons, résidences et centre-ville',
+      paras: [
+        'Le Plessis-Trévise compte **21 112 habitants** sur **4,3 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **32 %** de ses logements sont des **maisons** et **67,7 %** des appartements (2018). Commune créée en **1899**, elle s’est surtout urbanisée à partir des années 1950, avec de nombreux **lotissements pavillonnaires** dans les années 1970 et un **centre-ville** à partir de 1984.',
+        'Dans une **maison**, les punaises de lit colonisent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : il faut inspecter toute la maison. En **résidence**, elles passent d’un logement à l’autre par les gaines et les plinthes, et le **syndic** ou le **bailleur** doit être prévenu. L’Anses range le fait de vivre en appartement parmi les facteurs de risque d’infestation.',
+        'Notre **société de désinsectisation** intervient au Plessis-Trévise depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation au Plessis-Trévise](/deratisation/le-plessis-trevise), [souris](/souris/le-plessis-trevise), [fourmis](/fourmis/le-plessis-trevise) et [chenilles processionnaires au Plessis-Trévise](/chenilles-processionnaires/le-plessis-trevise).',
+      ],
+    },
+    chiffres: [
+      { valeur: '32 %', texte: 'des logements du Plessis-Trévise sont des maisons (2018) : dans une maison, les punaises gagnent plusieurs chambres et il faut tout inspecter.', source: wiki('Le Plessis-Trévise', 'logement, d’après l’Insee') },
+      { valeur: '67,7 %', texte: 'sont des appartements, en résidence ou au centre-ville : les punaises y passent d’un logement à l’autre, le syndic doit être prévenu.', source: wiki('Le Plessis-Trévise', 'logement, d’après l’Insee') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit au Plessis-Trévise : nos interventions, du centre aux lotissements',
+      intro: 'Du **centre-ville** né en 1984 aux **lotissements pavillonnaires** des années 1970, des résidences aux grandes propriétés comme le **château des Tourelles**, jusqu’aux lisières du **bois Saint-Martin** : voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Le centre-ville et ses résidences',
+          texte: 'Construit à partir de **1984**, le **centre-ville** rassemble résidences, commerces et services. Les logements partagent **paliers**, **gaines** et **colonnes** : si les piqûres reviennent malgré un traitement, prévenez le **syndic** ou le **bailleur** pour faire vérifier les logements voisins. Un **studio** se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/le-plessis-trevise/centre-ville.jpg', alt: 'Le centre-ville du Plessis-Trévise et ses résidences', legende: 'Le **centre-ville** du Plessis-Trévise : en résidence, les logements voisins sont à vérifier quand un appartement est touché.', credit: 'besopha', licence: 'CC BY-SA 2.0', page: W + 'Le_Plessis-Tr%C3%A9vise_-_Centre_ville.jpg' },
+        },
+        {
+          nom: 'L’hôtel de ville et les maisons de ville',
+          texte: 'Autour de l’**hôtel de ville**, petits immeubles et maisons de ville se côtoient. Les meubles et objets achetés **d’occasion**, sur un vide-grenier ou en ligne, sont une porte d’entrée fréquente : inspectez coutures, jointures et dessous avant de rentrer un meuble chez vous.',
+          photo: { src: '/villes/le-plessis-trevise/hotel-de-ville.jpg', alt: 'L’hôtel de ville du Plessis-Trévise', legende: 'L’**hôtel de ville** du Plessis-Trévise : autour, petits immeubles et maisons de ville.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_-_Le_Plessis-Tr%C3%A9vise_(FR94)_-_2022-03-17_-_2.jpg' },
+        },
+        {
+          nom: 'Les lotissements pavillonnaires',
+          texte: 'Une grande partie de la ville est faite de **lotissements pavillonnaires** construits dans les années 1970. Dans une maison familiale, les punaises s’installent d’abord dans la chambre principale, puis gagnent les **chambres d’enfants**, la **chambre d’amis** et le **canapé-lit**. Nous inspectons toutes les pièces où l’on dort avant de traiter, et donnons le prix sur **devis gratuit**.',
+          photo: { src: '/villes/le-plessis-trevise/place-du-marche-avenue-ardouin.jpg', alt: 'La place du marché, avenue Ardouin, au Plessis-Trévise', legende: 'La **place du marché**, avenue Ardouin : autour du centre, les rues de pavillons familiaux.', credit: 'Eunostos', licence: 'CC BY-SA 4.0', page: W + 'Place_du_march%C3%A9,_avenue_Ardouin,_Le_Plessis-Tr%C3%A9vise.jpg' },
+        },
+        {
+          nom: 'Les grandes propriétés et les maisons anciennes',
+          texte: 'Avant les lotissements, le Plessis était un ensemble de **grandes propriétés**, dont il reste des maisons bourgeoises comme le **château des Tourelles**. Dans le bâti ancien, **parquets**, **plinthes** et **boiseries** offrent beaucoup de fentes aux punaises : nous les traitons fente par fente à la **vapeur sèche**, et la literie par **cryogénie**, sans produit.',
+          photo: { src: '/villes/le-plessis-trevise/chateau-des-tourelles.jpg', alt: 'Le château des Tourelles au Plessis-Trévise', legende: 'Le **château des Tourelles** : dans les maisons anciennes, planchers et boiseries se traitent fente par fente.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Ch%C3%A2teau_Tourelles_-_Le_Plessis-Tr%C3%A9vise_(FR94)_-_2022-03-17_-_2.jpg' },
+        },
+        {
+          nom: 'Les résidences et les logements sociaux',
+          texte: 'Le Plessis-Trévise a une histoire singulière : dès **1954**, après l’appel de l’abbé Pierre, une cité d’urgence y est construite, la « **Cité de la joie** ». Aujourd’hui, résidences et logements sociaux s’y côtoient. **Locataire**, prévenez votre **bailleur par écrit**, avec photos et dates : c’est à lui de faire traiter, et un traitement coordonné des logements voisins évite les retours.',
+        },
+      ],
+    },
+    local: {
+      titre: 'Le Plessis-Trévise en pratique : bus, RER E et A, maisons et résidences',
+      paras: [
+        'Le Plessis-Trévise n’a **pas de gare** : ses habitants rejoignent en bus le **RER E** à Villiers-sur-Marne-Le Plessis-Trévise ou à Émerainville, et le **RER A** à Noisy-le-Grand-Mont d’Est ou à Saint-Maur-Champigny. Bus, RER, valises : les punaises de lit ne volent pas et ne sautent pas, elles voyagent dans les **sacs** et les **vêtements**. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Propriétaire occupant d’un pavillon, vous payez le traitement ; **locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que c’est lui qui paie la désinfestation. En **copropriété**, chaque propriétaire paie son lot, sauf si les **parties communes** sont touchées ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans une **maison**, le piège classique est la **chambre d’amis** ou le **canapé-lit** après la visite d’un proche, et le **meuble ancien** acheté en brocante. Les punaises se cachent dans les jointures, sous les tiroirs et derrière les têtes de lit : inspectez tout meuble d’occasion avant de le rentrer, et refusez un matelas d’occasion ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : en changeant de chambre, vous emmenez les punaises avec vous et l’infestation s’étend à la maison entière ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Les **enfants** rapportent parfois des punaises d’une colonie, d’un séjour scolaire ou d’une soirée chez un ami. Au retour, ouvrez la **valise** dans la salle de bains ou le garage, jamais sur le lit, lavez tout le linge à 60 °C et passez la valise vide à l’aspirateur. En cas de piqûres alignées, inspectez d’abord **son lit**.',
+        'Comment choisir sa **société de désinsectisation** au Plessis-Trévise ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Villiers-sur-Marne**, **Chennevières-sur-Marne**, **La Queue-en-Brie**, **Champigny-sur-Marne** et **Ormesson-sur-Marne** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('au Plessis-Trévise', '94420'),
+    cas: PU_CAS('au Plessis-Trévise', '94420', { t: 'Pavillon familial, chambres d’enfants touchées', x: 'Au Plessis-Trévise, nous traitons des **pavillons** où les punaises sont passées de la chambre des parents aux chambres d’enfants ou au canapé-lit. Nous inspectons toutes les pièces où l’on dort, traitons en **2 passages**, **cryogénie** sur la literie des enfants, sans produit, et **vapeur sèche** sur les boiseries.' }),
+    quiPaie: PU_QUI_PAIE('au Plessis-Trévise', 'Le Plessis-Trévise', [['villiers-sur-marne', 'Villiers-sur-Marne'], ['chennevieres-sur-marne', 'Chennevières-sur-Marne'], ['la-queue-en-brie', 'La Queue-en-Brie'], ['champigny-sur-marne', 'Champigny-sur-Marne'], ['ormesson-sur-marne', 'Ormesson-sur-Marne'], ['pontault-combault', 'Pontault-Combault']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit au Plessis-Trévise ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un pavillon, le prix dépend du nombre de chambres touchées et est donné sur devis gratuit, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence au Plessis-Trévise ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Faut-il traiter tout le pavillon ou seulement la chambre ?', a: 'Il faut **inspecter** tout le pavillon : chambres, chambre d’amis, canapé-lit, chambres d’enfants. Nous traitons ensuite les pièces touchées et leurs voisines immédiates. Traiter une seule chambre laisse souvent un foyer ailleurs.' },
+      { q: 'J’habite une résidence du centre-ville : qui prévenir ?', a: 'Si vous êtes locataire, votre **bailleur** ; si vous êtes copropriétaire, le **syndic**, pour faire vérifier les logements voisins. En immeuble, les punaises passent par les gaines et les plinthes.' },
+      { q: 'J’ai acheté un meuble sur un vide-grenier : comment vérifier ?', a: 'Inspectez les jointures, le dessous et l’arrière avec une lampe : cherchez des taches noires, des peaux de mue et de petits insectes bruns. En cas de doute, laissez-le dehors et envoyez-nous une photo.' },
+      { q: 'Mon enfant revient de colonie avec des piqûres : que faire ?', a: 'Ouvrez la valise dans la salle de bains, lavez tout à 60 °C et inspectez **son lit** : coutures du matelas, lattes, tête de lit. Envoyez-nous une photo de ce que vous trouvez ([reconnaître les piqûres](/blog/piqures-de-punaises-de-lit)).' },
+      { q: 'Sans gare au Plessis-Trévise, comment arrivent les punaises de lit ?', a: 'Elles voyagent avec nous : bus, RER, valises, meubles d’occasion, visites. Une seule femelle fécondée suffit à démarrer une infestation ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).' },
+      { q: 'Ma maison ancienne a des parquets : le traitement est-il différent ?', a: 'Il est plus minutieux : les punaises pondent dans les fentes des parquets et des plinthes. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'La mairie du Plessis-Trévise traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer la maison avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lits et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si on part en vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé. Elles vous attendront au retour.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent dans les autres pièces. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine au Plessis-Trévise ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile dans une grande maison pour localiser les pièces touchées, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En résidence, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94059', 'Le Plessis-Trévise'), wiki('Le Plessis-Trévise', 'logement, histoire, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
