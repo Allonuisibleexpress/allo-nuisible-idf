@@ -1364,6 +1364,99 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94018', 'Charenton-le-Pont'), wiki('Charenton-le-Pont', 'logement, logement social, quartiers, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Chennevières-sur-Marne (94430) ═══ (29/11/2026) Sources lues : geo.api (94019 : 18 710 hab., 521,68 ha), Wikipédia
+  // « Chennevières-sur-Marne » (7 961 logements en 2014, 57,6 % de ménages propriétaires ; 6 quartiers : Moulin-Coteaux Sud,
+  // Bords de Marne, Centre-Ville-Belvédère-Zone d'activités, Paris Chennevières-le Fort-Mon Idée, Bois-l'Abbé (prioritaire,
+  // partagé avec Champigny), Hauts-de-Chennevières-les Bordes ; RER A gare La Varenne-Chennevières à Saint-Maur ; bus 208 et
+  // 308 ; Altival ; Terrasse de 1883, site classé en 1923 ; Pissarro). Photo ajoutée : hôtel de ville (Chabe01, CC BY-SA 4.0).
+  'chennevieres-sur-marne': {
+    maj: '2026-11-29',
+    accroche: 'Une ville de propriétaires et de pavillons sur les coteaux, un grand quartier d’habitat collectif au Bois-l’Abbé, la Marne en contrebas : à Chennevières-sur-Marne, on ne traite pas les punaises de lit de la même façon dans une maison et dans une tour. Nous intervenons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Chennevières-sur-Marne (94430) : des coteaux au Bois-l’Abbé',
+      paras: [
+        'Chennevières-sur-Marne compte **18 710 habitants** sur **5,2 km²** (Insee). Selon les chiffres repris par Wikipédia, **57,6 %** des ménages sont **propriétaires** de leur résidence principale : la ville est faite en grande partie de **pavillons** sur les coteaux et le plateau, mais aussi d’ensembles collectifs comme le **Bois-l’Abbé**, quartier prioritaire partagé avec Champigny.',
+        'Dans une **maison**, les punaises de lit colonisent plusieurs chambres, la chambre d’amis et le canapé-lit : il faut inspecter toute la maison. En **immeuble**, elles passent d’un logement à l’autre par les gaines et les plinthes, et le **bailleur** ou le **syndic** doit être prévenu. Notre diagnostic part toujours de là.',
+        'Notre **société de désinsectisation** intervient à Chennevières depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Chennevières-sur-Marne](/deratisation/chennevieres-sur-marne), [souris](/souris/chennevieres-sur-marne), [fourmis](/fourmis/chennevieres-sur-marne) et [chenilles processionnaires à Chennevières-sur-Marne](/chenilles-processionnaires/chennevieres-sur-marne).',
+      ],
+    },
+    chiffres: [
+      { valeur: '57,6 %', texte: 'des ménages de Chennevières sont propriétaires de leur logement : en maison, c’est le propriétaire qui fait traiter, et il faut inspecter toutes les chambres.', source: wiki('Chennevières-sur-Marne', 'logement, d’après l’Insee') },
+      { valeur: '6', texte: 'quartiers, dont le Bois-l’Abbé, classé prioritaire et partagé avec Champigny : en habitat collectif, le bailleur doit être prévenu.', source: wiki('Chennevières-sur-Marne', 'quartiers') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Chennevières-sur-Marne : nos interventions, des bords de Marne aux Hauts',
+      intro: 'Chennevières compte six quartiers : **Moulin-Coteaux Sud**, **Bords de Marne**, **Centre-Ville-Belvédère**, **Paris Chennevières-le Fort-Mon Idée**, **Bois-l’Abbé** et les **Hauts-de-Chennevières-les Bordes**. Voici comment nous traitons les punaises de lit dans chacun.',
+      zones: [
+        {
+          nom: 'Le Bois-l’Abbé',
+          texte: 'Partagé avec Champigny, le **Bois-l’Abbé** est un quartier d’**habitat collectif** classé prioritaire. Les logements partagent **paliers**, **gaines** et **colonnes** : quand un appartement est touché, les voisins le sont souvent aussi. Locataire, prévenez votre **bailleur par écrit**, avec photos et dates : c’est à lui de faire traiter, et un traitement **coordonné** des logements voisins évite les retours. Côté Champigny, nous intervenons aussi dans le même quartier : voir nos [punaises de lit à Champigny-sur-Marne](/punaises-de-lit/champigny-sur-marne).',
+          photo: { src: '/villes/chennevieres-sur-marne/bois-l-abbe-villa-ile-de-france.jpg', alt: 'Villa Île-de-France, quartier du Bois-l’Abbé à Chennevières-sur-Marne', legende: 'La **villa Île-de-France**, au Bois-l’Abbé : en habitat collectif, un traitement coordonné avec le bailleur est le plus efficace.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Villa_%C3%8Ele_France_-_Chennevi%C3%A8res-sur-Marne_(FR94)_-_2022-04-09_-_1.jpg' },
+        },
+        {
+          nom: 'Le Centre-Ville et l’hôtel de ville',
+          texte: 'Autour de l’**hôtel de ville** et du Belvédère, petits immeubles, maisons de ville et commerces se côtoient. Un **studio** se traite **dès 290 € TTC**, deux passages compris ; pour une maison, nous inspectons toutes les pièces où l’on dort avant de donner un prix ferme sur **devis gratuit**.',
+          photo: { src: '/villes/chennevieres-sur-marne/hotel-de-ville.jpg', alt: 'L’hôtel de ville de Chennevières-sur-Marne', legende: 'L’**hôtel de ville** de Chennevières : autour, petits immeubles et maisons de ville.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_Chennevi%C3%A8res_Marne_2.jpg' },
+        },
+        {
+          nom: 'Le vieux village et l’église Saint-Pierre',
+          texte: 'Sur les hauteurs, autour de l’**église Saint-Pierre** et de la **Terrasse**, site classé en 1923 avec l’un des plus beaux panoramas sur Paris, le bâti ancien garde **parquets**, **plinthes** et **boiseries** pleins de fentes. Les punaises y pondent à l’abri : nous traitons fente par fente à la **vapeur sèche**, et la literie par **cryogénie**, sans produit.',
+          photo: { src: '/villes/chennevieres-sur-marne/eglise-saint-pierre.jpg', alt: 'Chevet de l’église Saint-Pierre de Chennevières-sur-Marne', legende: 'L’**église Saint-Pierre**, sur les hauteurs : autour, un bâti ancien aux planchers riches en fentes.', credit: 'Melusane', licence: 'CC BY-SA 3.0', page: W + 'Eglise_Ss_Pierre_et_Paul_de_Chennevi%C3%A8res.jpg' },
+        },
+        {
+          nom: 'Les coteaux et les bords de Marne',
+          texte: 'Sur les **coteaux** et le long de la Marne, celle que peignait Pissarro, les **maisons** ont souvent plusieurs niveaux et plusieurs chambres. Les punaises s’installent d’abord dans la chambre principale, puis gagnent la **chambre d’amis**, les **chambres d’enfants** et le **canapé-lit**. Nous inspectons toute la maison avant de traiter, en 2 passages.',
+          photo: { src: '/villes/chennevieres-sur-marne/pissarro-la-marne-a-chennevieres.jpg', alt: 'La Marne à Chennevières, tableau de Camille Pissarro (1864-1865)', legende: '**La Marne à Chennevières**, peinte par Pissarro vers 1864 : sur les coteaux, des maisons de plusieurs chambres à inspecter une à une.', credit: 'Camille Pissarro, Galeries nationales d’Écosse', licence: 'Domaine public', page: W + 'Camille_Pissarro_-_The_Marne_at_Chennevi%C3%A8res_-_Google_Art_Project.jpg' },
+        },
+        {
+          nom: 'Les Hauts-de-Chennevières, les Bordes et le Fort',
+          texte: 'Sur le **plateau**, les **Hauts-de-Chennevières**, les **Bordes** et le secteur du **Fort-Mon Idée** mêlent résidences et lotissements de **pavillons** familiaux. Dans les familles, **chambres d’enfants** et **lits superposés** sont à inspecter en priorité, et nous les traitons **sans produit**. En résidence, prévenez le syndic si les piqûres reviennent.',
+        },
+      ],
+    },
+    local: {
+      titre: 'Chennevières-sur-Marne en pratique : RER A, bus, propriétaires et Bois-l’Abbé',
+      paras: [
+        'Chennevières n’a pas de gare sur son territoire : ses habitants prennent le **RER A** à la gare **La Varenne-Chennevières**, à Saint-Maur, ou les bus **208** et **308** vers Champigny, Créteil et Villiers. Bus, RER, valises : les punaises de lit ne volent pas et ne sautent pas, elles voyagent dans les **sacs** et les **vêtements**. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        '**Propriétaire occupant**, vous payez le traitement de votre maison ; **locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que c’est lui qui paie la désinfestation. Au Bois-l’Abbé, écrivez au bailleur dès les premiers signes, avec **photos** et **dates**, et demandez la vérification des logements voisins ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans une **maison**, le piège classique est la **chambre d’amis** ou le **canapé-lit** après la visite d’un proche, et le **meuble ancien** acheté en brocante ou en ligne. Les punaises se cachent dans les jointures, sous les tiroirs et derrière les têtes de lit : inspectez tout meuble d’occasion avant de le rentrer, et refusez un matelas d’occasion ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : en changeant de chambre, vous emmenez les punaises avec vous et l’infestation s’étend à la maison entière ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Les **enfants** rapportent parfois des punaises d’une colonie, d’un séjour scolaire ou d’une soirée chez un ami. Au retour, ouvrez la **valise** dans la salle de bains ou le garage, jamais sur le lit, lavez tout le linge à 60 °C et passez la valise vide à l’aspirateur. En cas de piqûres alignées, inspectez d’abord **son lit**.',
+        'Comment choisir sa **société de désinsectisation** à Chennevières ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Champigny**, **Saint-Maur**, **Ormesson**, **Sucy-en-Brie** et **Le Plessis-Trévise** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Chennevières-sur-Marne', '94430'),
+    cas: PU_CAS('à Chennevières-sur-Marne', '94430', { t: 'Pavillon familial, plusieurs chambres touchées', x: 'À Chennevières, nous traitons souvent des **pavillons** où les punaises sont passées de la chambre des parents aux chambres d’enfants ou au canapé-lit. Nous inspectons toutes les pièces où l’on dort, traitons en **2 passages**, **cryogénie** sur la literie des enfants, sans produit, et **vapeur sèche** sur les boiseries.' }),
+    quiPaie: PU_QUI_PAIE('à Chennevières-sur-Marne', 'Chennevières-sur-Marne', [['champigny-sur-marne', 'Champigny-sur-Marne'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['ormesson-sur-marne', 'Ormesson-sur-Marne'], ['sucy-en-brie', 'Sucy-en-Brie'], ['le-plessis-trevise', 'Le Plessis-Trévise'], ['la-queue-en-brie', 'La Queue-en-Brie']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Chennevières-sur-Marne ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour une maison, le prix dépend du nombre de chambres touchées et est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Chennevières-sur-Marne ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Faut-il traiter toute la maison ou seulement la chambre ?', a: 'Il faut **inspecter** toute la maison : chambres, chambre d’amis, canapé-lit, chambres d’enfants. Nous traitons ensuite les pièces touchées et leurs voisines immédiates. Traiter une seule chambre laisse souvent un foyer ailleurs.' },
+      { q: 'J’habite au Bois-l’Abbé : qui doit payer le traitement ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Mes voisins de palier ont des punaises : suis-je concerné ?', a: 'Le risque existe : en immeuble, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, posez des bandes adhésives double face au pied du lit, et demandez un traitement coordonné.' },
+      { q: 'Mon enfant revient de colonie avec des piqûres : que faire ?', a: 'Ouvrez la valise dans la salle de bains, lavez tout à 60 °C et inspectez **son lit** : coutures du matelas, lattes, tête de lit. Envoyez-nous une photo de ce que vous trouvez pour un diagnostic gratuit ([reconnaître les piqûres](/blog/piqures-de-punaises-de-lit)).' },
+      { q: 'Ma maison ancienne a des parquets : le traitement est-il différent ?', a: 'Il est plus minutieux : les punaises pondent dans les fentes des parquets et des plinthes. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'Peut-on ramener des punaises de lit par le RER A ou le bus ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie de Chennevières-sur-Marne traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer la maison avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lits et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si on part en vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé. Elles vous attendront au retour.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent dans les autres pièces. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Chennevières-sur-Marne ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile dans une grande maison pour localiser les pièces touchées, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94019', 'Chennevières-sur-Marne'), wiki('Chennevières-sur-Marne', 'logement, quartiers, transports, Terrasse'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
