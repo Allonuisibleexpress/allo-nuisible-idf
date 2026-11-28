@@ -803,6 +803,97 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94002', 'Alfortville'), wiki('Alfortville', 'logement, quartiers prioritaires, Chantereine, RER D, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Arcueil (94110) ═══ (28/11/2026) Sources lues : geo.api (94003), Wikipédia « Arcueil » (logement 2020 : 11 030
+  // logements, 77,5 % d'appartements, 18,6 % de maisons ; environ 38 % du parc locatif en HLM, cités de sept étages au plus
+  // servant de repères ; 6 quartiers ; RER B Laplace et Arcueil-Cachan ; ligne 15 ; Vache-Noire ; aqueducs ; Bièvre).
+  arcueil: {
+    maj: '2026-11-28',
+    accroche: 'Une ville d’appartements à deux pas de Paris, des cités qui servent de repères, le RER B, les aqueducs et la vallée de la Bièvre : à Arcueil, les punaises de lit voyagent avec les habitants et passent d’un logement à l’autre. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Arcueil (94110) : une ville d’appartements aux portes de Paris',
+      paras: [
+        'Arcueil compte **22 200 habitants** sur **2,3 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, la ville comptait **11 030 logements** en 2020, dont **77,5 % d’appartements**, et environ **38 % de son parc locatif** est en **HLM**. Or l’Anses range le fait de vivre en appartement et d’être locataire parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'Notre **société de désinsectisation** est installée à Saint-Maurice : nous intervenons à Arcueil **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**, et en **véhicule discret** sur demande. Studio, appartement familial, cité ou maison : nous choisissons avec vous la méthode, **cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé.',
+        'Nos autres pages pour la ville : [dératisation à Arcueil](/deratisation/arcueil), [souris à Arcueil](/souris/arcueil), [fourmis à Arcueil](/fourmis/arcueil).',
+      ],
+    },
+    chiffres: [
+      { valeur: '77,5 %', texte: 'des logements d’Arcueil sont des appartements (2020) : en immeuble, les punaises passent d’un logement à l’autre par les plinthes et les gaines.', source: wiki('Arcueil', 'logement, d’après l’Insee') },
+      { valeur: '38 %', texte: 'environ du parc locatif d’Arcueil est en HLM, surtout dans des cités de sept étages au plus : en location, c’est en principe au bailleur de faire traiter.', source: wiki('Arcueil', 'cités HLM') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Arcueil : nos interventions, de Laplace à la Bièvre',
+      intro: 'Arcueil compte six quartiers, de **Laplace** au **plateau Kergomard**, en passant par **Henri-Barbusse**, **Jean-Macé et la Cité-jardins**, **Joliot-Curie** et **Jules-Ferry**. Mais ici, ce sont souvent les **cités** qui servent de repères. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Laplace et le RER B',
+          texte: 'Autour de la **gare de Laplace**, sur la **ligne B du RER**, petits immeubles et résidences accueillent beaucoup d’**actifs** et de jeunes qui se déplacent chaque jour vers Paris. Dans les **studios** et les **colocations**, une infestation démarre souvent après un **voyage**, un **déménagement** ou un **meuble d’occasion**. Un studio se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/arcueil/gare-rer-b-laplace.jpg', alt: 'La gare de Laplace sur la ligne B du RER à Arcueil', legende: 'La **gare de Laplace**, sur le RER B : autour, studios et colocations où les punaises arrivent avec les voyages et les déménagements.', credit: 'ArséniureDeGallium', licence: 'CC BY-SA 2.5', page: W + 'RER_B-Laplace1.jpg' },
+        },
+        {
+          nom: 'Les cités : Chaperon-Vert, Vache-Noire, résidence de l’Église',
+          texte: 'À Arcueil, les **cités HLM**, de sept étages au plus, servent de repères plus que les quartiers : **Chaperon-Vert**, **Vache-Noire** (en renouvellement urbain), **résidence de l’Église**… Les logements y partagent **paliers**, **gaines** et **colonnes**. Locataire, prévenez votre **bailleur** par écrit : c’est à lui de faire traiter, et un traitement coordonné des logements voisins évite les retours.',
+          photo: { src: '/villes/arcueil/avenue-chaperon-vert.jpg', alt: 'L’avenue du Chaperon-Vert à Arcueil', legende: 'L’**avenue du Chaperon-Vert** : dans les cités d’Arcueil, un traitement coordonné avec le bailleur est le plus efficace.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Avenue_Chaperon_Vert_-_Arcueil_(FR94)_-_2022-05-15_-_1.jpg' },
+        },
+        {
+          nom: 'Le centre historique et les aqueducs',
+          texte: 'Sous les **aqueducs Médicis et Belgrand**, le vieux centre garde des maisons et des immeubles anciens. Leurs **parquets**, **plinthes** et **boiseries** offrent beaucoup de fentes où les punaises pondent à l’abri. Le traitement y est minutieux : **vapeur sèche** fente par fente sur le bois, **cryogénie** sur la literie.',
+          photo: { src: '/villes/arcueil/aqueducs-medicis-belgrand.jpg', alt: 'Les aqueducs Médicis et Belgrand à Arcueil', legende: 'Les **aqueducs Médicis et Belgrand** : autour, un bâti ancien aux planchers et boiseries riches en fentes.', credit: 'DurandMatthieu', licence: 'CC BY 2.5', page: W + 'AqueducArcueilBelMed.JPG' },
+        },
+        {
+          nom: 'La Cité-jardins et les maisons',
+          texte: 'Moins de **19 %** des logements d’Arcueil sont des **maisons**, surtout autour de **Jean-Macé et de la Cité-jardins** et sur les coteaux. Dans une maison, les punaises peuvent coloniser plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter.',
+          photo: { src: '/villes/arcueil/parc-paul-vaillant-couturier.jpg', alt: 'Les pelouses du parc Paul-Vaillant-Couturier à Arcueil', legende: 'Le **parc Paul-Vaillant-Couturier** : autour, maisons et résidences familiales, à inspecter pièce par pièce.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Parc_Paul_Vaillant_Couturier_-_Arcueil_(FR94)_-_2026-10-18_-_1.jpg' },
+        },
+        {
+          nom: 'La vallée de la Bièvre et le parc du Coteau',
+          texte: 'Au fond de la vallée, la **Bièvre** réapparaît au **parc du Coteau**. Les immeubles et maisons du fond de vallée accueillent beaucoup de **familles** : **chambres d’enfants**, **lits superposés** et **canapés-lits** sont les premiers endroits à inspecter quand les piqûres apparaissent. Pour la literie des enfants, nous traitons **sans produit**.',
+          photo: { src: '/villes/arcueil/bievre-parc-du-coteau.jpg', alt: 'La Bièvre à ciel ouvert dans le parc du Coteau à Arcueil', legende: 'La **Bièvre**, au parc du Coteau : autour, résidences et maisons familiales, avec chambres d’enfants à vérifier en priorité.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Ruisseau_Bi%C3%A8vre_Parc_Coteau_Bi%C3%A8vre_-_Arcueil_(FR94)_-_2022-05-19_-_1.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Arcueil en pratique : RER B, ligne 15, Vache-Noire et locataires',
+      paras: [
+        'Arcueil est desservie par la **ligne B du RER**, avec la gare de **Laplace** et la gare **Arcueil-Cachan**, toute proche, où la **ligne 15** du Grand Paris Express doit ajouter une station. Des milliers de voyageurs y passent chaque jour vers Paris et les universités de la ligne B. Les punaises de lit ne volent pas et ne sautent pas : elles **voyagent avec nous**, dans un sac posé sur un siège. Gardez le vôtre sur les genoux, et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Le centre commercial de la **Vache-Noire**, l’un des plus grands du Val-de-Marne, et les opérations de renouvellement urbain du quartier amènent **nouveaux habitants**, **relogements** et **déménagements**. Si votre ancien logement était infesté, faites traiter vos affaires **avant** de déménager, et inspectez le nouveau logement à votre arrivée.',
+        'Avec une majorité de **locataires**, la question « qui paie ? » revient souvent. La loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État indique que le propriétaire paie la détection et la désinfestation. Prévenez-le **par écrit** dès les premiers signes, avec photos et dates ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans une cité d’Arcueil, les premières 48 heures comptent. **Photographiez** les taches sur le matelas et les piqûres, notez les dates, puis envoyez un **courrier ou un courriel au bailleur** en demandant une intervention. En attendant, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge** 30 minutes, fermez les sacs et n’emportez rien dans une autre pièce ou chez un proche. Prévenez aussi vos **voisins de palier** : si plusieurs logements sont touchés, le bailleur doit organiser un **traitement coordonné**, sans quoi les punaises reviennent par les gaines et les plinthes. Notre équipe peut intervenir pour le bailleur comme pour le locataire, et remet une **attestation** à chaque passage ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Arcueil ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit avant de venir**, prévoit **deux passages**, une **garantie** et remet une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)).',
+        'Arcueil touche **Cachan**, **Gentilly**, **Villejuif**, **Le Kremlin-Bicêtre**, et dans les Hauts-de-Seine **Bagneux** et **Montrouge**. Notre **entreprise de désinsectisation** intervient dans toutes ces villes : si des proches ou des voisins sont touchés, notre **exterminateur de punaises de lit** peut coordonner les traitements, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Arcueil', '94110'),
+    cas: PU_CAS('à Arcueil', '94110', { t: 'Studio ou colocation près du RER B', x: 'À Arcueil, beaucoup de demandes viennent de **studios** et de **colocations** près de Laplace : punaises rapportées d’un voyage ou d’un meuble d’occasion, piqûres qui se multiplient. Nous traitons rapidement, **dès 290 € TTC** en 2 passages, et remettons une **attestation** pour le propriétaire.' }),
+    quiPaie: PU_QUI_PAIE('à Arcueil', 'Arcueil', [['cachan', 'Cachan'], ['gentilly', 'Gentilly'], ['villejuif', 'Villejuif'], ['le-kremlin-bicetre', 'Le Kremlin-Bicêtre'], ['bagneux', 'Bagneux'], ['montrouge', 'Montrouge']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Arcueil ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand ou une maison, le prix est donné sur devis gratuit, avant l’intervention, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Arcueil ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Je loue un studio près de Laplace : qui paie le traitement ?', a: 'En principe le **propriétaire** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le bailleur paie la désinfestation. Prévenez-le par écrit avec photos ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'J’habite au Chaperon-Vert ou à la Vache-Noire : que faire ?', a: 'Prévenez votre **bailleur** par écrit, avec photos et dates : il doit faire traiter. En cité, demandez aussi la vérification des logements voisins, car les punaises passent par les paliers et les gaines.' },
+      { q: 'Nous sommes en colocation : faut-il traiter tout l’appartement ?', a: 'Oui : les punaises passent d’une chambre à l’autre, et un traitement partiel échoue souvent. Chaque colocataire prépare sa chambre (linge à 60 °C, sacs fermés) et nous traitons tout l’appartement, en 2 passages.' },
+      { q: 'Je vais déménager à cause des punaises : est-ce une bonne idée ?', a: 'Non : vous risquez d’emporter les punaises avec vos meubles. Faites d’abord traiter le logement et vos affaires, puis déménagez avec le linge lavé et les affaires en sacs fermés.' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER B ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'Mon immeuble ancien près des aqueducs a des parquets : le traitement est-il différent ?', a: 'Il est plus minutieux : les punaises pondent dans les fentes des parquets et des plinthes. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'La mairie d’Arcueil traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Arcueil ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En résidence, nous vous conseillons aussi sur les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94003', 'Arcueil'), wiki('Arcueil', 'logement, cités HLM, quartiers, RER B, ligne 15, Vache-Noire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
