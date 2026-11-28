@@ -1081,6 +1081,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94011', 'Bonneuil-sur-Marne'), wiki('Bonneuil-sur-Marne', 'logement, logement social, quartiers, rénovation urbaine, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Bry-sur-Marne (94360) ═══ (28/11/2026) Sources lues : geo.api (94015 : 18 503 hab., 333,61 ha), Wikipédia
+  // « Bry-sur-Marne » (logement 2020 : 7 804 logements, 35,3 % de maisons, 61,6 % d'appartements, 2,8 % de résidences
+  // secondaires, au-dessus du département ; 18,03 % de HLM en 2019 ; lotissements dès 1859, Pépinière 1892, parc du château
+  // 1896, Garenne 1899 ; résidences Site et Parc 1959, Beau Site 1965, Bry Pasteur 1966 ; hôpital Saint-Camille inauguré en
+  // 1952, agrandi en 1963 ; RER A (branche A4) depuis 1977 ; ligne 15, gare Villiers-Champigny-Bry ; INA et studios).
+  // Photos ajoutées : hôpital Saint-Camille, hôtel de ville (Chabe01, CC BY-SA 4.0).
+  'bry-sur-marne': {
+    maj: '2026-11-28',
+    accroche: 'Des maisons sur les coteaux, des résidences des années 1960, un hôpital, le RER A et bientôt la ligne 15 : à Bry-sur-Marne, les punaises de lit arrivent par les valises, les visites et les meubles, et se cachent dans des maisons de plusieurs chambres. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Bry-sur-Marne (94360) : maisons, résidences et bords de Marne',
+      paras: [
+        'Bry-sur-Marne compte **18 503 habitants** sur **3,3 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **35,3 %** de ses logements sont des **maisons** (2020), une part rare en petite couronne, et **61,6 %** des appartements, souvent dans les **résidences** construites à partir de 1959 (Site et Parc, Beau Site, Bry Pasteur).',
+        'Cette double physionomie change tout pour un traitement : dans une **maison**, les punaises peuvent coloniser plusieurs chambres, la chambre d’amis et le canapé-lit, et l’inspection doit couvrir toute la maison ; en **résidence**, elles passent d’un logement à l’autre par les gaines et les plinthes, et le **syndic** doit être prévenu.',
+        'Notre **société de désinsectisation** intervient à Bry depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande, ce que beaucoup de propriétaires apprécient. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte à votre logement.',
+        'Nos autres pages pour la ville : [dératisation à Bry-sur-Marne](/deratisation/bry-sur-marne), [souris à Bry-sur-Marne](/souris/bry-sur-marne), [cafards à Bry-sur-Marne](/cafards/bry-sur-marne), [fourmis à Bry-sur-Marne](/fourmis/bry-sur-marne), [chenilles processionnaires à Bry-sur-Marne](/chenilles-processionnaires/bry-sur-marne).',
+      ],
+    },
+    chiffres: [
+      { valeur: '35,3 %', texte: 'des logements de Bry sont des maisons (2020) : dans une maison, les punaises gagnent plusieurs chambres et il faut tout inspecter.', source: wiki('Bry-sur-Marne', 'logement, d’après l’Insee') },
+      { valeur: '61,6 %', texte: 'sont des appartements, souvent en résidence : les punaises y passent d’un logement à l’autre, le syndic doit être prévenu.', source: wiki('Bry-sur-Marne', 'logement, d’après l’Insee') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Bry-sur-Marne : nos interventions, des quais aux coteaux',
+      intro: 'Des **quais de Marne** au **vieux village**, de la **mairie** à l’**hôpital Saint-Camille**, des **coteaux** lotis dès le XIXe siècle au **plateau** de l’INA et du RER A : voici comment nous traitons les punaises de lit à Bry, secteur par secteur.',
+      zones: [
+        {
+          nom: 'Les quais de Marne et les maisons de bord de rivière',
+          texte: 'Le long des quais **Adrien-Mentienne** et **Louis-Ferber**, les maisons ont souvent **plusieurs étages** et **plusieurs chambres**. Les punaises s’installent d’abord dans la chambre principale, puis gagnent les autres pièces où l’on dort. Nous inspectons toute la maison, **combles aménagés** et **chambre d’amis** compris, avant de donner un prix ferme sur **devis gratuit**.',
+          photo: { src: '/villes/bry-sur-marne/quai-adrien-mentienne-marne.jpg', alt: 'Le quai Adrien-Mentienne au bord de la Marne à Bry-sur-Marne', legende: 'Le **quai Adrien-Mentienne** : dans les maisons de bord de Marne, nous inspectons toutes les chambres avant de traiter.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Quai_Adrien_Mentienne_-_Bry-sur-Marne_(FR94)_-_2021-10-04_-_1.jpg' },
+        },
+        {
+          nom: 'Le vieux village et la Grande Rue',
+          texte: 'Autour de la **Grande Rue** et de l’église, le bâti ancien garde **parquets**, **plinthes** et **boiseries** pleins de fentes, où les punaises pondent à l’abri. Le traitement y est minutieux : **vapeur sèche** fente par fente sur le bois, **cryogénie** sur la literie et les meubles anciens, sans produit.',
+          photo: { src: '/villes/bry-sur-marne/grande-rue.jpg', alt: 'La Grande Rue de Bry-sur-Marne', legende: 'La **Grande Rue**, dans le vieux Bry : planchers et boiseries anciens, à traiter fente par fente.', credit: 'Aridd', licence: 'CC BY-SA 3.0', page: W + 'Bry-sur-Marne_grande_rue.jpg' },
+        },
+        {
+          nom: 'L’hôtel de ville et la place Daguerre',
+          texte: 'Autour de l’**hôtel de ville** et de la **place Daguerre**, petits immeubles et appartements anciens se partagent cages d’escalier et gaines. Un **studio** se traite **dès 290 € TTC**, deux passages compris. En copropriété, prévenez le **syndic** si les piqûres reviennent : les logements voisins doivent être vérifiés.',
+          photo: { src: '/villes/bry-sur-marne/hotel-de-ville.jpg', alt: 'La façade de l’hôtel de ville de Bry-sur-Marne', legende: 'L’**hôtel de ville** de Bry : autour, petits immeubles et appartements anciens.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_-_Bry-sur-Marne_(FR94)_-_2022-02-13_-_7.jpg' },
+        },
+        {
+          nom: 'L’hôpital Saint-Camille et les résidences',
+          texte: 'Inauguré en **1952** et agrandi en **1963**, l’**hôpital Saint-Camille** accueille chaque jour patients et visiteurs. Après une **hospitalisation** ou un séjour en établissement, lavez les vêtements à **60 °C** et inspectez le sac avant de le ranger. Dans les **résidences** des années 1960 (Site et Parc, Beau Site, Bry Pasteur), un logement touché doit être signalé au syndic.',
+          photo: { src: '/villes/bry-sur-marne/hopital-saint-camille.jpg', alt: 'Les bâtiments de l’hôpital Saint-Camille à Bry-sur-Marne', legende: 'L’**hôpital Saint-Camille** : après un séjour hospitalier, le linge se lave à 60 °C et le sac s’inspecte avant d’être rangé.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4pital_Saint_Camille_-_Bry-sur-Marne_(FR94)_-_2022-03-17_-_2.jpg' },
+        },
+        {
+          nom: 'Les coteaux, le plateau et le RER A',
+          texte: 'Sur les **coteaux**, les lotissements nés du découpage de l’ancien domaine (la Pépinière, le parc du château, la Garenne) sont faits de **pavillons** familiaux. Sur le plateau, l’**INA** et les **studios de Bry** côtoient résidences et immeubles près de la gare du **RER A**. Dans les familles, **chambres d’enfants** et **lits superposés** sont à inspecter en priorité ; nous les traitons **sans produit**.',
+        },
+      ],
+    },
+    local: {
+      titre: 'Bry-sur-Marne en pratique : RER A, ligne 15, résidences secondaires et maisons',
+      paras: [
+        'Bry est reliée à la **ligne A du RER** depuis 1977, sur la branche de Marne-la-Vallée, et la **ligne 15** du Grand Paris Express doit desservir la gare **Villiers-Champigny-Bry**, au sud de la commune. Plus de voyageurs, c’est plus d’occasions de transporter une punaise dans un sac ou un manteau. Elles ne volent pas et ne sautent pas : gardez votre sac sur les genoux et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Bry compte **2,8 %** de **résidences secondaires et logements occasionnels**, plus que la moyenne du Val-de-Marne. Un logement occupé par intermittence, prêté ou loué pour de courts séjours voit passer **valises** et **voyageurs** : c’est un terrain favorable aux punaises. Inspectez la literie entre deux occupants, et faites traiter dès le premier signalement ([location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).',
+        'Dans une **maison**, le piège classique est la **chambre d’amis** ou le **canapé-lit** après la visite d’un proche, et le **meuble ancien** acheté en brocante. Les punaises se cachent dans les jointures, sous les tiroirs et derrière les têtes de lit : inspectez tout meuble d’occasion avant de le rentrer, et refusez un matelas d’occasion ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Propriétaire occupant, vous payez le traitement ; **locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que c’est lui qui paie la désinfestation. En **copropriété**, prévenez le syndic : un traitement coordonné des logements voisins évite les retours ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Beaucoup de familles de Bry nous demandent la **discrétion** : nous pouvons venir en **véhicule discret**, sur simple demande. Ce qui compte, c’est un traitement efficace, rapide, et une **attestation** si vous en avez besoin pour un bailleur ou un assureur.',
+        'Comment choisir sa **société de désinsectisation** à Bry ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi au **Perreux**, à **Nogent**, **Champigny**, **Villiers** et **Joinville** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Bry-sur-Marne', '94360'),
+    cas: PU_CAS('à Bry-sur-Marne', '94360', { t: 'Maison de plusieurs chambres sur les coteaux', x: 'À Bry, nous traitons souvent des **maisons** où les punaises sont passées de la chambre principale à la chambre d’amis ou aux chambres d’enfants. Nous inspectons toutes les pièces où l’on dort, traitons en **2 passages**, **cryogénie** sur la literie et **vapeur sèche** sur les boiseries, avec **véhicule discret** sur demande.' }),
+    quiPaie: PU_QUI_PAIE('à Bry-sur-Marne', 'Bry-sur-Marne', [['le-perreux-sur-marne', 'Le Perreux-sur-Marne'], ['nogent-sur-marne', 'Nogent-sur-Marne'], ['champigny-sur-marne', 'Champigny-sur-Marne'], ['villiers-sur-marne', 'Villiers-sur-Marne'], ['joinville-le-pont', 'Joinville-le-Pont'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Bry-sur-Marne ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour une maison, le prix dépend du nombre de chambres touchées et est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Bry-sur-Marne ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'J’ai une maison de plusieurs chambres : faut-il tout traiter ?', a: 'Il faut tout **inspecter** : chambres, chambre d’amis, canapé-lit, chambres d’enfants. Nous traitons ensuite toutes les pièces touchées et leurs voisines immédiates, en **2 passages**. Traiter une seule chambre laisse souvent un foyer ailleurs.' },
+      { q: 'Venez-vous en véhicule discret ?', a: 'Oui, sur simple demande au moment de la prise de rendez-vous. Vous pouvez aussi demander une **attestation** pour votre bailleur ou votre assureur.' },
+      { q: 'J’habite une résidence des années 1960 : qui prévenir ?', a: 'Si vous êtes locataire, votre **bailleur** ; si vous êtes copropriétaire, le **syndic**, pour faire vérifier les logements voisins. En immeuble, les punaises passent par les gaines et les plinthes.' },
+      { q: 'Je loue ma maison pour de courts séjours à Bry : comment éviter les punaises ?', a: 'Inspectez la literie entre deux occupants, installez des housses intégrales, et réagissez au premier signalement : nous intervenons vite, souvent entre deux réservations ([location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+      { q: 'Je rentre d’une hospitalisation : dois-je craindre les punaises de lit ?', a: 'Le risque est faible mais réel, comme après tout séjour hors de chez soi. Lavez les vêtements à **60 °C**, passez le reste au sèche-linge et inspectez le sac avant de le ranger.' },
+      { q: 'Peut-on ramener des punaises de lit par le RER A ou la ligne 15 ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'Ma maison du vieux village a des parquets anciens : le traitement est-il différent ?', a: 'Il est plus minutieux : les punaises pondent dans les fentes des parquets et des plinthes. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'La mairie de Bry-sur-Marne traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si la maison reste fermée ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé. Fermer une résidence secondaire ne règle rien.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent dans les autres pièces. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Proposez-vous la détection canine à Bry-sur-Marne ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile dans une grande maison pour localiser les pièces touchées, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. Le traitement est aussi adapté aux enfants et aux animaux : signalez-les dès l’appel.' },
+    ],
+    sources: [geo('94015', 'Bry-sur-Marne'), wiki('Bry-sur-Marne', 'logement, résidences, hôpital Saint-Camille, RER A, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
