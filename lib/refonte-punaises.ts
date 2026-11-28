@@ -1834,6 +1834,101 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94034', 'Fresnes'), wiki('Fresnes (Val-de-Marne)', 'logement, grands ensembles, quartiers, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Gentilly (94250) ═══ (29/11/2026) Sources lues : geo.api (94037 : 19 963 hab., 118,08 ha), Wikipédia « Gentilly
+  // (Val-de-Marne) » (logement 2020 : 90,6 % d'appartements, 8,3 % de maisons, 2,2 % de résidences secondaires ; quartiers :
+  // Chaperon-Vert (1 500 logements, à cheval sur Arcueil, séparé par l'A6a), cité Gabriel-Péri « le 162 » au sud-est le long
+  // de l'A6b, Victor-Hugo au nord-est, cité Frileuse « des 4-Tours » près du centre, cité Reine-Blanche à l'est le long de
+  // l'A6b, centre-ville, Plateau et Val-de-Bièvre pavillonnaires ; rénovation urbaine Frileuse et Reine-Blanche ; RER B gare de
+  // Gentilly ; ligne 14 Hôpital Bicêtre ; T3a et Cité universitaire côté Paris ; Bièvre rouverte sur 600 m depuis 2022).
+  // Photo ajoutée : mairie (Chabe01, CC BY-SA 4.0).
+  gentilly: {
+    maj: '2026-11-29',
+    accroche: 'Près de 17 000 habitants au km², plus de 90 % d’appartements, cinq cités, le RER B et la Cité universitaire de l’autre côté du périphérique : à Gentilly, les punaises de lit passent facilement d’un logement à l’autre. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Gentilly (94250) : une petite ville très dense aux portes de Paris',
+      paras: [
+        'Gentilly compte **19 963 habitants** sur **1,18 km²** (Insee), soit près de **17 000 habitants au km²**, l’une des densités les plus fortes du Val-de-Marne. Selon les chiffres du logement repris par Wikipédia, **90,6 %** de ses logements sont des **appartements** (2020). Or l’Anses range le fait de vivre en appartement et d’être locataire parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'La ville compte plusieurs **cités** (le **Chaperon-Vert**, **Gabriel-Péri**, **Frileuse**, **Reine-Blanche**), un centre ancien et deux quartiers **pavillonnaires**, le **Plateau** et le **Val-de-Bièvre**. Juste de l’autre côté du périphérique, la **Cité internationale universitaire** et le **RER B** amènent étudiants et voyageurs : beaucoup de sacs, de valises et de déménagements.',
+        'Notre **société de désinsectisation** intervient à Gentilly depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Gentilly](/deratisation/gentilly), [souris à Gentilly](/souris/gentilly), [fourmis à Gentilly](/fourmis/gentilly).',
+      ],
+    },
+    chiffres: [
+      { valeur: '90,6 %', texte: 'des logements de Gentilly sont des appartements (2020) : en immeuble, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Gentilly (Val-de-Marne)', 'logement, d’après l’Insee') },
+      { valeur: '17 000', texte: 'habitants au km² environ (19 963 habitants sur 1,18 km²) : plus la densité est forte, plus les punaises circulent entre logements voisins.', source: geo('94037', 'Gentilly') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Gentilly : nos interventions, du Chaperon-Vert au Plateau',
+      intro: 'Gentilly se partage entre ses **cités** (Chaperon-Vert, Gabriel-Péri, Frileuse, Reine-Blanche), le quartier **Victor-Hugo**, le **centre-ville** et deux quartiers de **pavillons**, le **Plateau** et le **Val-de-Bièvre**. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Le Chaperon-Vert',
+          texte: 'Grand ensemble de **1 500 logements** à cheval sur Gentilly et Arcueil, le **Chaperon-Vert** est séparé du reste de la ville par l’**A6a**. Les logements partagent **paliers**, **gaines** et **colonnes** : quand un appartement est touché, les voisins le sont souvent aussi. Locataire, prévenez votre **bailleur par écrit**, avec photos et dates ; un traitement **coordonné** évite les retours.',
+          photo: { src: '/villes/gentilly/a6a-passerelle-chaperon-vert.jpg', alt: 'L’autoroute A6a vue depuis la passerelle du Chaperon-Vert à Gentilly', legende: 'L’**A6a** depuis la passerelle du **Chaperon-Vert** : dans ce grand ensemble, un traitement coordonné avec le bailleur s’impose.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Autoroute_A6a_vue_depuis_Passerelle_Chaperon_Vert_-_Gentilly_(FR94)_-_2021-11-06_-_2.jpg' },
+        },
+        {
+          nom: 'Gabriel-Péri, Frileuse et Reine-Blanche',
+          texte: 'La cité **Gabriel-Péri** (« le 162 »), au sud-est, la cité **Frileuse** (« des 4-Tours »), près du centre, et la cité **Reine-Blanche**, à l’est, longent l’A6b ou le centre ; Frileuse et Reine-Blanche font l’objet de projets de **rénovation urbaine**. Qui dit rénovation dit souvent **relogements** et **déménagements** : faites traiter vos meubles et votre literie **avant** de les déménager, pour ne pas emporter les punaises.',
+        },
+        {
+          nom: 'Le centre-ville et la mairie',
+          texte: 'Autour de la **mairie** et de l’église Saint-Saturnin, petits immeubles anciens et **copropriétés** se partagent cages d’escalier et gaines. Les vieux planchers ont des **fentes** où les punaises pondent : nous les traitons à la **vapeur sèche**, fente par fente, et la literie par **cryogénie**. Un **studio** se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/gentilly/mairie.jpg', alt: 'La mairie de Gentilly et son campanile', legende: 'La **mairie de Gentilly** : au centre, immeubles anciens et copropriétés aux planchers riches en fentes.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Mairie_Gentilly_Val_Marne_8.jpg' },
+        },
+        {
+          nom: 'La gare du RER B et le Plateau',
+          texte: 'La **gare de Gentilly**, sur le **RER B**, relie la ville à Paris, aux universités et aux aéroports. Autour, le **Plateau**, quartier essentiellement **pavillonnaire**. Dans une maison, les punaises gagnent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter.',
+          photo: { src: '/villes/gentilly/gare-rer-b-gentilly.jpg', alt: 'La gare de Gentilly sur la ligne B du RER', legende: 'La **gare de Gentilly**, sur le RER B : des milliers de voyageurs, et autant de sacs où une punaise peut se cacher.', credit: 'ArséniureDeGallium', licence: 'CC BY-SA 2.5', page: W + 'RER_B-Gentilly1.jpg' },
+        },
+        {
+          nom: 'Le Val-de-Bièvre',
+          texte: 'Au fond de la vallée, là où la **Bièvre** a été rouverte sur 600 mètres depuis 2022, le **Val-de-Bièvre** est lui aussi surtout **pavillonnaire**. Dans les familles, **chambres d’enfants** et **lits superposés** sont à inspecter en priorité quand les piqûres apparaissent, et nous les traitons **sans produit**.',
+          photo: { src: '/villes/gentilly/allee-rene-cassin-bievre.jpg', alt: 'L’allée René-Cassin sur le cours de la Bièvre à Gentilly', legende: 'L’**allée René-Cassin**, sur le cours de la Bièvre : au Val-de-Bièvre, maisons familiales et chambres d’enfants à vérifier.', credit: 'VVVCFFrance', licence: 'CC BY-SA 4.0', page: W + 'Gentilly_all%C3%A9e_Ren%C3%A9_Cassin_2.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Gentilly en pratique : RER B, ligne 14, étudiants et locataires',
+      paras: [
+        'Gentilly est desservie par la **gare du RER B**, par la **ligne 14** à la station **Hôpital Bicêtre**, en limite du Kremlin-Bicêtre, et, côté Paris, par le **tramway T3a** et la gare **Cité universitaire**. Des milliers de voyageurs y passent avec **sacs** et **valises** : les punaises de lit ne volent pas et ne sautent pas, elles voyagent avec nous. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'La **Cité internationale universitaire** est à deux pas. Étudiant ou jeune actif en **studio** ou en **colocation** ? Retour de vacances, meuble récupéré, matelas d’occasion : en colocation, prévenez vos colocataires dès les premières piqûres, car un traitement chambre par chambre échoue presque toujours ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        '**Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec **photos** et **dates**, et demandez la vérification des logements voisins ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans un immeuble, les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs**. Prévenez vos **voisins de palier** : un traitement isolé échoue souvent quand plusieurs logements sont touchés ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Les projets de **rénovation urbaine** des cités Frileuse et Reine-Blanche entraînent des **relogements**. Si votre logement actuel est infesté, ne déménagez pas tel quel : faites traiter le logement et vos affaires, lavez le linge, mettez-le en sacs fermés, et ne transportez ni matelas ni sommier infesté. Signalez le problème au bailleur avant le relogement.',
+        'Comment choisir sa **société de désinsectisation** à Gentilly ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Arcueil**, au **Kremlin-Bicêtre**, à **Villejuif** et dans les **13e** et **14e arrondissements** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Gentilly', '94250'),
+    cas: PU_CAS('à Gentilly', '94250', { t: 'Studio ou colocation d’étudiants', x: 'À Gentilly, près de la Cité universitaire et du RER B, nous traitons des **studios** et des **colocations** : punaises rapportées d’un voyage, d’un meuble récupéré ou d’un matelas d’occasion. Nous traitons vite, **dès 290 € TTC** en 2 passages, et remettons une **attestation** pour le propriétaire.' }),
+    quiPaie: PU_QUI_PAIE('à Gentilly', 'Gentilly', [['arcueil', 'Arcueil'], ['le-kremlin-bicetre', 'Le Kremlin-Bicêtre'], ['villejuif', 'Villejuif'], ['cachan', 'Cachan'], ['paris-13', 'Paris 13e'], ['paris-14', 'Paris 14e']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Gentilly ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand ou une maison, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Gentilly ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'J’habite le Chaperon-Vert : qui doit payer le traitement ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates, et demandez la vérification des logements voisins ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Je vais être relogé avec la rénovation de ma cité : que faire si j’ai des punaises ?', a: 'Signalez-le au bailleur **avant** le relogement et faites traiter le logement et vos affaires. Lavez le linge à 60 °C, transportez-le en sacs fermés, et ne déménagez ni matelas ni sommier infesté.' },
+      { q: 'Je suis étudiant en colocation : faut-il traiter tout l’appartement ?', a: 'Oui : les punaises passent d’une chambre à l’autre, et un traitement partiel échoue souvent. Chaque colocataire prépare sa chambre (linge à 60 °C, sacs fermés) et nous traitons tout l’appartement, en 2 passages.' },
+      { q: 'Mes voisins de palier ont des punaises : suis-je concerné ?', a: 'Le risque existe : en immeuble, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, posez des bandes adhésives double face au pied du lit, et demandez un traitement coordonné.' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER B ou la ligne 14 ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'Traitez-vous les pavillons du Plateau et du Val-de-Bièvre ?', a: 'Oui : nous inspectons toutes les pièces où l’on dort (chambres, chambre d’amis, canapé-lit), puis traitons en **2 passages**. Le prix d’une maison est donné sur devis gratuit.' },
+      { q: 'La mairie de Gentilly traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si je pars en vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent vers les voisins. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Gentilly ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94037', 'Gentilly'), wiki('Gentilly (Val-de-Marne)', 'logement, quartiers, rénovation urbaine, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
