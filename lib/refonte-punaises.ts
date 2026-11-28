@@ -1646,6 +1646,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94022', 'Choisy-le-Roi'), wiki('Choisy-le-Roi', 'logement, tours, quartier prioritaire, RER C, T9'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Fontenay-sous-Bois (94120) ═══ (29/11/2026) Sources lues : geo.api (94033 : 53 757 hab., 555,99 ha), Wikipédia
+  // « Fontenay-sous-Bois » (logement 2021 : 75,7 % d'appartements, 23,5 % de maisons, 1,4 % de résidences secondaires ;
+  // au moins 25 % de logements sociaux (SRU respectée) ; colline, contrastes : maisons bourgeoises près du bois de Vincennes,
+  // grand ensemble des Larris « ville verticale », quartier prioritaire ; Val de Fontenay : ville nouvelle des années 1970-1980,
+  // zone de transit pour les touristes entre Paris et Marne-la-Vallée, nombreux hôtels ; gares Fontenay-sous-Bois (RER A,
+  // 10 000 voyageurs/jour en 2016) et Val de Fontenay (RER A et E, 45 000/jour) ; 13 quartiers depuis 2015). Photo ajoutée :
+  // gare de Fontenay-sous-Bois (Chabe01, CC BY-SA 4.0).
+  'fontenay-sous-bois': {
+    maj: '2026-11-29',
+    accroche: 'Des hôtels pour touristes au Val de Fontenay, la « ville verticale » des Larris, deux gares du RER et des maisons bourgeoises au bord du bois de Vincennes : à Fontenay-sous-Bois, les punaises de lit arrivent avec les valises et se traitent aussi bien en tour qu’en maison. Nous intervenons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Fontenay-sous-Bois (94120) : des Larris au bois de Vincennes',
+      paras: [
+        'Fontenay-sous-Bois compte **53 757 habitants** sur **5,6 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **75,7 %** de ses logements sont des **appartements** et **23,5 %** des maisons (2021), et la ville compte au moins **25 %** de logements sociaux. Or l’Anses range le fait de vivre en appartement et d’être locataire parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'La ville est faite de grands contrastes : des **maisons bourgeoises** qui jouxtent le **bois de Vincennes** au grand ensemble des **Larris**, une « ville verticale », en passant par le **Val de Fontenay**, quartier d’affaires et zone de transit pour les touristes entre Paris et Marne-la-Vallée, avec de nombreux **hôtels**. Chaque secteur demande une approche différente.',
+        'Notre **société de désinsectisation** intervient à Fontenay depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement, et nous traitons aussi les **hôtels** et **résidences**.',
+        'Nos autres pages pour la ville : [dératisation à Fontenay-sous-Bois](/deratisation/fontenay-sous-bois), [souris](/souris/fontenay-sous-bois), [cafards](/cafards/fontenay-sous-bois), [fourmis](/fourmis/fontenay-sous-bois) et [acariens à Fontenay-sous-Bois](/acariens/fontenay-sous-bois).',
+      ],
+    },
+    chiffres: [
+      { valeur: '75,7 %', texte: 'des logements de Fontenay sont des appartements (2021) : en immeuble, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Fontenay-sous-Bois', 'logement, d’après l’Insee') },
+      { valeur: '45 000', texte: 'voyageurs par jour à la gare du Val de Fontenay (RER A et E, 2016) : les punaises voyagent dans les sacs et les valises.', source: wiki('Fontenay-sous-Bois', 'transports') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Fontenay-sous-Bois : nos interventions, du Val au Village',
+      intro: 'Fontenay compte treize quartiers, des **Alouettes** à **La Redoute-Le Fort-Michelet**, en passant par les **Larris**, le **Village**, les **Rigollots** ou le **Bois-Clos d’Orléans**. Bâtie sur une colline, la ville juxtapose des mondes très différents. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Les Larris, la « ville verticale »',
+          texte: 'Au nord du Val de Fontenay, le grand ensemble des **Larris**, classé **quartier prioritaire**, forme une véritable ville verticale. Les logements partagent **paliers**, **gaines** et **colonnes** qui relient tous les étages. Locataire, prévenez votre **bailleur par écrit**, avec photos et dates ; un traitement **coordonné** des logements voisins est la meilleure garantie contre les retours.',
+          photo: { src: '/villes/fontenay-sous-bois/quartier-des-larris.jpg', alt: 'Le quartier des Larris vu depuis l’avenue Victor-Hugo à Fontenay-sous-Bois', legende: 'Le **quartier des Larris**, depuis l’avenue Victor-Hugo : dans une tour, les gaines relient les étages et un traitement coordonné s’impose.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Vue_Quartier_Larris_depuis_Avenue_Victor_Hugo_Fontenay_Bois_4.jpg' },
+        },
+        {
+          nom: 'Le Val de Fontenay, ses bureaux et ses hôtels',
+          texte: 'Né dans les années 1970-1980, le **Val de Fontenay** mêle bureaux, logements denses et de nombreux **hôtels**, étape des touristes entre Paris et Marne-la-Vallée. Valises venues du monde entier, rotation rapide des chambres : un hôtel est exposé. Pour les **professionnels de l’hôtellerie**, nous traitons chambre par chambre, discrètement, avec **attestation**, et proposons la **détection canine** sur devis.',
+        },
+        {
+          nom: 'La gare RER A et les Rigollots',
+          texte: 'À l’ouest, la **gare de Fontenay-sous-Bois** voit passer environ **10 000 voyageurs par jour** sur le **RER A**. Autour, aux **Rigollots** et vers Vincennes, immeubles anciens et **studios** se succèdent. Un studio se traite **dès 290 € TTC**, deux passages compris ; dans le bâti ancien, nous traitons parquets et plinthes à la **vapeur sèche**, fente par fente.',
+          photo: { src: '/villes/fontenay-sous-bois/gare-fontenay-sous-bois.jpg', alt: 'Les voies et les quais de la gare de Fontenay-sous-Bois', legende: 'La **gare de Fontenay-sous-Bois**, sur le RER A : autour, studios et immeubles anciens.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Gare_Fontenay_Bois_-_Fontenay-sous-Bois_(FR94)_-_2023-02-23_-_1.jpg' },
+        },
+        {
+          nom: 'Le Village et la fontaine des Rosettes',
+          texte: 'Sur la colline, le **Village**, berceau de Fontenay, garde ses rues anciennes et ses fontaines, comme celle des **Rosettes**. Les maisons et petits immeubles y ont des **planchers** et des **boiseries** pleins de fentes, où les punaises pondent à l’abri. Nous traitons la literie par **cryogénie**, sans produit, et les boiseries à la **vapeur sèche**.',
+          photo: { src: '/villes/fontenay-sous-bois/fontaine-des-rosettes.jpg', alt: 'La fontaine des Rosettes à Fontenay-sous-Bois', legende: 'La **fontaine des Rosettes**, au Village : maisons anciennes aux planchers riches en fentes.', credit: 'Bruno Barral', licence: 'CC BY-SA 3.0', page: W + 'Fontaine_des_Rosettes_Fontenay.jpg' },
+        },
+        {
+          nom: 'Le Bois et le Clos d’Orléans, au bord du bois',
+          texte: 'Le long du **bois de Vincennes**, autour du quartier **Bois-Clos d’Orléans**, de grandes **maisons** bourgeoises jouxtent le bois. Dans une maison, les punaises gagnent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter, et donnons le prix sur **devis gratuit**, avec **véhicule discret** sur demande.',
+        },
+      ],
+    },
+    local: {
+      titre: 'Fontenay-sous-Bois en pratique : RER A et E, hôtels, Larris et maisons',
+      paras: [
+        'Fontenay a **deux gares** : **Fontenay-sous-Bois** à l’ouest (RER A) et **Val de Fontenay** à l’est (RER A et E), avec respectivement **10 000** et **45 000 voyageurs par jour** en 2016, plus de nombreuses lignes de bus. Les punaises de lit ne volent pas et ne sautent pas : elles voyagent dans les **sacs** et les **valises**. Au retour d’un voyage, ouvrez la valise dans la salle de bains, jamais sur le lit, et lavez le linge à **60 °C** ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Les **hôtels** du Val de Fontenay accueillent des voyageurs du monde entier. Pour un hôtelier, la clé est la **réactivité** : condamner la chambre signalée, faire inspecter les chambres voisines, traiter en **2 passages**, et garder une trace écrite. Nous intervenons **en dehors des heures d’affluence**, avec **attestation** pour chaque chambre traitée ([punaises de lit à l’hôtel](/blog/punaises-de-lit-introuvables-goulotte-hotel)).',
+        'Aux **Larris** et dans les autres résidences, **locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec **photos** et **dates**, et demandez la vérification des logements voisins ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans un immeuble, les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs**. Prévenez vos **voisins de palier** : un traitement isolé échoue souvent quand plusieurs logements sont touchés ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Dans les **maisons** proches du bois, le piège classique est la **chambre d’amis** après la visite d’un proche, et le **meuble ancien** acheté en brocante. Inspectez tout meuble d’occasion avant de le rentrer, et refusez un matelas d’occasion ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Fontenay-sous-Bois ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Vincennes**, **Nogent-sur-Marne**, **Le Perreux-sur-Marne**, **Montreuil** et dans le **12e arrondissement** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Fontenay-sous-Bois', '94120'),
+    cas: PU_CAS('à Fontenay-sous-Bois', '94120', { t: 'Hôtel du Val de Fontenay, chambre signalée', x: 'À Fontenay, nous intervenons pour des **hôtels** du Val de Fontenay après le signalement d’un client : inspection de la chambre et des chambres voisines, traitement en **2 passages**, **cryogénie** sur la literie pour une remise en service rapide, et **attestation** pour chaque chambre.' }),
+    quiPaie: PU_QUI_PAIE('à Fontenay-sous-Bois', 'Fontenay-sous-Bois', [['vincennes', 'Vincennes'], ['nogent-sur-marne', 'Nogent-sur-Marne'], ['le-perreux-sur-marne', 'Le Perreux-sur-Marne'], ['montreuil', 'Montreuil'], ['saint-mande', 'Saint-Mandé'], ['paris-12', 'Paris 12e']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Fontenay-sous-Bois ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un grand appartement ou une maison, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Fontenay-sous-Bois ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Je gère un hôtel au Val de Fontenay : comment réagir à un signalement ?', a: 'Condamnez la chambre, ne déplacez ni literie ni bagages vers une autre chambre, et appelez-nous : nous inspectons la chambre et ses voisines, traitons en **2 passages** et remettons une **attestation** par chambre.' },
+      { q: 'J’ai dormi à l’hôtel et je rentre avec des piqûres : que faire ?', a: 'Ouvrez la valise dans la salle de bains, lavez tout le linge à **60 °C** et passez la valise vide à l’aspirateur. Inspectez votre lit dans les jours qui suivent, et envoyez-nous une photo en cas de doute ([reconnaître les piqûres](/blog/piqures-de-punaises-de-lit)).' },
+      { q: 'J’habite aux Larris : qui doit payer le traitement ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Dans une tour, les punaises peuvent-elles venir d’un autre étage ?', a: 'Oui : les **gaines techniques** relient les étages. Si les piqûres reviennent après un traitement, prévenez le bailleur ou le syndic pour faire vérifier les logements du dessus et du dessous.' },
+      { q: 'Traitez-vous les maisons près du bois de Vincennes ?', a: 'Oui : nous inspectons toutes les pièces où l’on dort (chambres, chambre d’amis, canapé-lit), puis traitons en **2 passages**, avec **véhicule discret** sur demande. Le prix est donné sur devis gratuit.' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER A ou le RER E ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie de Fontenay-sous-Bois traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Fontenay-sous-Bois ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, très utile pour contrôler les chambres d’un hôtel ou d’une résidence, ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94033', 'Fontenay-sous-Bois'), wiki('Fontenay-sous-Bois', 'logement, quartiers, Val de Fontenay, gares'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
