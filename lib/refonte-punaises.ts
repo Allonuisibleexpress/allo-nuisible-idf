@@ -712,6 +712,97 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94001', 'Ablon-sur-Seine'), wiki('Ablon-sur-Seine', 'logement, écluse, tour du Châtel, gare RER C'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Alfortville (94140) ═══ (28/11/2026) Sources lues : geo.api (94002), Wikipédia « Alfortville » (30,6 % de
+  // propriétaires contre 44,8 % dans le Val-de-Marne, près de 4 000 habitants en QPV Chantereine et Grand Ensemble en 2020,
+  // trois tours de Chantereine démolies le 27 octobre 2024, île Saint-Pierre et crue de 1910, Chinagora au confluent,
+  // RER D, future station Le Vert de Maisons de la ligne 15 à 35 m sous terre, cités ouvrières).
+  alfortville: {
+    maj: '2026-11-28',
+    accroche: 'Entre la Seine et la Marne, une ville de locataires, des cités ouvrières, des grands ensembles en rénovation et des quais : à Alfortville, les punaises de lit passent d’un logement à l’autre et arrivent avec les déménagements. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Alfortville (94140) : une ville de locataires entre Seine et Marne',
+      paras: [
+        'Alfortville compte **45 531 habitants** sur **3,7 km²** (Insee), soit plus de **12 000 habitants au km²**. Selon les chiffres du logement repris par Wikipédia, seuls **30,6 %** des habitants sont **propriétaires** de leur logement, contre 44,8 % dans le Val-de-Marne : la grande majorité sont **locataires**. Or l’Anses range le fait d’être locataire et de vivre en appartement parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'Notre **société de désinsectisation** est installée à Saint-Maurice, juste de l’autre côté de la Marne : nous intervenons à Alfortville **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**, et en **véhicule discret** sur demande. Logement social, copropriété, location meublée : nous adaptons la méthode, **cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé.',
+        'Nos autres pages pour la ville : [dératisation à Alfortville](/deratisation/alfortville), [cafards à Alfortville](/cafards/alfortville), [souris à Alfortville](/souris/alfortville), [fourmis à Alfortville](/fourmis/alfortville), [puces à Alfortville](/puces/alfortville), [acariens à Alfortville](/acariens/alfortville).',
+      ],
+    },
+    chiffres: [
+      { valeur: '30,6 %', texte: 'seulement des habitants d’Alfortville sont propriétaires de leur logement (44,8 % dans le Val-de-Marne) : une ville de locataires, où c’est souvent au bailleur de faire traiter.', source: wiki('Alfortville', 'logement, d’après l’Insee') },
+      { valeur: '12 000 hab/km²', texte: 'à Alfortville (45 531 habitants sur 3,7 km²) : une ville dense, où les logements se touchent et où les punaises passent d’un appartement à l’autre.', source: geo('94002', 'Alfortville') },
+      C_FOYERS,
+      C_LOCATAIRES,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Alfortville : nos interventions, du confluent au Port-à-l’Anglais',
+      intro: 'Alfortville s’étire entre la **Seine** et la voie ferrée du **RER D**, du **confluent** au nord jusqu’au **Port-à-l’Anglais** au sud. Cités ouvrières, grands ensembles, résidences neuves et maisons des quais : voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Le confluent et les résidences des bords de Marne',
+          texte: 'Au nord, là où la Marne rejoint la Seine, près de **Chinagora**, les **résidences** récentes accueillent beaucoup de nouveaux habitants. Un logement neuf n’est pas à l’abri : les punaises arrivent avec les **meubles**, les **matelas** et les **cartons** de déménagement. Inspectez le lit et le canapé dans les semaines qui suivent l’installation.',
+          photo: { src: '/villes/alfortville/chinagora-confluent.jpg', alt: 'Le complexe Chinagora au confluent de la Seine et de la Marne à Alfortville', legende: '**Chinagora**, au confluent de la Seine et de la Marne : autour, des résidences récentes et beaucoup d’emménagements.', credit: 'Benj54', licence: 'Domaine public', page: W + 'Chinagora-alfortville.jpg' },
+        },
+        {
+          nom: 'Les quais de Seine et l’île Saint-Pierre',
+          texte: 'Le long de la Seine et sur l’**île Saint-Pierre**, maisons et petits immeubles anciens, touchés par la **crue de 1910**, ont des **planchers**, des **plinthes** et des **boiseries** où les punaises pondent à l’abri. Le traitement y est minutieux : **vapeur sèche** fente par fente sur le bois, **cryogénie** sur la literie.',
+          photo: { src: '/villes/alfortville/crue-1910-ile-saint-pierre.jpg', alt: 'Carte postale de la crue de 1910 à Alfortville, rue de Rome, île Saint-Pierre', legende: 'Rue de Rome, sur l’**île Saint-Pierre**, pendant la crue de 1910 : un bâti ancien aux planchers et boiseries riches en fentes.', credit: 'Auteur inconnu', licence: 'Domaine public', page: W + 'Alfortville.1910.Ile_Saint-Pierre.Rue_de_Rome.jpg' },
+        },
+        {
+          nom: 'Cités ouvrières et maisons de brique',
+          texte: 'Alfortville garde son tissu ouvrier : petites maisons de brique comme celles de la **villa Saint-Louis**, immeubles autour d’une **cour commune**. Les logements y sont souvent petits et mitoyens : une chambre infestée touche vite tout le logement, et parfois le voisin. Nous traitons le logement entier et conseillons sur les logements contigus à vérifier.',
+          photo: { src: '/villes/alfortville/villa-saint-louis.jpg', alt: 'Les maisons de brique de la cité ouvrière de la villa Saint-Louis à Alfortville', legende: 'La cité ouvrière de la **villa Saint-Louis** : des logements petits et mitoyens, où les punaises passent vite d’une pièce à l’autre.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Cit%C3%A9_Ouvri%C3%A8re_Villa_Saint_Louis_-_Alfortville_(FR94)_-_2021-03-05_-_1.jpg' },
+        },
+        {
+          nom: 'Le centre, Chantereine et le Grand Ensemble',
+          texte: 'Autour de la mairie et du **square Camélinat**, et dans les quartiers prioritaires de **Chantereine** et du **Grand Ensemble**, où vivaient près de **4 000 habitants** en 2020, le logement social domine. Les punaises y circulent par les **paliers**, les **gaines** et les **plinthes**. Locataire, prévenez votre **bailleur** par écrit : c’est à lui de faire traiter, et un traitement coordonné des logements voisins évite les retours.',
+          photo: { src: '/villes/alfortville/square-camelinat.jpg', alt: 'Le square Camélinat à Alfortville', legende: 'Le **square Camélinat**, au centre : autour, immeubles et logements sociaux, où un traitement coordonné avec le bailleur est le plus efficace.', credit: 'Citoyennedu94', licence: 'CC BY-SA 4.0', page: W + 'Square_Cam%C3%A9linat_-_Alfortville_-_France.jpg' },
+        },
+        {
+          nom: 'Le sud et le Port-à-l’Anglais',
+          texte: 'Au sud, la ville rejoint la Seine au **barrage-écluse du Port-à-l’Anglais**, vers Vitry-sur-Seine. Pavillons et petites résidences s’y mêlent. Les familles y sont nombreuses : **chambres d’enfants**, **lits superposés** et **canapés-lits** sont les premiers endroits à inspecter quand les piqûres apparaissent.',
+          photo: { src: '/villes/alfortville/ecluse-port-a-l-anglais.jpg', alt: 'Le barrage-écluse du Port-à-l’Anglais sur la Seine à Alfortville', legende: 'Le **barrage-écluse du Port-à-l’Anglais** : au sud d’Alfortville, maisons et résidences familiales.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Barrage_%C3%89cluse_Port_Anglais_Alfortville_1.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Alfortville en pratique : locataires, rénovation urbaine, RER D et ligne 15',
+      paras: [
+        'Avec **près de 70 % de locataires**, la question « **qui paie ?** » revient souvent à Alfortville. La règle est claire : la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État indique que le propriétaire paie la détection et la désinfestation. Prévenez-le **par écrit** dès les premiers signes, avec photos et dates, et gardez une copie ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'La ville est en pleine **rénovation urbaine** : trois tours de **Chantereine** ont été démolies le 27 octobre 2024, et le centre commercial du **Grand Ensemble** est en travaux. Relogements et **déménagements** sont des moments où les punaises voyagent avec les meubles et les matelas. Si votre ancien logement était infesté, faites traiter vos affaires **avant** de déménager, et inspectez le nouveau logement à votre arrivée.',
+        'Alfortville est desservie par le **RER D** (gares Maisons-Alfort-Alfortville et Le Vert de Maisons), et la future station **Le Vert de Maisons** de la **ligne 15** du Grand Paris Express, à 35 mètres sous terre, doit y apporter encore plus de voyageurs. Les punaises voyagent dans les sacs : gardez le vôtre sur les genoux, et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Comment choisir sa **société de désinsectisation** à Alfortville ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit avant de venir**, prévoit **deux passages**, une **garantie** et remet une **attestation** pour le bailleur. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)).',
+        'Alfortville touche **Maisons-Alfort**, **Ivry-sur-Seine**, **Vitry-sur-Seine** et **Créteil**, et notre base de **Saint-Maurice** est juste de l’autre côté de la Marne. Notre **entreprise de désinsectisation** intervient dans toutes ces villes : si des proches ou des voisins sont touchés, notre **exterminateur de punaises de lit** peut coordonner les traitements, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Alfortville', '94140'),
+    cas: PU_CAS('à Alfortville', '94140', { t: 'Logement social, plusieurs logements du même immeuble', x: 'À Alfortville, beaucoup de demandes viennent de **locataires** de résidences où plusieurs logements sont touchés. Nous traitons le logement signalé, vérifions les logements voisins quand le **bailleur** le demande, et remettons une **attestation** pour chaque logement traité.' }),
+    quiPaie: PU_QUI_PAIE('à Alfortville', 'Alfortville', [['maisons-alfort', 'Maisons-Alfort'], ['ivry-sur-seine', 'Ivry-sur-Seine'], ['vitry-sur-seine', 'Vitry-sur-Seine'], ['creteil', 'Créteil'], ['charenton-le-pont', 'Charenton-le-Pont'], ['saint-maurice', 'Saint-Maurice']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Alfortville ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand ou plusieurs logements d’une même résidence, le prix est donné sur devis gratuit, avant l’intervention, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous rapidement à Alfortville ?', a: 'Oui : notre base de Saint-Maurice est juste de l’autre côté de la Marne. Nous intervenons **7 jours sur 7**, en **urgence** si besoin. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19**.' },
+      { q: 'Je suis locataire à Chantereine ou au Grand Ensemble : qui paie ?', a: 'Le **bailleur** : il doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989, article 6). Prévenez-le par écrit avec photos ; sans réponse, le service Info logement indigne répond au **0806 706 806**.' },
+      { q: 'Je vais être relogé : comment ne pas emporter les punaises ?', a: 'Faites traiter vos meubles et votre literie **avant** le déménagement, lavez tout le linge à 60 °C, transportez les affaires en sacs fermés, et inspectez le nouveau logement à votre arrivée.' },
+      { q: 'Mon voisin a des punaises de lit : que faire ?', a: 'Inspectez votre lit et vos plinthes, et prévenez le **bailleur** ou le **syndic** par écrit : dans une ville dense comme Alfortville, les punaises passent facilement d’un logement à l’autre. Un traitement coordonné est le plus efficace.' },
+      { q: 'J’emménage dans une résidence neuve près du confluent : suis-je à l’abri ?', a: 'Pas forcément : les punaises arrivent avec les meubles, les matelas et les cartons. Inspectez tout meuble d’occasion avant de le monter, et surveillez votre lit les premières semaines.' },
+      { q: 'J’habite une maison ancienne sur l’île Saint-Pierre : le traitement est-il différent ?', a: 'Il est plus minutieux : planchers, plinthes et boiseries offrent beaucoup de fentes. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée, en 2 passages.' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER D ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie d’Alfortville traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes et les plinthes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ou le canapé ?', a: 'Rarement : ils se traitent à la vapeur sèche ou par cryogénie, puis le matelas se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent chez les voisins. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Alfortville ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour vérifier un logement ou plusieurs logements d’une résidence ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En résidence, nous vous conseillons aussi sur les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94002', 'Alfortville'), wiki('Alfortville', 'logement, quartiers prioritaires, Chantereine, RER D, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
