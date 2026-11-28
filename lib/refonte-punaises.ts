@@ -2117,6 +2117,101 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94043', 'Le Kremlin-Bicêtre'), wiki('Le Kremlin-Bicêtre', 'logement, logement social, hôpital, enseignement, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Le Perreux-sur-Marne (94170) ═══ (29/11/2026) Sources lues : geo.api (94058 : 35 260 hab., 396,02 ha), Wikipédia
+  // « Le Perreux-sur-Marne » (logement 2023 : 70 % d'appartements, 29,1 % de maisons, 2,3 % de résidences secondaires ;
+  // logements sociaux 10,94 % en 2019, sous l'objectif SRU ; le Parc, lotissement d'une centaine de pavillons sur le domaine
+  // de l'ancien château ; lotissements vers 1860 ; RER E gare Nogent-Le Perreux ; RER A Neuilly-Plaisance près des
+  // Joncs-Marins ; Val de Fontenay ; ligne 15 est attendue pour 2031 ; crue de 1910, Maltournée ; Centre des bords de Marne).
+  // Photos ajoutées : hôtel de ville, avenue du Château, église Notre-Dame-de-Toutes-Grâces (Chabe01, CC BY-SA 4.0).
+  'le-perreux-sur-marne': {
+    maj: '2026-11-29',
+    accroche: 'Près d’un logement sur trois est une maison, le Parc compte une centaine de pavillons, les villas bordent la Marne et le RER E est à deux pas : au Perreux-sur-Marne, les punaises de lit se traitent souvent dans de grandes maisons de plusieurs chambres. Nous intervenons en 2 passages, avec ou sans insecticide, et en véhicule discret sur demande.',
+    societe: {
+      titre: 'Société de désinsectisation au Perreux-sur-Marne (94170) : villas, pavillons et copropriétés',
+      paras: [
+        'Le Perreux-sur-Marne compte **35 260 habitants** sur **4 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **29,1 %** de ses logements sont des **maisons** et **70 %** des appartements (2023), et la part de logements sociaux était d’environ **11 %** en 2019. C’est donc une ville de **propriétaires**, de **villas** et de **copropriétés**.',
+        'Dans une **maison**, les punaises de lit colonisent plusieurs chambres, la **chambre d’amis**, le **canapé-lit** et les **chambres d’enfants** : il faut inspecter toute la maison. En **copropriété**, elles passent d’un logement à l’autre par les gaines et les plinthes, et le **syndic** doit être prévenu si les piqûres reviennent.',
+        'Notre **société de désinsectisation** intervient au Perreux depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande, ce que beaucoup de propriétaires apprécient. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation au Perreux-sur-Marne](/deratisation/le-perreux-sur-marne), [souris](/souris/le-perreux-sur-marne), [cafards](/cafards/le-perreux-sur-marne), [fourmis](/fourmis/le-perreux-sur-marne), [acariens](/acariens/le-perreux-sur-marne) et [chenilles processionnaires au Perreux-sur-Marne](/chenilles-processionnaires/le-perreux-sur-marne).',
+      ],
+    },
+    chiffres: [
+      { valeur: '29,1 %', texte: 'des logements du Perreux sont des maisons (2023) : dans une maison, les punaises gagnent plusieurs chambres et il faut tout inspecter.', source: wiki('Le Perreux-sur-Marne', 'logement, d’après l’Insee') },
+      { valeur: '11 %', texte: 'environ de logements sociaux en 2019 : au Perreux, la plupart des habitants sont propriétaires et font traiter eux-mêmes.', source: wiki('Le Perreux-sur-Marne', 'logement social') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit au Perreux-sur-Marne : nos interventions, du Parc aux bords de Marne',
+      intro: 'Loti à partir des années 1860, Le Perreux est une ville de **villas**, de **pavillons** et de **résidences**, du **Parc** au cœur de la ville jusqu’aux **bords de Marne** et aux **Joncs-Marins**, au nord-est. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Le Parc et l’avenue du Château',
+          texte: 'Au cœur de la ville, le **Parc** est un lotissement d’une **centaine de pavillons** bâti sur le domaine de l’ancien **château du Perreux**. Les maisons y sont grandes, avec plusieurs chambres et souvent une **chambre d’amis** : nous inspectons toutes les pièces où l’on dort avant de traiter, et intervenons en **véhicule discret** sur demande.',
+          photo: { src: '/villes/le-perreux-sur-marne/avenue-du-chateau.jpg', alt: 'L’avenue du Château, bordée de grilles et d’arbres, au Perreux-sur-Marne', legende: 'L’**avenue du Château**, dans le Parc : de grandes maisons de plusieurs chambres, à inspecter une à une.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Avenue_Ch%C3%A2teau_-_Le_Perreux-sur-Marne_(FR94)_-_2022-05-01_-_1.jpg' },
+        },
+        {
+          nom: 'Le centre et l’hôtel de ville',
+          texte: 'Autour de l’**hôtel de ville**, résidences et **copropriétés** côtoient les commerces. Un **studio** se traite **dès 290 € TTC**, deux passages compris. En copropriété, si les piqûres reviennent malgré un traitement, prévenez le **syndic** : les logements voisins doivent être vérifiés.',
+          photo: { src: '/villes/le-perreux-sur-marne/hotel-de-ville.jpg', alt: 'L’hôtel de ville du Perreux-sur-Marne et son allée d’ifs', legende: 'L’**hôtel de ville** du Perreux : autour, résidences et copropriétés se traitent appartement par appartement.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_-_Le_Perreux-sur-Marne_(FR94)_-_2021-03-21_-_1.jpg' },
+        },
+        {
+          nom: 'Les villas anciennes',
+          texte: 'Le Perreux garde de nombreuses **villas** de la fin du XIXe et du début du XXe siècle, parfois **Art nouveau**. Leurs **parquets**, **plinthes**, **moulures** et **boiseries** offrent beaucoup de fentes où les punaises pondent à l’abri. Le traitement y est minutieux : **vapeur sèche** fente par fente, **cryogénie** sur la literie et les meubles anciens, sans produit.',
+          photo: { src: '/villes/le-perreux-sur-marne/villa-art-nouveau.jpg', alt: 'Une villa Art nouveau au Perreux-sur-Marne', legende: 'Une **villa Art nouveau** du Perreux : parquets, moulures et boiseries à traiter fente par fente.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Villa_Jacques_-_Le_Perreux-sur-Marne_(FR94)_-_2021-03-20_-_3.jpg' },
+        },
+        {
+          nom: 'Les quartiers résidentiels et les Joncs-Marins',
+          texte: 'Vers le nord-est, près de la gare de **Neuilly-Plaisance** (RER A), se trouve le quartier des **Joncs-Marins**. Dans les familles, **chambres d’enfants** et **lits superposés** sont les premiers endroits à inspecter quand les piqûres apparaissent, et nous les traitons **sans produit**.',
+          photo: { src: '/villes/le-perreux-sur-marne/eglise-notre-dame.jpg', alt: 'L’église Notre-Dame-de-Toutes-Grâces au Perreux-sur-Marne', legende: 'L’**église Notre-Dame-de-Toutes-Grâces** : autour, des rues résidentielles de pavillons et de petites résidences.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Notre-Dame_Toutes_Gr%C3%A2ces_Perreux_Marne_1.jpg' },
+        },
+        {
+          nom: 'Les bords de Marne et la Maltournée',
+          texte: 'Le long de la **Marne**, de la **Maltournée** au pont de Bry, maisons et résidences regardent la rivière. Elles accueillent souvent de la **famille** ou des **amis** de passage : une valise posée sur un lit suffit à introduire des punaises. Au retour d’un séjour, ouvrez la valise dans la salle de bains et lavez le linge à **60 °C**.',
+          photo: { src: '/villes/le-perreux-sur-marne/la-marne-pont-de-bry.jpg', alt: 'La Marne au pont de Bry, au Perreux-sur-Marne', legende: 'La **Marne** au pont de Bry : sur les bords de Marne, des maisons où les valises des visiteurs peuvent apporter des punaises.', credit: 'Georges Le Gars', licence: 'CC BY-SA 3.0', page: W + '4_la_Marne_au_Pont_de_Bry.JPG' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Le Perreux-sur-Marne en pratique : RER E, propriétaires, villas et copropriétés',
+      paras: [
+        'Le Perreux est desservi par la gare **Nogent-Le Perreux** (**RER E**), avec la gare de **Neuilly-Plaisance** (RER A) au nord-est et le pôle de **Val de Fontenay** tout proche ; la **ligne 15** du Grand Paris Express doit s’arrêter à Nogent-Le Perreux. Les punaises de lit ne volent pas et ne sautent pas : elles voyagent dans les **sacs** et les **valises**. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Avec une majorité de **propriétaires**, la question « qui paie ? » est simple : propriétaire occupant, vous payez le traitement de votre logement. En **copropriété**, chaque propriétaire paie son lot, sauf si les **parties communes** sont touchées. **Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites** ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans une **maison**, le piège classique est la **chambre d’amis** ou le **canapé-lit** après la visite d’un proche, et le **meuble ancien** acheté en brocante ou en ligne. Les punaises se cachent dans les jointures, sous les tiroirs et derrière les têtes de lit : inspectez tout meuble d’occasion avant de le rentrer, et refusez un matelas d’occasion ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : en changeant de chambre, vous emmenez les punaises avec vous et l’infestation s’étend à la maison entière ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Si la **discrétion** compte pour vous, nous pouvons venir en **véhicule discret**, sur simple demande. Les **enfants** rapportent parfois des punaises d’une colonie ou d’un séjour scolaire : au retour, ouvrez la valise dans la salle de bains ou le garage, et lavez tout le linge à 60 °C.',
+        'Comment choisir sa **société de désinsectisation** au Perreux ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Nogent-sur-Marne**, **Bry-sur-Marne**, **Champigny-sur-Marne**, **Fontenay-sous-Bois** et **Joinville-le-Pont** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('au Perreux-sur-Marne', '94170'),
+    cas: PU_CAS('au Perreux-sur-Marne', '94170', { t: 'Grande maison, plusieurs chambres touchées', x: 'Au Perreux, nous traitons des **maisons** où les punaises sont passées de la chambre principale à la chambre d’amis ou aux chambres d’enfants. Nous inspectons toutes les pièces où l’on dort, traitons en **2 passages**, **cryogénie** sur la literie et **vapeur sèche** sur les boiseries, avec **véhicule discret** sur demande.' }),
+    quiPaie: PU_QUI_PAIE('au Perreux-sur-Marne', 'Le Perreux-sur-Marne', [['nogent-sur-marne', 'Nogent-sur-Marne'], ['bry-sur-marne', 'Bry-sur-Marne'], ['champigny-sur-marne', 'Champigny-sur-Marne'], ['fontenay-sous-bois', 'Fontenay-sous-Bois'], ['joinville-le-pont', 'Joinville-le-Pont'], ['vincennes', 'Vincennes']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit au Perreux-sur-Marne ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour une maison, le prix dépend du nombre de chambres touchées et est donné sur devis gratuit, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence au Perreux-sur-Marne ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'J’ai une maison dans le Parc : faut-il traiter toutes les chambres ?', a: 'Il faut **inspecter** toutes les pièces où l’on dort : chambres, chambre d’amis, canapé-lit, chambres d’enfants. Nous traitons ensuite les pièces touchées et leurs voisines immédiates, en **2 passages**.' },
+      { q: 'Venez-vous en véhicule discret ?', a: 'Oui, sur simple demande au moment de la prise de rendez-vous. Vous pouvez aussi demander une **attestation** pour votre assureur, votre syndic ou un locataire.' },
+      { q: 'Ma villa ancienne a des parquets et des moulures : est-ce plus difficile ?', a: 'C’est plus minutieux : les punaises pondent dans les fentes des parquets, des plinthes et des moulures. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'En copropriété, qui paie le traitement ?', a: 'Chaque propriétaire paie le traitement de son logement ; si les **parties communes** sont touchées, c’est le syndicat des copropriétaires ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Je loue une maison au Perreux : qui paie, moi ou le propriétaire ?', a: 'En principe le **propriétaire** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le bailleur paie la désinfestation. Prévenez-le par écrit, avec photos.' },
+      { q: 'Mon enfant revient de colonie avec des piqûres : que faire ?', a: 'Ouvrez la valise dans la salle de bains, lavez tout à 60 °C et inspectez **son lit** : coutures du matelas, lattes, tête de lit. Envoyez-nous une photo de ce que vous trouvez ([reconnaître les piqûres](/blog/piqures-de-punaises-de-lit)).' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER E ou le RER A ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie du Perreux-sur-Marne traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer la maison avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lits et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si on part en vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé. Elles vous attendront au retour.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent dans les autres pièces. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Proposez-vous la détection canine au Perreux-sur-Marne ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile dans une grande maison pour localiser les pièces touchées, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. Le traitement est aussi adapté aux enfants et aux animaux : signalez-les dès l’appel.' },
+    ],
+    sources: [geo('94058', 'Le Perreux-sur-Marne'), wiki('Le Perreux-sur-Marne', 'logement, logement social, le Parc, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
