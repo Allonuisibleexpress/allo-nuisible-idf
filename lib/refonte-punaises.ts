@@ -1929,6 +1929,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94037', 'Gentilly'), wiki('Gentilly (Val-de-Marne)', 'logement, quartiers, rénovation urbaine, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Joinville-le-Pont (94340) ═══ (29/11/2026) Sources lues : geo.api (94042 : 20 525 hab., 228,52 ha), Wikipédia
+  // « Joinville-le-Pont » (logement 2022 : 77,5 % d'appartements, 22,2 % de maisons, 2 % de résidences secondaires ; la Marne
+  // coupe la ville : Joinville-le-Haut (centre, Vautier, Canadiens, résidence Espérance, Quai de la Marne) et Joinville-le-Bas
+  // (Polangis, Palissy, séparés par l'avenue du Général-Gallieni) ; île Fanac ; RER A gare de Joinville-le-Pont ; RN 4 et pont
+  // de Joinville ; guinguettes ; quartier des Canadiens partagé avec Saint-Maurice). Photos ajoutées : canal de Polangis,
+  // hôtel de ville, île Fanac (Chabe01, CC BY-SA 4.0).
+  'joinville-le-pont': {
+    maj: '2026-11-29',
+    accroche: 'Une ville coupée en deux par la Marne, des résidences dans le Haut, des pavillons à Polangis et Palissy, le RER A et un quartier partagé avec Saint-Maurice, où se trouve notre base : à Joinville-le-Pont, nous sommes chez nos voisins. Nous traitons les punaises de lit en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Joinville-le-Pont (94340) : de part et d’autre de la Marne',
+      paras: [
+        'Joinville-le-Pont compte **20 525 habitants** sur **2,3 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **77,5 %** de ses logements sont des **appartements** et **22,2 %** des **maisons** (2022). La **Marne** coupe la ville en deux : **Joinville-le-Haut**, à l’ouest, et **Joinville-le-Bas**, à l’est, avec les quartiers de **Polangis** et de **Palissy**.',
+        'Cette double physionomie change tout pour un traitement : en **résidence**, les punaises de lit passent d’un logement à l’autre par les gaines et les plinthes, et le syndic ou le bailleur doit être prévenu ; en **pavillon**, elles colonisent plusieurs chambres, et il faut inspecter toute la maison. L’Anses range le fait de vivre en appartement parmi les facteurs de risque d’infestation.',
+        'Notre **société de désinsectisation** est installée à **Saint-Maurice**, commune voisine avec qui Joinville partage le **quartier des Canadiens** : nous sommes chez vous en quelques minutes, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande.',
+        'Nos autres pages pour la ville : [dératisation à Joinville-le-Pont](/deratisation/joinville-le-pont), [souris](/souris/joinville-le-pont), [cafards](/cafards/joinville-le-pont) et [fourmis à Joinville-le-Pont](/fourmis/joinville-le-pont).',
+      ],
+    },
+    chiffres: [
+      { valeur: '77,5 %', texte: 'des logements de Joinville sont des appartements (2022) : en résidence, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Joinville-le-Pont', 'logement, d’après l’Insee') },
+      { valeur: '22,2 %', texte: 'sont des maisons, comme les pavillons de Polangis : dans une maison, les punaises gagnent plusieurs chambres et il faut tout inspecter.', source: wiki('Joinville-le-Pont', 'logement, d’après l’Insee') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Joinville-le-Pont : nos interventions, du Haut au Bas',
+      intro: 'À l’ouest de la Marne, **Joinville-le-Haut** : le **centre**, **Vautier**, les **Canadiens**, la résidence **Espérance** et le **Quai de la Marne**. À l’est, **Joinville-le-Bas** : **Polangis** et **Palissy**. Au milieu, l’**île Fanac**. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Le centre et l’hôtel de ville',
+          texte: 'Autour de l’**hôtel de ville** et de la gare du **RER A**, résidences et **copropriétés** se succèdent. Si les piqûres reviennent malgré un traitement, prévenez le **syndic** : les logements voisins doivent être vérifiés. Un **studio** se traite **dès 290 € TTC**, deux passages compris, avec **attestation** à chaque passage.',
+          photo: { src: '/villes/joinville-le-pont/hotel-de-ville.jpg', alt: 'L’hôtel de ville de Joinville-le-Pont', legende: 'L’**hôtel de ville** : au centre de Joinville, résidences et copropriétés se traitent appartement par appartement.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_Joinville_Pont_2.jpg' },
+        },
+        {
+          nom: 'Les Canadiens, Vautier et la résidence Espérance',
+          texte: 'En bordure du **bois de Vincennes**, le **quartier des Canadiens** est partagé avec **Saint-Maurice**, où se trouve notre base. Le Haut compte aussi **Vautier** et la **résidence Espérance**. En immeuble, les punaises longent les **plinthes** et passent par les **gaines** : quand un appartement est touché, prévenez vos voisins de palier et le syndic ou le bailleur.',
+        },
+        {
+          nom: 'Polangis et son canal',
+          texte: 'De l’autre côté de la Marne, **Polangis** est un quartier de **pavillons** et de maisons, traversé par un **canal** creusé au XIXe siècle pour les Parisiens venus canoter le dimanche. Dans une maison, les punaises s’installent d’abord dans la chambre principale, puis gagnent la **chambre d’amis**, les **chambres d’enfants** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter.',
+          photo: { src: '/villes/joinville-le-pont/canal-de-polangis.jpg', alt: 'Le canal de Polangis vu depuis le quai de Polangis à Joinville-le-Pont', legende: 'Le **canal de Polangis** : autour, des maisons de plusieurs chambres à inspecter une à une.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Canal_Polangis_vu_depuis_Quai_Polangis_-_Joinville-le-Pont_(FR94)_-_2021-02-04_-_1.jpg' },
+        },
+        {
+          nom: 'Palissy et l’avenue du Général-Gallieni',
+          texte: 'Séparé de Polangis par l’**avenue du Général-Gallieni**, **Palissy** forme l’autre moitié de Joinville-le-Bas. Dans les maisons anciennes, **parquets**, **plinthes** et **boiseries** offrent beaucoup de fentes aux punaises : nous les traitons fente par fente à la **vapeur sèche**, et la literie par **cryogénie**, sans produit.',
+          photo: { src: '/villes/joinville-le-pont/pont-de-joinville-marne.jpg', alt: 'Le pont de Joinville au-dessus de la Marne', legende: 'Le **pont de Joinville**, sur la Marne : il relie le Haut au Bas de Joinville, vers Polangis et Palissy.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Pont_Joinville_-_Joinville-le-Pont_(FR94)_-_2021-02-07_-_1.jpg' },
+        },
+        {
+          nom: 'Les bords de Marne et l’île Fanac',
+          texte: 'Le long du **Quai de la Marne**, des guinguettes à l’**île Fanac**, Joinville vit au bord de l’eau. Les maisons et résidences des quais accueillent souvent de la **famille** ou des **amis** de passage : une valise posée sur un lit suffit à introduire des punaises. Au retour d’un séjour, ouvrez la valise dans la salle de bains et lavez le linge à **60 °C**.',
+          photo: { src: '/villes/joinville-le-pont/ile-fanac.jpg', alt: 'L’île Fanac et la Marne à Joinville-le-Pont', legende: 'L’**île Fanac**, sur la Marne : au bord de l’eau, des maisons où les valises des visiteurs peuvent apporter des punaises.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%8Ele_Fanac_Joinville_Pont_1.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Joinville-le-Pont en pratique : RER A, Marne, maisons et copropriétés',
+      paras: [
+        'La **gare de Joinville-le-Pont**, sur le **RER A**, met Nation et Châtelet à quelques minutes, et de nombreuses lignes de bus traversent la ville. Bus, RER, valises : les punaises de lit ne volent pas et ne sautent pas, elles voyagent dans les **sacs** et les **vêtements**. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Comme nous sommes à **Saint-Maurice**, juste à côté, nous pouvons intervenir **rapidement** à Joinville, et revenir facilement pour le **second passage** et le contrôle. Pour les **copropriétés** et les **bailleurs**, nous pouvons traiter plusieurs logements d’un même immeuble, avec une **attestation** pour chacun.',
+        'En **copropriété**, si les piqûres reviennent après un traitement, ce n’est pas forcément un échec : les punaises peuvent venir d’un logement voisin. Prévenez le **syndic**. Chaque propriétaire paie le traitement de son lot, sauf si les **parties communes** sont touchées. **Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites** ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans une **maison** de Polangis ou de Palissy, le piège classique est la **chambre d’amis** ou le **canapé-lit** après la visite d’un proche, et le **meuble ancien** acheté en brocante. Inspectez tout meuble d’occasion avant de le rentrer, et refusez un matelas d’occasion ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : en changeant de chambre, vous emmenez les punaises avec vous ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Joinville ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Saint-Maurice**, **Saint-Maur-des-Fossés**, **Champigny**, **Nogent** et **Vincennes** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Joinville-le-Pont', '94340'),
+    cas: PU_CAS('à Joinville-le-Pont', '94340', { t: 'Pavillon de Polangis, plusieurs chambres touchées', x: 'À Joinville-le-Bas, nous traitons souvent des **pavillons** où les punaises sont passées de la chambre principale aux chambres d’enfants ou au canapé-lit. Nous inspectons toutes les pièces où l’on dort, traitons en **2 passages**, **cryogénie** sur la literie et **vapeur sèche** sur les boiseries.' }),
+    quiPaie: PU_QUI_PAIE('à Joinville-le-Pont', 'Joinville-le-Pont', [['saint-maurice', 'Saint-Maurice'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['champigny-sur-marne', 'Champigny-sur-Marne'], ['nogent-sur-marne', 'Nogent-sur-Marne'], ['vincennes', 'Vincennes'], ['fontenay-sous-bois', 'Fontenay-sous-Bois']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Joinville-le-Pont ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour une maison, le prix dépend du nombre de chambres touchées et est donné sur devis gratuit, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Pouvez-vous intervenir rapidement à Joinville ?', a: 'Oui : notre base est à **Saint-Maurice**, la commune voisine. Nous intervenons **7 jours sur 7**, en **urgence** si besoin. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19**.' },
+      { q: 'J’ai un pavillon à Polangis : faut-il traiter toute la maison ?', a: 'Il faut **inspecter** toute la maison : chambres, chambre d’amis, canapé-lit, chambres d’enfants. Nous traitons ensuite les pièces touchées et leurs voisines immédiates, en **2 passages**.' },
+      { q: 'J’habite une résidence du Haut : mes voisins peuvent-ils me transmettre des punaises ?', a: 'Oui : en immeuble, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, et demandez au syndic ou au bailleur un traitement coordonné des logements touchés.' },
+      { q: 'En copropriété, qui paie le traitement ?', a: 'Chaque propriétaire paie le traitement de son logement ; si les **parties communes** sont touchées, c’est le syndicat des copropriétaires. Locataire, c’est en principe votre bailleur ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Nous avons reçu de la famille et avons maintenant des piqûres : que faire ?', a: 'Inspectez d’abord la **chambre d’amis** ou le **canapé-lit** : coutures, lattes, tête de lit. Lavez draps et housses à 60 °C et envoyez-nous une photo de ce que vous trouvez ([reconnaître les piqûres](/blog/piqures-de-punaises-de-lit)).' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER A ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'Ma maison ancienne a des parquets : le traitement est-il différent ?', a: 'Il est plus minutieux : les punaises pondent dans les fentes des parquets et des plinthes. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'La mairie de Joinville-le-Pont traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lits et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si on part en vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé. Elles vous attendront au retour.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Joinville-le-Pont ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile dans une grande maison pour localiser les pièces touchées, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94042', 'Joinville-le-Pont'), wiki('Joinville-le-Pont', 'logement, quartiers, île Fanac, RER A'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
