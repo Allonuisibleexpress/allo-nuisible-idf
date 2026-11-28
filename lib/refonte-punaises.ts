@@ -531,6 +531,96 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94038', 'L’Haÿ-les-Roses'), wiki('L’Haÿ-les-Roses', 'quartiers, logement, Roseraie, Bièvre, ligne 14'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Saint-Maur-des-Fossés (94100, 94210) ═══ (28/11/2026) Sources lues : geo.api (94068), Wikipédia « Saint-Maur-des-
+  // Fossés » (presqu'île dans la boucle de la Marne, 8 quartiers dits villages, QPV Rives de la Marne 1 700 habitants,
+  // logement 2021 : 33,7 % de maisons, 65,3 % d'appartements, logements sociaux 9 % en 2022, gares RER A, lycées, abbaye).
+  'saint-maur-des-fosses': {
+    maj: '2026-11-28',
+    accroche: 'Une presqu’île dans la boucle de la Marne, huit quartiers aux allures de villages, des maisons, des immeubles bourgeois, des lycées et plusieurs gares du RER A : à Saint-Maur-des-Fossés, nous traitons les punaises de lit avec discrétion, en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Saint-Maur-des-Fossés (94100, 94210) : maisons, immeubles et discrétion',
+      paras: [
+        'Saint-Maur-des-Fossés compte **76 572 habitants** sur **11,3 km²** (Insee), avec deux codes postaux : **94100** pour Saint-Maur et **94210** pour **La Varenne-Saint-Hilaire**. La ville est une **presqu’île** entourée par la dernière boucle de la Marne. Selon les chiffres du logement repris par Wikipédia, **33,7 %** des logements y sont des **maisons individuelles** et **65,3 %** des **appartements** : une ville résidentielle, où les punaises de lit voyagent surtout avec les **séjours**, les **meubles** et les **visites**.',
+        'Notre **société de désinsectisation** est installée à Saint-Maurice, de l’autre côté de la Marne : nous intervenons à Saint-Maur **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**, en **véhicule discret** sur demande. Beaucoup de familles préfèrent un traitement **sans produit** sur la literie : **cryogénie** et **vapeur sèche**.',
+        'Nos autres pages pour la ville : [dératisation à Saint-Maur-des-Fossés](/deratisation/saint-maur-des-fosses), [cafards à Saint-Maur-des-Fossés](/cafards/saint-maur-des-fosses), [souris à Saint-Maur-des-Fossés](/souris/saint-maur-des-fosses), [fourmis à Saint-Maur-des-Fossés](/fourmis/saint-maur-des-fosses), [puces à Saint-Maur-des-Fossés](/puces/saint-maur-des-fosses), [chenilles processionnaires à Saint-Maur-des-Fossés](/chenilles-processionnaires/saint-maur-des-fosses).',
+      ],
+    },
+    chiffres: [
+      { valeur: '33,7 %', texte: 'des logements de Saint-Maur-des-Fossés sont des maisons individuelles, et 65,3 % des appartements (2021) : dans une maison, toutes les chambres sont à inspecter.', source: wiki('Saint-Maur-des-Fossés', 'logement, d’après l’Insee') },
+      { valeur: '76 572', texte: 'habitants à Saint-Maur-des-Fossés, sur une presqu’île de 11,3 km² dans la boucle de la Marne, avec deux codes postaux : 94100 et 94210.', source: geo('94068', 'Saint-Maur-des-Fossés') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Saint-Maur-des-Fossés : nos interventions, village par village',
+      intro: 'Saint-Maur est divisée en **huit quartiers**, souvent appelés « villages » : le Vieux Saint-Maur, Saint-Maur-Créteil, le Parc, Adamville, Champignol, La Varenne, les Mûriers et La Pie. Voici ce que nous voyons sur le terrain, des maisons aux immeubles.',
+      zones: [
+        {
+          nom: 'Le Vieux Saint-Maur et l’abbaye',
+          texte: 'Autour de l’**abbaye** et de la place d’Armes, le **Vieux Saint-Maur** garde des maisons et des immeubles anciens. Planchers, plinthes, **lits en bois** et **meubles anciens** offrent beaucoup de fentes aux punaises pour pondre. Le traitement y est minutieux : démontage du lit si besoin, **vapeur sèche** fente par fente, puis second passage.',
+          photo: { src: '/villes/saint-maur-des-fosses/abbaye-vieux-saint-maur.jpg', alt: 'Les vestiges de l’abbaye de Saint-Maur-des-Fossés', legende: 'Les vestiges de l’**abbaye**, dans le Vieux Saint-Maur : autour, maisons et meubles anciens aux nombreuses fentes.', credit: 'Melusane', licence: 'CC BY-SA 3.0', page: W + 'Abbaye_de_Saint-Maur-des-Foss%C3%A9s.jpg' },
+        },
+        {
+          nom: 'Adamville, la mairie et les immeubles du centre',
+          texte: 'À **Adamville**, autour de la mairie, du théâtre et du **cinéma Le Lido**, les immeubles et les commerces se concentrent. Dans un immeuble, une infestation peut gagner les appartements voisins par les **plinthes** et les **gaines** : prévenez le **syndic** si les piqûres reviennent après un traitement, pour faire vérifier le palier.',
+          photo: { src: '/villes/saint-maur-des-fosses/adamville-cinema-lido.jpg', alt: 'Le cinéma Le Lido à Adamville, Saint-Maur-des-Fossés', legende: 'Le **cinéma Le Lido**, à Adamville : un quartier d’immeubles où les punaises passent d’un appartement à l’autre.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Cin%C3%A9ma_Lido_-_Saint-Maur-des-Foss%C3%A9s_(FR94)_-_2021-02-23_-_2.jpg' },
+        },
+        {
+          nom: 'Les quartiers pavillonnaires : le Parc, La Varenne, les Mûriers',
+          texte: 'Au **Parc**, à **La Varenne** (94210) ou aux **Mûriers**, les **maisons** dominent. Dans un pavillon, les punaises peuvent coloniser plusieurs chambres, la **chambre d’amis**, le **canapé-lit** du salon, parfois le **sous-sol** aménagé. Nous inspectons toutes les pièces où l’on dort avant de traiter, et traitons en priorité la literie, **sans produit**.',
+          photo: { src: '/villes/saint-maur-des-fosses/rue-des-pavillons.jpg', alt: 'Une rue de maisons à Saint-Maur-des-Fossés', legende: 'La **rue des Pavillons** : dans une maison, chambres, chambre d’amis et canapé-lit doivent tous être inspectés.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Pavillons_-_Saint-Maur-des-Foss%C3%A9s_(FR94)_-_2021-03-25_-_1.jpg' },
+        },
+        {
+          nom: 'Saint-Maur-Créteil et les Rives de la Marne',
+          texte: 'Près de la gare **Saint-Maur-Créteil**, le quartier compte des résidences collectives, dont le quartier prioritaire **Rives de la Marne** (environ 1 700 habitants), et plusieurs **lycées**. En habitat collectif, c’est au **bailleur** de faire traiter : prévenez-le par écrit avec photos, et demandez la vérification des logements voisins.',
+          photo: { src: '/villes/saint-maur-des-fosses/marne-passerelle-barrage.jpg', alt: 'Le barrage de Créteil sur la Marne, entre Créteil et Saint-Maur', legende: 'Le **barrage de Créteil** sur la Marne : de part et d’autre, les résidences de Saint-Maur-Créteil et de Créteil.', credit: 'Akiry', licence: 'CC BY-SA 4.0', page: W + 'Barrage_de_cr%C3%A9teil_-_mars_2015_(4).jpg' },
+        },
+        {
+          nom: 'Les bords de Marne, Champignol et La Pie',
+          texte: 'Tout autour de la presqu’île, les **bords de Marne** attirent promeneurs et visiteurs ; à **Champignol** et à **La Pie**, maisons et petites résidences se succèdent. Les **locations meublées** et les **chambres d’hôtes** reçoivent des voyageurs qui peuvent apporter des punaises dans leurs bagages : une inspection du lit à chaque changement d’occupants et une **housse intégrale** limitent le risque.',
+          photo: { src: '/villes/saint-maur-des-fosses/pont-de-saint-maur.jpg', alt: 'Le pont de Saint-Maur sur la Marne', legende: 'Le **pont de Saint-Maur**, sur la Marne : autour de la presqu’île, maisons, résidences et locations meublées.', credit: 'Lecheminlu', licence: 'FAL', page: W + 'Pont_St-Maur.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Saint-Maur-des-Fossés en pratique : RER A, lycéens, séjours et maisons de famille',
+      paras: [
+        'Saint-Maur est desservie par plusieurs gares de la **ligne A du RER**, dont **Saint-Maur-Créteil**, **Le Parc de Saint-Maur**, **Saint-Maur-Champigny** (à Champignol) et **La Varenne-Chennevières**. Lycéens, étudiants et actifs y prennent le train chaque jour. Les punaises de lit voyagent dans les sacs et les vêtements : gardez votre sac sur les genoux plutôt qu’au sol, et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Ville de maisons et de familles, Saint-Maur voit beaucoup de **retours de vacances**, de **séjours linguistiques**, de **colonies** et de **visites de proches**. Au retour, ouvrez les valises sur un sol carrelé, loin des chambres, et passez le linge au sèche-linge ou en machine à 60 °C. Dans une maison, une punaise rapportée peut rester discrète des semaines avant d’être remarquée.',
+        'Dans les maisons de famille, les **meubles anciens**, les **lits en bois** et les **brocantes** sont une autre porte d’entrée : inspectez tout meuble ou matelas d’occasion à la lampe avant de le monter. Les **chambres d’amis** peu utilisées sont souvent les dernières à être vérifiées : ce sont pourtant des refuges idéaux.',
+        'Comment choisir sa **société de désinsectisation** à Saint-Maur ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit avant de venir**, prévoit **deux passages**, une **garantie** et remet une **attestation** ; elle ne demande pas de paiement d’avance en liquide ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)).',
+        'Saint-Maur touche **Créteil**, **Champigny-sur-Marne**, **Joinville-le-Pont**, **Chennevières-sur-Marne** et **Bonneuil-sur-Marne**, et notre base de **Saint-Maurice** est juste de l’autre côté de la Marne. Notre **entreprise de désinsectisation** intervient dans toutes ces villes : si des proches sont touchés, notre **exterminateur de punaises de lit** peut coordonner les traitements, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Saint-Maur-des-Fossés', '94100'),
+    cas: PU_CAS('à Saint-Maur-des-Fossés', '94100', { t: 'Maison de famille, chambre d’amis, meubles anciens', x: 'À Saint-Maur, les infestations touchent souvent des **maisons** : punaises rapportées d’un séjour, installées dans une **chambre d’amis** ou un **lit en bois ancien**, et remarquées tard. Nous inspectons toutes les pièces où l’on dort, traitons le bois à la **vapeur sèche** et la literie par **cryogénie**, en 2 passages.' }),
+    quiPaie: PU_QUI_PAIE('à Saint-Maur-des-Fossés', 'Saint-Maur-des-Fossés', [['creteil', 'Créteil'], ['champigny-sur-marne', 'Champigny-sur-Marne'], ['joinville-le-pont', 'Joinville-le-Pont'], ['chennevieres-sur-marne', 'Chennevières-sur-Marne'], ['bonneuil-sur-marne', 'Bonneuil-sur-Marne'], ['saint-maurice', 'Saint-Maurice']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Saint-Maur-des-Fossés ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour une maison ou un grand appartement, le prix est donné sur devis gratuit, avant l’intervention, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous aussi à La Varenne-Saint-Hilaire (94210) ?', a: 'Oui, dans tout Saint-Maur-des-Fossés, en 94100 comme en 94210 : La Varenne, le Parc, Adamville, Champignol, les Mûriers, La Pie, le Vieux Saint-Maur et Saint-Maur-Créteil, 7 jours sur 7.' },
+      { q: 'Intervenez-vous en urgence à Saint-Maur ?', a: 'Oui : notre base de Saint-Maurice est juste de l’autre côté de la Marne. Nous intervenons **7 jours sur 7**, en **urgence** si besoin. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19**.' },
+      { q: 'Pouvez-vous intervenir discrètement ?', a: 'Oui, sur demande : véhicule discret et intervention aux horaires qui vous conviennent.' },
+      { q: 'Ma maison est infestée : faut-il traiter toutes les pièces ?', a: 'Il faut **inspecter** toutes les pièces où l’on dort, y compris la chambre d’amis et le canapé-lit. Nous traitons les pièces touchées et celles qui les entourent, en 2 passages.' },
+      { q: 'Mon lit ancien en bois est infesté : peut-on le garder ?', a: 'Oui dans la plupart des cas : nous le démontons si besoin et le traitons à la **vapeur sèche**, fente par fente, puis au second passage. Les meubles anciens se traitent, il n’est pas nécessaire de les jeter.' },
+      { q: 'Mes enfants rentrent de colonie ou de séjour linguistique : quelles précautions ?', a: 'Ouvrez les valises sur un sol carrelé, loin des chambres, lavez tout le linge à 60 °C ou passez-le au sèche-linge, et surveillez les lits quelques semaines. En cas de doute, envoyez-nous une photo ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).' },
+      { q: 'J’habite près de la gare Saint-Maur-Créteil, en résidence : qui paie ?', a: 'En location, c’est en principe le **bailleur** : il doit fournir un logement exempt de nuisibles. Prévenez-le par écrit avec photos, et demandez la vérification des logements voisins ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Je loue une chambre d’hôtes ou un meublé à Saint-Maur : comment éviter les punaises ?', a: 'Inspectez le lit à chaque changement d’occupants, posez une housse intégrale sur le matelas, et réagissez dès le premier signalement. Nous traitons rapidement entre deux séjours, avec une attestation ([punaises de lit en location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+      { q: 'La mairie de Saint-Maur-des-Fossés traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Dans une maison, nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer la maison avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lits et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si la maison reste vide pendant les vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent dans les autres pièces ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Proposez-vous la détection canine à Saint-Maur ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour vérifier une maison entière après traitement ou avant une mise en location ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons constater et traiter.' },
+    ],
+    sources: [geo('94068', 'Saint-Maur-des-Fossés'), wiki('Saint-Maur-des-Fossés', 'presqu’île, quartiers, logement, gares RER A'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
