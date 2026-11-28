@@ -621,6 +621,97 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94068', 'Saint-Maur-des-Fossés'), wiki('Saint-Maur-des-Fossés', 'presqu’île, quartiers, logement, gares RER A'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Ablon-sur-Seine (94480) ═══ (28/11/2026) Sources lues : geo.api (94001), Wikipédia « Ablon-sur-Seine » (5 988 hab.,
+  // 62,4 % de propriétaires, 15,17 % de logements sociaux, urbanisme majoritairement pavillonnaire, écluse seule et dernier
+  // point de franchissement de la Seine dans le département, tour du Châtel de 1348, gare RER C, limitrophes).
+  'ablon-sur-seine': {
+    maj: '2026-11-28',
+    accroche: 'Une petite ville au bord de la Seine, surtout faite de pavillons, une gare du RER C, des quais et une écluse : à Ablon-sur-Seine, les punaises de lit arrivent avec les voyages et les meubles, et s’installent dans les maisons. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Ablon-sur-Seine (94480) : une ville de maisons, au bord de la Seine',
+      paras: [
+        'Ablon-sur-Seine compte **5 988 habitants** sur **1,1 km²** (Insee). C’est traditionnellement une commune **résidentielle**, à l’urbanisme majoritairement **pavillonnaire**, et **62,4 %** des habitants sont **propriétaires** de leur logement, contre 45,1 % dans le Val-de-Marne (chiffres repris par Wikipédia). Dans une maison, une punaise rapportée d’un voyage peut rester discrète des semaines, puis gagner plusieurs chambres.',
+        'Notre **société de désinsectisation** est installée à Saint-Maurice : nous intervenons à Ablon **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**, et en **véhicule discret** sur demande. Beaucoup de propriétaires choisissent un traitement **sans produit** sur la literie : **cryogénie** et **vapeur sèche**.',
+        'Notre autre page pour la ville : [dératisation à Ablon-sur-Seine](/deratisation/ablon-sur-seine). Pour les villes voisines, voir plus bas.',
+      ],
+    },
+    chiffres: [
+      { valeur: '62,4 %', texte: 'des habitants d’Ablon-sur-Seine sont propriétaires de leur logement (45,1 % dans le Val-de-Marne) : une ville de maisons, où toutes les chambres sont à inspecter.', source: wiki('Ablon-sur-Seine', 'logement, d’après l’Insee') },
+      { valeur: '5 988', texte: 'habitants à Ablon-sur-Seine, sur 1,1 km² au bord de la Seine : une petite ville résidentielle, desservie par le RER C.', source: geo('94001', 'Ablon-sur-Seine') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Ablon-sur-Seine : où nous intervenons, de la gare aux quais',
+      intro: 'Ablon est une petite ville, mais chaque secteur a ses logements et ses cachettes : **pavillons**, **maisons bourgeoises** des quais, petits immeubles autour de la **gare**. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Le centre et la mairie',
+          texte: 'La **mairie**, rue du Maréchal-Foch, occupe une ancienne demeure bourgeoise. Autour, maisons anciennes et petits immeubles ont des **parquets**, des **plinthes** et des **boiseries** où les punaises pondent à l’abri. Le traitement y est minutieux : **vapeur sèche** fente par fente sur le bois, **cryogénie** sur la literie.',
+          photo: { src: '/villes/ablon-sur-seine/mairie.jpg', alt: 'La mairie d’Ablon-sur-Seine, ancienne demeure bourgeoise', legende: 'La **mairie** d’Ablon-sur-Seine : autour, maisons anciennes aux planchers et boiseries riches en fentes.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Mairie_-_Ablon-sur-Seine_(FR94)_-_2022-06-05_-_2.jpg' },
+        },
+        {
+          nom: 'Les rues pavillonnaires',
+          texte: 'La plus grande partie d’Ablon est faite de **pavillons** avec jardin. Dans une maison, les punaises peuvent coloniser la chambre des parents, celles des enfants, la **chambre d’amis** et le **canapé-lit** du salon. Nous inspectons toutes les pièces où l’on dort avant de traiter, puis traitons en **2 passages**.',
+          photo: { src: '/villes/ablon-sur-seine/rue-henry-dunant.jpg', alt: 'La rue Henry-Dunant à Ablon-sur-Seine', legende: 'La **rue Henry-Dunant** : à Ablon, la plupart des logements sont des maisons, à inspecter pièce par pièce.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Henry_Dunant_-_Ablon-sur-Seine_(FR94)_-_2022-06-05_-_1.jpg' },
+        },
+        {
+          nom: 'Les quais et la tour du Châtel',
+          texte: 'Face à la Seine, le **quai Magne** garde la **tour du Châtel**, unique vestige d’un castel médiéval construit en 1348, et de grandes maisons anciennes. Dans ce bâti, les **lits en bois**, les **meubles anciens** et les planchers sont des cachettes idéales. Les meubles de famille se traitent : pas besoin de les jeter.',
+          photo: { src: '/villes/ablon-sur-seine/tour-du-chatel-quai.jpg', alt: 'La tour du Châtel sur le quai Magne à Ablon-sur-Seine', legende: 'La **tour du Châtel**, quai Magne, vestige du castel de 1348 : sur les quais, grandes maisons et meubles anciens.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Ch%C3%A2teau_Ablon_-_Ablon-sur-Seine_(FR94)_-_2022-06-05_-_2.jpg' },
+        },
+        {
+          nom: 'L’écluse et la Saussaie des Gobelins',
+          texte: 'À hauteur de la **Saussaie des Gobelins**, l’**écluse d’Ablon** est la seule écluse et le dernier point de franchissement de la Seine dans le département. Promeneurs et cyclistes y passent, vers l’Essonne. Pour les punaises de lit, ce sont surtout les **retours de voyage** et les **visites** qui comptent : ouvrez les valises loin des chambres.',
+          photo: { src: '/villes/ablon-sur-seine/ecluse.jpg', alt: 'L’écluse d’Ablon sur la Seine', legende: 'L’**écluse d’Ablon**, seul franchissement de la Seine de ce côté du département : des passages vers l’Essonne.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89cluses_Ablon_-_Ablon-sur-Seine_(FR94)_-_2022-06-05_-_1.jpg' },
+        },
+        {
+          nom: 'La gare du RER C',
+          texte: 'La **gare d’Ablon**, sur la **ligne C du RER**, relie la ville à Paris en quelques stations. Autour, quelques petits immeubles et des logements loués, où vivent des actifs qui se déplacent chaque jour. Les punaises voyagent dans les sacs et les vêtements : gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute.',
+          photo: { src: '/villes/ablon-sur-seine/gare-rer-c.jpg', alt: 'La gare d’Ablon sur la ligne C du RER', legende: 'La **gare d’Ablon**, sur le RER C : les punaises voyagent dans les sacs et les vêtements des voyageurs.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Gare_Ablon_-_Ablon-sur-Seine_(FR94)_-_2022-06-05_-_4.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Ablon-sur-Seine en pratique : maisons, voyages, Orly tout proche',
+      paras: [
+        'À Ablon, la plupart des habitants sont **propriétaires de leur maison**. C’est une différence importante : en cas de punaises de lit, c’est en général à vous de faire traiter, sans passer par un bailleur. L’avantage, c’est qu’on peut agir vite. Le bon réflexe : faire inspecter toutes les pièces où l’on dort, et traiter en une seule fois les chambres touchées et celles qui les entourent.',
+        'L’**aéroport d’Orly** est tout proche, et beaucoup d’habitants voyagent. Les punaises de lit se transportent dans les **valises** : au retour, ouvrez-les sur un sol carrelé, loin des chambres, lavez le linge à 60 °C ou passez-le au sèche-linge, et inspectez les coutures de la valise. Une housse de valise, lavable, est une bonne précaution ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Les **meubles de famille**, les **brocantes** et les **vide-greniers** sont une autre porte d’entrée : inspectez tout meuble ou matelas d’occasion à la lampe avant de le monter. Dans une maison ancienne, un **lit en bois** démonté et traité à la **vapeur sèche** se garde sans problème.',
+        'Comment choisir sa **société de désinsectisation** à Ablon ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit avant de venir**, prévoit **deux passages**, une **garantie** et remet une **attestation** ; méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)).',
+        'Comment se passe concrètement un traitement dans une maison d’Ablon ? Au premier passage, le technicien inspecte chaque chambre, le salon et les pièces où l’on dort occasionnellement, puis traite la **literie** par **cryogénie** ou **vapeur sèche**, les **sommiers** et **cadres de lit**, les **plinthes**, les **prises** proches des lits et les **canapés**. Si l’infestation est installée, un **insecticide professionnel** est appliqué dans les fentes, hors de portée des enfants et des animaux. Dix à quinze jours plus tard, le second passage reprend les mêmes zones pour éliminer les jeunes punaises sorties des œufs. Entre les deux, chacun continue à dormir dans son lit.',
+        'Ablon touche **Villeneuve-le-Roi**, et de l’autre côté de la Seine, **Athis-Mons** et **Vigneux-sur-Seine**, en Essonne. Notre **entreprise de désinsectisation** intervient dans toutes ces villes ainsi qu’à **Orly** et **Villeneuve-Saint-Georges** : si des proches sont touchés, notre **exterminateur de punaises de lit** peut coordonner les traitements, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Ablon-sur-Seine', '94480'),
+    cas: PU_CAS('à Ablon-sur-Seine', '94480', { t: 'Maison familiale, plusieurs chambres', x: 'À Ablon, les infestations touchent surtout des **maisons** : punaises rapportées d’un voyage, installées dans une chambre puis dans la **chambre d’amis** ou le **canapé-lit**. Nous inspectons toutes les pièces où l’on dort, traitons la literie par **cryogénie** et le bois à la **vapeur sèche**, en 2 passages.' }),
+    quiPaie: PU_QUI_PAIE('à Ablon-sur-Seine', 'Ablon-sur-Seine', [['villeneuve-le-roi', 'Villeneuve-le-Roi'], ['orly', 'Orly'], ['villeneuve-saint-georges', 'Villeneuve-Saint-Georges'], ['athis-mons', 'Athis-Mons'], ['vigneux-sur-seine', 'Vigneux-sur-Seine'], ['choisy-le-roi', 'Choisy-le-Roi']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Ablon-sur-Seine ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour une maison, le prix est donné sur devis gratuit, avant l’intervention, selon le nombre de pièces à traiter, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous rapidement à Ablon-sur-Seine ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Je suis propriétaire de ma maison : qui paie le traitement ?', a: 'Vous, en tant qu’occupant propriétaire. Si vous louez la maison, c’est en principe au propriétaire de payer : la loi impose un logement exempt de nuisibles ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Ma maison a plusieurs chambres : faut-il toutes les traiter ?', a: 'Il faut toutes les **inspecter**, ainsi que la chambre d’amis et le canapé-lit. Nous traitons les pièces touchées et celles qui les entourent, en 2 passages, et le devis tient compte du nombre de pièces.' },
+      { q: 'Pouvez-vous intervenir discrètement ?', a: 'Oui : nous intervenons en **véhicule discret** sur demande, aux horaires qui vous conviennent.' },
+      { q: 'Je rentre de voyage par Orly : comment éviter de ramener des punaises ?', a: 'Ouvrez la valise sur un sol carrelé, loin des chambres, lavez le linge à 60 °C ou passez-le au sèche-linge, et inspectez les coutures de la valise. Surveillez votre lit quelques semaines ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).' },
+      { q: 'Mon lit ancien en bois est infesté : faut-il le jeter ?', a: 'Non dans la plupart des cas : nous le démontons si besoin et le traitons à la **vapeur sèche**, fente par fente. Les meubles anciens se traitent.' },
+      { q: 'J’ai acheté un meuble en brocante : quelles précautions ?', a: 'Inspectez-le à la lampe avant de le monter : coutures, fentes, trous de vis, dessous des tiroirs. En cas de doute, laissez-le au garage et envoyez-nous une photo.' },
+      { q: 'La mairie d’Ablon-sur-Seine traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Dans une maison, nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer la maison avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lits et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si je pars en vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent dans les autres pièces ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Ablon ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour vérifier une maison entière ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons constater et traiter.' },
+    ],
+    sources: [geo('94001', 'Ablon-sur-Seine'), wiki('Ablon-sur-Seine', 'logement, écluse, tour du Châtel, gare RER C'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
