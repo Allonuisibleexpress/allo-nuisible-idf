@@ -1175,6 +1175,101 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94015', 'Bry-sur-Marne'), wiki('Bry-sur-Marne', 'logement, résidences, hôpital Saint-Camille, RER A, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Cachan (94230) ═══ (28/11/2026) Sources lues : geo.api (94016 : 31 103 hab., 278,72 ha), Wikipédia « Cachan »
+  // (10 828 résidences principales : 75 % de logements collectifs, 23 % de pavillons, 53 % de locataires, 44 % de
+  // propriétaires ; 3 729 logements sociaux, onze bailleurs ; quartiers Centre-ville, Coteau, Cité-Jardins, Plaine-la Prairie,
+  // Grange Ory, Saint-Jean, Les Lumières ; RER B Arcueil-Cachan et Bagneux ; ligne 15 ; écoquartier Cachan Pluriels ; ESTP,
+  // IUT Cachan (Paris-Saclay), ENS partie en 2019 ; aqueducs ; Bièvre). Photos ajoutées : Cité-Jardins, hôtel de ville
+  // (Chabe01, CC BY-SA 4.0), ESTP (rsddrs, CC BY-SA 3.0).
+  cachan: {
+    maj: '2026-11-28',
+    accroche: 'Plus de 11 000 habitants au km², trois quarts de logements collectifs, une majorité de locataires, des étudiants et le RER B : à Cachan, les punaises de lit passent facilement d’un logement à l’autre. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Cachan (94230) : une ville dense, de locataires et d’étudiants',
+      paras: [
+        'Cachan compte **31 103 habitants** sur **2,8 km²** (Insee), soit plus de **11 000 habitants au km²**. Selon les chiffres repris par Wikipédia, **75 %** des résidences principales sont des **logements collectifs**, **53 %** des habitants sont **locataires**, et la ville compte **3 729 logements sociaux** gérés par onze bailleurs. Or l’Anses range le fait de vivre en appartement et d’être locataire parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'Ajoutez les **étudiants** de l’**ESTP** et de l’**IUT de Cachan**, le **RER B** et les chantiers de la **ligne 15** : beaucoup de déménagements, de colocations et de meubles d’occasion. C’est le terrain idéal pour des punaises qui voyagent dans les sacs et les valises.',
+        'Notre **société de désinsectisation** intervient à Cachan depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Cachan](/deratisation/cachan), [souris à Cachan](/souris/cachan), [fourmis à Cachan](/fourmis/cachan).',
+      ],
+    },
+    chiffres: [
+      { valeur: '75 %', texte: 'des résidences principales de Cachan sont des logements collectifs : en immeuble, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Cachan', 'logement') },
+      { valeur: '53 %', texte: 'des habitants sont locataires, et la ville compte 3 729 logements sociaux : en location, c’est en principe au bailleur de faire traiter.', source: wiki('Cachan', 'logement, parc social') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Cachan : nos interventions, de la gare au Coteau',
+      intro: 'Cachan compte sept quartiers : le **Centre-ville**, le **Coteau**, la **Cité-Jardins**, la **Plaine-la Prairie**, la **Grange Ory**, **Saint-Jean** et les **Lumières**. La ville s’étend d’un coteau à l’autre de la vallée de la **Bièvre**. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'La gare Arcueil-Cachan et l’écoquartier',
+          texte: 'Autour de la gare **Arcueil-Cachan**, sur le **RER B**, l’écoquartier **Cachan Pluriels** se construit avec la future station de la **ligne 15**. Nouveaux immeubles, nouveaux habitants, **emménagements** : à l’arrivée dans un logement neuf, inspectez vos meubles et votre literie avant de les installer, surtout s’ils viennent d’un logement infesté.',
+          photo: { src: '/villes/cachan/gare-arcueil-cachan.jpg', alt: 'L’accès à la gare Arcueil-Cachan, rue de la Gare à Cachan', legende: 'L’accès à la **gare Arcueil-Cachan**, sur le RER B : autour, l’écoquartier et la future ligne 15 amènent de nouveaux habitants.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Acc%C3%A8s_Gare_Arcueil_Cachan_Rue_Gare_-_Cachan_(FR94)_-_2026-10-18_-_1.jpg' },
+        },
+        {
+          nom: 'Les écoles : ESTP et IUT',
+          texte: 'L’**ESTP** et l’**IUT de Cachan** attirent chaque année des étudiants, souvent en **studio**, en **résidence** ou en **colocation**. Retour de vacances, meuble récupéré, matelas d’occasion : les punaises arrivent vite. Un studio se traite **dès 290 € TTC**, deux passages compris, et nous remettons une **attestation** pour le propriétaire ou la résidence.',
+          photo: { src: '/villes/cachan/estp.jpg', alt: 'Le bâtiment historique de l’ESTP à Cachan', legende: 'Le bâtiment historique de l’**ESTP** : à Cachan, studios et colocations d’étudiants sont souvent touchés après un retour de vacances.', credit: 'rsddrs', licence: 'CC BY-SA 3.0', page: W + 'ESTP_Cachan.jpg' },
+        },
+        {
+          nom: 'La Cité-Jardins',
+          texte: 'La **Cité-Jardins**, transformée à partir des années 1960, mêle aujourd’hui **immeubles**, **tours** et espaces verts. Les logements partagent **paliers**, **gaines** et **colonnes** : quand un appartement est touché, prévenez votre **bailleur par écrit**, avec photos, et vos voisins de palier. Un traitement **coordonné** est la meilleure garantie contre les retours.',
+          photo: { src: '/villes/cachan/cite-jardins.jpg', alt: 'Pelouses et immeubles de la Cité-Jardins à Cachan', legende: 'La **Cité-Jardins** : en immeuble, un traitement coordonné avec le bailleur évite que les punaises reviennent par les gaines.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Cit%C3%A9_Jardins_Quartier_Gros_-_Cachan_(FR94)_-_2026-10-24_-_1.jpg' },
+        },
+        {
+          nom: 'Le Centre-ville et l’hôtel de ville',
+          texte: 'Autour de l’**hôtel de ville** et de son beffroi, le centre mêle immeubles anciens, **copropriétés** et petits commerces. En copropriété, si les piqûres reviennent malgré un traitement, prévenez le **syndic** : les logements voisins doivent être vérifiés. Nous traitons appartement par appartement, avec **attestation** à chaque passage.',
+          photo: { src: '/villes/cachan/hotel-de-ville.jpg', alt: 'Le beffroi de l’hôtel de ville de Cachan', legende: 'Le **beffroi de l’hôtel de ville** : au centre de Cachan, copropriétés et immeubles anciens se traitent appartement par appartement.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_ville_Cachan_4.jpg' },
+        },
+        {
+          nom: 'Le Coteau, les pavillons et les aqueducs',
+          texte: '**23 %** des résidences de Cachan sont des **pavillons**, surtout sur le **Coteau**, avec vue sur les **aqueducs** de Médicis et de la Vanne. Dans une maison, les punaises gagnent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter, et donnons le prix sur **devis gratuit**.',
+          photo: { src: '/villes/cachan/aqueduc-de-la-vanne.jpg', alt: 'L’aqueduc de la Vanne à Cachan', legende: 'L’**aqueduc de la Vanne** : sur le Coteau, des pavillons à inspecter pièce par pièce.', credit: 'Ze miguel', licence: 'CC BY-SA 3.0', page: W + 'Aqueduc_de_la_Vanne.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Cachan en pratique : RER B, ligne 15, étudiants et locataires',
+      paras: [
+        'Cachan est desservie par la **ligne B du RER**, avec la gare **Arcueil-Cachan** et celle de **Bagneux**, toute proche, et la **ligne 15** du Grand Paris Express doit s’arrêter à Arcueil-Cachan. La ligne B relie Paris, les universités et les aéroports : des milliers de **valises** et de **sacs** y passent chaque jour. Les punaises ne volent pas et ne sautent pas, elles voyagent avec nous. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Pour les **étudiants**, la rentrée et le retour des vacances sont les moments à risque. Avant d’accepter un **meuble** ou un **matelas d’occasion**, inspectez coutures, jointures et dessous ; en **colocation**, prévenez vos colocataires dès les premières piqûres : un traitement partiel, chambre par chambre, échoue presque toujours ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Avec **53 %** de **locataires**, la question « qui paie ? » revient souvent. La loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez à votre bailleur dès les premiers signes, avec **photos** et **dates**, et demandez la vérification des logements voisins ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans un immeuble, les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : vous emporteriez les punaises dans une autre pièce ou chez un proche ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Les **emménagements** dans les immeubles neufs de l’écoquartier sont une autre porte d’entrée : si votre ancien logement était infesté, faites traiter vos affaires **avant** de déménager. Un logement neuf n’est pas à l’abri : ce sont nos meubles qui apportent les punaises, pas le bâtiment.',
+        'Comment choisir sa **société de désinsectisation** à Cachan ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Arcueil**, **L’Haÿ-les-Roses**, **Villejuif**, et dans les Hauts-de-Seine à **Bagneux** et **Bourg-la-Reine** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Cachan', '94230'),
+    cas: PU_CAS('à Cachan', '94230', { t: 'Étudiant en studio ou en colocation', x: 'À Cachan, beaucoup de demandes viennent d’**étudiants** : punaises rapportées d’un voyage, d’un meuble récupéré ou d’une colocation. Nous traitons vite, **dès 290 € TTC** en 2 passages, avec un créneau adapté aux cours, et remettons une **attestation** pour le propriétaire ou la résidence.' }),
+    quiPaie: PU_QUI_PAIE('à Cachan', 'Cachan', [['arcueil', 'Arcueil'], ['l-hay-les-roses', 'L’Haÿ-les-Roses'], ['villejuif', 'Villejuif'], ['bagneux', 'Bagneux'], ['bourg-la-reine', 'Bourg-la-Reine'], ['fresnes', 'Fresnes']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Cachan ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand ou un pavillon, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Cachan ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Je suis étudiant à l’ESTP ou à l’IUT : que faire si j’ai des punaises ?', a: 'Prévenez votre propriétaire ou votre résidence par écrit, avec photos : c’est en principe à eux de faire traiter. Lavez votre linge à 60 °C, ne partez pas dormir chez un ami, et envoyez-nous une photo pour un diagnostic gratuit.' },
+      { q: 'Nous sommes en colocation : faut-il traiter tout l’appartement ?', a: 'Oui : les punaises passent d’une chambre à l’autre, et un traitement partiel échoue souvent. Chaque colocataire prépare sa chambre (linge à 60 °C, sacs fermés) et nous traitons tout l’appartement, en 2 passages.' },
+      { q: 'J’habite la Cité-Jardins : qui doit payer le traitement ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'J’emménage dans un immeuble neuf près de la gare : peut-il y avoir des punaises ?', a: 'Le bâtiment neuf n’y est pour rien : ce sont les meubles et les valises qui apportent les punaises. Inspectez votre literie et vos meubles avant de les installer, surtout s’ils viennent d’un logement touché.' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER B ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'Traitez-vous les pavillons du Coteau ?', a: 'Oui : nous inspectons toutes les pièces où l’on dort (chambres, chambre d’amis, canapé-lit), puis traitons en **2 passages**. Le prix d’une maison est donné sur devis gratuit, selon le nombre de chambres touchées.' },
+      { q: 'La mairie de Cachan traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Si je pars en vacances, les punaises vont-elles mourir ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Cachan ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94016', 'Cachan'), wiki('Cachan', 'logement, parc social, quartiers, RER B, ligne 15, écoles'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
