@@ -987,6 +987,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94004', 'Boissy-Saint-Léger'), wiki('Boissy-Saint-Léger', 'grands ensembles, Haie Griselle, RER A, patrimoine'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Bonneuil-sur-Marne (94380) ═══ (28/11/2026) Sources lues : geo.api (94011 : 18 270 hab., 549,05 ha), Wikipédia
+  // « Bonneuil-sur-Marne » (logement 2018 : 7 310 logements, 79,5 % d'appartements, 18,6 % de maisons ; 76,90 % de logements
+  // sociaux en 2015, record du Val-de-Marne ; 5 quartiers ; QPV Verdun-Saint-Exupéry (« cité jaune ») + Fabien ≈ 4 800 hab.
+  // en 2020 ; ANRU Fabien : barres Pages et Brassens démolies (268 logements sociaux), 667 logements neufs ; pas de gare RER ;
+  // port fluvial). Photos ajoutées : rue Jacques-Brel (cité Fabien), mairie (Chabe01, CC BY-SA 4.0).
+  'bonneuil-sur-marne': {
+    maj: '2026-11-28',
+    accroche: 'Le plus fort taux de logements sociaux du Val-de-Marne, deux cités en pleine rénovation, un vieux bourg et un grand port sur la Marne : à Bonneuil-sur-Marne, les punaises de lit se traitent le plus souvent avec le bailleur. Nous intervenons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Bonneuil-sur-Marne (94380) : une ville de locataires',
+      paras: [
+        'Bonneuil-sur-Marne compte **18 270 habitants** sur **5,5 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **79,5 %** de ses logements sont des **appartements** (2018), et la ville avait en 2015 le **plus fort taux de logements sociaux du Val-de-Marne** : **76,9 %**. Or l’Anses range le fait de vivre en appartement et d’être **locataire** parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'Concrètement, à Bonneuil, la plupart des traitements se font **en lien avec le bailleur** : c’est lui qui doit payer, et c’est lui qui peut faire vérifier les logements voisins. Notre rôle : diagnostiquer vite, traiter efficacement en **2 passages**, et remettre une **attestation** claire au locataire comme au bailleur.',
+        'Notre **société de désinsectisation** est à Saint-Maurice, de l’autre côté de la boucle de la Marne : nous intervenons à Bonneuil **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide**, et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte à votre logement.',
+        'Nos autres pages pour la ville : [dératisation à Bonneuil-sur-Marne](/deratisation/bonneuil-sur-marne), [souris à Bonneuil-sur-Marne](/souris/bonneuil-sur-marne), [fourmis à Bonneuil-sur-Marne](/fourmis/bonneuil-sur-marne).',
+      ],
+    },
+    chiffres: [
+      { valeur: '76,9 %', texte: 'de logements sociaux en 2015, le taux le plus élevé du Val-de-Marne : en location, c’est en principe au bailleur de faire traiter.', source: wiki('Bonneuil-sur-Marne', 'logement social') },
+      { valeur: '79,5 %', texte: 'des logements de Bonneuil sont des appartements (2018) : en immeuble, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Bonneuil-sur-Marne', 'logement, d’après l’Insee') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Bonneuil-sur-Marne : nos interventions, des cités au port',
+      intro: 'Bonneuil compte cinq quartiers : le **Vieux-Bonneuil**, **République**, la **place des Libertés**, la cité **Verdun-Saint-Exupéry** (la « cité jaune ») et la cité **Fabien**, auxquels s’ajoute la zone du **port**. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'La cité Fabien, en pleine rénovation',
+          texte: 'La cité **Fabien** fait l’objet d’un programme de **rénovation urbaine** : les longues barres **Pages** et **Brassens** (268 logements sociaux) ont été démolies et remplacées par des immeubles neufs. Qui dit démolition dit **relogements** et **déménagements** : faites traiter vos meubles et votre literie **avant** de les déménager, et inspectez le nouveau logement à votre arrivée, pour ne pas emporter les punaises.',
+          photo: { src: '/villes/bonneuil-sur-marne/cite-fabien-rue-jacques-brel.jpg', alt: 'Les tours de la cité Fabien vues depuis la rue Jacques-Brel à Bonneuil-sur-Marne', legende: 'La **cité Fabien**, depuis la rue Jacques-Brel : avec la rénovation urbaine, les relogements imposent de traiter avant de déménager.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Jacques_Brel_-_Bonneuil-sur-Marne_(FR94)_-_2022-04-15_-_1.jpg' },
+        },
+        {
+          nom: 'La « cité jaune » (Verdun-Saint-Exupéry)',
+          texte: 'Avec la cité Fabien, la **cité Verdun-Saint-Exupéry** forme un quartier prioritaire d’environ **4 800 habitants**, un quart de la ville. Les logements partagent **paliers**, **gaines** et **colonnes** : quand un appartement est touché, prévenez votre **bailleur par écrit** et vos voisins de palier. Un traitement **coordonné** des logements voisins est la meilleure garantie contre les retours.',
+          photo: { src: '/villes/bonneuil-sur-marne/cite-jaune-rue-maconnes.jpg', alt: 'La rue des Maçonnes, cité jaune, à Bonneuil-sur-Marne', legende: 'La **rue des Maçonnes**, dans la « cité jaune » : en immeuble, un traitement coordonné avec le bailleur évite les retours.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Ma%C3%A7onnes_-_Bonneuil-sur-Marne_(FR94)_-_2022-04-15_-_1.jpg' },
+        },
+        {
+          nom: 'République, place des Libertés et la mairie',
+          texte: 'Autour de la **mairie**, de **République** et de la **place des Libertés**, immeubles et **pavillons** se côtoient. En appartement, un **studio** se traite **dès 290 € TTC**, deux passages compris ; en maison, nous inspectons toutes les pièces où l’on dort, **chambre d’amis** et **canapé-lit** compris, avant de donner un prix ferme.',
+          photo: { src: '/villes/bonneuil-sur-marne/mairie.jpg', alt: 'La façade de la mairie de Bonneuil-sur-Marne', legende: 'La **mairie de Bonneuil-sur-Marne** : autour, immeubles et pavillons où nous traitons studios, appartements et maisons.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Mairie_Bonneuil_Marne_1.jpg' },
+        },
+        {
+          nom: 'Le Vieux-Bonneuil et le château du Rancy',
+          texte: 'Autour du **château du Rancy**, le vieux bourg garde des maisons anciennes aux **parquets**, **plinthes** et **boiseries** pleins de fentes. Les punaises y pondent à l’abri : nous traitons fente par fente à la **vapeur sèche**, puis la literie par **cryogénie**, sans produit.',
+          photo: { src: '/villes/bonneuil-sur-marne/chateau-du-rancy.jpg', alt: 'La façade du château du Rancy à Bonneuil-sur-Marne', legende: 'Le **château du Rancy**, au Vieux-Bonneuil : autour, un bâti ancien aux planchers riches en fentes.', credit: 'Racinaire', licence: 'CC BY-SA 3.0', page: W + 'Fa%C3%A7ade_du_ch%C3%A2teau_du_Rancy_%C3%A0_Bonneuil-sur-Marne.JPG' },
+        },
+        {
+          nom: 'Le port et les entreprises',
+          texte: 'Entre la ville et la Marne, le **port de Bonneuil** rassemble entrepôts et entreprises. Pour les **professionnels**, nous traitons **vestiaires**, **salles de repos** et **cabines couchettes** de poids lourds, avec **attestation** et facture. Un salarié touché à la maison peut transporter des punaises au travail : nous intervenons vite et discrètement.',
+          photo: { src: '/villes/bonneuil-sur-marne/port-de-bonneuil-marne.jpg', alt: 'L’entrée du port de Bonneuil sur la Marne', legende: 'L’**entrée du port de Bonneuil** : pour les entreprises, vestiaires, salles de repos et cabines se traitent avec attestation.', credit: 'Akiry', licence: 'CC BY-SA 4.0', page: W + 'Entree_port_de_bonneuil_(2).jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Bonneuil-sur-Marne en pratique : bus, bailleurs, relogements et voisins',
+      paras: [
+        'Bonneuil n’a **pas de gare RER** : ses habitants rejoignent en bus la **ligne 8** à Créteil-Préfecture ou les gares voisines (**Sucy-Bonneuil** sur le RER A, Créteil-Pompadour sur le RER D, Choisy-le-Roi sur le RER C). Bus, métro, RER : les punaises de lit voyagent dans les **sacs** et les **vêtements**, jamais en sautant. Gardez votre sac sur les genoux et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Avec près de **trois logements sur quatre** en logement social, la question « qui paie ? » a une réponse claire : la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez à votre bailleur dès les premiers signes, avec **photos** et **dates**, et gardez une copie ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans un immeuble, les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs**. Prévenez vos **voisins de palier** : si plusieurs logements sont touchés, le bailleur doit organiser un traitement coordonné ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'La **rénovation urbaine** de la cité Fabien entraîne des **relogements**. Si votre logement actuel est infesté, ne déménagez pas tel quel : faites traiter le logement et vos affaires, lavez le linge, mettez-le en sacs fermés, et ne transportez ni matelas ni sommier infesté. Signalez le problème au bailleur avant le relogement, pour ne pas contaminer le nouveau logement.',
+        'Les **meubles et matelas d’occasion** sont l’autre grande porte d’entrée : refusez un matelas récupéré, et inspectez coutures, jointures et dessous d’un meuble avant de le rentrer chez vous ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Bonneuil ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Créteil**, **Saint-Maur-des-Fossés**, **Sucy-en-Brie**, **Boissy-Saint-Léger**, **Limeil-Brévannes** et **Valenton** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Bonneuil-sur-Marne', '94380'),
+    cas: PU_CAS('à Bonneuil-sur-Marne', '94380', { t: 'Relogement ou déménagement dans une cité', x: 'À Bonneuil, avec la rénovation de la cité Fabien, nous traitons souvent avant un **relogement** : logement, literie et meubles en **2 passages**, puis conseils pour déménager sans emporter les punaises. Nous remettons une **attestation** au locataire et au bailleur.' }),
+    quiPaie: PU_QUI_PAIE('à Bonneuil-sur-Marne', 'Bonneuil-sur-Marne', [['creteil', 'Créteil'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['sucy-en-brie', 'Sucy-en-Brie'], ['boissy-saint-leger', 'Boissy-Saint-Léger'], ['limeil-brevannes', 'Limeil-Brévannes'], ['valenton', 'Valenton']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Bonneuil-sur-Marne ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un grand appartement ou une maison, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Bonneuil-sur-Marne ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis Saint-Maurice, de l’autre côté de la Marne. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Je suis locataire d’un logement social à Bonneuil : qui paie ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates, et gardez une copie ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'J’habite la cité Fabien et je vais être relogé : que faire si j’ai des punaises ?', a: 'Signalez-le au bailleur **avant** le relogement et faites traiter le logement et vos affaires. Lavez le linge à 60 °C, transportez-le en sacs fermés, et ne déménagez ni matelas ni sommier infesté.' },
+      { q: 'J’habite la cité jaune et mes voisins ont des punaises : suis-je concerné ?', a: 'Le risque existe : en immeuble, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, et demandez au bailleur un traitement coordonné des logements touchés.' },
+      { q: 'Traitez-vous les maisons du Vieux-Bonneuil ?', a: 'Oui : nous inspectons toutes les pièces où l’on dort, puis traitons en **2 passages**. Sur les parquets et boiseries anciens, la **vapeur sèche** fente par fente est la méthode la plus sûre.' },
+      { q: 'Intervenez-vous pour les entreprises du port de Bonneuil ?', a: 'Oui : vestiaires, salles de repos, cabines couchettes de poids lourds, avec **attestation** et facture, en dehors des heures d’activité si besoin.' },
+      { q: 'Sans gare RER à Bonneuil, comment arrivent les punaises de lit ?', a: 'Elles voyagent avec nous : bus, métro, RER, valises, meubles d’occasion, visites. Une seule femelle fécondée suffit à démarrer une infestation ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).' },
+      { q: 'La mairie de Bonneuil-sur-Marne traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Bonneuil-sur-Marne ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94011', 'Bonneuil-sur-Marne'), wiki('Bonneuil-sur-Marne', 'logement, logement social, quartiers, rénovation urbaine, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
