@@ -894,6 +894,99 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94003', 'Arcueil'), wiki('Arcueil', 'logement, cités HLM, quartiers, RER B, ligne 15, Vache-Noire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Boissy-Saint-Léger (94470) ═══ (28/11/2026) Sources lues : geo.api (94004 : 17 325 hab., 891,55 ha), Wikipédia
+  // « Boissy-Saint-Léger » (population triplée à partir des années 1960 avec les grands ensembles au nord de la gare RER ;
+  // Haie Griselle 2 480 logements, près de 5 000 habitants, quartier prioritaire ; Haie Griselle et Hêtraie plus de 4 000
+  // habitants en 2020 ; RER A, bus Marne et Seine, Noctilien ; château de Grosbois, château du Piple, lycée Bernard-Palissy).
+  'boissy-saint-leger': {
+    maj: '2026-11-28',
+    accroche: 'Une grande cité au nord de la gare, le terminus du RER A, un vieux bourg et beaucoup de pavillons : à Boissy-Saint-Léger, les punaises de lit ne se traitent pas de la même façon d’un quartier à l’autre. Nous intervenons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Boissy-Saint-Léger (94470) : de la Haie Griselle aux pavillons',
+      paras: [
+        'Boissy-Saint-Léger compte **17 325 habitants** sur **8,9 km²** (Insee). Sa population a **triplé** à partir des années 1960 avec la construction de **grands ensembles** au nord de la gare du **RER A**. La seule cité de la **Haie Griselle** compte **2 480 logements** et près de **5 000 habitants**, soit plus d’un habitant sur quatre. Le reste de la ville est fait du **vieux bourg** et de quartiers de **pavillons**.',
+        'Cette double physionomie change tout pour un traitement : en cité, les punaises passent d’un logement à l’autre et le **bailleur** doit être dans la boucle ; en pavillon, elles colonisent plusieurs chambres et il faut inspecter toute la maison. L’Anses range d’ailleurs le fait de vivre en **appartement** et d’être **locataire** parmi les facteurs de risque d’infestation.',
+        'Notre **société de désinsectisation** intervient à Boissy-Saint-Léger depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande : **cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé, selon votre logement.',
+        'Nos autres pages pour la ville : [dératisation à Boissy-Saint-Léger](/deratisation/boissy-saint-leger), [souris à Boissy-Saint-Léger](/souris/boissy-saint-leger), [fourmis à Boissy-Saint-Léger](/fourmis/boissy-saint-leger), [chenilles processionnaires à Boissy-Saint-Léger](/chenilles-processionnaires/boissy-saint-leger).',
+      ],
+    },
+    chiffres: [
+      { valeur: '2 480', texte: 'logements et près de 5 000 habitants à la cité de la Haie Griselle, quartier prioritaire : en immeuble, les punaises passent par les gaines et les paliers.', source: wiki('Boissy-Saint-Léger', 'Haie Griselle, quartier prioritaire') },
+      { valeur: '× 3', texte: 'la population a triplé à partir des années 1960 avec les grands ensembles au nord de la gare du RER A.', source: wiki('Boissy-Saint-Léger', 'histoire, grands ensembles') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Boissy-Saint-Léger : nos interventions, de la gare au vieux bourg',
+      intro: 'Des cités de la **Haie Griselle** et de la **Hêtraie** au **vieux bourg**, de la **gare du RER A** aux rues de **pavillons** et aux lisières de **Grosbois** : voici comment nous traitons les punaises de lit dans chaque secteur de Boissy.',
+      zones: [
+        {
+          nom: 'La Haie Griselle et la Hêtraie',
+          texte: 'Au nord de la gare, ces deux cités des années 1960 comptent **plus de 4 000 habitants**. Les logements partagent **paliers**, **gaines techniques** et **colonnes** : quand un appartement est touché, les voisins le sont souvent aussi. Locataire, prévenez votre **bailleur par écrit** avec photos ; c’est à lui de faire traiter, et un traitement **coordonné** des logements voisins évite les retours.',
+          photo: { src: '/villes/boissy-saint-leger/haie-griselle-place-des-erables.jpg', alt: 'Place des Érables, cité de la Haie Griselle à Boissy-Saint-Léger', legende: 'La **place des Érables**, à la Haie Griselle : en cité, un traitement coordonné avec le bailleur est le plus efficace.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Place_%C3%89rables_-_Boissy-Saint-L%C3%A9ger_(FR94)_-_2022-05-06_-_1.jpg' },
+        },
+        {
+          nom: 'La gare du RER A et le parvis',
+          texte: 'Boissy-Saint-Léger est le **terminus** d’une branche de la **ligne A du RER**. Chaque jour, des milliers de voyageurs y passent, et des immeubles bordent le parvis. Les punaises de lit ne volent pas et ne sautent pas : elles voyagent dans les **sacs**, les **valises** et les **vêtements**. Dans les petits appartements autour de la gare, un **studio** se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/boissy-saint-leger/parvis-gare-rer-a.jpg', alt: 'Le parvis de la gare de Boissy-Saint-Léger', legende: 'Le **parvis de la gare**, au terminus du RER A : autour, des immeubles où nous traitons studios et appartements.', credit: 'Bmazerolles', licence: 'CC BY-SA 4.0', page: W + 'Gare_de_Boissy-St-Leger_-_parvis.jpg' },
+        },
+        {
+          nom: 'Le vieux bourg et l’église Saint-Léger',
+          texte: 'Autour de l’**église Saint-Léger**, de la mairie et du **château du Piple**, le bourg ancien garde des maisons en pierre aux **parquets**, **plinthes** et **boiseries** anciens. Ces fentes sont des cachettes idéales pour les œufs : nous traitons fente par fente à la **vapeur sèche**, et la literie par **cryogénie**.',
+          photo: { src: '/villes/boissy-saint-leger/eglise-saint-leger.jpg', alt: 'L’église Saint-Léger de Boissy-Saint-Léger', legende: 'L’**église Saint-Léger**, au cœur du vieux bourg : un bâti ancien aux planchers et boiseries riches en fentes.', credit: 'FGarg', licence: 'CC0', page: W + 'IMG_4607_(Eglise_Boissy).JPG' },
+        },
+        {
+          nom: 'Les quartiers pavillonnaires',
+          texte: 'Dans les rues de **pavillons**, les punaises s’installent d’abord dans la chambre principale, puis gagnent la **chambre d’amis**, le **canapé-lit** du salon et les **chambres d’enfants**. Nous inspectons toutes les pièces où l’on dort, et souvent la voiture si elle sert à transporter des affaires. Pour une maison, le prix est donné sur **devis gratuit** avant de venir.',
+          photo: { src: '/villes/boissy-saint-leger/rue-stephanie-pavillons.jpg', alt: 'Une rue de pavillons à Boissy-Saint-Léger', legende: 'La **rue Stéphanie** : dans une maison, nous inspectons toutes les pièces où l’on dort avant de traiter.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_St%C3%A9phanie_-_Boissy-Saint-L%C3%A9ger_(FR94)_-_2022-05-06_-_1.jpg' },
+        },
+        {
+          nom: 'Le sud de la commune et les lisières de Grosbois',
+          texte: 'Au sud, le **domaine de Grosbois** occupe une grande partie du territoire. Les maisons familiales en lisière accueillent souvent de la **famille** ou des **amis** de passage : une valise posée sur un lit suffit à introduire des punaises. Au retour d’un séjour ou après une visite, inspectez les coutures du matelas et lavez le linge à **60 °C** en cas de doute.',
+          photo: { src: '/villes/boissy-saint-leger/chateau-de-grosbois.jpg', alt: 'Le château de Grosbois à Boissy-Saint-Léger', legende: 'Le **château de Grosbois** : en lisière du domaine, des maisons familiales où les punaises arrivent avec les valises.', credit: 'Thesupermat', licence: 'CC BY-SA 3.0', page: W + 'Boissy-Saint-L%C3%A9ger_-_Ch%C3%A2teau_de_Grosbois_-_003.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Boissy-Saint-Léger en pratique : RER A, cité, lycée et locataires',
+      paras: [
+        'Au **terminus de la ligne A du RER**, Boissy-Saint-Léger est aussi desservie par les bus du réseau **Marne et Seine** et, la nuit, par le **Noctilien**. Une valise posée sur un siège, un sac au sol : c’est ainsi que les punaises voyagent. Gardez votre sac sur les genoux, et au retour d’un trajet ou d’un voyage, lavez le linge à **60 °C** ou passez-le au sèche-linge ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'La **Haie Griselle** est classée **quartier prioritaire de la politique de la ville**. Pour les locataires, la règle est simple : la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec photos et dates, et demandez la vérification des logements voisins ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans une cité, les premières 48 heures comptent. **Photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, fermez les sacs et **ne dormez pas ailleurs** : vous emporteriez les punaises dans une autre pièce ou chez un proche. Prévenez vos **voisins de palier** : un traitement isolé, dans un seul logement, échoue souvent ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Le **lycée Bernard-Palissy** accueille chaque jour des élèves de Boissy et des communes voisines. Une punaise peut voyager dans un **cartable** ou un **sac de sport**, sans que l’établissement soit en cause. Si votre enfant revient avec des piqûres alignées, inspectez d’abord **son lit** et sa chambre : c’est là que se trouve le foyer, pas en classe.',
+        'Dans les **pavillons**, le piège classique est la **chambre d’amis** ou le **canapé-lit** après la visite d’un proche, et le **meuble d’occasion** acheté sur une brocante ou en ligne. Inspectez les coutures, les jointures et le dessous d’un meuble avant de le rentrer, et refusez un matelas d’occasion ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Boissy-Saint-Léger ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Sucy-en-Brie**, **Limeil-Brévannes**, **Bonneuil-sur-Marne**, **Villecresnes** et **Marolles-en-Brie** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Boissy-Saint-Léger', '94470'),
+    cas: PU_CAS('à Boissy-Saint-Léger', '94470', { t: 'Appartement en cité, voisins touchés', x: 'À la Haie Griselle ou à la Hêtraie, nous intervenons souvent dans un appartement alors que le palier est touché. Nous traitons le logement en **2 passages**, remettons une **attestation** au locataire et au bailleur, et indiquons les logements voisins à faire vérifier pour éviter un retour.' }),
+    quiPaie: PU_QUI_PAIE('à Boissy-Saint-Léger', 'Boissy-Saint-Léger', [['sucy-en-brie', 'Sucy-en-Brie'], ['limeil-brevannes', 'Limeil-Brévannes'], ['bonneuil-sur-marne', 'Bonneuil-sur-Marne'], ['villecresnes', 'Villecresnes'], ['marolles-en-brie', 'Marolles-en-Brie'], ['creteil', 'Créteil']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Boissy-Saint-Léger ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un grand appartement ou un pavillon, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Boissy-Saint-Léger ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'J’habite à la Haie Griselle : qui doit payer le traitement ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates, et demandez la vérification des logements voisins ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Mes voisins de palier ont des punaises : vais-je en avoir ?', a: 'Le risque existe : en immeuble, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, posez des bandes adhésives double face au pied du lit, et prévenez le bailleur pour un traitement coordonné.' },
+      { q: 'Traitez-vous les pavillons à Boissy-Saint-Léger ?', a: 'Oui : nous inspectons toutes les pièces où l’on dort (chambres, chambre d’amis, canapé-lit), puis traitons en **2 passages**. Le prix d’une maison est donné sur devis gratuit, selon le nombre de chambres touchées.' },
+      { q: 'Peut-on ramener des punaises de lit par le RER A ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements, pas en sautant. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'Mon enfant revient du lycée avec des piqûres : que faire ?', a: 'Inspectez d’abord **son lit** : coutures du matelas, lattes, tête de lit. Le foyer est presque toujours à la maison. Lavez ses affaires à 60 °C et envoyez-nous une photo de ce que vous trouvez ([reconnaître les piqûres](/blog/piqures-de-punaises-de-lit)).' },
+      { q: 'Ma maison du vieux bourg a des parquets anciens : le traitement est-il différent ?', a: 'Il est plus minutieux : les punaises pondent dans les fentes des parquets et des plinthes. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'La mairie de Boissy-Saint-Léger traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si je pars quelques semaines ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les bombes du commerce suffisent-elles ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Boissy-Saint-Léger ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En cité, nous vous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94004', 'Boissy-Saint-Léger'), wiki('Boissy-Saint-Léger', 'grands ensembles, Haie Griselle, RER A, patrimoine'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
