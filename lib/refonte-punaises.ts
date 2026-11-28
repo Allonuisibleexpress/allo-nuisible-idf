@@ -1551,6 +1551,101 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94021', 'Chevilly-Larue'), wiki('Chevilly-Larue', 'logement, quartiers, quartier prioritaire, ligne 14, T7, marché de Rungis'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Choisy-le-Roi (94600) ═══ (29/11/2026) Sources lues : geo.api (94022 : 45 946 hab., 542,14 ha), Wikipédia
+  // « Choisy-le-Roi » (seule commune de la petite couronne, avec Paris, des deux côtés de la Seine ; dalle avec tours de
+  // l'Église 88 m, de la Seine 81 m, du Parc 68 m, huit autres immeubles de plus de 50 m, tous de logement sauf la tour Orix ;
+  // secteur Barbusse, au nord de l'avenue Jean-Jaurès, quartier prioritaire ; RER C, RER D sans arrêt depuis 2013 ; T9 depuis
+  // le 10 avril 2021 ; Gondoles, parc et ferme pédagogique ; quartier des Navigateurs ; Hautes-Bornes). Photos ajoutées :
+  // hôtel de ville (carte postale ancienne, domaine public), parc des Gondoles (1quidam, domaine public).
+  'choisy-le-roi': {
+    maj: '2026-11-29',
+    accroche: 'Des tours de plus de 80 mètres sur la dalle, un grand quartier prioritaire, le RER C et le tramway T9, deux rives de la Seine : à Choisy-le-Roi, les punaises de lit passent facilement d’un logement à l’autre. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Choisy-le-Roi (94600) : une ville de tours sur les deux rives',
+      paras: [
+        'Choisy-le-Roi compte **45 946 habitants** sur **5,4 km²** (Insee), soit près de **8 500 habitants au km²**. C’est, avec Paris, la **seule commune de la petite couronne** à s’étendre des deux côtés de la **Seine**. Sur la **dalle**, trois tours atteignent **88, 81 et 68 mètres**, et la ville compte **huit autres immeubles de plus de 50 mètres**, presque tous consacrés au logement.',
+        'Dans une tour, une punaise de lit ne reste pas forcément chez vous : elle longe les **plinthes**, passe par les **gaines techniques** et les **colonnes** qui relient les étages, et peut gagner l’appartement voisin, au-dessus ou au-dessous. L’Anses range d’ailleurs le fait de vivre en appartement et d’être locataire parmi les facteurs de risque d’infestation.',
+        'Notre **société de désinsectisation** intervient à Choisy-le-Roi depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Choisy-le-Roi](/deratisation/choisy-le-roi), [souris à Choisy-le-Roi](/souris/choisy-le-roi), [fourmis à Choisy-le-Roi](/fourmis/choisy-le-roi).',
+      ],
+    },
+    chiffres: [
+      { valeur: '11', texte: 'immeubles de plus de 50 mètres à Choisy, dont la tour de l’Église (88 m) : dans une tour, les gaines relient les étages et les punaises circulent.', source: wiki('Choisy-le-Roi', 'logement, immeubles de grande hauteur') },
+      { valeur: '8 500', texte: 'habitants au km² environ (45 946 habitants sur 5,4 km²) : plus la densité est forte, plus les punaises passent d’un logement à l’autre.', source: geo('94022', 'Choisy-le-Roi') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Choisy-le-Roi : nos interventions, d’une rive à l’autre',
+      intro: 'De la **dalle** et ses tours au quartier **Barbusse**, de la **gare du RER C** aux **Gondoles**, sur la rive droite : voici ce que nous voyons sur le terrain à Choisy-le-Roi, secteur par secteur.',
+      zones: [
+        {
+          nom: 'Barbusse, quartier prioritaire',
+          texte: 'Au nord de l’**avenue Jean-Jaurès**, le secteur **Barbusse** est classé **quartier prioritaire**. Les logements partagent **paliers**, **gaines** et **colonnes** : quand un appartement est touché, les voisins le sont souvent aussi. Locataire, prévenez votre **bailleur par écrit**, avec photos et dates : c’est à lui de faire traiter, et un traitement **coordonné** des logements voisins évite les retours.',
+          photo: { src: '/villes/choisy-le-roi/square-salvador-allende-barbusse.jpg', alt: 'Le square Salvador-Allende, quartier Barbusse à Choisy-le-Roi', legende: 'Le **square Salvador-Allende**, quartier Barbusse : en habitat collectif, un traitement coordonné avec le bailleur évite les retours.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Square_Salvador_Allende_-_Choisy-le-Roi_(FR94)_-_2022-04-07_-_1.jpg' },
+        },
+        {
+          nom: 'La dalle, ses tours et le centre',
+          texte: 'Sur la **dalle**, les tours **de l’Église**, **de la Seine** et **du Parc** comptent des dizaines d’étages de logements. Dans une tour, les **gaines techniques** relient tous les niveaux : si les piqûres reviennent après un traitement, prévenez le **syndic** ou le **bailleur** pour faire vérifier les logements du dessus et du dessous. Autour du **parc de la mairie**, immeubles et copropriétés plus anciens se traitent appartement par appartement.',
+          photo: { src: '/villes/choisy-le-roi/hotel-de-ville.jpg', alt: 'L’hôtel de ville de Choisy-le-Roi sur une carte postale ancienne', legende: 'L’**hôtel de ville** sur une carte postale ancienne : aujourd’hui, autour du parc de la mairie, la dalle et ses tours de logements.', credit: 'carte postale ancienne', licence: 'Domaine public', page: W + 'H%C3%B4tel_de_Ville,_Choisy-le-Roi.jpg' },
+        },
+        {
+          nom: 'La gare du RER C et le tramway T9',
+          texte: 'La gare de **Choisy-le-Roi**, sur le **RER C**, met Austerlitz et Saint-Michel à quelques minutes, et le **tramway T9** relie la ville à Paris et à Orly depuis 2021. Autour, beaucoup de **studios** et de petits appartements : un studio se traite **dès 290 € TTC**, deux passages compris. Les punaises voyagent dans les **sacs** et les **valises**, jamais en sautant.',
+          photo: { src: '/villes/choisy-le-roi/gare-rer-c.jpg', alt: 'La gare de Choisy-le-Roi sur la ligne C du RER', legende: 'La **gare de Choisy-le-Roi**, RER C : autour, studios et petits appartements où nous intervenons souvent.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Gare_Choisy_Roi_1.jpg' },
+        },
+        {
+          nom: 'Les bords de Seine',
+          texte: 'Choisy s’étend sur les **deux rives de la Seine**, reliées par le pont de Choisy. Le long des quais, immeubles récents et maisons anciennes se côtoient. Dans le bâti ancien, **parquets**, **plinthes** et **boiseries** offrent beaucoup de fentes aux punaises : nous les traitons fente par fente à la **vapeur sèche**, et la literie par **cryogénie**.',
+          photo: { src: '/villes/choisy-le-roi/quai-des-gondoles.jpg', alt: 'Le quai des Gondoles à Choisy-le-Roi', legende: 'Le **quai des Gondoles**, au bord de la Seine : immeubles récents et maisons anciennes aux planchers à traiter fente par fente.', credit: '1quidam', licence: 'CC BY-SA 3.0', page: W + 'Quai_des_Gondoles_de_Choisy-le-Roi.JPG' },
+        },
+        {
+          nom: 'Les Gondoles et la rive droite',
+          texte: 'Sur la **rive droite**, le quartier des **Gondoles**, avec son parc et sa **ferme pédagogique**, mêle résidences et pavillons, à quelques minutes de Créteil. Dans les familles, **chambres d’enfants**, **lits superposés** et **canapés-lits** sont les premiers endroits à inspecter quand les piqûres apparaissent, et nous les traitons **sans produit**.',
+          photo: { src: '/villes/choisy-le-roi/parc-des-gondoles.jpg', alt: 'Allées fleuries du parc des Gondoles à Choisy-le-Roi', legende: 'Le **parc des Gondoles**, sur la rive droite : autour, résidences et maisons familiales.', credit: '1quidam', licence: 'Domaine public', page: W + 'Parc_des_Gondoles.JPG' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Choisy-le-Roi en pratique : RER C, T9, tours et locataires',
+      paras: [
+        'Choisy-le-Roi est desservie par le **RER C** et, depuis le **10 avril 2021**, par le **tramway T9**, qui relie la Porte de Choisy à Orly. Le **RER D** traverse aussi la commune, sans s’y arrêter. Des milliers de voyageurs passent chaque jour avec **sacs** et **valises** : les punaises de lit ne volent pas et ne sautent pas, elles voyagent avec nous. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Dans une **tour**, un traitement isolé échoue souvent quand plusieurs logements sont touchés. Si vous voyez des punaises chez vous, prévenez vos **voisins de palier**, ceux du **dessus** et du **dessous**, et le **gardien** : le bailleur ou le syndic doit organiser un traitement **coordonné**. Nous pouvons traiter plusieurs logements le même jour, avec une **attestation** pour chacun.',
+        '**Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec **photos** et **dates**, et gardez une copie. En copropriété, chaque propriétaire paie son lot, sauf si les **parties communes** sont touchées ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : vous emporteriez les punaises dans une autre pièce ou chez un proche ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Les **meubles et matelas d’occasion**, déposés au pied des tours ou achetés en ligne, sont une porte d’entrée fréquente : refusez un matelas récupéré, et inspectez coutures, jointures et dessous d’un meuble avant de le rentrer chez vous ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Choisy-le-Roi ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Vitry-sur-Seine**, **Thiais**, **Orly**, **Villeneuve-le-Roi**, **Créteil** et **Alfortville** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Choisy-le-Roi', '94600'),
+    cas: PU_CAS('à Choisy-le-Roi', '94600', { t: 'Appartement en tour, étages voisins touchés', x: 'À Choisy-le-Roi, nous intervenons souvent dans une tour où plusieurs étages sont touchés. Nous traitons chaque logement en **2 passages**, en coordination avec le **bailleur** ou le **syndic**, et remettons une **attestation** pour chacun, pour que les punaises ne reviennent pas par les gaines.' }),
+    quiPaie: PU_QUI_PAIE('à Choisy-le-Roi', 'Choisy-le-Roi', [['vitry-sur-seine', 'Vitry-sur-Seine'], ['thiais', 'Thiais'], ['orly', 'Orly'], ['villeneuve-le-roi', 'Villeneuve-le-Roi'], ['creteil', 'Créteil'], ['alfortville', 'Alfortville']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Choisy-le-Roi ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Choisy-le-Roi ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'J’habite une tour sur la dalle : les punaises peuvent-elles venir d’un autre étage ?', a: 'Oui : les **gaines techniques** relient les étages, et les punaises s’y déplacent. Si les piqûres reviennent, prévenez le bailleur ou le syndic pour faire vérifier les logements du dessus et du dessous.' },
+      { q: 'J’habite le quartier Barbusse : qui doit payer le traitement ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Pouvez-vous traiter plusieurs logements d’un même immeuble ?', a: 'Oui : à la demande du bailleur ou du syndic, nous traitons plusieurs logements le même jour, en **2 passages**, avec une **attestation** pour chacun. C’est la meilleure façon d’éviter les retours.' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER C ou le T9 ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'J’ai trouvé un matelas au pied de l’immeuble : puis-je le récupérer ?', a: 'Non : un matelas abandonné est souvent jeté justement parce qu’il est infesté. Ne récupérez ni matelas, ni sommier, ni canapé sans l’avoir inspecté de près ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).' },
+      { q: 'Traitez-vous les maisons des Gondoles ?', a: 'Oui : nous inspectons toutes les pièces où l’on dort (chambres, chambre d’amis, canapé-lit), puis traitons en **2 passages**. Le prix d’une maison est donné sur devis gratuit.' },
+      { q: 'La mairie de Choisy-le-Roi traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent vers les voisins. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Choisy-le-Roi ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour savoir quels logements d’une tour sont touchés, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94022', 'Choisy-le-Roi'), wiki('Choisy-le-Roi', 'logement, tours, quartier prioritaire, RER C, T9'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
