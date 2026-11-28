@@ -141,7 +141,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
   const generalesFaq = v.faq.filter((f) => !v.faq.slice(0, v.faq.length - 2).includes(f))
   const faqBase = [...v.faq.slice(0, v.faq.length - 2), generalesFaq[rang % generalesFaq.length], saisonVille('punaises', v.slug)]
   // 18/11/2026 : 8 questions par page, les nouvelles construites sur les données locales de la ville (lib/faq-locale.ts)
-  const faq = r ? [...r.faq, ...faqLongueTrainePunaises(v.slug, v.a)] : [...faqBase, ...faqLocalePunaises(v, faqBase)]
+  const faq = r ? [...r.faq, ...(r.faqComplete ? [] : faqLongueTrainePunaises(v.slug, v.a))] : [...faqBase, ...faqLocalePunaises(v, faqBase)]
   // Réponses des pages refondues avec **gras** et [liens](/url) : texte brut pour Google et pour l'affichage de la FAQ
   const brut = (s: string) => s.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
   const enBref = [enBrefComplet[0], ...[...generales.slice(db), ...generales.slice(0, db)].slice(0, 3)]
