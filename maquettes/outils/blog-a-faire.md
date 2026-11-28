@@ -9,10 +9,10 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 28/11 cafards-appartement-causes-solutions
 - [x] 28/11 oeufs-punaises-de-lit-reconnaitre-eliminer
 - [x] 28/11 punaises-de-lit-faut-il-jeter-son-matelas
+- [x] 28/11 preparer-logement-traitement-punaises-de-lit (Préparer son logement avant un traitement contre les punaises de lit)
+- [x] 28/11 punaises-de-lit-combien-de-temps-pour-s-en-debarrasser (Punaises de lit : combien de temps pour s'en débarrasser ?)
 
 ## À faire (priorité haute)
-- [ ] Préparer son logement avant un traitement contre les punaises de lit
-- [ ] Punaises de lit : combien de temps pour s'en débarrasser ?
 - [ ] Pourquoi les punaises de lit reviennent après un traitement
 - [ ] Punaise de lit : à quoi ça ressemble (taille, couleur, photos)
 - [ ] Taches noires sur les draps : punaises de lit ?
