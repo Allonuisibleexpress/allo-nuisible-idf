@@ -163,7 +163,7 @@ const SCHEMA_FRELONS = schemaService({
   ],
 }, '/services/guepes-frelons', FAQ_TOUT)
 
-export default function GuêpesFrelonsPage({ secteur }: { secteur?: Secteur }) {
+export default function GuêpesFrelonsPage({ secteur, apres }: { secteur?: Secteur; apres?: React.ReactNode }) {
   const [modalOpen, setModalOpen] = useState(false)
   const openModal = () => setModalOpen(true)
   const closeModal = () => setModalOpen(false)
@@ -349,6 +349,7 @@ export default function GuêpesFrelonsPage({ secteur }: { secteur?: Secteur }) {
         </section>
 
         {secteur && <ChoixSecteur secteur={secteur} />}
+        {apres}
 
         {/* Vidéos de chantier juste sous le haut de page (19/11/2026) */}
         <VideosEnHaut videos={FRELONS_VIDEOS.map((v) => ({ src: v.src, legende: v.legende, poster: v.poster }))} titre="Nos nids de frelons et de guêpes en vidéo" />

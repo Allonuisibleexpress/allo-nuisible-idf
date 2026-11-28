@@ -1,4 +1,5 @@
 import { parNom } from '@/lib/tri-villes'
+import UrgenceNuisible, { familleDepuisBase } from '@/components/UrgenceNuisible'
 import { filDepartement } from '@/lib/departements-services'
 import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from 'lucide-react'
 import { VILLES_PUCES } from '@/lib/villes-puces'
@@ -291,6 +292,8 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
         <TarifsVille titre={`${profil.tarifsTitre(v.a)}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''}${(premierPrix(c.enBref) ?? PRIX_DEPART[sl]) ? ` : dès ${premierPrix(c.enBref) ?? PRIX_DEPART[sl]}` : ''}`} intro={profil.tarifsIntro} lignes={profil.tarifs}
           note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur nos traitements, devis gratuit.`} />
 
+        {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés, 3 versions par paragraphe) */}
+        {familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
         {avisLocaux.length > 0 && <AvisGoogle ordre={avisLocaux} />}
         <AvisDefilants depart={rang + 3} />
         <GalerieChantiersVille famille={profil.famille} slug={v.slug} a={v.a} />
@@ -462,7 +465,7 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
         {/* ── GUIDES ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Nos guides pour tout comprendre</h2>
+            <h2 className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Nos guides : {c.titre.toLowerCase()}, traitement et prévention</h2>
             <div className="grid sm:grid-cols-3 gap-3">
               {c.guides.map((g) => (
                 <a key={g.href} href={g.href} className="group rounded-xl p-5 transition-colors hover:bg-white/[0.06]" style={card}>

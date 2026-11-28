@@ -1,6 +1,7 @@
 // Pages « prix par nuisible » (/tarifs/[nuisible], 20/11/2026). Contenu dans lib/prix-nuisibles/.
 // Seuls les prix de /tarifs sont affichés (« dès X € » ou « sur devis »). Voir lib/prix-nuisibles/types.ts.
 import { notFound } from 'next/navigation'
+import UrgenceNuisible, { type FamilleUrgence } from '@/components/UrgenceNuisible'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
@@ -203,6 +204,10 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           </div>
         </section>
 
+        {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés) ; dératisation : déjà couverte */}
+        {(({ 'punaises-de-lit': 'punaises', cafards: 'cafards', puces: 'puces', fourmis: 'fourmis', acariens: 'acariens', anthrenes: 'anthrenes', 'chenilles-processionnaires': 'chenilles', 'guepes-frelons': 'frelons' }) as Record<string, FamilleUrgence>)[p.slug] && (
+          <UrgenceNuisible famille={(({ 'punaises-de-lit': 'punaises', cafards: 'cafards', puces: 'puces', fourmis: 'fourmis', acariens: 'acariens', anthrenes: 'anthrenes', 'chenilles-processionnaires': 'chenilles', 'guepes-frelons': 'frelons' }) as Record<string, FamilleUrgence>)[p.slug]} slug={`tarifs-${p.slug}`} a="en Île-de-France" variante={2} />
+        )}
         {/* Nos engagements prix */}
         <section className="px-4 py-14" style={{ background: '#0d0d0d' }}>
           <div className="max-w-5xl mx-auto">

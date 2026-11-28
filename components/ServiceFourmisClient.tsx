@@ -66,7 +66,7 @@ const SCHEMA_FOURMIS = schemaService({
   ],
 }, '/services/fourmis', FAQ_FOURMIS_TOUT)
 
-export default function FourmisPage({ secteur }: { secteur?: Secteur }) {
+export default function FourmisPage({ secteur, apres }: { secteur?: Secteur; apres?: React.ReactNode }) {
   const [modalOpen, setModalOpen] = useState(false)
   const [floatVisible, setFloatVisible] = useState(false)
 
@@ -235,6 +235,7 @@ export default function FourmisPage({ secteur }: { secteur?: Secteur }) {
         </section>
 
         {secteur && <ChoixSecteur secteur={secteur} />}
+        {apres}
 
         {/* ══════════════════ GARANTIE 1 AN ══════════════════ */}
         <section className="reveal" style={{ background: '#141414', padding: '52px 16px' }}>

@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import UrgenceNuisible, { type FamilleUrgence } from '@/components/UrgenceNuisible'
 import { usePathname } from 'next/navigation'
 import FaqLien from '@/components/FaqLien'
 import { FICHE_GOOGLE_URL } from '@/lib/avis-google'
@@ -86,6 +87,7 @@ export interface ServiceData {
   contenu?: ContenuFamille
   // Bloc libre affiché après le déroulé de l'intervention (ex. infographie du cycle des punaises, 11/11/2026)
   apresProcess?: React.ReactNode
+  urgenceSection?: FamilleUrgence // 28/11/2026 : section urgence, traitement, société, exterminateur
   // Bloc affiché juste sous le haut de page (ex. choix du nuisible sur la page Écologique)
   apresHero?: React.ReactNode
   secteur?: Secteur // « Vous souhaitez une intervention dans votre secteur ? » : département puis ville
@@ -416,6 +418,7 @@ export default function ServicePageTemplate({ data }: { data: ServiceData }) {
 
         {/* ── TABLEAU COMPARATIF ── */}
         {data.apresProcess}
+        {data.urgenceSection && <UrgenceNuisible famille={data.urgenceSection} slug={`service-${data.urgenceSection}`} a="en Île-de-France" variante={0} />}
         {data.contenu && <ContenuNuisible data={data.contenu} slug="ile-de-france" a="en Île-de-France" nom="Île-de-France" partie={1} />}
         {data.methodes && !data.contenu && <MethodesDetaillees bloc={data.methodes} />}
 

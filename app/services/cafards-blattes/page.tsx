@@ -77,5 +77,5 @@ export const metadata = pageMetadata({
 })
 
 export default function CafardsPage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/cafards-blattes') }} />
+  return <ServicePageTemplate data={{ ...data, urgenceSection: 'cafards', secteur: secteurService('/services/cafards-blattes') }} />
 }

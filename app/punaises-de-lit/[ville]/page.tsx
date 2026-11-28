@@ -1,4 +1,5 @@
 import { parNom } from '@/lib/tri-villes'
+import UrgenceNuisible from '@/components/UrgenceNuisible'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { notFound } from 'next/navigation'
 import MaillageVille from '@/components/MaillageVille'
@@ -281,10 +282,13 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
           </section>
         )}
 
+        {/* 28/11/2026 : urgence, traitement, société de désinsectisation, exterminateur (mots-clés demandés) */}
+        <UrgenceNuisible famille="punaises" slug={v.slug} a={v.a} cp={codePostal(v.slug)} />
+
         {/* ── GUIDES DU BLOG ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Nos guides pour tout comprendre</h2>
+            <h2 className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Nos guides punaises de lit : traitement, piqûres et prévention</h2>
             <div className="grid sm:grid-cols-3 gap-3">
               {v.guides.map((g) => (
                 <a key={g} href={`/blog/${g}`} className="group rounded-xl p-5 transition-colors hover:bg-white/[0.06]" style={card}>
