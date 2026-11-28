@@ -55,7 +55,7 @@ export const PU_CAS = (a: string, cp: string, local: { t: string; x: string }) =
     local,
     { t: 'Retour de voyage, valise, meuble d’occasion', x: 'La cause la plus fréquente : des punaises rapportées dans une valise, un sac ou un meuble acheté d’occasion. Voir [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit).' },
     { t: 'Location courte durée, hôtel, résidence', x: 'Pour un hôte ou un hôtelier, chaque nuit compte : traitement rapide, discret, attestation pour la plateforme ou l’assurance. Voir [punaises de lit en location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree).' },
-    { t: 'Personne âgée, enfants, personne fragile', x: 'Nous privilégions alors la **cryogénie** et la **vapeur sèche**, sans produit sur la literie, comme dans [notre intervention auprès d’une personne âgée à Ivry-sur-Seine](/blog/punaises-de-lit-ivry-sur-seine-personne-agee).' },
+    ...(/âgée/i.test(local.t) ? [] : [{ t: 'Personne âgée, enfants, personne fragile', x: 'Nous privilégions alors la **cryogénie** et la **vapeur sèche**, sans produit sur la literie, comme dans [notre intervention auprès d’une personne âgée à Ivry-sur-Seine](/blog/punaises-de-lit-ivry-sur-seine-personne-agee).' }]),
     { t: 'Immeuble touché, voisins infestés', x: 'Quand plusieurs logements sont touchés, un traitement isolé tient mal : nous travaillons avec le **syndic** ou le **bailleur** pour traiter les logements voisins et les parties communes.' },
   ],
 })
@@ -258,6 +258,95 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Que se passe-t-il si les punaises reviennent après le traitement ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. Dans un immeuble, nous vous conseillons aussi sur les logements voisins à faire vérifier.' },
     ],
     sources: [geo('94080', 'Vincennes'), wiki('Vincennes', 'densité, quartiers, logement, ligne 1, RER A, jardins, place Diderot'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
+  // ═══ Ivry-sur-Seine (94200) ═══ (28/11/2026) Sources lues : geo.api (94041), Wikipédia « Ivry-sur-Seine » (6 quartiers,
+  // propriétaires 30,6 %, HLM 30,6 % en 2019, Renaudie et Gailhoustet, Jeanne-Hachette, HBM de l'Insurrection, hôpital
+  // Charles-Foix AP-HP spécialisé en gériatrie, ex-hospice 1873 renommé 1976, métro 7, RER C, tramway 9 en avril 2021).
+  'ivry-sur-seine': {
+    maj: '2026-11-28',
+    accroche: 'Immeubles en étoile de Renaudie, habitations à bon marché, quartier neuf d’Ivry Confluences, hôpital gériatrique Charles-Foix : à Ivry-sur-Seine, nous traitons les punaises de lit dans tous les types de logements, y compris chez les personnes âgées, sans produit chimique quand il le faut.',
+    societe: {
+      titre: 'Société de désinsectisation à Ivry-sur-Seine (94200) : une ville de locataires, des logements très variés',
+      paras: [
+        'Ivry-sur-Seine compte **65 064 habitants** sur **6,1 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, seuls **30,6 % des habitants sont propriétaires** de leur logement, contre 45,1 % pour le Val-de-Marne, et la ville comptait **8 813 logements HLM** en 2019. Or l’Anses range le fait d’être **locataire** et de vivre en **appartement** parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'Notre **société de désinsectisation** est installée à Saint-Maurice, de l’autre côté de la Seine : nous intervenons à Ivry **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**. À Ivry, nous avons traité en urgence l’appartement d’une **dame âgée** face à une **énorme infestation** : hospitalisée après des piqûres répétées, elle ne devait pas être exposée aux produits chimiques, et nous avons traité **sans insecticide** ([l’intervention en vidéo](/blog/punaises-de-lit-ivry-sur-seine-personne-agee)).',
+        'Nos autres pages pour la ville : [dératisation à Ivry-sur-Seine](/deratisation/ivry-sur-seine), [cafards à Ivry-sur-Seine](/cafards/ivry-sur-seine), [souris à Ivry-sur-Seine](/souris/ivry-sur-seine), [puces à Ivry-sur-Seine](/puces/ivry-sur-seine), [acariens à Ivry-sur-Seine](/acariens/ivry-sur-seine).',
+      ],
+    },
+    chiffres: [
+      { valeur: '30,6 %', texte: 'seulement des habitants d’Ivry-sur-Seine sont propriétaires de leur logement (45,1 % dans le Val-de-Marne) : une ville de locataires.', source: wiki('Ivry-sur-Seine', 'logement, d’après l’Insee') },
+      { valeur: '8 813', texte: 'logements HLM à Ivry-sur-Seine en 2019, soit 30,6 % des résidences principales : en habitat collectif, les punaises passent d’un logement à l’autre.', source: wiki('Ivry-sur-Seine', 'logement social, d’après l’Insee') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Ivry-sur-Seine : nos interventions, quartier par quartier',
+      intro: 'Ivry-sur-Seine est organisée en **six quartiers** : Centre-ville, Ivry-Port, Louis-Bertrand-Mirabeau-Sémard, Marat-Parmentier, Monmousseau-Vérollot et Petit-Ivry. Des terrasses de Renaudie aux résidences neuves d’Ivry Confluences, chaque type de logement a ses cachettes.',
+      zones: [
+        {
+          nom: 'Le Centre-ville et les immeubles de Renaudie',
+          texte: 'Autour de la mairie et du centre commercial **Jeanne-Hachette**, les immeubles en étoile de **Jean Renaudie** et **Renée Gailhoustet**, construits dans les années 1970, imbriquent les logements les uns dans les autres : terrasses, coursives, murs partagés en tous sens. Une infestation peut y gagner plusieurs logements voisins. Nous traitons le logement touché et conseillons le **bailleur** sur les appartements contigus à vérifier.',
+          photo: { src: '/villes/ivry-sur-seine/centre-ville-renaudie.jpg', alt: 'La mairie d’Ivry-sur-Seine et les immeubles du centre-ville', legende: 'La mairie et le **centre-ville d’Ivry** : des logements imbriqués, où les punaises peuvent gagner les appartements voisins.', credit: 'H4stings', licence: 'CC BY-SA 4.0', page: W + 'Mairie_d%27Ivry_et_centre_ville.jpg' },
+        },
+        {
+          nom: 'Les habitations à bon marché et le logement social',
+          texte: 'Les **habitations à bon marché** de l’Insurrection et les nombreuses résidences sociales de la ville partagent **paliers**, **gaines** et **colonnes techniques**. Pour les locataires, c’est au **bailleur** de faire traiter : prévenez-le par écrit, avec photos. Quand plusieurs logements sont touchés, un traitement coordonné de la cage d’escalier évite les retours.',
+          photo: { src: '/villes/ivry-sur-seine/hbm-insurrection.jpg', alt: 'Les habitations à bon marché de l’Insurrection à Ivry-sur-Seine', legende: 'Les **habitations à bon marché de l’Insurrection** : en habitat collectif, paliers et gaines partagés facilitent le passage des punaises.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Habitations_Bon_March%C3%A9_Insurrection_-_Ivry-sur-Seine_(FR94)_-_2021-01-17_-_9.jpg' },
+        },
+        {
+          nom: 'L’hôpital Charles-Foix et les personnes âgées',
+          texte: 'L’**hôpital Charles-Foix**, de l’AP-HP, est spécialisé en **gériatrie** ; ancien hospice d’Ivry inauguré en 1873, il porte ce nom depuis 1976. Les personnes âgées sont parmi les plus exposées aux conséquences des punaises de lit : elles remarquent moins les piqûres, ne peuvent pas toujours préparer leur logement, et ne doivent pas être exposées aux produits. Nous intervenons alors **sans insecticide**, par **cryogénie** et **vapeur sèche**, et préparons le logement avec la famille.',
+          photo: { src: '/villes/ivry-sur-seine/hopital-charles-foix.jpg', alt: 'La cour principale et la chapelle de l’hôpital Charles-Foix à Ivry-sur-Seine', legende: 'L’**hôpital Charles-Foix**, spécialisé en gériatrie : chez les personnes âgées, nous traitons sans produit chimique.', credit: 'Poulpy', licence: 'CC BY-SA 3.0', page: W + 'H%C3%B4pital_Charles-Foix,_Ivry-sur-Seine_-_Main_Courtyard.jpg' },
+        },
+        {
+          nom: 'Ivry-Port et Ivry Confluences',
+          texte: 'Entre les voies ferrées et la Seine, l’ancien quartier industriel d’**Ivry-Port** se transforme avec **Ivry Confluences** : résidences neuves, nouveaux habitants, beaucoup d’**emménagements**. Un logement neuf n’est pas à l’abri : les punaises arrivent avec les **meubles**, les **matelas** et les **cartons** de déménagement. Inspectez le lit et le canapé dans les semaines qui suivent l’installation.',
+          photo: { src: '/villes/ivry-sur-seine/ivry-confluences.jpg', alt: 'Immeubles neufs d’Ivry Confluences', legende: '**Ivry Confluences**, quartier en pleine transformation : les punaises arrivent avec les meubles et les cartons des emménagements.', credit: 'Guillaume70', licence: 'CC BY-SA 4.0', page: W + 'Ivry_Confluences_Fabien_Gambetta.jpg' },
+        },
+        {
+          nom: 'Le métro 7, le RER C et le tramway 9',
+          texte: 'Ivry est desservie par la **ligne 7 du métro** (stations Pierre et Marie Curie et Mairie d’Ivry), la **ligne C du RER** et, depuis avril 2021, le **tramway 9**. Autour des stations, dans les quartiers **Marat-Parmentier** ou **Petit-Ivry**, beaucoup d’actifs et d’étudiants vivent en petits logements et se déplacent chaque jour : un sac posé sur un siège peut suffire à ramener des punaises.',
+          photo: { src: '/villes/ivry-sur-seine/station-mairie-d-ivry.jpg', alt: 'Le quai de la station Mairie d’Ivry de la ligne 7 du métro', legende: 'La station **Mairie d’Ivry**, terminus de la ligne 7 : les punaises voyagent dans les sacs et les vêtements.', credit: 'Idris2000', licence: 'CC BY-SA 4.0', page: W + 'Mairie_d%27Ivry_m%C3%A9tro_2022_01.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Ivry-sur-Seine en pratique : locataires, personnes âgées et déménagements',
+      paras: [
+        'Avec **près de 70 % de non-propriétaires**, Ivry est une ville où les questions de **qui paie** reviennent souvent. La règle est claire : la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État indique que le propriétaire paie la détection et la désinfestation. Locataire, prévenez votre bailleur par écrit dès les premiers signes, avec photos et dates ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Chez une **personne âgée**, une infestation peut passer inaperçue longtemps : piqûres moins visibles, linge moins souvent changé, difficulté à vider les placards. Si vous accompagnez un parent, inspectez son lit à la lampe : coutures du matelas, lattes, fauteuil, coussins. Nous adaptons les consignes de préparation avec la famille et traitons **sans produit**, comme lors de notre intervention filmée à Ivry, où les punaises avaient envahi le sol, le fauteuil et un coussin près d’un **lit médicalisé**.',
+        'Le quartier d’**Ivry Confluences** et les nombreuses rotations de locataires multiplient les **déménagements**. Un meuble ou un matelas d’occasion, un logement mal vérifié entre deux occupants : c’est souvent ainsi que les punaises arrivent. Avant de monter vos meubles, regardez les plinthes et la literie laissée sur place.',
+        'Enfin, Ivry est au contact de **Paris 13e**, de **Vitry-sur-Seine**, du **Kremlin-Bicêtre** et de **Villejuif**, où notre **entreprise de désinsectisation** intervient aussi chaque semaine. Si un proche ou un voisin est touché dans l’une de ces villes, notre **exterminateur de punaises de lit** peut coordonner les traitements pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Ivry-sur-Seine', '94200'),
+    cas: PU_CAS('à Ivry-sur-Seine', '94200', { t: 'Personne âgée, lit médicalisé, traitement sans produit', x: 'À Ivry, une dame âgée a dû être hospitalisée après des piqûres répétées : punaises sur le sol, le fauteuil et un coussin près de son **lit médicalisé**. Nous avons traité en urgence, **sans insecticide**, pour ne pas l’exposer aux produits. Le récit et la vidéo : [énorme infestation chez une personne âgée à Ivry-sur-Seine](/blog/punaises-de-lit-ivry-sur-seine-personne-agee).' }),
+    quiPaie: PU_QUI_PAIE('à Ivry-sur-Seine', 'Ivry-sur-Seine', [['vitry-sur-seine', 'Vitry-sur-Seine'], ['villejuif', 'Villejuif'], ['le-kremlin-bicetre', 'Le Kremlin-Bicêtre'], ['paris-13', 'Paris 13e'], ['charenton-le-pont', 'Charenton-le-Pont'], ['alfortville', 'Alfortville']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Ivry-sur-Seine ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand ou plusieurs logements d’une même résidence, le prix est donné sur devis gratuit, avant l’intervention, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Ivry-sur-Seine ?', a: 'Oui : notre base de Saint-Maurice est de l’autre côté de la Seine. Nous intervenons **7 jours sur 7**, en **urgence** si besoin, comme chez cette dame âgée d’Ivry que nous avons traitée rapidement. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19**.' },
+      { q: 'Mon parent âgé a des punaises de lit à Ivry : comment l’aider ?', a: 'Inspectez son lit, son fauteuil et ses coussins à la lampe, lavez draps et vêtements à 60 °C et appelez-nous : nous adaptons la préparation et traitons **sans produit**, par cryogénie et vapeur sèche, comme lors de [notre intervention filmée à Ivry](/blog/punaises-de-lit-ivry-sur-seine-personne-agee).' },
+      { q: 'Peut-on traiter les punaises autour d’un lit médicalisé ?', a: 'Oui. Nous traitons le matelas, le cadre, le fauteuil et le sol environnant à la **vapeur sèche** et par **cryogénie**, sans produit chimique, en coordination avec la famille ou les aidants.' },
+      { q: 'J’habite un logement HLM à Ivry : qui paie le traitement ?', a: 'Le **bailleur** : il doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989, article 6). Prévenez-le par écrit avec photos ; s’il ne réagit pas, le service Info logement indigne répond au **0806 706 806**.' },
+      { q: 'J’habite dans un immeuble de Renaudie : les punaises peuvent-elles venir des voisins ?', a: 'Oui : dans ces immeubles imbriqués, les logements partagent de nombreux murs. Si les piqûres reviennent, prévenez le bailleur pour faire vérifier les appartements contigus ; un traitement coordonné est le plus efficace.' },
+      { q: 'J’emménage à Ivry Confluences : comment éviter les punaises ?', a: 'Inspectez tout meuble ou matelas d’occasion avant de le monter, ne récupérez rien sur le trottoir, et surveillez votre lit les premières semaines. Si le logement était infesté à votre arrivée, c’est au propriétaire de le faire traiter.' },
+      { q: 'Peut-on attraper des punaises de lit dans le métro 7, le RER C ou le tram 9 ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie d’Ivry-sur-Seine traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, comme le service Info logement indigne au **0806 706 806**. Le traitement est à la charge du propriétaire ou de l’occupant, selon la situation.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm. Chez une personne âgée, regardez aussi le fauteuil et les coussins ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit : c’est notre choix chez les personnes fragiles. L’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce. Tout est dans [notre check-list](/blog/preparer-logement-traitement-punaises-de-lit) ; pour une personne âgée, organisez la préparation avec la famille ou les aidants.' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ou le fauteuil ?', a: 'Rarement : ils se traitent à la vapeur sèche ou par cryogénie, puis le matelas se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises de lit disparaissent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les insecticides du commerce sont-ils une bonne idée ?', a: 'Non : l’État les juge inefficaces contre les punaises de lit, ils dispersent les insectes, et certains produits vendus illégalement sont dangereux, surtout pour une personne âgée ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il sans risque pour les enfants et les animaux ?', a: 'Nous adaptons la méthode : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Ivry-sur-Seine ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En résidence, nous vous conseillons aussi sur les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94041', 'Ivry-sur-Seine'), wiki('Ivry-sur-Seine', 'quartiers, logement, Renaudie, Charles-Foix, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
 }
