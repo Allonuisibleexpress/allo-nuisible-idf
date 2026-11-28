@@ -21,6 +21,8 @@ export const PRIX_DERATISATION: PagePrix = {
     { q: 'Une dératisation sans poison coûte-t-elle plus cher ?', r: 'Elle est sur devis, car elle demande des pièges (dont le piège Ekomille) et des contrôles plus fréquents.' },
     { q: 'Le rebouchage des trous est-il compris ?', r: 'Le repérage et le rebouchage des accès principaux font partie de la méthode ; de gros travaux de maçonnerie sont chiffrés à part.' },
     { q: 'Est-ce plus cher le dimanche ?', r: 'Non, aucune majoration la nuit, le week-end ni les jours fériés.' },
+    { q: 'Combien coûte un exterminateur de rats ?', r: 'Chez Allo Nuisible IDF, l’élimination des rats ou des souris dans un appartement commence dès 120 € TTC, déplacement, traitement et garantie 1 an compris.' },
+    { q: 'Une dératisation en urgence coûte-t-elle plus cher ?', r: 'Non : notre dératiseur se déplace en urgence, souvent le jour même, au même prix, dès 120 € TTC.' },
   ],
   grille: [
     { situation: 'Appartement, rats ou souris', prix: 'dès 120 €', inclus: 'Inspection, postes sécurisés ou pièges, conseils, garantie 1 an' },
@@ -31,12 +33,12 @@ export const PRIX_DERATISATION: PagePrix = {
     { situation: 'Logement très encombré', prix: 'sur devis', inclus: 'Dératisation, puis débarras et désinfection si besoin' },
   ],
   inclus: [
-    'L’**identification** : rat ou souris, surmulot ou rat noir, à partir des crottes, des traces et des dégâts.',
+    'L’**identification** par le dératiseur : rat ou souris, surmulot ou rat noir, à partir des crottes, des traces et des dégâts.',
     'La **recherche des accès** : passages de tuyaux, bas de portes, grilles, gaines, soupiraux.',
-    'La **pose des dispositifs** sur les passages actifs : postes d’appâtage sécurisés et verrouillés, ou pièges.',
+    'La **pose des dispositifs** sur les passages actifs, pour un traitement anti-rats efficace : postes d’appâtage sécurisés et verrouillés, ou pièges.',
     'Le **rebouchage des accès principaux** avec des matériaux que les rongeurs ne rongent pas (grillage fin, laine d’acier, mortier).',
     'Les **conseils** pour la nourriture, les poubelles, le compost et le jardin.',
-    'La **garantie 1 an**.',
+    'La **garantie 1 an**, et l’**attestation** de notre société de dératisation, utile pour le bailleur, le syndic ou l’assurance.',
   ],
   nonInclus: [
     'Les **gros travaux** : reprise d’un mur, remplacement d’une porte de cave, réfection d’un réseau. Nous vous signalons ce qu’il faut faire.',

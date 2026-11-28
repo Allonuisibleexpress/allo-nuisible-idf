@@ -36,6 +36,7 @@ import BandeauDevis from '@/components/BandeauDevis'
 import Footer from '@/components/Footer'
 import { pageMetadata, SITE_URL } from '@/lib/seo'
 import ContexteLocal from '@/components/ContexteLocal'
+import UrgenceDeratisation from '@/components/UrgenceDeratisation'
 import GuideVille from '@/components/GuideVille'
 import { GUIDE_DERATISATION, GUIDE_PLUS } from '@/lib/guide-deratisation-villes'
 import ContactMairie from '@/components/ContactMairie'
@@ -275,6 +276,9 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
           <GuideVille guide={GUIDE_DERATISATION[v.slug]} plus={GUIDE_PLUS[v.slug]} nom={v.nom} slug={v.slug} />
           </>
         )}
+
+        {/* 28/11/2026 : urgence, exterminateur, société de dératisation, traitement (mots-clés demandés, 3 versions par paragraphe) */}
+        <UrgenceDeratisation slug={v.slug} a={v.a} cp={codePostal(v.slug)} />
 
         {/* Page souris de la même ville : chaque page garde son sujet */}
         {VILLES_SOURIS.some((x) => x.slug === v.slug) && (

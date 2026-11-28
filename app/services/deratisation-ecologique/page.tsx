@@ -32,6 +32,10 @@ const ARTICLE = [
   { h: 'Le colmatage : la base d’une dératisation écologique', p: [
     'Un rat passe par une ouverture à peine plus grande qu’une pièce de monnaie, une souris par un trou encore plus petit. Nous bouchons les passages de canalisations, les bas de portes, les soupiraux et les grilles abîmées avec des matériaux que les rongeurs ne peuvent pas ronger : **grillage métallique fin**, **laine d’acier**, **mortier**. Sans colmatage, d’autres rongeurs reviennent, quel que soit le traitement.',
   ] },
+  { h: 'Urgence : un exterminateur de rats sans raticide, 7j/7', p: [
+    'Un rat dans la cuisine ou des souris dans une chambre d’enfant ne peuvent pas attendre. Notre **société de dératisation** intervient **en urgence**, souvent **le jour même**, 7 jours sur 7 et sans majoration le soir ni le week-end, y compris pour un **traitement sans raticide** : le **dératiseur** pose les pièges dès la première visite, sur les passages actifs.',
+    'On nous appelle souvent **exterminateur de rats**, mais notre travail consiste surtout à **trouver les accès** et à assurer l’**élimination des rongeurs** sans laisser de poison chez vous. Après la capture, nous proposons la **désinfection** des zones souillées. Voir aussi notre [dératisation classique](/services/deratisation) et [le prix d’une dératisation](/tarifs/deratisation).',
+  ] },
   { h: 'Piège à rat sans poison : quel dispositif selon le lieu ?', p: [
     '- **Appartement, cuisine, placards** : pièges mécaniques type tapette et pièges électriques en boîtes fermées, le long des murs et derrière l’électroménager.',
     '- **Cave, jardin, cour, local poubelles** : le **piège Ekomille** sur le passage principal des surmulots, souvent près d’une canalisation ou d’un terrier.',
@@ -88,6 +92,7 @@ const data: ServiceData = {
   ],
   photos: ['ratPiege', 'trouRat1', 'trouRat2', 'trouRat3'],
   faq: [
+    { q: 'Intervenez-vous en urgence pour une dératisation sans raticide ?', a: 'Oui : notre dératiseur intervient en urgence, souvent le jour même, 7j/7, et pose des pièges dès la première visite. Aucune majoration le soir, le week-end ni les jours fériés.' },
     { q: 'Existe-t-il une dératisation écologique ?', a: 'Oui : lors d’une dératisation, il est possible de ne pas utiliser de biocide. On inspecte le lieu, on rebouche les accès, on installe des dispositifs sans biocide (piège Ekomille, pièges connectés, électriques, mécaniques type tapette, plaques de glu), puis on ferme les derniers accès à la fin de l’intervention.' },
     { q: 'Quels pièges utilisez-vous sans raticide ?', a: 'Le piège Ekomille, des pièges connectés qui signalent les captures, des pièges électriques, des pièges mécaniques type tapette en boîtes sécurisées, et des plaques de glu posées dans des endroits fermés et contrôlés.' },
     { q: 'Le piège Ekomille fonctionne-t-il contre les souris ?', a: 'Oui, il fonctionne contre les rats et contre les souris. Pour les souris, nous utilisons aussi des pièges mécaniques professionnels.' },

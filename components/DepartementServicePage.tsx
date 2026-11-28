@@ -1,4 +1,5 @@
 import { ARTICLES } from '@/app/blog/articles'
+import UrgenceDeratisation from '@/components/UrgenceDeratisation'
 import CyclePunaises from '@/components/CyclePunaises'
 // Page « service + département » (/deratisation/val-de-marne…), même style que les pages ville (modèle du 09/11/2026).
 import DeratEco from '@/components/DeratEco'
@@ -309,6 +310,8 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         )}
         <BandeauDevis slug={d + s} mot={c.label.toLowerCase()} a={dep.dans} prix={c.prix} />
         {ctx && <RefonteEssentiel {...ctx} />}
+        {/* 28/11/2026 : urgence, exterminateur, société de dératisation (mots-clés demandés) */}
+        {s === 'deratisation' && <UrgenceDeratisation slug={d} a={dep.dans} cp={dep.code} />}
 
         {/* ── CONTEXTE DÉPARTEMENT ── */}
         {rd ? <RefonteSociete r={rd} /> : <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>

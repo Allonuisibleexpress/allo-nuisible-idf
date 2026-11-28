@@ -3,6 +3,7 @@ import { DERAT_DEMANDEES } from '@/lib/villes-demandees'
 import { pageMetadata } from '@/lib/seo'
 import DeratEco from '@/components/DeratEco'
 import DeratServiceQuestions from '@/components/DeratServiceQuestions'
+import UrgenceDeratisation from '@/components/UrgenceDeratisation'
 import { maillageService } from '@/lib/maillage-services'
 import { CONTENU_DERATISATION } from '@/lib/contenu-nuisibles/deratisation'
 import ServicePageTemplate, { ServiceData } from '@/components/ServicePageTemplate'
@@ -26,16 +27,16 @@ const data: ServiceData = {
   ],
   trustBar: ['Certibiocide', 'Postes sécurisés', 'Attestation HACCP', 'Alternative Ekomille', 'Contrats maintenance', 'RC Pro incluse'],
   benefits: [
-    { icon: 'home', title: 'Particuliers : intervention rapide', text: 'Inspection du logement, identification des points d\'entrée, installation de postes d\'appâtage sécurisés. Intervention le jour même pour les urgences, discrète et efficace.' },
+    { icon: 'home', title: 'Particuliers : dératisation en urgence', text: 'Notre dératiseur inspecte le logement, identifie les points d\'entrée et installe des postes d\'appâtage sécurisés. En urgence, intervention souvent le jour même, 7j/7, discrète et efficace : l\'exterminateur de rats et de souris qu\'il vous faut.' },
     { icon: 'food', title: 'Professionnels & ERP conformes', text: 'Intervention conforme aux normes HACCP. Fourniture des attestations et rapports d\'intervention obligatoires pour restaurants, hôtels, commerces alimentaires et ERP.' },
-    { icon: 'building', title: 'Copropriétés & parties communes', text: 'Traitement des caves, locaux poubelles, parkings et parties communes. Intervention en lien avec le syndic. Contrats pluriannuels avec visites régulières et registre de suivi.' },
+    { icon: 'building', title: 'Copropriétés & parties communes', text: 'Traitement anti-rats des caves, locaux poubelles, parkings et parties communes, en lien avec le syndic. Société de dératisation partenaire des copropriétés : contrats pluriannuels, visites régulières et registre de suivi.' },
     { icon: 'shield', title: 'Méthode alternative : Ekomille', text: 'Si vous ne voulez pas de mort-aux-rats (la méthode la plus courante reste les postes avec raticide) : piège multicapture posé sur le passage le plus fréquenté, avec des appâts alimentaires. Le rongeur tombe dans une cuve fermée et reste dans l\'appareil, au lieu d\'aller mourir dans la rue ou une cloison, à portée des chiens et des enfants. Version connectée pour suivre les captures.' },
   ],
   process: [
     { title: 'Inspection & cartographie', text: 'Inspection complète des locaux : points d\'entrée, couloirs, zones de nidification et d\'alimentation. Cartographie précise pour un traitement ciblé et efficace.' },
     { title: 'Installation du dispositif', text: 'Pose de boîtiers d\'appâtage sécurisés contenant des raticides homologués, la méthode la plus courante, ou en méthode alternative du piège Ekomille et de pièges mécaniques et connectés selon le lieu. Positionnement stratégique le long des murs et dans les zones de passage.' },
     { title: 'Suivi & relevés réguliers', text: 'Retour sous 1 à 2 semaines pour relever les consommations, recharger les appâts et évaluer l\'efficacité. Ajustement du dispositif si nécessaire.' },
-    { title: 'Colmatage & attestation', text: 'Identification et colmatage des points d\'entrée. Fourniture de l\'attestation d\'intervention et du rapport de suivi. Conseils préventifs pour éviter les réinfestations.' },
+    { title: 'Colmatage & attestation', text: 'Identification et colmatage des points d\'entrée pour une élimination durable des rongeurs. Fourniture de l\'attestation d\'intervention de notre entreprise de dératisation et du rapport de suivi. Désinfection proposée si besoin, et conseils préventifs pour éviter les réinfestations.' },
   ],
   methodes: METHODES_DERATISATION,
   guide: GUIDE_DERATISATION,
@@ -43,6 +44,7 @@ const data: ServiceData = {
   apresProcess: (
     <>
       <DeratServiceQuestions />
+      <UrgenceDeratisation slug="services-deratisation" a="en Île-de-France" />
       <DeratEco />
       <VideosDetaillees
         renvoiHaut
