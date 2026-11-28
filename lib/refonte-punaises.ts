@@ -44,7 +44,7 @@ export const PU_INTERVENTION = (a: string, cp: string) => ({
   etapes: [
     { t: 'Diagnostic et devis', x: 'Photo sur WhatsApp ou visite : nous confirmons qu’il s’agit bien de punaises, repérons les pièces touchées et donnons le **prix avant de venir**. La [détection canine](/blog/detection-canine-punaises-de-lit) est proposée sur devis quand on ne trouve rien.' },
     { t: 'Préparation du logement', x: 'Nous vous envoyons la [check-list de préparation](/blog/preparer-logement-traitement-punaises-de-lit) : linge à 60 °C, sacs fermés, lit et meubles dégagés. C’est la moitié de la réussite.' },
-    { t: 'Premier passage', x: '**Cryogénie** (neige carbonique à environ −78 °C), **vapeur sèche** sur la literie et les meubles, et **insecticide professionnel** appliqué par un technicien **Certibiocide** dans les fentes et plinthes quand l’infestation est installée.' },
+    { t: 'Premier passage', x: 'Pour l’**élimination des punaises et de leurs œufs** : **cryogénie** (neige carbonique à environ −78 °C), **vapeur sèche** sur la literie et les meubles, et **insecticide professionnel** appliqué par un technicien **Certibiocide** dans les fentes et plinthes quand l’infestation est installée.' },
     { t: 'Second passage et garantie', x: 'Nous revenons **10 à 15 jours** plus tard pour les jeunes punaises sorties des œufs. **Garantie 1 an**, attestation remise. Dès **290 € TTC** pour un studio ou un T1 ([les prix](/tarifs/punaises-de-lit)).' },
   ],
 })
@@ -172,6 +172,94 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     ],
     sources: [CRE_GEO, CRE_WIKI, ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
+  // ═══ Vincennes (94300) ═══ (28/11/2026) Sources lues : geo.api (94080), Wikipédia « Vincennes » (densité, 7 quartiers,
+  // logement 2009, ligne 1, RER A, couverture des voies 2004-2006 et jardins, place Diderot 2012, hôtel de ville rue de Fontenay).
+  vincennes: {
+    maj: '2026-11-28',
+    accroche: 'Deuxième commune la plus dense de France, presque uniquement des appartements, un château, une gare RER et trois stations de métro : à Vincennes, les punaises de lit passent d’un logement à l’autre et voyagent avec les habitants. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Vincennes (94300) : une ville très dense, des immeubles partout',
+      paras: [
+        'Vincennes compte **48 193 habitants** sur **1,9 km²** (Insee), soit plus de **25 000 habitants au km²** : c’est la **deuxième commune la plus densément peuplée de France**, derrière Levallois-Perret. Selon les chiffres du logement repris par Wikipédia, **93,7 % des logements** y étaient des **appartements** en 2009. Or l’Anses range le fait de vivre en appartement parmi les facteurs de risque d’infestation : murs mitoyens, gaines communes, paliers partagés.',
+        'Notre **société de désinsectisation** est installée à Saint-Maurice, juste de l’autre côté du bois : nous intervenons à Vincennes **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**. Nous y avons traité une **grosse infestation** : dix jours après notre passage, le sol était couvert de punaises mortes, comme le montre [notre vidéo du chantier de Vincennes](/blog/punaises-de-lit-vincennes-punaises-mortes).',
+        'Nos autres pages pour la ville : [dératisation à Vincennes](/deratisation/vincennes), [cafards à Vincennes](/cafards/vincennes), [souris à Vincennes](/souris/vincennes), [puces à Vincennes](/puces/vincennes), [acariens à Vincennes](/acariens/vincennes).',
+      ],
+    },
+    chiffres: [
+      { valeur: '25 000 hab/km²', texte: 'à Vincennes (48 193 habitants sur 1,9 km²) : la deuxième commune la plus dense de France, où les logements se touchent tous.', source: geo('94080', 'Vincennes') },
+      { valeur: '93,7 %', texte: 'des logements de Vincennes étaient des appartements en 2009, et 48,1 % des résidences principales étaient occupées par leur propriétaire.', source: wiki('Vincennes', 'logement, d’après l’Insee') },
+      C_FOYERS,
+      C_LOCATAIRES,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Vincennes : nos interventions, du centre au bois',
+      intro: 'Vincennes compte **sept quartiers** : Saint-Louis, Vignerons, République, Sorano, Centre-ville, Diderot et Domaine du bois. Partout, ou presque, ce sont des **immeubles**, anciens ou récents. Voici ce que nous voyons sur le terrain, secteur par secteur.',
+      zones: [
+        {
+          nom: 'Le centre-ville et l’hôtel de ville',
+          texte: 'Autour de l’**hôtel de ville** et des rues commerçantes, les immeubles anciens ont des **parquets**, des **plinthes** et des **moulures** pleins de fentes, où les punaises pondent à l’abri. Les logements y sont souvent petits : une chambre infestée touche vite tout l’appartement. Le traitement se fait **fente par fente**, à la vapeur sèche, puis avec un insecticide ciblé si l’infestation est installée.',
+          photo: { src: '/villes/vincennes/hotel-de-ville.jpg', alt: 'La façade de l’hôtel de ville de Vincennes', legende: 'L’**hôtel de ville** de Vincennes, rue de Fontenay : autour, des immeubles anciens aux parquets et plinthes riches en fentes.', credit: 'Bretwa', licence: 'CC0', page: W + 'Vincennes_Town_Hall_in_France_-_2026-04-23.jpg' },
+        },
+        {
+          nom: 'La rue de Fontenay et les quartiers résidentiels',
+          texte: 'La **rue de Fontenay**, où se trouve l’hôtel de ville, est bordée d’immeubles et de commerces. Dans les quartiers résidentiels comme **Vignerons**, **République** ou **Saint-Louis**, on trouve beaucoup de **copropriétés**, de **locations** et de **colocations**. Quand un logement est traité, nous conseillons de vérifier les **appartements voisins** du même palier.',
+          photo: { src: '/villes/vincennes/rue-de-fontenay.jpg', alt: 'La rue de Fontenay bordée d’immeubles à Vincennes', legende: 'La **rue de Fontenay**, axe de la ville : immeubles collectifs serrés, où les punaises passent par les paliers et les gaines.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Fontenay_-_Vincennes_(FR94)_-_2021-04-22_-_1.jpg' },
+        },
+        {
+          nom: 'Diderot et son marché',
+          texte: 'La **place Diderot**, réaménagée en 2012, accueille le marché du quartier. Les commerces de bouche et les logements au-dessus sont plutôt concernés par les cafards et les souris ; pour les punaises de lit, ce sont surtout les **meubles et objets d’occasion**, les **matelas** récupérés et les **déménagements** qui posent problème. Inspectez tout meuble d’occasion à la lampe avant de le monter.',
+          photo: { src: '/villes/vincennes/place-diderot.jpg', alt: 'La place Diderot et ses structures de marché à Vincennes', legende: 'La **place Diderot**, réaménagée en 2012 : un quartier vivant, où meubles d’occasion et déménagements sont les premières portes d’entrée des punaises.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Place_Diderot_-_Vincennes_(FR94)_-_2021-01-22_-_2.jpg' },
+        },
+        {
+          nom: 'La gare RER A et les jardins sur les voies',
+          texte: 'La **gare de Vincennes** du **RER A** voit passer chaque jour un grand nombre de voyageurs. Les voies ont été couvertes entre 2004 et 2006, et trois jardins ont été créés au-dessus : du **Levant**, du **Midi** et du **Couchant**. Pour les punaises de lit, les transports sont un moyen de voyager : un sac posé sur un siège peut suffire. Les immeubles proches de la gare abritent beaucoup de **studios** et de **petits logements** occupés par des actifs qui se déplacent.',
+          photo: { src: '/villes/vincennes/jardin-du-midi-rer.jpg', alt: 'Le jardin du Midi créé sur la couverture des voies du RER A à Vincennes', legende: 'Le **jardin du Midi**, sur la couverture des voies du **RER A** : autour de la gare, studios et petits logements d’actifs qui voyagent.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Jardin_Midi_-_Vincennes_(FR94)_-_2022-06-30_-_1.jpg' },
+        },
+        {
+          nom: 'Le château et le Domaine du bois',
+          texte: 'En lisière du bois, le **château de Vincennes** et le quartier du **Domaine du bois** attirent visiteurs et promeneurs. Les **locations courte durée** et les logements meublés y reçoivent des voyageurs venus de loin, parfois avec des punaises dans leurs bagages. Pour un hôte, un traitement rapide entre deux séjours et une **attestation** évitent de perdre des réservations.',
+          photo: { src: '/villes/vincennes/donjon-chateau.jpg', alt: 'Le donjon du château de Vincennes', legende: 'Le **donjon du château de Vincennes** : un lieu de visite, et des locations meublées autour qui accueillent des voyageurs.', credit: 'Pierre Camateros', licence: 'CC BY-SA 2.5', page: W + 'Donjon_du_Ch%C3%A2teau_de_Vincennes.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Vincennes au quotidien : métro 1, RER A, immeubles serrés et punaises de lit',
+      paras: [
+        'Vincennes est desservie par **trois stations de la ligne 1** du métro (Saint-Mandé, Bérault et le terminus Château de Vincennes) et par la **gare RER A**. Des dizaines de milliers d’habitants et de visiteurs y passent chaque jour. Les punaises de lit ne volent pas et ne sautent pas : elles **voyagent avec nous**, dans un sac, une valise, un manteau posé sur un siège. Les bons réflexes sont simples : sac sur les genoux plutôt qu’au sol, valise ouverte sur un sol carrelé au retour d’un voyage, linge lavé à 60 °C en cas de doute.',
+        'Avec plus de **25 000 habitants au km²** et des immeubles presque partout, un logement infesté n’est jamais isolé bien longtemps : les punaises longent les **plinthes**, passent par les **gaines** et les **prises**, et rejoignent l’appartement voisin. C’est pourquoi, à Vincennes, nous insistons sur l’**information des voisins** et du **syndic** : un traitement coordonné du palier évite les retours.',
+        'La ville compte aussi beaucoup de **logements remis en location** et de **déménagements**. Avant d’emménager, inspectez le lit, le canapé et les plinthes ; si le logement était infesté à votre arrivée, c’est au **propriétaire** de le faire traiter, la loi imposant un logement exempt de nuisibles ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Enfin, Vincennes est entourée de villes où notre **entreprise de désinsectisation** intervient tous les jours : Saint-Mandé, Fontenay-sous-Bois, Montreuil, Paris 12e et 20e. Une infestation ne s’arrête pas aux limites de la commune : si vos proches ou vos voisins dans ces villes sont touchés, notre **exterminateur de punaises de lit** peut coordonner les traitements, pour une **élimination** durable sur tout le secteur.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Vincennes', '94300'),
+    cas: PU_CAS('à Vincennes', '94300', { t: 'Grosse infestation dans un appartement', x: 'À Vincennes, nous avons traité une **infestation importante** : dix jours après notre premier passage, le sol était couvert de punaises mortes, sorties des fentes après le traitement. Le récit et la vidéo : [grosse infestation à Vincennes, le résultat 10 jours après](/blog/punaises-de-lit-vincennes-punaises-mortes).' }),
+    quiPaie: PU_QUI_PAIE('à Vincennes', 'Vincennes', [['saint-mande', 'Saint-Mandé'], ['fontenay-sous-bois', 'Fontenay-sous-Bois'], ['montreuil', 'Montreuil'], ['paris-12', 'Paris 12e'], ['paris-20', 'Paris 20e'], ['nogent-sur-marne', 'Nogent-sur-Marne']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Vincennes ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un appartement plus grand ou plusieurs logements d’un même immeuble, le prix est donné sur devis gratuit, avant l’intervention, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous rapidement à Vincennes ?', a: 'Oui : notre base de Saint-Maurice est juste de l’autre côté du bois de Vincennes. Notre exterminateur de punaises de lit intervient **7 jours sur 7**, en **urgence** si besoin. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19**.' },
+      { q: 'Mon immeuble de Vincennes est ancien, avec parquet et moulures : le traitement est-il plus long ?', a: 'Il est plus minutieux : les punaises pondent dans les fentes des parquets, des plinthes et des moulures. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée, toujours en **2 passages**.' },
+      { q: 'Mon voisin de palier a des punaises de lit : que faire ?', a: 'Inspectez votre lit et vos plinthes, et prévenez le **syndic** ou le **bailleur** par écrit : dans une ville aussi dense que Vincennes, les punaises passent facilement d’un appartement à l’autre. Un traitement coordonné du palier est le plus efficace.' },
+      { q: 'Vous avez traité une grosse infestation à Vincennes : qu’avez-vous fait ?', a: 'Un traitement complet du logement, puis un second passage. Dix jours après le premier, le sol était couvert de punaises mortes sorties des fentes : la vidéo est dans [notre article sur le chantier de Vincennes](/blog/punaises-de-lit-vincennes-punaises-mortes).' },
+      { q: 'Je loue un meublé près du château de Vincennes : comment éviter les punaises ?', a: 'Inspectez le lit à chaque changement de voyageurs (coutures, tête de lit, lattes), posez une housse intégrale sur le matelas et réagissez dès le premier signalement. Nous traitons rapidement entre deux séjours, avec une attestation ([punaises de lit en location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+      { q: 'Peut-on attraper des punaises de lit dans le métro 1 ou le RER A ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux, et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'J’emménage à Vincennes et je trouve des punaises de lit : qui paie ?', a: 'Le propriétaire : le logement doit être exempt de nuisibles dès l’entrée dans les lieux (loi du 6 juillet 1989, article 6). Photographiez les traces, prévenez-le par écrit et gardez vos cartons fermés jusqu’au traitement.' },
+      { q: 'La mairie de Vincennes peut-elle traiter mon logement ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, comme le service Info logement indigne au **0806 706 806**. Le traitement est à la charge du propriétaire ou de l’occupant.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm. Les piqûres seules ne suffisent pas à conclure ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit, idéal pour la literie ; l’insecticide professionnel protège les fentes et les plinthes. Dans un immeuble ancien, nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages sont-ils nécessaires ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer mon appartement avant votre passage ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, et aucun insecticide du commerce. Tout est dans [notre check-list](/blog/preparer-logement-traitement-punaises-de-lit).' },
+      { q: 'Dois-je quitter l’appartement pendant le traitement ?', a: 'Seulement le temps de l’intervention et d’une courte aération si un produit est appliqué. Ensuite, continuez à dormir dans votre lit : les jeunes punaises passent sur les zones traitées.' },
+      { q: 'Faut-il jeter le matelas ou le canapé ?', a: 'Rarement : ils se traitent à la vapeur sèche ou par cryogénie. Un matelas se protège ensuite avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si je pars en vacances ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé. En votre absence, elles peuvent aussi rejoindre les appartements voisins.' },
+      { q: 'Les bombes et sprays du commerce suffisent-ils ?', a: 'Non : l’État les juge inefficaces contre les punaises de lit, et ils dispersent les insectes dans les autres pièces et chez les voisins. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : nous privilégions la cryogénie et la vapeur sèche sur la literie, sans produit, et adaptons les consignes. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Vincennes ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un appartement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que se passe-t-il si les punaises reviennent après le traitement ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. Dans un immeuble, nous vous conseillons aussi sur les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94080', 'Vincennes'), wiki('Vincennes', 'densité, quartiers, logement, ligne 1, RER A, jardins, place Diderot'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
