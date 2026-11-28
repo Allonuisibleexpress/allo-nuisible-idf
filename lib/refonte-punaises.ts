@@ -439,6 +439,98 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94017', 'Champigny-sur-Marne'), wiki('Champigny-sur-Marne', 'quartiers, logement, Bois-l’Abbé, transports, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ L'Haÿ-les-Roses (94240) ═══ (28/11/2026) Sources lues : geo.api (94038), Wikipédia « L'Haÿ-les-Roses » (6 quartiers,
+  // 5 QPV en 2024, 71,7 % d'appartements et 25,6 % de maisons, roseraie de Jules Gravereaux 1892-1894, Bièvre remise au
+  // jour en 2016 sur 600 m au parc La Fontaine, ligne 14 station L'Haÿ-les-Roses, tramway 7, A6, RD 920).
+  'l-hay-les-roses': {
+    maj: '2026-11-28',
+    accroche: 'Des grands ensembles du Jardin Parisien aux pavillons autour de la Roseraie, de la vallée de la Bièvre à la nouvelle station de la ligne 14 : à L’Haÿ-les-Roses, nous traitons les punaises de lit dans tous les logements, et souvent sans produit chimique, comme sur ce sommier traité par le froid.',
+    societe: {
+      titre: 'Société de désinsectisation à L’Haÿ-les-Roses (94240) : appartements et pavillons, deux façons de traiter',
+      paras: [
+        'L’Haÿ-les-Roses compte **31 188 habitants** sur **3,9 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **71,7 %** des logements y sont des **appartements** et **25,6 %** des **maisons individuelles**. La ville compte aussi **cinq quartiers prioritaires** depuis 2024. Deux mondes, deux façons de traiter : en immeuble, on pense aux **voisins** et au **bailleur** ; en pavillon, à **toutes les chambres** et aux **canapés**.',
+        'Notre **société de désinsectisation** est installée à Saint-Maurice : nous intervenons à L’Haÿ-les-Roses **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**. À L’Haÿ, nous avons traité un **sommier infesté par cryogénie**, à environ −78 °C, **sans aucun produit chimique** : le récit et la vidéo sont dans [punaises de lit à L’Haÿ-les-Roses : le sommier traité par le froid](/blog/cryogenie-punaises-de-lit-sommier).',
+        'Nos autres pages pour la ville : [dératisation à L’Haÿ-les-Roses](/deratisation/l-hay-les-roses), [souris à L’Haÿ-les-Roses](/souris/l-hay-les-roses), [fourmis à L’Haÿ-les-Roses](/fourmis/l-hay-les-roses).',
+      ],
+    },
+    chiffres: [
+      { valeur: '71,7 %', texte: 'des logements de L’Haÿ-les-Roses sont des appartements, et 25,6 % des maisons individuelles : deux types d’habitat, deux façons de traiter.', source: wiki('L’Haÿ-les-Roses', 'logement, d’après l’Insee') },
+      { valeur: '5', texte: 'quartiers prioritaires de la politique de la ville à L’Haÿ-les-Roses en 2024 : beaucoup de logements collectifs, où les punaises passent d’un logement à l’autre.', source: wiki('L’Haÿ-les-Roses', 'quartiers prioritaires') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à L’Haÿ-les-Roses : nos interventions, du Jardin Parisien à la Bièvre',
+      intro: 'L’Haÿ-les-Roses compte **six quartiers** : Centre, Jardin Parisien, Lallier-Bicêtre, Blondeaux, Petit Robinson et Vallée-aux-Renards. Voici ce que nous voyons dans chacun, des immeubles aux maisons.',
+      zones: [
+        {
+          nom: 'Le Centre et l’hôtel de ville',
+          texte: 'Autour de l’**hôtel de ville**, rue Jean-Jaurès, petits immeubles et maisons anciennes se mêlent aux résidences plus récentes. Dans le bâti ancien, les punaises pondent dans les **parquets** et les **plinthes** ; dans les logements récents, surtout dans la **literie** et les **canapés**. Le choix de la méthode, vapeur sèche, cryogénie ou insecticide ciblé, se fait sur place.',
+          photo: { src: '/villes/l-hay-les-roses/hotel-de-ville.jpg', alt: 'L’hôtel de ville de L’Haÿ-les-Roses', legende: 'L’**hôtel de ville** de L’Haÿ-les-Roses : autour, maisons anciennes et résidences récentes, chacune avec ses cachettes.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_-_L%27Ha%C3%BF-les-Roses_(FR94)_-_2022-05-20_-_1.jpg' },
+        },
+        {
+          nom: 'Lallier-Bicêtre et les Sorbiers',
+          texte: 'Au nord-est, le quartier **Lallier-Bicêtre**, qui inclut le secteur prioritaire des **Sorbiers-Lallier**, connaît des **chantiers** de renouvellement. Démolitions, relogements et **déménagements** sont des moments où les punaises voyagent avec les meubles et les cartons. Avant de vous installer dans un nouveau logement, inspectez le lit et les plinthes.',
+          photo: { src: '/villes/l-hay-les-roses/rue-lallier.jpg', alt: 'La rue Lallier à L’Haÿ-les-Roses, le long d’un chantier', legende: 'La **rue Lallier**, le long d’un chantier : relogements et déménagements sont des moments où les punaises voyagent.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Lallier_-_L%27Ha%C3%BF-les-Roses_(FR94)_-_2022-05-20_-_1.jpg' },
+        },
+        {
+          nom: 'Le Jardin Parisien et la ligne 14',
+          texte: 'Le **Jardin Parisien** et le secteur du stade comptent parmi les quartiers prioritaires de la ville, avec de nombreux **logements sociaux**. La **ligne 14** du métro, avec sa station **L’Haÿ-les-Roses**, relie désormais la ville à Paris et à l’aéroport d’Orly : plus de voyageurs, plus de valises, et autant d’occasions de transporter des punaises.',
+          photo: { src: '/villes/l-hay-les-roses/metro-ligne-14.jpg', alt: 'L’entrée de la station L’Haÿ-les-Roses de la ligne 14', legende: 'La station **L’Haÿ-les-Roses** de la **ligne 14** : un accès direct à Paris et à Orly, et des voyageurs avec leurs valises.', credit: 'Matgrt', licence: 'CC BY 4.0', page: W + 'Entr%C3%A9e_L%27Ha%C3%BF-les-Roses_(ligne_14).jpg' },
+        },
+        {
+          nom: 'Les pavillons autour de la Roseraie',
+          texte: 'La ville doit son nom à la **Roseraie** créée par Jules Gravereaux entre 1892 et 1894. Autour, comme aux **Blondeaux**, les **pavillons** sont nombreux. Dans une maison, les punaises peuvent coloniser plusieurs chambres, la **chambre d’amis**, le **canapé-lit** du salon : nous inspectons toutes les pièces où l’on dort avant de traiter.',
+          photo: { src: '/villes/l-hay-les-roses/roseraie-du-val-de-marne.jpg', alt: 'Le dôme de la Roseraie du Val-de-Marne à L’Haÿ-les-Roses', legende: 'La **Roseraie du Val-de-Marne**, qui a donné son nom à la ville : autour, beaucoup de pavillons à inspecter pièce par pièce.', credit: 'C. Potez-Delpuech', licence: 'CC BY-SA 3.0', page: W + 'Dome_roseraie.jpg' },
+        },
+        {
+          nom: 'La vallée de la Bièvre, Petit Robinson et Vallée-aux-Renards',
+          texte: 'La **Bièvre**, remise au jour en 2016 sur 600 mètres au **parc La Fontaine**, traverse le sud-ouest de la ville. Les quartiers du **Petit Robinson** et de la **Vallée-aux-Renards** mêlent résidences et maisons. Les familles y sont nombreuses : lits superposés, chambres d’enfants et canapés-lits sont les premiers endroits à inspecter.',
+          photo: { src: '/villes/l-hay-les-roses/bievre-parc-la-fontaine.jpg', alt: 'La Bièvre à ciel ouvert le long de l’avenue Flouquet à L’Haÿ-les-Roses', legende: 'La **Bièvre**, remise au jour en 2016 : autour, résidences et maisons familiales, avec chambres d’enfants à vérifier en priorité.', credit: 'VVVCFFrance', licence: 'CC BY-SA 4.0', page: W + 'L%27Ha%C3%BF-les-Roses_Bi%C3%A8vre_av._Flouquet_sud_3.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'L’Haÿ-les-Roses en pratique : ligne 14, Orly, relogements et sommiers en bois',
+      paras: [
+        'Avec la **ligne 14**, L’Haÿ-les-Roses est à quelques stations de Paris et de l’**aéroport d’Orly**. C’est une bonne nouvelle pour les habitants, mais aussi une porte d’entrée pour les punaises de lit, qui voyagent dans les **valises** et les **sacs**. Au retour de voyage, ouvrez votre valise sur un sol carrelé, loin des chambres, et lavez le linge à 60 °C ou passez-le au sèche-linge ([punaises de lit en voyage et dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Le **renouvellement urbain** de plusieurs quartiers entraîne des **relogements** et des **déménagements**. C’est le moment où l’on transporte matelas, sommiers et canapés d’un logement à l’autre. Si votre ancien logement était infesté, faites traiter les meubles **avant** de les déménager, et prévenez le bailleur du nouveau logement si vous constatez des traces à votre arrivée.',
+        'Les **sommiers à lattes** et les **cadres de lit en bois** sont des cachettes de choix : trous de vis, jonctions, dessous des lattes. À L’Haÿ, nous avons traité un sommier par **cryogénie** : la neige carbonique, à environ −78 °C, pénètre ces recoins et tue punaises et œufs **au contact**, sans produit ni humidité ([le sommier traité par le froid](/blog/cryogenie-punaises-de-lit-sommier)).',
+        'Comment choisir sa **société de désinsectisation** à L’Haÿ-les-Roses ? Méfiez-vous des prospectus glissés dans les boîtes aux lettres et des prix annoncés au téléphone puis multipliés sur place. Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit avant de venir**, prévoit **deux passages**, une **garantie** et remet une **attestation**. Elle ne vous demande jamais de payer d’avance en liquide et ne vous pousse pas à jeter vos meubles. Voir [les arnaques à éviter](/blog/arnaques-deratisation-nuisibles).',
+        'Pour une famille, le plus difficile est souvent la **préparation** : laver le linge, vider les placards de la chambre, décoller les lits. Faites-le pièce par pièce, en commençant par les chambres, et rangez le linge propre dans des sacs fermés au fur et à mesure. Si vous manquez de temps, dites-le-nous : nous adaptons l’ordre des pièces traitées et vous indiquons ce qui est vraiment indispensable avant notre passage ([la check-list complète](/blog/preparer-logement-traitement-punaises-de-lit)).',
+        'Dans les familles, les premiers signes passent souvent inaperçus : quelques boutons chez un enfant, attribués aux moustiques, puis des taches noires sur les draps. Prenez l’habitude, si vous avez un doute, d’inspecter les **lits des enfants** à la lampe : coutures du matelas, barreaux et lattes, dessous du lit superposé. Plus l’infestation est prise tôt, plus le traitement est simple, et souvent limité à une ou deux pièces. Pour la literie des enfants, nous privilégions toujours la **cryogénie** et la **vapeur sèche**, sans produit.',
+        'L’Haÿ-les-Roses touche **Cachan**, **Villejuif**, **Vitry-sur-Seine**, **Chevilly-Larue**, **Fresnes**, et dans les Hauts-de-Seine **Bourg-la-Reine** et **Antony**. Notre **entreprise de désinsectisation** intervient dans toutes ces villes : si des proches ou des voisins sont touchés, notre **exterminateur de punaises de lit** peut coordonner les traitements, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à L’Haÿ-les-Roses', '94240'),
+    cas: PU_CAS('à L’Haÿ-les-Roses', '94240', { t: 'Sommier infesté, traité par le froid', x: 'À L’Haÿ-les-Roses, les punaises s’étaient installées dans un **sommier** : nous l’avons traité par **cryogénie**, à environ −78 °C, sans aucun produit chimique, jusque dans les jonctions et les lattes. Le récit et la vidéo : [le sommier traité par le froid](/blog/cryogenie-punaises-de-lit-sommier).' }),
+    quiPaie: PU_QUI_PAIE('à L’Haÿ-les-Roses', 'L’Haÿ-les-Roses', [['cachan', 'Cachan'], ['villejuif', 'Villejuif'], ['chevilly-larue', 'Chevilly-Larue'], ['fresnes', 'Fresnes'], ['bourg-la-reine', 'Bourg-la-Reine'], ['antony', 'Antony']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à L’Haÿ-les-Roses ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour une maison ou un grand appartement, le prix est donné sur devis gratuit, avant l’intervention, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à L’Haÿ-les-Roses ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Mon sommier à lattes est infesté : faut-il le jeter ?', a: 'Non dans la plupart des cas : nous l’avons fait à L’Haÿ, un sommier se traite par **cryogénie** ou à la **vapeur sèche**, jusque dans les jonctions et les trous de vis ([le sommier traité par le froid](/blog/cryogenie-punaises-de-lit-sommier)).' },
+      { q: 'J’habite au Jardin Parisien ou aux Sorbiers : qui doit payer ?', a: 'En logement social comme en location privée, c’est en principe le **bailleur** : il doit fournir un logement exempt de nuisibles. Prévenez-le par écrit avec photos ; en immeuble, demandez aussi la vérification des logements voisins.' },
+      { q: 'Je vais être relogé : comment ne pas emporter les punaises ?', a: 'Faites traiter vos meubles et votre literie **avant** le déménagement, lavez tout le linge à 60 °C, transportez les affaires en sacs fermés, et inspectez le nouveau logement à votre arrivée.' },
+      { q: 'J’habite un pavillon près de la Roseraie : faut-il traiter toute la maison ?', a: 'Il faut inspecter toutes les pièces où l’on dort : chambres, chambre d’amis, canapé-lit. Nous traitons les pièces touchées et celles qui les entourent, en 2 passages.' },
+      { q: 'Je rentre de voyage par Orly et la ligne 14 : quelles précautions ?', a: 'Ouvrez la valise sur un sol carrelé, loin des chambres, lavez le linge à 60 °C ou passez-le au sèche-linge, et inspectez la valise et ses coutures. Surveillez votre lit quelques semaines ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).' },
+      { q: 'Mes enfants se font piquer la nuit : est-ce des punaises de lit ?', a: 'Peut-être. Inspectez les lits superposés, les matelas et les canapés-lits : taches noires, peaux de mue, petits insectes bruns. Envoyez-nous une photo pour identification gratuite ; nous traitons la literie des enfants sans produit.' },
+      { q: 'La mairie de L’Haÿ-les-Roses traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit, idéal pour la literie et les sommiers ; l’insecticide professionnel protège les fentes et les plinthes quand l’infestation est installée.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lits et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si je pars quelques semaines ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à L’Haÿ-les-Roses ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour vérifier une maison entière ou un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre la garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous vous conseillons aussi sur les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94038', 'L’Haÿ-les-Roses'), wiki('L’Haÿ-les-Roses', 'quartiers, logement, Roseraie, Bièvre, ligne 14'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
