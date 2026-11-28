@@ -1,5 +1,9 @@
 import { parNom } from '@/lib/tri-villes'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
+import { refontePunaises } from '@/lib/refonte-punaises'
+import { faqLongueTrainePunaises } from '@/lib/faq-longue-traine-punaises'
+import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie } from '@/components/RefontePunaises'
+import { PunEssentiel, PunSignes, PunMethodes, PunEnAttendant } from '@/components/PunEnrichi'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { notFound } from 'next/navigation'
 import MaillageVille from '@/components/MaillageVille'
@@ -115,7 +119,9 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
   const filDep = filDepartement('/punaises-de-lit', v.code)
   // Maillage (12/11/2026) : les 16 villes les plus proches avec une page punaises, 20 liens reçus minimum
   const autres = voisinesGaranties(VILLES_PUNAISES, v.slug)
-  const maj = new Date(MAJ_PUNAISES).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+  // Refonte page par page (28/11/2026) : dossier local original à la place des blocs communs répétés
+  const r = refontePunaises(v.slug)
+  const maj = new Date(r?.maj ?? MAJ_PUNAISES).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
 
   // Résumé factuel, repris tel quel pour les moteurs et les assistants IA
   const rang = Math.max(0, VILLES_PUNAISES.findIndex((x) => x.slug === v.slug))
@@ -135,7 +141,9 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
   const generalesFaq = v.faq.filter((f) => !v.faq.slice(0, v.faq.length - 2).includes(f))
   const faqBase = [...v.faq.slice(0, v.faq.length - 2), generalesFaq[rang % generalesFaq.length], saisonVille('punaises', v.slug)]
   // 18/11/2026 : 8 questions par page, les nouvelles construites sur les données locales de la ville (lib/faq-locale.ts)
-  const faq = [...faqBase, ...faqLocalePunaises(v, faqBase)]
+  const faq = r ? [...r.faq, ...faqLongueTrainePunaises(v.slug, v.a)] : [...faqBase, ...faqLocalePunaises(v, faqBase)]
+  // Réponses des pages refondues avec **gras** et [liens](/url) : texte brut pour Google et pour l'affichage de la FAQ
+  const brut = (s: string) => s.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
   const enBref = [enBrefComplet[0], ...[...generales.slice(db), ...generales.slice(0, db)].slice(0, 3)]
 
   const jsonLd = {
@@ -153,7 +161,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
       },
       {
         '@type': 'FAQPage',
-        mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: brut(f.a) } })),
       },
       {
         '@type': 'BreadcrumbList',
@@ -210,6 +218,15 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
 
         <BandeauDevis slug={v.slug} mot="punaises de lit" a={v.a} prix="290 €" />
 
+        {r ? (
+          <>
+            <PunEssentiel slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />
+            <PunSociete r={r} />
+            <PunQuartiers r={r} />
+            <PunSignes slug={v.slug} a={v.a} nom={v.nom} />
+          </>
+        ) : (
+          <>
         {/* ── CONTEXTE LOCAL ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto">
@@ -235,9 +252,11 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
         <PhotoNuisibleVille basePath="/punaises-de-lit" a={v.a} />
         <LocalVille slug={v.slug} base="/punaises-de-lit" nom={v.nom} titre={`Punaises de lit ${v.a} : ce que nous voyons à ${v.nom}`} paras={[...(LOCAL_PUNAISES_94[v.slug] ?? LOCAL_PUNAISES_75[v.slug] ?? LOCAL_PUNAISES_GC[v.slug] ?? LOCAL_PUNAISES_9293[v.slug] ?? []), ...(LOCAL_POLE_PUNAISES[v.slug] ?? []), ...fichePunaises(v, autres)]} />
         {DOSSIERS_PUNAISES[v.slug] && <DossierLocal blocs={DOSSIERS_PUNAISES[v.slug]} surtitre={`Le dossier complet : punaises de lit ${v.a}`} />}
-        <CryoPunaisesLien a={v.a} />
+          </>
+        )}
+        {!r && <CryoPunaisesLien a={v.a} />}
 
-        <SituationsVille famille="punaises" slug={v.slug} a={v.a} />
+        {!r && <SituationsVille famille="punaises" slug={v.slug} a={v.a} />}
 
         <CyclePunaises a={v.a} titre={[
           `Punaises de lit ${v.a} : les 7 stades en images`,
@@ -255,7 +274,14 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
           `Des mues vides près du lit ? Des larves grandissent ${v.a}.`,
           `Les adultes mesurent 5 à 7 mm, les plus jeunes larves à peine 1,5 mm.`,
         ][Math.max(0, VILLES_PUNAISES.findIndex((x) => x.slug === v.slug)) % 7]} />
-        <ProtocoleCondense p={PROTOCOLE_PUNAISES} a={v.a} />
+        {r ? (
+          <>
+            <PunMethodes slug={v.slug} a={v.a} nom={v.nom} />
+            <PunIntervention r={r} />
+            <PunCas r={r} />
+            <PunEnAttendant slug={v.slug} a={v.a} nom={v.nom} />
+          </>
+        ) : <ProtocoleCondense p={PROTOCOLE_PUNAISES} a={v.a} />}
 
 
         <TarifsVille titre={`Prix d’un traitement punaises de lit ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''} : dès 290 €`}
@@ -306,9 +332,9 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
           </div>
         </section>
 
-        <ContenuNuisible data={CONTENU_PUNAISES} slug={v.slug} a={v.a} nom={v.nom} partie={3} />
+        {!r && <ContenuNuisible data={CONTENU_PUNAISES} slug={v.slug} a={v.a} nom={v.nom} partie={3} />}
 
-        <ContactMairie slug={v.slug} service="punaises" a={v.a} />
+        {r ? <PunQuiPaie r={r} /> : <ContactMairie slug={v.slug} service="punaises" a={v.a} />}
 
         {/* ── FAQ ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#111' }}>
@@ -321,7 +347,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
                     {f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
                   </summary>
                   <p className="text-white/65 text-sm leading-relaxed mt-3">{f.a}</p>
-                  <FaqLien q={f.q} a={f.a} ctx={{ page: `/punaises-de-lit/${v.slug}`, base: '/punaises-de-lit', slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
+                  <FaqLien q={f.q} a={brut(f.a)} ctx={{ page: `/punaises-de-lit/${v.slug}`, base: '/punaises-de-lit', slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
                 </details>
               ))}
             </div>
@@ -343,7 +369,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
             <ul className="space-y-1">
-              {SOURCES_PUNAISES.map((s) => (
+              {(r ? [...r.sources, ...SOURCES_PUNAISES].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i) : SOURCES_PUNAISES).map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
                 </li>
