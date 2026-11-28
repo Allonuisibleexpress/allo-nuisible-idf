@@ -1270,6 +1270,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94016', 'Cachan'), wiki('Cachan', 'logement, parc social, quartiers, RER B, ligne 15, écoles'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Charenton-le-Pont (94220) ═══ (29/11/2026) Sources lues : geo.api (94018 : 28 830 hab., 184,99 ha), Wikipédia
+  // « Charenton-le-Pont » (logement 2021 : 15 840 logements, 97,8 % d'appartements, 1,7 % de maisons, 4,7 % de résidences
+  // secondaires ; 3 517 logements sociaux en 2019, 24,34 % ; quartiers Valmy, Bercy, Centre, Pasteur, Pont ; avenue de
+  // Gravelle et Bois de Vincennes ; ligne 8 Liberté et Charenton-Écoles ; tram T3a ; Bercy 2 ; tranchée ferroviaire et A4 ;
+  // communes limitrophes Paris, Saint-Maurice, Maisons-Alfort, Ivry, Alfortville). Photos ajoutées : hôtel de ville (Chabe01,
+  // CC BY-SA 4.0), station Charenton-Écoles (Poudou99, CC BY-SA 3.0), quai de Bercy (VVVCFFrance, CC BY-SA 4.0).
+  'charenton-le-pont': {
+    maj: '2026-11-29',
+    accroche: 'Près de 98 % d’appartements, plus de 15 000 habitants au km², la ligne 8 et Paris de l’autre côté de la rue : à Charenton-le-Pont, les punaises de lit passent d’un logement à l’autre par les gaines et les paliers. Notre base est à Saint-Maurice, la commune voisine : nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Charenton-le-Pont (94220) : nos voisins directs',
+      paras: [
+        'Charenton-le-Pont compte **28 830 habitants** sur **1,85 km²** (Insee), soit plus de **15 000 habitants au km²**, l’une des plus fortes densités du Val-de-Marne. Selon les chiffres du logement repris par Wikipédia, **97,8 %** de ses logements sont des **appartements** (2021). Or l’Anses range le fait de vivre en appartement parmi les facteurs de risque d’infestation par les punaises de lit.',
+        'En immeuble, une punaise de lit ne reste pas forcément chez vous : elle longe les **plinthes**, passe par les **gaines techniques**, les **prises** et les **colonnes**, et peut gagner l’appartement voisin. À Charenton, un traitement réussi tient donc compte de l’immeuble : prévenir le **syndic** ou le **bailleur**, faire vérifier les logements voisins si les piqûres reviennent.',
+        'Notre **société de désinsectisation** est installée à **Saint-Maurice**, commune limitrophe : nous sommes à Charenton en quelques minutes, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte à votre appartement.',
+        'Nos autres pages pour la ville : [dératisation à Charenton-le-Pont](/deratisation/charenton-le-pont), [souris](/souris/charenton-le-pont), [cafards](/cafards/charenton-le-pont), [fourmis](/fourmis/charenton-le-pont), [puces](/puces/charenton-le-pont) et [acariens à Charenton-le-Pont](/acariens/charenton-le-pont).',
+      ],
+    },
+    chiffres: [
+      { valeur: '97,8 %', texte: 'des logements de Charenton sont des appartements (2021) : en immeuble, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Charenton-le-Pont', 'logement, d’après l’Insee') },
+      { valeur: '4,7 %', texte: 'de résidences secondaires et logements occasionnels, plus que la moyenne du département : valises et séjours courts multiplient les arrivées de punaises.', source: wiki('Charenton-le-Pont', 'logement, d’après l’Insee') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Charenton-le-Pont : nos interventions, de Bercy au Pont',
+      intro: 'La ville compte cinq quartiers : **Valmy**, **Bercy**, le **Centre**, **Pasteur** et le **Pont**. Coupée en deux par la tranchée de la voie ferrée et par l’A4, elle reste partout une ville d’**immeubles**. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Le Centre, la rue de Paris et l’hôtel de ville',
+          texte: 'Le long de la **rue de Paris**, autour de l’**hôtel de ville**, immeubles anciens, **copropriétés** et commerces se succèdent. Les vieux immeubles ont des **parquets**, des **plinthes** et des **moulures** pleins de fentes où les punaises pondent : nous les traitons fente par fente à la **vapeur sèche**, et la literie par **cryogénie**, sans produit.',
+          photo: { src: '/villes/charenton-le-pont/hotel-de-ville.jpg', alt: 'L’hôtel de ville de Charenton-le-Pont, en brique et pierre', legende: 'L’**hôtel de ville** : au centre de Charenton, immeubles anciens et copropriétés aux parquets riches en fentes.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_-_Charenton-le-Pont_(FR94)_-_2020-10-14_-_1.jpg' },
+        },
+        {
+          nom: 'Valmy, l’avenue de Gravelle et le Bois de Vincennes',
+          texte: 'Face au **Bois de Vincennes**, l’**avenue de Gravelle** est bordée d’**hôtels particuliers** et d’immeubles de standing, entre les quartiers **Valmy** et **Centre**. Les grands appartements y comptent plusieurs chambres, une **chambre d’amis**, parfois une chambre de service : nous inspectons toutes les pièces où l’on dort, avec discrétion, et donnons un prix ferme sur **devis gratuit**.',
+        },
+        {
+          nom: 'La ligne 8 : Liberté et Charenton-Écoles',
+          texte: 'La **ligne 8 du métro** dessert Charenton aux stations **Liberté** et **Charenton-Écoles**, et le **tramway T3a** passe à la Porte de Charenton. Les punaises ne volent pas et ne sautent pas : elles voyagent dans les **sacs** et les **vêtements**. Autour des stations, beaucoup de **studios** et de petits appartements : un studio se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/charenton-le-pont/metro-charenton-ecoles.jpg', alt: 'La salle des billets de la station Charenton-Écoles, sur la ligne 8', legende: 'La station **Charenton-Écoles**, sur la ligne 8 : autour, studios et petits appartements où nous intervenons souvent.', credit: 'Poudou99', licence: 'CC BY-SA 3.0', page: W + 'Station_m%C3%A9tro_Charenton-Ecoles_-_20130606_180223.jpg' },
+        },
+        {
+          nom: 'Bercy : les tours, le quai et Bercy 2',
+          texte: 'Le quartier **Bercy**, ancienne partie de la commune de Bercy rattachée à Charenton, longe la Seine avec ses **tours** et ses grands immeubles, près du centre commercial **Bercy 2**. Dans une tour, les logements partagent des **gaines** sur toute la hauteur : quand un appartement est touché, prévenez le **syndic** ou le **bailleur** pour faire vérifier les logements voisins.',
+          photo: { src: '/villes/charenton-le-pont/quai-de-bercy.jpg', alt: 'Le quai de Bercy à Charenton-le-Pont, avec les tours en arrière-plan', legende: 'Le **quai de Bercy** : dans les tours et grands immeubles, les logements voisins sont à vérifier quand un appartement est touché.', credit: 'VVVCFFrance', licence: 'CC BY-SA 4.0', page: W + 'Quai_de_Bercy_%C3%A0_Charenton.jpg' },
+        },
+        {
+          nom: 'Le Pont, Pasteur et les bords de Marne',
+          texte: 'Au sud, vers le **pont de Charenton** et le confluent, les quartiers du **Pont** et de **Pasteur** mêlent résidences et immeubles de différentes époques. À l’échelle de la ville, avec **3 517 logements sociaux** (près d’un quart des résidences principales), beaucoup d’habitants sont **locataires** : c’est en principe au **bailleur** de faire traiter. Prévenez-le **par écrit**, avec photos et dates.',
+          photo: { src: '/villes/charenton-le-pont/marne-passerelle.jpg', alt: 'La Marne vue depuis la passerelle entre Alfortville et Charenton', legende: 'La **Marne** depuis la passerelle vers Alfortville : au sud de Charenton, résidences et logements sociaux.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Marne_vue_depuis_Passerelle_Alfortville_Charenton_Pont_6.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Charenton-le-Pont en pratique : ligne 8, copropriétés, séjours courts et voisins',
+      paras: [
+        'À Charenton, presque tout le monde vit en **copropriété** ou en **résidence**. Si les piqûres reviennent après un traitement, ce n’est pas forcément un échec : les punaises peuvent venir d’un logement voisin. Prévenez le **syndic** (ou le bailleur) : un traitement coordonné des logements touchés, organisé par l’immeuble, est le plus efficace. En copropriété, chaque propriétaire paie le traitement de son lot, sauf si les **parties communes** sont touchées ([qui paie en copropriété ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Avec **4,7 %** de **résidences secondaires et logements occasionnels**, Charenton compte de nombreux appartements loués pour de **courts séjours** ou occupés par intermittence. Les **valises** des voyageurs sont la première porte d’entrée des punaises : inspectez la literie entre deux occupants, installez des **housses intégrales**, et faites traiter dès le premier signalement ([location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).',
+        'La **ligne 8** relie Charenton à Bastille, Opéra et Balard en quelques minutes, et la **gare de Lyon** est toute proche : beaucoup d’habitants voyagent. Au retour d’un voyage, ouvrez la **valise** dans la salle de bains, jamais sur le lit, lavez le linge à **60 °C** et passez la valise vide à l’aspirateur ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        '**Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec **photos** et **dates**. Dans les premières 48 heures, lavez draps et vêtements à **60 °C**, fermez les sacs et **ne dormez pas ailleurs**, pour ne pas disperser les punaises ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Comme nous sommes à **Saint-Maurice**, juste à côté, nous pouvons intervenir **rapidement** à Charenton, et revenir facilement pour le **second passage** et le contrôle. Pour les **copropriétés** et les **gestionnaires** d’appartements meublés, nous proposons aussi des interventions groupées et une **attestation** pour chaque logement traité.',
+        'Comment choisir sa **société de désinsectisation** à Charenton ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Saint-Maurice**, **Maisons-Alfort**, **Alfortville**, **Ivry-sur-Seine** et dans le **12e arrondissement** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Charenton-le-Pont', '94220'),
+    cas: PU_CAS('à Charenton-le-Pont', '94220', { t: 'Copropriété : un appartement touché, les voisins inquiets', x: 'À Charenton, nous intervenons souvent dans un appartement alors que le voisin du dessus ou du dessous a aussi des piqûres. Nous traitons le logement en **2 passages**, remettons une **attestation**, et conseillons le **syndic** sur les logements voisins à faire vérifier, pour éviter que les punaises ne reviennent.' }),
+    quiPaie: PU_QUI_PAIE('à Charenton-le-Pont', 'Charenton-le-Pont', [['saint-maurice', 'Saint-Maurice'], ['maisons-alfort', 'Maisons-Alfort'], ['alfortville', 'Alfortville'], ['ivry-sur-seine', 'Ivry-sur-Seine'], ['vincennes', 'Vincennes'], ['paris-12', 'Paris 12e']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Charenton-le-Pont ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un grand appartement, le prix est donné sur devis gratuit avant l’intervention, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Pouvez-vous intervenir rapidement à Charenton ?', a: 'Oui : notre base est à **Saint-Maurice**, la commune voisine. Nous intervenons **7 jours sur 7**, en **urgence** si besoin. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19**.' },
+      { q: 'Mon voisin a des punaises de lit : vont-elles venir chez moi ?', a: 'C’est possible : en immeuble, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, posez des bandes adhésives double face au pied du lit, et demandez au syndic un traitement coordonné.' },
+      { q: 'En copropriété, qui paie le traitement ?', a: 'Chaque propriétaire paie le traitement de son logement ; si les **parties communes** sont touchées, c’est le syndicat des copropriétaires. Locataire, c’est en principe votre bailleur ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Je loue mon appartement pour de courts séjours : que faire en cas de punaises ?', a: 'Bloquez les réservations le temps du traitement, faites traiter en **2 passages**, puis équipez la literie de housses intégrales. Nous intervenons vite, souvent entre deux séjours, avec **attestation** ([location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+      { q: 'J’habite une tour à Bercy : le traitement est-il différent ?', a: 'Le traitement de l’appartement est le même, mais les **gaines** relient les étages : si plusieurs logements sont touchés, le syndic ou le bailleur doit organiser un traitement coordonné pour éviter les retours.' },
+      { q: 'Mon appartement ancien a des parquets et des moulures : est-ce plus difficile ?', a: 'C’est plus minutieux : les punaises pondent dans les fentes des parquets, des plinthes et des moulures. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'Peut-on attraper des punaises de lit dans la ligne 8 ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie de Charenton-le-Pont traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer l’appartement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter l’appartement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si l’appartement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent vers les voisins. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Charenton-le-Pont ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour savoir quels appartements d’un immeuble sont touchés, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94018', 'Charenton-le-Pont'), wiki('Charenton-le-Pont', 'logement, logement social, quartiers, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
