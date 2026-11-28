@@ -12,36 +12,36 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 28/11 preparer-logement-traitement-punaises-de-lit (Préparer son logement avant un traitement contre les punaises de lit)
 - [x] 28/11 punaises-de-lit-combien-de-temps-pour-s-en-debarrasser (Punaises de lit : combien de temps pour s'en débarrasser ?)
 
+- [x] 28/11 punaise-de-lit-a-quoi-ca-ressemble (Punaise de lit : à quoi ça ressemble (taille, couleur, photos))
+- [x] 28/11 gale-ou-punaises-de-lit-difference (Gale ou punaises de lit : faire la différence)
+- [x] 28/11 rat-mort-dans-le-mur-odeur (Rat mort dans le mur : l'odeur, combien de temps, que faire)
+- [x] 28/11 souris-dans-la-cuisine-que-faire (Souris dans la cuisine : que faire)
+- [x] 28/11 bebe-cafard-reconnaitre (Bébé cafard : le reconnaître)
+- [x] 28/11 nid-de-guepes-que-faire (Nid de guêpes : que faire ?)
+- [x] 28/11 piqure-guepe-frelon-que-faire (Piqûre de guêpe ou de frelon : que faire ?)
+- [x] 28/11 fourmis-dans-la-cuisine-se-debarrasser (Fourmis dans la cuisine : s'en débarrasser)
+- [x] 28/11 fourmis-volantes-maison (Fourmis volantes dans la maison)
+- [x] 28/11 puces-maison-sans-animal (Puces dans la maison sans animal)
 ## À faire (priorité haute)
 - [ ] Pourquoi les punaises de lit reviennent après un traitement
-- [ ] Punaise de lit : à quoi ça ressemble (taille, couleur, photos)
 - [ ] Taches noires sur les draps : punaises de lit ?
 - [ ] Punaises de lit à l'hôtel : que faire ?
 - [ ] Punaises de lit dans le canapé
-- [ ] Gale ou punaises de lit : faire la différence
 - [ ] Crottes de rat ou de souris : les reconnaître (lien vers le composant « crottes »)
-- [ ] Rat mort dans le mur : l'odeur, combien de temps, que faire
 - [ ] Rats dans la cave d'un immeuble
 - [ ] Rats dans le local à poubelles
 - [ ] Dératisation obligatoire : ce que dit le règlement sanitaire
 - [ ] Dératisation : combien de temps pour un résultat ?
 - [ ] Ultrasons anti-rongeurs : est-ce efficace ?
 - [ ] Raticide et chien ou chat : les risques
-- [ ] Souris dans la cuisine : que faire
 - [ ] Souris dans les murs et les cloisons
 - [ ] Où poser un piège à souris
-- [ ] Bébé cafard : le reconnaître
 - [ ] Œufs de cafards (oothèques) : les reconnaître
 - [ ] Cafards dans la salle de bain et les canalisations
 - [ ] Cafards : remèdes maison (acide borique, bicarbonate) ce qui marche ou pas
-- [ ] Nid de guêpes : que faire ?
-- [ ] Piqûre de guêpe ou de frelon : que faire ?
 - [ ] Nid de guêpes ou de frelons : les reconnaître
 - [ ] Guêpes dans le coffre de volet roulant
 - [ ] Frelon asiatique : la loi de 2025, qui prévenir
-- [ ] Fourmis dans la cuisine : s'en débarrasser
-- [ ] Fourmis volantes dans la maison
-- [ ] Puces dans la maison sans animal
 - [ ] Puces au retour de vacances / logement vide
 - [ ] Piqûres : punaise de lit, puce ou moustique ?
 - [ ] Calendrier des nuisibles saison par saison
