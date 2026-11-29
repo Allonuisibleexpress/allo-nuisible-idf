@@ -2306,6 +2306,99 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94059', 'Le Plessis-Trévise'), wiki('Le Plessis-Trévise', 'logement, histoire, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Limeil-Brévannes (94450) ═══ (29/11/2026) Sources lues : geo.api (94044 : 27 406 hab., 694,62 ha), Wikipédia
+  // « Limeil-Brévannes » (fusion de Brévannes, en bas, et de Limeil, sur le plateau ; Saint-Martin, quartier prioritaire ;
+  // écoquartier Les Temps Durables ; Câble 1 (2025) vers la ligne 8 à Pointe du Lac, avec Valenton et Villeneuve-Saint-Georges ;
+  // bus vers RER A Boissy-Saint-Léger et Sucy-Bonneuil, RER D Créteil-Pompadour ; hôpital Émile-Roux de l'AP-HP, gériatrie, dans
+  // l'ancien château de Brévannes ; forêt de la Grange 110 ha ; coulée verte vers Boissy).
+  'limeil-brevannes': {
+    maj: '2026-11-29',
+    accroche: 'Un téléphérique vers le métro, un écoquartier en construction, un quartier prioritaire, un grand hôpital gériatrique et des pavillons en lisière de forêt : à Limeil-Brévannes, les punaises de lit arrivent avec les emménagements, les visites et les valises. Nous traitons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Limeil-Brévannes (94450) : une ville en pleine croissance',
+      paras: [
+        'Limeil-Brévannes compte **27 406 habitants** sur **6,9 km²** (Insee). La commune est née de la réunion de deux villages : **Brévannes**, en bas, et **Limeil**, sur le plateau. Elle se transforme vite : l’écoquartier des **Temps Durables** accueille de nouveaux habitants, et depuis 2025 le téléphérique **Câble 1** la relie au **métro 8** à Créteil-Pointe du Lac.',
+        'Nouveaux logements, **emménagements**, cartons et meubles : c’est le moment où les punaises de lit voyagent le plus, cachées dans un sommier, un canapé ou une valise. Dans le quartier **Saint-Martin**, classé prioritaire, et dans les résidences, elles passent aussi d’un logement à l’autre par les gaines et les plinthes. L’Anses range le fait de vivre en appartement et d’être locataire parmi les facteurs de risque.',
+        'Notre **société de désinsectisation** intervient à Limeil-Brévannes depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Limeil-Brévannes](/deratisation/limeil-brevannes), [souris](/souris/limeil-brevannes), [fourmis](/fourmis/limeil-brevannes) et [chenilles processionnaires à Limeil-Brévannes](/chenilles-processionnaires/limeil-brevannes).',
+      ],
+    },
+    chiffres: [
+      { valeur: '2025', texte: 'mise en service du Câble 1, qui relie Limeil-Brévannes au métro 8 : plus de trajets, plus d’occasions de transporter une punaise dans un sac.', source: wiki('Limeil-Brévannes', 'transports, téléphérique') },
+      { valeur: '3 950', texte: 'habitants au km² environ (27 406 habitants sur 6,9 km²), avec des résidences, un quartier prioritaire et des pavillons.', source: geo('94044', 'Limeil-Brévannes') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Limeil-Brévannes : nos interventions, de Saint-Martin aux Temps Durables',
+      intro: 'De **Brévannes**, en bas de la ville, au plateau de **Limeil**, du quartier **Saint-Martin** à l’écoquartier des **Temps Durables**, jusqu’aux pavillons en lisière de la **forêt de la Grange** : voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Saint-Martin, quartier prioritaire',
+          texte: 'Le quartier **Saint-Martin**, classé **quartier prioritaire**, rassemble des résidences autour de son parc urbain. Les logements partagent **paliers**, **gaines** et **colonnes** : quand un appartement est touché, les voisins le sont souvent aussi. Locataire, prévenez votre **bailleur par écrit**, avec photos et dates ; un traitement **coordonné** évite les retours.',
+          photo: { src: '/villes/limeil-brevannes/quartier-saint-martin.jpg', alt: 'La rue du Docteur-Calmette, quartier Saint-Martin à Limeil-Brévannes', legende: 'La **rue du Docteur-Calmette**, quartier Saint-Martin : en résidence, un traitement coordonné avec le bailleur évite les retours.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Docteur_Calmette_-_Limeil-Br%C3%A9vannes_(FR94)_-_2022-05-06_-_1.jpg' },
+        },
+        {
+          nom: 'L’écoquartier des Temps Durables',
+          texte: 'Aux **Temps Durables**, de nouvelles résidences accueillent des familles qui **emménagent**. Un logement neuf n’apporte pas de punaises : ce sont nos meubles, nos cartons et nos valises. Inspectez votre literie et vos meubles avant de les installer, surtout s’ils viennent d’un logement touché. Un **studio** se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/limeil-brevannes/ecoquartier-temps-durables.jpg', alt: 'L’allée Blaise-Cendrars dans l’écoquartier des Temps Durables à Limeil-Brévannes', legende: 'L’**écoquartier des Temps Durables** : à l’emménagement, inspectez literie et meubles avant de les installer.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'All%C3%A9e_Blaise_Cendrars_-_Limeil-Br%C3%A9vannes_(FR94)_-_2022-05-06_-_1.jpg' },
+        },
+        {
+          nom: 'Le Câble 1 et ses stations',
+          texte: 'Depuis 2025, le **Câble 1** relie Limeil-Brévannes, Valenton et Villeneuve-Saint-Georges à la **ligne 8** du métro. Les punaises de lit ne volent pas et ne sautent pas : elles voyagent dans les **sacs** et les **vêtements**. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute.',
+          photo: { src: '/villes/limeil-brevannes/telepherique-cable-1.jpg', alt: 'Une station du téléphérique Câble 1 à Limeil-Brévannes', legende: 'Le **Câble 1**, en service depuis 2025 : il relie la ville à la ligne 8, et les punaises voyagent avec les passagers.', credit: 'Matgrt', licence: 'CC BY-SA 4.0', page: W + 'C1_Limeil-Brevannes(2025).jpg' },
+        },
+        {
+          nom: 'Brévannes et l’hôpital Émile-Roux',
+          texte: 'En bas de la ville, autour de l’ancien château de Brévannes, l’**hôpital Émile-Roux** de l’AP-HP est spécialisé en **gériatrie**. Beaucoup de familles y rendent visite à un proche âgé. À domicile, une **personne âgée** peut ne pas remarquer les piqûres pendant des semaines : surveillez son lit, son fauteuil et ses vêtements, et faites appel à nous dès le moindre doute.',
+        },
+        {
+          nom: 'Le plateau de Limeil et la forêt de la Grange',
+          texte: 'Sur le **plateau**, le vieux Limeil et ses **pavillons** s’étendent jusqu’à la **forêt de la Grange**, 110 hectares en pleine commune. Dans une maison, les punaises gagnent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter, et donnons le prix sur **devis gratuit**.',
+          photo: { src: '/villes/limeil-brevannes/foret-de-la-grange.jpg', alt: 'La route du Grand-Wirtemberg dans la forêt de la Grange à Limeil-Brévannes', legende: 'La **forêt de la Grange** : à sa lisière, des pavillons familiaux à inspecter pièce par pièce.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Route_Grand_Wirtemberg_-_Limeil-Br%C3%A9vannes_(FR94)_-_2022-05-06_-_1.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Limeil-Brévannes en pratique : Câble 1, bus, emménagements et locataires',
+      paras: [
+        'Limeil-Brévannes n’a pas de gare : ses habitants prennent le **Câble 1** jusqu’au **métro 8**, ou les bus vers le **RER A** à Boissy-Saint-Léger et Sucy-Bonneuil et vers le **RER D** à Créteil-Pompadour. Métro, RER, bus : les punaises voyagent avec nous. Au retour d’un voyage, ouvrez la **valise** dans la salle de bains, jamais sur le lit, et lavez le linge à **60 °C** ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Avec les nouveaux quartiers, les **emménagements** sont nombreux. Si votre ancien logement était infesté, faites traiter vos affaires **avant** de déménager : lavez le linge, mettez-le en sacs fermés, et ne transportez ni matelas ni sommier infesté. Et refusez les **meubles et matelas d’occasion** sans les avoir inspectés de près ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        '**Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation. Écrivez-lui dès les premiers signes, avec **photos** et **dates**, et demandez la vérification des logements voisins ([qui paie en location ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Les **personnes âgées** sont souvent les dernières à repérer une infestation : elles réagissent moins aux piqûres, et les punaises s’installent dans le lit, le fauteuil ou le canapé. Si vous rendez visite à un parent, jetez un œil aux coutures du matelas et aux taches noires sur les draps. Nous intervenons avec douceur, en expliquant chaque étape, et privilégions la **cryogénie** et la **vapeur sèche**, sans produit.',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : vous emporteriez les punaises dans une autre pièce ou chez un proche ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Limeil-Brévannes ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Valenton**, **Villeneuve-Saint-Georges**, **Boissy-Saint-Léger**, **Créteil** et **Bonneuil-sur-Marne** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Limeil-Brévannes', '94450'),
+    cas: PU_CAS('à Limeil-Brévannes', '94450', { t: 'Personne âgée à domicile, infestation découverte tard', x: 'À Limeil-Brévannes, nous intervenons aussi chez des **personnes âgées** dont la famille découvre les punaises au cours d’une visite : lit, fauteuil, canapé. Nous traitons en **2 passages**, en privilégiant la **cryogénie** et la **vapeur sèche**, sans produit, et expliquons chaque étape à la personne et à ses proches.' }),
+    quiPaie: PU_QUI_PAIE('à Limeil-Brévannes', 'Limeil-Brévannes', [['valenton', 'Valenton'], ['villeneuve-saint-georges', 'Villeneuve-Saint-Georges'], ['boissy-saint-leger', 'Boissy-Saint-Léger'], ['creteil', 'Créteil'], ['bonneuil-sur-marne', 'Bonneuil-sur-Marne'], ['villecresnes', 'Villecresnes']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Limeil-Brévannes ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand ou un pavillon, le prix est donné sur devis gratuit, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Limeil-Brévannes ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'J’habite le quartier Saint-Martin : qui doit payer le traitement ?', a: 'En principe votre **bailleur** : la loi impose un logement exempt de nuisibles, et stop-punaises.gouv.fr précise que le propriétaire paie la désinfestation. Écrivez-lui avec photos et dates ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'J’emménage aux Temps Durables : un logement neuf peut-il avoir des punaises ?', a: 'Le bâtiment n’y est pour rien : ce sont les meubles et les valises qui les apportent. Inspectez votre literie et vos meubles avant de les installer, surtout s’ils viennent d’un logement touché.' },
+      { q: 'Mon parent âgé a des piqûres : comment savoir si ce sont des punaises ?', a: 'Regardez les coutures du matelas, le fauteuil et le canapé : taches noires, peaux de mue, petits insectes bruns. Envoyez-nous une photo, nous identifions gratuitement et intervenons sans produit sur la literie si besoin.' },
+      { q: 'Peut-on attraper des punaises de lit dans le Câble 1 ou le métro ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'Traitez-vous les pavillons du plateau de Limeil ?', a: 'Oui : nous inspectons toutes les pièces où l’on dort (chambres, chambre d’amis, canapé-lit), puis traitons en **2 passages**. Le prix d’une maison est donné sur devis gratuit.' },
+      { q: 'Mes voisins de palier ont des punaises : suis-je concerné ?', a: 'Le risque existe : en immeuble, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, posez des bandes adhésives double face au pied du lit, et demandez un traitement coordonné.' },
+      { q: 'La mairie de Limeil-Brévannes traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)). Pour une personne âgée, nous aidons à organiser la préparation avec la famille.' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Limeil-Brévannes ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En résidence, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94044', 'Limeil-Brévannes'), wiki('Limeil-Brévannes', 'histoire, quartiers, Câble 1, hôpital Émile-Roux'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
