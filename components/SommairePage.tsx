@@ -15,7 +15,9 @@ const IGNORER = /liens rapides|^nos services$|zones couvertes|demandez votre dev
 // 29/11/2026 : pages ville punaises de lit refondues (/punaises-de-lit/<ville>) : sous-titres variés d'une ville à l'autre,
 // règles appliquées en premier sur ces pages seulement, pour ne rien changer ailleurs.
 const REGLES_PUN: [RegExp, string][] = [
-  [/^(traitement des )?punaises de lit (à|au|aux|dans) [^:]+: (l.essentiel|à retenir|en résumé|les points clés|en quelques lignes|ce qu.il faut (savoir|retenir)|à savoir|en bref|les réponses en bref)/i, 'L’essentiel'],
+  [/protocole en détail/i, 'Protocole'],
+  [/ce que nous voyons à /i, 'Vie locale'],
+  [/^(traitement (des )?)?punaises de lit (à|au|aux|dans) [^:]+: (l.essentiel|à retenir|en résumé|les points clés|en quelques lignes|ce qu.il faut (savoir|retenir)|à savoir|en bref|les réponses en bref)/i, 'L’essentiel'],
   [/^société de désinsectisation (à|au|aux) /i, 'Notre société'],
   [/au quotidien|en pratique :|ville de passages/i, 'Vie locale'],
   [/stades|de l.œuf|œuf, larve|reconnaissez-les à chaque|à chaque âge/i, 'Cycle de vie'],
@@ -30,8 +32,13 @@ const REGLES_PUN: [RegExp, string][] = [
   [/^traitement des punaises de lit (à|au|aux) .*\(\d{5}\) :/i, 'Déroulement'],
 ]
 
+// Libellés qui ne doivent apparaître qu'une fois même si la page a deux blocs de ce type
+const UNIQUES = new Set(['Avis clients', 'Vidéos', 'Nos interventions en vidéo', 'Questions', 'Villes', 'Articles', 'Prix', 'Devis gratuit', 'Mairie', 'Autres services', 'Autour de chez vous', 'Guides'])
+
 // Libellés courts, du plus précis au plus général (premier qui correspond)
 const REGLES: [RegExp, string][] = [
+  [/^l.essentiel/i, 'L’essentiel'],
+  [/^nos guides/i, 'Guides'],
   [/vidéo/i, 'Vidéos'],
   [/dans votre secteur/i, 'Votre secteur'],
   [/professionnels/i, 'Professionnels'],
@@ -83,14 +90,35 @@ const REGLES: [RegExp, string][] = [
 
 function libelle(texte: string, villePunaises = false): string {
   // Partie consacrée à la ville (« ce que nous voyons à Maisons-Alfort ») : « Pourquoi Maisons-Alfort »
-  const ville = texte.match(/(?:voyons à|savons de|savoir sur) ([A-ZÉÈÎ][^:,?]+)$/)
-  if (ville) return `Pourquoi ${ville[1].trim()}`
   if (villePunaises) for (const [re, l] of REGLES_PUN) if (re.test(texte)) return l
+  if (/(?:voyons à|savons de|savoir sur|ce qui est propre à) [A-ZÉÈÎ][^:,?]+$/.test(texte)) return 'Sur place'
   for (const [re, l] of REGLES) if (re.test(texte)) return l
-  // Sinon : la partie après « : » (ou le titre), limitée à 3 mots
-  const t = (texte.includes(':') ? texte.split(':').slice(1).join(':') : texte).trim()
-  const mots = t.replace(/[?!.]+$/, '').split(/\s+/).slice(0, 3).join(' ')
-  return mots.charAt(0).toUpperCase() + mots.slice(1)
+  return court(texte)
+}
+
+// Libellé de secours (29/11/2026, refait : l'ancien coupait à 3 mots, « Ce qu’il faut », « Votre exterminateur certifié, ») :
+// partie après « : », sans le nom de ville ni le code postal, entière si elle est courte, sinon coupée à une virgule ou à
+// « et / ou / pour / avec », jamais terminée par un petit mot (de, à, notre…).
+const PETITS = /^(de|du|des|d’|d'|à|au|aux|le|la|les|l’|l'|et|ou|en|pour|par|avec|sur|notre|nos|votre|vos|un|une|ce|ces|qui|que|dans|se|son|sa|ses|leur|leurs|plus|contre|près|d’un|d'un|d’une|d'une)$/i
+export function court(texte: string): string {
+  const net = (x: string) => x
+    .replace(/\s*\((?:\d{2}|\d{5})\)/g, '')
+    .replace(/[?!.…\s]+$/, '')
+    .replace(/\s+(?:à|au|aux|en|dans l[ea]s?|dans l’|près d[e’']|autour d[e’'])\s*[A-ZÉÈÊÎÔÂÛ0-9][^:?!]*$/, '')
+    .replace(/[?!.…\s]+$/, '').trim()
+  let t = net(texte.includes(':') ? texte.split(':').slice(1).join(':') : texte)
+  if (!t) t = net(texte.replace(/[:?!]+/g, ' '))
+  if (t.split(/\s+/).length > 6) {
+    for (const sep of [/[?!;]| – | - /, / et | ou | car | dont | pour | avec | de notre | de nos /, /,/]) {
+      const k = t.search(sep)
+      if (k > 0) { const c = t.slice(0, k).trim(); const n = c.split(/\s+/).length; if (n >= 2 && n <= 9) { t = c; break } }
+    }
+  }
+  let mots = t.split(/\s+/)
+  if (mots.length > 9) mots = mots.slice(0, 8)
+  while (mots.length > 2 && PETITS.test(mots[mots.length - 1].replace(/[,;:]+$/, ''))) mots.pop()
+  t = mots.join(' ').replace(/[,;:\s]+$/, '')
+  return t.charAt(0).toUpperCase() + t.slice(1)
 }
 
 const ancre = (t: string) =>
@@ -112,12 +140,21 @@ export default function SommairePage() {
       if (!texte || IGNORER.test(texte)) return
       // Appel à l'action en fin de page (« Des rats à Maisons-Alfort ? ») : ignoré
       if (/\?$/.test(texte) && /^(des|un|une|nid de)\b/i.test(texte) && texte.split(' ').length < 9) return
-      const label = h.dataset.sommaire || libelle(texte, /^\/punaises-de-lit\/[^/]+$/.test(chemin ?? '')) // libellé précis fourni par la page (data-sommaire), sinon calculé
-      if (vus.has(label)) return
-      vus.add(label)
+      const label = h.dataset.sommaire || libelle(texte, /^\/punaises-de-lit\/(?!(paris|val-de-marne|hauts-de-seine|seine-saint-denis|essonne|yvelines|seine-et-marne|val-d-oise)$)[^/]+$/.test(chemin ?? '')) // libellé précis fourni par la page (data-sommaire), sinon calculé
+      let label2 = label
+      // Deux sous-titres, même règle : le second garde un libellé à lui, sauf pour les blocs qui se répètent naturellement
+      if (vus.has(label2)) {
+        if (UNIQUES.has(label2)) return
+        const avant = texte.includes(':') ? texte.split(':')[0].trim() : ''
+        label2 = [court(texte), avant, texte.replace(/[?!.]+$/, '').split(/\s+/).slice(0, 9).join(' ')].find((x) => x && !vus.has(x)) ?? ''
+      }
+      if (!label2 || vus.has(label2)) return
+      // Appel à l'action final (« Souris à Vincennes ? ») réduit à un seul mot : ignoré
+      if (/\?$/.test(texte) && !/\s/.test(label2)) return
+      vus.add(label2)
       if (!h.id) h.id = ancre(texte)
       h.style.scrollMarginTop = '130px'
-      liste.push({ id: h.id, label })
+      liste.push({ id: h.id, label: label2 })
     })
     if (liste.length < 4) return
     // Emplacement : juste après la section « En bref », sinon après le haut de page

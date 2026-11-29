@@ -59,3 +59,28 @@ const DEPS_CODE: Record<string, { slug: string; dans: string }> = {
   '91': { slug: 'essonne', dans: 'en Essonne' }, '78': { slug: 'yvelines', dans: 'dans les Yvelines' }, '77': { slug: 'seine-et-marne', dans: 'en Seine-et-Marne' },
 }
 export const depDeCode = (code: string) => DEPS_CODE[code]
+
+// Maillage entre départements (29/11/2026, demande de l'utilisateur : « je ne ressors pas dans les villes autres que celles du 94 ;
+// renforce le 92 et les autres départements ») : jusqu'ici, les pages du 92, de Paris et de la grande couronne envoyaient des liens
+// vers le 94 (pôle Saint-Maurice) mais aucune page du 94 ne renvoyait vers elles. Chaque page ville relie maintenant :
+// 1. les villes les plus proches situées dans un AUTRE département (logique pour un habitant de la limite) ;
+// 2. des villes du 92 puis des autres départements, en rotation d'une page à l'autre (hachage du slug) pour que chaque ville
+//    reçoive des liens depuis les pages les plus fortes du site.
+function hacher(s: string) { let x = 0; for (const c of s) x = (x * 31 + c.charCodeAt(0)) >>> 0; return x }
+function tourner<T>(liste: T[], cle: string, n: number): T[] {
+  if (!liste.length) return []
+  const d = hacher(cle) % liste.length
+  return [...liste.slice(d), ...liste.slice(0, d)].slice(0, n)
+}
+export function villesAutresDepartements(basePath: string, slug: string, code: string): (V & { km: number })[] {
+  const liste = (VILLES_PAR_SERVICE[basePath] ?? []).filter((v) => v.code !== code && v.slug !== slug)
+  if (!liste.length) return []
+  const avecKm = liste.map((v) => ({ ...v, km: km(slug, v.slug) })).sort((a, b) => a.km - b.km || a.nom.localeCompare(b.nom))
+  const proches = avecKm.filter((v) => v.km < 999).slice(0, 5)
+  const pris = new Set(proches.map((v) => v.slug))
+  // Rotation : 4 villes du 92 (sauf sur les pages du 92), puis 3 villes des autres départements hors 94 (le 94 est déjà très relié)
+  const du92 = code === '92' ? [] : tourner(avecKm.filter((v) => v.code === '92' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), slug + basePath, 4)
+  du92.forEach((v) => pris.add(v.slug))
+  const autres = tourner(avecKm.filter((v) => v.code !== '92' && v.code !== '94' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 3)
+  return [...proches, ...du92, ...autres]
+}

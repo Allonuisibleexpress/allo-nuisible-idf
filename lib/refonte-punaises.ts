@@ -215,7 +215,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [CRE_GEO, CRE_WIKI, ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Créteil (94000) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Créteil (94000) : l’essentiel en 7 points',
         points: [
           '**Tarif cristolien** : 290 € TTC pour un studio ou un T1, devis gratuit pour un logement plus grand ([nos prix](/tarifs/punaises-de-lit)).',
           '**Deux visites** pour chaque traitement, à 10 à 15 jours d’écart, le temps que les derniers œufs éclosent.',
@@ -424,7 +424,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94080', 'Vincennes'), wiki('Vincennes', 'densité, quartiers, logement, ligne 1, RER A, jardins, place Diderot'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Vincennes (94300) : les réponses en bref',
+        titre: 'Traitement punaises de lit à Vincennes (94300) : les réponses en bref',
         points: [
           '**290 € TTC** pour un studio ou un T1 vincennois, devis gratuit pour les plus grands appartements ([nos prix](/tarifs/punaises-de-lit)).',
           '**Deux interventions** à une quinzaine de jours d’intervalle, pour atteindre les œufs qui éclosent après la première.',
@@ -637,7 +637,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94041', 'Ivry-sur-Seine'), wiki('Ivry-sur-Seine', 'quartiers, logement, Renaudie, Charles-Foix, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Ivry-sur-Seine (94200) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à Ivry-sur-Seine (94200) : ce qu’il faut retenir',
         points: [
           '**290 € TTC** pour un studio ou un T1 à Ivry, devis gratuit pour un logement plus grand ([nos prix](/tarifs/punaises-de-lit)).',
           '**Deux passages** compris dans le prix, à une quinzaine de jours d’écart.',
@@ -852,7 +852,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94017', 'Champigny-sur-Marne'), wiki('Champigny-sur-Marne', 'quartiers, logement, Bois-l’Abbé, transports, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Champigny-sur-Marne (94500) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Champigny-sur-Marne (94500) : l’essentiel en 7 points',
         points: [
           '**290 € TTC** pour un studio ou un T1, devis gratuit pour un pavillon ou un établissement ([nos prix](/tarifs/punaises-de-lit)).',
           '**Deux passages** toujours compris, à environ deux semaines d’intervalle.',
@@ -1070,7 +1070,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94038', 'L’Haÿ-les-Roses'), wiki('L’Haÿ-les-Roses', 'quartiers, logement, Roseraie, Bièvre, ligne 14'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à L’Haÿ-les-Roses (94240) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à L’Haÿ-les-Roses (94240) : ce qu’il faut retenir',
         points: [
           '**290 € TTC** pour un studio ou un T1, devis gratuit pour un pavillon ([nos prix](/tarifs/punaises-de-lit)).',
           '**Deux visites** par traitement, la seconde une douzaine de jours après la première.',
@@ -1289,7 +1289,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94068', 'Saint-Maur-des-Fossés'), wiki('Saint-Maur-des-Fossés', 'presqu’île, quartiers, logement, gares RER A'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Saint-Maur-des-Fossés : les réponses en bref',
+        titre: 'Traitement punaises de lit à Saint-Maur-des-Fossés : les réponses en bref',
         points: [
           '**290 € TTC** pour un studio ou un T1, devis gratuit pour une maison ([nos prix](/tarifs/punaises-de-lit)).',
           '**94100 et 94210** : même service à Saint-Maur et à La Varenne-Saint-Hilaire.',
@@ -1511,7 +1511,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94001', 'Ablon-sur-Seine'), wiki('Ablon-sur-Seine', 'logement, écluse, tour du Châtel, gare RER C'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Ablon-sur-Seine (94480) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Ablon-sur-Seine (94480) : l’essentiel en 7 points',
         points: [
           '**290 € TTC** pour un studio, devis gratuit pour une maison selon le nombre de chambres ([nos prix](/tarifs/punaises-de-lit)).',
           '**Propriétaire** de votre maison : vous faites traiter directement, sans démarche préalable.',
@@ -1733,7 +1733,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94002', 'Alfortville'), wiki('Alfortville', 'logement, quartiers prioritaires, Chantereine, RER D, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Alfortville (94140) : les réponses en bref',
+        titre: 'Traitement punaises de lit à Alfortville (94140) : les réponses en bref',
         points: [
           '**290 € TTC** pour un studio ou un T1, devis gratuit au-delà ([nos prix](/tarifs/punaises-de-lit)).',
           '**Locataire** : le traitement est en principe à la charge du bailleur, social ou privé.',
@@ -1958,7 +1958,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94003', 'Arcueil'), wiki('Arcueil', 'logement, cités HLM, quartiers, RER B, ligne 15, Vache-Noire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Arcueil (94110) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Arcueil (94110) : l’essentiel en 7 points',
         points: [
           '**290 € TTC** pour un studio ou un T1 à Arcueil, devis gratuit pour un logement plus grand ([nos prix](/tarifs/punaises-de-lit)).',
           '**Deux visites** comprises, à une quinzaine de jours d’écart.',
@@ -2185,7 +2185,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94004', 'Boissy-Saint-Léger'), wiki('Boissy-Saint-Léger', 'grands ensembles, Haie Griselle, RER A, patrimoine'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Boissy-Saint-Léger (94470) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à Boissy-Saint-Léger (94470) : ce qu’il faut retenir',
         points: [
           '**290 € TTC** pour un studio, devis gratuit pour un pavillon ou un logement familial ([nos prix](/tarifs/punaises-de-lit)).',
           '**Deux visites** par traitement, à environ deux semaines d’intervalle.',
@@ -2412,7 +2412,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94011', 'Bonneuil-sur-Marne'), wiki('Bonneuil-sur-Marne', 'logement, logement social, quartiers, rénovation urbaine, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Bonneuil-sur-Marne (94380) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Bonneuil-sur-Marne (94380) : l’essentiel en 7 points',
         points: [
           '**290 € TTC** pour un studio, devis gratuit pour un logement familial ([nos prix](/tarifs/punaises-de-lit)).',
           '**Logement social** : le traitement relève en principe du bailleur.',
@@ -2639,7 +2639,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94015', 'Bry-sur-Marne'), wiki('Bry-sur-Marne', 'logement, résidences, hôpital Saint-Camille, RER A, ligne 15'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Bry-sur-Marne (94360) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à Bry-sur-Marne (94360) : ce qu’il faut retenir',
         points: [
           '**290 € TTC** pour un studio, devis gratuit pour une maison ([nos prix](/tarifs/punaises-de-lit)).',
           '**Maisons de plusieurs niveaux** : chaque couchage est inspecté, des chambres aux combles.',
@@ -2868,7 +2868,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94016', 'Cachan'), wiki('Cachan', 'logement, parc social, quartiers, RER B, ligne 15, écoles, Bièvre'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Cachan (94230) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à Cachan (94230) : ce qu’il faut retenir',
         points: [
           '**290 € TTC** pour un studio étudiant ou un T1, devis gratuit au-delà ([nos prix](/tarifs/punaises-de-lit)).',
           '**Locataire** : le bailleur ou la résidence paie en principe le traitement.',
@@ -3096,7 +3096,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94018', 'Charenton-le-Pont'), wiki('Charenton-le-Pont', 'logement, logement social, quartiers, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Charenton-le-Pont (94220) : les réponses en bref',
+        titre: 'Traitement punaises de lit à Charenton-le-Pont (94220) : les réponses en bref',
         points: [
           '**290 € TTC** pour un studio ou un T1, devis gratuit pour un grand appartement ([nos prix](/tarifs/punaises-de-lit)).',
           '**Copropriété** : prévenez le syndic si les piqûres reviennent, les voisins sont souvent concernés.',
@@ -3323,7 +3323,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94019', 'Chennevières-sur-Marne'), wiki('Chennevières-sur-Marne', 'logement, quartiers, transports, Terrasse'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Chennevières-sur-Marne (94430) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Chennevières-sur-Marne (94430) : l’essentiel en 7 points',
         points: [
           '**290 € TTC** pour un studio, devis gratuit pour un pavillon ([nos prix](/tarifs/punaises-de-lit)).',
           '**Propriétaires** : vous faites traiter directement, sans démarche préalable.',
@@ -3552,7 +3552,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94021', 'Chevilly-Larue'), wiki('Chevilly-Larue', 'logement, quartiers, quartier prioritaire, ligne 14, T7, marché de Rungis'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Chevilly-Larue (94550) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Chevilly-Larue (94550) : l’essentiel en 7 points',
         points: [
           '**290 € TTC** pour un studio, devis gratuit pour un logement familial ou un pavillon ([nos prix](/tarifs/punaises-de-lit)).',
           '**Horaires décalés** : rendez-vous calés sur vos heures de sommeil, sans supplément.',
@@ -3783,7 +3783,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94022', 'Choisy-le-Roi'), wiki('Choisy-le-Roi', 'logement, tours, quartier prioritaire, RER C, T9'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Choisy-le-Roi (94600) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à Choisy-le-Roi (94600) : ce qu’il faut retenir',
         points: [
           '**290 € TTC** pour un studio ou un T1, devis gratuit au-delà ([nos prix](/tarifs/punaises-de-lit)).',
           '**Tours** : les gaines relient les étages, un traitement de la colonne est souvent nécessaire.',
@@ -4010,7 +4010,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94033', 'Fontenay-sous-Bois'), wiki('Fontenay-sous-Bois', 'logement, quartiers, Val de Fontenay, gares'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Fontenay-sous-Bois (94120) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à Fontenay-sous-Bois (94120) : ce qu’il faut retenir',
         points: [
           '**290 € TTC** pour un studio, devis gratuit pour une maison ou des chambres d’hôtel ([nos prix](/tarifs/punaises-de-lit)).',
           '**Hôtels du Val de Fontenay** : intervention hors des arrivées, attestation par chambre.',
@@ -4240,7 +4240,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94034', 'Fresnes'), wiki('Fresnes (Val-de-Marne)', 'logement, grands ensembles, quartiers, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Fresnes (94260) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à Fresnes (94260) : ce qu’il faut retenir',
         points: [
           '**Studio à 290 € TTC**, logements plus grands chiffrés gratuitement ([nos prix](/tarifs/punaises-de-lit)).',
           '**Grands ensembles** : prévenez le bailleur ou le syndic, les voisins sont souvent concernés.',
@@ -4471,7 +4471,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94037', 'Gentilly'), wiki('Gentilly (Val-de-Marne)', 'logement, quartiers, rénovation urbaine, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Gentilly (94250) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Gentilly (94250) : l’essentiel en 7 points',
         points: [
           '**Studio étudiant à 290 € TTC**, logements familiaux sur devis gratuit ([nos prix](/tarifs/punaises-de-lit)).',
           '**Cités** : prévenez le bailleur, toute la montée doit être contrôlée.',
@@ -4698,7 +4698,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94042', 'Joinville-le-Pont'), wiki('Joinville-le-Pont', 'logement, quartiers, île Fanac, RER A, Polangis'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit à Joinville-le-Pont (94340) : les réponses en bref',
+        titre: 'Traitement punaises de lit à Joinville-le-Pont (94340) : les réponses en bref',
         points: [
           'Studio à **290 € TTC** ; maison de Polangis ou de Palissy chiffrée gratuitement ([nos prix](/tarifs/punaises-de-lit)).',
           '**Voisins directs** : notre dépôt est à Saint-Maurice, avec qui Joinville partage le quartier des Canadiens.',
@@ -4926,7 +4926,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94043', 'Le Kremlin-Bicêtre'), wiki('Le Kremlin-Bicêtre', 'logement, logement social, hôpital, enseignement, transports, histoire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Punaises de lit au Kremlin-Bicêtre (94270) : les réponses en bref',
+        titre: 'Traitement punaises de lit au Kremlin-Bicêtre (94270) : les réponses en bref',
         points: [
           '**290 € TTC** pour un studio d’étudiant ou d’interne, devis gratuit au-delà ([nos prix](/tarifs/punaises-de-lit)).',
           '**Horaires de garde** : rendez-vous calés sur vos nuits, sans supplément.',
@@ -5155,7 +5155,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94058', 'Le Perreux-sur-Marne'), wiki('Le Perreux-sur-Marne', 'logement, logement social, le Parc, transports, histoire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit au Perreux-sur-Marne (94170) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit au Perreux-sur-Marne (94170) : ce qu’il faut retenir',
         points: [
           '**290 € TTC** pour un studio, devis gratuit pour une maison selon les chambres ([nos prix](/tarifs/punaises-de-lit)).',
           '**Grandes maisons** : chaque couchage est inspecté, de la chambre d’amis aux combles.',
@@ -5386,7 +5386,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94059', 'Le Plessis-Trévise'), wiki('Le Plessis-Trévise', 'logement, histoire, Cité de la joie, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit au Plessis-Trévise (94420) : l’essentiel',
+        titre: 'Traitement punaises de lit au Plessis-Trévise (94420) : l’essentiel',
         points: [
           '**290 € TTC** pour un studio ; pavillon chiffré gratuitement selon les chambres ([tarifs](/tarifs/punaises-de-lit)).',
           '**Pavillons** : chaque étage et chaque couchage sont contrôlés.',
@@ -5617,7 +5617,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94044', 'Limeil-Brévannes'), wiki('Limeil-Brévannes', 'histoire, quartiers, Câble 1, hôpital Émile-Roux, forêt de la Grange'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Limeil-Brévannes (94450) : en résumé',
+        titre: 'Traitement punaises de lit à Limeil-Brévannes (94450) : en résumé',
         points: [
           '**290 € TTC** pour un studio, maison chiffrée gratuitement ([tarifs](/tarifs/punaises-de-lit)).',
           '**Emménagements** : contrôle du mobilier apporté de l’ancien logement.',
@@ -5850,7 +5850,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94046', 'Maisons-Alfort'), wiki('Maisons-Alfort', 'quartiers, École vétérinaire, transports, histoire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Maisons-Alfort (94700) : l’essentiel en 7 points',
+        titre: 'Traitement punaises de lit à Maisons-Alfort (94700) : l’essentiel en 7 points',
         points: [
           '**290 € TTC** pour un studio, pavillon chiffré gratuitement ([tarifs](/tarifs/punaises-de-lit)).',
           '**Base voisine** à Saint-Maurice : créneaux rapides, contrôle facile.',
@@ -6079,7 +6079,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94052', 'Nogent-sur-Marne'), wiki('Nogent-sur-Marne', 'logement, quartiers, transports, port de plaisance, viaduc'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Nogent-sur-Marne (94130) : à retenir',
+        titre: 'Traitement punaises de lit à Nogent-sur-Marne (94130) : à retenir',
         points: [
           '**290 € TTC** pour un studio, grand appartement ou maison sur devis gratuit ([tarifs](/tarifs/punaises-de-lit)).',
           '**Copropriétés** : compte rendu pour le syndic et conseils sur les voisins.',
@@ -6305,7 +6305,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94054', 'Orly'), wiki('Orly', 'logement, quartiers, grand ensemble, transports, patrimoine'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Orly (94310) : l’essentiel',
+        titre: 'Traitement punaises de lit à Orly (94310) : l’essentiel',
         points: [
           '**290 € TTC** le studio ou le T1, chiffrage gratuit pour les surfaces plus grandes ([tarifs](/tarifs/punaises-de-lit)).',
           '**Locataires** : constat écrit pour votre bailleur.',
@@ -6529,7 +6529,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94065', 'Rungis'), wiki('Rungis', 'logement, transports, MIN, zone Icade, hôtels, plaine de Montjean'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Rungis (94150) : en résumé',
+        titre: 'Traitement punaises de lit à Rungis (94150) : en résumé',
         points: [
           '**290 € TTC** pour un studio ou un T1, maisons et hôtels sur devis gratuit ([tarifs](/tarifs/punaises-de-lit)).',
           '**Maisons** : toutes les chambres inspectées, chambre d’amis comprise.',
@@ -6752,7 +6752,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94067', 'Saint-Mandé'), wiki('Saint-Mandé', 'logement, quartiers, transports, hôpital Bégin, enseignement'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Saint-Mandé (94160) : les points clés',
+        titre: 'Traitement punaises de lit à Saint-Mandé (94160) : les points clés',
         points: [
           '**290 € TTC** le studio ou le T1, chiffrage offert pour les plus grandes surfaces ([tarifs](/tarifs/punaises-de-lit)).',
           '**Copropriétés** : compte rendu pour le syndic et les voisins directs.',
@@ -6977,7 +6977,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94069', 'Saint-Maurice'), wiki('Saint-Maurice (Val-de-Marne)', 'quartiers, hôpitaux, enseignement, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Saint-Maurice (94410) : à savoir',
+        titre: 'Traitement punaises de lit à Saint-Maurice (94410) : à savoir',
         points: [
           '**290 € TTC** le studio ou le T1, estimation gratuite pour les logements plus grands ([tarifs](/tarifs/punaises-de-lit)).',
           '**Notre base est dans la ville** : des horaires souples.',
@@ -7204,7 +7204,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94070', 'Santeny'), wiki('Santeny', 'logement, transports, enseignement, patrimoine'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Santeny (94440) : ce qu’il faut retenir',
+        titre: 'Traitement punaises de lit à Santeny (94440) : ce qu’il faut retenir',
         points: [
           '**Maisons** : devis gratuit selon les chambres touchées ; **290 € TTC** pour un studio ([tarifs](/tarifs/punaises-de-lit)).',
           '**Toutes les chambres inspectées**, sous-sol et chambre d’amis compris.',
@@ -7433,7 +7433,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94071', 'Sucy-en-Brie'), wiki('Sucy-en-Brie', 'logement, quartiers, transports, enseignement, histoire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Sucy-en-Brie (94370) : en bref',
+        titre: 'Traitement punaises de lit à Sucy-en-Brie (94370) : en bref',
         points: [
           '**290 € TTC** pour un studio ou un T1, maisons sur devis gratuit ([tarifs](/tarifs/punaises-de-lit)).',
           '**Immeubles** : constat écrit pour le bailleur ou le syndic.',
@@ -7662,7 +7662,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94073', 'Thiais'), wiki('Thiais', 'logement, quartiers, transports, Grands Champs, enseignement, santé'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Thiais (94320) : l’essentiel à savoir',
+        titre: 'Traitement punaises de lit à Thiais (94320) : l’essentiel à savoir',
         points: [
           '**290 € TTC** la formule studio ou T1 ; au-delà, nous chiffrons gratuitement ([tarifs](/tarifs/punaises-de-lit)).',
           '**Résidences** : constat pour le bailleur ou le syndic.',
@@ -7892,7 +7892,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94074', 'Valenton'), wiki('Valenton', 'quartiers, transports, histoire, espaces verts'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Valenton (94460) : l’essentiel',
+        titre: 'Traitement punaises de lit à Valenton (94460) : l’essentiel',
         points: [
           '**290 € TTC** dans un studio ou un T1, chiffrage gratuit pour les logements plus grands ([tarifs](/tarifs/punaises-de-lit)).',
           '**Locataires** : constat écrit pour le bailleur.',
@@ -8121,7 +8121,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94076', 'Villejuif'), wiki('Villejuif', 'logement, hôpitaux, enseignement, transports, histoire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Villejuif (94800) : à retenir',
+        titre: 'Traitement punaises de lit à Villejuif (94800) : à retenir',
         points: [
           '**290 € TTC** la formule studio ou T1, devis gratuit pour plus grand ([tarifs](/tarifs/punaises-de-lit)).',
           '**Locataires** : constat écrit pour le bailleur.',
@@ -8348,7 +8348,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94077', 'Villeneuve-le-Roi'), wiki('Villeneuve-le-Roi', 'pavillons, Faisanderie, Haut-Pays, transports, enseignement, risques'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Villeneuve-le-Roi (94290) : en quelques lignes',
+        titre: 'Traitement punaises de lit à Villeneuve-le-Roi (94290) : en quelques lignes',
         points: [
           '**Maisons** : chiffrage gratuit selon les pièces touchées ; studio ou T1 à **290 € TTC** ([tarifs](/tarifs/punaises-de-lit)).',
           '**Combles et sous-sols** inspectés comme les chambres.',
@@ -8577,7 +8577,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94078', 'Villeneuve-Saint-Georges'), wiki('Villeneuve-Saint-Georges', 'logement, quartiers, transports, histoire, inondations'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Villeneuve-Saint-Georges (94190) : ce qu’il faut savoir',
+        titre: 'Traitement punaises de lit à Villeneuve-Saint-Georges (94190) : ce qu’il faut savoir',
         points: [
           '**290 € TTC** studio ou T1 ; devis offert au-delà ([tarifs](/tarifs/punaises-de-lit)).',
           '**Locataires** : constat daté pour faire valoir vos droits.',
@@ -8806,7 +8806,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94079', 'Villiers-sur-Marne'), wiki('Villiers-sur-Marne', 'logement, quartiers, sous-sol de marne, transports, enseignement'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Villiers-sur-Marne (94350) : les points clés',
+        titre: 'Traitement punaises de lit à Villiers-sur-Marne (94350) : les points clés',
         points: [
           '**290 € TTC** pour un studio ou un T1 ; pavillon chiffré gratuitement ([tarifs](/tarifs/punaises-de-lit)).',
           '**Fissures** et plinthes traitées à la vapeur.',
@@ -9035,7 +9035,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94081', 'Vitry-sur-Seine'), wiki('Vitry-sur-Seine', 'logement, quartiers, transports, enseignement, santé, art urbain'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Vitry-sur-Seine (94400) : l’essentiel',
+        titre: 'Traitement punaises de lit à Vitry-sur-Seine (94400) : l’essentiel',
         points: [
           '**290 € TTC** studio ou T1, chiffrage offert au-delà ([tarifs](/tarifs/punaises-de-lit)).',
           '**HLM** : constat daté pour le bailleur.',
@@ -9265,7 +9265,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94060', 'La Queue-en-Brie'), wiki('La Queue-en-Brie', 'logement, santé, hydrographie, patrimoine, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à La Queue-en-Brie (94510) : à retenir',
+        titre: 'Traitement punaises de lit à La Queue-en-Brie (94510) : à retenir',
         points: [
           '**Maisons** : chiffrage gratuit, seules les pièces touchées facturées ; **290 € TTC** pour un studio ([tarifs](/tarifs/punaises-de-lit)).',
           '**Sous-sols et combles** inspectés comme les chambres.',
@@ -9493,7 +9493,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94047', 'Mandres-les-Roses'), wiki('Mandres-les-Roses', 'géographie, histoire, roses, Tours Grises, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Mandres-les-Roses (94520) : en bref',
+        titre: 'Traitement punaises de lit à Mandres-les-Roses (94520) : en bref',
         points: [
           '**Maisons** : chiffrage gratuit selon les chambres touchées ; **290 € TTC** pour un studio ([tarifs](/tarifs/punaises-de-lit)).',
           '**Toutes les chambres** inspectées, sous-sol compris.',
@@ -9720,7 +9720,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94053', 'Noiseau'), wiki('Noiseau', 'histoire, lotissements, transports, géographie'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Noiseau (94880) : les points clés',
+        titre: 'Traitement punaises de lit à Noiseau (94880) : les points clés',
         points: [
           '**Maisons** : devis gratuit, seules les chambres touchées facturées ; studio à **290 € TTC** ([tarifs](/tarifs/punaises-de-lit)).',
           '**Combles et sous-sols** inspectés.',
@@ -9946,7 +9946,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94055', 'Ormesson-sur-Marne'), wiki('Ormesson-sur-Marne', 'population, logement, histoire, enseignement, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Ormesson-sur-Marne (94490) : à retenir',
+        titre: 'Traitement punaises de lit à Ormesson-sur-Marne (94490) : à retenir',
         points: [
           '**Studio** à **290 € TTC**, maison sur devis gratuit ([tarifs](/tarifs/punaises-de-lit)).',
           '**Personnes âgées** : froid et vapeur, aucun produit, aide à la préparation.',
@@ -10172,7 +10172,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94056', 'Périgny'), wiki('Périgny (Val-de-Marne)', 'habitat, géographie, histoire, enseignement'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Périgny-sur-Yerres (94520) : en résumé',
+        titre: 'Traitement punaises de lit à Périgny-sur-Yerres (94520) : en résumé',
         points: [
           '**Maisons** : devis gratuit pièce par pièce ; studio à **290 € TTC** ([tarifs](/tarifs/punaises-de-lit)).',
           '**Prix écrit** avant toute intervention.',
@@ -10399,7 +10399,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94075', 'Villecresnes'), wiki('Villecresnes', 'population, logement, Bois d’Auteuil, quartiers, transports, histoire'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
-        titre: 'Traitement des punaises de lit à Villecresnes (94440) : l’essentiel',
+        titre: 'Traitement punaises de lit à Villecresnes (94440) : l’essentiel',
         points: [
           '**290 € TTC** pour un studio ou un T1, pavillon sur devis gratuit ([tarifs](/tarifs/punaises-de-lit)).',
           '**Nouveaux arrivants** : literie vérifiée avant et après le déménagement.',

@@ -23,6 +23,8 @@ import { VILLES_ACARIENS } from '@/lib/villes-acariens'
 import { VILLES_CHENILLES } from '@/lib/villes-chenilles'
 import { VILLES_FRELONS, frelonsIndexee } from '@/lib/villes-frelons'
 import { plusProches } from '@/lib/centres-villes'
+import { codePostal } from '@/lib/codes-postaux'
+import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
 // « À lire aussi » (13/11/2026) : uniquement des articles du même sujet, les plus récents d'abord.
 function articlesLies(slug: string, cat: string) {
   return ARTICLES.filter((x) => x.slug !== slug && x.category === cat).sort((x, y) => y.date.localeCompare(x.date)).slice(0, 6)
@@ -38,11 +40,29 @@ const VILLES_PAR_THEME: Record<string, { base: string; mot: string; villes: { sl
   'Chenilles processionnaires': { base: '/chenilles-processionnaires', mot: 'Chenilles', villes: VILLES_CHENILLES },
   'Guêpes et frelons': { base: '/destruction-nid-frelon', mot: 'Nid de frelons', villes: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)) },
 }
-function villesTheme(cat: string) {
+// 29/11/2026 (maillage dans tous les sens) : 6 villes autour de Saint-Maurice, puis 10 villes du 92, de Paris et de la grande
+// couronne en rotation d'un article à l'autre, pour que chaque page ville reçoive des liens du blog, pas seulement le 94.
+const depDe = (slug: string) => (slug.startsWith('paris-') ? '75' : codePostal(slug).slice(0, 2))
+function hacherBlog(s: string) { let x = 0; for (const c of s) x = (x * 31 + c.charCodeAt(0)) >>> 0; return x }
+function rotation<T extends { slug: string }>(liste: T[], cle: string, n: number): T[] {
+  const l = [...liste].sort((a, b) => a.slug.localeCompare(b.slug))
+  if (!l.length) return []
+  const d = hacherBlog(cle) % l.length
+  return [...l.slice(d), ...l.slice(0, d)].slice(0, n)
+}
+function villesTournantes<T extends { slug: string }>(villes: T[], cle: string): T[] {
+  const base = villes.find((v) => v.slug === 'saint-maurice')
+  const proches = plusProches(villes, 'saint-maurice', base ? 5 : 6)
+  const pris = new Set([...(base ? [base.slug] : []), ...proches.map((v) => v.slug)])
+  const du92 = rotation(villes.filter((v) => depDe(v.slug) === '92' && !pris.has(v.slug)), cle, 5)
+  du92.forEach((v) => pris.add(v.slug))
+  const autres = rotation(villes.filter((v) => !['92', '94'].includes(depDe(v.slug)) && !pris.has(v.slug)), cle + '-autres', 10 - du92.length)
+  return [...(base ? [base] : []), ...proches, ...du92, ...autres]
+}
+function villesTheme(cat: string, article: string) {
   const t = VILLES_PAR_THEME[cat]
   if (!t) return null
-  const base = t.villes.find((v) => v.slug === 'saint-maurice')
-  return { ...t, liste: [...(base ? [base] : []), ...plusProches(t.villes, 'saint-maurice', base ? 15 : 16)] }
+  return { ...t, liste: villesTournantes(t.villes, article) }
 }
 import IdentifierRongeur from '@/components/blog/IdentifierRongeur'
 import EchelleCrottes from '@/components/blog/EchelleCrottes'
@@ -53,7 +73,6 @@ import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 // les départements et les villes où nos pages sont déjà vues par Google.
 const RONGEURS = /(^|-)(rats?|souris|rongeurs?|lerot|deratisation|mulot|campagnol)(-|$)/
 const DERAT_DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)']]
-const DERAT_VILLES: [string, string][] = [['charenton-le-pont', 'Charenton-le-Pont'], ['cachan', 'Cachan'], ['courbevoie', 'Courbevoie'], ['colombes', 'Colombes'], ['clichy', 'Clichy'], ['antony', 'Antony'], ['issy-les-moulineaux', 'Issy-les-Moulineaux'], ['rueil-malmaison', 'Rueil-Malmaison'], ['maisons-alfort', 'Maisons-Alfort'], ['asnieres-sur-seine', 'Asnières-sur-Seine'], ['paris-12', 'Paris 12e'], ['paris-20', 'Paris 20e'], ['saint-maurice', 'Saint-Maurice'], ['creteil', 'Créteil'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['vitry-sur-seine', 'Vitry-sur-Seine']]
 
 export function generateStaticParams() {
   return ARTICLES.map((a) => ({ slug: a.slug }))
@@ -361,7 +380,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 ))}
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', justifyContent: 'center' }}>
-                {DERAT_VILLES.map(([s, n]) => (
+                {villesTournantes(VILLES_DERATISATION, a.slug).map(({ slug: s, nom: n }) => (
                   <a key={s} href={`/deratisation/${s}`} style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Dératisation {n}</a>
                 ))}
               </div>
@@ -370,7 +389,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
 
           {/* Pages ville du même nuisible */}
           {(() => {
-            const t = villesTheme(a.category)
+            const t = villesTheme(a.category, a.slug)
             if (!t) return null
             return (
               <section style={{ marginTop: '48px', textAlign: 'center' }}>

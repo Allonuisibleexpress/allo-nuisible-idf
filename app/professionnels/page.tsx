@@ -216,7 +216,7 @@ export default function ProfessionnelsPage() {
           <div className="absolute inset-0 opacity-[0.06] pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle,#fff 1px,transparent 1px)', backgroundSize: '32px 32px' }} />
           <div className="relative max-w-3xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl font-black text-white mb-4 leading-tight">
-              Parlons de vos besoins<br />professionnels
+              Parlons de vos besoins{' '}<br />professionnels
             </h2>
             <p className="text-white/75 mb-10">Devis gratuit · Intervention rapide · Attestation officielle · Île-de-France</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">

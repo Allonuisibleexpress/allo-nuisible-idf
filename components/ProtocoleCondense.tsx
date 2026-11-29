@@ -58,7 +58,7 @@ export default function ProtocoleCondense({ p, a }: { p: Protocole; a: string })
 
 // ── Textes ──
 export const PROTOCOLE_PUNAISES: Protocole = {
-  titre: 'Traitement des punaises de lit {a} : notre protocole en détail',
+  titre: 'Traitement punaises de lit {a} : notre protocole en détail',
   intro: 'Le technicien se déplace chez vous {a}, le **devis est gratuit**. Voici exactement ce qu’il fait, de l’inspection au second passage.',
   etapes: [
     { titre: 'Une inspection minutieuse, latte par latte', texte: 'Il inspecte chaque endroit où l’on soupçonne des punaises : **coutures du matelas**, tête de lit, **lattes du sommier retirées et contrôlées une par une** (avec leurs trous de fixation), meubles proches. Si nécessaire, il **enlève les plinthes** et vérifie **derrière le papier peint** décollé et les prises. Une fois les punaises trouvées ou **le nid localisé**, il prépare l’intervention.', lien: { href: '/blog/punaises-de-lit-creteil-sommier-lattes', label: 'Exemple : punaises dans les lattes', photo: 'creteilLattes1' } },

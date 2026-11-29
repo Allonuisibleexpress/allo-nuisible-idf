@@ -13,6 +13,7 @@ import Footer from '@/components/Footer'
 import PhotosChantiers from '@/components/PhotosChantiers'
 import AvisDefilants from '@/components/AvisDefilants'
 import AccueilVilles from '@/components/AccueilVilles'
+import VillesParDepartement from '@/components/VillesParDepartement'
 import { CHAINE_YOUTUBE, PAGE_FACEBOOK, COMPTE_INSTAGRAM, COMPTE_PINTEREST, COMPTE_TIKTOK } from '@/lib/youtube'
 
 export const metadata = pageMetadata({
@@ -98,6 +99,7 @@ export default function Home() {
         </section>
 
         <AccueilVilles />
+        <VillesParDepartement />
         <QuiSommesNous />
         <PourquoiNous />
         <AvantApres />

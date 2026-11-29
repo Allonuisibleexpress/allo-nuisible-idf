@@ -3,7 +3,7 @@
 // 2. 6 articles du blog sur le même nuisible, en rotation d'une ville à l'autre pour que chaque article reçoive des liens.
 import { ARTICLES } from '@/app/blog/articles'
 import { ArrowRight, BookOpen, MapPin } from 'lucide-react'
-import { villesDuDepartement, villesPoleService } from '@/lib/villes-famille'
+import { villesDuDepartement, villesPoleService, villesAutresDepartements } from '@/lib/villes-famille'
 import LienEcologique from '@/components/LienEcologique'
 import { parNom } from '@/lib/tri-villes'
 
@@ -48,7 +48,9 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
   const parDistance = villesDuDepartement(basePath, slug, code)
   const plusProches = new Set(parDistance.slice(0, 8).map((v) => v.slug))
   const memeDep = parNom(parDistance)
-  const pole = code !== '94' ? parNom(villesPoleService(basePath, slug).filter((v) => v.code !== code).slice(0, 8)) : []
+  const pole = code !== '94' ? parNom(villesPoleService(basePath, slug).filter((v) => v.code !== code).slice(0, 5)) : []
+  // Villes des autres départements (29/11/2026) : les plus proches, puis une rotation vers le 92 et la grande couronne
+  const ailleurs = villesAutresDepartements(basePath, slug, code).filter((v) => !pole.some((p) => p.slug === v.slug))
   const kmTxt = (n: number) => (n < 100 ? ` · ${n.toFixed(1).replace('.', ',')} km` : '')
   if (!dep && !choix.length) return null
   return (
@@ -95,6 +97,29 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
                 <a key={l.href} href={l.href} className="font-bold underline underline-offset-4 decoration-white/20 hover:decoration-white text-white/70 hover:text-white">{l.label}</a>
               ))}
             </div>
+            {ailleurs.length > 0 && (
+              <div className="mt-8">
+                <h3 className="text-lg font-black text-white mb-2">{mot} dans les départements voisins</h3>
+                <p className="text-white/60 text-sm mb-4">Même équipe, même méthode et même garantie de l’autre côté de la limite départementale.</p>
+                {BASES_DEP.includes(basePath) && (
+                  <div className="flex flex-wrap justify-center gap-2 mb-3">
+                    {Array.from(new Set(ailleurs.map((v) => v.code))).filter((c) => DEPS[c] && DEP_PAGES.includes(c)).map((c) => (
+                      <a key={c} href={`${basePath}/${DEPS[c].slug}`} className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold text-white" style={{ background: 'rgba(232,68,26,0.12)', border: '1px solid rgba(232,68,26,0.35)' }}>
+                        {mot} {DEPS[c].dans} <ArrowRight className="w-4 h-4" />
+                      </a>
+                    ))}
+                  </div>
+                )}
+                <div className="flex flex-wrap justify-center gap-2">
+                  {ailleurs.map((v) => (
+                    <a key={v.slug} href={`${basePath}/${v.slug}`} className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-semibold text-white/80 hover:text-white transition-colors"
+                      style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.1)' }}>
+                      {sobre ? v.nom : `${mot} ${v.nom}`} <span className="text-white/60">({v.code})</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
             {pole.length > 0 && (
               <div className="mt-8">
                 <h3 className="text-lg font-black text-white mb-2">{mot} près de notre base de Saint-Maurice (94)</h3>
