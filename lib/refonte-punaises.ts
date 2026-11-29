@@ -14959,6 +14959,243 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
   },
 
 
+  'chatenay-malabry': {
+    maj: '2026-11-29',
+    accroche: 'Une ville parc dont plus de la moitié du territoire est verte, la cité-jardin de la Butte-Rouge et ses 4 000 logements sociaux, un écoquartier né à la place de l’École centrale, sept stations du tramway T10 et la maison de Chateaubriand : à Châtenay-Malabry, les punaises de lit se traitent en cité-jardin comme en logement neuf. Deux passages, une garantie d’un an.',
+    societe: {
+      titre: 'Société de désinsectisation à Châtenay-Malabry (92290) : cité-jardin, écoquartier et maisons',
+      paras: [
+        'Châtenay-Malabry compte **35 825 habitants** (Insee) sur **6,37 km²**. D’après Wikipédia, plus de **la moitié du territoire** est faite d’espaces verts et de parcs, bordés de quartiers résidentiels et d’habitat collectif. En 2021, **88,7 %** des logements étaient des **appartements** et **10,5 %** des maisons.',
+        'La ville est connue pour la **cité-jardin de la Butte-Rouge**, construite de 1931 à 1965 par l’Office HBM de la Seine d’Henri Sellier : environ **4 000 logements sociaux** sur 70 hectares, propriété de Hauts-de-Seine Habitat, où vit **un quart de la population**. Le quartier est classé prioritaire. À l’autre bout de l’histoire, l’**écoquartier LaVallée** remplace depuis 2017 l’ancienne École centrale.',
+        'Notre **société de désinsectisation** rejoint Châtenay-Malabry depuis Saint-Maurice, par l’A86, tous les jours de la semaine, et accepte une **urgence** en soirée ou le dimanche au tarif normal. Nos techniciens **Certibiocide** utilisent d’abord la **neige carbonique** et la **vapeur sèche** ; un **insecticide** homologué ne s’ajoute, dans les fentes, que pour une colonie ancienne. **Véhicule discret** sur demande.',
+        'À Châtenay-Malabry, nous traitons aussi les [rats](/deratisation/chatenay-malabry) et les [fourmis](/fourmis/chatenay-malabry). Tout le département : [punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine).',
+      ],
+    },
+    chiffres: [
+      { valeur: '4 000', texte: 'logements sociaux à la cité-jardin de la Butte-Rouge, où vit un quart des habitants : là, c’est le bailleur qui fait traiter.', source: wiki('Châtenay-Malabry', 'logement, cité-jardin de la Butte-Rouge') },
+      { valeur: '88,7 %', texte: 'des logements sont des appartements (2021) : cages d’escalier et cloisons partagées.', source: wiki('Châtenay-Malabry', 'logement 2021') },
+      { valeur: '7', texte: 'stations du tramway T10 dans la ville depuis 2023, de La Vallée à Malabry, en correspondance avec le RER B.', source: wiki('Châtenay-Malabry', 'transports') },
+      { valeur: '+ de 50 %', texte: 'du territoire en espaces verts : parcs et bois n’apportent pas de punaises de lit, qui ne vivent qu’en intérieur.', source: wiki('Châtenay-Malabry', 'urbanisme') },
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Châtenay-Malabry : nos interventions, de la Butte-Rouge à LaVallée',
+      intro: 'L’Insee découpe la ville en quatorze îlots, de **Malabry**, **Robinson** et **Aulnay** aux trois îlots de la **Butte-Rouge**, en passant par le **Petit-Châtenay**, **Voltaire**, **Croix-Blanche** ou **Seignelay**. Sur le terrain, cinq secteurs comptent pour un traitement.',
+      zones: [
+        {
+          nom: 'La cité-jardin de la Butte-Rouge',
+          texte: 'Sur 70 hectares, la **Butte-Rouge** aligne ses immeubles, ses jardins et ses allées, desservis par la station **Cité-Jardin** du T10. Dans ces logements sociaux anciens, cloisons et gaines relient les appartements : nous traitons le logement signalé, remettons un constat à Hauts-de-Seine Habitat et vérifions le palier, le dessus et le dessous.',
+          photo: { src: '/villes/chatenay-malabry/cite-jardin-butte-rouge.jpg', alt: 'Vue aérienne de la cité-jardin de la Butte-Rouge à Châtenay-Malabry', legende: 'La **cité-jardin de la Butte-Rouge** : dans ces logements sociaux, le bailleur fait contrôler les voisins après chaque traitement.', credit: 'Kieffer92', licence: 'CC BY-SA 4.0', page: W + 'BUTTE-ROUGE-1024x683.jpg' },
+        },
+        {
+          nom: 'L’écoquartier LaVallée',
+          texte: 'Sur l’emprise de l’**École centrale**, partie à Saclay en 2017, l’écoquartier **LaVallée** accueille de nouveaux immeubles autour de la station du T10 du même nom. Dans ces immeubles récents, l’insecte n’a guère d’autre refuge que la literie et le canapé, et la **cryogénie** suffit pour une infestation débutante.',
+        },
+        {
+          nom: 'Le vieux Châtenay',
+          texte: 'Autour du **lavoir** et de l’ancien village, des maisons et de petits immeubles anciens, au milieu de résidences plus récentes. Pierre, plâtre et vieux bois : la **vapeur sèche** atteint les œufs dans les fentes sans abîmer le bois.',
+          photo: { src: '/villes/chatenay-malabry/lavoir-vieux-chatenay.jpg', alt: 'Le lavoir couvert du vieux Châtenay entouré de résidences', legende: 'Le **lavoir du vieux Châtenay** : dans les rues voisines, le bois ancien des maisons se traite à la vapeur sèche.', credit: 'VVVCFFrance', licence: 'CC BY-SA 4.0', page: W + 'Lavoir_de_Ch%C3%A2tenay.jpg' },
+        },
+        {
+          nom: 'Le Petit-Châtenay et Malabry',
+          texte: 'Au **Petit-Châtenay**, desservi par le T10, et vers **Malabry**, résidences et rues de maisons se mêlent. En maison, la punaise reste dans la famille et gagne les chambres une à une : chaque lit est examiné, mais seules les chambres réellement touchées figurent sur la facture.',
+          photo: { src: '/villes/chatenay-malabry/petit-chatenay.jpg', alt: 'Résidences et toits de maisons dans le quartier du Petit-Châtenay', legende: 'Le **Petit-Châtenay** : en maison, seules les chambres où l’insecte est trouvé sont facturées.', credit: 'Kieffer92', licence: 'CC BY-SA 4.0', page: W + 'Villa_Angela.jpg' },
+        },
+        {
+          nom: 'La Vallée-aux-Loups et Aulnay',
+          texte: 'Au nord, la **Vallée-aux-Loups**, où Chateaubriand acquit son domaine, et l’**arboretum** bordent le quartier d’**Aulnay**, le long du ru du même nom en partie recouvert. Ces parcs n’abritent pas de punaises de lit ; les grandes maisons voisines, avec leurs meubles anciens, se traitent sans produit.',
+          photo: { src: '/villes/chatenay-malabry/vallee-aux-loups-chateaubriand.jpg', alt: 'La maison de Chateaubriand et son parc dans la Vallée-aux-Loups', legende: 'La **maison de Chateaubriand**, Vallée-aux-Loups : alentour, des maisons aux meubles anciens traités sans produit.', credit: 'besopha', licence: 'CC BY-SA 2.0', page: W + 'La_maison_de_Chateaubriand.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Châtenay-Malabry au quotidien : tramway T10, RER B, cité-jardin, écoquartier et parcs',
+      paras: [
+        'Depuis 2023, le **tramway T10** traverse la ville par sept stations, **La Vallée**, **Petit-Châtenay**, **Théâtre La Piscine**, **Les Peintres**, **Cité-Jardin**, **Vallée aux Loups** et **Malabry**, jusqu’au **RER B** à La Croix de Berny ; la gare de **Robinson**, terminus d’une branche du RER B, est toute proche, et un prolongement de la ligne 4 est à l’étude. Aucun de ces trajets n’apporte de punaises de lit ([les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'À la **Butte-Rouge**, un quart des Châtenaisiens vit en logement social. Les locataires n’ont rien à payer : depuis 2014, un logement n’est **décent** que s’il est exempt de nuisibles, et **stop-punaises.gouv.fr** confie la détection et le traitement à l’organisme propriétaire ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'La démarche : photos datées des insectes et des taches, signalement au gardien de la résidence et courrier recommandé à Hauts-de-Seine Habitat. Notre **constat** décrit les pièces touchées et les logements voisins à contrôler, pour qu’un traitement de toute l’entrée puisse être programmé.',
+        'Les immeubles de la cité-jardin datent des années 1930 à 1960 : planchers, cloisons et gaines d’origine, parfois remaniés. Les punaises s’y déplacent par les passages de tuyaux et les jours sous les plinthes ; c’est pourquoi un traitement coordonné d’une cage, la même semaine, donne les meilleurs résultats.',
+        'Le devenir de la Butte-Rouge fait débat : la mairie souhaite la transformer, et des défenseurs du patrimoine s’y opposent. Si des **relogements** ont lieu, rien ne doit partir vers le nouveau logement sans contrôle : lits, sommiers, canapés et cartons de linge.',
+        'L’**écoquartier LaVallée** et le futur quartier d’affaires qui remplace la **faculté de pharmacie** font arriver de nouveaux habitants et salariés. Un emménagement dans du neuf est l’occasion de ne rien importer : un sommier ou une tête de lit achetés d’occasion passent l’inspection sur le palier, et le linge sort des cartons directement vers la machine.',
+        'De 1969 à 2018, l’**École centrale** et, de 1972 à 2022, la **faculté de pharmacie** ont fait de Châtenay une ville étudiante. Studios et colocations y accueillent encore des étudiants : à l’arrivée dans un meublé, inspectez le matelas avant la première nuit.',
+        'Dans une **colocation**, quand l’un des habitants est piqué, toutes les chambres se préparent et se traitent le même jour ; à défaut, les punaises passent d’une pièce à l’autre par les plinthes et le salon commun.',
+        'Les **maisons** du Petit-Châtenay, d’Aulnay et du vieux bourg ont parfois été agrandies : grenier transformé en chambre, garage devenu bureau, véranda fermée. Chaque raccord entre l’ancien et le neuf laisse des interstices, que le technicien éclaire un à un.',
+        'Les collèges **Thomas-Masaryk**, **Léonard-de-Vinci** et **Pierre-Brossolette**, les lycées **Emmanuel-Mounier** et **Missak-et-Mélinée-Manouchian**, et le groupe scolaire **Sophie-Barat** organisent voyages et séjours. Quand le car rentre, le contenu du sac de l’élève va droit au lave-linge, et le sac vide est passé à l’aspirateur, coutures et poches comprises.',
+        'Plus de la moitié de la ville est verte : parc de la **Vallée-aux-Loups**, **arboretum**, bois. Ces espaces n’abritent pas de punaises de lit ; les **punaises des bois** qui s’invitent sur les façades à l’automne ont la forme d’un bouclier, ne piquent pas et ne s’installent jamais dans un lit ([punaises des bois](/blog/punaises-des-bois-maison)).',
+        'Le **festival du Val d’Aulnay**, chaque mois de juin, et les visites de la maison de Chateaubriand font venir du public. Les meubles d’époque d’un musée ne posent pas de problème ; chez vous, en revanche, un fauteuil ancien acheté en brocante mérite une inspection avant d’entrer.',
+        'Les jours d’encombrants, les trottoirs se garnissent de matelas et de canapés : c’est la tentation à fuir. Laissez sur place tout ce qui est rembourré ; une commode se vide et s’examine à la torche avant de franchir la porte ([comment on les attrape](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'L’Anses estime qu’entre 2017 et 2022, **11 % des foyers** français ont eu des punaises de lit, et qu’un ménage touché dépense en moyenne **866 €** par an, en grande partie pour des solutions qui échouent. Pour les locataires de la Butte-Rouge, ces dépenses n’ont pas lieu d’être : le bailleur paie.',
+        'Un **aîné** qui vit seul dans une maison du vieux bourg peut croire à une simple allergie. En visite, soulevez le drap-housse et regardez sous le coussin du fauteuil : au moindre doute, une photo nous suffit, et le traitement se fait sans produit, à l’heure où un proche peut être présent.',
+        'Châtenay a longtemps été un village agricole, puis une commune de pépiniéristes et d’arboriculteurs au début du XXe siècle, avant que la Butte-Rouge, dans les années 1930, ne bouleverse sa démographie. Ce passé explique un tissu urbain fait de grandes parcelles, loties ou devenues parcs, entre lesquelles se glissent maisons et immeubles.',
+        'Les **gardiens** de la cité-jardin connaissent les locataires et détiennent les accès aux caves et aux greniers. Un mot au gardien le jour même où vous écrivez au bailleur, et le traitement de l’escalier entier s’organise plus vite.',
+        'Les **assistantes maternelles** qui accueillent des enfants à domicile, à la Butte-Rouge comme au Petit-Châtenay, ont besoin d’un traitement sans résidu près des lits de sieste : le froid et la vapeur permettent de reprendre l’accueil dès le lendemain.',
+        'Lors d’un **déménagement** depuis un logement infesté, traitez avant de partir : matelas et canapé voyagent dans un film plastique, les vêtements passent en machine chaude puis dans des sacs neufs, et le nouveau logement se contrôle deux semaines après l’installation.',
+        'Dans les **meublés** et les studios loués aux étudiants, la literie change d’occupant au fil des baux. Le gestionnaire a intérêt à contrôler matelas et cadres de lit entre deux locataires ; un contrôle à ce moment-là évite qu’un nouvel arrivant découvre les punaises après quelques nuits.',
+        'Les **familles qui reçoivent** des proches pour les fêtes accueillent aussi leurs bagages. Après le départ des invités, les draps de la chambre d’amis passent à 60 °C, et un coup d’œil au passepoil du matelas permet de repérer un problème avant qu’il ne s’étende.',
+        'La veille de notre passage, les textiles de chaque chambre partent en machine à 60 °C, les vêtements dans des sacs neufs, les objets de chevet trois jours au congélateur, et les lits s’écartent des cloisons ([la check-list](/blog/preparer-logement-traitement-punaises-de-lit)).',
+        'En attendant, chacun garde son lit : se réfugier sur le canapé ou regrouper toute la famille dans une chambre ne ferait que déplacer les punaises vers de nouveaux couchages.',
+        'Pour soulager un **enfant** piqué, gardez ses ongles très courts et rincez les boutons à l’eau tiède et au savon doux ; demandez l’avis d’un pharmacien ou d’un médecin si une plaque rouge ou du pus apparaît. Les doudous passent trois nuits au congélateur.',
+        'Une **urgence** se justifie quand un bébé, une femme enceinte ou une personne âgée est piqué, ou que la famille ne dort plus. Un appel suffit : le premier rendez-vous libre vous est réservé, samedi et dimanche compris, sans majoration.',
+        'Pour choisir une **entreprise de désinsectisation** à Châtenay-Malabry, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** de fin de traitement. Un prix d’appel au téléphone qui triple sur place est le signe d’un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
+        'Châtenay-Malabry touche Antony, Sceaux et Le Plessis-Robinson, et Verrières-le-Buisson dans l’Essonne ; Fontenay-aux-Roses et Bourg-la-Reine sont à quelques minutes. Quand deux foyers liés habitent deux de ces villes, notre **exterminateur de punaises de lit** cale les deux interventions dans la même période, condition d’une **élimination** sans rechute.',
+      ],
+    },
+    intervention: {
+      titre: 'Traitement des punaises de lit à Châtenay-Malabry (92290) : notre intervention pas à pas',
+      etapes: [
+        { t: 'Identifier', x: 'Votre photo nous dit s’il s’agit bien de punaises de lit. Prix écrit : **290 € TTC** pour une pièce principale ; pour une maison ou un grand appartement, chiffrage offert.' },
+        { t: 'Inspecter', x: 'Chaque lit, chaque canapé, les plinthes et les prises, puis les appartements contigus si besoin, avec un **constat** daté pour le bailleur ou le syndic.' },
+        { t: 'Traiter', x: '**Neige carbonique** vers −78 °C sur matelas et tissus, **vapeur sèche** sur bois et plinthes, **insecticide** homologué en fissure seulement si nécessaire. L’**élimination** démarre dès ce passage.' },
+        { t: 'Contrôler', x: 'Au bout d’une quinzaine, le technicien revient pour les jeunes larves, examine chaque lit et remet l’**attestation** qui déclenche la **garantie d’un an**.' },
+      ],
+    },
+    cas: {
+      titre: 'Exterminateur de punaises de lit à Châtenay-Malabry (92290) : exemples de chantiers',
+      cas: [
+        { t: 'Entrée de la Butte-Rouge', x: 'Trois logements traités la même semaine avec le bailleur.' },
+        { t: 'Appartement neuf à LaVallée', x: 'Infestation récente détruite par cryogénie seule.' },
+        { t: 'Maison du vieux Châtenay', x: 'Chambre sous les poutres et lit ancien traités à la vapeur.' },
+        { t: 'Colocation d’étudiants', x: 'Quatre chambres et le salon traités le même jour.' },
+        { t: 'Pavillon du Petit-Châtenay', x: 'Retour de vacances : deux chambres et les valises traitées.' },
+      ],
+    },
+    quiPaie: {
+      titre: 'Société de désinsectisation, bailleur, propriétaire : qui paie les punaises de lit à Châtenay-Malabry',
+      paras: [
+        'Locataire de la Butte-Rouge ou du parc privé, la facture revient au bailleur : un logement infesté n’est pas **décent**, et **stop-punaises.gouv.fr** le rappelle. Lettre recommandée avec photos ; faute de réponse, la **commission départementale de conciliation des Hauts-de-Seine** et le **0806 706 806** vous aident.',
+        'Si vous occupez votre propre logement, vous choisissez la date et réglez sur devis écrit.',
+        'En **copropriété**, chaque appartement est à la charge de son propriétaire ; les couloirs et caves atteints sont à la charge de la copropriété.',
+        'Nous intervenons aussi à [Antony](/punaises-de-lit/antony), [Sceaux](/punaises-de-lit/sceaux), [Fontenay-aux-Roses](/punaises-de-lit/fontenay-aux-roses), [Bourg-la-Reine](/punaises-de-lit/bourg-la-reine) et [Massy](/punaises-de-lit/massy), dans l’Essonne voisine. Tout le 92 : [punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine) ; nos méthodes : [traitement des punaises de lit](/services/punaises-de-lit).',
+      ],
+    },
+    faqComplete: true,
+    // 29/11/2026 : FAQ écrite pour Châtenay-Malabry, aucune réponse reprise d'une autre ville.
+    faq: [
+      { q: 'À Châtenay-Malabry, quel prix pour traiter des punaises de lit ?', a: 'Une pièce principale coûte **290 € TTC**, retour de contrôle et garantie inclus ; une maison se chiffre gratuitement ([tarifs](/tarifs/punaises-de-lit)).' },
+      { q: 'J’habite la Butte-Rouge : qui doit payer ?', a: 'Hauts-de-Seine Habitat, votre bailleur. Écrivez-lui avec photos ; notre constat appuie la demande.' },
+      { q: 'Plusieurs familles de mon escalier sont piquées : que faire ?', a: 'Faites un signalement commun au gardien et à l’office HLM : traiter toute la cage évite les rechutes.' },
+      { q: 'Nous risquons d’être relogés : comment éviter d’emporter des punaises ?', a: 'Demandez une inspection des couchages avant le déménagement ; ce qui est atteint se traite avant d’être emballé.' },
+      { q: 'J’emménage à LaVallée : dois-je faire vérifier ?', a: 'Le neuf ne risque rien en soi ; ce sont les meubles d’occasion qu’il faut regarder avant de les monter ; au moindre doute, une photo nous suffit.' },
+      { q: 'Notre maison ancienne a des poutres : est-ce un problème ?', a: 'Aucun : la vapeur, presque sèche, pénètre les gerces des poutres sans les faire travailler.' },
+      { q: 'Nous sommes en colocation : qui paie ?', a: 'Le bailleur : prévenez-le par écrit, et chaque colocataire prépare sa chambre avant notre passage.' },
+      { q: 'Le T10 peut-il avoir amené des punaises ?', a: 'C’est très peu probable : aucune colonie ne vit là où personne ne dort.' },
+      { q: 'Venez-vous vite à Châtenay-Malabry ?', a: 'Oui, sept jours sur sept : l’A86 relie Saint-Maurice à Châtenay. Un message WhatsApp avec photo ou un appel au **07 68 07 72 19**, et nous fixons le jour.' },
+      { q: 'Boutons au réveil : comment confirmer qu’il s’agit de punaises ?', a: 'Points noirs sur les coutures, petites peaux claires, taches rouges sur le drap, piqûres groupées ([à quoi ça ressemble](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Faudra-t-il quitter le logement ?', a: 'Non avec la neige carbonique ou la vapeur. Si un produit est appliqué, prévoyez de vous absenter quelques heures et d’ouvrir les fenêtres au retour.' },
+      { q: 'Un traitement uniquement au froid est-il possible ?', a: 'Oui pour une infestation récente : [cryogénie](/services/cryogenie-punaises-de-lit), complétée si besoin par la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit).' },
+      { q: 'Pourquoi deux visites ?', a: 'La seconde détruit les larves écloses des œufs restés dans les fentes ([durée du traitement](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer une maison ?', a: 'Textiles de chaque chambre à 60 °C, vêtements ensachés, objets de chevet congelés, lits écartés des murs, combles dégagés ([préparer son logement](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il se débarrasser du matelas ?', a: 'Généralement non : traité, puis enfermé dans une housse zippée ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Un insecticide en bombe peut-il dépanner ?', a: 'Non : il fait fuir les punaises chez les voisins et laisse les œufs ([Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Partir un mois suffit-il ?', a: 'Non : une punaise adulte jeûne des mois dans un logement tempéré.' },
+      { q: 'Proposez-vous la détection canine à Châtenay-Malabry ?', a: 'Oui, sur devis, avant l’achat d’une maison ou un emménagement ([détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie ?', a: 'Douze mois : en cas de retour dans une pièce traitée, le technicien revient gratuitement, préparation respectée.' },
+      { q: 'La mairie de Châtenay-Malabry peut-elle intervenir ?', a: 'Non, pas dans les logements. En cas de blocage avec un bailleur, le **0806 706 806** vous oriente.' },
+    ],
+    sources: [geo('92019', 'Châtenay-Malabry'), wiki('Châtenay-Malabry', 'urbanisme, logement 2021, cité-jardin de la Butte-Rouge, transports, enseignement'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+    blocs: {
+      essentiel: {
+        titre: 'Traitement punaises de lit à Châtenay-Malabry (92290) : l’essentiel',
+        points: [
+          '**Studio ou T1** : **290 € TTC** ; maison sur devis gratuit ([tarifs](/tarifs/punaises-de-lit)).',
+          '**Butte-Rouge** : constat pour le bailleur, qui paie.',
+          '**Immeubles anciens** : traitement par cage.',
+          '**Logements neufs** : cryogénie sans produit.',
+          '**Deux passages**, contrôle compris.',
+          '**Garantie d’un an** avec attestation.',
+          '**Véhicule discret** sur demande.',
+        ],
+      },
+      barometre: 'Proportion de foyers infestés en France, budget moyen d’un ménage touché, produits interdits : notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) rassemble les chiffres officiels.',
+      interventionNote: 'Nos chantiers en images : [nos interventions](/nos-interventions). Le traitement par le froid : [la cryogénie](/services/cryogenie-punaises-de-lit).',
+      methodes: {
+        titre: 'Châtenay-Malabry : nos techniques, de la cité-jardin à l’écoquartier',
+        intro: 'Logement de la Butte-Rouge, maison du vieux bourg, appartement neuf de LaVallée : la technique suit le bâti.',
+        items: [
+          { t: 'Cryogénie', x: 'Le jet de neige carbonique, à près de −78 °C, gèle aussitôt adultes et œufs, sans mouiller : matelas, lits d’enfants, canapés ([cryogénie](/services/cryogenie-punaises-de-lit)).' },
+          { t: 'Vapeur sèche', x: 'Pour les planchers, poutres, plinthes et cadres de lit ([vapeur sèche](/blog/vapeur-seche-punaises-de-lit)).' },
+          { t: 'Insecticide en fissure', x: 'En dernier recours, pour une colonie ancienne, par un technicien certifié ([traitement insecticide](/blog/punaises-de-lit-traitement-insecticide-appartement)).' },
+          { t: 'Traitement d’une entrée', x: 'Lorsque l’infestation concerne plusieurs appartements d’un même escalier ([avec ou sans insecticide](/blog/punaises-de-lit-sans-insecticide)).' },
+          { t: 'Ce qui aggrave', x: 'Les diffuseurs vendus en grande surface, qui chassent les punaises vers les autres pièces ([danger du Sniper](/blog/insecticide-interdit-sniper-1000-danger)).' },
+        ],
+        note: 'Un nourrisson ou une personne fragile vit au foyer ? Dites-le : nous traitons alors sans aucun produit.',
+      },
+      pourquoi: {
+        titre: 'Pourquoi les Châtenaisiens nous font confiance',
+        intro: 'Des engagements simples.',
+        items: [
+          { t: 'Un constat pour le bailleur', x: 'Daté, avec photos.' },
+          { t: 'Le voisinage pris en compte', x: 'Palier, dessus, dessous.' },
+          { t: 'Un tarif écrit', x: 'Avant de venir.' },
+          { t: 'La contre-visite incluse', x: 'Toujours.' },
+          { t: 'Des techniciens Certibiocide', x: 'Produits autorisés.' },
+          { t: 'Un an de garantie', x: 'Attestation remise.' },
+        ],
+      },
+      attente: {
+        titre: 'Avant notre venue à Châtenay-Malabry : préparer le logement',
+        faire: [
+          'Laver draps et pyjamas à **60 °C**, ou **30 minutes** au sèche-linge chaud.',
+          'Ranger les vêtements propres dans des **sacs neufs**.',
+          'Mettre doudous et petits objets **trois jours au congélateur**.',
+          'Aspirer lattes et bas de murs, puis sortir le sac **fermé**.',
+          'Chacun garde **son lit**.',
+        ],
+        eviter: [
+          'Les **sprays** et **fumigènes**.',
+          'Toute la famille **dans une pièce**.',
+          'Le matelas **à la cave**.',
+          'Recevoir un invité **pour la nuit**.',
+          'Les lavages **à 40 °C**.',
+        ],
+        note: 'La liste détaillée : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
+      },
+      tarifsIntro: 'À Châtenay-Malabry, le prix vous est donné par écrit avant notre arrivée, seconde visite incluse.',
+      garantie: {
+        titre: 'Punaises de retour à Châtenay-Malabry ? Notre garantie d’un an',
+        paras: [
+          'En immeuble, une rechute vient d’abord d’un **logement voisin** non traité ; en maison, d’un **nouvel apport** (vacances, invités, objet chiné) ou d’un couchage oublié.',
+          'Pendant **douze mois**, toute réapparition dans une pièce traitée nous fait revenir sans frais, autant de fois que nécessaire, si la préparation a été faite ([pourquoi elles reviennent](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).',
+          'Quand la source est chez un voisin, nous le notons dans le constat pour que le bailleur agisse aussi chez lui.',
+        ],
+      },
+      pros: {
+        titre: 'Professionnels à Châtenay-Malabry : bailleurs sociaux, syndics, résidences',
+        intro: 'Bailleurs, syndics et gestionnaires de résidences : planning par bâtiment, rapport et attestation par logement.',
+        items: [
+          { t: 'Bailleurs sociaux', x: 'Une entrée entière programmée sur quelques jours. Voir [nos contrats professionnels](/professionnels).' },
+          { t: 'Syndics', x: 'Appartements contigus programmés la même semaine ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+          { t: 'Résidences et meublés', x: 'Literie vérifiée au départ de chaque locataire ([locations courtes](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+        ],
+      },
+      prevention: {
+        titre: 'Châtenay-Malabry : 6 réflexes contre les punaises de lit',
+        intro: 'Voyages, relogements, brocantes et colocations : les bons gestes.',
+        liste: [
+          '**Valise** vidée sur le carrelage au retour.',
+          '**Linge de voyage** à 60 °C.',
+          '**Relogement** : literie contrôlée avant le départ.',
+          '**Brocante** : rien de rembourré.',
+          '**Voisin piqué** : prévenir le gardien et le bailleur.',
+          '**Housse intégrale** sur les matelas.',
+        ],
+        note: 'Comprendre la contamination : [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit).',
+      },
+      urgence: {
+        titre: 'Urgence punaises de lit à Châtenay-Malabry : un exterminateur rapidement',
+        intro: 'Bébé piqué, nuits blanches, aîné inquiet : nous fixons le rendez-vous le plus proche, sans majoration le week-end.',
+        items: [
+          { t: 'Un premier contact rapide', x: 'Photo par WhatsApp, confirmation, prix écrit.' },
+          { t: 'Un traitement complet', x: 'Notre traitement des punaises de lit prévoit toujours une contre-visite ; une maison se chiffre gratuitement.' },
+          { t: 'Un exterminateur de punaises de lit expérimenté', x: 'Technicien Certibiocide, de la Butte-Rouge à LaVallée.' },
+          { t: 'Une société de désinsectisation de proximité', x: 'Notre entreprise de désinsectisation reste en charge de votre dossier de la première photo jusqu’à la fin de la garantie.' },
+        ],
+      },
+      mairieNote: 'La mairie de Châtenay-Malabry ne traite pas les punaises de lit dans les logements privés ; en cas de difficulté avec un bailleur, le 0806 706 806 explique les recours.',
+    },
+
+  },
+
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
