@@ -2399,6 +2399,102 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94044', 'Limeil-Brévannes'), wiki('Limeil-Brévannes', 'histoire, quartiers, Câble 1, hôpital Émile-Roux'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Maisons-Alfort (94700) ═══ (29/11/2026) Sources lues : geo.api (94046 : 56 799 hab., 534,8 ha), Wikipédia
+  // « Maisons-Alfort » (quartiers : Charentonneau, loti dès la fin du XIXe ; les Planètes au nord-est, entre la Marne et
+  // Créteil ; les Juilliottes, ensemble des années 1970 sur d'anciennes carrières ; Hector-Berlioz ; Liberté-Vert-de-Maisons,
+  // lotissements d'après 1918, parc de 2,5 ha en 2005 ; le centre ou « Vieux Maison », mairie inaugurée en 1896 ; Alfort, École
+  // nationale vétérinaire fondée en 1765 sur 12 ha ; ligne 8 (École vétérinaire, Maisons-Alfort Stade, Les Juilliottes), RER D,
+  // future ligne 15 au Vert de Maisons ; objectif SRU non atteint). Photos ajoutées : hôtel de ville (Chabe01, CC BY-SA 4.0),
+  // bâtiment Blin de l'École vétérinaire (Thesupermat, CC BY-SA 3.0).
+  'maisons-alfort': {
+    maj: '2026-11-29',
+    accroche: 'Plus de 10 000 habitants au km², trois stations de la ligne 8, le RER D, l’École vétérinaire et ses étudiants, des pavillons à Charentonneau et des résidences aux Juilliottes : à Maisons-Alfort, nous sommes chez nos voisins directs. Nous traitons les punaises de lit en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Maisons-Alfort (94700) : de Charentonneau aux Juilliottes',
+      paras: [
+        'Maisons-Alfort compte **56 799 habitants** sur **5,3 km²** (Insee), soit plus de **10 000 habitants au km²**. Longtemps faite de terres maraîchères, la ville s’est construite par **lotissements** à partir de 1880, puis par grands ensembles comme les **Juilliottes** dans les années 1970. Elle mêle aujourd’hui **pavillons**, **résidences** et **copropriétés**.',
+        'Dans une **maison**, les punaises de lit colonisent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : il faut inspecter toute la maison. En **résidence**, elles passent d’un logement à l’autre par les gaines et les plinthes, et le **syndic** ou le **bailleur** doit être prévenu. L’Anses range le fait de vivre en appartement parmi les facteurs de risque d’infestation.',
+        'Notre **société de désinsectisation** est installée à **Saint-Maurice**, commune limitrophe : nous sommes à Maisons-Alfort en quelques minutes, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Maisons-Alfort](/deratisation/maisons-alfort), [souris](/souris/maisons-alfort), [cafards](/cafards/maisons-alfort), [fourmis](/fourmis/maisons-alfort), [puces](/puces/maisons-alfort) et [acariens à Maisons-Alfort](/acariens/maisons-alfort).',
+      ],
+    },
+    chiffres: [
+      { valeur: '10 600', texte: 'habitants au km² environ (56 799 habitants sur 5,3 km²) : en immeuble, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: geo('94046', 'Maisons-Alfort') },
+      { valeur: '3', texte: 'stations de la ligne 8 (École vétérinaire, Maisons-Alfort Stade, Les Juilliottes), plus le RER D : les punaises voyagent dans les sacs.', source: wiki('Maisons-Alfort', 'transports') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Maisons-Alfort : nos interventions, d’Alfort aux Planètes',
+      intro: 'Maisons-Alfort compte plusieurs quartiers : **Alfort** et son École vétérinaire, le **centre** ou « Vieux Maison », **Charentonneau**, les **Planètes**, les **Juilliottes**, **Hector-Berlioz** et **Liberté-Vert-de-Maisons**. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Alfort et l’École vétérinaire',
+          texte: 'Fondée en **1765**, l’**École nationale vétérinaire d’Alfort** occupe 12 hectares et attire chaque année de nombreux étudiants. Autour, **studios** et **colocations** voient passer valises et meubles d’occasion au fil des rentrées. Un studio se traite **dès 290 € TTC**, deux passages compris, avec **attestation** pour le propriétaire.',
+          photo: { src: '/villes/maisons-alfort/ecole-veterinaire.jpg', alt: 'La cour du bâtiment Blin de l’École vétérinaire d’Alfort', legende: 'Le **bâtiment Blin** de l’École vétérinaire d’Alfort : autour, studios et colocations d’étudiants.', credit: 'Thesupermat', licence: 'CC BY-SA 3.0', page: W + 'Ecole_v%C3%A9t%C3%A9rinaire_de_Maisons-Alfort_b%C3%A2timent_Blin.JPG' },
+        },
+        {
+          nom: 'Le centre, « Vieux Maison », et la mairie',
+          texte: 'Autour de la **mairie** de style Louis XIII, inaugurée en 1896, le centre ancien garde des immeubles et des maisons aux **parquets**, **plinthes** et **boiseries** pleins de fentes. Les punaises y pondent à l’abri : nous traitons fente par fente à la **vapeur sèche**, et la literie par **cryogénie**, sans produit.',
+          photo: { src: '/villes/maisons-alfort/hotel-de-ville.jpg', alt: 'L’hôtel de ville de Maisons-Alfort, de style Louis XIII', legende: 'L’**hôtel de ville** de Maisons-Alfort : dans le centre ancien, planchers et boiseries se traitent fente par fente.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_-_Maisons-Alfort_(FR94)_-_2021-03-05_-_2.jpg' },
+        },
+        {
+          nom: 'Charentonneau et les bords de Marne',
+          texte: 'Entre la Marne et le centre, **Charentonneau** est né du découpage du parc de l’ancien château en **lotissements** dès la fin du XIXe siècle. Dans ses **pavillons**, les punaises gagnent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter, et donnons le prix sur **devis gratuit**.',
+          photo: { src: '/villes/maisons-alfort/orangerie-charentonneau.jpg', alt: 'Les vestiges de l’orangerie du château de Charentonneau à Maisons-Alfort', legende: 'Les **vestiges de l’orangerie de Charentonneau** : autour, pavillons et résidences à inspecter pièce par pièce.', credit: 'Thesupermat', licence: 'CC BY-SA 3.0', page: W + 'Ch%C3%A2teau_de_Charentonneau_-_Vestiges_de_l%27orangeraie.JPG' },
+        },
+        {
+          nom: 'Les Juilliottes et les Planètes',
+          texte: 'Aux **Juilliottes**, un ensemble de logements, de bureaux et de commerces a été bâti au début des années 1970 sur d’anciennes carrières ; au nord-est, le quartier des **Planètes** touche Créteil. En résidence, les logements partagent **paliers**, **gaines** et **colonnes** : quand un appartement est touché, prévenez vos voisins et le **syndic** ou le **bailleur**.',
+          photo: { src: '/villes/maisons-alfort/moulin-brule-ile-charentonneau.jpg', alt: 'Le parc du Moulin Brûlé sur l’île de Charentonneau à Maisons-Alfort', legende: 'Le **parc du Moulin Brûlé**, sur l’île de Charentonneau : non loin, résidences et immeubles où un traitement coordonné s’impose.', credit: 'thesupermat', licence: 'CC BY-SA 3.0', page: W + 'Maisons-Alfort_France_Le_parc_du_Moulin_Br%C3%BBl%C3%A9_sur_l%27Ile_de_Charentonneau.jpg' },
+        },
+        {
+          nom: 'Liberté-Vert-de-Maisons et la gare',
+          texte: 'Ancien quartier maraîcher loti après la Première Guerre mondiale, **Liberté-Vert-de-Maisons** s’organise aujourd’hui autour de son parc de 2,5 hectares, aménagé en 2005. Desservi par le **RER D**, il accueillera une station de la **ligne 15**. Les punaises voyagent dans les **sacs** et les **valises** : gardez votre sac sur les genoux dans les transports.',
+          photo: { src: '/villes/maisons-alfort/rer-metro-pont-marne.jpg', alt: 'Le RER D et la ligne 8 franchissant la Marne à Maisons-Alfort', legende: 'Le **RER D** et la **ligne 8** franchissent la Marne : des milliers de voyageurs, et autant de sacs où une punaise peut se cacher.', credit: 'R-0-m-a-ii-n', licence: 'CC BY-SA 3.0', page: W + 'RER-M%C3%A9tro-Maisons-Alfort.png' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Maisons-Alfort en pratique : ligne 8, RER D, étudiants et copropriétés',
+      paras: [
+        'Maisons-Alfort est desservie par **trois stations de la ligne 8**, par le **RER D** et, demain, par la **ligne 15** au Vert de Maisons. Métro, RER, valises : les punaises de lit ne volent pas et ne sautent pas, elles voyagent dans les **sacs** et les **vêtements**. Au retour d’un voyage, ouvrez la valise dans la salle de bains, jamais sur le lit, et lavez le linge à **60 °C** ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Comme nous sommes à **Saint-Maurice**, juste à côté, nous pouvons intervenir **rapidement** à Maisons-Alfort, et revenir facilement pour le **second passage** et le contrôle. Pour les **copropriétés** et les **bailleurs**, nous pouvons traiter plusieurs logements d’un même immeuble, avec une **attestation** pour chacun.',
+        'Pour les **étudiants** de l’École vétérinaire, la rentrée et le retour des vacances sont les moments à risque. Avant d’accepter un **meuble** ou un **matelas d’occasion**, inspectez coutures, jointures et dessous ; en **colocation**, prévenez vos colocataires dès les premières piqûres ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'En **copropriété**, chaque propriétaire paie le traitement de son lot, sauf si les **parties communes** sont touchées. **Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et l’État précise que le propriétaire paie la détection et la désinfestation ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : vous emporteriez les punaises dans une autre pièce ou chez un proche ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Maisons-Alfort ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi à **Alfortville**, **Créteil**, **Charenton-le-Pont**, **Saint-Maurice** et **Saint-Maur-des-Fossés** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Maisons-Alfort', '94700'),
+    cas: PU_CAS('à Maisons-Alfort', '94700', { t: 'Pavillon de Charentonneau, plusieurs chambres touchées', x: 'À Maisons-Alfort, nous traitons des **pavillons** où les punaises sont passées de la chambre principale à la chambre d’amis ou aux chambres d’enfants. Nous inspectons toutes les pièces où l’on dort, traitons en **2 passages**, **cryogénie** sur la literie et **vapeur sèche** sur les boiseries.' }),
+    quiPaie: PU_QUI_PAIE('à Maisons-Alfort', 'Maisons-Alfort', [['alfortville', 'Alfortville'], ['creteil', 'Créteil'], ['charenton-le-pont', 'Charenton-le-Pont'], ['saint-maurice', 'Saint-Maurice'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['joinville-le-pont', 'Joinville-le-Pont']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Maisons-Alfort ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand ou un pavillon, le prix est donné sur devis gratuit, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Pouvez-vous intervenir rapidement à Maisons-Alfort ?', a: 'Oui : notre base est à **Saint-Maurice**, la commune voisine. Nous intervenons **7 jours sur 7**, en **urgence** si besoin. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19**.' },
+      { q: 'Je suis étudiant à l’École vétérinaire : que faire si j’ai des punaises ?', a: 'Prévenez votre propriétaire ou votre résidence par écrit, avec photos : c’est en principe à eux de faire traiter. Lavez votre linge à 60 °C, ne partez pas dormir chez un ami, et envoyez-nous une photo pour un diagnostic gratuit.' },
+      { q: 'Nous sommes en colocation : faut-il traiter tout l’appartement ?', a: 'Oui : les punaises passent d’une chambre à l’autre, et un traitement partiel échoue souvent. Chaque colocataire prépare sa chambre (linge à 60 °C, sacs fermés) et nous traitons tout l’appartement, en 2 passages.' },
+      { q: 'J’ai un pavillon à Charentonneau : faut-il traiter toute la maison ?', a: 'Il faut **inspecter** toute la maison : chambres, chambre d’amis, canapé-lit, chambres d’enfants. Nous traitons ensuite les pièces touchées et leurs voisines immédiates, en **2 passages**.' },
+      { q: 'J’habite une résidence des Juilliottes : mes voisins peuvent-ils me transmettre des punaises ?', a: 'Oui : en immeuble, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, et demandez au syndic ou au bailleur un traitement coordonné des logements touchés.' },
+      { q: 'En copropriété, qui paie le traitement ?', a: 'Chaque propriétaire paie le traitement de son logement ; si les **parties communes** sont touchées, c’est le syndicat des copropriétaires. Locataire, c’est en principe votre bailleur ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Peut-on attraper des punaises de lit dans la ligne 8 ou le RER D ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie de Maisons-Alfort traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Maisons-Alfort ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier un logement après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94046', 'Maisons-Alfort'), wiki('Maisons-Alfort', 'quartiers, École vétérinaire, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
