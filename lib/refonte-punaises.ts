@@ -14722,6 +14722,243 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
 
   },
 
+  chatillon: {
+    maj: '2026-11-29',
+    accroche: 'Le terminus de la ligne 13 et du tramway T6, la coulée verte qui file vers Malakoff, d’anciennes carrières sous les rues, le campus d’Orange et les ateliers de la RATP, un peu moins d’un ménage sur deux propriétaire : à Châtillon, les punaises de lit se traitent dans une résidence comme dans une maison près du marché. Deux passages, une garantie d’un an.',
+    societe: {
+      titre: 'Société de désinsectisation à Châtillon (92320) : une ville serrée entre Montrouge et Clamart',
+      paras: [
+        'Châtillon compte **36 705 habitants** (Insee) sur **2,92 km²**, soit environ **12 600 habitants au km²**. D’après le comparateur de territoires de l’Insee, la ville comptait **18 866 logements** en 2023, dont **92,1 %** de résidences principales et **2,9 %** de résidences secondaires ou logements occasionnels ; **48,2 %** des ménages sont **propriétaires** de leur logement.',
+        'Le territoire est presque entièrement bâti : selon l’Institut d’aménagement de la région, près de **90 %** de la commune était de l’espace urbain construit dès 2003. L’Insee le découpe en onze îlots statistiques, de **République** et **Gatinot** à **Guynemer**, **Marcel-Doret**, **Ponceau**, **Parc** et **Sablons** : immeubles de toutes époques, résidences récentes et rues de maisons s’y côtoient.',
+        'Notre **société de désinsectisation** vient à Châtillon depuis Saint-Maurice, du lundi au dimanche, et prend une **urgence** en soirée ou le week-end sans majoration. Nos techniciens **Certibiocide** utilisent d’abord la **neige carbonique** et la **vapeur sèche** ; un **insecticide** homologué n’est employé qu’en complément, dans les fentes d’un logement très infesté. **Véhicule discret** sur demande.',
+        'À Châtillon, nous traitons aussi les [rats](/deratisation/chatillon) et les [fourmis](/fourmis/chatillon). Tout le département : [punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine).',
+      ],
+    },
+    chiffres: [
+      { valeur: '48,2 %', texte: 'des ménages sont propriétaires (2023) : un peu plus de la moitié louent, et c’est alors au bailleur de faire traiter.', source: { label: 'Insee, comparateur de territoires, Châtillon (RP 2023)', url: 'https://www.insee.fr/fr/statistiques/1405599?geo=COM-92020' } },
+      { valeur: '18 866', texte: 'logements en 2023, sur moins de 3 km² : des immeubles proches, où une infestation se surveille aussi chez les voisins.', source: { label: 'Insee, comparateur de territoires, Châtillon (RP 2023)', url: 'https://www.insee.fr/fr/statistiques/1405599?geo=COM-92020' } },
+      { valeur: '5', texte: 'stations du tramway T6 dans la ville, plus le terminus de la ligne 13 à Châtillon-Montrouge.', source: wiki('Châtillon (Hauts-de-Seine)', 'transports') },
+      { valeur: '90 %', texte: 'du territoire déjà bâti en 2003 : très peu d’espaces libres, des logements serrés et partagés.', source: wiki('Châtillon (Hauts-de-Seine)', 'occupation des sols') },
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Châtillon : nos interventions, du centre à la coulée verte',
+      intro: 'Pas de grands quartiers tranchés à Châtillon, mais des secteurs : le **centre** autour de la mairie et du marché, la **Folie Desmares** et le **parc des Sarments**, les abords du **T6**, la **coulée verte** vers Malakoff, et les **Boulottes**, où subsiste le treuil d’une ancienne carrière.',
+      zones: [
+        {
+          nom: 'Le centre et la mairie',
+          texte: 'Autour de la **mairie** et de la station **Centre de Châtillon** du T6, des immeubles de différentes époques, des commerces et quelques maisons anciennes. Les œufs se glissent dans les rainures des parquets et derrière les baguettes : la **vapeur sèche** les atteint sans abîmer le bois.',
+          photo: { src: '/villes/chatillon/mairie.jpg', alt: 'La façade de la mairie de Châtillon fleurie', legende: 'La **mairie de Châtillon**, au centre : autour, des immeubles anciens aux planchers traités à la vapeur.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Mairie_-_Ch%C3%A2tillon_(FR92)_-_2023-08-15_-_1.jpg' },
+        },
+        {
+          nom: 'La Folie Desmares et le marché',
+          texte: 'Près du marché, la **Folie Desmares**, inscrite aux monuments historiques, fut la demeure de la comédienne Charlotte Desmares au XVIIIe siècle. Autour, un quartier résidentiel de maisons et de petits immeubles : en maison, la punaise reste dans la famille, et nous ne facturons que les pièces où nous la trouvons.',
+          photo: { src: '/villes/chatillon/folie-desmares.jpg', alt: 'La façade de la Folie Desmares à Châtillon', legende: 'La **Folie Desmares**, près du marché : dans les maisons voisines, seules les pièces touchées sont facturées.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Folie_Desmares_-_Ch%C3%A2tillon_(FR92)_-_2023-08-15_-_3.jpg' },
+        },
+        {
+          nom: 'Le parc des Sarments et le parc Henri-Matisse',
+          texte: 'Le **parc des Sarments**, dont le nom évoque d’anciennes vignes, et le parc Henri-Matisse sont des respirations dans une ville très bâtie. Les espaces verts n’apportent pas de punaises de lit : l’insecte ne vit qu’en intérieur, près de ceux qui dorment, et voyage dans les sacs et les meubles.',
+          photo: { src: '/villes/chatillon/parc-des-sarments.jpg', alt: 'Une allée sous les arbres dans le parc des Sarments à Châtillon', legende: 'Le **parc des Sarments** : ses allées ne servent jamais de refuge à la punaise de lit, insecte exclusivement domestique.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Parc_Sarments_-_Ch%C3%A2tillon_(FR92)_-_2023-08-15_-_1.jpg' },
+        },
+        {
+          nom: 'La coulée verte et les résidences',
+          texte: 'La **coulée verte du Sud-Parisien** traverse la ville vers Malakoff et Bagneux, bordée de haies et de résidences collectives. En immeuble, nous traitons le logement signalé et indiquons au syndic ou au bailleur les appartements mitoyens à contrôler.',
+          photo: { src: '/villes/chatillon/coulee-verte.jpg', alt: 'La coulée verte bordée de haies et d’immeubles à Châtillon', legende: 'La **coulée verte** et ses résidences : en immeuble, les appartements mitoyens se contrôlent avec le syndic.', credit: 'VVVCFFrance', licence: 'CC BY-SA 4.0', page: W + '40_Ch%C3%A2tillon_Coul%C3%A9e_verte.jpg' },
+        },
+        {
+          nom: 'Les Boulottes et le terminus de la ligne 13',
+          texte: 'Aux **Boulottes**, le treuil de la carrière Auboin rappelle les anciennes carrières de pierre ; au nord, la station **Châtillon-Montrouge**, terminus de la ligne 13 et du T6, et les ateliers de la RATP et de la SNCF. Logements récents et immeubles plus anciens s’y mêlent : la méthode s’adapte à chaque bâtiment.',
+        },
+      ],
+    },
+    local: {
+      titre: 'Châtillon au quotidien : ligne 13, T6, entreprises, coulée verte et logements serrés',
+      paras: [
+        'La **ligne 13** et le **tramway T6** ont leur terminus commun à **Châtillon-Montrouge** ; le T6 dessert aussi **Vauban**, **Centre de Châtillon**, **Parc André-Malraux** et **Division-Leclerc**, et la navette municipale **Amibus** relie la mairie au métro. Inutile de redouter le métro ou le tram : faute de dormeur, aucune colonie ne s’y forme ([les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Avec **48,2 %** de ménages propriétaires, Châtillon se partage presque à parts égales entre propriétaires et locataires. Si vous louez, la loi du 6 juillet 1989 exige un logement **décent**, exempt de nuisibles, et **stop-punaises.gouv.fr** rappelle que la recherche et le traitement reviennent au bailleur ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Propriétaire de votre appartement, vous choisissez la date et réglez la facture ; en copropriété, prévenez aussi le syndic si un voisin se plaint de piqûres, pour qu’un traitement simultané évite les allers-retours de punaises entre lots.',
+        'Sur un territoire bâti à près de 90 %, les **immeubles se touchent** et partagent gaines, colonnes et parfois vide-ordures. Une punaise ne traverse pas un mur plein, mais elle suit les tuyaux et les jours sous les plinthes : quand plusieurs logements d’une cage sont touchés, il faut les traiter ensemble.',
+        'Châtillon accueille le **Technocentre Orange** sur le campus Orange Gardens, les sièges d’**AXA Assistance** et d’**Orano**, et les **ateliers de Châtillon** de la RATP et de la SNCF. Les salariés qui voyagent pour leur entreprise rapportent parfois une punaise d’un hôtel : au retour, la valise reste sur le carrelage et les vêtements passent trente minutes au sèche-linge chaud ([un chantier en hôtel](/blog/punaises-de-lit-introuvables-goulotte-hotel)).',
+        'Les **agents** des ateliers ferroviaires et les salariés en horaires décalés choisissent leur créneau : nous venons après leur sommeil, et le traitement au froid ou à la vapeur leur permet de se recoucher dès notre départ.',
+        'Les collèges **George-Sand**, **Paul-Éluard** et **Alain-Fournier**, et le lycée intercommunal **Jacques-Monod**, partagé avec Clamart, organisent voyages scolaires et séjours linguistiques. Au retour, le linge passe en machine chaude et la valise vide s’inspecte, doublure comprise.',
+        'Le **centre municipal de santé**, réservé aux Châtillonnais, et les onze pharmacies de la ville sont les premiers recours si des piqûres s’infectent. Chez un enfant, coupez les ongles, nettoyez à l’eau savonneuse et consultez si une plaque rouge ou du pus apparaît.',
+        'Châtillon garde la mémoire de ses carrières : le **treuil de la carrière Auboin** surplombe un ancien puits de pierre. Ces galeries et ces jardins n’ont aucun lien avec les punaises de lit, qui ne vivent que dans les chambres.',
+        'Les **maisons** proches du marché et de la Folie Desmares ont parfois été agrandies : combles aménagés, véranda fermée, sous-sol habité. Chaque raccord entre l’ancien et le neuf laisse des interstices de cloisons et de plinthes, que le technicien éclaire un à un.',
+        'Dans les **résidences récentes** le long du T6 et de la coulée verte, les logements offrent peu de cachettes : la punaise se concentre sur le lit, le canapé et les meubles en kit. La **cryogénie** suffit alors pour une infestation débutante, sans aucun produit.',
+        'Les **studios** et deux-pièces du centre se préparent en une soirée et se traitent en un passage de neige carbonique, sans eau ni odeur. Ne vous réfugiez pas sur le canapé en attendant : les punaises vous y suivraient et y feraient un second nid.',
+        'Le **cinéma**, le théâtre, la médiathèque et la maison des Arts font vivre la ville. Ces lieux ne sont pas des foyers de punaises de lit ; le vrai risque, ce sont les meubles rembourrés d’occasion ou récupérés sur le trottoir, à laisser où ils sont ([comment on les attrape](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Les **vide-greniers** et brocantes du week-end attirent les chineurs : une commode se vide et s’examine à la lampe avant de franchir la porte ; un matelas, un sommier ou un fauteuil d’occasion restent sur le stand.',
+        'Si vous déménagez alors que le logement est infesté, traitez d’abord : matelas et canapé emballés dans un film, vêtements lavés à 60 °C et rangés dans des sacs neufs, puis contrôle du nouveau logement deux semaines après l’installation.',
+        'Pour un **parent âgé** qui vit seul, les démangeaisons peuvent passer pour une allergie. En visite, soulevez le drap-housse et regardez sous le coussin de son fauteuil ; chez lui, nous traitons sans produit, à l’heure où un proche peut être présent.',
+        'L’Anses estime qu’entre 2017 et 2022, **11 % des foyers** français ont été touchés, et qu’un ménage infesté dépense en moyenne **866 €** par an, une large part en produits qui échouent. Un traitement professionnel dès les premiers signes limite le nombre de pièces à traiter et préserve les voisins, l’**élimination** se faisant alors en deux passages.',
+        'Châtillon fut le théâtre de deux batailles pendant la guerre de 1870 et d’un engagement sur le plateau en 1815. Le plateau, qui domine Paris, a ensuite été entièrement urbanisé, et la ville compte aujourd’hui parmi les communes denses de la petite couronne.',
+        'Les **colocations** de jeunes actifs qui travaillent sur les campus d’entreprises partagent salon et canapé. Si un colocataire se fait piquer, prévenez les autres le jour même : le traitement porte sur tout l’appartement, faute de quoi les punaises changent simplement de chambre.',
+        'Un **meublé** qui change d’occupant mérite un contrôle de la literie entre deux locations : coutures du matelas, cadre du lit, canapé-lit. Le propriétaire évite ainsi qu’un nouveau locataire découvre les punaises après quelques nuits.',
+        'Les **assistantes maternelles** de Châtillon qui accueillent des tout-petits chez elles ont besoin d’un traitement sans résidu près des lits de sieste : avec le froid et la vapeur, l’accueil reprend dès le lendemain, sans odeur.',
+        'Dans les immeubles sans ascenseur du centre, descendre un matelas infesté par l’escalier peut semer des punaises sur les marches et dans les parties communes. Emballez-le d’abord entièrement dans un film plastique, marquez-le « punaises », puis sortez-le directement aux encombrants.',
+        'Les **familles qui reçoivent** des proches pour les fêtes ou les vacances accueillent aussi leurs bagages. Après leur départ, les draps de la chambre d’amis passent à 60 °C, et un coup d’œil au passepoil du matelas et aux coutures du canapé suffit à repérer un problème tôt.',
+        'La veille de notre passage, chaque pièce où l’on dort se vide de ses textiles : draps et pyjamas à 60 °C, vêtements en sacs neufs, objets de chevet trois jours au congélateur, lits écartés des cloisons ([la check-list](/blog/preparer-logement-traitement-punaises-de-lit)).',
+        'Une **urgence** se justifie quand un nourrisson, une femme enceinte ou une personne fragile est piqué, ou quand la famille ne dort plus. Un appel suffit : nous réservons le premier créneau disponible, samedi et dimanche compris, au tarif de la semaine.',
+        'Pour choisir une **entreprise de désinsectisation** à Châtillon, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** de fin de traitement. Un petit prix annoncé par téléphone qui triple sur place est le signe d’un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
+        'Châtillon touche Montrouge, Malakoff, Bagneux, Fontenay-aux-Roses et Clamart. Quand deux foyers proches habitent deux de ces villes et se rendent visite, notre **exterminateur de punaises de lit** traite les deux logements dans la même quinzaine, condition d’une **élimination** durable des punaises.',
+      ],
+    },
+    intervention: {
+      titre: 'Traitement des punaises de lit à Châtillon (92320) : notre intervention étape par étape',
+      etapes: [
+        { t: 'Confirmer', x: 'Votre photo nous permet d’identifier l’insecte. Prix écrit : **290 € TTC** pour une pièce principale ; pour plus grand, chiffrage offert.' },
+        { t: 'Inspecter', x: 'Couchages, plinthes, prises, gaines et logements voisins, avec un **constat** daté à remettre au bailleur ou au syndic.' },
+        { t: 'Traiter', x: '**Neige carbonique** vers −78 °C sur matelas et tissus, **vapeur sèche** sur bois et plinthes, **insecticide** homologué en fissure seulement si nécessaire. L’**élimination** commence dès ce passage.' },
+        { t: 'Revenir', x: 'Une quinzaine de jours plus tard, le technicien repasse pour les jeunes larves, contrôle chaque pièce et remet l’**attestation** qui ouvre la **garantie d’un an**.' },
+      ],
+    },
+    cas: {
+      titre: 'Exterminateur de punaises de lit à Châtillon (92320) : quelques interventions',
+      cas: [
+        { t: 'Résidence le long du T6', x: 'Infestation récente traitée par cryogénie seule.' },
+        { t: 'Maison près du marché', x: 'Chambre des combles et lit en bois traités à la vapeur.' },
+        { t: 'Deux lots mitoyens', x: 'Traitement simultané organisé avec le syndic.' },
+        { t: 'Agent des ateliers en horaires décalés', x: 'Rendez-vous l’après-midi, recouché le soir.' },
+        { t: 'Studio du centre', x: 'Préparation en une soirée, un passage au froid, contrôle quinze jours après.' },
+      ],
+    },
+    quiPaie: {
+      titre: 'Société de désinsectisation, bailleur, syndic : qui paie les punaises de lit à Châtillon',
+      paras: [
+        'Si vous êtes locataire, le traitement est pour votre bailleur : un logement infesté n’est pas **décent**, et **stop-punaises.gouv.fr** le confirme. Lettre recommandée avec photos ; sans réponse, la **commission départementale de conciliation des Hauts-de-Seine** et le **0806 706 806** vous aident.',
+        'Si vous occupez votre propre logement, vous fixez la date et réglez sur devis écrit.',
+        'En **copropriété**, chaque propriétaire traite son appartement ; le syndicat prend en charge les parties communes atteintes.',
+        'Nous intervenons aussi à [Montrouge](/punaises-de-lit/montrouge), [Malakoff](/punaises-de-lit/malakoff), [Bagneux](/punaises-de-lit/bagneux), [Fontenay-aux-Roses](/punaises-de-lit/fontenay-aux-roses), [Clamart](/punaises-de-lit/clamart) et dans le [14e arrondissement](/punaises-de-lit/paris-14). Tout le 92 : [punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine) ; nos méthodes : [traitement des punaises de lit](/services/punaises-de-lit).',
+      ],
+    },
+    faqComplete: true,
+    // 29/11/2026 : FAQ écrite pour Châtillon, aucune réponse reprise d'une autre ville.
+    faq: [
+      { q: 'Quel tarif pour se débarrasser des punaises de lit à Châtillon ?', a: 'Une pièce principale : **290 € TTC**, avec la contre-visite et un an de garantie ; au-delà, un devis sans frais ([tarifs](/tarifs/punaises-de-lit)).' },
+      { q: 'Je loue mon appartement : qui règle la facture ?', a: 'Votre propriétaire. Prévenez-le par écrit, photos jointes ; notre constat appuie la demande.' },
+      { q: 'Mon voisin de palier a aussi des boutons : que faire ?', a: 'Avertissez le syndic : deux logements traités ensemble, c’est moins de risques de rechute.' },
+      { q: 'J’habite une résidence récente : le froid suffit-il ?', a: 'Pour une infestation récente, c’est possible : la neige carbonique traite lit, canapé et plinthes sans produit.' },
+      { q: 'Je travaille en horaires décalés aux ateliers : pouvez-vous venir l’après-midi ?', a: 'Oui, nous adaptons l’heure à votre sommeil.' },
+      { q: 'Notre maison a des combles aménagés : faut-il les traiter ?', a: 'Ils s’inspectent comme toute pièce où l’on dort ; ils ne sont traités que s’ils sont atteints.' },
+      { q: 'Le T6 ou la ligne 13 peuvent-ils m’avoir contaminé ?', a: 'C’est très peu probable : l’insecte vit près des lits, pas dans les rames.' },
+      { q: 'La coulée verte ou les parcs peuvent-ils en apporter ?', a: 'Non : on ne la trouve jamais en plein air, seulement à l’intérieur des logements.' },
+      { q: 'Venez-vous rapidement à Châtillon ?', a: 'Tous les jours : composez le **07 68 07 72 19** ou envoyez une photo sur WhatsApp pour fixer le rendez-vous.' },
+      { q: 'Comment reconnaître une infestation ?', a: 'Points noirs le long des coutures, petites mues claires, traces rouges sur le drap, boutons groupés ([à quoi ça ressemble](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Devrai-je partir pendant le traitement ?', a: 'Pas avec le froid ni la vapeur ; un insecticide impose de sortir le temps de l’application, puis d’aérer.' },
+      { q: 'Peut-on éviter complètement les insecticides ?', a: 'Oui si l’infestation est récente : [cryogénie](/services/cryogenie-punaises-de-lit) et [vapeur sèche](/blog/vapeur-seche-punaises-de-lit).' },
+      { q: 'Pourquoi un second passage ?', a: 'Pour tuer les larves sorties des œufs cachés dans les fentes ([durée du traitement](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Que préparer la veille ?', a: 'Linge de lit à 60 °C, vêtements dans des sacs, objets de chevet au congélateur, meubles du coin nuit écartés des murs ([préparer son logement](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Pas forcément : traité au froid, il se protège ensuite par une housse zippée ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Un spray du supermarché peut-il aider ?', a: 'Non : il disperse les punaises dans le logement et chez les voisins ([Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Si je m’absente plusieurs semaines, disparaissent-elles ?', a: 'Non : une punaise adulte jeûne des mois dans un appartement tempéré.' },
+      { q: 'La détection canine est-elle proposée à Châtillon ?', a: 'Oui, sur devis, avant d’acheter ou d’emménager ([détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que se passe-t-il si les punaises reviennent ?', a: 'Pendant un an, nous revenons sans frais dans toute pièce traitée où elles réapparaissent, si la préparation a été suivie.' },
+      { q: 'La ville de Châtillon peut-elle traiter mon logement ?', a: 'Non : la commune n’intervient pas chez les particuliers. En cas de blocage avec un bailleur, appelez le **0806 706 806**.' },
+    ],
+    sources: [geo('92020', 'Châtillon'), { label: 'Insee, comparateur de territoires, Châtillon (RP 2023)', url: 'https://www.insee.fr/fr/statistiques/1405599?geo=COM-92020' }, wiki('Châtillon (Hauts-de-Seine)', 'occupation des sols, îlots, transports, enseignement, santé, économie'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+    blocs: {
+      essentiel: {
+        titre: 'Traitement punaises de lit à Châtillon (92320) : l’essentiel',
+        points: [
+          '**Studio ou T1** : **290 € TTC** ([tarifs](/tarifs/punaises-de-lit)).',
+          '**Locataires** : constat pour obtenir la prise en charge.',
+          '**Immeubles serrés** : voisins et gaines pris en compte.',
+          '**Résidences récentes** : cryogénie sans produit.',
+          '**Deux passages**, contrôle compris.',
+          '**Garantie d’un an** avec attestation.',
+          '**Véhicule discret** sur demande.',
+        ],
+      },
+      barometre: 'Part des foyers infestés en France, montant moyen dépensé par un ménage touché, produits retirés de la vente : notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) répond avec des sources publiques.',
+      interventionNote: 'Nos interventions filmées : [nos chantiers](/nos-interventions). La méthode par le froid : [la cryogénie](/services/cryogenie-punaises-de-lit).',
+      methodes: {
+        titre: 'Châtillon : nos techniques, de la résidence à la maison',
+        intro: 'Studio du centre, résidence le long du T6, maison près du marché : la technique s’adapte au logement.',
+        items: [
+          { t: 'Cryogénie', x: 'Vers −78 °C, la neige carbonique tue adultes et œufs au contact, sans humidité : matelas, canapés, lits d’enfants ([cryogénie](/services/cryogenie-punaises-de-lit)).' },
+          { t: 'Vapeur sèche', x: 'Pour les lattes, montants de lit, plinthes et parquets ([vapeur sèche](/blog/vapeur-seche-punaises-de-lit)).' },
+          { t: 'Insecticide homologué', x: 'Seulement dans les fentes, pour une colonie installée, par un technicien certifié ([traitement insecticide](/blog/punaises-de-lit-traitement-insecticide-appartement)).' },
+          { t: 'Traitement de plusieurs lots', x: 'Quand l’infestation touche des appartements voisins ([avec ou sans insecticide](/blog/punaises-de-lit-sans-insecticide)).' },
+          { t: 'À laisser en magasin', x: 'Les fumigènes du commerce, qui dispersent les punaises ([danger du Sniper](/blog/insecticide-interdit-sniper-1000-danger)).' },
+        ],
+        note: 'Vous voulez éviter tout produit ? Signalez-le dès l’appel : c’est possible pour une infestation récente.',
+      },
+      pourquoi: {
+        titre: 'Pourquoi les Châtillonnais nous font confiance',
+        intro: 'Des engagements tenus.',
+        items: [
+          { t: 'Un tarif écrit', x: 'Avant toute intervention.' },
+          { t: 'Le voisinage pris en compte', x: 'Paliers et gaines.' },
+          { t: 'Un constat daté', x: 'Pour le bailleur ou le syndic.' },
+          { t: 'La seconde visite incluse', x: 'Dans chaque devis.' },
+          { t: 'Des techniciens Certibiocide', x: 'Produits autorisés.' },
+          { t: 'Un an de garantie', x: 'Attestation remise.' },
+        ],
+      },
+      attente: {
+        titre: 'Avant notre venue à Châtillon : préparer le logement',
+        faire: [
+          'Laver draps et linge de nuit à **60 °C**, ou **30 minutes** au sèche-linge chaud.',
+          'Ranger les habits propres dans des **sacs neufs**.',
+          'Placer doudous et petits objets **trois jours au congélateur**.',
+          'Aspirer sommier et bas de murs, sac **noué** jeté à l’extérieur.',
+          'Dormir **chacun dans son lit**.',
+        ],
+        eviter: [
+          'Les **aérosols** et **diffuseurs**.',
+          'Se replier **sur le canapé**.',
+          'Remiser le matelas **à la cave**.',
+          'Héberger un proche **pour la nuit**.',
+          'Laver **à 30 °C**.',
+        ],
+        note: 'Toute la préparation : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
+      },
+      tarifsIntro: 'À Châtillon, vous connaissez le montant par écrit avant notre arrivée, retour de contrôle compris.',
+      garantie: {
+        titre: 'Si les punaises reviennent à Châtillon : notre garantie d’un an',
+        paras: [
+          'Dans une ville aussi bâtie, une rechute s’explique d’abord par un **lot voisin** non traité, ensuite par un **nouvel apport** (voyage, objet chiné) ou par un vêtement oublié dans une penderie.',
+          'Pendant **douze mois**, la moindre punaise revue dans une pièce traitée nous fait revenir sans frais, jusqu’au dernier insecte, si les consignes ont été appliquées ([pourquoi elles reviennent](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).',
+          'Quand l’origine est chez un voisin, nous le précisons dans le constat pour que le syndic ou le bailleur agisse.',
+        ],
+      },
+      pros: {
+        titre: 'Professionnels à Châtillon : syndics, bailleurs, entreprises',
+        intro: 'Syndics, bailleurs et gestionnaires de résidences : plan écrit et attestation par logement.',
+        items: [
+          { t: 'Syndics de copropriété', x: 'Lots mitoyens programmés le même jour. Voir [nos contrats professionnels](/professionnels).' },
+          { t: 'Bailleurs', x: 'Logements d’une même cage traités ensemble ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+          { t: 'Résidences et meublés', x: 'Contrôle de la literie entre deux occupants ([locations courtes](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+        ],
+      },
+      prevention: {
+        titre: 'Châtillon : 6 réflexes contre les punaises de lit',
+        intro: 'Voyages, brocantes, déménagements et voisinage : les bons gestes.',
+        liste: [
+          '**Retour de voyage** : bagage vidé dans la salle de bains.',
+          '**Vêtements** du séjour au sèche-linge chaud.',
+          '**Brocante** : aucun meuble rembourré.',
+          '**Nouveau logement** : matelas inspecté avant la première nuit.',
+          '**Voisin piqué** : prévenir le syndic.',
+          '**Housse intégrale** sur les matelas.',
+        ],
+        note: 'Comprendre la contamination : [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit).',
+      },
+      urgence: {
+        titre: 'Urgence punaises de lit à Châtillon : un exterminateur rapidement',
+        intro: 'Nourrisson piqué, famille à bout, invités attendus : nous calons le rendez-vous le plus proche, sans supplément le week-end.',
+        items: [
+          { t: 'Un premier contact simple', x: 'Photo par WhatsApp, identification, prix écrit.' },
+          { t: 'Un traitement mené jusqu’au contrôle', x: 'Le traitement des punaises de lit que nous proposons comporte toujours une contre-visite ; chiffrage offert au-delà du T1.' },
+          { t: 'Un exterminateur de punaises de lit soigneux', x: 'Technicien Certibiocide, de la résidence à la maison.' },
+          { t: 'Une société de désinsectisation disponible', x: 'Notre entreprise de désinsectisation assure le suivi complet : appel, traitement, contre-visite, puis un an de garantie.' },
+        ],
+      },
+      mairieNote: 'La commune de Châtillon n’intervient pas contre les punaises de lit dans les logements privés ; pour un propriétaire qui laisse traîner, le 0806 706 806 indique les recours.',
+    },
+
+  },
+
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
