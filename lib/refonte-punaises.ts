@@ -2495,6 +2495,100 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     sources: [geo('94046', 'Maisons-Alfort'), wiki('Maisons-Alfort', 'quartiers, École vétérinaire, transports'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
   },
 
+  // ═══ Nogent-sur-Marne (94130) ═══ (29/11/2026) Sources lues : geo.api (94052 : 32 455 hab., 279,86 ha), Wikipédia
+  // « Nogent-sur-Marne » (logement 2009 : 84,6 % d'appartements, 14,7 % de maisons, 52,7 % de propriétaires occupants,
+  // 11,6 % de HLM ; six quartiers : Beauté-Baltard, Le Bois-Porte de Nogent, Nogent Village, Plaisance (avec les Maréchaux),
+  // Le Port sous la Lune, les Viselets ; coteau en pente vers la Marne ; RER A gare de Nogent-sur-Marne, RER E gare
+  // Nogent-Le Perreux ; port de plaisance de 170 places, deuxième d'Île-de-France ; viaduc de 1854 ; guinguettes ; bois de
+  // Vincennes).
+  'nogent-sur-marne': {
+    maj: '2026-11-29',
+    accroche: 'Un coteau qui descend vers la Marne, un port de plaisance, le pavillon Baltard, deux gares du RER et le bois de Vincennes à deux pas : à Nogent-sur-Marne, les punaises de lit se traitent surtout en copropriété, mais aussi dans de belles maisons. Nous intervenons en 2 passages, avec ou sans insecticide.',
+    societe: {
+      titre: 'Société de désinsectisation à Nogent-sur-Marne (94130) : copropriétés et maisons sur le coteau',
+      paras: [
+        'Nogent-sur-Marne compte **32 455 habitants** sur **2,8 km²** (Insee). Selon les chiffres du logement repris par Wikipédia, **84,6 %** de ses logements sont des **appartements**, **14,7 %** des maisons, et plus de la moitié des habitants (**52,7 %**) sont **propriétaires** de leur logement. C’est donc avant tout une ville de **copropriétés**.',
+        'En copropriété, une punaise de lit ne reste pas forcément chez vous : elle longe les **plinthes**, passe par les **gaines** et les **colonnes**, et peut gagner l’appartement voisin. Prévenir le **syndic** si les piqûres reviennent est souvent la clé d’un traitement réussi. Dans les **maisons** du coteau, il faut au contraire inspecter toutes les chambres.',
+        'Notre **société de désinsectisation** intervient à Nogent depuis Saint-Maurice, **7 jours sur 7**, en **urgence** si besoin, avec des techniciens **Certibiocide** et en **véhicule discret** sur demande. **Cryogénie**, **vapeur sèche** ou **insecticide professionnel** ciblé : la méthode s’adapte au logement.',
+        'Nos autres pages pour la ville : [dératisation à Nogent-sur-Marne](/deratisation/nogent-sur-marne), [souris](/souris/nogent-sur-marne), [cafards](/cafards/nogent-sur-marne), [fourmis](/fourmis/nogent-sur-marne), [acariens](/acariens/nogent-sur-marne) et [chenilles processionnaires à Nogent-sur-Marne](/chenilles-processionnaires/nogent-sur-marne).',
+      ],
+    },
+    chiffres: [
+      { valeur: '84,6 %', texte: 'des logements de Nogent sont des appartements : en copropriété, les punaises passent d’un logement à l’autre par les gaines et les plinthes.', source: wiki('Nogent-sur-Marne', 'logement, d’après l’Insee') },
+      { valeur: '52,7 %', texte: 'des habitants sont propriétaires de leur logement : en copropriété, chacun paie son lot, sauf parties communes touchées.', source: wiki('Nogent-sur-Marne', 'logement, statut d’occupation') },
+      C_FOYERS,
+      C_COUT,
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Nogent-sur-Marne : nos interventions, du Bois au Port',
+      intro: 'Nogent compte six quartiers : **Beauté-Baltard**, **Le Bois-Porte de Nogent**, **Nogent Village**, **Plaisance** avec les **Maréchaux**, **Le Port sous la Lune** et les **Viselets**. Bâtie sur un coteau qui descend vers la Marne, la ville change de visage d’une rue à l’autre. Voici ce que nous voyons sur le terrain.',
+      zones: [
+        {
+          nom: 'Beauté-Baltard et le centre',
+          texte: 'Autour du **pavillon Baltard**, du marché et des commerces, le centre de Nogent rassemble **copropriétés** et immeubles anciens. Les vieux planchers ont des **fentes** où les punaises pondent : nous les traitons à la **vapeur sèche**, fente par fente, et la literie par **cryogénie**. Un **studio** se traite **dès 290 € TTC**, deux passages compris.',
+          photo: { src: '/villes/nogent-sur-marne/pavillon-baltard.jpg', alt: 'Le pavillon Baltard à Nogent-sur-Marne', legende: 'Le **pavillon Baltard** : autour, copropriétés et immeubles anciens du centre de Nogent.', credit: 'Nogent94130', licence: 'CC BY-SA 3.0', page: W + 'Nogent-sur-Marne_Pavillon_Baltard_20110707.jpg' },
+        },
+        {
+          nom: 'Nogent Village et l’église Saint-Saturnin',
+          texte: 'Autour de l’**église Saint-Saturnin**, le vieux Nogent garde ses **rues en pente**, ses maisons anciennes et ses jardins. Dans une maison, les punaises gagnent plusieurs chambres, la **chambre d’amis** et le **canapé-lit** : nous inspectons toutes les pièces où l’on dort avant de traiter, et donnons le prix sur **devis gratuit**.',
+          photo: { src: '/villes/nogent-sur-marne/eglise-saint-saturnin.jpg', alt: 'L’église Saint-Saturnin de Nogent-sur-Marne', legende: 'L’**église Saint-Saturnin**, au cœur du vieux Nogent : maisons anciennes à inspecter pièce par pièce.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Saint_Saturnin_-_Nogent-sur-Marne_(FR94)_-_2023-02-27_-_1.jpg' },
+        },
+        {
+          nom: 'Le Port sous la Lune et les bords de Marne',
+          texte: 'Avec **170 places**, le **port de plaisance** de Nogent est le deuxième d’Île-de-France. Au bord de l’eau, des guinguettes aux résidences des quais, on accueille souvent de la **famille** ou des **amis** de passage : une valise posée sur un lit suffit à introduire des punaises. Au retour d’un séjour, ouvrez la valise dans la salle de bains et lavez le linge à **60 °C**.',
+          photo: { src: '/villes/nogent-sur-marne/bords-de-marne-ile-de-beaute.jpg', alt: 'Les bords de Marne vus depuis l’île de Beauté à Nogent-sur-Marne', legende: 'Les **bords de Marne** depuis l’île de Beauté : au bord de l’eau, les valises des visiteurs peuvent apporter des punaises.', credit: 'Contributeur Wikimedia Commons', licence: 'CC BY-SA 1.0', page: W + 'Marne_Nogent.JPG' },
+        },
+        {
+          nom: 'Le Bois-Porte de Nogent',
+          texte: 'En lisière du **bois de Vincennes**, le quartier du **Bois-Porte de Nogent** est relié par bus au métro **Château de Vincennes**. Résidences et immeubles y partagent cages d’escalier et gaines : si les piqûres reviennent malgré un traitement, prévenez le **syndic** pour faire vérifier les logements voisins.',
+        },
+        {
+          nom: 'Plaisance, les Maréchaux et les Viselets',
+          texte: 'La ville compte aussi les quartiers de **Plaisance**, des **Maréchaux** et des **Viselets**. Le **viaduc** de 1854 y porte aujourd’hui le **RER E**, vers la gare **Nogent-Le Perreux**. Dans les familles, **chambres d’enfants** et **lits superposés** sont à inspecter en priorité quand les piqûres apparaissent, et nous les traitons **sans produit**.',
+          photo: { src: '/villes/nogent-sur-marne/viaduc-vers-1900.jpg', alt: 'Le viaduc de Nogent-sur-Marne vers 1900', legende: 'Le **viaduc de Nogent**, vers 1900 : il porte aujourd’hui le RER E, qui dessert la gare Nogent-Le Perreux.', credit: 'Carte postale ancienne, scan Claude Shoshany', licence: 'Domaine public', page: W + 'NOGENT_-_Vue_panoramique_du_Viaduc.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Nogent-sur-Marne en pratique : RER A et E, copropriétés, maisons et visiteurs',
+      paras: [
+        'Nogent a **deux gares** : **Nogent-sur-Marne** sur le **RER A** et **Nogent-Le Perreux** sur le **RER E**, reliées par bus au métro **Château de Vincennes** (ligne 1) ; la **ligne 15** doit aussi s’arrêter à Nogent-Le Perreux. Les punaises de lit ne volent pas et ne sautent pas : elles voyagent dans les **sacs** et les **valises**. Gardez votre sac sur les genoux, et lavez le linge à **60 °C** en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'En **copropriété**, si les piqûres reviennent après un traitement, ce n’est pas forcément un échec : les punaises peuvent venir d’un logement voisin. Prévenez le **syndic**. Chaque propriétaire paie le traitement de son lot, sauf si les **parties communes** sont touchées. **Locataire**, la loi impose au bailleur un logement **exempt de toute infestation d’espèces nuisibles et parasites** ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Avec ses guinguettes, son port et ses bords de Marne, Nogent accueille beaucoup de **visiteurs**, et certains appartements sont loués pour de **courts séjours**. Inspectez la literie entre deux occupants, installez des **housses intégrales**, et faites traiter dès le premier signalement ([location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).',
+        'Dans une **maison**, le piège classique est la **chambre d’amis** ou le **canapé-lit** après la visite d’un proche, et le **meuble ancien** acheté en brocante. Inspectez tout meuble d’occasion avant de le rentrer, et refusez un matelas d’occasion ([comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Les premières 48 heures comptent : **photographiez** les taches et les piqûres, lavez draps et vêtements à **60 °C**, passez le reste au **sèche-linge**, fermez les sacs et **ne dormez pas ailleurs** : vous emporteriez les punaises dans une autre pièce ou chez un proche ([traiter ses vêtements](/blog/traiter-vetements-punaises-de-lit)).',
+        'Comment choisir sa **société de désinsectisation** à Nogent ? Une entreprise sérieuse est **certifiée Certibiocide**, donne un **prix écrit** avant de venir, prévoit **deux passages**, une **garantie** et une **attestation**. Méfiez-vous des prospectus et des prix qui changent sur place ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)). Notre **entreprise de désinsectisation** intervient aussi au **Perreux**, à **Fontenay-sous-Bois**, **Vincennes**, **Joinville-le-Pont** et **Champigny** : notre **exterminateur de punaises de lit** coordonne les traitements si des proches sont touchés, pour une **élimination** durable.',
+      ],
+    },
+    intervention: PU_INTERVENTION('à Nogent-sur-Marne', '94130'),
+    cas: PU_CAS('à Nogent-sur-Marne', '94130', { t: 'Copropriété : un appartement touché, les voisins inquiets', x: 'À Nogent, nous intervenons dans des appartements alors que le voisin du dessus ou du dessous a aussi des piqûres. Nous traitons le logement en **2 passages**, remettons une **attestation**, et conseillons le **syndic** sur les logements voisins à faire vérifier, pour éviter que les punaises ne reviennent.' }),
+    quiPaie: PU_QUI_PAIE('à Nogent-sur-Marne', 'Nogent-sur-Marne', [['le-perreux-sur-marne', 'Le Perreux-sur-Marne'], ['fontenay-sous-bois', 'Fontenay-sous-Bois'], ['vincennes', 'Vincennes'], ['joinville-le-pont', 'Joinville-le-Pont'], ['champigny-sur-marne', 'Champigny-sur-Marne'], ['bry-sur-marne', 'Bry-sur-Marne']], DEP_94),
+    faqComplete: true,
+    faq: [
+      { q: 'Combien coûte un traitement des punaises de lit à Nogent-sur-Marne ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un grand appartement ou une maison, le prix est donné sur devis gratuit, sans majoration le soir, le week-end ni les jours fériés ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'Intervenez-vous en urgence à Nogent-sur-Marne ?', a: 'Oui, **7 jours sur 7**, en **urgence** si besoin, depuis notre base de Saint-Maurice. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
+      { q: 'Mon voisin a des punaises de lit : vont-elles venir chez moi ?', a: 'C’est possible : en copropriété, elles passent par les plinthes, les gaines et les prises. Inspectez votre lit chaque semaine, posez des bandes adhésives double face au pied du lit, et demandez au syndic un traitement coordonné.' },
+      { q: 'En copropriété, qui paie le traitement ?', a: 'Chaque propriétaire paie le traitement de son logement ; si les **parties communes** sont touchées, c’est le syndicat des copropriétaires. Locataire, c’est en principe votre bailleur ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'Je loue mon appartement pour de courts séjours : que faire en cas de punaises ?', a: 'Bloquez les réservations le temps du traitement, faites traiter en **2 passages**, puis équipez la literie de housses intégrales. Nous intervenons vite, souvent entre deux séjours, avec **attestation** ([location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+      { q: 'J’ai une maison dans le vieux Nogent : faut-il traiter toutes les chambres ?', a: 'Il faut **inspecter** toutes les pièces où l’on dort : chambres, chambre d’amis, canapé-lit, chambres d’enfants. Nous traitons ensuite les pièces touchées et leurs voisines immédiates, en **2 passages**.' },
+      { q: 'Mon appartement ancien a des parquets : est-ce plus difficile ?', a: 'C’est plus minutieux : les punaises pondent dans les fentes des parquets et des plinthes. Nous traitons fente par fente à la **vapeur sèche**, puis avec un insecticide ciblé si l’infestation est installée.' },
+      { q: 'Peut-on attraper des punaises de lit dans le RER A ou le RER E ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Gardez votre sac sur les genoux et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'La mairie de Nogent-sur-Marne traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. En cas de logement indigne, elle peut vous orienter, comme le service Info logement indigne au **0806 706 806**.' },
+      { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez des **taches noires** dans les coutures du matelas et sur les lattes, des **peaux de mue** et de petits insectes plats et bruns de 5 à 7 mm ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Cryogénie, vapeur sèche ou insecticide : que choisir ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent au contact, sans produit ; l’insecticide professionnel protège les fentes quand l’infestation est installée. Nous combinons souvent les deux.' },
+      { q: 'Pourquoi deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer le logement avant le traitement ?', a: 'Linge à 60 °C ou au sèche-linge, sacs fermés, lit et meubles décollés des murs, aspiration des plinthes, aucun insecticide du commerce ([notre check-list](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la cryogénie et la vapeur sèche, il n’y a pas de produit à aérer. Si un insecticide est appliqué, il faut sortir le temps de l’intervention et d’une courte aération. Ensuite, continuez à dormir dans votre lit.' },
+      { q: 'Faut-il jeter le matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Les punaises meurent-elles si le logement reste vide ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et peuvent rejoindre les logements voisins.' },
+      { q: 'Les produits du commerce suffisent-ils ?', a: 'Non : l’État juge les insecticides courants inefficaces contre les punaises de lit, et ils les dispersent vers les voisins. Certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il adapté aux enfants et aux animaux ?', a: 'Oui : cryogénie et vapeur sèche sur la literie, sans produit, et consignes précises si un insecticide est nécessaire ailleurs. Signalez-nous enfants, animaux ou personne fragile dès l’appel.' },
+      { q: 'Proposez-vous la détection canine à Nogent-sur-Marne ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile pour savoir quels appartements d’un immeuble sont touchés, ou pour vérifier après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons. En immeuble, nous indiquons aussi les logements voisins à faire vérifier.' },
+    ],
+    sources: [geo('94052', 'Nogent-sur-Marne'), wiki('Nogent-sur-Marne', 'logement, quartiers, transports, port de plaisance'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+  },
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
