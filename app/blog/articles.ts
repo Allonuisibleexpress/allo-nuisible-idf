@@ -1832,7 +1832,7 @@ export const ARTICLES: Article[] = [
     photos: ['balcon', 'cryoFoyer', 'litCryo'],
     blocks: [
       { t: 'callout', tone: 'warn', title: 'Urgence : exposition à un insecticide', x: "Malaise, gêne pour respirer, vertiges, yeux qui piquent après avoir utilisé ou respiré un insecticide ? **Sortez de la pièce, aérez et appelez immédiatement le 15** ou le **centre antipoison de Paris au 01 40 05 48 48** (ARS Île-de-France). Gardez l'emballage du produit pour le montrer aux secours." },
-      { t: 'p', x: "Le **vendredi 13 novembre 2026**, à Franconville (Val-d'Oise), un homme de 36 ans a appelé les secours en plein après-midi, victime d'un malaise. Il venait d'utiliser dans son appartement du **Sniper 1000**, un insecticide vendu illégalement contre les punaises de lit et les cafards. Les pompiers l'ont transporté en **urgence absolue** à l'hôpital Lariboisière, à Paris, et une équipe spécialisée dans les **risques chimiques** a contrôlé le logement et le palier, rapporte [actu.fr](https://actu.fr/ile-de-france/franconville_95252/un-homme-hospitalise-en-urgence-absolue-apres-l-utilisation-d-un-insecticide-interdit-et-potentiellement-mortel_65054691.html)." },
+      { t: 'p', x: "Le **vendredi 13 novembre 2026**, à Franconville (Val-d'Oise), un homme de 36 ans a appelé les secours en plein après-midi, victime d'un malaise. Il venait d'utiliser dans son appartement du **Sniper 1000**, un insecticide vendu illégalement contre les punaises de lit et les cafards. Les pompiers l'ont transporté en **urgence absolue** à l'hôpital Lariboisière, à Paris, et une équipe spécialisée dans les **risques chimiques** a contrôlé le logement et le palier, selon la presse locale." },
       { t: 'p', x: "Ce n'est pas un cas isolé. Face aux punaises de lit, beaucoup de familles désespérées achètent des produits « miracles » vus sur les réseaux sociaux ou sur un marché. Certains sont **interdits en France** parce qu'ils peuvent **tuer**. Voici ce qu'il faut savoir, et pourquoi le seul réflexe sûr est d'appeler un **professionnel certifié**." },
       { t: 'h2', x: "Qu'est-ce que le Sniper 1000 et pourquoi est-il interdit ?" },
       { t: 'p', x: "Le **Sniper 1000 EC DDVP** et son équivalent le **Shooter 1000 EC DDVP** contiennent du **dichlorvos**, une substance de la famille des **organophosphorés**. Selon l'**ARS Île-de-France**, son usage dans les insecticides à usage ménager est **interdit en France depuis 2013**." },
@@ -1905,7 +1905,7 @@ export const ARTICLES: Article[] = [
       { q: "Combien coûte un traitement professionnel contre les punaises de lit ?", a: "Chez Allo Nuisible IDF, à partir de 290 € TTC pour un studio ou un T1, 2 passages et garantie 1 an inclus, sur devis gratuit pour les plus grands logements. C'est souvent moins cher qu'une succession de produits inefficaces, et sans risque d'intoxication pour votre famille." },
     ],
     sources: [
-      { label: "actu.fr, Franconville : un homme hospitalisé en urgence absolue après l'utilisation d'un insecticide interdit (14/11/2026)", url: 'https://actu.fr/ile-de-france/franconville_95252/un-homme-hospitalise-en-urgence-absolue-apres-l-utilisation-d-un-insecticide-interdit-et-potentiellement-mortel_65054691.html' },
+      { label: "Presse locale, Franconville : un homme hospitalisé en urgence absolue après l'utilisation d'un insecticide interdit (14/11/2026)", url: 'https://actu.fr/ile-de-france/franconville_95252/un-homme-hospitalise-en-urgence-absolue-apres-l-utilisation-d-un-insecticide-interdit-et-potentiellement-mortel_65054691.html' },
       { label: "ARS Île-de-France, dangers sanitaires liés à l'utilisation de produits insecticides interdits", url: 'https://www.iledefrance.ars.sante.fr/dangers-sanitaires-lies-lutilisation-de-produits-insecticides-interdits' },
       { label: 'ANSES, punaises de lit : utiliser les produits chimiques en dernier recours', url: 'https://www.anses.fr/fr/content/punaises-de-lit-utiliser-les-produits-chimiques-en-dernier-recours' },
       { label: 'Ministère chargé de l’écologie, notice explicative Certibiocide', url: 'https://certibiocide.din.developpement-durable.gouv.fr/assets/images/notice_explicative_certibiocide_fevrier_2024.pdf' },
@@ -3059,7 +3059,7 @@ export const ARTICLES: Article[] = [
       { t: 'p', x: "Miettes, gras derrière la plaque, gamelle d'animal, poubelle ouverte : si la nourriture est partout, le gel n'est qu'un repas parmi d'autres. Un **nettoyage soigné avant la pose** multiplie son efficacité." },
       { t: 'h2', x: "4. Un spray insecticide pulvérisé à côté" },
       { t: 'p', x: "C'est l'erreur la plus fréquente. Un aérosol pulvérisé près du gel **le contamine et fait fuir les blattes** : elles évitent la zone, se dispersent et l'infestation s'étend aux pièces voisines. Gel et spray ne font pas bon ménage." },
-      { t: 'p', x: "Les **bombes fumigènes** font encore moins bien : une étude de l'université NC State (*BMC Public Health*, 2019) n'a mesuré **aucune baisse de population** dans 20 logements infestés, avec des résidus d'insecticide multipliés par 85 sur les plans de travail. Nos confrères d'Allo Nuisible Express comparent bombes, sprays, gels du commerce et méthodes professionnelles, chiffres à l'appui, dans leur [guide du traitement des cafards](https://allonuisibleexpress.fr/traitement-cafards/)." },
+      { t: 'p', x: "Les **bombes fumigènes** font encore moins bien : une étude de l'université NC State (*BMC Public Health*, 2019) n'a mesuré **aucune baisse de population** dans 20 logements infestés, avec des résidus d'insecticide multipliés par 85 sur les plans de travail." },
       { t: 'h2', x: "5. Les oothèques continuent d'éclore" },
       { t: 'p', x: "La blatte germanique femelle porte une **oothèque**, une capsule contenant plusieurs dizaines d'œufs, que le gel n'atteint pas. De nouvelles larves apparaissent donc pendant des semaines après la pose. Ce n'est pas un échec si elles meurent ensuite : il faut **renouveler le gel** et suivre la décroissance." },
       { t: 'table', head: ['Erreur', 'Correction'], rows: [
@@ -7217,8 +7217,7 @@ export const ARTICLES: Article[] = [
     ],
     sources: [
       { label: 'INPN, Muséum national d’Histoire naturelle : Palomena prasina', url: 'https://inpn.mnhn.fr/espece/cd_nom/51619' },
-      { label: 'e-santé : la punaise diabolique (détection près de Strasbourg en 2012, d’après l’INRAE)', url: 'https://www.e-sante.fr/punaises-diaboliques-le-reflexe-a-eviter-quand-elles-entrent-chez-vous/actualite/615161' },
-      { label: 'Paris Match : la punaise diabolique, sans danger pour l’homme (J.-C. Streito, INRAE)', url: 'https://www.parismatch.be/actualites/societe/2018/10/19/faut-il-avoir-peur-de-la-punaise-diabolique-HEOPCMCMLBCAHJ6ZGBL7J5CI3U/' },
+      { label: 'Wikipédia, Halyomorpha halys (punaise diabolique)', url: 'https://fr.wikipedia.org/wiki/Halyomorpha_halys' },
       { label: 'Photos : Wikimedia Commons (licences libres, auteurs cités sous chaque photo)', url: 'https://commons.wikimedia.org/' },
     ],
     cta: { title: 'Punaise des bois ou punaise de lit ?', text: "Envoyez-nous une photo : nous identifions l'insecte et intervenons 7j/7 en Île-de-France si besoin, sur devis." },
