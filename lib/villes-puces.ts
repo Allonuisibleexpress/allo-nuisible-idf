@@ -90,7 +90,7 @@ const ville = (nom: string, a: string, slug: string, code: Dep, contexte: string
   departement: DEP[code].departement,
   zoneHref: DEP[code].zone(slug),
   title: `Puces ${nom}`,
-  description: `Puces ${a} : traitement du logement par un technicien certifié, en lien avec le vétérinaire. Dès 120 € TTC, devis gratuit, garantie 1 an.`,
+  description: `Puces ${a} : traitement du logement par un technicien certifié, avec votre vétérinaire. Dès 120 € TTC, devis gratuit, garantie 1 an.`,
   contexte: [...contexte, ...(CONTEXTE_PLUS[slug] ? [CONTEXTE_PLUS[slug]] : [])], proches, faq: [faq, ...FAQ_COMMUNE(a)], faqPlus,
 })
 

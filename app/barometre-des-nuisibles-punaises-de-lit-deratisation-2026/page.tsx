@@ -1,3 +1,4 @@
+import { enrichi } from '@/components/ArticleService'
 // « Baromètre des nuisibles Île-de-France 2026 : punaises de lit, dératisation » (ex-Bilan Nuisibles) (22/11/2026, demande de l'utilisateur) : page de chiffres clés sourcés, faite
 // pour être citée (moteurs, IA, presse). Contenu propre à Allo Nuisible IDF : thèmes, analyse terrain, vidéos.
 // Données : lib/bilan-nuisibles.ts (chaque chiffre a sa source officielle). Pas de tiret long, pas de chiffre inventé.
@@ -16,7 +17,7 @@ const MAJ = MAJ_BAROMETRE
 const PUBLIE = '2026-11-22'
 const CSV = '/barometre-des-nuisibles-2026.csv'
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
-const gras = (t: string) => t.split(/(\*\*[^*]+\*\*)/g).map((m, k) => (m.startsWith('**') ? <strong key={k} className="text-white">{m.slice(2, -2)}</strong> : m))
+const gras = (t: string) => enrichi(t)
 
 const TENDANCES = [
   { titre: 'Leptospirose : cas signalés en France', max: 886, note: '74 % des malades de 2024 ont été hospitalisés. Le rat brun est le principal réservoir de la bactérie en ville.', source: { label: 'Santé publique France, bilans 2024 et 2025', url: 'https://www.santepubliquefrance.fr/leptospirose/bulletin-national/leptospirose-en-france-en-2025-donnees-du-signalement-obligatoire' },
@@ -97,8 +98,8 @@ export default function BilanNuisibles() {
           <div className="max-w-4xl mx-auto text-center">
             <p className="text-xs font-black uppercase tracking-[.18em] mb-4" style={{ color: '#F0562A' }}>Chiffres clés sourcés · mis à jour le 28 novembre 2026</p>
             <h1 className="text-4xl sm:text-5xl font-black text-white leading-[1.05] tracking-tight mb-5">
-              <span className="block">Baromètre des nuisibles</span>
-              <span className="block" style={{ color: '#F0562A' }}>Punaises de lit, dératisation</span>
+              <span className="block">Baromètre des nuisibles</span>{' '}
+              <span className="block" style={{ color: '#F0562A' }}>Punaises de lit, dératisation</span>{' '}
               <span className="block text-2xl sm:text-3xl mt-3 text-white/85">Île-de-France 2026</span>
             </h1>
             <p className="text-lg text-white/70 max-w-2xl mx-auto leading-relaxed">

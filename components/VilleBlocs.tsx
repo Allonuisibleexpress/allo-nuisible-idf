@@ -197,7 +197,7 @@ export function TarifsVille({ titre, intro, lignes, note }: { titre: string; int
   )
 }
 
-export function AutresServicesVille({ nom, a, liens }: { nom: string; a: string; liens: { href: string; label: string; prix: string }[] }) {
+export function AutresServicesVille({ nom, a, liens }: { nom: string; a: string; liens: { href: string; label: string; prix: string; dep?: string }[] }) {
   if (!liens.length) return null
   return (
     <section className="py-14 md:py-16 px-4" style={{ background: '#111' }}>
@@ -208,7 +208,7 @@ export function AutresServicesVille({ nom, a, liens }: { nom: string; a: string;
           {liens.map((l) => (
             <a key={l.href} href={l.href} className="group flex items-center justify-between gap-3 rounded-xl px-5 py-4 text-left hover:bg-white/[0.06]" style={card}>
               <span>
-                <span className="block text-white font-bold">{l.label} {a}</span>
+                <span className="block text-white font-bold">{l.label} {l.dep ?? a}</span>
                 <span className="block text-sm" style={{ color: '#F0562A' }}>{l.prix} TTC</span>
               </span>
               <ArrowRight className="w-4 h-4 text-white/60 group-hover:translate-x-0.5 transition-transform" />

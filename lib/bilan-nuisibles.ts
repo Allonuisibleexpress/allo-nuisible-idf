@@ -182,7 +182,7 @@ export const THEMES: Theme[] = [
     ],
     analyse: [
       'Fin 2025, Paris et toute la petite couronne sont colonisés, sauf quatre communes de Seine-Saint-Denis. Le moustique tigre pond dans **les petites eaux stagnantes** : soucoupes, gouttières, seaux, pneus.',
-      'Le geste le plus efficace reste de **vider l’eau stagnante** chaque semaine. Signalez sa présence sur le portail officiel de signalement du moustique tigre.',
+      'Le geste le plus efficace reste de **vider l’eau stagnante** chaque semaine. Signalez sa présence sur le portail officiel de signalement du moustique tigre. Le bilan de la saison 2026 (chikungunya, West Nile) : [moustique tigre en Île-de-France](/blog/moustique-tigre-ile-de-france-2026).',
     ],
     liens: [{ href: '/identifier-nuisible', label: 'Identifier un nuisible' }, { href: '/zones', label: 'Nos zones d’intervention' }],
   },

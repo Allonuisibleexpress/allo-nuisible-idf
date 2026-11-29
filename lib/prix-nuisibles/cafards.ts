@@ -4,7 +4,7 @@ export const PRIX_CAFARDS: PagePrix = {
   slug: 'cafards',
   nom: 'cafards et blattes',
   titreSeo: 'Prix traitement cafards et blattes : dès 120 € (2026)',
-  description: 'Combien coûte un traitement contre les cafards en Île-de-France ? T1 ou T2 dès 120 € TTC, grand logement et restaurant sur devis, garantie 1 an, sans majoration.',
+  description: 'Combien coûte un traitement contre les cafards en Île-de-France ? T1 ou T2 dès 120 € TTC, grand logement et restaurant sur devis, garantie 1 an, même prix 7j/7.',
   h1: 'Prix d’un traitement contre les cafards et les blattes',
   prixDes: '120 €',
   garantie: '1 an',

@@ -244,7 +244,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
   cafards: {
     famille: 'cafards', base: '/cafards', label: 'Cafards', motCle: 'Cafards', h1: 'Traitement des cafards', prix: '120 €', prixNum: '120',
     prixNote: 'T1 ou T2, gel appât professionnel. Devis gratuit.', suffixes: [' : traitement dès 120 €, 7j/7', ' : traitement dès 120 €', ' : dès 120 €, 7j/7', ' : traitement 7j/7', ' : traitement', ''],
-    description: (dans, code) => `Cafards et blattes ${dans} (${code}) : gel appât, insecticide ou vapeur sèche par un technicien certifié. Dès 120 € TTC, devis gratuit, garantie 1 an.`,
+    description: (dans, code) => `Cafards et blattes ${dans} (${code}) : gel appât, insecticide ou vapeur sèche, technicien certifié. Dès 120 € TTC, devis gratuit, garantie 1 an.`,
     etapes: [
       ['Appel ou photo|Blatte germanique ou orientale ? Une photo suffit souvent à l’identifier et à fixer le prix.', 'Devis gratuit|Vous décrivez le logement, nous vous annonçons le tarif tout de suite.'],
       ['Inspection|Charnières, arrière du frigo et du four, gaines, siphons : chaque cachette est repérée.', 'Repérage des foyers|Le technicien suit les traces jusqu’aux nids.'],
@@ -315,7 +315,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
   puces: {
     famille: 'puces', base: '/puces', label: 'Puces', motCle: 'Puces', h1: 'Traitement contre les puces', prix: '120 €', prixNum: '120',
     prixNote: 'Appartement, sols et textiles traités. Devis gratuit.', suffixes: [' : traitement dès 120 €, 7j/7', ' : traitement dès 120 €', ' : dès 120 €, 7j/7', ' : traitement 7j/7', ' : traitement', ''],
-    description: (dans, code) => `Puces ${dans} (${code}) : traitement du logement par un technicien certifié, en lien avec le vétérinaire. Dès 120 € TTC, devis gratuit, garantie 1 an.`,
+    description: (dans, code) => `Puces ${dans} (${code}) : traitement du logement par un technicien certifié, avec votre vétérinaire. Dès 120 € TTC, devis gratuit, garantie 1 an.`,
     etapes: [
       ['Appel ou photo|Une photo des piqûres ou de l’insecte confirme qu’il s’agit de puces et fixe le prix.', 'Devis gratuit|Quelques questions sur le logement et vos animaux : vous avez le tarif tout de suite.'],
       ['Préparation|Aspiration complète, lavage à 60 °C du couchage et des plaids, sols dégagés.', 'Avant le passage|Nous vous envoyons la liste simple des gestes à faire.'],

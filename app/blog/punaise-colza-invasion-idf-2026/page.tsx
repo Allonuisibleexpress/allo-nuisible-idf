@@ -102,7 +102,7 @@ export default function PunaiseCorzaArticle() {
             fontSize: '14px',
             color: 'rgba(255,255,255,0.85)',
           }}>
-            <strong style={{ color: '#22c55e' }}>✓ Bonne nouvelle :</strong> ces insectes ne représentent <strong>aucun danger</strong> pour vous, vos enfants, vos animaux ou votre logement.
+            <strong style={{ color: '#22c55e' }}>Bonne nouvelle :</strong> ces insectes ne représentent <strong>aucun danger</strong> pour vous, vos enfants, vos animaux ou votre logement.
           </div>
 
           {/* Heading H2 */}
@@ -202,8 +202,8 @@ export default function PunaiseCorzaArticle() {
               <thead>
                 <tr style={{ borderBottom: '2px solid rgba(232, 68, 26, 0.3)' }}>
                   <th style={{ padding: '12px', textAlign: 'left', fontWeight: 700, color: '#fff' }}>Critère</th>
-                  <th style={{ padding: '12px', textAlign: 'left', fontWeight: 700, color: '#22c55e' }}>Punaise de colza ✅</th>
-                  <th style={{ padding: '12px', textAlign: 'left', fontWeight: 700, color: '#F0562A' }}>Punaise de lit ⚠️</th>
+                  <th style={{ padding: '12px', textAlign: 'left', fontWeight: 700, color: '#22c55e' }}>Punaise de colza (inoffensive)</th>
+                  <th style={{ padding: '12px', textAlign: 'left', fontWeight: 700, color: '#F0562A' }}>Punaise de lit (à traiter)</th>
                 </tr>
               </thead>
               <tbody>

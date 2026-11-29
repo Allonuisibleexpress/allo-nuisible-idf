@@ -276,7 +276,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <Link href="/blog" style={{ fontSize: '12px', fontWeight: 600, color: '#F0562A', textDecoration: 'none' }}>← Retour au blog</Link>
             </div>
             <p style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: '#F0562A', marginBottom: '12px' }}>{a.category}</p>
-            <h1 style={{ fontSize: 'clamp(28px, 6vw, 46px)', fontWeight: 900, color: '#fff', lineHeight: 1.15, marginBottom: '16px' }}>{tv ? tv.lignes.map((l, i) => <span key={i} style={{ display: 'block', color: i === 0 ? '#fff' : '#F0562A' }}>{l}</span>) : a.title}</h1>
+            <h1 style={{ fontSize: 'clamp(28px, 6vw, 46px)', fontWeight: 900, color: '#fff', lineHeight: 1.15, marginBottom: '16px' }}>{tv ? tv.lignes.map((l, i) => <span key={i} style={{ display: 'block', color: i === 0 ? '#fff' : '#F0562A' }}>{i > 0 ? ' ' : ''}{l}</span>) : a.title}</h1>
             <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', fontSize: '13px', color: 'rgba(255,255,255,0.55)' }}>
               <span>Par <a href="/auteur/houssem-hattab" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'underline' }}>Houssem Hattab</a>, gérant, et nos techniciens certifiés Certibiocide</span>
               <span>·</span>
@@ -285,7 +285,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <span>Lecture {a.readMin} min</span>
             </div>
             {tv && (
-              <div id="video" style={{ marginTop: '28px', scrollMarginTop: '90px' }}><VideosEnHaut videos={a.videos!} titre="" sansFond pageActuelle={`/blog/${a.slug}`} grand natif /></div>
+              <div id="video" style={{ marginTop: '28px', scrollMarginTop: '90px' }}><VideosEnHaut videos={a.videos!} titre="" sansFond pageActuelle={`/blog/${a.slug}`} grand natif enteteH2 /></div>
             )}
             {(a.videos || a.mediasEnHaut) && (
               <div style={{ marginTop: '20px' }}>
@@ -406,7 +406,10 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
 
           {/* À lire aussi : articles du même thème (maillage blog, 12/11/2026) */}
           {(() => {
-            const lies: { slug: string; seoTitle: string }[] = [...articlesLies(a.slug, a.category), ...(a.category === 'Insectes' ? [{ slug: 'punaise-colza-invasion-idf-2026', seoTitle: 'Punaise de colza : l\'invasion estivale en Île-de-France' }] : [])]
+            const lies: { slug: string; seoTitle: string }[] = [...articlesLies(a.slug, a.category), ...(a.category === 'Insectes' ? [{ slug: 'punaise-colza-invasion-idf-2026', seoTitle: 'Punaise de colza : l\'invasion estivale en Île-de-France' }] : []),
+              // 30/11/2026 : maillage des articles isolés (moustique tigre : 2 liens entrants, colza : 7)
+              ...(['Insectes', 'Guêpes et frelons', 'Chenilles processionnaires', 'Moustiques'].includes(a.category) && a.slug !== 'moustique-tigre-ile-de-france-2026' ? [{ slug: 'moustique-tigre-ile-de-france-2026', seoTitle: 'Moustique tigre en Île-de-France : le bilan 2026' }] : []),
+              ...(['Punaises de lit', 'Moustiques'].includes(a.category) ? [{ slug: 'punaise-colza-invasion-idf-2026', seoTitle: 'Punaise de colza ou punaise de lit : les différencier' }] : [])]
             if (!lies.length) return null
             return (
               <section style={{ marginTop: '48px' }}>

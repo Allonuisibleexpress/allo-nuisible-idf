@@ -1,3 +1,4 @@
+import { enrichi } from '@/components/ArticleService'
 import { parNom } from '@/lib/tri-villes'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import { refontePunaises } from '@/lib/refonte-punaises'
@@ -361,7 +362,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
                   <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">
                     {f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
                   </summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{f.a}</p>
+                  <p className="text-white/65 text-sm leading-relaxed mt-3">{enrichi(f.a)}</p>
                   <FaqLien q={f.q} a={brut(f.a)} ctx={{ page: `/punaises-de-lit/${v.slug}`, base: '/punaises-de-lit', slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
                 </details>
               ))}

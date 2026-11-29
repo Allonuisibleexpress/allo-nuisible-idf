@@ -193,7 +193,7 @@ export default function ProfessionnelsPage() {
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-10">
               <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Questions fréquentes</p>
-              <h2 className="text-2xl font-black text-white">Professionnels : vos questions</h2>
+              <h2 className="text-2xl font-black text-white">Questions rapides des professionnels</h2>
             </div>
             <div className="space-y-4">
               {[

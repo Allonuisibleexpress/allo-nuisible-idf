@@ -8,7 +8,7 @@ import { lienYoutube, YOUTUBE_VIDEOS, CHAINE_YOUTUBE } from '@/lib/youtube'
 
 const SITE = 'https://allonuisibleidf.fr'
 
-export default function VideosEnHaut({ videos, titre = 'Nos interventions en vidéo', intro, fond = '#080808', lien, sansFond = false, pageActuelle, grand = false, mentions, natif = false }: {
+export default function VideosEnHaut({ videos, titre = 'Nos interventions en vidéo', intro, fond = '#080808', lien, sansFond = false, pageActuelle, grand = false, mentions, natif = false, enteteH2 = false }: {
   videos: (VideoChantier | { src: string; legende?: string; poster?: string })[]
   titre?: string
   intro?: string
@@ -19,6 +19,7 @@ export default function VideosEnHaut({ videos, titre = 'Nos interventions en vid
   grand?: boolean // vidéo plus grande (articles du blog)
   mentions?: Record<string, string> // chantier d'une ville voisine : « Chantier réalisé à X, à Y km de Z »
   natif?: boolean // lecteur vidéo présent dès le chargement (récit filmé, vidéo sujet principal)
+  enteteH2?: boolean // 30/11/2026 : en-tête en H2 quand les vidéos suivent directement le H1 (articles du blog)
 }) {
   if (!videos.length) return null
   const n = videos.length
@@ -41,7 +42,10 @@ export default function VideosEnHaut({ videos, titre = 'Nos interventions en vid
   const contenu = (
     <div className="max-w-5xl mx-auto text-center">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <p className="text-xs font-black uppercase tracking-[.15em] mb-2" style={{ color: '#F0562A' }}>Vraies interventions, filmées par nos techniciens</p>
+      {/* 30/11/2026 : sans titre, l'en-tête devient un H2 pour que les titres des vidéos (H3) ne suivent pas directement le H1 */}
+      {!enteteH2
+        ? <p className="text-xs font-black uppercase tracking-[.15em] mb-2" style={{ color: '#F0562A' }}>Vraies interventions, filmées par nos techniciens</p>
+        : <h2 className="text-xs font-black uppercase tracking-[.15em] mb-2" style={{ color: '#F0562A' }}>Vraies interventions, filmées par nos techniciens</h2>}
       {titre && <h2 className="text-2xl md:text-3xl font-black text-white leading-tight mb-3">{titre}</h2>}
       {intro && <p className="text-white/65 max-w-2xl mx-auto mb-2 leading-relaxed">{intro}</p>}
       <div className={`grid gap-5 mx-auto mt-7 ${grille}`}>

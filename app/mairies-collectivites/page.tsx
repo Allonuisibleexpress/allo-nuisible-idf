@@ -14,7 +14,7 @@ const gras = (t: string) => t.split(/(\*\*[^*]+\*\*)/g).map((m, k) => (m.startsW
 
 export const metadata = pageMetadata({
   title: 'Mairies et collectivités : dératisation, frelons, 94',
-  description: 'Dératisation, nids de frelons asiatiques, chenilles, pigeons, logements très encombrés : interventions pour les mairies, bailleurs et établissements publics d’Île-de-France.',
+  description: 'Dératisation, frelons asiatiques, chenilles, pigeons, logements très encombrés : interventions pour mairies, bailleurs et établissements publics d’IDF.',
   path: '/mairies-collectivites',
 })
 

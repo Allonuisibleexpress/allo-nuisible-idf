@@ -11,6 +11,7 @@ import { VILLES_CHENILLES } from './villes-chenilles'
 import { VILLES_FRELONS, frelonsIndexee } from './villes-frelons'
 import { VILLES_PUCES } from './villes-puces'
 import { CENTRES, km } from './centres-villes'
+import { DEPS, DEP_SLUGS } from './departements-services'
 
 export type FamilleVille = 'punaises' | 'deratisation' | 'souris' | 'cafards' | 'fourmis' | 'acariens' | 'chenilles' | 'frelons' | 'puces' | 'anthrenes'
 
@@ -28,8 +29,25 @@ const FAMILLES: { id: FamilleVille; base: string; label: string; prix: string; s
 ]
 
 // Autres services disponibles dans la même ville (la famille de la page courante est exclue)
-export function autresServicesVille(slug: string, sauf: FamilleVille) {
-  return FAMILLES.filter((f) => f.id !== sauf && f.slugs.includes(slug)).map((f) => ({ href: `${f.base}/${slug}`, label: f.label, prix: f.prix }))
+// 30/11/2026 : si la ville n'a pas sa page pour une famille couverte par une page département (cafards, frelons, souris,
+// puces, punaises, dératisation), on renvoie vers la page du département : maillage des pages département peu liées.
+const FAMILLES_DEP: Partial<Record<FamilleVille, true>> = { deratisation: true, punaises: true, frelons: true, cafards: true, souris: true, puces: true }
+let CODES: Map<string, string> | undefined
+function codeVille(slug: string) {
+  if (!CODES) {
+    CODES = new Map()
+    for (const l of [VILLES_PUNAISES, VILLES_DERATISATION, VILLES_SOURIS, VILLES_CAFARDS, VILLES_FOURMIS, VILLES_ACARIENS, VILLES_ANTHRENES, VILLES_CHENILLES, VILLES_FRELONS, VILLES_PUCES] as { slug: string; code: string }[][])
+      for (const v of l) if (!CODES.has(v.slug)) CODES.set(v.slug, v.code)
+  }
+  const c = CODES.get(slug)
+  return c ? (slug.startsWith('paris-') ? '75' : c.slice(0, 2)) : undefined
+}
+export function autresServicesVille(slug: string, sauf: FamilleVille): { href: string; label: string; prix: string; dep?: string }[] {
+  const ville = FAMILLES.filter((f) => f.id !== sauf && f.slugs.includes(slug)).map((f) => ({ href: `${f.base}/${slug}`, label: f.label, prix: f.prix }))
+  const code = codeVille(slug)
+  const d = DEP_SLUGS.find((x) => DEPS[x].code === code)
+  const dep = d ? FAMILLES.filter((f) => f.id !== sauf && FAMILLES_DEP[f.id] && !f.slugs.includes(slug)).map((f) => ({ href: `${f.base}/${d}`, label: f.label, prix: f.prix, dep: DEPS[d].dans })) : []
+  return [...ville, ...dep]
 }
 
 // Toutes les pages nuisible + ville d'une ville (pages /zones, 11/11/2026)

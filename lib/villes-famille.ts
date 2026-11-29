@@ -81,6 +81,9 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
   // Rotation : 4 villes du 92 (sauf sur les pages du 92), puis 3 villes des autres départements hors 94 (le 94 est déjà très relié)
   const du92 = code === '92' ? [] : tourner(avecKm.filter((v) => v.code === '92' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), slug + basePath, 4)
   du92.forEach((v) => pris.add(v.slug))
-  const autres = tourner(avecKm.filter((v) => v.code !== '92' && v.code !== '94' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 3)
-  return [...proches, ...du92, ...autres]
+  // 30/11/2026 : 2 villes du 93 en rotation (les villes du 93 étaient les moins liées de leurs familles)
+  const du93 = code === '93' ? [] : tourner(avecKm.filter((v) => v.code === '93' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), '93' + slug + basePath, 2)
+  du93.forEach((v) => pris.add(v.slug))
+  const autres = tourner(avecKm.filter((v) => v.code !== '92' && v.code !== '93' && v.code !== '94' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 3)
+  return [...proches, ...du92, ...du93, ...autres]
 }

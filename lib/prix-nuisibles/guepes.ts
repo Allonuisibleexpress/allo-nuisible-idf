@@ -4,7 +4,7 @@ export const PRIX_GUEPES: PagePrix = {
   slug: 'guepes-frelons',
   nom: 'nid de guêpes ou de frelons',
   titreSeo: 'Prix destruction nid de guêpes, frelons : dès 89 €',
-  description: 'Combien coûte la destruction d’un nid de guêpes ou de frelons asiatiques en Île-de-France ? Dès 89 €, 149 € ou 199 € selon la hauteur, sous 1 h, garantie 3 mois.',
+  description: 'Combien coûte la destruction d’un nid de guêpes ou de frelons asiatiques en Île-de-France ? 89 €, 149 € ou 199 € selon la hauteur, sous 1 h, garantie 3 mois.',
   h1: 'Prix de la destruction d’un nid de guêpes ou de frelons',
   prixDes: '89 €',
   garantie: '3 mois',

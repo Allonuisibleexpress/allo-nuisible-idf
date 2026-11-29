@@ -32,11 +32,14 @@ export interface GuideService {
   sections: SectionGuide[]
 }
 
-// **mot** => gras
+// **mot** => gras ; [texte](/url) => lien (30/11/2026 : les liens s'affichaient en brut)
 export function enGras(t: string): ReactNode[] {
-  return t.split(/(\*\*[^*]+\*\*)/g).map((m, i) =>
-    m.startsWith('**') ? <strong key={i} className="text-white font-bold">{m.slice(2, -2)}</strong> : m,
-  )
+  return t.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g).map((m, i) => {
+    if (m.startsWith('**')) return <strong key={i} className="text-white font-bold">{m.slice(2, -2)}</strong>
+    const l = m.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+    if (l) return <a key={i} href={l[2]} className="font-bold underline" style={{ color: '#F0562A' }}>{l[1]}</a>
+    return m
+  })
 }
 
 export function MethodesDetaillees({ bloc, fond = '#0a0a0a' }: { bloc: BlocMethodes; fond?: string }) {
