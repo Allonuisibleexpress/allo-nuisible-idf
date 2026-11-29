@@ -27,7 +27,7 @@ const REGLES_PUN: [RegExp, string][] = [
   [/^urgence|: urgence|en urgence/i, 'Urgence'],
   [/éviter le retour|habitudes|réflexes|précautions|gestes pour|conseils|ne pas ramener|tenir les punaises/i, 'Prévention'],
   [/garantie|reviennent|revenues|de retour à|réapparition|réinfestation|reparaissent|réapparaissent|reprise d.infestation|retour des punaises/i, 'Garantie'],
-  [/nos méthodes|nos techniques|techniques que nous|quelle méthode|bonne méthode|bonne technique|quelle technique|comment nous traitons les punaises|: comment nous traitons$|comparer les méthodes|le comparatif/i, 'Méthodes'],
+  [/nos méthodes|nos techniques|techniques que nous|quelle méthode|bonne méthode|bonne technique|quelle technique|comment nous traitons les punaises|: comment nous traitons$|comparer les méthodes|le comparatif|comment choisir$|notre choix de méthode/i, 'Méthodes'],
   [/^exterminateur de punaises de lit/i, 'Cas fréquents'],
   [/^traitement des punaises de lit (à|au|aux) .*\(\d{5}\) :/i, 'Déroulement'],
 ]
