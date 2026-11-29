@@ -15430,6 +15430,242 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
 
   },
 
+  vanves: {
+    maj: '2026-11-29',
+    accroche: 'Une petite ville d’un kilomètre et demi carré, 90 logements sur 100 en appartement, les grands immeubles du Plateau, le vieux bourg autour de l’église Saint-Rémy, un lycée installé dans le château des Condé et une population plus âgée que la moyenne : à Vanves, les punaises de lit se traitent avec soin pour les aînés comme pour les élèves. Deux passages, une garantie d’un an.',
+    societe: {
+      titre: 'Société de désinsectisation à Vanves (92170) : le Plateau, Saint-Rémy et les Hauts-de-Vanves',
+      paras: [
+        'Vanves compte **28 622 habitants** (Insee) sur seulement **1,56 km²**, entre le **15e arrondissement**, Issy-les-Moulineaux, Malakoff et Clamart. Au recensement de 2020 repris par Wikipédia, **90,6 %** des logements sont des **appartements**, **7,9 %** des maisons, et **6,1 %** des résidences secondaires ou logements occasionnels, contre 3,8 % dans le département.',
+        'La ville compte trois quartiers : le **Plateau**, le plus récent et le plus dense, fait de grands immeubles et de voies piétonnes, avec un habitat mixte privé et social ; le **Centre Saint-Rémy**, le plus ancien, comme un petit village ; et les **Hauts-de-Vanves**, plus calmes et moins denses. Le logement social y atteint **23,95 %** des résidences principales en 2019, juste sous le seuil de la loi SRU.',
+        'Notre **société de désinsectisation** vient à Vanves depuis Saint-Maurice, du lundi au dimanche, et accepte une **urgence** en soirée ou le week-end au même tarif. Nos techniciens **Certibiocide** misent sur la **neige carbonique** et la **vapeur sèche**, sans résidu près d’un aîné ou d’un enfant ; un **insecticide** homologué n’intervient qu’en fissure, pour une colonie ancienne. **Véhicule discret** sur demande.',
+        'À Vanves, nous traitons aussi les [rats](/deratisation/vanves) et les [fourmis](/fourmis/vanves). Tout le département : [punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine).',
+      ],
+    },
+    chiffres: [
+      { valeur: '90,6 %', texte: 'des logements sont des appartements (2020) : sur 1,56 km², les immeubles partagent murs, gaines et paliers.', source: wiki('Vanves', 'logement 2020') },
+      { valeur: '6,1 %', texte: 'de résidences secondaires et logements occasionnels, contre 3,8 % dans le 92 : pied-à-terre et meublés aux occupants changeants.', source: wiki('Vanves', 'logement 2020') },
+      { valeur: '17,6 %', texte: 'des habitants ont plus de 64 ans (2023), contre 15,6 % dans le département : des aînés à traiter sans produit.', source: wiki('Vanves', 'démographie 2023') },
+      { valeur: '23,95 %', texte: 'de logements sociaux (2019) : dans ces logements, l’office HLM organise et règle l’intervention.', source: wiki('Vanves', 'logement social') },
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Vanves : nos interventions, du Plateau au Centre Saint-Rémy',
+      intro: 'Trois quartiers aux caractères bien différents : le **Plateau**, dense et récent ; le **Centre Saint-Rémy**, ancien village autour de l’église ; les **Hauts-de-Vanves**, résidentiels et plus aérés.',
+      zones: [
+        {
+          nom: 'Le Plateau',
+          texte: 'Au nord-est, près de la station **Malakoff-Plateau de Vanves** (ligne 13), le **Plateau** aligne de grands immeubles reliés par des voies piétonnes, entre logements privés et sociaux. En immeuble de grande taille, les colonnes techniques relient les étages : nous traitons le logement signalé et indiquons au bailleur ou au syndic les voisins à contrôler.',
+          photo: { src: '/villes/vanves/plateau-de-vanves.jpg', alt: 'Grands immeubles du quartier du Plateau à Vanves', legende: 'Les grands immeubles du **Plateau** : les colonnes techniques relient les étages, les voisins se contrôlent.', credit: 'Fauxjeton', licence: 'CC BY-SA 3.0', page: W + 'Plateau_de_vanves.jpg' },
+        },
+        {
+          nom: 'Le Centre Saint-Rémy',
+          texte: 'Autour de l’**église Saint-Rémy**, gothique flamboyant de 1419, et de la place de la République, le vieux Vanves garde ses maisons anciennes et ses petits immeubles. Planchers, poutres et plinthes en bois y cachent les œufs dans leurs fentes : la **vapeur sèche** les atteint sans abîmer le bois.',
+          photo: { src: '/villes/vanves/eglise-saint-remy.jpg', alt: 'Le clocher de l’église Saint-Rémy à Vanves', legende: 'L’**église Saint-Rémy**, au vieux Vanves : autour, des maisons anciennes dont le bois se traite à la vapeur.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Saint_R%C3%A9my_-_Vanves_(FR92)_-_2023-08-03_-_4.jpg' },
+        },
+        {
+          nom: 'Le lycée Michelet et son parc',
+          texte: 'Le **lycée Michelet** occupe le château construit en 1700 pour les princes de Condé, et son parc historique est ouvert au public pour ses installations sportives. Élèves, internes et familles vont et viennent : au retour d’un voyage scolaire, le sac s’ouvre dans la salle de bains, jamais sur le lit.',
+          photo: { src: '/villes/vanves/parc-lycee-michelet.jpg', alt: 'Les pelouses et grands arbres du parc du lycée Michelet à Vanves', legende: 'Le **parc du lycée Michelet** : au retour d’un voyage scolaire, le sac de l’élève s’ouvre loin des lits.', credit: 'Myrabella', licence: 'CC BY-SA 4.0', page: W + 'Lycee_Michelet_Vanves_parc.jpg' },
+        },
+        {
+          nom: 'Les Hauts-de-Vanves et l’avenue de la Paix',
+          texte: 'Partie la plus calme et la moins dense de la ville, les **Hauts-de-Vanves** mêlent maisons, petits immeubles et rues arborées comme l’**avenue de la Paix**. Dans une maison, l’insecte progresse de pièce en pièce sans quitter le foyer : chaque couchage s’inspecte, seules les pièces touchées sont facturées.',
+          photo: { src: '/villes/vanves/avenue-de-la-paix.jpg', alt: 'L’avenue de la Paix, arborée, à Vanves', legende: 'L’**avenue de la Paix** : maisons et petits immeubles, où seules les pièces touchées sont facturées.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Avenue_Paix_-_Vanves_(FR92)_-_2023-08-03_-_1.jpg' },
+        },
+        {
+          nom: 'Le parc Frédéric-Pic et ses résidences',
+          texte: 'Autour du **parc Frédéric-Pic** et du parc des sports André-Roche, des résidences collectives entourent les massifs fleuris. Les parcs n’apportent pas de punaises de lit, insecte strictement domestique ; dans les résidences, la cryogénie traite sans produit une infestation récente.',
+          photo: { src: '/villes/vanves/parc-frederic-pic.jpg', alt: 'Massif fleuri et résidences autour du parc Frédéric-Pic à Vanves', legende: 'Le **parc Frédéric-Pic** et ses résidences : le froid y traite sans produit une infestation récente.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Parc_Fr%C3%A9d%C3%A9ric_Pic_-_Vanves_(FR92)_-_2023-08-03_-_2.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Vanves au quotidien : lignes 12, 13 et N, T3a, aînés, élèves et immeubles serrés',
+      paras: [
+        'Vanves n’a pas de gare dans son centre, mais aucun quartier n’est loin des transports : **Malakoff-Plateau de Vanves** sur la **ligne 13**, **Corentin-Celton** sur la **ligne 12**, la gare de **Vanves-Malakoff** sur la **ligne N**, et les stations **Georges-Brassens** et **Brancion** du **T3a**. Ces déplacements ne sont pas en cause : sans dormeur, l’insecte ne s’installe pas ([les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'La population vanvéenne est **plus âgée** que la moyenne du département : **17,6 %** des habitants ont plus de 64 ans. Une personne âgée seule peut ne pas reconnaître des piqûres de punaises, ou n’avoir pas la force de préparer son logement. Un proche, un voisin ou une aide à domicile peut repérer les points noirs sur le drap et nous appeler.',
+        'Chez une **personne âgée**, nous adaptons tout : aucun produit près du lit, traitement au froid et à la vapeur, horaire choisi pour qu’un proche soit présent, et consignes de préparation expliquées simplement, que la famille peut prendre en charge. Le lit est utilisable dès notre départ.',
+        'Pour un aîné qui rentre d’un séjour à l’hôpital ou en convalescence, le retour est un moment à surveiller : après une hospitalisation, le sac d’affaires se vide directement dans le lave-linge, cycle à 60 °C sans transiter par la chambre.',
+        'Vanves fait partie des communes des Hauts-de-Seine où la **population scolaire** est la plus forte. Le **lycée Michelet**, les collèges **Michelet** et **Saint-Exupéry** et le lycée professionnel **Dardenne** organisent voyages et séjours : au retour, le linge de l’élève passe directement en machine chaude, et la valise vide est inspectée.',
+        'Avec **6,1 %** de résidences secondaires et logements occasionnels, Vanves compte des **meublés** et des pied-à-terre dont les occupants se succèdent. Le propriétaire a intérêt à faire contrôler matelas et canapé-lit entre deux locataires ([locations courtes](/blog/punaises-de-lit-airbnb-location-courte-duree)).',
+        'Les **locataires**, dans le parc social comme dans le privé, n’ont pas à payer : depuis 2014, un logement n’est **décent** que s’il est exempt de nuisibles, et le site public **stop-punaises.gouv.fr** précise que c’est au propriétaire de financer la recherche et l’éradication ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Dans les **grands immeubles du Plateau**, les logements partagent colonnes d’eau, gaines et parfois vide-ordures. Quand plusieurs familles d’une même entrée sont piquées, un traitement simultané de toute la cage, la même semaine, évite les allers-retours de punaises entre étages.',
+        'Sur une ville aussi petite, les **immeubles se touchent**. Une punaise ne traverse pas un mur plein, mais elle suit les tuyaux, les prises et les jours sous les plinthes ; si le voisin se plaint aussi de piqûres, prévenez le syndic ou le bailleur pour un traitement coordonné.',
+        'Les **maisons anciennes** du Centre Saint-Rémy, parfois agrandies au fil des générations, ont des escaliers et des planchers en bois. Le technicien passe la vapeur lame par lame autour du lit, puis sur les marches proches des chambres, sans mouiller le bois.',
+        'Un **cadre** qui travaille à Paris ou à Issy peut rapporter une punaise d’un hôtel, au retour d’une mission. La valise s’ouvre sur le carrelage, jamais sur le lit, et costumes et chemises passent trente minutes au sèche-linge chaud ([un chantier en hôtel](/blog/punaises-de-lit-introuvables-goulotte-hotel)).',
+        'Vanves a une histoire ancienne : son église date de 1419, le château des Condé de 1700, et Wellington et Blücher y établirent leur quartier général en 1815 ; en 1860, une partie de son territoire fut annexée au 15e arrondissement. Ce passé explique un tissu urbain où l’ancien et le récent se côtoient sur quelques rues.',
+        'Le **fort de Vanves**, théâtre des combats de 1871, et les espaces verts de la ville n’ont rien à voir avec les punaises de lit ; les **punaises des bois** qui s’invitent parfois sur les façades à l’automne ne piquent pas et ne s’installent jamais dans un lit ([punaises des bois](/blog/punaises-des-bois-maison)).',
+        'Les **meubles récupérés** sur le trottoir ou chinés en brocante sont la source la plus facile à éviter : laissez sur place tout ce qui est rembourré, et examinez à la lampe une commode avant de la monter ([comment on les attrape](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'D’après l’enquête menée pour l’Anses, **11 % des ménages** français ont connu les punaises de lit entre 2017 et 2022, pour une dépense moyenne de **866 €** par an et par foyer touché. Pour un aîné à revenus modestes, un traitement bien fait du premier coup évite des mois de dépenses inutiles.',
+        'Lors d’un **déménagement** depuis un logement infesté, le camion n’emporte rien de non traité : literie et canapé filmés, vêtements passés en machine chaude puis rangés dans des sacs neufs, et un contrôle du nouveau logement deux semaines après.',
+        'Les **familles qui reçoivent** un grand-parent pour quelques jours, ou qui vont le voir en maison de retraite, transportent sacs et linge d’un lieu à l’autre. Un coup d’œil aux coutures du matelas de la chambre d’amis après chaque séjour permet de réagir tôt.',
+        'Les **assistantes maternelles** de Vanves qui accueillent des tout-petits chez elles ont besoin d’un traitement sans résidu près des lits de sieste. Avec la neige carbonique et la vapeur, l’accueil peut reprendre dès le lendemain, sans odeur.',
+        'Dans une **colocation** d’étudiants ou de jeunes actifs, quand l’un des habitants est piqué, l’appartement entier se prépare et se traite le même jour : sinon, les punaises passent d’une chambre à l’autre par les plinthes.',
+        'Dans les immeubles anciens sans ascenseur du vieux Vanves, descendre un matelas infesté par l’escalier peut semer des punaises sur les marches. Enveloppez-le entièrement dans un film plastique avant de le sortir, marquez-le « punaises », et déposez-le directement aux encombrants.',
+        'Le soir précédant notre passage, les textiles de chaque chambre partent à 60 °C, les vêtements rejoignent des sacs neufs, les objets de chevet passent trois jours au congélateur, et les lits s’écartent des cloisons. Pour une personne âgée, un proche peut s’en charger en suivant nos consignes ([la check-list](/blog/preparer-logement-traitement-punaises-de-lit)).',
+        'Pour un **enfant** piqué, gardez ses ongles courts et rincez la peau à l’eau savonneuse ; montrez-le au médecin ou au pharmacien si un bouton gonfle ou suinte. Son doudou passe trois nuits au congélateur.',
+        'Pour un parent très âgé qui ne dort plus, un nourrisson couvert de boutons ou une grossesse en cours, n’attendez pas : c’est une **urgence**. Un appel suffit : le premier créneau libre vous est réservé, samedi et dimanche compris, sans majoration.',
+        'Pour choisir une **entreprise de désinsectisation** à Vanves, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** finale. Méfiez-vous des démarchages auprès des personnes âgées, avec des prix qui triplent une fois sur place ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
+        'Vanves touche Issy-les-Moulineaux, Malakoff, Clamart et le **15e arrondissement**, et le 14e est à quelques rues. Si deux foyers d’une même famille habitent deux de ces villes et se rendent visite, notre **exterminateur de punaises de lit** programme les deux interventions à quelques jours d’intervalle, pour une **élimination** sans retour.',
+      ],
+    },
+    intervention: {
+      titre: 'Traitement des punaises de lit à Vanves (92170) : notre intervention en quatre étapes',
+      etapes: [
+        { t: 'Confirmer', x: 'Votre photo nous permet d’identifier l’insecte. Prix écrit : **290 € TTC** pour une pièce principale ; pour un logement plus grand, chiffrage gratuit.' },
+        { t: 'Inspecter', x: 'Lits, fauteuils, canapés, plinthes, prises et voisins de palier, avec un **constat** daté pour le bailleur ou le syndic.' },
+        { t: 'Traiter', x: '**Neige carbonique** vers −78 °C sur matelas et tissus, **vapeur sèche** sur bois et plinthes, **insecticide** homologué en fissure seulement si nécessaire. L’**élimination** commence dès ce passage.' },
+        { t: 'Revenir', x: 'Une quinzaine de jours plus tard, le technicien repasse pour les jeunes larves, vérifie chaque pièce et remet l’**attestation** qui ouvre la **garantie d’un an**.' },
+      ],
+    },
+    cas: {
+      titre: 'Exterminateur de punaises de lit à Vanves (92170) : quelques chantiers',
+      cas: [
+        { t: 'Dame âgée au Centre Saint-Rémy', x: 'Préparation faite par sa fille, chambre traitée au froid, lit utilisable le soir.' },
+        { t: 'Entrée d’un immeuble du Plateau', x: 'Trois appartements superposés traités en coordination avec l’office HLM.' },
+        { t: 'Lycéen de retour de voyage', x: 'Valise et vêtements traités, chambre inspectée.' },
+        { t: 'Pied-à-terre aux Hauts-de-Vanves', x: 'Matelas et canapé-lit contrôlés avant une nouvelle location.' },
+        { t: 'Maison ancienne avec escalier en bois', x: 'Marches et plancher traités à la vapeur.' },
+      ],
+    },
+    quiPaie: {
+      titre: 'Société de désinsectisation, bailleur, syndic : qui paie les punaises de lit à Vanves',
+      paras: [
+        'Locataire, la facture revient à votre bailleur : un logement infesté n’est pas **décent**, et **stop-punaises.gouv.fr** le rappelle. Lettre recommandée avec photos ; sans réponse, la **commission départementale de conciliation des Hauts-de-Seine** et le **0806 706 806** vous épaulent.',
+        'Propriétaire et occupant, vous réglez le traitement de votre logement, après avoir validé un devis écrit.',
+        'En **copropriété**, chacun fait traiter son appartement à ses frais ; les couloirs et caves contaminés relèvent de la copropriété.',
+        'Nous intervenons aussi à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux), [Malakoff](/punaises-de-lit/malakoff), [Clamart](/punaises-de-lit/clamart), [Montrouge](/punaises-de-lit/montrouge), dans le [15e](/punaises-de-lit/paris-15) et le [14e arrondissement](/punaises-de-lit/paris-14). Tout le 92 : [punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine) ; nos méthodes : [traitement des punaises de lit](/services/punaises-de-lit).',
+      ],
+    },
+    faqComplete: true,
+    // 29/11/2026 : FAQ écrite pour Vanves, aucune réponse reprise d'une autre ville.
+    faq: [
+      { q: 'Vanves : quel prix pour un traitement contre les punaises de lit ?', a: 'Pour une pièce principale, **290 € TTC**, retour de contrôle et garantie inclus ; au-delà, un devis offert ([tarifs](/tarifs/punaises-de-lit)).' },
+      { q: 'Ma mère âgée a des piqûres : comment l’aider ?', a: 'Nous vous expliquons au téléphone la préparation, qu’un proche peut faire à sa place ; le traitement se fait sans produit, à l’heure où vous pouvez être présent.' },
+      { q: 'Le traitement est-il sans risque pour une personne âgée ?', a: 'Le froid et la vapeur n’utilisent aucun produit : le lit est utilisable dès notre départ, et l’**élimination** se poursuit avec la contre-visite.' },
+      { q: 'J’habite le Plateau : mes voisins sont-ils concernés ?', a: 'Ceux du palier et de la même colonne doivent au moins être inspectés : prévenez le bailleur ou le syndic.' },
+      { q: 'Je loue en meublé à Vanves : que faire entre deux locataires ?', a: 'Faire contrôler matelas, canapé-lit et plinthes ; au moindre signe, traiter avant la nouvelle arrivée.' },
+      { q: 'Mon fils rentre d’un voyage scolaire avec des boutons : que faire ?', a: 'Linge en machine chaude, valise inspectée, puis surveillance du lit ; une photo nous suffit au moindre doute.' },
+      { q: 'Je suis locataire HLM : qui paie ?', a: 'Votre bailleur. Prévenez-le par écrit, photos jointes.' },
+      { q: 'La ligne 13 ou le T3a peuvent-ils être en cause ?', a: 'C’est très peu probable : l’insecte se cache près des lits, pas sur les sièges d’une rame.' },
+      { q: 'Venez-vous vite à Vanves ?', a: 'Oui, tous les jours de la semaine : une photo par WhatsApp ou un appel au **07 68 07 72 19**, et nous fixons la date.' },
+      { q: 'Piqûres au réveil : punaises de lit ou moustiques ?', a: 'Points noirs le long des coutures, peaux claires, petites taches de sang, boutons groupés au réveil ([à quoi ça ressemble](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Faudra-t-il quitter le logement ?', a: 'Non si nous travaillons au froid ou à la vapeur. Si un insecticide est nécessaire, prévoyez de sortir quelques heures et d’aérer en rentrant.' },
+      { q: 'Peut-on se passer d’insecticide ?', a: 'Oui pour une infestation récente : [cryogénie](/services/cryogenie-punaises-de-lit) et [vapeur sèche](/blog/vapeur-seche-punaises-de-lit).' },
+      { q: 'Pourquoi revenir une seconde fois ?', a: 'Les œufs éclosent après le premier traitement : la seconde visite tue ces jeunes larves ([durée du traitement](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Comment préparer l’appartement ?', a: 'Textiles de chaque chambre à 60 °C, vêtements en sacs, objets de chevet congelés, lits écartés des murs ([préparer son logement](/blog/preparer-logement-traitement-punaises-de-lit)).' },
+      { q: 'Faut-il jeter le matelas ?', a: 'En général non : traité au froid, il se protège ensuite par une housse ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Un spray peut-il suffire ?', a: 'Non : il disperse les punaises dans les autres pièces et chez les voisins ([Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Si l’appartement reste vide un mois, les punaises meurent-elles ?', a: 'Non : une adulte jeûne des mois dans un logement chauffé.' },
+      { q: 'Proposez-vous la détection canine à Vanves ?', a: 'Oui, sur devis, avant un achat ou une nouvelle location ([détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre la garantie ?', a: 'Pendant un an après le contrôle, un seul appel suffit : si l’insecte réapparaît dans une pièce traitée, nous revenons sans frais.' },
+      { q: 'La mairie de Vanves peut-elle intervenir ?', a: 'Non : à Vanves, ce n’est pas une compétence municipale. Si le bailleur fait la sourde oreille, appelez le **0806 706 806**.' },
+    ],
+    sources: [geo('92075', 'Vanves'), wiki('Vanves', 'quartiers, logement 2020, logement social, démographie 2023, transports, enseignement'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+    blocs: {
+      essentiel: {
+        titre: 'Traitement punaises de lit à Vanves (92170) : l’essentiel',
+        points: [
+          '**Studio ou T1** : **290 € TTC** ([tarifs](/tarifs/punaises-de-lit)).',
+          '**Personnes âgées** : traitement sans produit, consignes simples.',
+          '**Immeubles du Plateau** : voisins et colonnes vérifiés.',
+          '**Meublés et pied-à-terre** : contrôle entre deux occupants.',
+          '**Deux passages**, contrôle compris.',
+          '**Garantie d’un an** avec attestation.',
+          '**Véhicule discret** sur demande.',
+        ],
+      },
+      barometre: 'Part des ménages infestés en France, budget moyen d’un foyer touché, produits retirés du marché : notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) fait le point, sources officielles à l’appui.',
+      interventionNote: 'Nos interventions en vidéo : [nos chantiers](/nos-interventions). Le traitement par le froid : [la cryogénie](/services/cryogenie-punaises-de-lit).',
+      methodes: {
+        titre: 'Vanves : nos techniques, adaptées aux aînés comme aux familles',
+        intro: 'Grand immeuble du Plateau, maison du vieux bourg, appartement d’un aîné : la technique suit le logement et ses occupants.',
+        items: [
+          { t: 'Cryogénie', x: 'Le CO₂ solide, à près de −78 °C, tue insectes et œufs sans eau ni produit : idéal chez une personne âgée ou un enfant ([cryogénie](/services/cryogenie-punaises-de-lit)).' },
+          { t: 'Vapeur sèche', x: 'Pour les planchers, escaliers, poutres et cadres de lit ([vapeur sèche](/blog/vapeur-seche-punaises-de-lit)).' },
+          { t: 'Insecticide homologué', x: 'Seulement en fissure, pour une colonie installée, posé par un technicien certifié ([traitement insecticide](/blog/punaises-de-lit-traitement-insecticide-appartement)).' },
+          { t: 'Traitement d’une entrée', x: 'Quand plusieurs logements d’un immeuble sont atteints ([avec ou sans insecticide](/blog/punaises-de-lit-sans-insecticide)).' },
+          { t: 'À bannir', x: 'Les bombes et diffuseurs du commerce, surtout près d’un aîné ([danger du Sniper](/blog/insecticide-interdit-sniper-1000-danger)).' },
+        ],
+        note: 'Une personne fragile vit au domicile ? Dites-le : nous traitons alors sans aucun produit.',
+      },
+      pourquoi: {
+        titre: 'Pourquoi les Vanvéens nous font confiance',
+        intro: 'Des engagements tenus.',
+        items: [
+          { t: 'Un soin particulier pour les aînés', x: 'Aucun produit, horaire adapté.' },
+          { t: 'Le voisinage pris en compte', x: 'Paliers et colonnes.' },
+          { t: 'Un tarif écrit', x: 'Avant toute intervention.' },
+          { t: 'La seconde visite incluse', x: 'Toujours.' },
+          { t: 'Des techniciens Certibiocide', x: 'Produits autorisés.' },
+          { t: 'Un an de garantie', x: 'Attestation remise.' },
+        ],
+      },
+      attente: {
+        titre: 'Avant notre venue à Vanves : préparer le logement',
+        faire: [
+          'Laver draps et linge de nuit à **60 °C**, ou **30 minutes** au sèche-linge chaud.',
+          'Ranger les vêtements propres dans des **sacs neufs**.',
+          'Mettre doudous et petits objets **trois jours au congélateur**.',
+          'Aspirer sommier et plinthes, sac **fermé** et jeté dehors.',
+          'Dormir **dans son lit**.',
+        ],
+        eviter: [
+          'Les **aérosols** et **fumigènes**.',
+          'Dormir **dans le fauteuil**.',
+          'Remiser le matelas **à la cave**.',
+          'Recevoir quelqu’un **pour la nuit**.',
+          'Les lavages **à basse température**.',
+        ],
+        note: 'La préparation détaillée : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
+      },
+      tarifsIntro: 'À Vanves, vous recevez le prix par écrit avant notre passage, seconde visite comprise.',
+      garantie: {
+        titre: 'Réinfestation à Vanves : notre garantie d’un an',
+        paras: [
+          'Dans une ville aussi serrée, une rechute s’explique d’abord par un **logement voisin** non traité ; ensuite par un **nouvel apport** (voyage, visite, meuble chiné) ou par un vêtement oublié dans une armoire.',
+          'Pendant **douze mois**, toute réapparition dans une pièce traitée nous fait revenir gratuitement, autant de fois que nécessaire, si la préparation a été suivie ([pourquoi elles reviennent](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).',
+          'Quand l’origine est chez un voisin, nous le notons dans le constat pour que le syndic ou le bailleur agisse.',
+        ],
+      },
+      pros: {
+        titre: 'Professionnels à Vanves : résidences seniors, bailleurs, syndics',
+        intro: 'Établissements pour seniors, bailleurs, syndics et gestionnaires de meublés : plan écrit et attestation par logement.',
+        items: [
+          { t: 'Résidences et maisons de retraite', x: 'Une chambre traitée au froid le matin est de nouveau habitable l’après-midi. Voir [nos contrats professionnels](/professionnels).' },
+          { t: 'Bailleurs et syndics', x: 'Logements d’une même entrée programmés ensemble ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+          { t: 'Meublés', x: 'Literie contrôlée entre deux occupants ([locations courtes](/blog/punaises-de-lit-airbnb-location-courte-duree)).' },
+        ],
+      },
+      prevention: {
+        titre: 'Vanves : 6 réflexes contre les punaises de lit',
+        intro: 'Voyages scolaires, visites, meublés et objets chinés : les bons gestes.',
+        liste: [
+          '**Retour de voyage** : sac vidé dans la salle de bains.',
+          '**Vêtements** du séjour en machine chaude.',
+          '**Visite chez un aîné** : coup d’œil au drap et au fauteuil.',
+          '**Brocante** : rien de rembourré.',
+          '**Voisin piqué** : prévenir le syndic ou le bailleur.',
+          '**Housse intégrale** sur le matelas.',
+        ],
+        note: 'Comprendre la contamination : [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit).',
+      },
+      urgence: {
+        titre: 'Urgence punaises de lit à Vanves : un exterminateur rapidement',
+        intro: 'Aîné couvert de piqûres, bébé qui ne dort plus, famille épuisée : le premier créneau disponible vous est attribué, même le dimanche, au prix de la semaine.',
+        items: [
+          { t: 'Un premier contact simple', x: 'Photo par WhatsApp, confirmation, prix écrit.' },
+          { t: 'Un traitement complet', x: 'Le traitement des punaises de lit que nous chiffrons inclut toujours la contre-visite ; devis offert au-delà du studio.' },
+          { t: 'Un exterminateur de punaises de lit attentif', x: 'Technicien Certibiocide, patient avec les aînés.' },
+          { t: 'Une société de désinsectisation de confiance', x: 'Notre entreprise de désinsectisation suit votre dossier jusqu’au contrôle final, puis toute l’année de garantie.' },
+        ],
+      },
+      mairieNote: 'Les services de la mairie de Vanves n’entrent pas dans les logements privés pour les punaises ; le numéro national 0806 706 806 conseille les locataires dont le propriétaire tarde.',
+    },
+
+  },
+
+
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
