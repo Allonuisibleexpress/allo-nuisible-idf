@@ -11298,7 +11298,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Nous allons être relogés pendant la rénovation : quelles précautions ?', a: 'Faites contrôler vos lits et canapés avant le déménagement ; ce qui est infesté est traité sur place.' },
       { q: 'Je travaille de nuit à l’hôpital Louis-Mourier : pouvez-vous venir l’après-midi ?', a: 'Oui, nous adaptons l’horaire, et le froid comme la vapeur vous permettent de vous recoucher ensuite.' },
       { q: 'Notre lit ancien peut-il être sauvé ?', a: 'Oui : démonté, il se traite à la vapeur sèche sans abîmer le bois.' },
-      { q: 'Le jardin peut-il être à l’origine des punaises ?', a: 'Non : *Cimex lectularius* ne survit qu’à l’intérieur, près d’un dormeur. Elle entre par des bagages, du mobilier ou des habits.' },
+      { q: 'Le jardin peut-il être à l’origine des punaises ?', a: 'Non : la punaise de lit (Cimex lectularius) ne survit qu’à l’intérieur, près d’un dormeur. Elle entre par des bagages, du mobilier ou des habits.' },
       { q: 'Le train ou le T2 peuvent-ils en être la cause ?', a: 'C’est peu probable : l’insecte devrait d’abord croiser un sac posé contre un siège.' },
       { q: 'Venez-vous vite à Colombes ?', a: 'Sept jours sur sept : par l’A86, Saint-Maurice n’est pas loin. Un appel au **07 68 07 72 19** ou une photo par WhatsApp suffit pour fixer la date.' },
       { q: 'À quoi reconnaît-on une infestation ?', a: 'Points noirs sur les coutures, petites peaux claires, taches de sang sur le drap, parfois l’insecte lui-même ([la reconnaître](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
