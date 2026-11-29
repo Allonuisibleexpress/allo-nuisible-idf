@@ -6182,6 +6182,228 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
 
 
 
+  orly: {
+    maj: '2026-11-29',
+    accroche: 'L’aéroport à l’ouest, la Seine à l’est, et entre les deux un vieux bourg, des pavillons et l’un des grands ensembles du Val-de-Marne : à Orly, quatre logements sur cinq sont des appartements et deux ménages sur trois sont locataires. Nous traitons les punaises de lit en deux passages, avec un dossier écrit pour le bailleur.',
+    societe: {
+      titre: 'Société de désinsectisation à Orly (94310) : grand ensemble, pavillons et voisins de l’aéroport',
+      paras: [
+        'D’après l’Insee, Orly réunit **24 658 habitants** sur **6,69 km²**, dont une bonne part est occupée par les pistes et les terminaux de **Paris-Orly**. Les données de logement reprises par Wikipédia décrivent une ville d’immeubles : **80,4 %** d’**appartements**, **18,3 %** de maisons, et seulement **32,5 %** de ménages **propriétaires** de leur logement, contre 45,1 % dans le Val-de-Marne. À Orly, la personne qui découvre des punaises est donc d’abord un **locataire**, et le premier interlocuteur est son **bailleur**.',
+        'Cela change notre façon de travailler. Avant même de traiter, nous vous aidons à constituer la preuve : photos datées, constat écrit du technicien, liste des pièces atteintes. Ce document sert à obtenir du bailleur social ou du propriétaire privé qu’il prenne en charge la **désinsectisation**, comme la loi le lui impose, et à faire contrôler les logements qui partagent votre palier ou votre colonne.',
+        'Notre **société de désinsectisation** part de Saint-Maurice et descend vers Orly par l’A86 et la RD7, tous les jours, y compris pour une **urgence** un dimanche, sans supplément. Les techniciens sont titulaires du **Certibiocide** ; le **véhicule discret** est possible sur simple demande. Selon le logement, ils emploient la **neige carbonique**, la **vapeur sèche** ou un **insecticide homologué** limité aux fentes.',
+        'À Orly, nos autres pages concernent les [rats](/deratisation/orly), les [souris](/souris/orly) et les [fourmis](/fourmis/orly). Pour tout le département, voyez [les punaises de lit dans le Val-de-Marne](/punaises-de-lit/val-de-marne).',
+      ],
+    },
+    chiffres: [
+      { valeur: '32,5 %', texte: 'des ménages orlysiens possèdent leur logement : pour les deux autres tiers, c’est au bailleur de financer l’éradication des punaises.', source: wiki('Orly', 'logement, statut d’occupation') },
+      { valeur: '80,4 %', texte: 'des 9 946 logements de la ville sont des appartements, où une colonie peut gagner les logements contigus par les gaines.', source: wiki('Orly', 'habitat et logement, 2019') },
+      { valeur: '1 564', texte: 'logements sociaux rien qu’aux Aviateurs : dans un ensemble de cette taille, un foyer non signalé finit par toucher plusieurs portes.', source: wiki('Orly', 'morphologie urbaine, grand ensemble') },
+      { valeur: '866 €', texte: 'dépensés chaque année, en moyenne, par un ménage infesté en France, faute d’avoir traité efficacement dès le départ (Anses).', source: ANSES_AVIS },
+    ],
+    quartiers: {
+      titre: 'Punaises de lit à Orly : nos interventions, du vieux bourg aux tours des Aviateurs',
+      intro: 'La ville s’étire du plateau, où se trouve l’aéroport, jusqu’à la plaine de la Seine. On y traverse le **Vieil Orly**, les pavillons de **Georges-Méliès**, des **Sentiers**, de **Grignon** et du **Bas Clos**, le **Fer à Cheval** autour de la place Gaston-Viens, puis le **grand ensemble** : Pierre au Prêtre, Hautes Bornes, Navigateurs, Calmette, Tilleuls, Aviateurs, Sablière.',
+      zones: [
+        {
+          nom: 'Le Vieil Orly',
+          texte: 'Le centre historique s’organise autour de l’**église Saint-Germain**, le plus vieil édifice de la ville, dont la tour du clocher remonte au Moyen Âge. Maisons de bourg, petits immeubles sur rue, logements aménagés au-dessus des boutiques : les murs sont épais, les planchers anciens, les recoins nombreux. Le technicien y travaille à la **vapeur sèche** le long des solives et des encadrements, puis passe la literie au **froid**.',
+          photo: { src: '/villes/orly/eglise-saint-germain.jpg', alt: 'Le chevet de l’église Saint-Germain dans le Vieil Orly', legende: 'Le chevet de l’**église Saint-Germain**, au cœur du Vieil Orly : un bâti ancien aux planchers pleins de recoins.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Saint_Germain_-_Orly_(FR94)_-_2022-06-05_-_1.jpg' },
+        },
+        {
+          nom: 'Pierre au Prêtre, Hautes Bornes, Navigateurs',
+          texte: 'Au nord-est commence le **grand ensemble**. La **Pierre au Prêtre** compte **1 138 logements sociaux** ; les **Navigateurs** en réunissent **1 334**, répartis entre Orly et Choisy-le-Roi. Dans ces bâtiments, chaque appartement a des voisins de palier, au-dessus et au-dessous. Nous traitons votre logement puis remettons au **bailleur** une fiche qui indique les portes à inspecter en priorité.',
+          photo: { src: '/villes/orly/vue-aerienne-grand-ensemble.jpg', alt: 'Vue aérienne des quartiers est d’Orly et du parc des sports du Grand-Godet', legende: 'Les immeubles du **grand ensemble**, vus du ciel : des centaines de logements reliés par les mêmes colonnes techniques.', credit: 'Suaudeau', licence: 'CC BY-SA 4.0', page: W + 'Vue-aerienne-Orly-Grand-godet-Choisy-le-Roi-au-fond.jpg' },
+        },
+        {
+          nom: 'Aviateurs, Calmette, Tilleuls, Sablière',
+          texte: 'Côté est, vers la gare des **Saules**, les **Aviateurs** (**1 564 logements sociaux**) et leurs voisins font l’objet de travaux de **rénovation**. Démolitions, relogements provisoires et déménagements obligent des familles à transporter matelas, sommiers et armoires. C’est le moment de vérifier chaque meuble avant de le remonter : un seul lit infesté suffit à contaminer le nouvel appartement.',
+        },
+        {
+          nom: 'Georges-Méliès, Sentiers, Grignon, Bas Clos',
+          texte: 'Entre le centre et l’aéroport, ou au nord vers Thiais, s’étendent des quartiers de **pavillons** : des centaines de maisons y ont été construites entre 1910 et 1938. Le **château du parc** et ses espaces verts sont au milieu de ce tissu résidentiel. Dans une maison, la recherche est différente : chambres à l’étage, combles aménagés, sous-sol où dort parfois un grand enfant. Nous inspectons tous ces couchages.',
+          photo: { src: '/villes/orly/chateau-du-parc.jpg', alt: 'Le château du parc d’Orly', legende: 'Le **château du parc**, entouré de quartiers pavillonnaires : en maison, chaque couchage est inspecté.', credit: 'besopha', licence: 'CC BY-SA 2.0', page: W + 'Le_ch%C3%A2teau_du_parc_d%27Orly_(94).jpg' },
+        },
+        {
+          nom: 'Le Fer à Cheval et le Parc de la Cloche',
+          texte: 'Au sud, autour de la **place Gaston-Viens** et du terminus du tramway **T9**, le Fer à Cheval mêle immeubles et commerces, entre les gares **Orly-Ville** et **Les Saules**. Juste à côté, le **Parc de la Cloche** est un quartier de maisons. Deux bâtis voisins, deux protocoles : traitement coordonné avec le syndic d’un côté, visite de toute la maison de l’autre.',
+        },
+      ],
+    },
+    local: {
+      titre: 'Orly au quotidien : aéroport, RER C, tramways, bailleurs et déménagements',
+      paras: [
+        'Paris-Orly fait vivre une partie de la ville : agents d’escale, équipages, personnels de nettoyage, de sûreté ou de restauration y travaillent, avec des horaires décalés. Selon l’Anses, la multiplication des **déplacements** et des **voyages** fait partie des facteurs qui favorisent la diffusion des punaises de lit. Pour qui manipule ou transporte des bagages, un réflexe simple consiste à ne jamais poser son sac de travail sur le lit en rentrant.',
+        'Les **hôtels** des abords de l’aéroport accueillent chaque nuit des voyageurs venus de partout. Un établissement qui découvre des punaises dans une chambre doit agir vite : chambre fermée à la vente, chambres mitoyennes contrôlées, traitement au **froid** pour remettre la pièce en service sans délai d’aération. Notre [intervention dans un hôtel parisien](/blog/punaises-de-lit-introuvables-goulotte-hotel) montre jusqu’où il faut parfois chercher.',
+        'Pour aller travailler, les Orlysiens disposent de deux gares du **RER C**, Orly-Ville et Les Saules, du tramway **T7** (Caroline Aigle, Cœur d’Orly), du **T9** jusqu’à la porte de Choisy et du **métro 14** à Thiais-Orly. Une punaise qui voyage en transport en commun reste un cas peu courant : elle a besoin d’un sac ou d’un vêtement posé contre un siège ([le risque dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
+        'Avec deux tiers de **locataires**, la question du paiement se pose dès le premier jour. Le bailleur doit fournir un logement **exempt de toute infestation d’espèces nuisibles et parasites** : c’est l’article 6 de la loi du 6 juillet 1989. Écrivez-lui en recommandé, joignez les photos et, si vous le souhaitez, notre constat. Le guide [qui paie en location ou en copropriété](/blog/nuisibles-location-copropriete-qui-paie) détaille chaque étape.',
+        'Dans le **logement social**, un appartement traité seul risque d’être réinfesté par celui d’à côté. C’est pourquoi nous préférons travailler avec le bailleur : inspection des logements contigus, traitement des parties où les insectes circulent, calendrier commun pour les deux passages. Un locataire qui signale tôt rend service à tout son escalier.',
+        'Les **Navigateurs** ont une particularité : leurs **1 334 logements** se répartissent à peu près pour moitié entre Orly et Choisy-le-Roi. Une même infestation peut donc toucher des immeubles de deux communes. La limite communale ne change rien pour nous : mêmes conditions des deux côtés, et notre rapport cite tous les logements à inspecter, quelle que soit leur adresse.',
+        'Une **personne âgée** qui vit seule repère mal les signes : vue qui baisse, boutons confondus avec de l’eczéma, peu de visites. Si vous aidez un parent ou un voisin âgé, regardez ses draps et la tête de son lit quand vous passez. Chez lui, nous privilégions le froid et la vapeur, et nous expliquons la préparation à la personne qui l’accompagne.',
+        'Vous emménagez dans un logement **remis en location** ? Avant d’y monter vos meubles, inspectez les plinthes, les prises, les encadrements de portes et les placards avec une lampe. Des traces relevées à ce moment doivent figurer sur l’**état des lieux d’entrée** : elles prouvent que l’infestation existait avant votre arrivée. Une **détection canine**, sur devis, peut lever un doute.',
+        'La **rénovation urbaine** du grand ensemble entraîne des relogements. Avant un départ, ouvrez les housses, regardez les coutures du matelas, le dessous du sommier et les assemblages du lit. Un meuble douteux ne doit pas être transporté sans avoir été traité : sinon, le camion de déménagement devient le moyen de transport des punaises vers votre futur logement.',
+        'Le phénomène inverse existe aussi : un lit ou un canapé déposé sur le trottoir pour les **encombrants**. S’il était infesté, le récupérer revient à rapporter le problème chez soi. Ne ramassez jamais un matelas abandonné, et si vous jetez le vôtre après un traitement, entourez-le d’un film plastique et notez « punaises » dessus pour prévenir ceux qui passent.',
+        'Dans les pavillons, un scénario typique est celui du **retour de vacances** : valise posée dans la chambre, linge rangé sans lavage, piqûres une ou deux semaines plus tard. Ouvrez désormais vos bagages dans l’entrée ou la salle de bains, et passez tout le linge en machine à **60 °C** avant de le ranger ([d’où viennent les punaises](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
+        'Les **familles nombreuses** et les logements suroccupés sont plus exposés, car les couchages se multiplient : lits superposés, matelas posés au sol, canapé-lit. Pour un traitement réussi, tous ces couchages doivent être traités en même temps. Notre technicien les compte avec vous lors de la première visite et adapte le devis en conséquence, sans surprise ensuite.',
+        'Si vous pensez avoir trouvé une punaise, gardez-la : posez un morceau de ruban adhésif dessus ou glissez-la dans un sachet fermé. Une photo nette sur WhatsApp nous permet de la distinguer d’une [puce](/services/puces), d’un acarien ou d’une punaise des bois. Les boutons seuls ne suffisent pas, car les [piqûres](/blog/piqures-de-punaises-de-lit) ressemblent à celles d’autres insectes.',
+        'Une **urgence** se justifie quand un bébé ou une personne âgée est piqué, quand une famille ne dort plus, ou quand un hôtel doit relouer une chambre. Appelez directement : notre base de Saint-Maurice n’est qu’à une douzaine de kilomètres d’Orly, et le même tarif s’applique le soir et le week-end.',
+        'Pour choisir votre **entreprise de désinsectisation** à Orly, vérifiez quatre choses : le numéro **Certibiocide**, un **prix écrit** avant le déplacement, le **second passage** compris dans ce prix et une **garantie** avec attestation. Méfiez-vous des prospectus glissés dans les boîtes aux lettres et des tarifs qui triplent une fois le technicien chez vous ([les arnaques fréquentes](/blog/arnaques-deratisation-nuisibles)).',
+        'Choisy-le-Roi, Thiais, Rungis, Villeneuve-le-Roi, Ablon-sur-Seine et Villeneuve-Saint-Georges entourent Orly. Quand un enfant dort la semaine chez un parent et le week-end chez l’autre, dans deux de ces villes, notre **exterminateur de punaises de lit** traite les deux logements dans la même quinzaine : c’est la seule façon d’obtenir une **élimination** complète.',
+      ],
+    },
+    intervention: {
+      titre: 'Traitement des punaises de lit à Orly (94310) : comment se déroule notre intervention',
+      etapes: [
+        { t: 'Identifier', x: 'Une photo de l’insecte ou des taches sur le drap suffit en général. Nous confirmons, puis vous recevons le **prix par écrit** : **290 € TTC** pour un studio ou un T1, devis gratuit pour un logement plus grand ou une maison.' },
+        { t: 'Constater', x: 'Le technicien inspecte chaque couchage et rédige un **constat** que vous pouvez transmettre au bailleur. Il note les murs partagés et les logements voisins à faire vérifier.' },
+        { t: 'Traiter', x: 'Matelas et canapés au **froid** (neige carbonique vers −78 °C), sommiers, plinthes et cadres de lit à la **vapeur sèche**, insecticide homologué dans les fissures quand la colonie est ancienne. L’**élimination** commence dès ce premier passage.' },
+        { t: 'Revenir', x: 'Une quinzaine de jours plus tard, nous traitons les larves sorties des œufs, contrôlons le logement et remettons l’**attestation**. Elle ouvre une **garantie d’un an**.' },
+      ],
+    },
+    cas: {
+      titre: 'Exterminateur de punaises de lit à Orly (94310) : des situations que nous connaissons',
+      cas: [
+        { t: 'Appartement du grand ensemble', x: 'Piqûres chez une famille de quatre personnes : constat écrit remis au bailleur, deux passages, inspection demandée pour les deux logements mitoyens.' },
+        { t: 'Relogement avant démolition', x: 'Mobilier examiné avant le déménagement, lit et canapé traités sur place pour ne rien transporter d’infesté.' },
+        { t: 'Hôtel près de l’aéroport', x: 'Une chambre signalée par un client : traitement au froid, chambres voisines contrôlées, rapport pour la direction.' },
+        { t: 'Pavillon de Grignon après les vacances', x: 'Valise ouverte dans la chambre parentale : literie au froid, cadre de lit à la vapeur, bagages traités.' },
+        { t: 'Salarié de l’aéroport aux horaires décalés', x: 'Intervention calée en fin de matinée pour respecter son sommeil de journée, sans produit sur la literie.' },
+      ],
+    },
+    quiPaie: {
+      titre: 'Société de désinsectisation, bailleur, syndic : qui paie les punaises de lit à Orly',
+      paras: [
+        'Locataire d’un bailleur social ou d’un particulier, vous n’avez pas à financer le traitement : la loi du 6 juillet 1989 (article 6) exige un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et **stop-punaises.gouv.fr** confirme que le bailleur prend en charge détection et traitement.',
+        'Envoyez votre signalement **par écrit**, avec photos et dates. Sans réponse, vous pouvez saisir la **commission départementale de conciliation** du Val-de-Marne ou appeler **Info logement indigne** au **0806 706 806**. Faire intervenir une entreprise de votre propre initiative reste possible, en conservant facture et attestation pour demander le remboursement.',
+        'Propriétaire de votre pavillon ou de votre appartement, vous réglez votre traitement, sur devis gratuit. En **copropriété**, les parties communes atteintes relèvent du syndic.',
+        'Nous traitons aussi à [Choisy-le-Roi](/punaises-de-lit/choisy-le-roi), [Thiais](/punaises-de-lit/thiais), [Rungis](/punaises-de-lit/rungis), [Villeneuve-le-Roi](/punaises-de-lit/villeneuve-le-roi), [Ablon-sur-Seine](/punaises-de-lit/ablon-sur-seine) et [Villeneuve-Saint-Georges](/punaises-de-lit/villeneuve-saint-georges). Département : [punaises de lit dans le Val-de-Marne](/punaises-de-lit/val-de-marne) ; méthodes et garanties : [notre traitement des punaises de lit](/services/punaises-de-lit).',
+      ],
+    },
+    faqComplete: true,
+    // 29/11/2026 : FAQ écrite pour Orly, aucune réponse reprise d'une autre ville.
+    faq: [
+      { q: 'Combien coûte l’élimination des punaises de lit à Orly ?', a: 'Pour un studio ou un T1, **290 € TTC**, deux passages et garantie d’un an inclus. Au-delà, le devis est gratuit et tient compte du nombre de couchages. Le prix ne change pas le soir ni le dimanche ([nos tarifs](/tarifs/punaises-de-lit)).' },
+      { q: 'Je suis locataire d’un logement social à Orly : qui paie ?', a: 'Le bailleur. Signalez-lui l’infestation par écrit, photos à l’appui ; notre constat peut accompagner votre courrier. La loi lui impose un logement sans nuisibles ni parasites.' },
+      { q: 'Mon bailleur ne répond pas : que faire ?', a: 'Relancez en recommandé, puis saisissez la commission départementale de conciliation ou appelez le **0806 706 806**. Le guide [qui paie ?](/blog/nuisibles-location-copropriete-qui-paie) détaille les recours.' },
+      { q: 'Je dois déménager pour la rénovation de mon immeuble : comment éviter d’emporter des punaises ?', a: 'Faites contrôler votre literie et vos meubles avant le départ. Ce qui est infesté est traité sur place, puis emballé dans du film plastique jusqu’au nouveau logement.' },
+      { q: 'Je travaille à l’aéroport : suis-je plus exposé ?', a: 'Votre risque vient surtout des sacs et vêtements qui côtoient bagages et sièges. Gardez votre sac de travail hors de la chambre et lavez votre tenue à 60 °C si vous avez un doute.' },
+      { q: 'Traitez-vous les hôtels des environs de l’aéroport ?', a: 'Oui : chambre traitée au froid et remise en vente rapidement, chambres voisines contrôlées, rapport écrit pour la direction. Voir [nos contrats professionnels](/professionnels).' },
+      { q: 'Je travaille de nuit : pouvez-vous venir à l’heure qui me convient ?', a: 'Oui, nous adaptons le créneau à votre rythme de sommeil, sans supplément le soir ou le week-end.' },
+      { q: 'Peut-on ramasser un meuble déposé aux encombrants ?', a: 'Pas un lit, un matelas ou un canapé : c’est l’un des moyens les plus sûrs de rapporter des punaises chez soi.' },
+      { q: 'Votre base est-elle loin d’Orly ?', a: 'Une douzaine de kilomètres seulement nous séparent de Saint-Maurice. Appelez le **07 68 07 72 19** ou envoyez une photo sur WhatsApp pour fixer le créneau.' },
+      { q: 'Mes voisins de palier se plaignent aussi de piqûres : est-ce lié ?', a: 'Très probablement. Prévenez ensemble le bailleur ou le syndic : un traitement simultané des logements touchés évite les allers-retours d’insectes.' },
+      { q: 'Comment savoir si ce sont vraiment des punaises ?', a: 'Cherchez des points noirs sur les coutures, de petites peaux claires, des taches de sang sur le drap. Envoyez-nous un cliché net : nous vous répondons sur l’identification ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Dois-je sortir de chez moi pendant que vous traitez ?', a: 'Pas avec le froid ou la vapeur. Avec un insecticide, vous sortez le temps de l’application et d’une aération, puis vous rentrez le jour même.' },
+      { q: 'Un traitement sans produit est-il possible ?', a: 'Oui quand l’infestation est récente : [cryogénie](/services/cryogenie-punaises-de-lit) et [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent insectes et œufs au contact. Un insecticide ne s’ajoute que pour une colonie ancienne, dans les fissures.' },
+      { q: 'Pourquoi revenir une deuxième fois ?', a: 'Les œufs collés dans les recoins échappent au premier passage. L’éclosion intervient sous sept à quinze jours ; notre retour détruit ces larves avant qu’elles deviennent adultes ([durée d’un traitement](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Que préparer avant votre venue ?', a: 'Laver le linge de lit à 60 °C, mettre les vêtements dans des sacs fermés, écarter les meubles des murs et ne pulvériser aucun produit. Le détail : [préparer son logement](/blog/preparer-logement-traitement-punaises-de-lit).' },
+      { q: 'Mon matelas est-il à jeter ?', a: 'Pas forcément : il passe au froid ou à la vapeur, puis sous une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Un insecticide acheté en grande surface peut-il suffire ?', a: 'Non : il disperse les punaises dans les autres pièces et chez les voisins, et n’atteint pas les œufs. Certains produits vendus en ligne sont même interdits ([le cas du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Proposez-vous la détection canine à Orly ?', a: 'Oui, sur devis : utile avant d’emménager dans un logement remis en location, ou pour contrôler plusieurs chambres d’un hôtel ([détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre votre garantie ?', a: 'Douze mois : si des punaises réapparaissent dans une pièce traitée, nous revenons gratuitement autant de fois que nécessaire.' },
+      { q: 'La mairie d’Orly s’occupe-t-elle des punaises de lit ?', a: 'Non, la commune n’intervient pas dans les logements privés. Pour un logement indigne ou un bailleur qui refuse d’agir, le **0806 706 806** vous oriente.' },
+    ],
+    sources: [geo('94054', 'Orly'), wiki('Orly', 'logement, quartiers, grand ensemble, transports, patrimoine'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+    blocs: {
+      essentiel: {
+        titre: 'Traitement des punaises de lit à Orly (94310) : l’essentiel',
+        points: [
+          '**290 € TTC** le studio ou le T1, chiffrage gratuit pour les surfaces plus grandes ([tarifs](/tarifs/punaises-de-lit)).',
+          '**Locataires** : constat écrit pour votre bailleur.',
+          '**Relogement** : meubles contrôlés avant le déménagement.',
+          '**Hôtels** de l’aéroport : chambre remise en service rapidement.',
+          '**Froid et vapeur** en priorité, produit seulement dans les fissures.',
+          '**Deux passages** et **un an de garantie** inclus.',
+          '**Véhicule discret** sur simple demande.',
+        ],
+      },
+      barometre: 'Part des foyers infestés en France, coût moyen supporté par les ménages, produits interdits : les chiffres officiels sont réunis dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur).',
+      interventionNote: 'Voir de vrais chantiers : [nos interventions filmées](/nos-interventions). Comment agit la neige carbonique : [la cryogénie contre les punaises de lit](/services/cryogenie-punaises-de-lit).',
+      methodes: {
+        titre: 'Froid, vapeur, insecticide : nos méthodes à Orly',
+        intro: 'Tour du grand ensemble, maison de bourg, pavillon ou chambre d’hôtel : la méthode suit le bâti et les occupants.',
+        items: [
+          { t: 'Le froid', x: 'Projetée vers −78 °C, la neige carbonique gèle insectes et œufs sans laisser de résidu sur le matelas ou le canapé ([la cryogénie](/services/cryogenie-punaises-de-lit)).' },
+          { t: 'La vapeur sèche', x: 'Une vapeur à haute température et presque sans eau entre dans les plinthes, les cadres de lit et les joints de parquet ([la vapeur sèche](/blog/vapeur-seche-punaises-de-lit)).' },
+          { t: 'L’insecticide homologué', x: 'Réservé aux fissures profondes, il est posé par un technicien Certibiocide ([le traitement insecticide](/blog/punaises-de-lit-traitement-insecticide-appartement)).' },
+          { t: 'La combinaison', x: 'Pour une colonie installée dans un appartement ancien, froid ou vapeur sur la literie et produit dans les recoins ([sans insecticide ou mixte ?](/blog/punaises-de-lit-sans-insecticide)).' },
+          { t: 'Ce que nous déconseillons', x: 'Bombes et fumigènes du commerce : ils chassent les punaises vers les logements voisins sans toucher aux œufs ([le danger du Sniper](/blog/insecticide-interdit-sniper-1000-danger)).' },
+        ],
+        note: 'Un bébé, une femme enceinte ou une personne asthmatique dans le logement ? Dites-le à l’appel : nous privilégions alors le froid et la vapeur.',
+      },
+      pourquoi: {
+        titre: 'Pourquoi les Orlysiens nous appellent',
+        intro: 'Ce que nous écrivons sur le devis, nous le faisons chez vous.',
+        items: [
+          { t: 'Le prix avant la visite', x: '290 € TTC pour un studio, devis gratuit au-delà, même tarif le dimanche.' },
+          { t: 'Le constat pour le bailleur', x: 'Un document daté qui appuie votre demande de prise en charge.' },
+          { t: 'Le retour compris', x: 'Le second passage n’est jamais facturé à part.' },
+          { t: 'Des horaires adaptés', x: 'Créneaux calés sur les rythmes décalés des salariés de l’aéroport.' },
+          { t: 'Des techniciens certifiés', x: 'Certibiocide, produits autorisés en France uniquement.' },
+          { t: 'Une garantie écrite', x: 'Un an, avec attestation de traitement.' },
+        ],
+      },
+      attente: {
+        titre: 'En attendant notre passage à Orly : ce qu’il faut faire',
+        faire: [
+          'Passer draps, taies et pyjamas en machine à **60 °C**, ou **une demi-heure au sèche-linge** à température élevée.',
+          'Enfermer les vêtements lavés dans des **sacs poubelle bien noués**.',
+          'Placer doudous, chaussons et petits objets **trois jours au congélateur**.',
+          'Aspirer coutures, sommier et plinthes, puis sortir le sac **fermé** jusqu’au local à ordures.',
+          'Continuer à **dormir dans votre lit**, pour ne pas disperser les insectes.',
+        ],
+        eviter: [
+          'Les **bombes insecticides**, qui poussent les punaises chez les voisins.',
+          'Changer de chambre ou dormir **sur le canapé**.',
+          'Déposer le matelas **sur le palier** ou dans la cage d’escalier.',
+          'Prêter ou donner des **meubles** avant le traitement.',
+          'Laver à **30 ou 40 °C**, sans effet sur les œufs.',
+        ],
+        note: 'Toute la préparation, pièce par pièce : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
+      },
+      tarifsIntro: 'À Orly, le prix est écrit avant notre déplacement, et la visite de contrôle est toujours comprise.',
+      garantie: {
+        titre: 'Des punaises reviennent à Orly ? Ce que couvre notre garantie',
+        paras: [
+          'Dans un immeuble collectif, un retour s’explique d’abord par un **logement voisin** qui n’a pas été traité. Viennent ensuite un **nouvel apport** (bagage, meuble récupéré, visite) et, plus rarement, un couchage oublié pendant la préparation.',
+          'Pendant **un an**, si des punaises réapparaissent dans une pièce traitée, nous revenons sans frais jusqu’à leur disparition, à condition que la préparation ait été suivie. Si le problème vient d’à côté, notre rapport aide le **bailleur** à organiser l’inspection des logements contigus ([pourquoi elles reviennent](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).',
+          'Gardez l’attestation : en cas de départ ou de relogement, elle prouve que le logement a été traité et vous protège face à une contestation de l’état des lieux.',
+        ],
+      },
+      pros: {
+        titre: 'Professionnels à Orly : bailleurs, hôtels, entreprises',
+        intro: 'Bailleurs sociaux, hôtels, résidences et entreprises de la zone aéroportuaire : plan d’intervention écrit, rapport final et suivi.',
+        items: [
+          { t: 'Bailleurs', x: 'Traitement de plusieurs logements d’une même cage, inspection des voisins, attestation par logement. Voir [nos contrats professionnels](/professionnels).' },
+          { t: 'Hôtels', x: 'Chambre traitée au froid et remise en vente rapidement, contrôle des chambres adjacentes, rapport pour la direction.' },
+          { t: 'Foyers et résidences', x: 'Chambres traitées sans produit sur la literie, réoccupables le jour même ([notre intervention en foyer](/blog/cryogenie-punaises-de-lit-foyer-enfants)).' },
+        ],
+      },
+      prevention: {
+        titre: 'Six habitudes pour tenir les punaises de lit hors de chez vous à Orly',
+        intro: 'Bagages, déménagements, meubles récupérés et visites sont les principales portes d’entrée. Pour les fermer :',
+        liste: [
+          '**Sac de travail** posé loin de la chambre en rentrant.',
+          '**Valise** déballée dans la salle de bains, jamais sur le lit.',
+          '**Encombrants** : aucun matelas ni canapé ramassé dans la rue.',
+          '**Déménagement** : literie contrôlée avant de quitter l’ancien logement.',
+          '**Housse intégrale** sur chaque matelas, y compris d’appoint.',
+          '**Après traitement**, coutures contrôlées une fois par mois pendant un trimestre.',
+        ],
+        note: 'Les modes de contamination expliqués : [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit).',
+      },
+      urgence: {
+        titre: 'Urgence punaises de lit à Orly : un exterminateur au plus vite',
+        intro: 'Enfant couvert de piqûres, nuits blanches, chambre d’hôtel bloquée : nous proposons le premier créneau disponible, sans majoration le week-end.',
+        items: [
+          { t: 'Le premier contact', x: 'Une photo sur WhatsApp, une identification, un prix écrit.' },
+          { t: 'Le traitement complet', x: 'Notre traitement des punaises de lit inclut toujours la visite de contrôle ; 290 € TTC pour un studio.' },
+          { t: 'Un exterminateur de punaises de lit expérimenté', x: 'Technicien Certibiocide habitué aux grands ensembles comme aux pavillons.' },
+          { t: 'Une société de désinsectisation qui suit le dossier', x: 'Notre entreprise de désinsectisation reste engagée jusqu’à l’élimination totale, puis douze mois de garantie.' },
+        ],
+      },
+      mairieNote: 'La mairie d’Orly n’intervient pas contre les punaises de lit chez les particuliers ; un bailleur qui refuse d’agir se signale au 0806 706 806 (Info logement indigne).',
+    },
+  },
 }
 
 export const refontePunaises = (slug: string) => REFONTE_PUNAISES[slug]
