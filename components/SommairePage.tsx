@@ -12,6 +12,24 @@ type Entree = { id: string; label: string }
 // Titres à ne pas mettre dans le sommaire (listes de liens, formulaires, bas de page)
 const IGNORER = /liens rapides|^nos services$|zones couvertes|demandez votre devis|on intervient dès|appelez-nous|^en bref$/i
 
+// 29/11/2026 : pages ville punaises de lit refondues (/punaises-de-lit/<ville>) : sous-titres variés d'une ville à l'autre,
+// règles appliquées en premier sur ces pages seulement, pour ne rien changer ailleurs.
+const REGLES_PUN: [RegExp, string][] = [
+  [/^(traitement des )?punaises de lit (à|au|aux|dans) [^:]+: (l.essentiel|à retenir|en résumé|les points clés|en quelques lignes|ce qu.il faut (savoir|retenir)|à savoir|en bref|les réponses en bref)/i, 'L’essentiel'],
+  [/^société de désinsectisation (à|au|aux) /i, 'Notre société'],
+  [/au quotidien|en pratique :|ville de passages/i, 'Vie locale'],
+  [/stades|de l.œuf|œuf, larve|reconnaissez-les à chaque|à chaque âge/i, 'Cycle de vie'],
+  [/nos interventions,|nos interventions dans le village|quartier par quartier|où nous intervenons/i, 'Quartiers'],
+  [/pourquoi nous|^pourquoi les|font confiance|nous appellent|nous choisissent|apprécient chez nous|confient|six raisons|six engagements|fait la différence|ce que vous apporte/i, 'Pourquoi nous'],
+  [/en attendant|avant notre (venue|passage|arrivée|visite)|se préparer|quoi préparer|préparer la maison|que faire avant|avant le traitement|gestes qui aident/i, 'Préparation'],
+  [/^urgence|: urgence|en urgence/i, 'Urgence'],
+  [/éviter le retour|habitudes|réflexes|précautions|gestes pour|conseils|ne pas ramener|tenir les punaises/i, 'Prévention'],
+  [/garantie|reviennent|revenues|de retour à|réapparition|réinfestation|reparaissent|réapparaissent|reprise d.infestation|retour des punaises/i, 'Garantie'],
+  [/nos méthodes|nos techniques|techniques que nous|quelle méthode|bonne méthode|bonne technique|quelle technique|comment nous traitons les punaises|: comment nous traitons$|comparer les méthodes|le comparatif/i, 'Méthodes'],
+  [/^exterminateur de punaises de lit/i, 'Cas fréquents'],
+  [/^traitement des punaises de lit (à|au|aux) .*\(\d{5}\) :/i, 'Déroulement'],
+]
+
 // Libellés courts, du plus précis au plus général (premier qui correspond)
 const REGLES: [RegExp, string][] = [
   [/vidéo/i, 'Vidéos'],
@@ -63,10 +81,11 @@ const REGLES: [RegExp, string][] = [
   [/nuisibles que nous traitons/i, 'Nuisibles traités'],
 ]
 
-function libelle(texte: string): string {
+function libelle(texte: string, villePunaises = false): string {
   // Partie consacrée à la ville (« ce que nous voyons à Maisons-Alfort ») : « Pourquoi Maisons-Alfort »
   const ville = texte.match(/(?:voyons à|savons de|savoir sur) ([A-ZÉÈÎ][^:,?]+)$/)
   if (ville) return `Pourquoi ${ville[1].trim()}`
+  if (villePunaises) for (const [re, l] of REGLES_PUN) if (re.test(texte)) return l
   for (const [re, l] of REGLES) if (re.test(texte)) return l
   // Sinon : la partie après « : » (ou le titre), limitée à 3 mots
   const t = (texte.includes(':') ? texte.split(':').slice(1).join(':') : texte).trim()
@@ -93,7 +112,7 @@ export default function SommairePage() {
       if (!texte || IGNORER.test(texte)) return
       // Appel à l'action en fin de page (« Des rats à Maisons-Alfort ? ») : ignoré
       if (/\?$/.test(texte) && /^(des|un|une|nid de)\b/i.test(texte) && texte.split(' ').length < 9) return
-      const label = h.dataset.sommaire || libelle(texte) // libellé précis fourni par la page (data-sommaire), sinon calculé
+      const label = h.dataset.sommaire || libelle(texte, /^\/punaises-de-lit\/[^/]+$/.test(chemin ?? '')) // libellé précis fourni par la page (data-sommaire), sinon calculé
       if (vus.has(label)) return
       vus.add(label)
       if (!h.id) h.id = ancre(texte)
