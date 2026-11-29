@@ -20,6 +20,24 @@ export type RefontePun = {
   faq: { q: string; a: string }[]
   faqComplete?: boolean // true : FAQ écrite entièrement pour la ville, sans les questions longue traîne communes
   sources: Source[]
+  // 29/11/2026 (demande de l'utilisateur : « que de l'original à fond », aucun texte dupliqué) : quand `blocs` existe, la
+  // page n'affiche plus aucun bloc générique commun ; chaque section est écrite pour la ville.
+  blocs?: BlocsPun
+}
+export type BlocPun = { titre: string; intro?: string; paras?: string[]; items?: { t: string; x: string }[]; liste?: string[]; note?: string }
+export type BlocsPun = {
+  essentiel: { titre: string; points: string[] }
+  barometre: string // phrase de renvoi vers le Baromètre, sous les chiffres
+  interventionNote: string // phrase sous les 4 étapes
+  methodes: BlocPun
+  pourquoi: BlocPun
+  attente: { titre: string; faire: string[]; eviter: string[]; note: string }
+  tarifsIntro: string
+  garantie: BlocPun
+  pros: BlocPun
+  prevention: BlocPun
+  urgence: BlocPun
+  mairieNote: string
 }
 
 const W = 'https://commons.wikimedia.org/wiki/File:'
@@ -86,21 +104,21 @@ const cre = (f: string, alt: string, legende: string, credit: string, licence: s
 
 export const REFONTE_PUNAISES: Record<string, RefontePun> = {
   creteil: {
-    maj: '2026-11-28',
+    maj: '2026-11-29',
     accroche: 'Préfecture, université, grand hôpital, tours des Choux et quartiers pavillonnaires : à Créteil, les punaises de lit voyagent avec les étudiants, les patients, les voyageurs et les déménagements. Nous traitons en 2 passages, avec ou sans insecticide.',
     societe: {
       titre: 'Société de désinsectisation à Créteil (94000) : une ville de passage, donc exposée',
       paras: [
         'Créteil compte **93 397 habitants** sur **11,4 km²** (Insee), soit plus de **8 100 habitants au km²**. Préfecture du Val-de-Marne, elle accueille chaque jour des milliers de personnes qui viennent étudier à l’**université Paris-Est Créteil**, se soigner à l’**hôpital Henri-Mondor**, travailler ou faire leurs courses à **Créteil Soleil**. Pour les punaises de lit, qui voyagent dans les sacs, les valises et les meubles, c’est un terrain favorable.',
-        'Notre **société de désinsectisation** est installée à Saint-Maurice, à quelques minutes : nous intervenons à Créteil **7 jours sur 7**, en **urgence** si besoin, avec des techniciens certifiés **Certibiocide**. Nous avons notamment traité un appartement de Créteil où [les punaises nichaient au creux des lattes du sommier](/blog/punaises-de-lit-creteil-sommier-lattes), là où une première société n’avait rien trouvé.',
-        'Nos autres pages pour la ville : [dératisation à Créteil](/deratisation/creteil), [cafards à Créteil](/cafards/creteil), [souris à Créteil](/souris/creteil), [fourmis à Créteil](/fourmis/creteil).',
+        'Nos techniciens partent de Saint-Maurice, de l’autre côté de la boucle de la Marne : Créteil fait partie de nos trajets de tous les jours, y compris le dimanche et en soirée. Notre **société de désinsectisation** y a notamment traité un appartement où [les punaises nichaient au creux des lattes du sommier](/blog/punaises-de-lit-creteil-sommier-lattes), là où une première entreprise n’avait rien trouvé : c’est ce genre de recherche minutieuse qui fait la réussite d’un traitement.',
+        'À Créteil, nous traitons aussi les rats, les cafards, les souris et les fourmis : [dératisation à Créteil](/deratisation/creteil), [cafards à Créteil](/cafards/creteil), [souris à Créteil](/souris/creteil), [fourmis à Créteil](/fourmis/creteil).',
       ],
     },
     chiffres: [
       { valeur: '8 100 hab/km²', texte: 'à Créteil (93 397 habitants sur 11,4 km²) : une densité de ville très urbaine, où les punaises passent facilement d’un logement à l’autre.', source: CRE_GEO },
-      C_FOYERS,
-      C_COUT,
-      C_LOCATAIRES,
+      { valeur: '11 %', texte: 'des foyers en France ont eu affaire aux punaises de lit entre 2017 et 2022 (Anses) : à l’échelle de Créteil, cela représenterait plusieurs milliers de logements.', source: ANSES_AVIS },
+      { valeur: '866 €', texte: 'par an : la somme moyenne qu’un foyer touché finit par dépenser, souvent en produits du commerce inutiles, avant de faire appel à un professionnel (Anses).', source: ANSES_AVIS },
+      { valeur: 'Étudiants', texte: 'locataires, colocataires et habitants d’appartements font partie des profils les plus exposés selon l’Anses : un portrait qui ressemble beaucoup à celui de Créteil.', source: ANSES_AVIS },
     ],
     quartiers: {
       titre: 'Punaises de lit à Créteil : où nous intervenons, quartier par quartier',
@@ -136,42 +154,162 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     local: {
       titre: 'Créteil, ville de passages : métro, RER, téléphérique et punaises de lit',
       paras: [
-        'Les punaises de lit ne volent pas et ne sautent pas : elles **voyagent avec nous**, dans un sac posé sur un siège, une valise, un manteau. Créteil est traversée par la **ligne 8 du métro**, en aérien, avec **quatre stations** sur la commune (L’Échat, Université, Préfecture, et Pointe du Lac, ouverte en 2011), reliée depuis 2025 au **téléphérique Câble 1**. Au sud, la gare de **Créteil-Pompadour** est desservie par le **RER D**, et la gare **Saint-Maur-Créteil** du RER A est toute proche. Le **TVM** relie ces pôles entre eux.',
-        'Sur ces trajets quotidiens, quelques gestes limitent le risque : ne pas poser son sac par terre ni sur les sièges, et, au retour d’un voyage ou d’un séjour à l’hôpital, ouvrir sa valise sur un sol carrelé et laver le linge à 60 °C. Voir [punaises de lit dans les transports en commun](/blog/punaises-de-lit-transports-en-commun).',
-        'À Créteil, nous voyons aussi beaucoup de **déménagements** : étudiants qui arrivent à la rentrée, familles qui changent de logement, logements remis en location. Un meuble ou un matelas d’occasion, un logement mal vérifié entre deux locataires suffisent. Avant d’emménager, inspectez le lit et les plinthes ; si le logement était infesté, c’est au **bailleur** de le faire traiter ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
-        'Le **Grand Paris Express** doit desservir Créteil avec la **ligne 15 sud**, à la station L’Échat : encore plus de voyageurs de passage, et donc l’intérêt de bons réflexes. Pour les établissements qui accueillent du public (hôtels, résidences, foyers, cabinets), nous proposons des inspections régulières et une [détection canine](/blog/detection-canine-punaises-de-lit) sur devis.',
+        'Les punaises de lit n’ont ni ailes ni pattes sauteuses : elles se déplacent en passagères clandestines, cachées dans un sac posé sur un siège, une valise, un manteau. Créteil est traversée par la **ligne 8 du métro**, en aérien, avec **quatre stations** sur la commune (L’Échat, Université, Préfecture, et Pointe du Lac, ouverte en 2011), reliée depuis 2025 au **téléphérique Câble 1**. Au sud, la gare de **Créteil-Pompadour** est desservie par le **RER D**, et la gare **Saint-Maur-Créteil** du RER A est toute proche. Le **TVM** relie ces pôles entre eux.',
+        'Pour un Cristolien qui prend la ligne 8 matin et soir, le bon réflexe tient en une phrase : le sac reste sur les genoux, jamais sur la banquette voisine. Et après un séjour à l’hôpital ou un week-end loin de chez soi, la valise s’ouvre dans la salle de bains, pas sur le lit. Voir [punaises de lit dans les transports en commun](/blog/punaises-de-lit-transports-en-commun).',
+        'Créteil déménage beaucoup : étudiants qui arrivent en septembre, familles qui changent de résidence, logements remis en location dans la foulée. Un sommier récupéré au pied d’une tour ou un appartement mal vérifié entre deux locataires suffisent. À l’état des lieux d’entrée, regardez le cadre du lit et les plinthes à la lampe ; si le logement était déjà infesté, la remise en état revient au **bailleur** ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Avec la **ligne 15 sud**, qui doit desservir la station L’Échat, Créteil verra passer encore plus de voyageurs. Hôtels, résidences, foyers, cabinets médicaux : pour les lieux qui reçoivent du public, une inspection régulière coûte bien moins cher qu’une infestation découverte tard, et la [détection canine](/blog/detection-canine-punaises-de-lit) permet de contrôler beaucoup de chambres en peu de temps.',
       ],
     },
-    intervention: PU_INTERVENTION('à Créteil', '94000'),
-    cas: PU_CAS('à Créteil', '94000', { t: 'Sommier à lattes, cadre de lit en bois', x: 'À Créteil, nous avons trouvé les punaises **dans les trous des lattes** d’un sommier, là où une première société n’avait rien vu : le récit complet et la vidéo sont dans [punaises de lit à Créteil : trouvées dans les sommiers](/blog/punaises-de-lit-creteil-sommier-lattes).' }),
-    quiPaie: PU_QUI_PAIE('à Créteil', 'Créteil', [['maisons-alfort', 'Maisons-Alfort'], ['saint-maur-des-fosses', 'Saint-Maur-des-Fossés'], ['bonneuil-sur-marne', 'Bonneuil-sur-Marne'], ['alfortville', 'Alfortville'], ['choisy-le-roi', 'Choisy-le-Roi'], ['limeil-brevannes', 'Limeil-Brévannes']], DEP_94),
+    intervention: {
+      titre: 'Traitement des punaises de lit à Créteil (94000) : comment se passent nos 2 passages',
+      etapes: [
+        { t: 'Une photo, un prix', x: 'Vous nous envoyez une photo d’insecte ou de taches prise à Créteil : nous confirmons s’il s’agit de punaises et donnons un **prix ferme** avant de nous déplacer. Pour un studio étudiant près de l’UPEC, comptez **290 € TTC**.' },
+        { t: 'Un plan de préparation sur mesure', x: 'En tour aux Choux, on parle gaines et voisins ; en maison du Vieux Créteil, on parle parquets et chambres d’amis. Nous vous envoyons la liste exacte de ce qu’il faut laver, ensacher et dégager, pièce par pièce.' },
+        { t: 'Premier passage : chercher, puis traiter', x: 'Le technicien démonte ce qui doit l’être (lattes, tête de lit, plinthes décollées) pour trouver chaque foyer, comme dans [ce sommier de Créteil](/blog/punaises-de-lit-creteil-sommier-lattes). **Cryogénie** ou **vapeur sèche** sur la literie, **insecticide** ciblé dans les fentes si nécessaire : c’est l’**élimination** des adultes et de leurs œufs.' },
+        { t: 'Second passage et suivi', x: '10 à 15 jours plus tard, nous traitons les jeunes punaises sorties des œufs restants, vérifions chaque zone et remettons l’**attestation** que votre bailleur ou votre syndic demandera. La **garantie 1 an** commence.' },
+      ],
+    },
+    cas: {
+      titre: 'Exterminateur de punaises de lit à Créteil (94000) : les situations que nous rencontrons',
+      cas: [
+        { t: 'Sommier à lattes, cadre de lit en bois', x: 'Dans un appartement de Créteil, les punaises se cachaient **dans les trous des lattes** d’un sommier, là où une première société n’avait rien vu. Le récit et la vidéo : [punaises de lit à Créteil, trouvées dans les sommiers](/blog/punaises-de-lit-creteil-sommier-lattes).' },
+        { t: 'Studio étudiant après la rentrée', x: 'Un matelas d’occasion acheté en septembre, des piqûres en octobre : c’est un scénario classique autour de l’université. Un studio se traite en deux passages, sans jeter le matelas, et le propriétaire reçoit une attestation.' },
+        { t: 'Appartement en tour, voisins touchés', x: 'Quand les piqûres reviennent dans une tour, la question n’est plus seulement « comment traiter chez moi ? » mais « d’où viennent-elles ? ». Nous traitons le logement et signalons au bailleur les appartements voisins à vérifier.' },
+        { t: 'Retour d’hospitalisation ou de séjour', x: 'Après quelques nuits hors de chez soi, une punaise peut voyager dans une trousse de toilette ou un pyjama. Nous inspectons d’abord le lit et le fauteuil de la personne, puis traitons sans produit si elle est fragile.' },
+        { t: 'Maison familiale, plusieurs chambres', x: 'Au Montaigut ou dans le Vieux Créteil, une infestation partie d’une chambre d’amis peut gagner les chambres des enfants. Nous inspectons tout l’étage avant de chiffrer, pour ne traiter que ce qui doit l’être.' },
+      ],
+    },
+    quiPaie: {
+      titre: 'Société de désinsectisation, propriétaire, syndic : qui paie les punaises de lit à Créteil',
+      paras: [
+        'À Créteil comme ailleurs, un locataire n’a pas à financer seul l’élimination des punaises de lit : la **loi du 6 juillet 1989** (article 6, modifié par la loi Élan) oblige le bailleur à fournir un logement **exempt de toute infestation d’espèces nuisibles et parasites**, et **stop-punaises.gouv.fr** confirme que la détection et la désinfestation sont à sa charge.',
+        'Dans une résidence des Choux ou du Mont-Mesly gérée par un bailleur social, la démarche est simple : un courrier ou un courriel daté, deux ou trois photos, et la demande d’un traitement. Gardez une copie. Si rien ne bouge, vous pouvez faire intervenir une entreprise, conserver la facture et en demander le remboursement, ou saisir la **commission départementale de conciliation** du Val-de-Marne.',
+        'En copropriété, chaque copropriétaire fait traiter son propre lot, et le **syndic** intervient dès que les parties communes sont touchées (gaines, local poubelles, cave). Propriétaire d’une maison, vous décidez seul : nous vous donnons le prix avant de venir.',
+        'Nos équipes interviennent aussi dans les communes voisines : [Maisons-Alfort](/punaises-de-lit/maisons-alfort), [Saint-Maur-des-Fossés](/punaises-de-lit/saint-maur-des-fosses), [Bonneuil-sur-Marne](/punaises-de-lit/bonneuil-sur-marne), [Alfortville](/punaises-de-lit/alfortville), [Choisy-le-Roi](/punaises-de-lit/choisy-le-roi) et [Limeil-Brévannes](/punaises-de-lit/limeil-brevannes). Toutes les villes du département sont sur notre page [punaises de lit dans le Val-de-Marne](/punaises-de-lit/val-de-marne), et la méthode complète sur la page [traitement des punaises de lit](/services/punaises-de-lit).',
+      ],
+    },
     faqComplete: true,
-    // FAQ sur mesure (28/11/2026, demande de l'utilisateur : « fais une bonne FAQ sur Créteil ») : d'abord les questions
-    // propres à Créteil, puis les questions générales, sans redite ; chaque réponse renvoie vers la page utile.
+    // 29/11/2026 : FAQ réécrite en entier pour Créteil (aucune réponse reprise d'une autre ville).
     faq: [
-      { q: 'Combien coûte un traitement des punaises de lit à Créteil ?', a: 'Dès **290 € TTC** pour un studio ou un T1, **2 passages** et **garantie 1 an** compris. Pour un logement plus grand, une maison ou plusieurs logements d’un même immeuble, le prix est donné sur devis gratuit, avant l’intervention, sans majoration le soir ni le week-end ([le détail des prix](/tarifs/punaises-de-lit)).' },
-      { q: 'En combien de temps pouvez-vous intervenir à Créteil ?', a: 'Notre base de Saint-Maurice est à quelques minutes de Créteil : nous intervenons **7 jours sur 7**, en **urgence** si besoin, souvent rapidement. Envoyez une photo sur WhatsApp ou appelez le **07 68 07 72 19** pour un créneau.' },
-      { q: 'Je suis étudiant près de l’université Paris-Est Créteil : que faire ?', a: 'Ne déménagez pas vos affaires et ne jetez pas le matelas. Lavez draps et vêtements à 60 °C, rangez-les en sacs fermés et prévenez votre bailleur ou votre résidence par écrit : en location, c’est en principe lui qui paie. Un studio se traite dès 290 € TTC, deux passages compris.' },
-      { q: 'J’habite aux Choux ou dans un grand ensemble de Créteil : faut-il prévenir le bailleur ?', a: 'Oui, **par écrit**, avec photos et dates. En habitat collectif, les punaises passent par les gaines, les paliers et les plinthes : le bailleur doit fournir un logement exempt de nuisibles et peut organiser la vérification des logements voisins ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
-      { q: 'J’ai séjourné près de l’hôpital Henri-Mondor et je me fais piquer : est-ce des punaises de lit ?', a: 'C’est possible si vous avez dormi dans un logement de passage ou une location courte durée. Inspectez votre valise et votre lit à la lampe : taches noires, peaux de mue, insectes plats et bruns de 5 à 7 mm. Lavez le linge à 60 °C et envoyez-nous une photo pour identification gratuite ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
-      { q: 'Maison ancienne du Vieux Créteil, parquet en bois : le traitement est-il différent ?', a: 'Il est plus minutieux : planchers, plinthes et boiseries offrent beaucoup de fentes où les punaises pondent. Nous traitons fente par fente, à la **vapeur sèche**, très efficace sur le bois, complétée si besoin par un insecticide ciblé.' },
-      { q: 'Peut-on attraper des punaises de lit dans le métro 8 ou le RER à Créteil ?', a: 'C’est possible, comme dans tous les transports : elles voyagent dans les sacs et les vêtements. Ne posez pas votre sac par terre ni sur les sièges, et lavez le linge à 60 °C en cas de doute ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
-      { q: 'J’emménage à Créteil et je découvre des punaises de lit : que faire ?', a: 'Avant de monter vos meubles, photographiez les traces et prévenez le propriétaire par écrit : le logement doit être exempt de nuisibles dès l’entrée dans les lieux (loi du 6 juillet 1989, article 6). Gardez cartons et sacs fermés jusqu’au traitement.' },
-      { q: 'La mairie de Créteil traite-t-elle les punaises de lit ?', a: 'Non, la mairie ne traite pas les logements privés. Elle peut orienter en cas de logement indigne, de même que le service Info logement indigne au **0806 706 806**. Le traitement est à la charge du propriétaire ou de l’occupant, selon la situation.' },
-      { q: 'Qui paie le traitement des punaises de lit à Créteil : le propriétaire ou le locataire ?', a: 'En principe le **propriétaire** : stop-punaises.gouv.fr précise que le bailleur paie la détection et la désinfestation. S’il refuse, le locataire peut faire intervenir une entreprise et demander le remboursement, ou saisir la commission départementale de conciliation.' },
-      { q: 'Comment savoir si j’ai des punaises de lit ?', a: 'Les signes les plus fiables sont les **taches noires** (déjections) dans les coutures du matelas et sur les lattes, les **peaux de mue** et les punaises elles-mêmes, brunes et plates. Les piqûres seules ne suffisent pas à conclure ([reconnaître les piqûres](/blog/piqures-de-punaises-de-lit)).' },
-      { q: 'Quelle méthode choisir : cryogénie, vapeur sèche ou insecticide ?', a: 'La [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) tuent punaises et œufs au contact, sans produit ; l’insecticide professionnel protège les fentes et les plinthes quand l’infestation est installée. Nous combinons souvent les deux, selon le logement et les occupants.' },
-      { q: 'Pourquoi faut-il deux passages ?', a: 'Les œufs éclosent en **7 à 15 jours** et résistent à la plupart des produits : le second passage élimine les jeunes punaises avant qu’elles ne pondent ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
-      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Seulement le temps de l’intervention et d’un court délai d’aération quand un produit est appliqué ; avec la cryogénie ou la vapeur sèche, la contrainte est plus faible. Ensuite, continuez à dormir dans votre lit.' },
-      { q: 'Faut-il jeter son matelas ?', a: 'Rarement : il se traite à la vapeur sèche ou par cryogénie, puis se protège avec une housse intégrale ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
-      { q: 'Peut-on se débarrasser des punaises de lit en partant quelques semaines ?', a: 'Non : selon l’université du Kentucky, elles survivent souvent **1 à 4 mois** sans repas dans un logement chauffé, et se dispersent vers les logements voisins.' },
-      { q: 'Les insecticides et fumigènes du commerce sont-ils efficaces ?', a: 'L’État les juge inefficaces contre les punaises de lit : ils dispersent les punaises et gênent le traitement, et certains produits vendus illégalement sont dangereux ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
-      { q: 'Le traitement est-il possible avec des enfants ou des animaux ?', a: 'Oui : nous privilégions la cryogénie et la vapeur sèche sur la literie, sans produit, et adaptons les consignes. Signalez-nous enfants, animaux, aquarium ou personne fragile dès l’appel.' },
-      { q: 'Proposez-vous la détection canine à Créteil ?', a: 'Oui, sur devis : le chien repère les punaises à l’odeur, utile quand on ne trouve rien ou pour vérifier une pièce après traitement ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
-      { q: 'Que couvre la garantie si les punaises reviennent ?', a: 'Nos traitements sont **garantis 1 an** : si des punaises réapparaissent dans les zones traitées, nous revenons constater et traiter. En immeuble, un traitement coordonné avec les voisins évite les retours.' },
+      { q: 'Combien coûte un traitement des punaises de lit à Créteil ?', a: 'Pour un studio ou un T1 cristolien, comptez **290 € TTC**, avec les **2 passages** et la **garantie 1 an**. Un T3 aux Choux, une maison du Vieux Créteil ou plusieurs logements d’une même résidence font l’objet d’un devis gratuit, calculé avant de venir ([le détail des prix](/tarifs/punaises-de-lit)).' },
+      { q: 'En combien de temps pouvez-vous intervenir à Créteil ?', a: 'Depuis Saint-Maurice, nous sommes à Créteil en une quinzaine de minutes selon la circulation. Nous intervenons **7 jours sur 7**, en **urgence** si la situation l’exige : un appel au **07 68 07 72 19** ou une photo sur WhatsApp suffit pour fixer un créneau.' },
+      { q: 'Je suis étudiant près de l’université Paris-Est Créteil : que faire ?', a: 'Gardez votre matelas et restez dans votre chambre : changer de lit étend le problème. Lavez draps et vêtements à 60 °C, rangez-les en sacs fermés, puis écrivez à votre propriétaire ou à votre résidence, qui doit en principe payer. Un studio se traite pour 290 € TTC, deux passages compris.' },
+      { q: 'J’habite aux Choux ou dans un grand ensemble de Créteil : faut-il prévenir le bailleur ?', a: 'Oui, et **par écrit**, photos et dates à l’appui. Dans une tour, gaines et paliers relient les logements : seul le bailleur peut organiser la vérification des appartements voisins, et c’est à lui de fournir un logement sans nuisibles ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { q: 'J’ai séjourné près de l’hôpital Henri-Mondor et je me fais piquer : est-ce des punaises de lit ?', a: 'Si vous avez dormi dans un meublé ou une location courte durée, c’est une piste sérieuse. Videz la valise dans la salle de bains, lavez le linge à 60 °C et cherchez sur votre lit des points noirs, des peaux de mue ou de petits insectes bruns. Une photo nous suffit pour vous répondre ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
+      { q: 'Maison ancienne du Vieux Créteil, parquet en bois : le traitement est-il différent ?', a: 'Il demande plus de temps : les lames de parquet, les plinthes anciennes et les boiseries offrent des centaines de fentes où pondre. Nous passons la **vapeur sèche** lame par lame, puis appliquons si besoin un insecticide ciblé dans les jointures.' },
+      { q: 'Peut-on attraper des punaises de lit dans le métro 8 ou le RER à Créteil ?', a: 'Le risque existe sans être élevé : une punaise peut monter dans un sac posé sur une banquette. Sur la ligne 8 comme dans le RER D, gardez votre sac sur les genoux ; au moindre doute, le linge passe à 60 °C ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).' },
+      { q: 'J’emménage à Créteil et je découvre des punaises de lit : que faire ?', a: 'Laissez vos cartons fermés, photographiez ce que vous trouvez et écrivez tout de suite au propriétaire : un logement doit être exempt de nuisibles dès la remise des clés (loi du 6 juillet 1989, article 6). C’est donc à lui de faire traiter avant votre installation.' },
+      { q: 'La mairie de Créteil traite-t-elle les punaises de lit ?', a: 'Non : l’hôtel de ville ne désinfeste pas les logements privés. Ses services, comme le numéro national Info logement indigne (**0806 706 806**), peuvent en revanche vous orienter si le logement est insalubre ou si le bailleur ne réagit pas.' },
+      { q: 'Qui paie le traitement des punaises de lit à Créteil : le propriétaire ou le locataire ?', a: 'Le propriétaire, en principe : stop-punaises.gouv.fr met la détection et la désinfestation à la charge du bailleur. Face à un refus, le locataire peut avancer les frais auprès d’une entreprise, puis demander le remboursement ou saisir la commission départementale de conciliation.' },
+      { q: 'Comment savoir si j’ai des punaises de lit ?', a: 'Retournez le matelas et suivez le passepoil avec une lampe : de petits points noirs qui bavent au contact d’un coton humide, des enveloppes vides et translucides, parfois l’insecte lui-même, aplati et brun. Les boutons, eux, ne prouvent rien à eux seuls ([reconnaître les piqûres](/blog/piqures-de-punaises-de-lit)).' },
+      { q: 'Quelle méthode choisir : cryogénie, vapeur sèche ou insecticide ?', a: 'Sur la literie et dans les chambres d’enfants, la [cryogénie](/services/cryogenie-punaises-de-lit) et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) suffisent souvent. Quand les punaises ont gagné les plinthes et les cadres de porte, un insecticide professionnel prend le relais. Le choix se fait avec vous, au premier passage.' },
+      { q: 'Pourquoi faut-il deux passages ?', a: 'Parce qu’aucune méthode ne garantit la destruction de 100 % des œufs cachés : ceux qui ont survécu éclosent dans les deux semaines. Le second passage frappe ces jeunes punaises avant qu’elles ne deviennent adultes et ne pondent à leur tour ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
+      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Avec la neige carbonique ou la vapeur, vous pouvez rester à proximité. Si un insecticide est pulvérisé, sortez pendant l’intervention et revenez après l’aération que le technicien vous indique, en général quelques heures.' },
+      { q: 'Faut-il jeter son matelas ?', a: 'Dans la grande majorité des cas, non. Un matelas traité à la vapeur ou à la cryogénie, puis glissé dans une housse anti-punaises, se garde. S’il doit vraiment partir, emballez-le de film et lacérez-le pour que personne ne le récupère ([faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).' },
+      { q: 'Peut-on se débarrasser des punaises de lit en partant quelques semaines ?', a: 'Non : une punaise adulte tient **1 à 4 mois** sans repas dans un logement chauffé (université du Kentucky). Partir laisse surtout le temps aux œufs d’éclore et aux punaises de chercher un autre hôte, parfois chez le voisin.' },
+      { q: 'Les insecticides et fumigènes du commerce sont-ils efficaces ?', a: 'Non, et ils compliquent le travail : les punaises fuient le produit et se réfugient plus loin, dans les murs ou chez les voisins. Certains produits vendus sous le manteau sont même interdits et toxiques ([le danger du Sniper 1000](/blog/insecticide-interdit-sniper-1000-danger)).' },
+      { q: 'Le traitement est-il possible avec des enfants ou des animaux ?', a: 'Oui. Lits d’enfants, berceaux et canapés se traitent au froid ou à la vapeur, sans résidu. Pour un chat, un chien ou un aquarium, prévenez-nous à la prise de rendez-vous : nous adaptons les zones et les produits.' },
+      { q: 'Proposez-vous la détection canine à Créteil ?', a: 'Oui, sur devis. Le chien flaire les punaises vivantes et leurs œufs : c’est l’outil idéal pour un hôtel, une résidence étudiante ou un appartement où l’on se fait piquer sans rien trouver ([la détection canine](/blog/detection-canine-punaises-de-lit)).' },
+      { q: 'Que couvre la garantie si les punaises reviennent ?', a: 'Pendant **un an**, si des punaises réapparaissent dans les pièces que nous avons traitées, nous revenons vérifier et retraiter. Si elles viennent d’un logement voisin, nous vous aidons à le démontrer auprès du bailleur ou du syndic.' },
     ],
     sources: [CRE_GEO, CRE_WIKI, ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+    blocs: {
+      essentiel: {
+        titre: 'Punaises de lit à Créteil (94000) : l’essentiel en 7 points',
+        points: [
+          '**Tarif cristolien** : 290 € TTC pour un studio ou un T1, devis gratuit pour un logement plus grand ([nos prix](/tarifs/punaises-de-lit)).',
+          '**Deux visites** pour chaque traitement, à 10 à 15 jours d’écart, le temps que les derniers œufs éclosent.',
+          '**Sans produit** sur la literie grâce à la cryogénie et à la vapeur, insecticide professionnel seulement là où il le faut.',
+          '**Un an de garantie** et une attestation à remettre au bailleur, au syndic ou à l’assurance.',
+          '**Disponibles 7j/7**, soir et week-end compris, au même tarif.',
+          '**Locataire** aux Choux, au Mont-Mesly ou à l’Échat ? Le traitement est en principe à la charge du propriétaire.',
+          '**Techniciens Certibiocide** venus de Saint-Maurice, à un quart d’heure de Créteil.',
+        ],
+      },
+      barometre: 'Coût moyen d’une infestation, profils les plus touchés, produits interdits : retrouvez les chiffres vérifiés dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur), que nous mettons à jour à partir des sources publiques.',
+      interventionNote: 'Pour voir à quoi ressemble un vrai chantier, regardez [nos interventions filmées](/nos-interventions) et la page consacrée à la [cryogénie contre les punaises de lit](/services/cryogenie-punaises-de-lit).',
+      methodes: {
+        titre: 'Cryogénie, vapeur ou insecticide : quel traitement des punaises de lit à Créteil ?',
+        intro: 'Il n’existe pas de méthode unique : un studio étudiant, une tour des Choux et une maison du Vieux Créteil ne se traitent pas de la même façon.',
+        items: [
+          { t: 'La cryogénie', x: 'De la neige carbonique projetée à environ −78 °C gèle punaises et œufs au contact, sans eau ni produit. Idéale pour la literie, les lits d’enfants et les appareils électriques ([en savoir plus](/services/cryogenie-punaises-de-lit)).' },
+          { t: 'La vapeur sèche', x: 'Une vapeur très chaude et peu humide pénètre les coutures du matelas, les jointures des sommiers et les lames de parquet, très présentes dans le bâti ancien de Créteil ([la vapeur sèche](/blog/vapeur-seche-punaises-de-lit)).' },
+          { t: 'L’insecticide professionnel', x: 'Appliqué par un technicien Certibiocide dans les fentes, les plinthes et les cadres de lit, il agit pendant plusieurs semaines sur les punaises qui sortent de leurs cachettes ([le traitement insecticide](/blog/punaises-de-lit-traitement-insecticide-appartement)).' },
+          { t: 'Le protocole mixte', x: 'Le plus courant à Créteil : froid ou vapeur sur ce qui touche le corps, insecticide ciblé dans les fentes. Vous profitez de l’effet immédiat et de la protection dans la durée ([sans insecticide ou mixte ?](/blog/punaises-de-lit-sans-insecticide)).' },
+          { t: 'Ce qu’il faut éviter', x: 'Bombes, fumigènes et diffuseurs vendus en grande surface : les services de l’État les jugent inefficaces, et les punaises qui fuient le produit vont s’installer ailleurs ([le danger du Sniper](/blog/insecticide-interdit-sniper-1000-danger)).' },
+        ],
+      },
+      pourquoi: {
+        titre: 'Six raisons de confier vos punaises de lit à notre société de désinsectisation à Créteil',
+        items: [
+          { t: 'Un prix écrit avant de venir', x: '290 € TTC pour un studio, devis gratuit au-delà, sur simple photo. Aucun supplément découvert sur place, même un dimanche soir.' },
+          { t: 'La recherche avant le produit', x: 'À Créteil, nous avons retrouvé des punaises que d’autres n’avaient pas vues, dans les trous d’un sommier. Démonter, inspecter, puis traiter : c’est notre ordre de travail.' },
+          { t: 'Deux passages, toujours', x: 'Le second passage n’est jamais une option payante : c’est lui qui règle le sort des œufs. Il est compris dans le prix annoncé.' },
+          { t: 'Produits autorisés, techniciens certifiés', x: 'Nos techniciens détiennent le Certibiocide et n’utilisent que des produits autorisés en France. Jamais de produit interdit, même « pour aller plus vite ».' },
+          { t: 'Une attestation qui sert', x: 'Le document remis après le second passage est accepté par les bailleurs sociaux, les syndics et les assurances : il prouve que le traitement a été fait dans les règles.' },
+          { t: 'Une équipe du secteur', x: 'Basés à Saint-Maurice, nous connaissons les résidences de Créteil, de l’Échat à Pointe du Lac, et revenons facilement pour le contrôle.' },
+        ],
+      },
+      attente: {
+        titre: 'En attendant notre passage à Créteil : les bons gestes',
+        faire: [
+          'Passer draps, housses et pyjamas en machine à **60 °C**, ou **30 minutes au sèche-linge** à chaud.',
+          'Enfermer au **congélateur pendant 72 heures**, dans un sac fermé, les petits objets qui ne se lavent pas.',
+          'Ranger le linge propre dans des **sacs bien fermés**, à l’écart de la chambre.',
+          'Passer l’aspirateur sur le matelas, le sommier et les plinthes, puis **jeter le sac dehors**, fermé.',
+          'Garder **son lit** : c’est là que les punaises doivent revenir pour être traitées.',
+        ],
+        eviter: [
+          'Les **bombes** et **fumigènes** du supermarché, qui les font fuir dans les murs.',
+          'Aller dormir sur le **canapé du salon** : l’infestation vous suit.',
+          'Descendre le **matelas** au pied de la tour avant notre passage.',
+          'Déposer des sacs de linge **chez un proche** ou à la laverie sans précaution.',
+          'Laver à **30 ou 40 °C** : ce n’est pas assez chaud.',
+        ],
+        note: 'Toutes les étapes, pièce par pièce : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
+      },
+      tarifsIntro: 'À Créteil, le prix comprend toujours les deux passages, quelle que soit la méthode retenue. Il est fixé sur photo ou par téléphone, avant tout déplacement.',
+      garantie: {
+        titre: 'Punaises de lit de retour à Créteil ? Ce que couvre notre garantie',
+        paras: [
+          'Quand des punaises réapparaissent après un traitement, nous cherchons d’abord la cause. Dans une ville de grands ensembles comme Créteil, c’est souvent un **logement voisin** resté infesté ; ailleurs, c’est une **préparation incomplète** ou des punaises **ramenées** d’un séjour ou d’un meuble d’occasion.',
+          'Pendant **un an**, toute réapparition dans les pièces traitées nous fait revenir, constater et retraiter. Pour que la garantie joue, il suffit de suivre la préparation, de dormir dans son lit entre les deux passages et de nous prévenir vite. Si l’origine est chez un voisin, notre constat vous aide à obtenir un traitement coordonné auprès du **bailleur** ou du **syndic** ([pourquoi les punaises reviennent](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).',
+        ],
+      },
+      pros: {
+        titre: 'Professionnels à Créteil : hôtels, résidences étudiantes, bailleurs',
+        items: [
+          { t: 'Hôtels et logements de passage', x: 'Autour de l’hôpital Henri-Mondor et de la préfecture, une chambre signalée se traite vite et discrètement, avec contrôle des chambres voisines, des goulottes et des têtes de lit ([une cachette filmée dans un hôtel](/blog/punaises-de-lit-introuvables-goulotte-hotel)).' },
+          { t: 'Résidences étudiantes', x: 'Près de l’UPEC, nous traitons chambre par chambre pendant l’année, et proposons une inspection des logements libérés avant chaque rentrée. Détection canine sur devis.' },
+          { t: 'Bailleurs, syndics, foyers', x: 'Plusieurs logements traités dans la même journée, une attestation par logement, et la cryogénie dans les lieux qui accueillent des enfants ([notre intervention en foyer](/blog/cryogenie-punaises-de-lit-foyer-enfants)). Voir [nos contrats pour les professionnels](/professionnels).' },
+        ],
+      },
+      prevention: {
+        titre: 'Prévenir les punaises de lit à Créteil : 6 réflexes à adopter',
+        liste: [
+          '**Sur la ligne 8 et dans le RER**, gardez le sac sur les genoux plutôt que sur le siège voisin.',
+          '**À la rentrée universitaire**, inspectez tout meuble ou matelas acheté d’occasion avant de le monter dans le studio.',
+          '**Après un séjour à l’hôpital** ou à l’hôtel, videz la valise dans la salle de bains et lavez le linge à 60 °C.',
+          '**Au pied des tours**, ne récupérez jamais un matelas ou un canapé abandonné.',
+          '**Après un traitement**, gardez une housse intégrale sur le matelas pendant plusieurs mois.',
+          '**Une fois par mois**, un coup de lampe dans les coutures du matelas et derrière la tête de lit suffit à repérer un début d’infestation.',
+        ],
+        note: 'D’où viennent-elles vraiment ? Réponses dans [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit).',
+      },
+      urgence: {
+        titre: 'Urgence punaises de lit à Créteil : notre société de désinsectisation répond 7j/7',
+        items: [
+          { t: 'Une urgence prise au sérieux', x: 'Un enfant couvert de piqûres, une chambre d’hôtel à rouvrir, un emménagement bloqué : à Créteil, nous proposons un créneau rapide, y compris le week-end.' },
+          { t: 'Le traitement, sans détour', x: 'Diagnostic, prix, puis traitement des punaises de lit en deux passages, à 290 € TTC pour un studio. Pas de visite payante pour « voir ».' },
+          { t: 'Un exterminateur certifié', x: 'Votre exterminateur de punaises de lit est un technicien Certibiocide, formé à la recherche des foyers autant qu’à l’application des produits.' },
+          { t: 'Une entreprise qui revient', x: 'Notre entreprise de désinsectisation assure le second passage, le contrôle et la garantie d’un an : vous gardez le même interlocuteur jusqu’à l’élimination complète.' },
+        ],
+      },
+      mairieNote: 'La mairie de Créteil n’intervient pas dans les logements privés, mais elle peut vous orienter en cas de logement indigne, tout comme le numéro national Info logement indigne : 0806 706 806.',
+    },
+
   },
+
   // ═══ Vincennes (94300) ═══ (28/11/2026) Sources lues : geo.api (94080), Wikipédia « Vincennes » (densité, 7 quartiers,
   // logement 2009, ligne 1, RER A, couverture des voies 2004-2006 et jardins, place Diderot 2012, hôtel de ville rue de Fontenay).
   vincennes: {

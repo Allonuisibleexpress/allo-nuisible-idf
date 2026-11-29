@@ -3,7 +3,8 @@
 // Même présentation que components/RefonteDeratisation.tsx. Pages centrées. Pas de tiret long.
 import { MapPin } from 'lucide-react'
 import { enrichi } from '@/components/ArticleService'
-import type { RefontePun } from '@/lib/refonte-punaises'
+import type { RefontePun, BlocPun } from '@/lib/refonte-punaises'
+import { Check } from 'lucide-react'
 
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 const surtitre = (t: string) => <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>{t}</p>
@@ -27,7 +28,7 @@ export function PunSociete({ r }: { r: RefontePun }) {
             </figure>
           ))}
         </div>
-        <p className="mt-8 text-white/75 leading-relaxed">Coût, profils touchés, cycle, produits interdits : tous les chiffres sourcés sur les punaises de lit sont dans notre <a href="/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur" className={lien} style={{ color: '#F0562A' }}>Baromètre des nuisibles 2026</a>.</p>
+        {r.blocs ? <p className="mt-8 text-white/75 leading-relaxed">{enrichi(r.blocs.barometre)}</p> : <p className="mt-8 text-white/75 leading-relaxed">Coût, profils touchés, cycle, produits interdits : tous les chiffres sourcés sur les punaises de lit sont dans notre <a href="/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur" className={lien} style={{ color: '#F0562A' }}>Baromètre des nuisibles 2026</a>.</p>}
       </div>
     </section>
   )
@@ -81,7 +82,7 @@ export function PunIntervention({ r }: { r: RefontePun }) {
             </li>
           ))}
         </ol>
-        <p className="mt-8 text-white/75 leading-relaxed">Voyez nos traitements sur le terrain : <a href="/nos-interventions" className={lien} style={{ color: '#F0562A' }}>nos interventions en vidéo</a>, et le détail de la <a href="/services/cryogenie-punaises-de-lit" className={lien} style={{ color: '#F0562A' }}>cryogénie contre les punaises de lit</a>.</p>
+        {r.blocs ? <p className="mt-8 text-white/75 leading-relaxed">{enrichi(r.blocs.interventionNote)}</p> : <p className="mt-8 text-white/75 leading-relaxed">Voyez nos traitements sur le terrain : <a href="/nos-interventions" className={lien} style={{ color: '#F0562A' }}>nos interventions en vidéo</a>, et le détail de la <a href="/services/cryogenie-punaises-de-lit" className={lien} style={{ color: '#F0562A' }}>cryogénie contre les punaises de lit</a>.</p>}
       </div>
     </section>
   )
@@ -130,6 +131,70 @@ export function PunLocal({ r }: { r: RefontePun }) {
         <div className="space-y-4 text-white/75 leading-relaxed text-left md:text-center">
           {r.local.paras.map((p) => <p key={p.slice(0, 30)}>{enrichi(p)}</p>)}
         </div>
+      </div>
+    </section>
+  )
+}
+
+// Bloc écrit pour la ville (29/11/2026) : remplace les blocs génériques communs quand r.blocs existe.
+export function PunBloc({ b, sur, bg = '#080808' }: { b: BlocPun; sur: string; bg?: string }) {
+  return (
+    <section className="py-14 md:py-20 px-4" style={{ background: bg }}>
+      <div className="max-w-5xl mx-auto text-center">
+        {surtitre(sur)}
+        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-6">{b.titre}</h2>
+        {b.intro && <p className="text-white/75 max-w-3xl mx-auto leading-relaxed mb-8">{enrichi(b.intro)}</p>}
+        {b.paras && <div className="max-w-4xl mx-auto space-y-4 text-white/75 leading-relaxed text-left md:text-center mb-6">{b.paras.map((p) => <p key={p.slice(0, 40)}>{enrichi(p)}</p>)}</div>}
+        {b.items && (
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
+            {b.items.map((i) => (
+              <div key={i.t} className="rounded-2xl p-5" style={card}>
+                <h3 className="text-white font-black mb-2">{i.t}</h3>
+                <p className="text-white/70 text-sm leading-relaxed">{enrichi(i.x)}</p>
+              </div>
+            ))}
+          </div>
+        )}
+        {b.liste && <ul className="grid md:grid-cols-2 gap-3 text-left list-none p-0 m-0">{b.liste.map((c) => <li key={c.slice(0, 40)} className="rounded-2xl p-4 text-white/75 leading-relaxed" style={card}>{enrichi(c)}</li>)}</ul>}
+        {b.note && <p className="mt-6 text-white/70 leading-relaxed">{enrichi(b.note)}</p>}
+      </div>
+    </section>
+  )
+}
+
+export function PunEssentielVille({ r }: { r: RefontePun }) {
+  if (!r.blocs) return null
+  return (
+    <section className="py-12 md:py-16 px-4" style={{ background: '#080808' }}>
+      <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-8" style={{ background: 'rgba(232,68,26,0.07)', border: '1px solid rgba(232,68,26,0.25)' }}>
+        <h2 className="text-xl md:text-2xl font-black text-white mb-5 text-center leading-snug">{r.blocs.essentiel.titre}</h2>
+        <ul className="space-y-3 list-none p-0 m-0">
+          {r.blocs.essentiel.points.map((p) => (
+            <li key={p.slice(0, 30)} className="flex items-start gap-2.5 text-white/85 leading-relaxed"><Check className="w-4 h-4 mt-1.5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" /><span>{enrichi(p)}</span></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )
+}
+
+export function PunAttenteVille({ r }: { r: RefontePun }) {
+  if (!r.blocs) return null
+  const t = r.blocs.attente
+  return (
+    <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
+      <div className="max-w-4xl mx-auto text-center">
+        {surtitre('Avant le traitement')}
+        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-8">{t.titre}</h2>
+        <div className="grid md:grid-cols-2 gap-4 text-left">
+          {([['À faire', t.faire], ['À éviter', t.eviter]] as [string, string[]][]).map(([h, l]) => (
+            <div key={h} className="rounded-2xl p-6" style={card}>
+              <h3 className="text-white font-black text-lg mb-3">{h}</h3>
+              <ul className="space-y-2 list-none p-0 m-0">{l.map((x) => <li key={x.slice(0, 40)} className="text-white/75 leading-relaxed">• {enrichi(x)}</li>)}</ul>
+            </div>
+          ))}
+        </div>
+        <p className="mt-6 text-white/70">{enrichi(t.note)}</p>
       </div>
     </section>
   )

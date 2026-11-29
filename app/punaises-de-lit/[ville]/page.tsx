@@ -2,7 +2,7 @@ import { parNom } from '@/lib/tri-villes'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import { refontePunaises } from '@/lib/refonte-punaises'
 import { faqLongueTrainePunaises } from '@/lib/faq-longue-traine-punaises'
-import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal } from '@/components/RefontePunaises'
+import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal, PunBloc, PunEssentielVille, PunAttenteVille } from '@/components/RefontePunaises'
 import { PunEssentiel, PunSignes, PunMethodes, PunEnAttendant, PunLiensCles, PunPourquoi, PunGarantie, PunPros, PunPrevention, PunMairie } from '@/components/PunEnrichi'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { notFound } from 'next/navigation'
@@ -186,8 +186,8 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
           accroche={`${phraseDistance(v.slug, v.nom)} ${ACCROCHES[rang % ACCROCHES.length]}`} />
         <MiniaturesChantier a={v.a} photos={photosChantierVille('punaises', v.slug, CHANTIERS_PUNAISES_VILLE[v.slug]?.photos ?? [], 5)} />
 
-        {/* En bref */}
-        <section className="px-4 pb-4" style={{ background: '#080808' }}>
+        {/* En bref (masqué sur les pages 100 % originales : l'essentiel écrit pour la ville le remplace) */}
+        {!r?.blocs && <section className="px-4 pb-4" style={{ background: '#080808' }}>
           <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7" style={{ background: 'rgba(232,68,26,0.07)', border: '1px solid rgba(232,68,26,0.25)' }}>
             <p className="text-xs font-bold uppercase tracking-widest mb-3 text-center" style={{ color: '#F0562A' }}>En bref</p>
             <ul className="space-y-2">
@@ -198,7 +198,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
               ))}
             </ul>
           </div>
-        </section>
+        </section>}
 
         {/* Vidéo du chantier dans cette ville, juste sous « En bref » (19/11/2026) */}
         {CHANTIERS_PUNAISES_VILLE[v.slug] && (
@@ -220,7 +220,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
 
         {r ? (
           <>
-            <PunEssentiel slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />
+            {r.blocs ? <PunEssentielVille r={r} /> : <PunEssentiel slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />}
             <PunLiensCles slug={v.slug} a={v.a} nom={v.nom} dep={depDeCode(v.code)} />
             <PunSociete r={r} />
             <PunQuartiers r={r} />
@@ -278,17 +278,17 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
         ][Math.max(0, VILLES_PUNAISES.findIndex((x) => x.slug === v.slug)) % 7]} />
         {r ? (
           <>
-            <PunMethodes slug={v.slug} a={v.a} nom={v.nom} />
+            {r.blocs ? <PunBloc b={r.blocs.methodes} sur="Le bon traitement" /> : <PunMethodes slug={v.slug} a={v.a} nom={v.nom} />}
             <PunIntervention r={r} />
             <PunCas r={r} />
-            <PunPourquoi slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />
-            <PunEnAttendant slug={v.slug} a={v.a} nom={v.nom} />
+            {r.blocs ? <PunBloc b={r.blocs.pourquoi} sur="Nos engagements" bg="#0d0d0d" /> : <PunPourquoi slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />}
+            {r.blocs ? <PunAttenteVille r={r} /> : <PunEnAttendant slug={v.slug} a={v.a} nom={v.nom} />}
           </>
         ) : <ProtocoleCondense p={PROTOCOLE_PUNAISES} a={v.a} />}
 
 
         <TarifsVille titre={`Prix d’un traitement punaises de lit ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''} : dès 290 €`}
-          intro="Deux passages toujours inclus, quelle que soit la méthode. Le devis est gratuit et le prix est fixé avant l’intervention."
+          intro={r?.blocs ? r.blocs.tarifsIntro : 'Deux passages toujours inclus, quelle que soit la méthode. Le devis est gratuit et le prix est fixé avant l’intervention.'}
           lignes={[
             { label: 'Studio ou T1', prix: 'dès 290 €', detail: '2 passages, inspection de toutes les pièces' },
             { label: 'T2 ou T3', prix: 'sur devis', detail: 'Insecticide, cryogénie ou vapeur sèche' },
@@ -313,16 +313,16 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
 
         {r && (
           <>
-            <PunGarantie slug={v.slug} a={v.a} nom={v.nom} />
-            <PunPros slug={v.slug} a={v.a} nom={v.nom} />
-            <PunPrevention slug={v.slug} a={v.a} nom={v.nom} />
+            {r.blocs ? <PunBloc b={r.blocs.garantie} sur="Garantie" /> : <PunGarantie slug={v.slug} a={v.a} nom={v.nom} />}
+            {r.blocs ? <PunBloc b={r.blocs.pros} sur="Professionnels" bg="#0d0d0d" /> : <PunPros slug={v.slug} a={v.a} nom={v.nom} />}
+            {r.blocs ? <PunBloc b={r.blocs.prevention} sur="Prévention" /> : <PunPrevention slug={v.slug} a={v.a} nom={v.nom} />}
           </>
         )}
         {/* 28/11/2026 : urgence, traitement, société de désinsectisation, exterminateur (mots-clés demandés) */}
-        <UrgenceNuisible famille="punaises" slug={v.slug} a={v.a} cp={codePostal(v.slug)} />
+        {r?.blocs ? <PunBloc b={r.blocs.urgence} sur="Urgence punaises de lit" bg="#0d0d0d" /> : <UrgenceNuisible famille="punaises" slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
 
-        {/* ── GUIDES DU BLOG ── */}
-        <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
+        {/* ── GUIDES DU BLOG (masqués sur les pages 100 % originales : les liens sont dans le texte) ── */}
+        {!r?.blocs && <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Nos guides punaises de lit : traitement, piqûres et prévention</h2>
             <div className="grid sm:grid-cols-3 gap-3">
@@ -340,14 +340,14 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
               Voir aussi notre <a href="/services/punaises-de-lit" className="underline" style={{ color: '#F0562A' }}>traitement des punaises de lit en Île-de-France</a>.
             </p>
           </div>
-        </section>
+        </section>}
 
         {!r && <ContenuNuisible data={CONTENU_PUNAISES} slug={v.slug} a={v.a} nom={v.nom} partie={3} />}
 
         {r ? (
           <>
             <PunQuiPaie r={r} />
-            <PunMairie slug={v.slug} a={v.a} nom={v.nom} />
+            <PunMairie slug={v.slug} a={v.a} nom={v.nom} note={r.blocs?.mairieNote} />
           </>
         ) : <ContactMairie slug={v.slug} service="punaises" a={v.a} />}
 

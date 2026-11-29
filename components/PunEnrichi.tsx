@@ -254,7 +254,7 @@ export function PunPrevention({ slug, a }: Ctx) {
   )
 }
 
-export function PunMairie({ slug, a }: Ctx) {
+export function PunMairie({ slug, a, note }: Ctx & { note?: string }) {
   const m = MAIRIES[slug]
   if (!m) return null
   return (
@@ -262,7 +262,7 @@ export function PunMairie({ slug, a }: Ctx) {
       <div className="max-w-2xl mx-auto rounded-2xl p-6 text-center" style={{ background: 'rgba(232,68,26,0.08)', border: '1px solid rgba(232,68,26,0.3)' }}>
         <h3 className="text-white font-black text-lg mb-2">Joindre la {m.mairie.charAt(0).toLowerCase() + m.mairie.slice(1)}</h3>
         <p className="text-white/75 text-sm leading-relaxed">{m.mairie}, {m.adresse}. Téléphone : <a href={`tel:+33${m.tel.replace(/\s/g, '').slice(1)}`} className="underline font-bold">{m.tel}</a>. <a href={m.site} target="_blank" rel="noopener noreferrer nofollow" className="underline" style={{ color: O }}>Site de la mairie</a>.</p>
-        <p className="text-white/60 text-xs mt-3">La mairie et l’ARS peuvent orienter en cas de logement indigne ; le traitement d’un logement reste à la charge du propriétaire ou de l’occupant. Info logement indigne : 0806 706 806.</p>
+        <p className="text-white/60 text-xs mt-3">{note ?? 'La mairie et l’ARS peuvent orienter en cas de logement indigne ; le traitement d’un logement reste à la charge du propriétaire ou de l’occupant. Info logement indigne : 0806 706 806.'}</p>
       </div>
     </section>
   )
