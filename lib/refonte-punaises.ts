@@ -15873,7 +15873,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         ],
       },
       prevention: {
-        titre: 'Sceaux : 6 précautions à la rentrée et au quotidien',
+        titre: 'Sceaux : 6 précautions pour étudiants et familles',
         intro: 'Rentrées étudiantes, échanges scolaires, brocantes et voyages : les bons gestes.',
         liste: [
           '**Rentrée** : matelas inspecté avant la première nuit.',
