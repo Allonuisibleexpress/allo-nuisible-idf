@@ -4855,6 +4855,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "saint-brice-sous-foret",
+      "nom": "Saint-Brice-sous-Forêt",
+      "a": "à Saint-Brice-sous-Forêt",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Saint-Brice-sous-Forêt (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Brice-sous-Forêt : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Saint-Brice-sous-Forêt, entre la plaine de France et la forêt de Montmorency, garde un centre ancien de demeures de villégiature autour de l’église Saint-Brice, des lotissements nés des grands domaines après 1918 et les résidences des Vergers.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une année de garantie."
+      ],
+      "proches": [
+          "Sarcelles",
+          "Montmorency",
+          "Domont",
+          "Montmagny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Saint-Brice-sous-Forêt, traitez-vous les demeures anciennes comme les résidences des Vergers ?", "a": "Oui : chaque pièce des maisons anciennes est inspectée, et en résidence nous vérifions aussi les appartements voisins."},
+        ...FAQ_COMMUNE("à Saint-Brice-sous-Forêt"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
