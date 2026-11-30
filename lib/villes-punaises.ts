@@ -2245,6 +2245,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "bois-d-arcy",
+      "nom": "Bois-d'Arcy",
+      "a": "à Bois-d'Arcy",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Bois-d'Arcy (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Bois-d'Arcy : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Bois-d'Arcy, sur un plateau qui domine la plaine de Versailles, mêle immeubles et maisons autour de l'église Saint-Leu-Saint-Gilles, de la ferme de la Tremblaye devenue centre culturel et de la forêt domaniale qui lui donne son nom.",
+          "Les deux tiers des logements y sont des appartements : en immeuble, l'insecte circule par les gaines et les paliers, et les voisins atteints se traitent sur les mêmes jours."
+      ],
+      "proches": [
+          "Saint-Cyr-l'École",
+          "Les Clayes-sous-Bois",
+          "Fontenay-le-Fleury",
+          "Montigny-le-Bretonneux"
+      ],
+      "guides": [
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "insecticide-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "J'habite un immeuble de Bois-d'Arcy : faut-il traiter les voisins ?", "a": "Ceux où l'insecte est présent, sur les mêmes jours ; le syndic ou le bailleur coordonne avec nous."},
+        ...FAQ_COMMUNE("à Bois-d'Arcy"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
