@@ -3579,6 +3579,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "villemomble",
+      "nom": "Villemomble",
+      "a": "à Villemomble",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Villemomble (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Villemomble : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Villemomble, sur le flanc nord du plateau d’Avron, est une ville de pavillons et de petits immeubles où un ménage sur deux est propriétaire : centre autour de l’église Saint-Louis et du château seigneurial, quartier des Coquetiers sur le tram-train T4, Marnaudes et Fosse aux Bergers à l’ouest.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Le Raincy",
+          "Gagny",
+          "Rosny-sous-Bois",
+          "Bondy"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Villemomble, traitez-vous les pavillons sans produit chimique ?", "a": "Oui, pour une infestation récente : le froid et la vapeur sèche suffisent, chambre par chambre ; l’insecticide n’est employé que contre une colonie ancienne."},
+        ...FAQ_COMMUNE("à Villemomble"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
