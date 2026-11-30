@@ -2303,6 +2303,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "roissy-en-brie",
+      "nom": "Roissy-en-Brie",
+      "a": "à Roissy-en-Brie",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Roissy-en-Brie (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Roissy-en-Brie : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Roissy-en-Brie, entourée des forêts domaniales de Notre-Dame et d’Armainvilliers, réunit des quartiers de maisons, des résidences et un centre autour de l’église Saint-Germain et de la gare du RER E.",
+          "Nous y traitons les punaises de lit par la cryogénie, la vapeur sèche ou un insecticide homologué, en deux passages, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Pontault-Combault",
+          "Ozoir-la-Ferrière",
+          "Émerainville",
+          "Pontcarré"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "Les maisons de Roissy-en-Brie sont-elles traitées pièce par pièce ?", "a": "Oui : toutes les chambres sont inspectées, seules celles où l’insecte est présent sont traitées."},
+        ...FAQ_COMMUNE("à Roissy-en-Brie"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
