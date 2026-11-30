@@ -4159,6 +4159,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "goussainville",
+      "nom": "Goussainville",
+      "a": "à Goussainville",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Goussainville (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Goussainville : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Goussainville, aux portes de Roissy, a déplacé son centre vers la gare au XXe siècle : lotissements des Noues nés en 1923, quartiers d’immeubles, deux gares du RER D et, à l’écart, le Vieux Pays autour de l’église Saint-Pierre-et-Saint-Paul.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Gonesse",
+          "Louvres",
+          "Le Thillay",
+          "Roissy-en-France"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "comment-attrape-t-on-des-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Goussainville, traitez-vous les pavillons des Noues ?", "a": "Oui : chaque pièce où quelqu’un dort est examinée, combles et chambre au-dessus du garage compris, puis traitée si l’insecte y est trouvé."},
+        ...FAQ_COMMUNE("à Goussainville"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
