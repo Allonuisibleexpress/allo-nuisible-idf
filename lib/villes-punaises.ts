@@ -3173,6 +3173,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "epinay-sur-seine",
+      "nom": "Épinay-sur-Seine",
+      "a": "à Épinay-sur-Seine",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Épinay-sur-Seine (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Épinay-sur-Seine : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Épinay-sur-Seine, sur un méandre de la Seine au nord de Paris, mêle grands ensembles d’Orgemont, de la Source et des Presles, centre-ville rénové, cités-jardins et quartiers pavillonnaires jusqu’au lac d’Enghien ; plus de huit logements sur dix sont des appartements.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Villetaneuse",
+          "L’Île-Saint-Denis",
+          "Enghien-les-Bains"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Épinay-sur-Seine, traitez-vous les maisons des cités-jardins ?", "a": "Oui : chaque chambre est inspectée, et seules celles où se trouve l’insecte sont traitées, au froid ou à la vapeur."},
+        ...FAQ_COMMUNE("à Épinay-sur-Seine"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
