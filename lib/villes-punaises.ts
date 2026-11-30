@@ -1955,6 +1955,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "mantes-la-ville",
+      "nom": "Mantes-la-Ville",
+      "a": "à Mantes-la-Ville",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Mantes-la-Ville (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Mantes-la-Ville : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Mantes-la-Ville s'est construite en quarante ans, des cités des années 1950 aux quartiers des Merisiers, des Plaisances et des Brouets, puis au Domaine de la Vallée, autour de la Vaucouleurs et de la gare de Mantes-Station.",
+          "Un peu moins d'un foyer sur deux y est propriétaire : en logement social ou chez un particulier, c'est au bailleur de faire traiter, et les voisins touchés doivent l'être en même temps."
+      ],
+      "proches": [
+          "Mantes-la-Jolie",
+          "Buchelay",
+          "Magnanville",
+          "Limay"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "insecticide-punaises-de-lit",
+          "cryogenie-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Je suis locataire aux Merisiers ou aux Brouets : qui paie le traitement ?", "a": "Votre bailleur. Prévenez-le par écrit avec des photos ; nous remettons un constat daté."},
+        ...FAQ_COMMUNE("à Mantes-la-Ville"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
