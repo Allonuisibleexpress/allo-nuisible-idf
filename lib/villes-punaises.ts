@@ -4188,6 +4188,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "pontoise",
+      "nom": "Pontoise",
+      "a": "à Pontoise",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Pontoise (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Pontoise : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Pontoise, capitale historique du Vexin français, domine l’Oise du haut de sa falaise : centre ancien autour de la cathédrale Saint-Maclou, maisons de faubourg, grands ensembles de Marcouville, des Louvrais et des Cordeliers, quartiers semi-ruraux de l’Hermitage et du Chou.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Cergy",
+          "Osny",
+          "Saint-Ouen-l’Aumône",
+          "Auvers-sur-Oise"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Pontoise, traitez-vous les immeubles anciens du centre ?", "a": "Oui : la vapeur sèche traite poutres, parquets et lambris sans les abîmer, et les logements voisins sont contrôlés."},
+        ...FAQ_COMMUNE("à Pontoise"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
