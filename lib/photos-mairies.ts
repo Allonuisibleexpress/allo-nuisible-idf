@@ -210,4 +210,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'gournay-sur-marne': { src: '/mairies/gournay-sur-marne.jpg', credit: "Paul Fleury", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:PFL_9747_02.JPG" },
   'coubron': { src: '/mairies/coubron.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Coubron_1.jpg" },
   'argenteuil': { src: '/mairies/argenteuil.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Argenteuil_(FR95)_-_2023-11-11_-_1.jpg" },
+  'cergy': { src: '/mairies/cergy.jpg', credit: "P.poschadel", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Cergy_(95),_mairie-%C3%A9cole_du_village,_rue_Nationale.jpg" },
 }

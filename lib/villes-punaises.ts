@@ -4043,6 +4043,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "cergy",
+      "nom": "Cergy",
+      "a": "à Cergy",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Cergy (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Cergy : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Cergy, cœur de la ville nouvelle et siège de la préfecture du Val-d’Oise, s’étend dans une boucle de l’Oise : Cergy-Village et ses fermes de pierre, Grand Centre, Saint-Christophe et l’Axe majeur, Cergy-le-Haut, résidences étudiantes et Port-Cergy.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Pontoise",
+          "Osny",
+          "Vauréal",
+          "Éragny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit-foyer-enfants",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Cergy, traitez-vous les chambres en résidence étudiante ?", "a": "Oui : nous traitons la chambre touchée et vérifions les chambres voisines avec le gestionnaire, sans fermer la résidence."},
+        ...FAQ_COMMUNE("à Cergy"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
