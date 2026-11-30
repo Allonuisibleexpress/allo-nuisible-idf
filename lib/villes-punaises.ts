@@ -2680,6 +2680,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "fontainebleau",
+      "nom": "Fontainebleau",
+      "a": "à Fontainebleau",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Fontainebleau (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Fontainebleau : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Fontainebleau, ville du château et de la forêt, réunit un centre d’immeubles anciens et d’hôtels particuliers, des logements d’étudiants autour de ses grandes écoles, des hôtels et des meublés pour les visiteurs.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Avon",
+          "Samois-sur-Seine",
+          "Bois-le-Roi",
+          "Bourron-Marlotte"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-airbnb-location-courte-duree",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Je loue un meublé touristique à Fontainebleau : que faire en cas de punaises ?", "a": "Traiter la chambre au froid entre deux séjours, inspecter les autres couchages et conserver l’attestation datée."},
+        ...FAQ_COMMUNE("à Fontainebleau"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
