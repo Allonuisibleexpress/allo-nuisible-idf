@@ -2825,6 +2825,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "claye-souilly",
+      "nom": "Claye-Souilly",
+      "a": "à Claye-Souilly",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Claye-Souilly (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Claye-Souilly : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Claye-Souilly, traversée par la RN 3, le canal de l’Ourcq et la Beuvronne, réunit six quartiers, de Claye et Souilly à Mauperthuis, Voisins et Bois-Fleuri, où six ménages sur dix possèdent leur logement.",
+          "Nous y éliminons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Mitry-Mory",
+          "Villeparisis",
+          "Annet-sur-Marne",
+          "Villevaudé"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Claye-Souilly, traitez-vous les grandes maisons de cinq pièces et plus ?", "a": "Oui : chaque chambre est inspectée, et seules celles où l’insecte se cache sont traitées ; le devis est établi gratuitement."},
+        ...FAQ_COMMUNE("à Claye-Souilly"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
