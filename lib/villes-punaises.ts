@@ -2999,6 +2999,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "noisy-le-grand",
+      "nom": "Noisy-le-Grand",
+      "a": "à Noisy-le-Grand",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Noisy-le-Grand (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Noisy-le-Grand : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Noisy-le-Grand, sur la rive gauche de la Marne, réunit le centre ancien pavillonnaire, les immeubles du Mont d’Est et du Pavé-Neuf nés avec la ville nouvelle de Marne-la-Vallée, et une vingtaine de quartiers ; trois logements sur quatre sont des appartements.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Neuilly-sur-Marne",
+          "Bry-sur-Marne",
+          "Villiers-sur-Marne",
+          "Champs-sur-Marne"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Noisy-le-Grand, intervenez-vous dans les grands ensembles du Mont d’Est ?", "a": "Oui : nous traitons le logement touché et vérifions ceux qui l’entourent, avec l’accord du bailleur ou du syndic."},
+        ...FAQ_COMMUNE("à Noisy-le-Grand"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
