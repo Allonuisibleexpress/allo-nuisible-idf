@@ -10953,3 +10953,363 @@ REFONTE_DERATISATION['ozoir-la-ferriere'] = {
   ],
   sources: [geo77('77350', "Ozoir-la-Ferrière"), insee77('77350', "Ozoir-la-Ferrière"), wiki77("Ozoir-la-Ferrière", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Mitry-Mory (30/11/2026) ──
+REFONTE_DERATISATION['mitry-mory'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "Le clocher de Saint-Martin au Bourg, le village entouré de champs vu du ciel, la gare de Mitry-Claye sur le RER B, la mairie annexe de Mitry-le-Neuf et l’église Notre-Dame-des-Saints-Anges : Mitry-Mory est une ville en trois morceaux, séparés par la plaine agricole. Souris et mulots y passent des champs aux maisons.",
+  societe: {
+    titre: "Société de dératisation à Mitry-Mory (77290) : Bourg, Mory, Acacias, Mitry-le-Neuf et plaine agricole",
+    paras: [
+      "Mitry-Mory compte **20 456 habitants** (Insee, 2023) et **8 061 logements** ; **59,5 %** des ménages sont propriétaires. Wikipédia décrit trois secteurs bien séparés : le **Bourg**, **Mory** et les **Acacias** de part et d’autre de la ligne du RER, et **Mitry-le-Neuf** avec la **Villette-aux-Aulnes**.",
+      "Entre eux, la **plaine agricole**, la ligne TGV et la Francilienne. Pour une société de dératisation : souris et mulots en bordure de champs à l’automne, jardins et vides sanitaires des pavillons, talus ferroviaires, caves des résidences.",
+      "Nos techniciens rejoignent Mitry-Mory depuis Saint-Maurice par l’A104, chaque jour. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Mitry-Mory](/punaises-de-lit/mitry-mory). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "20 456", texte: "habitants (Insee, 2023), code postal 77290.", source: insee77('77294', "Mitry-Mory") },
+    { valeur: "8 061", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77294', "Mitry-Mory") },
+    { valeur: "3", texte: "secteurs séparés par la plaine agricole (Wikipédia) : chaque quartier touche des champs.", source: wiki77("Mitry-Mory", "géographie, quartiers") },
+    { valeur: "59,5 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77294', "Mitry-Mory") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Mitry-Mory : la ville quartier par quartier",
+    intro: "De quartier en quartier, Mitry-Mory change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Bourg et Saint-Martin", texte: "Le clocher de l’**église Saint-Martin** domine le **Bourg** : maisons anciennes, granges, murs et caves. Traitement des dépendances et rebouchage des passages.", photo: { src: '/villes/mitry-mory/saint-martin.jpg', alt: "Le clocher de l’église Saint-Martin de Mitry-Mory", legende: "L’**église Saint-Martin** : maisons et dépendances du Bourg.", credit: "Pierre Poschadel", licence: "CC BY-SA 4.0", page: W + "Mitry-Mory_(77),_%C3%A9glise_Saint-Martin,_clocher,_c%C3%B4t%C3%A9_sud.jpg" } },
+      { nom: "Le Bourg entouré de champs", texte: "Vu du ciel, le **Bourg** au milieu des **champs** : après les récoltes, souris et mulots cherchent un abri chaud dans les maisons. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/mitry-mory/bourg.jpg', alt: "Vue aérienne du Bourg de Mitry-Mory entouré de champs", legende: "Le **Bourg** vu du ciel : champs aux portes des maisons.", credit: "Marcofecit", licence: "CC BY-SA 3.0", page: W + "Mitry-Mory,_le_bourg.JPG" } },
+      { nom: "La gare et les Acacias", texte: "La **gare de Mitry-Claye**, sur le RER B, et ses talus : les voies servent de couloir aux rongeurs. Résidences et pavillons des **Acacias** : postes extérieurs verrouillés.", photo: { src: '/villes/mitry-mory/gare.jpg', alt: "Les quais et le bâtiment de la gare de Mitry-Claye", legende: "La **gare de Mitry-Claye** : talus et quartiers voisins.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Mitry_Claye_Mitry_Mory_1.jpg" } },
+      { nom: "Mitry-le-Neuf", texte: "La **mairie annexe** de **Mitry-le-Neuf** : quartier de pavillons et de résidences, jardins, abris et vides sanitaires. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/mitry-mory/mitry-neuf.jpg', alt: "La mairie annexe de Mitry-le-Neuf", legende: "**Mitry-le-Neuf** : pavillons et jardins.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Mairie_Annexe_Mitry_Neuf_-_Mitry-Mory_(FR77)_-_2023-10-29_-_2.jpg" } },
+      { nom: "Notre-Dame-des-Saints-Anges", texte: "L’**église Notre-Dame-des-Saints-Anges**, ici sur une carte postale, au cœur de Mitry-le-Neuf. Autour, jardins et composts : bac fermé, pas de restes cuits. Voir [rat et compost](/blog/rat-compost).", photo: { src: '/villes/mitry-mory/saints-anges.jpg', alt: "L’église Notre-Dame-des-Saints-Anges de Mitry-le-Neuf sur une carte postale", legende: "**Notre-Dame-des-Saints-Anges** : jardins de Mitry-le-Neuf.", credit: "Ep3066", licence: "CC BY-SA 4.0", page: W + "NDdesSaintsAngesMitry.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Mitry-Mory (77290) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Mitry-Mory (77290) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris après les moissons", x: "Seuils, aérations et passages de câbles à boucher." },
+      { t: "Un rat sous l’abri de jardin", x: "Traitement des galeries et dégagement de l’abri." },
+      { t: "Des rats dans une résidence", x: "Traitement des parties communes avec le syndic." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+      { t: "Des terriers dans la pelouse", x: "Voir [trou dans le jardin](/blog/trou-dans-le-jardin)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Mitry-Mory",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Villeparisis](/deratisation/villeparisis), [Meaux](/deratisation/meaux), [Chelles](/deratisation/chelles). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Mitry-Mory ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des souris chez moi en septembre ?", a: "Les champs se vident après les récoltes : souris et mulots cherchent un abri, et un seuil mal jointé leur suffit." },
+    { q: "Propriétaire d’un pavillon, qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge ; en location, c’est le bailleur." },
+    { q: "Un mulot est-il un rat ?", a: "Non : c’est un petit rongeur des champs, aux grands yeux et grandes oreilles. Il se traite comme la souris : accès bouchés, pièges." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Mitry-Mory ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77294', "Mitry-Mory"), insee77('77294', "Mitry-Mory"), wiki77("Mitry-Mory", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Le Mée-sur-Seine (30/11/2026) ──
+REFONTE_DERATISATION['le-mee-sur-seine'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Notre-Dame-de-la-Nativité du Vieux Mée, l’étang du parc de la mairie, la passerelle de la gare au-dessus des Courtilleraies, la tour de Plein-Ciel et les coteaux de Seine peints au XIXe siècle : Le Mée-sur-Seine, accolé à Melun, réunit grands ensembles et quartiers anciens. Rats et souris y vivent dans les sous-sols et au bord du fleuve.",
+  societe: {
+    titre: "Société de dératisation à Le Mée-sur-Seine (77350) : Vieux Mée, Croix-Blanche, Courtilleraies, Plein-Ciel et coteaux",
+    paras: [
+      "Le Mée-sur-Seine compte **19 527 habitants** (Insee, 2023) et **8 801 logements** ; **48 %** des ménages sont propriétaires. D’après Wikipédia, la commune comptait en 2015 **3 793 logements sociaux**, soit **49 %** des résidences principales.",
+      "Bâtie sur les **coteaux de la Seine** et surtout sur le plateau de Brie, elle se partage entre le **Vieux Mée**, la **Croix-Blanche**, les **Courtilleraies** et **Plein-Ciel**. Pour une société de dératisation : sous-sols et locaux à déchets des grands ensembles, jardins du vieux quartier, berges.",
+      "Nos techniciens rejoignent Le Mée depuis Saint-Maurice par la N104 puis l’A5a, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit au Mée-sur-Seine](/punaises-de-lit/le-mee-sur-seine). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "19 527", texte: "habitants (Insee, 2023), code postal 77350.", source: insee77('77285', "Le Mée-sur-Seine") },
+    { valeur: "8 801", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77285', "Le Mée-sur-Seine") },
+    { valeur: "49 %", texte: "des résidences principales étaient des logements sociaux en 2015 (Wikipédia) : le bailleur traite caves et parkings.", source: wiki77("Le Mée-sur-Seine", "logement") },
+    { valeur: "48 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77285', "Le Mée-sur-Seine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Le Mée-sur-Seine : la ville quartier par quartier",
+    intro: "De quartier en quartier, Le Mée-sur-Seine change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux Mée", texte: "L’**église Notre-Dame-de-la-Nativité** marque le **Vieux Mée** : maisons anciennes, murs, jardins et caves. Traitement des caves et grilles sur les soupiraux.", photo: { src: '/villes/le-mee-sur-seine/eglise.jpg', alt: "L’église Notre-Dame-de-la-Nativité du Vieux Mée", legende: "L’**église Notre-Dame-de-la-Nativité** : maisons et caves du Vieux Mée.", credit: "Popolon", licence: "CC BY-SA 3.0", page: W + "Le_M%C3%A9e-Notre-Dame-de-la-Nativit%C3%A9.jpg" } },
+      { nom: "Le parc de la mairie", texte: "L’**étang du parc de la mairie** : eau, pelouses et canards. Le pain jeté aux oiseaux nourrit aussi le surmulot. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/le-mee-sur-seine/etang-parc.jpg', alt: "L’étang du parc de la mairie du Mée-sur-Seine", legende: "L’**étang du parc de la mairie** : ne pas nourrir les oiseaux au sol.", credit: "Popolon", licence: "CC BY-SA 3.0", page: W + "Le_M%C3%A9e-%C3%A9tang_du_parc_de_la_mairie.jpg" } },
+      { nom: "La gare et les Courtilleraies", texte: "La **passerelle de la gare** enjambe les voies vers les **Courtilleraies** : talus ferroviaires et immeubles. Un rat dans un sous-sol passe d’un bâtiment à l’autre : le bailleur traite l’ensemble.", photo: { src: '/villes/le-mee-sur-seine/gare.jpg', alt: "La passerelle de la gare du Mée et le quartier des Courtilleraies", legende: "La **gare** et les Courtilleraies : talus et sous-sols.", credit: "poudou99", licence: "CC BY-SA 3.0", page: W + "Gare_du_Mee_IMG_0255.JPG" } },
+      { nom: "Plein-Ciel", texte: "La tour et les immeubles de **Plein-Ciel** : parkings, vide-ordures, locaux à déchets. Postes verrouillés dans les parties communes, bacs fermés.", photo: { src: '/villes/le-mee-sur-seine/plein-ciel.jpg', alt: "La tour et les immeubles du quartier Plein-Ciel au Mée-sur-Seine", legende: "**Plein-Ciel** : parties communes à protéger.", credit: "Popolon", licence: "CC BY-SA 3.0", page: W + "Le_M%C3%A9e-sur-Seine.Plein_ciel.jpg" } },
+      { nom: "Les coteaux de Seine", texte: "Melun vu depuis les **coteaux du Mée**, sur un tableau du XIXe siècle. Au bord de la Seine, le surmulot creuse ses terriers et remonte vers les caves par les réseaux. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/le-mee-sur-seine/cezanne.jpg', alt: "Tableau ancien montrant Melun vu depuis Le Mée-sur-Seine", legende: "Les **coteaux de Seine** au XIXe siècle : berges du surmulot.", credit: "Paul Cézanne", licence: "Domaine public", page: W + "Melun_vu_depuis_Le_M%C3%A9e-sur-Seine,_par_Paul_C%C3%A9zanne.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Le Mée-sur-Seine (77350) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Le Mée-sur-Seine (77350) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un parking des Courtilleraies", x: "Traitement du sous-sol entier avec le bailleur." },
+      { t: "Des souris dans un appartement de Plein-Ciel", x: "Passages autour des tuyaux à boucher." },
+      { t: "Un rat dans une cave du Vieux Mée", x: "Postes verrouillés et rebouchage." },
+      { t: "Des rats près de l’étang", x: "Postes extérieurs verrouillés." },
+      { t: "Des grattements dans une cloison", x: "Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Le Mée-sur-Seine",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Melun](/deratisation/melun), [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Savigny-le-Temple](/deratisation/savigny-le-temple). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Le Mée-sur-Seine ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Locataire aux Courtilleraies, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles et traiter caves, parkings et vide-ordures." },
+    { q: "Un appartement traité suffit-il ?", a: "Pas si les sous-sols de l’immeuble restent infestés : le bailleur doit traiter les parties communes en même temps." },
+    { q: "Peut-on traiter sans raticide près d’une aire de jeux ?", a: "Oui : pièges mécaniques en boîtes verrouillées ou piège Ekomille." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Le Mée-sur-Seine ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77285', "Le Mée-sur-Seine"), insee77('77285', "Le Mée-sur-Seine"), wiki77("Le Mée-sur-Seine", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Brie-Comte-Robert (30/11/2026) ──
+REFONTE_DERATISATION['brie-comte-robert'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "La tour du château médiéval, la façade de l’église Saint-Étienne, les arcades de l’Hôtel-Dieu, l’ancien couvent des Minimes et le plan d’eau du grand parc : Brie-Comte-Robert garde un centre ancien entouré de quartiers récents. Rats et souris y trouvent caves, cours, jardins et chantiers.",
+  societe: {
+    titre: "Société de dératisation à Brie-Comte-Robert (77170) : centre historique, château, Petit Val, Moulin fleuri et Villemeneux",
+    paras: [
+      "Brie-Comte-Robert compte **19 003 habitants** (Insee, 2023) et **9 041 logements** ; **55,1 %** des ménages sont propriétaires. D’après Wikipédia, le parc est passé de **7 002 logements en 2011 à 9 001 en 2022**, et les appartements en forment désormais **62,6 %**.",
+      "Au centre, le **château**, l’**Hôtel-Dieu**, l’église et la **place du Marché** ; autour, le **Petit Val**, le **Moulin fleuri** et **Villemeneux**. Pour une société de dératisation : caves anciennes et commerces du centre, jardins, parkings des résidences récentes, chantiers.",
+      "Nos techniciens rejoignent Brie depuis Saint-Maurice par la N19, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Brie-Comte-Robert](/punaises-de-lit/brie-comte-robert). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "19 003", texte: "habitants (Insee, 2023), code postal 77170.", source: insee77('77053', "Brie-Comte-Robert") },
+    { valeur: "9 041", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77053', "Brie-Comte-Robert") },
+    { valeur: "+2 000", texte: "logements environ entre 2011 et 2022 (Wikipédia) : chantiers et réseaux neufs qui délogent les rongeurs.", source: wiki77("Brie-Comte-Robert", "logement") },
+    { valeur: "55,1 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77053', "Brie-Comte-Robert") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Brie-Comte-Robert : la ville quartier par quartier",
+    intro: "De quartier en quartier, Brie-Comte-Robert change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le château", texte: "Une **tour du château médiéval** : murs épais et abords végétalisés. Les rongeurs s’abritent dans les recoins et gagnent les maisons voisines ; rebouchage des passages et postes verrouillés.", photo: { src: '/villes/brie-comte-robert/chateau.jpg', alt: "Une tour du château médiéval de Brie-Comte-Robert", legende: "Le **château médiéval** : murs et maisons voisines.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_Brie_-_Brie-Comte-Robert_(FR77)_-_2023-09-30_-_11.jpg" } },
+      { nom: "Saint-Étienne et la place du Marché", texte: "La façade de l’**église Saint-Étienne** domine le centre et la **place du Marché** : commerces de bouche, réserves, caves. Plan de postes numérotés chez les commerçants. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/brie-comte-robert/saint-etienne.jpg', alt: "La façade occidentale de l’église Saint-Étienne de Brie-Comte-Robert", legende: "L’**église Saint-Étienne** : commerces et caves du centre.", credit: "Pierre Poschadel", licence: "CC BY-SA 4.0", page: W + "Brie-Comte-Robert_(77),_%C3%A9glise_Saint-%C3%89tienne,_fa%C3%A7ade_occidentale_1.JPG" } },
+      { nom: "L’Hôtel-Dieu", texte: "Les **arcades de l’Hôtel-Dieu** et les rues anciennes : cours, caves et maisons hautes. Le rat monte des égouts par les regards ; traitement des caves et grilles.", photo: { src: '/villes/brie-comte-robert/hotel-dieu.jpg', alt: "La façade à arcades de l’Hôtel-Dieu de Brie-Comte-Robert", legende: "L’**Hôtel-Dieu** : cours et caves des rues anciennes.", credit: "M-le-mot-dit", licence: "CC BY-SA 3.0", page: W + "BrieComteRobert_HotelDieu.JPG" } },
+      { nom: "Les Minimes et les quartiers résidentiels", texte: "L’ancien **couvent des Minimes** et, autour, des rues résidentielles : pavillons, jardins, composts. Les rats creusent sous les terrasses. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/brie-comte-robert/minimes.jpg', alt: "Le bâtiment de l’ancien couvent des Minimes à Brie-Comte-Robert", legende: "Le **couvent des Minimes** : rues résidentielles et jardins.", credit: "Luso-Tuga", licence: "CC BY-SA 3.0", page: W + "Couvent_des_Minimes.JPG" } },
+      { nom: "Le grand parc", texte: "Le **plan d’eau** du grand parc : canards, pelouses, promeneurs. Le pain jeté aux oiseaux nourrit le surmulot. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/brie-comte-robert/parc-mitterrand.jpg', alt: "Le plan d’eau du grand parc de Brie-Comte-Robert", legende: "Le **plan d’eau** du parc : pas de pain au sol.", credit: "SC Lusoense", licence: "CC BY-SA 4.0", page: W + "Parc_Francois_Mitterrand_-_Brie2.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Brie-Comte-Robert (77170) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Brie-Comte-Robert (77170) : les situations que nous traitons",
+    cas: [
+      { t: "Un commerce de la place du Marché", x: "Postes numérotés et registre." },
+      { t: "Un rat dans une cave ancienne", x: "Rebouchage et postes verrouillés." },
+      { t: "Des rats près d’un chantier", x: "Bouchage des accès des maisons voisines." },
+      { t: "Des rats dans le parking d’une résidence neuve", x: "Traitement avec le syndic." },
+      { t: "Un compost envahi", x: "Voir [rat et compost](/blog/rat-compost)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Brie-Comte-Robert",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Combs-la-Ville](/deratisation/combs-la-ville), [Ozoir-la-Ferrière](/deratisation/ozoir-la-ferriere), [Pontault-Combault](/deratisation/pontault-combault). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Brie-Comte-Robert ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les chantiers font-ils sortir les rats ?", a: "Les terrassements et travaux sur les réseaux délogent les rongeurs : les maisons voisines bouchent leurs accès." },
+    { q: "J’ai un commerce au centre : que prévoir ?", a: "Un plan de lutte avec postes numérotés, plan de localisation et registre des passages." },
+    { q: "En résidence neuve, qui paie ?", a: "Le syndic pour les parties communes ; chaque propriétaire pour son lot." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Brie-Comte-Robert ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77053', "Brie-Comte-Robert"), insee77('77053', "Brie-Comte-Robert"), wiki77("Brie-Comte-Robert", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Moissy-Cramayel (30/11/2026) ──
+REFONTE_DERATISATION['moissy-cramayel'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église du bourg et son clocher carré, le rond-point fleuri du centre, le puits des jardins de la mairie, la gare de Lieusaint-Moissy et l’obélisque dans la plaine : Moissy-Cramayel, ville de Sénart, compte autant de maisons que d’appartements. Rats et souris y passent des champs aux jardins, des réseaux aux sous-sols.",
+  societe: {
+    titre: "Société de dératisation à Moissy-Cramayel (77550) : bourg, Lugny, Marronniers, quartiers de Sénart et plaine",
+    paras: [
+      "Moissy-Cramayel compte **18 511 habitants** (Insee, 2023) et **7 314 logements** ; **55,6 %** des ménages sont propriétaires. En 2017, selon Wikipédia, la commune comptait **51,7 %** d’appartements et **47,4 %** de maisons.",
+      "Intégrée à la **ville nouvelle de Sénart**, elle a gardé son **bourg** ancien, entouré de quartiers récents comme **Lugny** et les **Marronniers**, et de la **plaine agricole**. Pour une société de dératisation : jardins et vides sanitaires, parkings des résidences, bordure des champs.",
+      "Nos techniciens rejoignent Moissy depuis Saint-Maurice par la Francilienne, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Moissy-Cramayel](/punaises-de-lit/moissy-cramayel). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "18 511", texte: "habitants (Insee, 2023), code postal 77550.", source: insee77('77296', "Moissy-Cramayel") },
+    { valeur: "7 314", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77296', "Moissy-Cramayel") },
+    { valeur: "47,4 %", texte: "des logements étaient des maisons en 2017 (Wikipédia) : jardins et vides sanitaires à protéger.", source: wiki77("Moissy-Cramayel", "logement") },
+    { valeur: "55,6 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77296', "Moissy-Cramayel") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Moissy-Cramayel : la ville quartier par quartier",
+    intro: "De quartier en quartier, Moissy-Cramayel change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le bourg", texte: "L’**église** et son clocher carré marquent le **bourg** ancien : maisons de village, murs et caves. Traitement des caves et rebouchage des passages.", photo: { src: '/villes/moissy-cramayel/eglise.jpg', alt: "L’église du bourg de Moissy-Cramayel et son clocher carré", legende: "L’**église du bourg** : caves et maisons anciennes.", credit: "François GOGLINS", licence: "CC BY-SA 4.0", page: W + "Moissy-Cramayel-FR-77-%C3%A9glise-02.jpg" } },
+      { nom: "Le centre", texte: "Le **rond-point fleuri** du centre : commerces, restaurants et résidences. Postes verrouillés dans les réserves, locaux à déchets fermés.", photo: { src: '/villes/moissy-cramayel/vue.jpg', alt: "L’église de Moissy-Cramayel vue depuis un rond-point fleuri", legende: "Le **centre** : commerces et résidences.", credit: "Wayne77", licence: "CC BY-SA 4.0", page: W + "Moissy-Cramayel-01.jpg" } },
+      { nom: "Les jardins de la mairie", texte: "Le **puits** des jardins de la mairie : massifs et pelouses. Les jardins voisins ferment leurs composts. Voir [rat et compost](/blog/rat-compost).", photo: { src: '/villes/moissy-cramayel/jardins-mairie.jpg', alt: "Le puits des jardins de la mairie de Moissy-Cramayel", legende: "Les **jardins de la mairie** : composts voisins à fermer.", credit: "François GOGLINS", licence: "CC BY-SA 4.0", page: W + "Moissy-Cramayel-FR-77-jardins_de_la_mairie-puits-01.jpg" } },
+      { nom: "La gare de Lieusaint-Moissy", texte: "La **gare de Lieusaint-Moissy**, sur le RER D, et ses talus : couloir des rongeurs. Résidences voisines : parkings et locaux à déchets à protéger.", photo: { src: '/villes/moissy-cramayel/gare.jpg', alt: "Le bâtiment de la gare de Lieusaint-Moissy", legende: "La **gare de Lieusaint-Moissy** : talus et résidences.", credit: "poudou99", licence: "CC BY-SA 3.0", page: W + "Gare_de_Lieusaint-Moissy_aIMG_9814.JPG" } },
+      { nom: "L’obélisque et la plaine", texte: "L’**obélisque** se dresse dans la **plaine** : après les récoltes, souris et mulots cherchent un abri dans les maisons voisines. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/moissy-cramayel/obelisque.jpg', alt: "L’obélisque de Moissy-Cramayel dans la plaine", legende: "L’**obélisque** dans la plaine : rongeurs des champs à l’automne.", credit: "Parisette", licence: "CC BY-SA 4.0", page: W + "Ob%C3%A9lisque,_Moissy-Cramayel_(77).jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Moissy-Cramayel (77550) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Moissy-Cramayel (77550) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris après les moissons", x: "Seuils et passages de câbles à boucher." },
+      { t: "Des rats dans le parking d’une résidence", x: "Traitement avec le bailleur ou le syndic." },
+      { t: "Un rat sous la terrasse", x: "Traitement et fermeture du vide sanitaire." },
+      { t: "Un commerce du centre", x: "Postes numérotés et registre." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Moissy-Cramayel",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Savigny-le-Temple](/deratisation/savigny-le-temple), [Combs-la-Ville](/deratisation/combs-la-ville), [Melun](/deratisation/melun). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Moissy-Cramayel ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des souris dans une maison récente ?", a: "La plaine voisine abrite souris et mulots qui cherchent un abri chaud : un passage de câble suffit à les laisser entrer." },
+    { q: "Locataire en résidence, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles et traiter les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques sécurisés, piège Ekomille sans raticide et fermeture des accès." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Moissy-Cramayel ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77296', "Moissy-Cramayel"), insee77('77296', "Moissy-Cramayel"), wiki77("Moissy-Cramayel", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Coulommiers (30/11/2026) ──
+REFONTE_DERATISATION['coulommiers'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Denys-Sainte-Foy au centre, le théâtre au bord du Grand Morin, l’ancienne prison devenue bibliothèque, les pavillons des gardes du parc des Capucins et la commanderie des Templiers : Coulommiers, au cœur de la Brie, est une ville de rivière. Le surmulot suit le Grand Morin, la souris les maisons anciennes.",
+  societe: {
+    titre: "Société de dératisation à Coulommiers (77120) : centre ancien, Theil, Vaux, Pontmoulin et bords du Grand Morin",
+    paras: [
+      "Coulommiers compte **16 374 habitants** (Insee, 2023) et **8 162 logements** ; seuls **40,8 %** des ménages sont propriétaires. D’après Wikipédia, d’anciens hameaux comme **Pontmoulin**, le **Theil**, le **Triangle** et **Vaux** font aujourd’hui partie de la ville.",
+      "La rivière du **Grand Morin** traverse le centre, où se trouvent l’hôtel de ville et le théâtre ; à l’écart, la **commanderie** fondée en 1173. Pour une société de dératisation : caves et cours du centre, berges et bras de rivière, jardins des quartiers de maisons.",
+      "Nos techniciens rejoignent Coulommiers depuis Saint-Maurice par l’A4 puis la N34, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Coulommiers](/punaises-de-lit/coulommiers). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "16 374", texte: "habitants (Insee, 2023), code postal 77120.", source: insee77('77131', "Coulommiers") },
+    { valeur: "8 162", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77131', "Coulommiers") },
+    { valeur: "1173", texte: "année de fondation de la commanderie (Wikipédia) : un bâti ancien, avec ses caves et ses murs épais.", source: wiki77("Coulommiers", "patrimoine") },
+    { valeur: "40,8 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77131', "Coulommiers") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Coulommiers : la ville quartier par quartier",
+    intro: "De quartier en quartier, Coulommiers change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre et Saint-Denys", texte: "L’**église Saint-Denys-Sainte-Foy** au centre : immeubles anciens, commerces et caves. Le rat monte des égouts par les regards ; traitement des caves et plan de postes chez les commerçants.", photo: { src: '/villes/coulommiers/eglise.jpg', alt: "L’église Saint-Denys-Sainte-Foy de Coulommiers et son clocher", legende: "L’**église Saint-Denys-Sainte-Foy** : commerces et caves du centre.", credit: "Myrabella", licence: "CC BY-SA 3.0", page: W + "Coulommiers_eglise_Saint-Denis-Sainte-Foy.jpg" } },
+      { nom: "Le théâtre et le Grand Morin", texte: "Le **théâtre** au bord du **Grand Morin** : la rivière et ses bras traversent le centre. Le surmulot vit sur les berges et remonte vers les caves par les réseaux, surtout après une crue. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/coulommiers/theatre.jpg', alt: "La façade du théâtre municipal de Coulommiers", legende: "Le **théâtre** et le Grand Morin : berges et caves riveraines.", credit: "Myrabella", licence: "CC BY-SA 3.0", page: W + "Coulommiers_theatre.jpg" } },
+      { nom: "L’ancienne prison", texte: "L’**ancienne prison**, devenue bibliothèque : murs épais et bâtiments anciens. Dans les bâtiments publics, postes verrouillés hors de portée et registre des passages.", photo: { src: '/villes/coulommiers/ancienne-prison.jpg', alt: "L’ancienne prison de Coulommiers, aujourd’hui bibliothèque", legende: "L’**ancienne prison** devenue bibliothèque.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ancienne_prison_Coulommiers_10.jpg" } },
+      { nom: "Le parc des Capucins", texte: "Les **pavillons des gardes** de l’ancien château, dans le **parc des Capucins** : pelouses et grands arbres. Ne pas nourrir les oiseaux au sol. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/coulommiers/capucins.jpg', alt: "Les pavillons des gardes de l’ancien château dans le parc des Capucins", legende: "Le **parc des Capucins** : pas de nourriture au sol.", credit: "MOSSOT", licence: "CC BY 3.0", page: W + "Coulommiers_-_Parc_des_Capucins_-979.jpg" } },
+      { nom: "La commanderie", texte: "Le **logis du commandeur** de la commanderie, fondée en 1173 : bâtiments anciens et murs épais. Autour, les rongeurs s’abritent dans les dépendances des maisons. Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons).", photo: { src: '/villes/coulommiers/commanderie.jpg', alt: "Le logis du commandeur de la commanderie des Templiers de Coulommiers", legende: "La **commanderie** : bâti ancien et dépendances voisines.", credit: "Myrabella", licence: "CC BY-SA 3.0", page: W + "Commanderie_Coulommiers_logis.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Coulommiers (77120) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Coulommiers (77120) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une cave près du Grand Morin", x: "Clapets, grilles et postes verrouillés." },
+      { t: "Un commerce du centre", x: "Postes numérotés et registre." },
+      { t: "Des souris dans une maison ancienne", x: "Passages autour des poutres et canalisations à boucher." },
+      { t: "Un rat dans une grange", x: "Traitement et rebouchage des accès." },
+      { t: "Des terriers dans le jardin", x: "Voir [trou dans le jardin](/blog/trou-dans-le-jardin)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Coulommiers",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Meaux](/deratisation/meaux), [Lagny-sur-Marne](/deratisation/lagny-sur-marne), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Coulommiers ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le Grand Morin amène-t-il des rats ?", a: "Le surmulot vit près de l’eau et circule par les égouts : les caves proches de la rivière sont les plus exposées après une crue." },
+    { q: "Locataire, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles. Signalez par écrit, photos jointes." },
+    { q: "Une ferme ou une grange peut-elle être traitée ?", a: "Oui : postes verrouillés le long des murs, pièges mécaniques et rebouchage des accès." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Coulommiers ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77131', "Coulommiers"), insee77('77131', "Coulommiers"), wiki77("Coulommiers", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}

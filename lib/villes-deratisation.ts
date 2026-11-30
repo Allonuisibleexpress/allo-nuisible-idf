@@ -4431,6 +4431,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "La forêt d’Armainvilliers amène-t-elle des lérots ?", "a": "Les maisons de lisière peuvent en accueillir dans les combles à l’automne : identification, puis fermeture des accès sous toiture."},
         ...FAQ_COMMUNE("à Ozoir-la-Ferrière"),
       ]
+    },
+  {
+      "slug": "mitry-mory",
+      "nom": "Mitry-Mory",
+      "a": "à Mitry-Mory",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Mitry-Mory (77), rats et souris",
+      "description": "Rats et souris à Mitry-Mory : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Mitry-Mory, près de 30 km² au nord-ouest du département, se partage entre le Bourg, Mory et les Acacias autour de la gare du RER B, et Mitry-le-Neuf, séparé par la plaine agricole. Souris et mulots y passent des champs aux maisons, le rat des réseaux aux jardins.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons",
+          "Bordure de la plaine agricole",
+          "Abords de la gare de Mitry-Claye",
+          "Caves des résidences"
+      ],
+      "proches": [
+          "Villeparisis",
+          "Claye-Souilly",
+          "Tremblay-en-France",
+          "Compans"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "Pourquoi des souris à Mitry-Mory après les moissons ?", "a": "La plaine agricole se vide après les récoltes : souris et mulots cherchent un abri chaud dans les maisons voisines."},
+        ...FAQ_COMMUNE("à Mitry-Mory"),
+      ]
+    },
+  {
+      "slug": "le-mee-sur-seine",
+      "nom": "Le Mée-sur-Seine",
+      "a": "au Mée-sur-Seine",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation au Mée-sur-Seine (77), rats et souris",
+      "description": "Rats et souris au Mée-sur-Seine : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Le Mée-sur-Seine, accolé à Melun, s’étend des coteaux de la Seine au plateau de Brie : Vieux Mée, Croix-Blanche, Courtilleraies, Plein-Ciel. Près d’une résidence principale sur deux est un logement social ; rats et souris y vivent dans les sous-sols et le long du fleuve.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et parkings des grands ensembles",
+          "Coteaux et bords de Seine",
+          "Jardins du Vieux Mée",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Melun",
+          "Dammarie-les-Lys",
+          "Boissise-la-Bertrand",
+          "Vert-Saint-Denis"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "Locataire au Mée, qui doit traiter les rats ?", "a": "Le bailleur : il doit louer un logement exempt de nuisibles et traiter caves, parkings et locaux à déchets."},
+        ...FAQ_COMMUNE("au Mée-sur-Seine"),
+      ]
+    },
+  {
+      "slug": "brie-comte-robert",
+      "nom": "Brie-Comte-Robert",
+      "a": "à Brie-Comte-Robert",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Brie-Comte-Robert (77), rats et souris",
+      "description": "Rats et souris à Brie-Comte-Robert : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Brie-Comte-Robert garde un centre médiéval autour du château, de l’Hôtel-Dieu et de l’église Saint-Étienne, entouré de quartiers récents : le parc de logements y a fortement augmenté depuis 2011. Rats et souris y trouvent caves anciennes, jardins et chantiers.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves du centre historique",
+          "Commerces de la place du Marché",
+          "Jardins des quartiers résidentiels",
+          "Chantiers et lotissements récents"
+      ],
+      "proches": [
+          "Combs-la-Ville",
+          "Chevry-Cossigny",
+          "Grisy-Suisnes",
+          "Servon"
+      ],
+      "guides": [
+          "rat-dans-les-murs-cloisons",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Les chantiers de Brie font-ils sortir les rats ?", "a": "Les terrassements et travaux sur les réseaux délogent les rongeurs : les maisons voisines bouchent leurs accès et signalent toute présence."},
+        ...FAQ_COMMUNE("à Brie-Comte-Robert"),
+      ]
+    },
+  {
+      "slug": "moissy-cramayel",
+      "nom": "Moissy-Cramayel",
+      "a": "à Moissy-Cramayel",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Moissy-Cramayel (77), rats et souris",
+      "description": "Rats et souris à Moissy-Cramayel : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Moissy-Cramayel, intégrée à la ville nouvelle de Sénart, a gardé son bourg ancien et compte autant de maisons que d’appartements, entre plaine agricole, quartiers récents et zones d’activités. Rats et souris y passent des champs et des réseaux aux jardins et aux sous-sols.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons",
+          "Caves et parkings des résidences",
+          "Bordure de la plaine",
+          "Abords de la gare de Lieusaint-Moissy"
+      ],
+      "proches": [
+          "Lieusaint",
+          "Savigny-le-Temple",
+          "Combs-la-Ville",
+          "Réau"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "Pourquoi des souris dans les maisons de Moissy à l’automne ?", "a": "La plaine agricole voisine abrite souris et mulots qui cherchent un abri chaud : boucher seuils, aérations et passages de câbles."},
+        ...FAQ_COMMUNE("à Moissy-Cramayel"),
+      ]
+    },
+  {
+      "slug": "coulommiers",
+      "nom": "Coulommiers",
+      "a": "à Coulommiers",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Coulommiers (77), rats et souris",
+      "description": "Rats et souris à Coulommiers : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Coulommiers, au cœur de la Brie laitière, est traversée par le Grand Morin et ses bras ; anciens hameaux comme Pontmoulin, le Theil ou Vaux font aujourd’hui partie de la ville. Le surmulot suit la rivière, la souris les maisons anciennes.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges du Grand Morin",
+          "Caves du centre ancien",
+          "Jardins des quartiers de maisons",
+          "Commerces et marché"
+      ],
+      "proches": [
+          "Mouroux",
+          "Boissy-le-Châtel",
+          "Aulnoy",
+          "Chailly-en-Brie"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "Le Grand Morin amène-t-il des rats à Coulommiers ?", "a": "Le surmulot vit près de l’eau et circule par les égouts : les caves proches de la rivière sont les plus exposées, surtout après une crue."},
+        ...FAQ_COMMUNE("à Coulommiers"),
+      ]
     }
 ]
 
