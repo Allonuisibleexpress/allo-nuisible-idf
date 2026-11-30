@@ -2767,6 +2767,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "vaires-sur-marne",
+      "nom": "Vaires-sur-Marne",
+      "a": "à Vaires-sur-Marne",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Vaires-sur-Marne (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Vaires-sur-Marne : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Vaires-sur-Marne, entre la Marne et la départementale 934, partage ses logements entre maisons et immeubles, du centre-ville au parc de l’Aulnay, des Pêcheurs au bois de Vaires et au quartier du Canal.",
+          "Nous y détruisons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Chelles",
+          "Torcy",
+          "Lagny-sur-Marne",
+          "Brou-sur-Chantereine"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "insecticide-punaises-de-lit",
+          "terre-de-diatomee-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Vaires-sur-Marne, intervenez-vous dans les immeubles du parc de l’Aulnay ?", "a": "Oui : l’appartement signalé est traité, et les logements qui le touchent sont inspectés avec l’accord du bailleur ou du syndic."},
+        ...FAQ_COMMUNE("à Vaires-sur-Marne"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

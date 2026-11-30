@@ -174,4 +174,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'montevrain': { src: '/mairies/montevrain.jpg', credit: "Thor19", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mont%C3%A9vrain_mairie.jpg" },
   'lognes': { src: '/mairies/lognes.jpg', credit: "AntonyB", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Lognes_(l%27ancien_h%C3%B4tel-de-ville_et_la_nouvelle_mairie).JPG" },
   'lieusaint': { src: '/mairies/lieusaint.jpg', credit: "Poudou99", licence: "CC BY 4.0", page: "https://commons.wikimedia.org/wiki/File:Lieusaint_-_Mairie_Bat_B_-_2019-04-17_-_IMG_0510.jpg" },
+  'vaires-sur-marne': { src: '/mairies/vaires-sur-marne.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Vaires-sur-Marne_(FR77)_-_2022-10-16_-_1.jpg" },
 }
