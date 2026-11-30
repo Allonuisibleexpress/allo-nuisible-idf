@@ -187,4 +187,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'sevran': { src: '/mairies/sevran.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Sevran_3.jpg" },
   'bondy': { src: '/mairies/bondy.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Bondy_4.jpg" },
   'rosny-sous-bois': { src: '/mairies/rosny-sous-bois.jpg', credit: "Maryanna", licence: "CC BY 2.5", page: "https://commons.wikimedia.org/wiki/File:Rosny_sous_Bois_Mairie.jpg" },
+  'la-courneuve': { src: '/mairies/la-courneuve.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_La_Courneuve_(FR93)_-_2021-12-18_-_1.jpg" },
 }

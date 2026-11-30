@@ -3318,6 +3318,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "la-courneuve",
+      "nom": "La Courneuve",
+      "a": "à La Courneuve",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à La Courneuve (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à La Courneuve : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "La Courneuve, dans la plaine de France au nord de Paris, associe un passé maraîcher et industriel à de grandes cités HLM comme les 4000, des lotissements Art déco aux Quatre-Routes, le centre autour de l’ancienne usine Mécano et, au nord, les 400 hectares du parc Georges-Valbon.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Aubervilliers",
+          "Saint-Denis",
+          "Drancy",
+          "Stains"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit",
+          "nuisibles-location-copropriete-qui-paie"
+      ],
+      "faq": [
+        {"q": "À La Courneuve, intervenez-vous dans les cités HLM ?", "a": "Oui : l’appartement touché est traité au froid ou à la vapeur, et les logements voisins sont contrôlés avec l’accord du bailleur."},
+        ...FAQ_COMMUNE("à La Courneuve"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
