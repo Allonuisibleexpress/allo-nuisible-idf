@@ -2013,6 +2013,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "saint-cyr-l-ecole",
+      "nom": "Saint-Cyr-l'École",
+      "a": "à Saint-Cyr-l'École",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Saint-Cyr-l'École (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Cyr-l'École : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Saint-Cyr-l'École, aux portes de Versailles, s'organise autour de sa grande gare, où se croisent RER C, lignes N et U et tram T13, du lycée militaire et des quartiers résidentiels qui montent vers le plateau.",
+          "Près de six foyers sur dix y louent leur logement : c'est alors au bailleur de faire traiter, et en immeuble les voisins atteints sur les mêmes jours."
+      ],
+      "proches": [
+          "Versailles",
+          "Bois-d'Arcy",
+          "Fontenay-le-Fleury",
+          "Guyancourt"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "cryogenie-punaises-de-lit",
+          "insecticide-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "J'arrive à Saint-Cyr-l'École pour mes études : comment éviter les punaises de lit ?", "a": "Inspectez le matelas et le sommier avant d'emménager, n'acceptez pas de literie d'occasion et lavez à 60 °C le linge rapporté d'un hébergement collectif."},
+        ...FAQ_COMMUNE("à Saint-Cyr-l'École"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
