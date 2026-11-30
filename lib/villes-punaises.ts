@@ -2100,6 +2100,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "la-celle-saint-cloud",
+      "nom": "La Celle-Saint-Cloud",
+      "a": "à La Celle-Saint-Cloud",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à La Celle-Saint-Cloud (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à La Celle-Saint-Cloud : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "La Celle-Saint-Cloud s'étage sur les deux versants du vallon de la Drionne : grands ensembles comme Élysée 2, quartiers de l'Étang Sec, de la Renaissance, de la Châtaigneraie et de Beauregard, domaine Saint-François-d'Assise, et vieux bourg autour de l'église.",
+          "Dans une grande résidence, l'insecte circule par les gaines et les paliers : le syndic ou le bailleur gagne à grouper les traitements des logements touchés."
+      ],
+      "proches": [
+          "Le Chesnay-Rocquencourt",
+          "Bougival",
+          "Vaucresson",
+          "Rueil-Malmaison"
+      ],
+      "guides": [
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "J'habite la résidence Élysée 2 : le syndic doit-il intervenir ?", "a": "Votre appartement reste à votre charge ; si plusieurs lots ou les parties communes sont touchés, le syndic organise un traitement groupé."},
+        ...FAQ_COMMUNE("à La Celle-Saint-Cloud"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
