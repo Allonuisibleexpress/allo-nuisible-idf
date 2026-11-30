@@ -4681,6 +4681,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "osny",
+      "nom": "Osny",
+      "a": "à Osny",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Osny (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Osny : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Osny, commune du Vexin français intégrée à l’agglomération de Cergy-Pontoise, possède son plus vaste territoire : lotissements et vieux village au sud, autour de la gare et de la Viosne, pavillons, champs et bois au nord jusqu’au hameau d’Immarmont.",
+          "Nous y traitons les punaises de lit en deux séances, par le froid, la vapeur sèche ou un insecticide homologué, avec une année de garantie."
+      ],
+      "proches": [
+          "Pontoise",
+          "Cergy",
+          "Saint-Ouen-l'Aumône",
+          "Éragny-sur-Oise"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Osny, traitez-vous toute la maison ou seulement certaines pièces ?", "a": "Toutes les chambres sont inspectées, mais seules celles où l’insecte est présent sont traitées : le prix suit ce décompte."},
+        ...FAQ_COMMUNE("à Osny"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
