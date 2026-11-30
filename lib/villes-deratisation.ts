@@ -5446,6 +5446,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Les crues de la Marne font-elles remonter les rats ?", "a": "Quand le niveau monte, le surmulot quitte berges et égouts : clapets anti-retour et regards en bon état protègent les maisons du bourg."},
         ...FAQ_COMMUNE("à Neuilly-sur-Marne"),
       ]
+    },
+  {
+      "slug": "tremblay-en-france",
+      "nom": "Tremblay-en-France",
+      "a": "à Tremblay-en-France",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Tremblay-en-France (93), rats et souris",
+      "description": "Rats et souris à Tremblay-en-France : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Tremblay-en-France s’étend de la plate-forme de Roissy au canal de l’Ourcq : Vieux-Pays entouré de champs, centre-ville, lotissements pavillonnaires du Vert-Galant et des Cottages, zone d’activités. Un logement sur deux est une maison ; le mulot passe des champs aux jardins, le rat suit le canal.",
+          "Nous traitons maisons, immeubles et locaux professionnels, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des quartiers pavillonnaires",
+          "Fermes et granges du Vieux-Pays",
+          "Entrepôts de la zone d’activités",
+          "Berges du canal de l’Ourcq"
+      ],
+      "proches": [
+          "Villepinte",
+          "Sevran",
+          "Vaujours",
+          "Villeparisis"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "Les champs de Tremblay amènent-ils des rongeurs dans les maisons ?", "a": "À la moisson et à l’automne, mulots et souris quittent les cultures pour les maisons voisines : fermer garages, combles et passages de tuyaux."},
+        ...FAQ_COMMUNE("à Tremblay-en-France"),
+      ]
+    },
+  {
+      "slug": "romainville",
+      "nom": "Romainville",
+      "a": "à Romainville",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Romainville (93), rats et souris",
+      "description": "Rats et souris à Romainville : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Romainville occupe l’extrémité de la colline de Belleville, au sous-sol de gypse longtemps exploité : centre autour de Saint-Germain-l’Auxerrois, Carnot, Bas-Pays, Grands-Champs et île de loisirs de la Corniche des forts. Rats et souris passent des talus et des jardins en pente aux caves.",
+          "Nous traitons maisons, immeubles et locaux professionnels, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Talus boisés de la Corniche des forts",
+          "Jardins en pente des pavillons",
+          "Caves des immeubles du centre",
+          "Locaux à poubelles des résidences"
+      ],
+      "proches": [
+          "Les Lilas",
+          "Bagnolet",
+          "Noisy-le-Sec",
+          "Pantin"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-dans-les-murs-cloisons",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Les talus de la Corniche des forts amènent-ils des rats ?", "a": "Les boisements abritent des terriers : les maisons et immeubles voisins gardent soupiraux, caves et composts fermés."},
+        ...FAQ_COMMUNE("à Romainville"),
+      ]
+    },
+  {
+      "slug": "villemomble",
+      "nom": "Villemomble",
+      "a": "à Villemomble",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Villemomble (93), rats et souris",
+      "description": "Rats et souris à Villemomble : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Villemomble couvre le flanc nord du plateau d’Avron, où d’anciennes carrières ont laissé place au parc de la Garenne : un ménage sur deux est propriétaire, en pavillon ou en copropriété, du centre et de l’Orangerie aux Coquetiers et aux Marnaudes. Rats et souris vivent au jardin et sous les maisons.",
+          "Nous traitons maisons, immeubles et locaux professionnels, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins et vides sanitaires des pavillons",
+          "Talus du plateau d’Avron",
+          "Caves des immeubles du centre",
+          "Abords des voies du tram-train"
+      ],
+      "proches": [
+          "Rosny-sous-Bois",
+          "Bondy",
+          "Gagny",
+          "Le Raincy"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Pourquoi des rats dans les pavillons de Villemomble ?", "a": "Jardins, composts et vides sanitaires leur offrent abri et nourriture : bacs fermés, grilles sur les soupiraux et traitement des terriers."},
+        ...FAQ_COMMUNE("à Villemomble"),
+      ]
+    },
+  {
+      "slug": "clichy-sous-bois",
+      "nom": "Clichy-sous-Bois",
+      "a": "à Clichy-sous-Bois",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Clichy-sous-Bois (93), rats et souris",
+      "description": "Rats et souris à Clichy-sous-Bois : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Clichy-sous-Bois, bâtie sur une colline de gypse, compte plus d’un quart de son territoire en bois : forêt régionale de Bondy, Fosse-Maussoin, bois de Bernouille. Grandes copropriétés et résidences du Bas-Clichy au Haut-Clichy, pavillons du Chêne-Pointu : les rongeurs passent des lisières aux sous-sols.",
+          "Nous traitons maisons, immeubles et locaux professionnels, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Sous-sols des grandes copropriétés",
+          "Lisière de la forêt de Bondy",
+          "Jardins des pavillons",
+          "Locaux à poubelles des résidences"
+      ],
+      "proches": [
+          "Livry-Gargan",
+          "Montfermeil",
+          "Coubron",
+          "Le Raincy"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "rat-mode-de-vie",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "La forêt de Bondy amène-t-elle des rongeurs ?", "a": "À l’automne, mulots et souris gagnent les immeubles et maisons de lisière : passages de tuyaux, bas de portes et soupiraux à fermer."},
+        ...FAQ_COMMUNE("à Clichy-sous-Bois"),
+      ]
+    },
+  {
+      "slug": "montfermeil",
+      "nom": "Montfermeil",
+      "a": "à Montfermeil",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Montfermeil (93), rats et souris",
+      "description": "Rats et souris à Montfermeil : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Montfermeil, sur le flanc sud du plateau de la forêt de Bondy, est une ville de maisons : six logements sur dix sont des pavillons, du centre-ville à Franceville et aux Coudreaux, avec les Bosquets près de la forêt. Le mulot et la souris passent des bois et des jardins aux maisons.",
+          "Nous traitons maisons, immeubles et locaux professionnels, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins et vides sanitaires des pavillons",
+          "Lisière de la forêt de Bondy",
+          "Sous-sols des Bosquets",
+          "Commerces du centre-ville"
+      ],
+      "proches": [
+          "Clichy-sous-Bois",
+          "Gagny",
+          "Chelles",
+          "Coubron"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "Pourquoi des souris dans les pavillons de Montfermeil à l’automne ?", "a": "Quand le froid arrive, souris et mulots quittent les bois et les jardins pour les maisons : fermer garages, combles et passages de tuyaux."},
+        ...FAQ_COMMUNE("à Montfermeil"),
+      ]
     }
 ]
 

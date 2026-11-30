@@ -13624,3 +13624,363 @@ REFONTE_DERATISATION['neuilly-sur-marne'] = {
   ],
   sources: [geo93('93050', "Neuilly-sur-Marne"), insee93('93050', "Neuilly-sur-Marne"),  wiki93("Neuilly-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Tremblay-en-France (30/11/2026) ──
+REFONTE_DERATISATION['tremblay-en-france'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Médard et sa grange aux dîmes, une ferme à pigeonnier du XVIIIe siècle, le ruisseau du Sausset entre les champs et la place du Vieux-Pays : à Tremblay-en-France, ville de pavillons entre aéroport, cultures et canal de l’Ourcq, le mulot passe des champs aux jardins. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Tremblay-en-France (93290) : Vieux-Pays, centre-ville, Cottages, Vert-Galant, zone d’activités et canal",
+    paras: [
+      "À 25 km de Paris, Tremblay-en-France compte **38 348 habitants** (Insee, 2023), **14 937 logements** et **14 174 ménages** ; **57 %** des ménages possèdent leur logement. D’après Wikipédia, un logement sur deux (**50,4 %**) est une maison.",
+      "La ville se lit du nord au sud : la **plate-forme de Roissy-Charles-de-Gaulle**, puis le **Vieux-Pays**, ancien village entouré de terres agricoles, enfin le sud urbanisé, centre-ville et lotissements pavillonnaires jusqu’au **canal de l’Ourcq**. Selon Wikipédia, la zone d’activités de Tremblay accueille une centaine d’entreprises sur 38 hectares, le long de l’A104. Pour une société de dératisation : champs, granges, entrepôts et jardins.",
+      "Nos techniciens rejoignent Tremblay-en-France depuis Saint-Maurice par l’A86, l’A3 et l’A104. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Tremblay-en-France](/punaises-de-lit/tremblay-en-france). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "38 348", texte: "habitants (Insee, 2023), code postal 93290.", source: insee93('93073', "Tremblay-en-France") },
+    { valeur: "57 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93073', "Tremblay-en-France") },
+    { valeur: "50,4 %", texte: "des logements sont des maisons (Wikipédia) : vides sanitaires, abris et composts à surveiller.", source: wiki93("Tremblay-en-France", "logement") },
+    { valeur: "38 ha", texte: "pour la zone d’activités de Tremblay (Wikipédia) : entrepôts et quais à protéger.", source: wiki93("Tremblay-en-France", "économie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Tremblay-en-France : la ville quartier par quartier",
+    intro: "De quartier en quartier, Tremblay-en-France change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Médard et le Vieux-Pays", texte: "Édifiée à partir de **1543**, l’**église Saint-Médard** est entourée des maisons de village du **Vieux-Pays**. Murs de pierre, granges et dépendances laissent passer souris et mulots : pièges, puis rebouchage au mortier et à la laine d’acier.", photo: { src: '/villes/tremblay-en-france/saint-medard.jpg', alt: "L’église Saint-Médard au Vieux-Pays de Tremblay-en-France", legende: "Le **Vieux-Pays** : maisons de village, murs de pierre.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_M%C3%A9dard_Tremblay_France_2.jpg" } },
+      { nom: "La grange aux dîmes", texte: "Accolée à l’église, la **grange aux dîmes** du XIIIe siècle entreposait la dîme prélevée sur les récoltes. Le grain a toujours attiré les rongeurs : dans les granges et remises d’aujourd’hui, sacs fermés, stockage surélevé et postes sécurisés.", photo: { src: '/villes/tremblay-en-france/grange-dimes.jpg', alt: "La grange aux dîmes fortifiée de Tremblay-en-France", legende: "La **grange aux dîmes** : grain et remises, rongeurs attirés.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Grange_D%C3%AEmes_Tremblay_France_2.jpg" } },
+      { nom: "Une ferme du XVIIIe siècle", texte: "Avec son **porche surmonté d’un pigeonnier**, cette ferme rappelle que le nord de Tremblay est resté agricole. Dans les longères transformées en logements, combles et greniers attirent souris et lérots à l’automne. Voir [lérot au grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/tremblay-en-france/ferme.jpg', alt: "Une ferme du XVIIIe siècle avec porche à pigeonnier à Tremblay-en-France", legende: "La **ferme à pigeonnier** : combles et greniers à fermer.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Tremblay-en-France_-_Ferme_Zaffani.jpg" } },
+      { nom: "Le Sausset entre les champs", texte: "Le **Sausset**, petit ruisseau qui prend sa source sur la commune, traverse les champs avant de rejoindre la Morée. Le mulot vit dans les cultures ; à la moisson, il gagne les jardins et les garages voisins. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/tremblay-en-france/sausset.jpg', alt: "Le ruisseau du Sausset entre les champs de Tremblay-en-France", legende: "Le **Sausset** : champs voisins, mulots à la moisson.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Tremblay-en-France_-_le_Sausset_01.jpg" } },
+      { nom: "La place du Vieux-Pays", texte: "Sur ce panoramique, la **place du Vieux-Pays**, entre maisons de village et clocher. Ce cœur ancien sépare l’aéroport du reste de la ville ; plus au sud, les pavillons des Cottages et du Vert-Galant ont vides sanitaires et soupiraux à griller. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/tremblay-en-france/vieux-pays.jpg', alt: "Vue panoramique de la place du Vieux-Pays à Tremblay-en-France", legende: "La **place du Vieux-Pays** : et plus au sud, les pavillons.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Tremblay-en-France_-_Vieux-Pays_panoramique_01.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Tremblay-en-France (93290) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Tremblay-en-France (93290) : les situations que nous traitons",
+    cas: [
+      { t: "Des mulots dans un garage près des champs", x: "Pièges, bas de porte et passages de tuyaux fermés." },
+      { t: "Des souris dans une longère du Vieux-Pays", x: "Pièges, rebouchage des murs de pierre, combles vérifiés." },
+      { t: "Des rats sous un pavillon du Vert-Galant", x: "Traitement des galeries, grilles sur les soupiraux." },
+      { t: "Des rongeurs dans un entrepôt de la zone d’activités", x: "Plan de postes autour du bâtiment, quais et bas de portes fermés, registre." },
+      { t: "Des rats dans un jardin près du canal", x: "Traitement des terriers, compost fermé, regards vérifiés." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Tremblay-en-France",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Villepinte](/deratisation/villepinte), [Sevran](/deratisation/sevran), [Aulnay-sous-Bois](/deratisation/aulnay-sous-bois). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Tremblay-en-France ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les champs de Tremblay amènent-ils des rongeurs ?", a: "À la moisson et à l’automne, mulots et souris quittent les cultures pour les maisons voisines : fermer garages, combles et passages de tuyaux." },
+    { q: "Une entreprise de la zone d’activités doit-elle faire dératiser ?", a: "Tout local qui stocke des denrées ou des emballages doit maîtriser les nuisibles : un plan de postes suivi, avec registre, y répond." },
+    { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Tremblay-en-France ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93073', "Tremblay-en-France"), insee93('93073', "Tremblay-en-France"),  wiki93("Tremblay-en-France", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Romainville (30/11/2026) ──
+REFONTE_DERATISATION['romainville'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église néoclassique Saint-Germain-l’Auxerrois, la rotonde du Trianon, Saint-Luc-des-Grands-Champs, le souvenir de l’ancien château et les talus boisés de la Corniche des forts : à Romainville, ville de pentes sur un sous-sol de gypse, rats et souris passent des talus aux caves. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Romainville (93230) : centre, Carnot, Bas-Pays, Grands-Champs et Corniche des forts",
+    paras: [
+      "À 3 km à l’est de Paris, Romainville compte **37 152 habitants** (Insee, 2023), **15 532 logements** et **14 684 ménages** ; **41,1 %** des ménages possèdent leur logement. Sur **3,44 km²**, la densité dépasse **10 000 habitants au km²**.",
+      "La ville occupe l’extrémité orientale de la **colline de Belleville** et descend vers Bobigny et Noisy-le-Sec. Son sous-sol de **gypse** a été exploité pendant des décennies, selon Wikipédia, avant que les anciennes carrières ne deviennent l’île de loisirs de la **Corniche des forts**. Pour une société de dératisation : talus boisés, jardins en pente et caves.",
+      "Nos techniciens rejoignent Romainville depuis Saint-Maurice par le périphérique et l’A3. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit à Romainville](/punaises-de-lit/romainville). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "37 152", texte: "habitants (Insee, 2023), code postal 93230.", source: insee93('93063', "Romainville") },
+    { valeur: "15 532", texte: "logements (Insee, 2023) : caves et locaux à déchets à protéger.", source: insee93('93063', "Romainville") },
+    { valeur: "41,1 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, le bailleur fait dératiser.", source: insee93('93063', "Romainville") },
+    { valeur: "20 ha", texte: "de boisement fermé au public sur la Corniche des forts (Wikipédia) : des talus où les rongeurs creusent.", source: wiki93("Romainville", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Romainville : la ville quartier par quartier",
+    intro: "De quartier en quartier, Romainville change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Germain-l’Auxerrois et le centre", texte: "De style **néoclassique**, l’**église Saint-Germain-l’Auxerrois** donne au **centre-ville** son allure de bourg, près de la mairie de 1873. Petites maisons, immeubles et commerces partagent caves et arrière-cours : pièges, rebouchage et plan de postes.", photo: { src: '/villes/romainville/saint-germain.jpg', alt: "La façade néoclassique de l’église Saint-Germain-l’Auxerrois de Romainville", legende: "Le **centre** : caves et arrière-cours partagées.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_Germain_Auxerrois_-_Romainville_(FR93)_-_2020-10-17_-_1.jpg" } },
+      { nom: "Le Trianon et les commerces", texte: "Ouvert en **1929** et reconstruit en **1953**, **Le Trianon** affiche une façade de style « paquebot ». Autour, restaurants et commerces de bouche tiennent un plan de postes, avec registre et attestation. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/romainville/trianon.jpg', alt: "La rotonde de style paquebot du cinéma Le Trianon à Romainville", legende: "Le **Trianon** : commerces voisins, plan de postes.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Cin%C3%A9ma_Trianon_Romainville_1.jpg" } },
+      { nom: "Saint-Luc-des-Grands-Champs", texte: "Construite en **1933** en béton et brique, l’**église Saint-Luc-des-Grands-Champs** est restée inachevée. Le quartier, urbanisé à cette époque, garde pavillons et petits immeubles : vides sanitaires et soupiraux à griller. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/romainville/saint-luc.jpg', alt: "L’église Saint-Luc-des-Grands-Champs de Romainville, en brique et béton", legende: "Les **Grands-Champs** : pavillons, soupiraux à griller.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_Luc_-_Romainville_(FR93)_-_2021-01-07_-_4.jpg" } },
+      { nom: "L’ancien château et son square", texte: "Bâti en **1630**, le **château de Romainville** a vu son parc creusé par les carrières de gypse ; démoli en 2017, il a laissé place à un square. Les immeubles voisins, en pente, ont des caves où l’humidité et les fissures facilitent le passage des rats : rebouchage et traitement du sous-sol.", photo: { src: '/villes/romainville/chateau.jpg', alt: "Le château de Romainville en ruine avant sa démolition", legende: "L’**ancien château** : caves en pente, fissures à reboucher.", credit: "Parisette", licence: "Domaine public", page: W + "Ch%C3%A2teau_de_Romainville.JPG" } },
+      { nom: "La Corniche des forts", texte: "Sur les anciennes carrières, l’**île de loisirs de la Corniche des forts** a ouvert en **2021** ; un boisement de 20 hectares reste fermé pour préserver la faune. Ces talus abritent des terriers : maisons et immeubles voisins gardent soupiraux, caves et composts fermés. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/romainville/corniche.jpg', alt: "Les talus boisés de la promenade de la Corniche des forts à Romainville", legende: "La **Corniche des forts** : talus boisés, terriers voisins.", credit: "VVVCFFrance", licence: "CC0", page: W + "Partie_nord_de_la_promenade_%C3%A9cologique_de_la_Corniche_des_forts._Vue_sur_la_partie_sanctuaris%C3%A9ee.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Romainville (93230) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Romainville (93230) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un jardin près de la Corniche des forts", x: "Traitement des terriers, compost fermé, grilles sur les soupiraux." },
+      { t: "Des rats dans la cave d’un immeuble du centre", x: "Traitement de tout le sous-sol avec le syndic, rebouchage des fissures." },
+      { t: "Des souris dans un pavillon des Grands-Champs", x: "Pièges, colmatage des passages de tuyaux." },
+      { t: "Un restaurant près du Trianon", x: "Plan de postes, registre et attestation." },
+      { t: "Des rongeurs au local à poubelles d’une résidence", x: "Traitement, porte et grilles d’aération vérifiées." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Romainville",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Les Lilas](/deratisation/les-lilas), [Bagnolet](/deratisation/bagnolet), [Noisy-le-Sec](/deratisation/noisy-le-sec), [Pantin](/deratisation/pantin). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Romainville ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les talus de la Corniche des forts amènent-ils des rats ?", a: "Les boisements abritent des terriers : les maisons et immeubles voisins gardent soupiraux, caves et composts fermés." },
+    { q: "Les anciennes carrières de gypse posent-elles problème ?", a: "Les rats ne vivent pas dans les carrières, mais dans les talus, jardins et caves : ce sont ces accès qu’il faut fermer." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Romainville ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93063', "Romainville"), insee93('93063', "Romainville"),  wiki93("Romainville", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Villemomble (30/11/2026) ──
+REFONTE_DERATISATION['villemomble'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Louis et son campanile, le château seigneurial, Notre-Dame-d’Espérance dans une rue de pavillons, le parc de la Garenne sur d’anciennes carrières et les grands arbres du parc Jean-Mermoz : à Villemomble, ville de maisons sur le flanc du plateau d’Avron, rats et souris vivent au jardin. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Villemomble (93250) : centre et Orangerie, Coquetiers, parc Carette, Église, Avron et Marnaudes",
+    paras: [
+      "À 14 km à l’est de Paris, Villemomble compte **29 795 habitants** (Insee, 2023), **13 546 logements** et **12 431 ménages** ; un sur deux (**50,2 %**) possède son logement, en pavillon ou en copropriété.",
+      "La commune couvre le **flanc nord du plateau d’Avron** et s’étend jusqu’aux voies du tram-train. D’après Wikipédia, le **parc de la Garenne** a été aménagé sur d’anciennes carrières, dont les rues voisines gardent le souvenir. Sept quartiers, du **centre** et de l’**Orangerie** aux **Coquetiers** et aux **Marnaudes**. Pour une société de dératisation : jardins, talus et vides sanitaires.",
+      "Nos techniciens rejoignent Villemomble depuis Saint-Maurice par l’A86 et l’ex-nationale 302. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Villemomble](/punaises-de-lit/villemomble). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "29 795", texte: "habitants (Insee, 2023), code postal 93250.", source: insee93('93077', "Villemomble") },
+    { valeur: "50,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93077', "Villemomble") },
+    { valeur: "13 546", texte: "logements (Insee, 2023) : pavillons et copropriétés.", source: insee93('93077', "Villemomble") },
+    { valeur: "7", texte: "quartiers selon Wikipédia, du centre aux Marnaudes : pentes, jardins et immeubles.", source: wiki93("Villemomble", "géographie, quartiers") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Villemomble : la ville quartier par quartier",
+    intro: "De quartier en quartier, Villemomble change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Saint-Louis", texte: "Inaugurée en **1901** et dotée en 1926 d’un campanile qui domine la ville, l’**église Saint-Louis** marque le quartier de l’**Église**. Maisons de ville et petits collectifs y partagent caves et jardinets : traitement du sous-sol, rebouchage des passages.", photo: { src: '/villes/villemomble/saint-louis.jpg', alt: "Le porche de l’église Saint-Louis de Villemomble", legende: "Le quartier de l’**Église** : caves et jardinets.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_Louis_Villemomble_5.jpg" } },
+      { nom: "Le château seigneurial", texte: "Bâti à la fin du XVIIIe siècle, le **château seigneurial** a été offert à la commune en 1875 ; restauré en 2007, il accueille des activités culturelles. Les bâtiments anciens à voûtes et caves se protègent comme les maisons : soupiraux grillagés, joints refaits.", photo: { src: '/villes/villemomble/chateau.jpg', alt: "Le château seigneurial de Villemomble restauré, vu de haut", legende: "Le **château seigneurial** : voûtes et caves anciennes.", credit: "Mairie de Villemomble", licence: "CC BY-SA 3.0", page: W + "Ch%C3%A2teau_seigneurial_de_Villemomble_en_2012,_apr%C3%A8s_r%C3%A9novation.jpg" } },
+      { nom: "Notre-Dame-d’Espérance et les pavillons", texte: "Longue façade de brique et pignons à colombages : l’**église Notre-Dame-d’Espérance** s’insère dans une rue pavillonnaire. Sous ces maisons, vides sanitaires et garages sont les points d’entrée : grilles et traitement des galeries. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/villemomble/notre-dame-esperance.jpg', alt: "L’église de brique Notre-Dame-d’Espérance à Villemomble", legende: "Les **pavillons** : vides sanitaires et garages.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Notre-Dame_Esp%C3%A9rance_Villemomble_5.jpg" } },
+      { nom: "Le parc de la Garenne", texte: "Rue de la Carrière, le **parc de la Garenne** surplombe la ville, sur d’anciennes carrières. Massifs et talus abritent des terriers ; les jardins voisins voient passer les rongeurs : composts fermés, graines d’oiseaux hors du sol. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/villemomble/garenne.jpg', alt: "Les massifs fleuris du parc de la Garenne à Villemomble", legende: "La **Garenne** : talus et massifs, jardins voisins.", credit: "Mairie de Villemomble", licence: "CC BY-SA 3.0", page: W + "Le_parc_de_la_Garenne,_rue_de_la_Carri%C3%A8re..JPG" } },
+      { nom: "Le parc Jean-Mermoz", texte: "Au 118 de la Grande-Rue, le **parc Jean-Mermoz** aligne ses grands arbres au cœur d’un quartier de maisons. Pain jeté aux oiseaux et poubelles débordantes attirent les rats la nuit. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/villemomble/mermoz.jpg', alt: "Les grands arbres du parc Jean-Mermoz à Villemomble", legende: "Le **parc Jean-Mermoz** : pain jeté, rats la nuit.", credit: "Mairie de Villemomble", licence: "CC BY-SA 3.0", page: W + "Le_parc_Jean_Mermoz,_118,_Grande_Rue..JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Villemomble (93250) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Villemomble (93250) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats sous un pavillon des Coquetiers", x: "Traitement des galeries, grilles sur les soupiraux." },
+      { t: "Un rat dans le compost d’un jardin du plateau d’Avron", x: "Bac fermé, traitement des terriers." },
+      { t: "Des souris dans une maison du centre", x: "Pièges, colmatage des passages de tuyaux." },
+      { t: "Des rongeurs dans une copropriété des Marnaudes", x: "Traitement de la cave et du local à poubelles avec le syndic." },
+      { t: "Un commerce de la Grande-Rue", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Villemomble",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Rosny-sous-Bois](/deratisation/rosny-sous-bois), [Bondy](/deratisation/bondy), [Gagny](/deratisation/gagny), [Neuilly-sur-Marne](/deratisation/neuilly-sur-marne). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Villemomble ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rats dans les pavillons de Villemomble ?", a: "Jardins, composts et vides sanitaires leur offrent abri et nourriture : bacs fermés, grilles sur les soupiraux et traitement des terriers." },
+    { q: "Les anciennes carrières attirent-elles les rongeurs ?", a: "Ce sont les talus et les jardins qui les abritent, pas les carrières : fermer les accès sous les maisons suffit en général." },
+    { q: "Je suis propriétaire : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Villemomble ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93077', "Villemomble"), insee93('93077', "Villemomble"),  wiki93("Villemomble", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Clichy-sous-Bois (30/11/2026) ──
+REFONTE_DERATISATION['clichy-sous-bois'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Denis et son clocher à lanterne, l’orangerie du parc de la mairie, les allées de la forêt de Bondy, le tram-train T4 et la chapelle Notre-Dame-des-Anges : à Clichy-sous-Bois, ville de bois et de grandes copropriétés, les rongeurs passent des lisières aux sous-sols. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Clichy-sous-Bois (93390) : Bas-Clichy, Chêne-Pointu, la Forestière, Bois du Temple et Haut-Clichy",
+    paras: [
+      "À 11 km des portes de Paris, Clichy-sous-Bois compte **29 354 habitants** (Insee, 2023), **9 398 logements** et **8 821 ménages** ; un ménage sur trois (**33,9 %**) possède son logement. D’après Wikipédia, plus de trois logements sur quatre sont des appartements.",
+      "La ville est bâtie sur une **colline de gypse** et compte **110 hectares boisés sur 413** : forêt régionale de **Bondy**, parc de la **Fosse-Maussoin**, ancienne carrière de gypse, bois de Bernouille et parc de la mairie. Entre 1954 et 1972, de grandes copropriétés puis des résidences sociales ont été construites du **Bas-Clichy** au **Haut-Clichy**. Pour une société de dératisation : lisières, sous-sols et locaux à déchets.",
+      "Nos techniciens rejoignent Clichy-sous-Bois depuis Saint-Maurice par l’A86 et l’A3. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit à Clichy-sous-Bois](/punaises-de-lit/clichy-sous-bois). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "29 354", texte: "habitants (Insee, 2023), code postal 93390.", source: insee93('93014', "Clichy-sous-Bois") },
+    { valeur: "33,9 %", texte: "des ménages sont propriétaires (Insee, 2023) : en copropriété, le syndic fait traiter les parties communes.", source: insee93('93014', "Clichy-sous-Bois") },
+    { valeur: "110 ha", texte: "boisés sur les 413 de la commune (Wikipédia) : des lisières d’où souris et mulots gagnent les bâtiments.", source: wiki93("Clichy-sous-Bois", "géographie") },
+    { valeur: "9 398", texte: "logements (Insee, 2023) : caves, parkings et locaux à poubelles à protéger.", source: insee93('93014', "Clichy-sous-Bois") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Clichy-sous-Bois : la ville quartier par quartier",
+    intro: "De quartier en quartier, Clichy-sous-Bois change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La forêt régionale de Bondy", texte: "Fragment de l’ancienne **forêt de Bondy**, le grand massif boisé couvre une partie de la colline. À l’automne, mulots et souris quittent les sous-bois pour les maisons et immeubles de lisière : passages de tuyaux, bas de portes et soupiraux à fermer. Voir [lérot au grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/clichy-sous-bois/foret-bondy.jpg', alt: "Une allée de la forêt régionale de Bondy à Clichy-sous-Bois en automne", legende: "La **forêt de Bondy** : lisières, rongeurs à l’automne.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "For%C3%AAt_R%C3%A9gionale_Bondy_-_Clichy-sous-Bois_(FR93)_-_2020-12-12_-_6.jpg" } },
+      { nom: "L’église Saint-Denis et le cœur ancien", texte: "Avec son clocher à lanterne, l’**église Saint-Denis** marque le cœur ancien de la commune. Les quelques maisons de bourg qui l’entourent ont murs de pierre et caves : pièges, puis rebouchage des joints au mortier.", photo: { src: '/villes/clichy-sous-bois/saint-denis.jpg', alt: "L’église Saint-Denis de Clichy-sous-Bois et son clocher", legende: "Le **cœur ancien** : maisons de bourg, joints à reboucher.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_Denis_Clichy_Bois_2.jpg" } },
+      { nom: "L’orangerie et le parc de la mairie", texte: "Élevée à partir de **1740**, l’**orangerie** borde le parc de l’hôtel de ville, un château devenu mairie en 1930 ; l’ensemble est classé monument historique. Pique-niques et pain jeté aux oiseaux attirent les rats en lisière. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/clichy-sous-bois/orangerie.jpg', alt: "L’orangerie Louis XVI du parc de la mairie de Clichy-sous-Bois", legende: "Le **parc de la mairie** : pain jeté, rats en lisière.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Orangerie_-_Clichy-sous-Bois_(FR93)_-_2025-09-26_-_1.jpg" } },
+      { nom: "Le tram-train T4 et le Haut-Clichy", texte: "Le **T4** dessert la ville jusqu’à la station Clichy-Montfermeil. Autour de ses arrêts, tours et barres des grandes copropriétés : caves, parkings et vide-ordures se traitent avec le syndic, sur tout le sous-sol, sans quoi les rats passent d’un bâtiment à l’autre.", photo: { src: '/villes/clichy-sous-bois/tramway.jpg', alt: "Le tram-train T4 près de la station Romain-Rolland à Clichy-sous-Bois", legende: "Le **Haut-Clichy** : sous-sols à traiter avec le syndic.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Rame_SNCF_Class_U_53700_Ligne_4_Tramway_pr%C3%A8s_Station_Romain_Rolland_-_Clichy_Bois_-_2020-08-22_-_3.jpg" } },
+      { nom: "La chapelle Notre-Dame-des-Anges", texte: "Bâtie entre **1650 et 1660**, reconstruite vers 1808 et coiffée d’une coupole en 1865, la **chapelle Notre-Dame-des-Anges** se cache à l’orée du bois. Les pavillons voisins ont jardins et vides sanitaires : grilles sur les soupiraux, compost fermé. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/clichy-sous-bois/notre-dame-anges.jpg', alt: "La chapelle Notre-Dame-des-Anges et sa coupole à Clichy-sous-Bois", legende: "**Notre-Dame-des-Anges** : pavillons de lisière.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Chapelle_Notre_Dame_Anges_-_Clichy-sous-Bois_(FR93)_-_2022-11-13_-_2.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Clichy-sous-Bois (93390) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Clichy-sous-Bois (93390) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au sous-sol d’une grande copropriété", x: "Traitement de tous les bâtiments avec le syndic, vide-ordures compris." },
+      { t: "Des souris dans un appartement en lisière du bois", x: "Pièges, colmatage des passages de tuyaux et des gaines." },
+      { t: "Des rats sous un pavillon du Chêne-Pointu", x: "Traitement des galeries, grilles sur les soupiraux." },
+      { t: "Des rongeurs dans un local à poubelles du Bas-Clichy", x: "Traitement, porte et grilles d’aération vérifiées." },
+      { t: "Un commerce près du tram-train", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Clichy-sous-Bois",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Livry-Gargan](/deratisation/livry-gargan), [Montfermeil](/deratisation/montfermeil), [Gagny](/deratisation/gagny). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Clichy-sous-Bois ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt de Bondy amène-t-elle des rongeurs ?", a: "À l’automne, mulots et souris gagnent les immeubles et maisons de lisière : passages de tuyaux, bas de portes et soupiraux à fermer." },
+    { q: "En copropriété, qui organise la dératisation ?", a: "Le syndic, pour les caves, parkings et locaux à poubelles : un traitement de tout le sous-sol, sinon les rats passent d’un bâtiment à l’autre." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Clichy-sous-Bois ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93014', "Clichy-sous-Bois"), insee93('93014', "Clichy-sous-Bois"),  wiki93("Clichy-sous-Bois", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Montfermeil (30/11/2026) ──
+REFONTE_DERATISATION['montfermeil'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Pierre-Saint-Paul, le moulin de Sempin, le château des Cèdres, les banquettes de pierre de l’arboretum et la maison de l’Horloge : à Montfermeil, ville de pavillons sur le plateau de la forêt de Bondy, souris et mulots passent des bois et des jardins aux maisons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Montfermeil (93370) : centre-ville, Franceville, les Coudreaux, les Bosquets et forêt de Bondy",
+    paras: [
+      "À 15 km à l’est de Paris, Montfermeil compte **28 703 habitants** (Insee, 2023), **10 332 logements** et **10 044 ménages** ; **58,5 %** des ménages possèdent leur logement. D’après Wikipédia, six logements sur dix (**59,7 %**) sont des maisons individuelles.",
+      "Posée sur le flanc sud du plateau qui porte la **forêt de Bondy**, la commune monte de 62 à 117 mètres et ne compte aucun cours d’eau, selon Wikipédia. Elle se partage en quatre secteurs : le **centre-ville**, les **Bosquets** près de la forêt, les **Coudreaux** vers Chelles et **Franceville** vers Gagny. Pour une société de dératisation : jardins, lisières et vides sanitaires d’abord.",
+      "Nos techniciens rejoignent Montfermeil depuis Saint-Maurice par l’A86 et l’A3. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Montfermeil](/punaises-de-lit/montfermeil). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "28 703", texte: "habitants (Insee, 2023), code postal 93370.", source: insee93('93047', "Montfermeil") },
+    { valeur: "58,5 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93047', "Montfermeil") },
+    { valeur: "59,7 %", texte: "des logements sont des maisons individuelles (Wikipédia) : vides sanitaires, garages et composts à surveiller.", source: wiki93("Montfermeil", "logement") },
+    { valeur: "11 ha", texte: "pour l’arboretum inauguré en 2007 (Wikipédia) : une ville verte où les rongeurs trouvent abri.", source: wiki93("Montfermeil", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Montfermeil : la ville quartier par quartier",
+    intro: "De quartier en quartier, Montfermeil change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Pierre-Saint-Paul et le centre", texte: "Avec son clocher carré, l’**église Saint-Pierre-Saint-Paul** domine le **centre-ville**, où l’ancien étang des Sept-Îles a laissé place à un centre commercial dans les années 1960. Commerces et réserves tiennent un plan de postes. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/montfermeil/saint-pierre.jpg', alt: "L’église Saint-Pierre-Saint-Paul de Montfermeil et son clocher", legende: "Le **centre-ville** : commerces et réserves.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saints_Pierre_Paul_-_Montfermeil_(FR93)_-_2022-10-23_-_3.jpg" } },
+      { nom: "Le moulin de Sempin", texte: "De la dizaine de moulins que comptait la ville, seul le **moulin de Sempin** subsiste, remis en activité. Grain et farine ont toujours attiré les rongeurs : dans les remises et garages d’aujourd’hui, sacs fermés et stockage surélevé.", photo: { src: '/villes/montfermeil/moulin.jpg', alt: "Le moulin à vent de Sempin à Montfermeil", legende: "Le **moulin de Sempin** : grain et remises.", credit: "Maryanna", licence: "CC BY 2.5", page: W + "Montfermeil_Moulin.jpg" } },
+      { nom: "Le château des Cèdres", texte: "Bâti au XVIIe siècle, le **château des Cèdres** est entouré de jardins. Les grandes maisons anciennes du secteur ont caves, combles et dépendances : souris et lérots y entrent à l’automne. Voir [lérot au grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/montfermeil/cedres.jpg', alt: "La façade du château des Cèdres à Montfermeil", legende: "Le **château des Cèdres** : combles et dépendances.", credit: "Ville de Montfermeil", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_des_C%C3%A8dres_de_Montfermeil.JPG" } },
+      { nom: "L’arboretum", texte: "Inauguré en **2007**, l’**arboretum** déploie sur 11 hectares des arbres du monde entier. Pelouses et massifs voisins des pavillons : graines, fruits tombés et composts nourrissent les rongeurs. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/montfermeil/arboretum.jpg', alt: "Les pelouses en gradins de l’arboretum de Montfermeil", legende: "L’**arboretum** : jardins voisins, composts à fermer.", credit: "Ville de Montfermeil", licence: "CC BY-SA 4.0", page: W + "Parc_Arboretum_de_Montfermeil.JPG" } },
+      { nom: "Le musée du Travail", texte: "Installé dans la **maison de l’Horloge**, le **musée du Travail** expose outils et machines agricoles d’autrefois. Autour, pavillons et jardins : vides sanitaires, garages et soupiraux sont les points d’entrée, que nous fermons par des grilles. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/montfermeil/musee-travail.jpg', alt: "La maison de l’Horloge qui abrite le musée du Travail de Montfermeil", legende: "Le **musée du Travail** : pavillons voisins.", credit: "Ville de Montfermeil", licence: "CC BY-SA 4.0", page: W + "Mus%C3%A9e_du_Travail_de_Montfermeil.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Montfermeil (93370) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Montfermeil (93370) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans un pavillon près de la forêt", x: "Pièges, colmatage des passages, garage et combles fermés." },
+      { t: "Des rats sous une maison de Franceville", x: "Traitement des galeries, grilles sur les soupiraux." },
+      { t: "Un rat dans le compost d’un jardin des Coudreaux", x: "Bac fermé, traitement des terriers." },
+      { t: "Des rongeurs aux Bosquets", x: "Traitement de la cave et du local à poubelles avec le bailleur." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montfermeil",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Clichy-sous-Bois](/deratisation/clichy-sous-bois), [Gagny](/deratisation/gagny), [Chelles](/deratisation/chelles), [Livry-Gargan](/deratisation/livry-gargan). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Montfermeil ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des souris dans les pavillons à l’automne ?", a: "Quand le froid arrive, souris et mulots quittent bois et jardins pour les maisons : fermer garages, combles et passages de tuyaux." },
+    { q: "Montfermeil n’a pas de cours d’eau : y a-t-il des rats ?", a: "Oui : le surmulot vit aussi dans les égouts, les jardins et les vides sanitaires. Composts fermés et soupiraux grillagés." },
+    { q: "Je suis propriétaire : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Montfermeil ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93047', "Montfermeil"), insee93('93047', "Montfermeil"),  wiki93("Montfermeil", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
