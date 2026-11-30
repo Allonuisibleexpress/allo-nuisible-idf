@@ -2390,6 +2390,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "lagny-sur-marne",
+      "nom": "Lagny-sur-Marne",
+      "a": "à Lagny-sur-Marne",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Lagny-sur-Marne (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Lagny-sur-Marne : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Lagny-sur-Marne, ancienne ville de foire sur la Marne, garde son centre médiéval autour de l’abbatiale Notre-Dame-des-Ardents et de l’hôtel de ville installé dans l’ancienne abbaye, avec des quartiers résidentiels sur les coteaux.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Thorigny-sur-Marne",
+          "Montévrain",
+          "Saint-Thibault-des-Vignes",
+          "Pomponne"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "Les immeubles anciens du centre de Lagny se traitent-ils différemment ?", "a": "Oui : leurs planchers et boiseries sont traités à la vapeur sèche, qui ne mouille pas le bois."},
+        ...FAQ_COMMUNE("à Lagny-sur-Marne"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
