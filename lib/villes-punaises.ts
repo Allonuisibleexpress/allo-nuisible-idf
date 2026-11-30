@@ -3927,6 +3927,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "vaujours",
+      "nom": "Vaujours",
+      "a": "à Vaujours",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Vaujours (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Vaujours : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Vaujours, sur le coteau qui domine la plaine de France à la limite de la Seine-et-Marne, est une petite ville où un ménage sur deux est propriétaire : centre autour de l’église Saint-Nicolas et du château devenu lycée horticole, quartiers du Vert-Galant, de Fénelon et des Marlières, ancienne route nationale 3.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Livry-Gargan",
+          "Sevran",
+          "Coubron",
+          "Villepinte"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-reviennent-apres-traitement"
+      ],
+      "faq": [
+        {"q": "À Vaujours, traitez-vous les pavillons du Vert-Galant et des Marlières ?", "a": "Oui : chaque chambre est inspectée, puis seules celles où l’insecte se cache sont traitées, au froid ou à la vapeur sèche."},
+        ...FAQ_COMMUNE("à Vaujours"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

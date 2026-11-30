@@ -206,4 +206,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'villetaneuse': { src: '/mairies/villetaneuse.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Villetaneuse_1.jpg" },
   'dugny': { src: '/mairies/dugny.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Dugny_3.jpg" },
   'l-ile-saint-denis': { src: '/mairies/l-ile-saint-denis.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_%C3%8Ele_St_Denis_1.jpg" },
+  'vaujours': { src: '/mairies/vaujours.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Vaujours_4.jpg" },
 }
