@@ -3956,6 +3956,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "gournay-sur-marne",
+      "nom": "Gournay-sur-Marne",
+      "a": "à Gournay-sur-Marne",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Gournay-sur-Marne (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Gournay-sur-Marne : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Gournay-sur-Marne, la commune la plus à l’est de la Seine-Saint-Denis, est une petite ville de maisons au bord de la Marne, où près de sept ménages sur dix sont propriétaires : château devenu mairie et ses pigeonniers, église Saint-Arnoult, île de Gournay et gare de Chelles-Gournay.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Neuilly-sur-Marne",
+          "Noisy-le-Grand",
+          "Gagny",
+          "Chelles"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "comment-attrape-t-on-des-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Gournay-sur-Marne, traitez-vous les maisons anciennes des bords de Marne ?", "a": "Oui : la literie est traitée au froid et les parquets ou escaliers de bois à la vapeur sèche, chambre par chambre."},
+        ...FAQ_COMMUNE("à Gournay-sur-Marne"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
