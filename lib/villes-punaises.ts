@@ -3608,6 +3608,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "clichy-sous-bois",
+      "nom": "Clichy-sous-Bois",
+      "a": "à Clichy-sous-Bois",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Clichy-sous-Bois (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Clichy-sous-Bois : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Clichy-sous-Bois, sur une colline gypseuse couverte en partie par la forêt de Bondy, est une ville de grandes copropriétés et de résidences des années 1950 à 1970, du Chêne-Pointu au Bois du Temple, avec une mairie installée dans un château du XVIe siècle et le tram-train T4.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Montfermeil",
+          "Livry-Gargan",
+          "Le Raincy",
+          "Gagny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "nuisibles-location-copropriete-qui-paie",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Clichy-sous-Bois, intervenez-vous dans les grandes copropriétés ?", "a": "Oui : l’appartement signalé est traité au froid ou à la vapeur, et le syndic peut organiser le contrôle des logements voisins le même jour."},
+        ...FAQ_COMMUNE("à Clichy-sous-Bois"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

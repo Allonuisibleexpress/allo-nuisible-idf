@@ -196,4 +196,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'tremblay-en-france': { src: '/mairies/tremblay-en-france.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Tremblay_France_1.jpg" },
   'romainville': { src: '/mairies/romainville.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Romainville_(FR93)_-_2021-04-25_-_2.jpg" },
   'villemomble': { src: '/mairies/villemomble.jpg', credit: "Mairie de Villemomble", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_de_Villemomble.JPG" },
+  'clichy-sous-bois': { src: '/mairies/clichy-sous-bois.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Clichy_Bois_9.jpg" },
 }
