@@ -22011,7 +22011,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         },
         {
           nom: 'Le Val Fourré',
-          texte: 'Créé à partir de 1959 sur l’ancien aéroclub de Gassicourt, le **Val Fourré** compte huit secteurs, des Peintres aux Physiciens, et a connu de nombreuses démolitions de tours depuis 1992. Dans ces immeubles collectifs gérés par des bailleurs, nous traitons le logement signalé puis ses voisins immédiats, dans la même campagne.',
+          texte: 'Créé à partir de 1959 sur l’ancien aéroclub de Gassicourt, le **Val Fourré** compte huit secteurs, des Peintres aux Physiciens, et a vu plusieurs tours démolies depuis 1992. Dans ces immeubles collectifs gérés par des bailleurs, nous traitons le logement signalé puis ses voisins immédiats, dans la même campagne.',
           photo: { src: '/villes/mantes-la-jolie/val-fourre.jpg', alt: 'Des immeubles du quartier du Val Fourré à Mantes-la-Jolie', legende: 'Le **Val Fourré** : immeubles collectifs, logement signalé et voisins traités avec le bailleur.', credit: 'Spedona', licence: 'CC BY-SA 3.0', page: W + 'Mantes-la-Jolie_Val_Fourre01.jpg' },
         },
         {
@@ -22495,7 +22495,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Conflans-Sainte-Honorine au quotidien : maisons, péniches, gares, familles et propriétaires',
       paras: [
         'À Conflans, une résidence sur deux est une **maison**. L’infestation y suit un trajet vertical : elle naît dans une chambre, gagne la suivante par le couloir, descend parfois au salon par l’escalier. Notre technicien inspecte tous les niveaux, du grenier aménagé au canapé du rez-de-chaussée.',
-        'Six ménages sur dix étant **propriétaires**, la facture revient le plus souvent à l’occupant lui-même. Notre devis est écrit et détaillé pièce par pièce : vous savez avant notre arrivée ce qui sera traité et ce qui sera seulement inspecté.',
+        'Six ménages sur dix étant **propriétaires**, la facture revient d’abord à l’occupant lui-même. Notre devis est écrit et détaillé pièce par pièce : vous savez avant notre arrivée ce qui sera traité et ce qui sera seulement inspecté.',
         'Pour les **locataires**, que le logement appartienne à un particulier ou à un organisme HLM, la loi de 1989 impose un logement décent ; stop-punaises.gouv.fr précise que traiter une infestation revient au propriétaire. Un courrier avec photos lance la démarche ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
         'Si le bailleur tarde, une mise en demeure par recommandé précède le recours au **0806 706 806** et à la commission départementale de conciliation des Yvelines, qui examine gratuitement les litiges entre locataires et propriétaires.',
         'Conflans est la **capitale de la batellerie** : le port Saint-Nicolas accueille des bateliers retraités qui habitent toujours leur bateau, d’après Wikipédia. Dans une cabine, l’espace est réduit et l’aération limitée : nous y travaillons exclusivement au froid et à la vapeur.',
@@ -22731,7 +22731,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Si rien ne bouge, une lettre recommandée de mise en demeure précède l’appel au **0806 706 806** et la saisine de la commission départementale de conciliation des Yvelines, gratuite pour le locataire.',
         'Avec **60 %** de logements sociaux, les **campagnes d’immeuble** sont la clé. Un appartement traité seul, entre deux voisins infestés, se recontamine par les gaines et les plinthes. Nous inspectons les logements autour, traitons ceux qui sont atteints dans la même semaine et revenons tous les contrôler deux semaines plus tard.',
         'Les grands ensembles des années 1970 ont été réhabilités au moins une fois dans le cadre de la rénovation urbaine, d’après Wikipédia. Des résidences en accession à la propriété remplacent peu à peu certaines barres : un immeuble neuf n’est pas à l’abri, l’insecte arrivant avec les meubles des nouveaux habitants.',
-        'La population de Trappes est **jeune**, nettement plus que la moyenne des Yvelines, selon les chiffres de l’Insee repris par Wikipédia. Familles nombreuses, chambres partagées, lits superposés : quand plusieurs couchages sont touchés, ils sont tous traités le même jour.',
+        'La population de Trappes est **jeune**, nettement plus que la moyenne des Yvelines, selon les chiffres de l’Insee repris par Wikipédia. Chambres partagées, lits superposés : quand plusieurs couchages sont touchés, ils sont tous traités le même jour.',
         'La ville gère une vingtaine d’écoles maternelles et une quinzaine d’écoles élémentaires, d’après Wikipédia, auxquelles s’ajoutent trois collèges et le lycée de la Plaine-de-Neauphle. Après une sortie scolaire avec nuitée, la valise de l’enfant s’ouvre dans la salle de bains et le linge passe aussitôt en machine chaude.',
         'Pour un **bébé**, aucun insecticide dans la chambre : lit à barreaux, matelas et doudous sont traités par le froid ou la vapeur, et l’enfant y dort le soir même. Une piqûre rouge et chaude se montre au médecin ou au centre de santé municipal ([les piqûres](/blog/piqures-de-punaises-de-lit)).',
         'La cité des **Dents de Scie** et la Cité nouvelle, construites pour les cheminots, rappellent que Trappes a longtemps vécu du chemin de fer : gare de triage, dépôt de locomotives de 1935. Leurs maisons mitoyennes se traitent pièce par pièce, et la voisine est inspectée si l’infestation remonte à plusieurs mois.',
@@ -22941,7 +22941,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         },
         {
           nom: 'Bècheville et les Musiciens',
-          texte: 'Le **château de Bècheville**, qui abrite le conservatoire, a donné son parc aux grands ensembles construits dans les années 1950 et 1960. Le quartier des **Musiciens**, voisin, a vu une tour démolie en 1999. Grands appartements familiaux, chambres d’enfants nombreuses : tous les couchages atteints sont traités le même jour.',
+          texte: 'Le **château de Bècheville**, qui abrite le conservatoire, a donné son parc aux grands ensembles construits dans les années 1950 et 1960. Le quartier des **Musiciens**, voisin, a vu une tour démolie en 1999. Grands appartements familiaux, plusieurs chambres d’enfants : tous les couchages atteints sont traités le même jour.',
           photo: { src: '/villes/les-mureaux/becheville.jpg', alt: 'Le château de Bècheville aux Mureaux', legende: 'Le **château de Bècheville** : autour, de grands appartements familiaux, chambres traitées ensemble.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Ch%C3%A2teau_de_Becheville_-_1_(Les_Mureaux).JPG' },
         },
         {
@@ -23192,7 +23192,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Houilles au quotidien : pavillons, propriétaires, RER A, familles et vieux village',
       paras: [
         'À Houilles, la **maison** domine le paysage : deux tiers de la commune sont pavillonnaires, d’après Wikipédia. L’infestation y suit un chemin vertical, d’une chambre à l’autre par le couloir, puis parfois vers le salon par l’escalier. Le technicien inspecte tous les niveaux, du grenier aménagé au canapé du rez-de-chaussée.',
-        'Avec **62,3 %** de propriétaires, la facture revient le plus souvent à l’occupant. Notre devis écrit détaille chaque pièce : ce qui sera traité, ce qui sera seulement inspecté. Seuls les espaces où l’insecte est présent sont facturés.',
+        'Avec **62,3 %** de propriétaires, la facture revient d’abord à l’occupant. Notre devis écrit détaille chaque pièce : ce qui sera traité, ce qui sera seulement inspecté. Seuls les espaces où l’insecte est présent sont facturés.',
         'Pour les **locataires**, la loi de 1989 impose un logement décent, et stop-punaises.gouv.fr précise que le traitement d’une infestation revient au propriétaire. Un courrier accompagné de photos des traces lance la démarche ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
         'Si le propriétaire ne répond pas, une mise en demeure par recommandé précède l’appel au **0806 706 806** et la saisine de la commission départementale de conciliation des Yvelines, gratuite pour les deux parties.',
         'Le **vieux village** garde ses maisons de ville en torchis et structure bois, parfois en pierre, autour de la mairie et du marché couvert. Ces matériaux anciens présentent des fissures et des jointures où l’insecte se glisse ; la vapeur sèche les atteint sans détremper le bois.',
@@ -23660,7 +23660,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       paras: [
         'Plaisir s’est construite par **lotissements** : à partir de 1965, des promoteurs ont acheté des terrains pour y bâtir des pavillons « à l’américaine », jardin devant, jardin derrière, d’après Wikipédia. Ces maisons à étage sont le premier type de logement que nous traitons dans la commune.',
         'Dans un **pavillon**, la punaise de lit gagne les chambres voisines par le couloir, puis parfois le salon par l’escalier. Toutes les pièces sont inspectées ; nous ne traitons et ne facturons que celles où l’insecte est présent, sur devis écrit établi avant la visite.',
-        'Plus d’un ménage sur deux étant **propriétaire**, la facture revient le plus souvent à l’occupant. Pour les autres, locataires d’un particulier ou d’un bailleur social, la loi du 6 juillet 1989 impose un logement décent, et stop-punaises.gouv.fr confirme que le traitement incombe au bailleur.',
+        'Plus d’un ménage sur deux étant **propriétaire**, c’est d’abord l’occupant qui paie. Pour les autres, locataires d’un particulier ou d’un bailleur social, la loi du 6 juillet 1989 impose un logement décent, et stop-punaises.gouv.fr confirme que le traitement incombe au bailleur.',
         'Le locataire commence par un **courrier** au propriétaire ou à l’agence, avec des photos des traces : points noirs sur le matelas, peaux de mue, insectes sur les lattes. S’il n’obtient rien, il adresse une mise en demeure en recommandé, puis appelle le **0806 706 806** ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
         'La **commission départementale de conciliation des Yvelines** peut aussi être saisie, sans frais, pour trouver une solution amiable entre locataire et bailleur avant toute procédure.',
         'Au **Valibout**, les immeubles sociaux comptent plus d’un millier de logements. Quand un appartement est atteint, ses voisins du dessus, du dessous et du palier sont contrôlés, et les logements touchés traités sur une même période ; un contrôle commun suit deux semaines plus tard.',
@@ -24321,7 +24321,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { valeur: '37,3 %', texte: 'seulement des ménages sont propriétaires (Insee, 2023) : pour la majorité, locataires, c’est au bailleur de payer le traitement.', source: { label: 'Insee, comparateur de territoires, Guyancourt (RP 2023)', url: 'https://www.insee.fr/fr/statistiques/1405599?geo=COM-78297' } },
       { valeur: '43 %', texte: 'du territoire est rural, entre bois de la vallée de la Bièvre et terres agricoles, d’après Wikipédia.', source: wiki('Guyancourt', 'description') },
       { valeur: '6', texte: 'quartiers et deux hameaux : Centre-ville et Pont du Routoir, Saules, Parc, Garennes, Europe, Villaroy, Bouviers et la Minière.', source: wiki('Guyancourt', 'quartiers') },
-      { valeur: '28', texte: 'écoles, quinze maternelles et treize élémentaires, selon Wikipédia : une ville jeune, où les chambres d’enfants sont nombreuses.', source: wiki('Guyancourt', 'enseignement') },
+      { valeur: '28', texte: 'écoles, quinze maternelles et treize élémentaires, selon Wikipédia : une ville jeune, avec des chambres d’enfants à traiter.', source: wiki('Guyancourt', 'enseignement') },
     ],
     quartiers: {
       titre: 'Punaises de lit à Guyancourt : nos interventions, du vieux village aux étangs de la Minière',
@@ -24824,7 +24824,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Élancourt au quotidien : maisons en bande, propriétaires, familles et plateau',
       paras: [
         'Élancourt s’est bâtie **quartier par quartier** : d’après Wikipédia, l’urbanisation du plateau, commencée en 1970, se caractérise par une majorité de résidences et de groupes d’immeubles. Pavillons, maisons mitoyennes et petits collectifs y cohabitent.',
-        'Avec **64 %** de foyers propriétaires, le traitement est le plus souvent payé par l’occupant. Notre devis précise, chambre par chambre, ce qui sera traité et ce qui sera seulement vérifié ; rien n’est ajouté une fois sur place.',
+        'Avec **64 %** de foyers propriétaires, le traitement est d’abord payé par l’occupant. Notre devis précise, chambre par chambre, ce qui sera traité et ce qui sera seulement vérifié ; rien n’est ajouté une fois sur place.',
         'Le **locataire**, lui, n’a pas à payer : la loi du 6 juillet 1989 oblige le bailleur à fournir un logement décent, et stop-punaises.gouv.fr indique que diagnostic et traitement sont à sa charge. Une lettre accompagnée de photos des traces ouvre le dossier ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
         'Si la lettre reste sans effet, une mise en demeure par recommandé précède l’appel au **0806 706 806**, puis la saisine de la commission départementale de conciliation des Yvelines, sans frais.',
         'Dans une **maison mitoyenne**, l’insecte peut passer d’un logement à l’autre par les murs partagés. Quand l’infestation date de plusieurs mois, nous conseillons d’inspecter la maison voisine ; traiter seul un logement entouré d’autres atteints ne tient pas.',
@@ -25028,7 +25028,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       zones: [
         {
           nom: 'Le château et ses abords',
-          texte: 'Construit en 1643 par François Mansart, le **château de Maisons** a donné naissance au Parc lorsque son domaine fut morcelé. Les maisons qui l’entourent, souvent anciennes, ont parquets, boiseries et lits en bois massif : le froid et la vapeur les traitent sans produit.',
+          texte: 'Construit en 1643 par François Mansart, le **château de Maisons** a donné naissance au Parc lorsque son domaine fut morcelé. Les maisons anciennes qui l’entourent ont parquets, boiseries et lits en bois massif : le froid et la vapeur les traitent sans produit.',
           photo: { src: '/villes/maisons-laffitte/chateau.jpg', alt: 'La façade du château de Maisons-Laffitte', legende: 'Le **château de Maisons** (1643) : autour, maisons anciennes traitées sans produit.', credit: 'DiscoA340', licence: 'CC BY-SA 4.0', page: W + 'Ch%C3%A2teau_de_Maisons-Laffitte_in_July_2022.jpg' },
         },
         {
