@@ -4507,6 +4507,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "deuil-la-barre",
+      "nom": "Deuil-la-Barre",
+      "a": "à Deuil-la-Barre",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Deuil-la-Barre (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Deuil-la-Barre : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Deuil-la-Barre, ville résidentielle de vergers et de coteau boisé entre Montmorency et Enghien, réunit un vieux bourg autour de l’église Notre-Dame-et-Saint-Eugène, les vestiges du château de la Chevrette, des rues de maisons mitoyennes et deux gares de la ligne H.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Montmorency",
+          "Enghien-les-Bains",
+          "Montmagny",
+          "Groslay"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Deuil-la-Barre, traitez-vous les maisons mitoyennes du vieux bourg ?", "a": "Oui : chaque chambre est examinée, et les voisins qui partagent un mur sont visités le même jour, avec leur accord."},
+        ...FAQ_COMMUNE("à Deuil-la-Barre"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
