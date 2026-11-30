@@ -3811,6 +3811,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "le-raincy",
+      "nom": "Le Raincy",
+      "a": "au Raincy",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit au Raincy (93) : cryogénie, vapeur",
+      "description": "Punaises de lit au Raincy : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Le Raincy, née en 1869 sur l’ancien parc d’un château royal, est une ville de villas et de résidences où aucune voie ne s’appelle « rue » : allées tracées dans l’ancien parc, plateau à 120 mètres, église Notre-Dame en béton de 1923 et gare du RER E partagée avec Villemomble et Montfermeil.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Villemomble",
+          "Livry-Gargan",
+          "Les Pavillons-sous-Bois",
+          "Gagny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "detection-canine-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Au Raincy, traitez-vous les grandes maisons et villas anciennes ?", "a": "Oui : chaque chambre est inspectée, la literie traitée au froid et les parquets ou escaliers de bois à la vapeur sèche."},
+        ...FAQ_COMMUNE("au Raincy"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
