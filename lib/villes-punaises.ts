@@ -2738,6 +2738,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "lieusaint",
+      "nom": "Lieusaint",
+      "a": "à Lieusaint",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Lieusaint (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Lieusaint : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Lieusaint, commune de la ville nouvelle de Sénart, mêle un centre ancien autour de l’église Saint-Quintien, des quartiers et lieux-dits comme la Pépinière, Villepècle ou Servigny, et le pôle de Carré Sénart, avec un logement sur deux en appartement.",
+          "Nous y éliminons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Moissy-Cramayel",
+          "Savigny-le-Temple",
+          "Combs-la-Ville",
+          "Tigery"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-airbnb-location-courte-duree"
+      ],
+      "faq": [
+        {"q": "À Lieusaint, traitez-vous aussi les résidences étudiantes ?", "a": "Oui : chaque chambre signalée est inspectée, puis traitée au froid ou à la vapeur, avec une attestation pour le gestionnaire."},
+        ...FAQ_COMMUNE("à Lieusaint"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
