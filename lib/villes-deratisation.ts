@@ -4011,6 +4011,251 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Dans des maisons mitoyennes, faut-il traiter le voisin ?", "a": "Les rongeurs passent d’un vide sanitaire ou d’un jardin à l’autre : prévenir le voisin et traiter en même temps évite les retours."},
         ...FAQ_COMMUNE("à Maurepas"),
       ]
+    },
+  {
+      "slug": "la-celle-saint-cloud",
+      "nom": "La Celle-Saint-Cloud",
+      "a": "à La Celle-Saint-Cloud",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à La Celle-Saint-Cloud (78), rats et souris",
+      "description": "Rats et souris à La Celle-Saint-Cloud : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "La Celle-Saint-Cloud, sur les versants du vallon de la Drionne, réunit grands ensembles comme Élysée 2, le domaine Saint-François-d’Assise, le vieux bourg et, tout autour, les forêts de Fausses-Reposes et de Marly. Rats et souris y vivent dans les sous-sols des résidences et en lisière.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Parkings et caves des grandes résidences",
+          "Lisières des forêts",
+          "Jardins du vieux bourg",
+          "Commerces de quartier"
+      ],
+      "proches": [
+          "Bougival",
+          "Le Chesnay-Rocquencourt",
+          "Vaucresson",
+          "Louveciennes"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "rat-vide-sanitaire",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "Qui paie la dératisation à Élysée 2 ?", "a": "Les parkings, caves et locaux à déchets sont des parties communes : c’est au syndic de la résidence d’organiser le traitement."},
+        ...FAQ_COMMUNE("à La Celle-Saint-Cloud"),
+      ]
+    },
+  {
+      "slug": "limay",
+      "nom": "Limay",
+      "a": "à Limay",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Limay (78), rats et souris",
+      "description": "Rats et souris à Limay : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Limay, sur la rive droite de la Seine face à Mantes-la-Jolie, forme un amphithéâtre adossé au plateau du Vexin : maisons et appartements presque à égalité, vieux pont, île au milieu du fleuve. Le surmulot y suit les berges, la souris les maisons.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de Seine et île de Limay",
+          "Jardins des maisons du coteau",
+          "Caves des résidences",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Mantes-la-Jolie",
+          "Mantes-la-Ville",
+          "Guitrancourt",
+          "Porcheville"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "La Seine amène-t-elle des rats à Limay ?", "a": "Le surmulot vit près de l’eau et circule par les réseaux : les maisons et caves proches des berges sont plus exposées après une crue."},
+        ...FAQ_COMMUNE("à Limay"),
+      ]
+    },
+  {
+      "slug": "viroflay",
+      "nom": "Viroflay",
+      "a": "à Viroflay",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Viroflay (78), rats et souris",
+      "description": "Rats et souris à Viroflay : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Viroflay, le long de l’ancienne route de Paris à Versailles, est une commune dense bordée par les forêts de Meudon, de Fausses-Reposes et de Versailles, avec trois gares et un grand viaduc ferroviaire. Rats et souris y vivent dans les caves des immeubles, les jardins et les lisières.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves des immeubles du centre",
+          "Talus et voies ferrées",
+          "Lisières des forêts",
+          "Jardins des pavillons"
+      ],
+      "proches": [
+          "Versailles",
+          "Vélizy-Villacoublay",
+          "Chaville",
+          "Le Chesnay-Rocquencourt"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "rat-dans-les-murs-cloisons",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "Les forêts autour de Viroflay amènent-elles des rongeurs ?", "a": "Les maisons de lisière voient arriver souris, mulots et lérots à l’automne : boucher combles, garages et sous-sols avant l’hiver."},
+        ...FAQ_COMMUNE("à Viroflay"),
+      ]
+    },
+  {
+      "slug": "les-clayes-sous-bois",
+      "nom": "Les Clayes-sous-Bois",
+      "a": "aux Clayes-sous-Bois",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation aux Clayes-sous-Bois (78), rats et souris",
+      "description": "Rats et souris aux Clayes-sous-Bois : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Les Clayes-sous-Bois, petit village rural devenu ville pavillonnaire après l’arrivée du train, gardent un vieux village rue Henri-Prou, les communs de l’ancien château, le parc de Diane et, au sud, une partie de la forêt de Bois-d’Arcy. Rats et souris y vivent dans les jardins et sous les maisons.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons",
+          "Vieux village et caves",
+          "Lisière de la forêt de Bois-d’Arcy",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Plaisir",
+          "Bois-d’Arcy",
+          "Villepreux",
+          "Fontenay-le-Fleury"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Pourquoi des rongeurs dans les pavillons des Clayes ?", "a": "Jardins, abris, composteurs, vides sanitaires et forêt voisine : abri et nourriture réunis. Ranger, fermer et boucher les aérations limite leur installation."},
+        ...FAQ_COMMUNE("aux Clayes-sous-Bois"),
+      ]
+    },
+  {
+      "slug": "marly-le-roi",
+      "nom": "Marly-le-Roi",
+      "a": "à Marly-le-Roi",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Marly-le-Roi (78), rats et souris",
+      "description": "Rats et souris à Marly-le-Roi : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Marly-le-Roi réunit le Vieux Marly et ses hôtels particuliers, les quartiers de maisons du Plateau et des Vergers, le domaine piétonnier des Grandes Terres, Montval et les Coteaux, au bord du parc royal et de la forêt de Marly. Rats, souris et lérots y vivent entre jardins et lisières.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des maisons individuelles",
+          "Lisières de la forêt et du parc royal",
+          "Caves du Vieux Marly",
+          "Résidences des Grandes Terres"
+      ],
+      "proches": [
+          "Le Pecq",
+          "Louveciennes",
+          "Saint-Germain-en-Laye",
+          "La Celle-Saint-Cloud"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "La forêt de Marly amène-t-elle des rongeurs ?", "a": "Les maisons de lisière voient arriver souris, mulots et lérots à l’automne : fermer combles et garages avant l’hiver."},
+        ...FAQ_COMMUNE("à Marly-le-Roi"),
+      ]
+    },
+  {
+      "slug": "bois-d-arcy",
+      "nom": "Bois-d’Arcy",
+      "a": "à Bois-d’Arcy",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Bois-d’Arcy (78), rats et souris",
+      "description": "Rats et souris à Bois-d’Arcy : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Bois-d’Arcy, sur un plateau qui domine la plaine de Versailles, entre la forêt domaniale au sud et les champs au nord, compte deux logements sur trois en appartement. Rats et souris y passent des lisières et des champs aux caves et aux jardins.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et parkings des résidences",
+          "Lisière de la forêt domaniale",
+          "Jardins des maisons",
+          "Bordure des champs"
+      ],
+      "proches": [
+          "Saint-Cyr-l’École",
+          "Les Clayes-sous-Bois",
+          "Fontenay-le-Fleury",
+          "Montigny-le-Bretonneux"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "Pourquoi des souris dans les maisons à l’automne ?", "a": "La forêt et les champs voisins abritent mulots et souris qui cherchent un abri chaud : boucher les accès avant l’hiver est la meilleure prévention."},
+        ...FAQ_COMMUNE("à Bois-d’Arcy"),
+      ]
+    },
+  {
+      "slug": "verneuil-sur-seine",
+      "nom": "Verneuil-sur-Seine",
+      "a": "à Verneuil-sur-Seine",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Verneuil-sur-Seine (78), rats et souris",
+      "description": "Rats et souris à Verneuil-sur-Seine : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Verneuil-sur-Seine, sur la rive gauche de la Seine, se compose surtout de maisons individuelles récentes et de quelques collectifs ; le reste du territoire se partage entre cultures, forêt régionale et plans d’eau issus d’anciennes sablières. Le surmulot y suit l’eau, la souris les maisons.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons",
+          "Bords des étangs et de la Seine",
+          "Lisière de la forêt régionale",
+          "Caves des résidences"
+      ],
+      "proches": [
+          "Vernouillet",
+          "Les Mureaux",
+          "Triel-sur-Seine",
+          "Carrières-sous-Poissy"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Les étangs de Verneuil amènent-ils des rats ?", "a": "Le surmulot vit près de l’eau et circule par les réseaux : les maisons proches des étangs et du fleuve sont à surveiller."},
+        ...FAQ_COMMUNE("à Verneuil-sur-Seine"),
+      ]
     }
 ]
 
