@@ -4478,6 +4478,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "saint-ouen-l-aumone",
+      "nom": "Saint-Ouen-l’Aumône",
+      "a": "à Saint-Ouen-l’Aumône",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Saint-Ouen-l’Aumône (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Ouen-l’Aumône : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Saint-Ouen-l’Aumône, sur la rive gauche de l’Oise face à Pontoise, réunit l’abbaye cistercienne de Maubuisson, le quartier de l’Église et son église Saint-Ouen, la Prairie autour de la mairie, Chennevières, Épluches et quatre parcs d’activités.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Pontoise",
+          "Éragny",
+          "Herblay-sur-Seine",
+          "Pierrelaye"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "comment-attrape-t-on-des-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Saint-Ouen-l’Aumône, traitez-vous les immeubles de Chennevières ?", "a": "Oui : le logement concerné est traité et les appartements voisins sont contrôlés le même jour, avec le bailleur."},
+        ...FAQ_COMMUNE("à Saint-Ouen-l’Aumône"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

@@ -220,4 +220,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'cormeilles-en-parisis': { src: '/mairies/cormeilles-en-parisis.jpg', credit: "Auteur inconnu (carte postale de 1907)", licence: "Domaine public", page: "https://commons.wikimedia.org/wiki/File:Cormeilles-en-Parisis.La_mairie,_fa%C3%A7ade.1907.jpg" },
   'sannois': { src: '/mairies/sannois.jpg', credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_de_Sannois_en_octobre_2012_-_1.jpg" },
   'eaubonne': { src: '/mairies/eaubonne.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Eaubonne_(FR95)_-_2024-10-26_-_1.jpg" },
+  'saint-ouen-l-aumone': { src: '/mairies/saint-ouen-l-aumone.jpg', credit: "Chatsam", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Saint-Ouen-l%27Aum%C3%B4ne_mairie.JPG" },
 }
