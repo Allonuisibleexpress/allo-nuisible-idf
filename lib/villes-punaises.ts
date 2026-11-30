@@ -2274,6 +2274,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "verneuil-sur-seine",
+      "nom": "Verneuil-sur-Seine",
+      "a": "à Verneuil-sur-Seine",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Verneuil-sur-Seine (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Verneuil-sur-Seine : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Verneuil-sur-Seine, sur la rive gauche de la Seine, prolonge Vernouillet le long de la RD 154 : maisons individuelles récentes, immeubles collectifs, vieux centre autour de l'église Saint-Martin, forêt régionale et étangs de l'île de loisirs.",
+          "Près de six foyers sur dix y sont propriétaires, surtout en maison : le technicien inspecte tous les niveaux et ne traite que les pièces où l'insecte est présent."
+      ],
+      "proches": [
+          "Vernouillet",
+          "Les Mureaux",
+          "Triel-sur-Seine",
+          "Poissy"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "cryogenie-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Verneuil a deux gares sur la ligne J : les trains peuvent-ils apporter des punaises ?", "a": "C'est très peu probable : la punaise de lit s'installe là où l'on dort ; elle arrive dans les bagages après une nuit dans un lieu infesté."},
+        ...FAQ_COMMUNE("à Verneuil-sur-Seine"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
