@@ -2593,6 +2593,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "noisiel",
+      "nom": "Noisiel",
+      "a": "à Noisiel",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Noisiel (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Noisiel : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Noisiel associe l’ancien village industriel au bord de la Marne, avec sa chocolaterie et sa cité ouvrière, et les quartiers de la ville nouvelle sur le plateau : le Luzard autour de la gare du RER A, la Ferme-du-Buisson, les Deux-Parcs et le Bois-de-la-Grange.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Torcy",
+          "Champs-sur-Marne",
+          "Lognes",
+          "Chelles"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Au Luzard ou aux Deux-Parcs, faut-il traiter les voisins ?", "a": "Si l’insecte est présent chez eux, oui : nous les inspectons et le bailleur organise un traitement commun."},
+        ...FAQ_COMMUNE("à Noisiel"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
