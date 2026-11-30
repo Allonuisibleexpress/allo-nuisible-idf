@@ -4391,6 +4391,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "cormeilles-en-parisis",
+      "nom": "Cormeilles-en-Parisis",
+      "a": "à Cormeilles-en-Parisis",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Cormeilles-en-Parisis (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Cormeilles-en-Parisis : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Cormeilles-en-Parisis s’étage de la Seine jusqu’à la butte de gypse qui a fait vivre ses carrières : centre ancien autour de l’église Saint-Martin et de sa crypte du XIIe siècle, maisons sur la pente, villas, quartier des Bois-Rochefort et nouveau quartier au bord du fleuve.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Argenteuil",
+          "La Frette-sur-Seine",
+          "Montigny-lès-Cormeilles",
+          "Sannois"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Cormeilles-en-Parisis, traitez-vous les maisons sur plusieurs niveaux ?", "a": "Oui : chaque pièce où quelqu’un dort est examinée, du rez-de-chaussée aux combles, puis seules les chambres touchées sont traitées."},
+        ...FAQ_COMMUNE("à Cormeilles-en-Parisis"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
