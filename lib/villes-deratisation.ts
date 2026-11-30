@@ -6601,6 +6601,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "La forêt de Montmorency amène-t-elle des rongeurs ?", "a": "À l’automne, lérots, mulots et souris quittent les bois : les maisons de lisière ferment combles, garages et soupiraux."},
         ...FAQ_COMMUNE("à Montmorency"),
       ]
+    },
+  {
+      "slug": "saint-gratien",
+      "nom": "Saint-Gratien",
+      "a": "à Saint-Gratien",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Saint-Gratien (95), rats et souris",
+      "description": "Rats et souris à Saint-Gratien : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Saint-Gratien, petite commune très dense, réunit les tours du forum au centre, le grand ensemble des Raguenets au sud des voies et, au nord, des pavillons autour d’un petit lac prolongeant celui d’Enghien. Le rat suit le lac et les sous-sols, la souris les maisons.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Bords du lac",
+          "Caves et vide-ordures des tours",
+          "Jardins des pavillons du nord",
+          "Talus ferroviaires"
+      ],
+      "proches": [
+          "Eaubonne",
+          "Sannois",
+          "Ermont",
+          "Épinay-sur-Seine"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Le lac amène-t-il des rats à Saint-Gratien ?", "a": "Le surmulot vit au bord de l’eau : les pavillons et immeubles proches du lac gardent caves, regards et composts fermés."},
+        ...FAQ_COMMUNE("à Saint-Gratien"),
+      ]
+    },
+  {
+      "slug": "eragny-sur-oise",
+      "nom": "Éragny-sur-Oise",
+      "a": "à Éragny-sur-Oise",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Éragny-sur-Oise (95), rats et souris",
+      "description": "Rats et souris à Éragny-sur-Oise : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Éragny-sur-Oise relie un vieux village de fermes au pied du coteau, au bord de l’Oise, à un plateau couvert de quartiers depuis les années 1970 : la Challe, les Dix Arpents, la Butte, le Grillon, les Rayes. Le surmulot suit la rivière, mulots et souris les bois du plateau.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de l’Oise",
+          "Caves et granges du Village",
+          "Lisière des bois du plateau",
+          "Parkings des résidences"
+      ],
+      "proches": [
+          "Saint-Ouen-l’Aumône",
+          "Cergy",
+          "Pontoise",
+          "Conflans-Sainte-Honorine"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "L’Oise amène-t-elle des rats à Éragny-sur-Oise ?", "a": "Le surmulot vit sur les berges et remonte par les réseaux après les crues : les maisons du Village surveillent caves et regards."},
+        ...FAQ_COMMUNE("à Éragny-sur-Oise"),
+      ]
+    },
+  {
+      "slug": "soisy-sous-montmorency",
+      "nom": "Soisy-sous-Montmorency",
+      "a": "à Soisy-sous-Montmorency",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Soisy-sous-Montmorency (95), rats et souris",
+      "description": "Rats et souris à Soisy-sous-Montmorency : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Soisy-sous-Montmorency s’étire du lac d’Enghien à la lisière de la forêt : immeubles près de la gare et de l’hippodrome, rues anciennes autour de l’église Saint-Germain, pavillons sur les coteaux, parc du Val-Ombreux. Lérots et mulots descendent des bois, le rat suit les ruisseaux.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière de la forêt de Montmorency",
+          "Abords de l’hippodrome",
+          "Caves des immeubles",
+          "Combles des maisons des coteaux"
+      ],
+      "proches": [
+          "Montmorency",
+          "Eaubonne",
+          "Saint-Gratien",
+          "Andilly"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "souris-par-ou-entrent-elles",
+          "rat-mode-de-vie"
+      ],
+      "faq": [
+        {"q": "L’hippodrome attire-t-il les rats à Soisy ?", "a": "Écuries, fourrage et grain attirent les rongeurs : les immeubles qui bordent l’hippodrome gardent caves et locaux à poubelles fermés."},
+        ...FAQ_COMMUNE("à Soisy-sous-Montmorency"),
+      ]
+    },
+  {
+      "slug": "osny",
+      "nom": "Osny",
+      "a": "à Osny",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Osny (95), rats et souris",
+      "description": "Rats et souris à Osny : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Osny, plus vaste commune de l’agglomération de Cergy-Pontoise, garde au nord champs, bois et hameau d’Immarmont, et au sud le vieux village, la gare et les quartiers de la Ravinière, du Vauvarois et du Val de Viosne. Six logements sur dix sont des maisons ; mulots et rats suivent champs et rivière.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière des champs et des bois",
+          "Berges de la Viosne",
+          "Granges et fermes anciennes",
+          "Jardins des lotissements"
+      ],
+      "proches": [
+          "Pontoise",
+          "Cergy",
+          "Boissy-l’Aillerie",
+          "Ennery"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles",
+          "rat-mode-de-vie"
+      ],
+      "faq": [
+        {"q": "Les champs d’Osny amènent-ils des rongeurs ?", "a": "Après les moissons, mulots et souris cherchent un abri : les maisons de lisière ferment garages, soupiraux et passages de tuyaux."},
+        ...FAQ_COMMUNE("à Osny"),
+      ]
+    },
+  {
+      "slug": "jouy-le-moutier",
+      "nom": "Jouy-le-Moutier",
+      "a": "à Jouy-le-Moutier",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Jouy-le-Moutier (95), rats et souris",
+      "description": "Rats et souris à Jouy-le-Moutier : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Jouy-le-Moutier, sur la rive droite de l’Oise au pied de l’Hautil, réunit un vieux village, quatre hameaux (Vincourt, Glatigny, Jouy-la-Fontaine, Écancourt) et les pavillons de la ville nouvelle. Sept logements sur dix sont des maisons ; le rat suit la rivière, lérots et mulots les bois.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de l’Oise",
+          "Jardins clos de murs des hameaux",
+          "Lisière des bois de l’Hautil",
+          "Vides sanitaires des pavillons"
+      ],
+      "proches": [
+          "Vauréal",
+          "Neuville-sur-Oise",
+          "Maurecourt",
+          "Conflans-Sainte-Honorine"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "L’Oise amène-t-elle des rats à Jouy-le-Moutier ?", "a": "Le surmulot vit sur les berges et remonte par les réseaux après les crues : les maisons du bas du village surveillent caves et regards."},
+        ...FAQ_COMMUNE("à Jouy-le-Moutier"),
+      ]
     }
 ]
 

@@ -16223,3 +16223,363 @@ REFONTE_DERATISATION['montmorency'] = {
   ],
   sources: [geo95('95428', "Montmorency"), insee95('95428', "Montmorency"),  wiki95("Montmorency (Val-d'Oise)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Saint-Gratien (30/11/2026) ──
+REFONTE_DERATISATION['saint-gratien'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher de pierre et la Piéta de l’église, les tours du centre vues des hauteurs, la gare de 1908 et le tramway devant la poste : à Saint-Gratien, très dense, le rat suit le lac et les sous-sols des tours, la souris les pavillons du nord. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Saint-Gratien (95210) : forum, Raguenets, quartier du lac, gare et pavillons",
+    paras: [
+      "Sur 2,42 km² seulement, Saint-Gratien compte **21 336 habitants** (Insee, 2023), **9 903 logements** et **9 189 ménages** ; **51,9 %** des ménages sont propriétaires.",
+      "Wikipédia décrit trois visages : au **centre**, des tours des années 1970 autour du « forum » ; au **sud**, au-delà des voies, le grand ensemble des **Raguenets** ; au **nord**, des pavillons autour d’un **petit lac** prolongeant celui d’Enghien. Pour une société de dératisation : vide-ordures, caves, berges et jardins.",
+      "Nos techniciens rejoignent Saint-Gratien depuis Saint-Maurice par l’A86. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** d’une tour se fait cage par cage.",
+      "Pour la même ville : [punaises de lit à Saint-Gratien](/punaises-de-lit/saint-gratien). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "21 336", texte: "habitants (Insee, 2023), code postal 95210.", source: insee95('95555', "Saint-Gratien") },
+    { valeur: "51,9 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les locataires, le bailleur fait dératiser.", source: insee95('95555', "Saint-Gratien") },
+    { valeur: "2,42 km²", texte: "pour plus de 21 000 habitants (Wikipédia, Insee) : une commune très serrée.", source: wiki95("Saint-Gratien (Val-d'Oise)", "géographie") },
+    { valeur: "7 000", texte: "habitants environ aux Raguenets en 2007 (Wikipédia) : des sous-sols communs à traiter ensemble.", source: wiki95("Saint-Gratien (Val-d'Oise)", "morphologie urbaine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Saint-Gratien : la ville quartier par quartier",
+    intro: "De quartier en quartier, Saint-Gratien change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église et son clocher", texte: "Autour de l’**église**, maisons anciennes et petits immeubles ont caves et cours. La souris passe par les joints et les passages de tuyaux, que nous rebouchons après les pièges.", photo: { src: '/villes/saint-gratien/eglise.jpg', alt: "Le clocher de pierre de l’église de Saint-Gratien", legende: "L’**église** : caves et cours du vieux centre.", credit: "GFreihalter", licence: "CC BY-SA 3.0", page: W + "Saint-Gratien_(Val-d%E2%80%99Oise)_Saint-Gratien_27.JPG" } },
+      { nom: "La Piéta", texte: "À l’intérieur, une **Piéta** de marbre blanc veille dans une chapelle. Dans les bâtiments recevant du public, sacristies et réserves se contrôlent comme des caves : postes sécurisés, registre des passages.", photo: { src: '/villes/saint-gratien/pieta.jpg', alt: "La Piéta de marbre blanc de l’église de Saint-Gratien", legende: "Les **lieux recevant du public** : postes et registre.", credit: "Havang(nl)", licence: "CC0", page: W + "%C3%89glise_de_Saint-Gratien_(Val-d%27Oise)_Pieta.JPG" } },
+      { nom: "Les tours du centre", texte: "Depuis les hauteurs, les **tours du forum** émergent de la verdure. Vide-ordures, caves et locaux techniques communiquent sur toute la hauteur : nous traitons le sous-sol entier avec le bailleur ou le syndic.", photo: { src: '/villes/saint-gratien/vue-generale.jpg', alt: "Vue générale de Saint-Gratien, tours et arbres", legende: "Les **tours** : vide-ordures et sous-sols.", credit: "Clicsouris", licence: "CC BY-SA 3.0", page: W + "Saint-Gratien_-_Vue_generale_01.jpg" } },
+      { nom: "La gare de 1908", texte: "Le **bâtiment-voyageurs** de la gare date de **1908** ; les voies coupent la ville entre le centre et les Raguenets. Talus ferroviaires et friches servent de couloirs aux rats : les immeubles riverains ferment soupiraux et locaux à poubelles.", photo: { src: '/villes/saint-gratien/gare.jpg', alt: "La façade de brique et l’horloge de la gare de Saint-Gratien", legende: "La **gare** : talus et immeubles riverains.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Saint_Gratien_-_Saint-Gratien_(FR95)_-_2024-10-26_-_9.jpg" } },
+      { nom: "Le tramway devant la poste", texte: "Sur cette carte postale, le tramway Enghien-Montmorency devant la poste, avant 1908. Les maisons de pierre de cette époque, au nord vers le lac, ont caves et jardins : le surmulot y arrive par les berges. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/saint-gratien/poste-tramway.jpg', alt: "Carte postale ancienne du tramway devant la poste de Saint-Gratien", legende: "Les **maisons anciennes** : caves et jardins vers le lac.", credit: "Scanné par Claude Shoshany", licence: "Domaine public", page: W + "GI_1570_-_ST_GRATIEN_-_La_Poste.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Saint-Gratien (95210) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Saint-Gratien (95210) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les vide-ordures d’une tour du forum", x: "Traitement de tout le sous-sol avec le bailleur." },
+      { t: "Des rongeurs aux Raguenets", x: "Locaux à poubelles traités, portes contrôlées." },
+      { t: "Un rat dans le jardin d’un pavillon près du lac", x: "Terriers traités, compost fermé, soupiraux grillagés." },
+      { t: "Des souris dans une maison ancienne", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un commerce du forum", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Saint-Gratien",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Eaubonne](/deratisation/eaubonne), [Sannois](/deratisation/sannois), [Ermont](/deratisation/ermont), [Épinay-sur-Seine](/deratisation/epinay-sur-seine). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Saint-Gratien ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le lac amène-t-il des rats à Saint-Gratien ?", a: "Le surmulot vit au bord de l’eau : les pavillons et immeubles proches gardent caves, regards et composts fermés." },
+    { q: "Des rats dans le vide-ordures de ma tour : qui appeler ?", a: "Le bailleur ou le syndic : vide-ordures et caves sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Saint-Gratien ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95555', "Saint-Gratien"), insee95('95555', "Saint-Gratien"),  wiki95("Saint-Gratien (Val-d'Oise)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Éragny-sur-Oise (30/11/2026) ──
+REFONTE_DERATISATION['eragny-sur-oise'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’Oise au pied du coteau, la rivière vers l’écluse, le lavoir de la rue de la Fontaine, l’église Saint-Pie-X et la gare d’Éragny-Neuville : à Éragny-sur-Oise, le surmulot remonte des berges vers les caves du Village, mulots et souris descendent des bois du plateau. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Éragny-sur-Oise (95610) : Village, Plateau, bords de l’Oise et gare d’Éragny-Neuville",
+    paras: [
+      "Sur 4,72 km², Éragny-sur-Oise compte **18 436 habitants** (Insee, 2023), **7 250 ménages** et **7 639 logements** ; **61,6 %** des ménages sont propriétaires.",
+      "Wikipédia sépare la ville en deux : le **Village**, au bord de l’**Oise**, avec ses anciennes fermes et ses trois pôles (église, ancien château, lavoir), et le **Plateau**, bâti à partir des années 1970 : la Challe, les Dix Arpents, la Butte, le Grillon, les Rayes. Quatre bois ponctuent le plateau.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Éragny-sur-Oise par la route. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Éragny-sur-Oise](/punaises-de-lit/eragny-sur-oise). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "18 436", texte: "habitants (Insee, 2023), code postal 95610.", source: insee95('95218', "Éragny-sur-Oise") },
+    { valeur: "61,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95218', "Éragny-sur-Oise") },
+    { valeur: "45 %", texte: "des logements étaient des maisons en 2011 (Wikipédia) : jardins et vides sanitaires.", source: wiki95("Éragny-sur-Oise", "logement") },
+    { valeur: "4", texte: "bois sur le plateau, Chasse-Marée, Méresse, Grillon et Butte (Wikipédia) : mulots en lisière.", source: wiki95("Éragny-sur-Oise", "urbanisme") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Éragny-sur-Oise : la ville quartier par quartier",
+    intro: "De quartier en quartier, Éragny-sur-Oise change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’Oise au pied du Village", texte: "La commune borde la **rive gauche de l’Oise**. Le surmulot vit sur les berges et remonte vers les caves des anciennes fermes du Village après une crue. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/eragny-sur-oise/oise.jpg', alt: "L’Oise et ses berges boisées à Éragny-sur-Oise", legende: "L’**Oise** : berges et caves du Village.", credit: "Chatsam", licence: "CC BY-SA 3.0", page: W + "%C3%89ragny-sur-Oise_oise.JPG" } },
+      { nom: "La rivière vers l’écluse", texte: "En aval, la rivière file vers l’**écluse** entre deux rideaux d’arbres. Végétation dense et berges meubles : les terriers y sont faciles à creuser, d’où l’attention portée aux jardins riverains.", photo: { src: '/villes/eragny-sur-oise/ecluse.jpg', alt: "L’Oise en direction de l’écluse, à Éragny-sur-Oise", legende: "L’**écluse** : berges meubles et terriers.", credit: "Chatsam", licence: "CC BY-SA 3.0", page: W + "%C3%89ragny-sur-Oise_l%27oise_vers_%C3%A9cluse.JPG" } },
+      { nom: "Le lavoir", texte: "Une source alimente le **lavoir** de la rue de la Fontaine avant de rejoindre l’Oise par une canalisation. Ces ouvrages enterrés servent de passage au rat : regards et grilles des maisons voisines sont à contrôler.", photo: { src: '/villes/eragny-sur-oise/lavoir.jpg', alt: "Le bassin couvert du lavoir d’Éragny-sur-Oise", legende: "Le **lavoir** : canalisations et regards.", credit: "Chatsam", licence: "CC BY-SA 3.0", page: W + "Lavoir_d%27%C3%89ragny_01.JPG" } },
+      { nom: "L’église Saint-Pie-X", texte: "Au cœur du Village, l’**église Saint-Pie-X** et sa tour couverte de lierre. Le lierre et les vieux murs offrent aux souris un accès aux toitures et aux combles voisins : nous repérons ces passages avant de reboucher.", photo: { src: '/villes/eragny-sur-oise/eglise.jpg', alt: "L’église Saint-Pie-X et sa tour couverte de lierre", legende: "Le **Village** : lierre, vieux murs, combles.", credit: "Chatsam", licence: "CC BY-SA 3.0", page: W + "%C3%89ragny-sur-Oise_eglise.JPG" } },
+      { nom: "La gare d’Éragny-Neuville", texte: "La **gare d’Éragny-Neuville** et ses quais. Talus ferroviaires et friches servent de couloirs aux rongeurs : les résidences voisines ferment parkings et locaux à poubelles.", photo: { src: '/villes/eragny-sur-oise/gare.jpg', alt: "Le bâtiment et les quais de la gare d’Éragny-Neuville", legende: "La **gare** : talus et friches.", credit: "Chatsam", licence: "CC BY-SA 3.0", page: W + "%C3%89ragny-sur-Oise_gare_1.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Éragny-sur-Oise (95610) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Éragny-sur-Oise (95610) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat dans la cave d’une ancienne ferme du Village", x: "Postes verrouillés, regards et passages rebouchés." },
+      { t: "Des mulots dans un pavillon près d’un bois du plateau", x: "Pièges, garage et soupiraux refermés." },
+      { t: "Des rats au parking d’une résidence des Rayes", x: "Postes verrouillés, contrôle des portes." },
+      { t: "Des terriers dans un jardin riverain de l’Oise", x: "Traitement des galeries, compost fermé." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Éragny-sur-Oise",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Saint-Ouen-l’Aumône](/deratisation/saint-ouen-l-aumone), [Cergy](/deratisation/cergy), [Pontoise](/deratisation/pontoise), [Conflans-Sainte-Honorine](/deratisation/conflans-sainte-honorine). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Éragny-sur-Oise ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Oise amène-t-elle des rats à Éragny-sur-Oise ?", a: "Le surmulot vit sur les berges et remonte par les réseaux après les crues : les maisons du Village surveillent caves et regards." },
+    { q: "Les bois du plateau amènent-ils des rongeurs ?", a: "À l’automne, mulots et souris quittent les bois : les maisons voisines ferment garages, soupiraux et passages de tuyaux." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Éragny-sur-Oise ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95218', "Éragny-sur-Oise"), insee95('95218', "Éragny-sur-Oise"),  wiki95("Éragny-sur-Oise", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Soisy-sous-Montmorency (30/11/2026) ──
+REFONTE_DERATISATION['soisy-sous-montmorency'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "La façade blanche de Saint-Germain, ses stalles classées, l’orangerie et le parc du Val-Ombreux, la gare de Soisy en 1915 : à Soisy-sous-Montmorency, étirée du lac d’Enghien à la forêt, lérots et mulots descendent des bois vers les coteaux, le rat suit les ruisseaux et les abords de l’hippodrome. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Soisy-sous-Montmorency (95230) : centre, hippodrome, coteaux, Val-Ombreux et lisière de la forêt",
+    paras: [
+      "Sur 3,98 km², Soisy-sous-Montmorency compte **18 008 habitants** (Insee, 2023), **7 452 ménages** et **8 106 logements** ; **61,7 %** des ménages sont propriétaires.",
+      "Dans la vallée de Montmorency, à 12 km au nord des portes de Paris, la commune s’allonge sur trois kilomètres environ, des abords du **lac d’Enghien** jusqu’à l’orée de la **forêt de Montmorency**, selon Wikipédia. L’**hippodrome** de 44 hectares est situé à 96 % sur la commune ; le **ruisseau d’Andilly** la traverse, en souterrain pour l’essentiel.",
+      "Nos techniciens rejoignent Soisy-sous-Montmorency depuis Saint-Maurice par la route. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Soisy-sous-Montmorency](/punaises-de-lit/soisy-sous-montmorency). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "18 008", texte: "habitants (Insee, 2023), code postal 95230.", source: insee95('95598', "Soisy-sous-Montmorency") },
+    { valeur: "61,7 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95598', "Soisy-sous-Montmorency") },
+    { valeur: "44 ha", texte: "pour l’hippodrome, à 96 % sur la commune (Wikipédia) : écuries, fourrage et grain attirent les rongeurs.", source: wiki95("Soisy-sous-Montmorency", "lieux et monuments") },
+    { valeur: "59,9 %", texte: "des logements sont des appartements (Wikipédia) : caves et locaux à poubelles à protéger.", source: wiki95("Soisy-sous-Montmorency", "habitat et logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Soisy-sous-Montmorency : la ville quartier par quartier",
+    intro: "De quartier en quartier, Soisy-sous-Montmorency change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Saint-Germain", texte: "Reconstruite en **1757**, l’**église Saint-Germain** domine le centre ancien. Maisons de bourg, caves et greniers : la souris passe par les joints, le lérot par les toitures. Pièges, puis rebouchage.", photo: { src: '/villes/soisy-sous-montmorency/eglise.jpg', alt: "La façade blanche de l’église Saint-Germain de Soisy-sous-Montmorency", legende: "Le **centre ancien** : caves, greniers, toitures.", credit: "Peter Potrowl", licence: "CC BY-SA 4.0", page: W + "Soisy-sous-Montmorency_-_%C3%89glise_Saint-Germain-de-Paris_-_16.jpg" } },
+      { nom: "Les stalles classées", texte: "Les **stalles** de bois sculpté de l’église sont classées. Dans un édifice ancien, sacristies et réserves se contrôlent comme des caves : postes sécurisés et registre, sans produit à portée du public.", photo: { src: '/villes/soisy-sous-montmorency/stalles.jpg', alt: "Les stalles de bois sculpté de l’église de Soisy-sous-Montmorency", legende: "Les **bâtiments anciens** : postes sécurisés.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Stalles_eglise_de_Soisy-sous-Montmorency2.jpg" } },
+      { nom: "L’orangerie du Val-Ombreux", texte: "Restaurée au début des années 1990, l’**orangerie** est le dernier vestige des trois châteaux de Soisy. Derrière, des immeubles bordent le parc : parkings et locaux à poubelles y sont équipés de postes verrouillés.", photo: { src: '/villes/soisy-sous-montmorency/orangerie.jpg', alt: "L’orangerie du Val-Ombreux à Soisy-sous-Montmorency", legende: "L’**orangerie** : immeubles voisins du parc.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Orangerie_Soisy-sous-Montmorency1.jpg" } },
+      { nom: "Le parc du Val-Ombreux", texte: "Le **parc** réunit des arbres peu communs. Massifs et grands arbres abritent écureuils, mulots et lérots, qui gagnent les combles voisins à l’automne. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/soisy-sous-montmorency/parc.jpg', alt: "Allée et grands arbres du parc du Val-Ombreux", legende: "Le **Val-Ombreux** : lérots à l’automne.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Parc_Val_Ombreux_-_Soisy-sous-Montmorency_(FR95)_-_2024-10-13_-_1.jpg" } },
+      { nom: "La gare de Soisy en 1915", texte: "La **gare de Soisy**, ouverte en 1871 sur la ligne d’Enghien à Montmorency, fermée en 1954. Les maisons de cette époque, aux sous-sols et jardins anciens, sont les plus exposées aux rongeurs descendus du coteau.", photo: { src: '/villes/soisy-sous-montmorency/gare-1915.jpg', alt: "Carte postale de 1915 de la gare de Soisy", legende: "Les **maisons anciennes** : sous-sols et jardins.", credit: "Scanné par Claude Shoshany", licence: "Domaine public", page: W + "Soisy-sous-Montmorency-La_gare_et_le_passage_%C3%A0_Niveau_1915.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Soisy-sous-Montmorency (95230) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Soisy-sous-Montmorency (95230) : les situations que nous traitons",
+    cas: [
+      { t: "Des lérots dans les combles d’une maison des coteaux", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des rats près de l’hippodrome", x: "Postes verrouillés dans les caves et locaux à poubelles." },
+      { t: "Des souris dans un immeuble près de la gare", x: "Pièges, gaines rebouchées." },
+      { t: "Des mulots dans un garage en lisière de forêt", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Soisy-sous-Montmorency",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Montmorency](/deratisation/montmorency), [Eaubonne](/deratisation/eaubonne), [Saint-Gratien](/deratisation/saint-gratien). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Soisy-sous-Montmorency ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’hippodrome attire-t-il les rats à Soisy ?", a: "Écuries, fourrage et grain attirent les rongeurs : les immeubles qui le bordent gardent caves et locaux à poubelles fermés." },
+    { q: "La forêt amène-t-elle des lérots ?", a: "Oui, surtout à l’automne : les maisons des coteaux ferment combles et passages de toiture." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Soisy-sous-Montmorency ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95598', "Soisy-sous-Montmorency"), insee95('95598', "Soisy-sous-Montmorency"),  wiki95("Soisy-sous-Montmorency", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Osny (30/11/2026) ──
+REFONTE_DERATISATION['osny'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Saint-Pierre-aux-Liens, le colombier aménagé dans une tour du Xe siècle, la Viosne, le chemin d’Immarmont entre les champs et l’escalier de pierre du parc du château : à Osny, village du Vexin devenu ville, mulots et souris quittent les champs pour les maisons, le rat suit la rivière. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Osny (95520) : vieux village, gare, Ravinière, Vauvarois, Val de Viosne et Immarmont",
+    paras: [
+      "Avec 12,52 km², Osny possède le plus vaste territoire de l’agglomération de Cergy-Pontoise. Elle compte **17 954 habitants** (Insee, 2023), **6 396 ménages** et **6 741 logements** ; **65,7 %** des ménages sont propriétaires.",
+      "Wikipédia décrit une commune coupée en deux : au **sud**, le vieux village, la gare et les quartiers de la **Ravinière**, du **Vauvarois** et du **Val de Viosne** ; au **nord**, pavillons, terres agricoles et bois, jusqu’au hameau d’**Immarmont**. La **Viosne** et son bras, la Couleuvre, traversent la commune.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Osny par la route. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Osny](/punaises-de-lit/osny). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "17 954", texte: "habitants (Insee, 2023), code postal 95520.", source: insee95('95476', "Osny") },
+    { valeur: "65,7 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95476', "Osny") },
+    { valeur: "60,4 %", texte: "des logements sont des maisons (Wikipédia) : jardins, garages et vides sanitaires.", source: wiki95("Osny", "habitat et logement") },
+    { valeur: "12,52 km²", texte: "dont la moitié en champs et en bois (Wikipédia) : mulots et souris en lisière.", source: wiki95("Osny", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Osny : la ville quartier par quartier",
+    intro: "De quartier en quartier, Osny change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Pierre-aux-Liens", texte: "En partie du **XIIIe siècle**, l’église domine la rue principale du vieux village. Maisons anciennes, caves et greniers : la souris passe par les joints, que nous rebouchons après les pièges.", photo: { src: '/villes/osny/eglise.jpg', alt: "L’église Saint-Pierre-aux-Liens d’Osny vue depuis le sud", legende: "Le **vieux village** : caves et greniers.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Osny_(95),_%C3%A9glise_Saint-Pierre-aux-Liens,_vue_depuis_le_sud.jpg" } },
+      { nom: "Le colombier du château", texte: "Le **colombier** occupe une tour du Xe siècle. Pigeonniers, granges et dépendances stockaient le grain : ce sont encore des abris recherchés par rats et souris, que nous traitons avec des postes verrouillés.", photo: { src: '/villes/osny/colombier.jpg', alt: "Le colombier rond à toit de tuiles du château d’Osny", legende: "Le **colombier** : granges et dépendances.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Osny_(95),_ch%C3%A2teau_de_Grouchy,_colombier.jpg" } },
+      { nom: "La Viosne", texte: "La **Viosne** faisait tourner des moulins, dont celui d’Ars, qui a donné son nom au Moulinard. Le surmulot vit sur ses berges : les maisons du Val de Viosne surveillent caves, regards et composts. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/osny/viosne.jpg', alt: "La Viosne et ses reflets d’arbres à Osny", legende: "La **Viosne** : berges et regards.", credit: "Paterm", licence: "CC BY 4.0", page: W + "Viosne_in_Osny_04.jpg" } },
+      { nom: "Le chemin d’Immarmont", texte: "Au nord, le chemin d’**Immarmont** file entre les champs. Après les moissons, mulots et souris cherchent un abri dans les maisons du hameau et les pavillons voisins : garages et soupiraux sont à fermer avant l’automne.", photo: { src: '/villes/osny/immarmont.jpg', alt: "Le chemin d’Immarmont entre deux champs, au nord d’Osny", legende: "**Immarmont** : mulots après les moissons.", credit: "Jeremy Daniel", licence: "CC BY-SA 3.0", page: W + "Immarmont,_chemin_d%27Immermont.jpg" } },
+      { nom: "Le parc du château", texte: "Propriété municipale, le **parc du château** conserve des fabriques de jardin, dont cet escalier de pierre. Vieux murs et massifs abritent des terriers : les jardins voisins gardent composts fermés.", photo: { src: '/villes/osny/parc.jpg', alt: "Escalier et arche de pierre dans le parc du château d’Osny", legende: "Le **parc** : vieux murs et terriers.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Osny_(95),_ch%C3%A2teau_de_Grouchy,_escalier_au_parc.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Osny (95520) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Osny (95520) : les situations que nous traitons",
+    cas: [
+      { t: "Des mulots dans une maison d’Immarmont", x: "Pièges, garage et soupiraux refermés." },
+      { t: "Un rat près de la Viosne", x: "Terriers traités, regards contrôlés." },
+      { t: "Des souris dans un pavillon de la Ravinière", x: "Pièges, vide sanitaire refermé." },
+      { t: "Des rongeurs dans une grange réhabilitée", x: "Postes verrouillés, passages rebouchés." },
+      { t: "Un commerce de zone commerciale", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Osny",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Pontoise](/deratisation/pontoise), [Cergy](/deratisation/cergy). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Osny ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les champs d’Osny amènent-ils des rongeurs ?", a: "Après les moissons, mulots et souris cherchent un abri : les maisons de lisière ferment garages, soupiraux et passages de tuyaux." },
+    { q: "La Viosne amène-t-elle des rats ?", a: "Le surmulot vit sur ses berges : les maisons riveraines surveillent caves, regards et composts." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Osny ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95476', "Osny"), insee95('95476', "Osny"),  wiki95("Osny", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Jouy-le-Moutier (30/11/2026) ──
+REFONTE_DERATISATION['jouy-le-moutier'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher de l’église de la Nativité, le lavoir de Jouy-la-Fontaine, l’ancien viaduc de la rue de la Vallée, le parc au bord de l’Oise et le vieux puits du jardin public : à Jouy-le-Moutier, entre l’Hautil et la rivière, le rat suit l’Oise, lérots et mulots les bois et les jardins clos. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Jouy-le-Moutier (95280) : vieux village, hameaux, ville nouvelle et bords de l’Oise",
+    paras: [
+      "Sur 6,89 km², Jouy-le-Moutier compte **17 854 habitants** (Insee, 2023), **6 411 ménages** et **6 735 logements** ; **64,8 %** des ménages sont propriétaires.",
+      "Sur la rive droite de l’**Oise**, la commune monte de 21 à 175 mètres vers l’**Hautil**. Outre le vieux village et la ville nouvelle, Wikipédia recense quatre hameaux : **Vincourt**, **Glatigny**, **Jouy-la-Fontaine** et **Écancourt** ; en 2021, **69,2 %** des logements étaient des maisons.",
+      "Nos techniciens rejoignent Jouy-le-Moutier depuis Saint-Maurice par la route. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Jouy-le-Moutier](/punaises-de-lit/jouy-le-moutier). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "17 854", texte: "habitants (Insee, 2023), code postal 95280.", source: insee95('95323', "Jouy-le-Moutier") },
+    { valeur: "64,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95323', "Jouy-le-Moutier") },
+    { valeur: "69,2 %", texte: "des logements sont des maisons (Wikipédia) : jardins, garages et vides sanitaires.", source: wiki95("Jouy-le-Moutier", "habitat et logement") },
+    { valeur: "175 m", texte: "sur les pentes de l’Hautil, 21 m au bord de l’Oise (Wikipédia).", source: wiki95("Jouy-le-Moutier", "géologie et relief") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Jouy-le-Moutier : la ville quartier par quartier",
+    intro: "De quartier en quartier, Jouy-le-Moutier change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église de la Nativité", texte: "Classée en **1912**, l’**église de la Nativité** domine la Grande-Rue. Les maisons du vieux village, aux murs épais et jardins clos, ont caves et greniers : souris et lérots y trouvent abri, que nous piégeons avant de reboucher.", photo: { src: '/villes/jouy-le-moutier/eglise.jpg', alt: "L’église de la Nativité de Jouy-le-Moutier", legende: "Le **vieux village** : caves, greniers, jardins clos.", credit: "Chatsam", licence: "Domaine public", page: W + "Eglise_jouy_le_moutier_2.JPG" } },
+      { nom: "Le lavoir de Jouy-la-Fontaine", texte: "Le **lavoir de Jouy-la-Fontaine**, de la première moitié du XIXe siècle, recueille l’eau d’une source. Ces petits ouvrages et leurs canalisations servent de passage au rat : regards et grilles voisins sont à contrôler.", photo: { src: '/villes/jouy-le-moutier/lavoir.jpg', alt: "Le bassin et la charpente du lavoir de Jouy-la-Fontaine", legende: "Le **lavoir** : canalisations et regards.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Jouy-le-Moutier_(95),_lavoir_de_Jouy-la-Fontaine_7.jpg" } },
+      { nom: "L’ancien viaduc", texte: "Ce **viaduc à trois arches** portait la ligne de Pontoise à Poissy (1912-1948), devenue chemin de promenade. Talus et haies le long du tracé servent de couloirs aux rongeurs : les jardins riverains ferment composts et abris.", photo: { src: '/villes/jouy-le-moutier/viaduc.jpg', alt: "L’ancien viaduc à trois arches de la rue de la Vallée", legende: "Le **viaduc** : talus et haies.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Jouy-le-Moutier_(95),_ancien_viaduc_ferroviaire_CGB,_rue_de_la_Vall%C3%A9e_1.jpg" } },
+      { nom: "Le parc au bord de l’Oise", texte: "Le **parc municipal** descend jusqu’à l’Oise, avec sa grotte et son embarcadère. Le surmulot vit sur les berges et profite des restes de pique-nique : poubelles fermées et vidées régulièrement. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/jouy-le-moutier/embarcadere.jpg', alt: "Grotte et embarcadère du parc municipal sur l’Oise", legende: "Le **parc** : berges et restes de repas.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Jouy-le-Moutier_(95),_parc_municipal,_embarcad%C3%A8re_sur_l%27Oise_1.jpg" } },
+      { nom: "Le vieux puits", texte: "Entre l’église et le chemin des Miettes, un **puits** restauré dans le jardin public, devant des maisons de pierre. Leurs chambres sous les toits et leurs greniers attirent les lérots à l’automne. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/jouy-le-moutier/puits.jpg', alt: "Le vieux puits restauré du jardin public de Jouy-le-Moutier", legende: "Le **jardin public** : maisons de pierre, greniers.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Jouy-le-Moutier_(95),_vieux_puits_au_jardin_Laprest%C3%A9.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Jouy-le-Moutier (95280) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Jouy-le-Moutier (95280) : les situations que nous traitons",
+    cas: [
+      { t: "Des lérots dans le grenier d’une maison de hameau", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Un rat près de l’Oise", x: "Terriers traités, regards contrôlés." },
+      { t: "Des souris dans un pavillon de la ville nouvelle", x: "Pièges, vide sanitaire refermé." },
+      { t: "Des mulots dans un garage en lisière de l’Hautil", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Jouy-le-Moutier",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Conflans-Sainte-Honorine](/deratisation/conflans-sainte-honorine), [Éragny-sur-Oise](/deratisation/eragny-sur-oise), [Cergy](/deratisation/cergy). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Jouy-le-Moutier ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Oise amène-t-elle des rats à Jouy-le-Moutier ?", a: "Le surmulot vit sur les berges et remonte par les réseaux après les crues : les maisons du bas du village surveillent caves et regards." },
+    { q: "J’entends courir dans mon grenier la nuit : que faire ?", a: "Envoyez une photo des crottes : lérot, souris ou rat, nous adaptons les pièges et rebouchons les passages de toiture." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Jouy-le-Moutier ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95323', "Jouy-le-Moutier"), insee95('95323', "Jouy-le-Moutier"),  wiki95("Jouy-le-Moutier", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
