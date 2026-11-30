@@ -192,4 +192,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'gagny': { src: '/mairies/gagny.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Gagny_4.jpg" },
   'villepinte': { src: '/mairies/villepinte.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Villepinte_Seine_St_Denis_2.jpg" },
   'stains': { src: '/mairies/stains.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Stains_4.jpg" },
+  'neuilly-sur-marne': { src: '/mairies/neuilly-sur-marne.jpg', credit: "Akiry", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Neuilly-sur-marne_-_mars_2015_-_hotel_de_ville.jpg" },
 }

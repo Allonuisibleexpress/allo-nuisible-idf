@@ -3492,6 +3492,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "neuilly-sur-marne",
+      "nom": "Neuilly-sur-Marne",
+      "a": "à Neuilly-sur-Marne",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Neuilly-sur-Marne (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Neuilly-sur-Marne : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Neuilly-sur-Marne s’étire entre le plateau d’Avron et la Marne : centre ancien autour de l’église Saint-Baudile, lotissements du XXe siècle, cité-jardin de 1934, résidences qui représentent près de quatre logements sur cinq, et au sud le canal de Chelles et le parc de la Haute-Île.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Neuilly-Plaisance",
+          "Gagny",
+          "Noisy-le-Grand",
+          "Villemomble"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit-foyer-enfants",
+          "punaises-de-lit-reviennent-apres-traitement"
+      ],
+      "faq": [
+        {"q": "À Neuilly-sur-Marne, traitez-vous les appartements des résidences ?", "a": "Oui : le logement signalé est traité au froid ou à la vapeur, et les appartements qui le touchent sont contrôlés avec l’accord du syndic ou du bailleur."},
+        ...FAQ_COMMUNE("à Neuilly-sur-Marne"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
