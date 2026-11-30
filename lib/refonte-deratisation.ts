@@ -8497,3 +8497,363 @@ REFONTE_DERATISATION['maisons-laffitte'] = {
   ],
   sources: [geo78('78358', "Maisons-Laffitte"), insee78('78358', "Maisons-Laffitte"), wiki78("Maisons-Laffitte", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Plaisir (30/11/2026) ──
+REFONTE_DERATISATION['plaisir'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "L’église Saint-Pierre et le vieux village, le château et sa pièce d’eau, les lotissements de pavillons nés après 1965, le quartier du Valibout, la gare de Plaisir - Les Clayes et une moitié de territoire encore boisée ou cultivée : à Plaisir, rats et souris passent des champs aux jardins. Nous traitons chaque maison et chaque résidence selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Plaisir (78370) : vieux village, lotissements, Valibout et gare",
+    paras: [
+      "Plaisir compte **31 811 habitants** (Insee, 2023) et **13 668 logements** ; **55,4 %** des ménages sont propriétaires. D’après Wikipédia, le bourg entouré de sept hameaux a vu sa population multipliée par **sept en quinze ans** après 1966 ; la **moitié du territoire** reste couverte de forêts et de terres agricoles.",
+      "La ville s’est construite par **lotissements** de pavillons, jardin devant, jardin derrière ; le **Valibout** regroupe l’habitat collectif. Pour une société de dératisation, Plaisir veut dire vides sanitaires, abris de jardin, composteurs, lisières de champs, et caves d’immeubles au Valibout.",
+      "Nous rejoignons Plaisir depuis Saint-Maurice par l’A86 et la N 12, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Toujours dans la ville : [punaises de lit à Plaisir](/punaises-de-lit/plaisir). Pour les autres rongeurs et insectes du département : [souris dans les Yvelines](/souris/yvelines) et [cafards dans les Yvelines](/cafards/yvelines).",
+    ],
+  },
+  chiffres: [
+    { valeur: "31 811", texte: "habitants (Insee, 2023), code postal 78370.", source: insee78('78490', "Plaisir") },
+    { valeur: "13 668", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78490', "Plaisir") },
+    { valeur: "×7", texte: "la population en quinze ans après 1966 (Wikipédia) : des lotissements entiers construits sur d’anciennes terres agricoles.", source: wiki78("Plaisir", "histoire, urbanisme") },
+    { valeur: "55,4 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78490', "Plaisir") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Plaisir : la ville quartier par quartier",
+    intro: "De quartier en quartier, Plaisir change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux village et Saint-Pierre", texte: "Autour de l’**église Saint-Pierre**, bâtie au XIIIe siècle, maisons anciennes, murs épais et caves : les rats logent au pied des murs et entrent par les soupiraux. Traitement des caves et grilles sur les ouvertures.", photo: { src: '/villes/plaisir/eglise.jpg', alt: "L’église Saint-Pierre de Plaisir et le monument aux morts", legende: "L’**église Saint-Pierre** : maisons anciennes et caves du vieux village.", credit: "Romainbehar", licence: "CC0", page: W + "Plaisir_-_%C3%A9glise_Saint-Pierre_et_monument_aux_morts.jpg" } },
+      { nom: "Le château et sa pièce d’eau", texte: "Le **château de Plaisir**, son parc et sa pièce d’eau : eau, pelouses et haies attirent le surmulot, qui rejoint les jardins voisins. Postes extérieurs verrouillés autour des maisons riveraines. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/plaisir/chateau.jpg', alt: "La façade ouest du château de Plaisir et sa pièce d’eau", legende: "Le **château de Plaisir** et sa pièce d’eau : un point d’eau pour le surmulot.", credit: "Olivier Mengué", licence: "CC BY-SA 3.0", page: W + "Ch%C3%A2teau_de_Plaisir_-_Fa%C3%A7ade_ouest.JPG" } },
+      { nom: "Les lotissements", texte: "Les **pavillons** des lotissements : composteur, abri de jardin, tas de bois, vide sanitaire. Le rat creuse sous la terrasse, la souris passe sous la porte de garage. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/plaisir/ancienne-mairie.jpg', alt: "L’ancienne mairie de Plaisir", legende: "L’**ancienne mairie** : autour, maisons et jardins des lotissements.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Plaisir_Ancienne_Mairie.JPG" } },
+      { nom: "Le parc de la mairie", texte: "Le **parc de la mairie** : arbres, massifs et pelouses fréquentées. Le pain laissé aux oiseaux et les restes de pique-nique nourrissent les rongeurs. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/plaisir/parc-mairie.jpg', alt: "Le parc de la mairie de Plaisir", legende: "Le **parc de la mairie** : pelouses et massifs.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Plaisir_Parc_de_la_mairie.JPG" } },
+      { nom: "La gare et le Valibout", texte: "Autour de la **gare de Plaisir - Les Clayes** et au **Valibout**, résidences et immeubles : caves, parkings, locaux à poubelles. Le traitement se fait avec le bailleur ou le syndic, sur tout le sous-sol.", photo: { src: '/villes/plaisir/gare-les-clayes.jpg', alt: "La gare de Plaisir - Les Clayes", legende: "La **gare de Plaisir - Les Clayes** : résidences et parkings voisins.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Plaisir_78_Gare_de_Plaisir-Les_Clayes.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Plaisir (78370) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Plaisir (78370) : les situations que nous traitons",
+    cas: [
+      { t: "Des trous dans la pelouse", x: "Rat, campagnol ou taupe ? Voir [trou dans le jardin](/blog/trou-dans-le-jardin). Identification d’abord." },
+      { t: "Un rat sous l’abri de jardin", x: "Traitement des galeries, postes verrouillés, rangement conseillé." },
+      { t: "Des rats dans une cave du Valibout", x: "Traitement de tout le sous-sol avec le bailleur." },
+      { t: "Des souris dans le garage", x: "Bas de porte, passages de câbles et aérations à boucher. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles)." },
+      { t: "Des rongeurs dans un commerce", x: "Plan de postes, registre et attestation : [nos contrats professionnels](/professionnels)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Plaisir",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Les Clayes-sous-Bois](/punaises-de-lit/les-clayes-sous-bois), [Élancourt](/deratisation/elancourt), [Trappes](/deratisation/trappes). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Plaisir ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rongeurs dans les lotissements ?", a: "Jardins, abris, composteurs et champs voisins : abri et nourriture réunis. Ranger et fermer limite leur installation." },
+    { q: "Je suis propriétaire : qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à la charge du propriétaire ; en location, c’est au bailleur (loi de 1989)." },
+    { q: "Les champs autour de Plaisir amènent-ils des souris ?", a: "À l’automne, mulots et souris des champs cherchent un abri : garages et sous-sols sont les premiers visités." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Plaisir ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78490', "Plaisir"), insee78('78490', "Plaisir"), wiki78("Plaisir", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Le Chesnay-Rocquencourt (30/11/2026) ──
+REFONTE_DERATISATION['le-chesnay-rocquencourt'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "Les 37 résidences de Parly 2 et leur centre commercial, le vieux Chesnay et ses églises, le parc du château Aubert, Rocquencourt et l’arboretum de Chèvreloup en lisière de la forêt de Marly : au Chesnay-Rocquencourt, la dératisation se joue dans les sous-sols des copropriétés et au bord des bois.",
+  societe: {
+    titre: "Société de dératisation à Le Chesnay-Rocquencourt (78150) : Parly 2, vieux Chesnay, Rocquencourt et Chèvreloup",
+    paras: [
+      "Née en 2019 de la fusion du Chesnay et de Rocquencourt, la commune compte **30 689 habitants** (Insee, 2023) et **16 406 logements** ; **61,4 %** des ménages sont propriétaires. D’après Wikipédia, **Parly 2**, organisée en **37 résidences**, est la plus grande copropriété de France.",
+      "Rocquencourt, à l’ouest, est occupée pour moitié par le domaine de **Chèvreloup** ; au centre, le vieux Chesnay et ses pavillons. Pour une entreprise de dératisation : parkings, locaux à déchets et gaines des résidences, commerces et restaurants, jardins et lisières de forêt.",
+      "Le Chesnay-Rocquencourt est à portée de notre base de Saint-Maurice par l’A86, tous les jours. En **urgence**, intervention le soir et le week-end, au même tarif.",
+      "Toujours dans la ville : [punaises de lit au Chesnay-Rocquencourt](/punaises-de-lit/le-chesnay-rocquencourt). Pour les autres rongeurs et insectes du département : [souris dans les Yvelines](/souris/yvelines) et [cafards dans les Yvelines](/cafards/yvelines).",
+    ],
+  },
+  chiffres: [
+    { valeur: "30 689", texte: "habitants (Insee, 2023), code postal 78150.", source: insee78('78158', "Le Chesnay-Rocquencourt") },
+    { valeur: "16 406", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78158', "Le Chesnay-Rocquencourt") },
+    { valeur: "37", texte: "résidences à Parly 2, la plus grande copropriété de France (Wikipédia) : des kilomètres de sous-sols communs.", source: wiki78("Le Chesnay-Rocquencourt", "urbanisme, Parly 2") },
+    { valeur: "61,4 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78158', "Le Chesnay-Rocquencourt") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Le Chesnay-Rocquencourt : la ville quartier par quartier",
+    intro: "De quartier en quartier, Le Chesnay-Rocquencourt change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Parly 2 et Saint-Antoine", texte: "Autour de l’**église Saint-Antoine**, les résidences de **Parly 2** : parkings souterrains, locaux à déchets, gaines et vide-ordures. Un rat dans un sous-sol peut circuler d’un bâtiment à l’autre : le **syndic** doit traiter la résidence entière.", photo: { src: '/villes/le-chesnay-rocquencourt/saint-antoine.jpg', alt: "L’église Saint-Antoine du Chesnay", legende: "L’**église Saint-Antoine**, au cœur des résidences de Parly 2.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Le_Chesnay_%C3%89glise_Saint-Antoine.JPG" } },
+      { nom: "Le parc du château Aubert", texte: "Le **parc du château Aubert** : pelouses, bosquets, promeneurs. Les rongeurs qui y vivent gagnent les jardins voisins ; nourrir les oiseaux aggrave le problème. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/le-chesnay-rocquencourt/parc-aubert.jpg', alt: "Les pelouses du parc du château Aubert au Chesnay", legende: "Le **parc du château Aubert** : pelouses et jardins voisins.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Le_Chesnay_Parc_du_ch%C3%A2teau_Aubert.JPG" } },
+      { nom: "Le vieux Chesnay", texte: "Autour de l’**église Saint-Germain**, maisons de bourg et pavillons avec jardin : vides sanitaires, caves anciennes, composteurs. Traitement des terriers et grilles d’aération. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/le-chesnay-rocquencourt/saint-germain.jpg', alt: "Le clocher de l’église Saint-Germain du Chesnay", legende: "L’**église Saint-Germain** : maisons de bourg et jardins.", credit: "Depompip", licence: "CC BY-SA 4.0", page: W + "Eglise_Saint-Germain_du_Chesnay.jpg" } },
+      { nom: "Rocquencourt", texte: "Le long de la route nationale, l’**horloge de Rocquencourt** marque l’ancien village : maisons, jardins et murs de clôture au bord du domaine de Chèvreloup. Mulots et rats y passent du domaine aux jardins.", photo: { src: '/villes/le-chesnay-rocquencourt/horloge-rocquencourt.jpg', alt: "L’horloge de Rocquencourt au bord de la route nationale", legende: "L’**horloge de Rocquencourt** : l’ancien village et ses jardins.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Rocquencout_78_Horloge.JPG" } },
+      { nom: "Chèvreloup et la forêt", texte: "L’**arboretum de Chèvreloup** et la lisière de la **forêt de Marly** : les maisons voisines voient arriver souris, mulots et lérots à l’automne, par les combles et les garages. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/le-chesnay-rocquencourt/chevreloup.jpg', alt: "Panorama de l’arboretum de Chèvreloup", legende: "L’**arboretum de Chèvreloup** : lisière boisée de Rocquencourt.", credit: "Stefi123", licence: "CC BY-SA 3.0", page: W + "P1030557_Panorama_Arboretum_Ch%C3%A8vreloup.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Le Chesnay-Rocquencourt (78150) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Le Chesnay-Rocquencourt (78150) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans le parking d’une résidence de Parly 2", x: "Traitement du sous-sol entier avec le syndic, locaux à déchets compris, rebouchage des passages." },
+      { t: "Des rongeurs dans un commerce ou un restaurant", x: "Plan de postes, passages hors des heures d’ouverture, registre. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles)." },
+      { t: "Des bruits dans les combles à Rocquencourt", x: "Souris, rat ou lérot : identification avant tout traitement." },
+      { t: "Un rat dans le jardin du vieux Chesnay", x: "Traitement des galeries, fermeture des accès à la maison." },
+      { t: "Des câbles rongés au parking", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Le Chesnay-Rocquencourt",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Versailles](/deratisation/versailles), [La Celle-Saint-Cloud](/punaises-de-lit/la-celle-saint-cloud), [Viroflay](/punaises-de-lit/viroflay). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Le Chesnay-Rocquencourt ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Qui paie la dératisation à Parly 2 ?", a: "Le syndic : parkings, caves et locaux à déchets sont des parties communes. Prévenez-le par écrit, avec photos." },
+    { q: "Un traitement d’un seul bâtiment suffit-il ?", a: "Rarement dans une grande copropriété : les sous-sols communiquent, mieux vaut traiter la résidence entière." },
+    { q: "La forêt de Marly amène-t-elle des rongeurs ?", a: "Les maisons de lisière voient arriver souris, mulots et lérots à l’automne : boucher combles et garages avant l’hiver." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Le Chesnay-Rocquencourt ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78158', "Le Chesnay-Rocquencourt"), insee78('78158', "Le Chesnay-Rocquencourt"), wiki78("Le Chesnay-Rocquencourt", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Chatou (30/11/2026) ──
+REFONTE_DERATISATION['chatou'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "L’église Notre-Dame au bord de la Seine, les villas Belle Époque de la villa Lambert, les immeubles des Terres-Blanches et des Hauts de Chatou, le nymphée et l’île des Impressionnistes : à Chatou, le surmulot suit le fleuve, la souris les immeubles. Nous traitons villas, copropriétés et commerces chacun à sa façon.",
+  societe: {
+    titre: "Société de dératisation à Chatou (78400) : bords de Seine, villas, Terres-Blanches et Hauts de Chatou",
+    paras: [
+      "Dans une boucle de la Seine face à Rueil-Malmaison, Chatou compte **30 598 habitants** (Insee, 2023) et **14 515 logements** ; **61,1 %** des ménages sont propriétaires. D’après Wikipédia, **71,3 %** des logements sont des appartements.",
+      "La ville s’est formée après l’arrivée du chemin de fer, avec les villas de villégiature de la Belle Époque, puis s’est densifiée à partir des années 1970. Elle compte quatre quartiers : l’Est, historique, au bord de l’eau ; le Sud, autour de la gare ; le Nord, sur les hauteurs ; l’Ouest, vers Le Vésinet. Pour une société de dératisation : berges et villas d’un côté, caves et parkings d’immeubles de l’autre.",
+      "Depuis Saint-Maurice, nous gagnons Chatou par l’A86, chaque jour. En **urgence**, soirs et week-ends compris, sans supplément.",
+      "Toujours dans la ville : [punaises de lit à Chatou](/punaises-de-lit/chatou). Pour les autres rongeurs et insectes du département : [souris dans les Yvelines](/souris/yvelines) et [cafards dans les Yvelines](/cafards/yvelines).",
+    ],
+  },
+  chiffres: [
+    { valeur: "30 598", texte: "habitants (Insee, 2023), code postal 78400.", source: insee78('78146', "Chatou") },
+    { valeur: "14 515", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78146', "Chatou") },
+    { valeur: "71,3 %", texte: "des logements sont des appartements (Wikipédia) : caves, parkings et locaux à déchets partagés.", source: wiki78("Chatou", "logement") },
+    { valeur: "61,1 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78146', "Chatou") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Chatou : la ville quartier par quartier",
+    intro: "De quartier en quartier, Chatou change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’Est et Notre-Dame", texte: "Le long de la Seine, le **quartier Est** concentre la mairie, l’**église Notre-Dame** et des ensembles anciens : caves, cours et réseaux qui débouchent vers le fleuve. Le surmulot remonte des berges : traitement des caves, clapets sur les branchements.", photo: { src: '/villes/chatou/eglise.jpg', alt: "L’église Notre-Dame de Chatou", legende: "L’**église Notre-Dame**, au bord de la Seine : le quartier ancien.", credit: "Moonik", licence: "CC BY-SA 3.0", page: W + "Church_of_Notre-Dame_in_Chatou_001.jpg" } },
+      { nom: "Les villas", texte: "Les **villas Belle Époque** de la villa Lambert et du parc de Chatou : grands jardins, sous-sols, dépendances. Les rats creusent sous les haies et entrent par les soupiraux. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/chatou/villa-lambert.jpg', alt: "Une villa de la voie de la villa Lambert à Chatou", legende: "Une **villa** de la voie de la villa Lambert : jardins et sous-sols.", credit: "Henridellavalle", licence: "CC BY-SA 3.0", page: W + "Villa_de_la_Piece_d%27Eau_(voie_de_la_Villa_Lambert,_Chatou).jpg" } },
+      { nom: "Les Terres-Blanches", texte: "Au sud, les immeubles des **Terres-Blanches** : caves, parkings, locaux à poubelles. Le traitement se fait avec le syndic ou le bailleur, sur tout le sous-sol, puis rebouchage.", photo: { src: '/villes/chatou/terres-blanches.jpg', alt: "Les immeubles du quartier des Terres-Blanches à Chatou", legende: "Les **Terres-Blanches** : immeubles, caves et parkings.", credit: "Henridellavalle", licence: "CC BY-SA 3.0", page: W + "Immeubles_du_Quartier_des_Terres-Blanches_(Chatou).jpg" } },
+      { nom: "Les Hauts de Chatou", texte: "Sur les hauteurs, les résidences des **Hauts de Chatou** et du quartier de l’Europe : gaines, vide-ordures et locaux techniques. La souris monte par les gaines ; nous bouchons les passages à chaque étage traité. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/chatou/hauts-de-chatou.jpg', alt: "Les immeubles du quartier des Hauts de Chatou", legende: "Les **Hauts de Chatou** : résidences et gaines techniques.", credit: "Henridellavalle", licence: "CC BY-SA 3.0", page: W + "Immeubles_du_Quartier_des_Hauts_de_Chatou_(Chatou).jpg" } },
+      { nom: "Le nymphée et l’île", texte: "Le **nymphée** et l’**île des Impressionnistes** : berges, végétation, promeneurs. Territoire du **surmulot**, qui circule par les réseaux vers les caves riveraines. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/chatou/nymphee.jpg', alt: "Le nymphée de Chatou", legende: "Le **nymphée de Chatou** : berges et végétation au bord de l’eau.", credit: "Moonik", licence: "CC BY-SA 3.0", page: W + "Nymph%C3%A9e_de_Chatou.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Chatou (78400) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Chatou (78400) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat dans la cave d’une villa", x: "Traitement, grilles sur les soupiraux, fermeture des passages de canalisations." },
+      { t: "Des rats dans un parking aux Terres-Blanches", x: "Traitement de tout le sous-sol avec le syndic." },
+      { t: "Des souris dans un appartement", x: "Passages autour des tuyaux et gaines à boucher. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
+      { t: "Un rat qui remonte par les toilettes", x: "Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes) : clapet anti-retour." },
+      { t: "Des rongeurs dans un commerce du centre", x: "Plan de postes, registre et attestation : [nos contrats professionnels](/professionnels)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Chatou",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Houilles](/deratisation/houilles), [Sartrouville](/deratisation/sartrouville), [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Chatou ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine amène-t-elle des rats à Chatou ?", a: "Le surmulot vit près de l’eau : caves et jardins proches des berges sont plus exposés, surtout après une crue." },
+    { q: "Je vis dans une villa ancienne : par où entrent les rats ?", a: "Soupiraux, passages de canalisations, vides sous les dépendances : nous les repérons et les fermons après traitement." },
+    { q: "Qui paie dans une copropriété ?", a: "Le syndic pour les caves, parkings et locaux à poubelles ; le bailleur pour un logement loué (loi de 1989)." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Chatou ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78146', "Chatou"), insee78('78146', "Chatou"), wiki78("Chatou", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Guyancourt (30/11/2026) ──
+REFONTE_DERATISATION['guyancourt'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "L’église Saint-Victor et l’ancien village, les fermes de Bel-Ébat et de Châteauneuf, les quartiers de la ville nouvelle, la rigole et, au nord, les étangs de la Minière dans la forêt de Versailles : à Guyancourt, 43 % du territoire reste rural. Rongeurs des champs et rats des réseaux y côtoient résidences et bureaux.",
+  societe: {
+    titre: "Société de dératisation à Guyancourt (78280) : ancien village, fermes, quartiers et étangs de la Minière",
+    paras: [
+      "Guyancourt compte **29 778 habitants** (Insee, 2023) et **13 293 logements** ; seuls **37,3 %** des ménages possèdent leur résidence. D’après Wikipédia, le bourg agricole est devenu une ville de près de trente mille habitants avec la **ville nouvelle**, à partir des années 1970.",
+      "L’espace rural couvre encore **43 %** du territoire, entre les bois de la vallée de la **Bièvre** et les terres agricoles. Pour une entreprise de dératisation : lisières et champs d’un côté, caves, parkings et locaux à déchets des résidences de l’autre, sans oublier les fermes anciennes et les bureaux.",
+      "Nous rejoignons Guyancourt depuis Saint-Maurice par l’A86 et la N 12, chaque jour. Pour une **urgence**, le soir et le week-end, sans majoration.",
+      "Toujours dans la ville : [punaises de lit à Guyancourt](/punaises-de-lit/guyancourt). Pour les autres rongeurs et insectes du département : [souris dans les Yvelines](/souris/yvelines) et [cafards dans les Yvelines](/cafards/yvelines).",
+    ],
+  },
+  chiffres: [
+    { valeur: "29 778", texte: "habitants (Insee, 2023), code postal 78280.", source: insee78('78297', "Guyancourt") },
+    { valeur: "13 293", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78297', "Guyancourt") },
+    { valeur: "43 %", texte: "du territoire reste rural, entre bois de la Bièvre et terres agricoles (Wikipédia) : des lisières partout.", source: wiki78("Guyancourt", "occupation des sols") },
+    { valeur: "37,3 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78297', "Guyancourt") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Guyancourt : la ville quartier par quartier",
+    intro: "De quartier en quartier, Guyancourt change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’ancien village et Saint-Victor", texte: "Autour de l’**église Saint-Victor**, maisons anciennes, petits immeubles et pavillons : caves et vides sanitaires. Traitement des sous-sols et fermeture des accès.", photo: { src: '/villes/guyancourt/eglise.jpg', alt: "L’église Saint-Victor de Guyancourt illuminée la nuit", legende: "L’**église Saint-Victor** : le cœur de l’ancien village.", credit: "mfbfrance", licence: "CC BY-SA 3.0", page: W + "%C3%89glise_Saint-Victor_de_Guyancourt_01.jpg" } },
+      { nom: "Châteauneuf", texte: "La **ferme fortifiée de Châteauneuf**, grand bâtiment agricole ancien : granges, greniers, murs épais. Les fermes et leurs abords offrent grain et abri aux rongeurs ; les résidences voisines sont à protéger.", photo: { src: '/villes/guyancourt/chateauneuf.jpg', alt: "Les fortifications de la ferme de Châteauneuf à Guyancourt sur une carte postale ancienne", legende: "La **ferme de Châteauneuf** sur une carte ancienne : granges et greniers.", credit: "Langladure", licence: "CC BY-SA 3.0", page: W + "Guyancourt-La_ferme_fortifi%C3%A9e_de_Ch%C3%A2teauneuf.jpg" } },
+      { nom: "Bel-Ébat", texte: "Autour de l’ancienne **ferme de Bel-Ébat** et de sa distillerie, aujourd’hui en ville : résidences, équipements et jardins. Les locaux à déchets sont les premiers points visités par les rats.", photo: { src: '/villes/guyancourt/bel-ebat.jpg', alt: "La distillerie de la ferme de Bel-Ébat à Guyancourt sur une carte postale ancienne", legende: "La **distillerie de Bel-Ébat** sur une carte ancienne : le quartier a remplacé la ferme.", credit: "Langladure", licence: "CC BY-SA 3.0", page: W + "La_distillerie_de_Bel_Ebast.jpg" } },
+      { nom: "La rigole et les mares", texte: "La **mare** et la **rigole** de l’ancien village, rue de la Noël : l’eau attire le surmulot, qui circule ensuite par les réseaux pluviaux. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/guyancourt/rigole.jpg', alt: "La mare de Guyancourt sur une carte postale ancienne", legende: "La **mare de Guyancourt** sur une carte ancienne : l’eau dans le village.", credit: "Langladure", licence: "CC BY-SA 3.0", page: W + "La_rigole_rue_de_La_No%C3%ABl.jpg" } },
+      { nom: "Les étangs de la Minière", texte: "Au nord, les **étangs de la Minière** dans la forêt domaniale : mulots, campagnols et lérots en lisière, qui gagnent garages et combles à l’automne. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/guyancourt/la-miniere.jpg', alt: "Les étangs de la Minière vus depuis le ravin de Bouviers", legende: "Les **étangs de la Minière** : forêt et lisière au nord de la ville.", credit: "Langladure", licence: "CC BY-SA 3.0", page: W + "Etangs_La_Mini%C3%A8re_depuis_plateau_Satory_(Ravin_de_Bouviers).JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Guyancourt (78280) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Guyancourt (78280) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une résidence", x: "Traitement du sous-sol entier avec le bailleur ou le syndic." },
+      { t: "Des souris au garage à l’automne", x: "Bas de porte et passages de câbles à boucher. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles)." },
+      { t: "Des terriers au jardin", x: "Identification (rat, campagnol, taupe), puis traitement. Voir [trou dans le jardin](/blog/trou-dans-le-jardin)." },
+      { t: "Des rongeurs dans des bureaux", x: "Contrat, plan de postes, registre : [nos contrats professionnels](/professionnels)." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Guyancourt",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Montigny-le-Bretonneux](/deratisation/montigny-le-bretonneux), [Versailles](/deratisation/versailles), [Trappes](/deratisation/trappes). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Guyancourt ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des souris dans les maisons à l’automne ?", a: "Les champs et bois voisins abritent mulots et souris qui cherchent un abri chaud : boucher les accès avant l’hiver est la meilleure prévention." },
+    { q: "Je suis locataire : que faire ?", a: "Écrire au bailleur avec photos : il doit fournir un logement exempt de nuisibles (loi de 1989)." },
+    { q: "Traitez-vous les entreprises ?", a: "Oui : contrat avec plan de postes, passages réguliers, registre et attestation." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Guyancourt ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78297', "Guyancourt"), insee78('78297', "Guyancourt"), wiki78("Guyancourt", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Rambouillet (30/11/2026) ──
+REFONTE_DERATISATION['rambouillet'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "L’église Saint-Lubin et le centre ancien, le château et son parc, la sous-préfecture, la gare et les pavillons de l’est, la Bergerie nationale et ses moutons : Rambouillet est une clairière dans sa forêt. Rats, souris, mulots et lérots y vont et viennent entre bois, jardins et bâtiments d’élevage.",
+  societe: {
+    titre: "Société de dératisation à Rambouillet (78120) : centre ancien, château, Bergerie et quartiers pavillonnaires",
+    paras: [
+      "Sous-préfecture du sud des Yvelines, Rambouillet compte **27 724 habitants** (Insee, 2023) et **14 249 logements** ; **53,5 %** des ménages sont propriétaires. Avec **788 habitants au km²**, la commune reste peu dense : d’après Wikipédia, elle forme une **clairière au sein de la forêt** de Rambouillet.",
+      "Wikipédia distingue le centre historique, les petits collectifs du nord, l’habitat mixte du sud le long de la N 10 et les grandes **zones pavillonnaires** de l’est. Pour une société de dératisation : lisières de forêt, jardins et vides sanitaires, caves du centre, et bâtiments agricoles autour de la **Bergerie nationale**.",
+      "Nous venons à Rambouillet depuis Saint-Maurice par l’A86 et la N 10, sur rendez-vous ou en **urgence**, au même tarif.",
+      "Toujours dans la ville : [punaises de lit à Rambouillet](/punaises-de-lit/rambouillet). Pour les autres rongeurs et insectes du département : [souris dans les Yvelines](/souris/yvelines) et [cafards dans les Yvelines](/cafards/yvelines).",
+    ],
+  },
+  chiffres: [
+    { valeur: "27 724", texte: "habitants (Insee, 2023), code postal 78120.", source: insee78('78517', "Rambouillet") },
+    { valeur: "14 249", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78517', "Rambouillet") },
+    { valeur: "788", texte: "habitants au km² (Insee, 2023) : une clairière bâtie au cœur de la forêt, entourée de lisières.", source: wiki78("Rambouillet", "géographie") },
+    { valeur: "53,5 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78517', "Rambouillet") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Rambouillet : la ville quartier par quartier",
+    intro: "De quartier en quartier, Rambouillet change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre ancien et Saint-Lubin", texte: "Autour de l’**église Saint-Lubin**, maisons de ville, commerces et caves anciennes : les rats suivent les réseaux et les cours. Traitement des caves et plan de postes chez les commerçants. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/rambouillet/eglise.jpg', alt: "Le clocher de l’église Saint-Lubin de Rambouillet", legende: "L’**église Saint-Lubin** : maisons de ville et caves du centre.", credit: "Jules78120", licence: "CC BY-SA 3.0", page: W + "Eglise_rambouillet.jpg" } },
+      { nom: "Le château et son parc", texte: "Le **château de Rambouillet**, ses jardins et ses canaux : eau et végétation, surmulot au bord des pièces d’eau. Les maisons voisines reçoivent des postes extérieurs et un contrôle des soupiraux.", photo: { src: '/villes/rambouillet/chateau.jpg', alt: "Le château de Rambouillet et ses jardins", legende: "Le **château** et ses jardins : canaux et pièces d’eau.", credit: "Trougnouf (Benoit Brummer)", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_de_Rambouillet_(DSC_7006).jpg" } },
+      { nom: "La sous-préfecture et le nord", texte: "Autour de la **sous-préfecture** et dans les petits ensembles collectifs du nord : caves, parkings et locaux à poubelles. Le traitement se fait avec le bailleur ou le syndic.", photo: { src: '/villes/rambouillet/sous-prefecture.jpg', alt: "La sous-préfecture de Rambouillet", legende: "La **sous-préfecture** : quartier de bureaux et de petits collectifs.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Rambouillet_-_Sous-pr%C3%A9fecture01.jpg" } },
+      { nom: "La gare et les pavillons", texte: "Autour de la **gare** et dans les grandes **zones pavillonnaires** de l’est : jardins, abris, composteurs, vides sanitaires. Les rongeurs de lisière gagnent garages et combles à l’automne. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/rambouillet/gare.jpg', alt: "Le bâtiment de la gare de Rambouillet", legende: "La **gare de Rambouillet** : à l’est, les quartiers pavillonnaires.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Rambouillet_-_Gare04.jpg" } },
+      { nom: "La Bergerie nationale", texte: "La **Bergerie nationale** et ses moutons : grain, foin et paille, bâtiments d’élevage. Les rongeurs y trouvent nourriture et nid ; dans un bâtiment agricole, postes sécurisés hors de portée des animaux et stockage du grain en bacs fermés. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/rambouillet/bergerie.jpg', alt: "La cour royale de la Bergerie nationale de Rambouillet et ses moutons", legende: "La **Bergerie nationale** : grain et paille, à protéger des rongeurs.", credit: "Xenophôn", licence: "CC BY-SA 4.0", page: W + "Cour_Royale_de_la_Bergerie_nationale_de_Rambouillet.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Rambouillet (78120) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Rambouillet (78120) : les situations que nous traitons",
+    cas: [
+      { t: "Des bruits dans les combles près de la forêt", x: "Souris, rat ou lérot : identification avant traitement." },
+      { t: "Des rats dans un bâtiment d’élevage", x: "Postes sécurisés hors de portée des animaux, grain en bacs fermés, contrat possible." },
+      { t: "Des rats dans une cave du centre", x: "Traitement du sous-sol et rebouchage des passages." },
+      { t: "Un rat dans le compost", x: "Voir [rat dans le compost](/blog/rat-compost)." },
+      { t: "Des souris dans la maison", x: "Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Rambouillet",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Maurepas](/punaises-de-lit/maurepas), [Élancourt](/deratisation/elancourt), [Plaisir](/deratisation/plaisir). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Rambouillet ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt de Rambouillet amène-t-elle des rongeurs ?", a: "Mulots, souris et lérots vivent en lisière et cherchent un abri à l’automne : fermer combles et garages avant l’hiver." },
+    { q: "Traitez-vous les bâtiments agricoles ?", a: "Oui : postes sécurisés hors de portée des animaux, méthodes sans raticide possibles, passages réguliers sous contrat." },
+    { q: "Venez-vous jusqu’à Rambouillet ?", a: "Oui, sur rendez-vous ou en urgence, au même tarif, depuis Saint-Maurice." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Rambouillet ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78517', "Rambouillet"), insee78('78517', "Rambouillet"), wiki78("Rambouillet", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}

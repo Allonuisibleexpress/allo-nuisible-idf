@@ -3623,8 +3623,183 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
           "rat-compost"
       ],
       "faq": [
-        {"q": "Les espaces verts d'Élancourt amènent-ils des souris dans les maisons ?", "a": "Les maisons proches des bois et de la colline voient plus souvent des souris et des mulots à l'automne. Boucher les accès des sous-sols et des combles est la meilleure prévention."},
+        {"q": "Les espaces verts d'Élancourt amènent-ils des souris dans les maisons ?", "a": "Les maisons proches des bois et de la colline voient arriver souris et mulots à l'automne. Boucher les accès des sous-sols et des combles est la meilleure prévention."},
         ...FAQ_COMMUNE("à Élancourt"),
+      ]
+    },
+  {
+      "slug": "plaisir",
+      "nom": "Plaisir",
+      "a": "à Plaisir",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Plaisir (78), rats et souris",
+      "description": "Rats et souris à Plaisir : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Plaisir, entre Saint-Quentin-en-Yvelines et la plaine de Versailles, réunit un vieux village, de grands lotissements de pavillons, le quartier du Valibout et une moitié de territoire encore boisée ou agricole. Les rongeurs y vivent dans les jardins, les lisières et les locaux à poubelles.",
+          "Nous traitons maisons, résidences, commerces et zones d’activités, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des lotissements",
+          "Lisières des bois et champs",
+          "Caves et locaux à poubelles du Valibout",
+          "Zones commerciales"
+      ],
+      "proches": [
+          "Les Clayes-sous-Bois",
+          "Élancourt",
+          "Trappes",
+          "Bois-d’Arcy"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-compost",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "Pourquoi des rongeurs dans les lotissements de Plaisir ?", "a": "Jardins, abris, composteurs et proximité des champs : rats et souris trouvent abri et nourriture. Ranger, fermer les bacs et boucher les aérations limite leur installation."},
+        ...FAQ_COMMUNE("à Plaisir"),
+      ]
+    },
+  {
+      "slug": "le-chesnay-rocquencourt",
+      "nom": "Le Chesnay-Rocquencourt",
+      "a": "au Chesnay-Rocquencourt",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation au Chesnay-Rocquencourt (78), rats et souris",
+      "description": "Rats et souris au Chesnay-Rocquencourt : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Le Chesnay-Rocquencourt, commune nouvelle née en 2019, réunit les 37 résidences de Parly 2, le vieux Chesnay et ses pavillons, Rocquencourt et le domaine de Chèvreloup en lisière de la forêt de Marly. Rats et souris y vivent dans les sous-sols des résidences comme dans les jardins.",
+          "Nous traitons copropriétés, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Parkings et locaux à déchets de Parly 2",
+          "Jardins du vieux Chesnay",
+          "Lisière de la forêt de Marly",
+          "Commerces du centre commercial"
+      ],
+      "proches": [
+          "Versailles",
+          "La Celle-Saint-Cloud",
+          "Viroflay",
+          "Marly-le-Roi"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "restaurant-plan-lutte-nuisibles",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "Qui paie la dératisation à Parly 2 ?", "a": "Les parkings, caves et locaux à déchets sont des parties communes : c’est au syndic de la résidence d’organiser le traitement."},
+        ...FAQ_COMMUNE("au Chesnay-Rocquencourt"),
+      ]
+    },
+  {
+      "slug": "chatou",
+      "nom": "Chatou",
+      "a": "à Chatou",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Chatou (78), rats et souris",
+      "description": "Rats et souris à Chatou : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Chatou, dans une boucle de la Seine face à Rueil-Malmaison, mêle villas Belle Époque, immeubles des années 1970 sur les hauteurs et berges de l’île des Impressionnistes. Le surmulot y suit le fleuve, la souris les immeubles.",
+          "Nous traitons maisons, copropriétés et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges et île des Impressionnistes",
+          "Jardins des villas",
+          "Caves des immeubles des Hauts de Chatou",
+          "Commerces du centre"
+      ],
+      "proches": [
+          "Croissy-sur-Seine",
+          "Le Vésinet",
+          "Houilles",
+          "Montesson"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La Seine amène-t-elle des rats à Chatou ?", "a": "Le surmulot vit près de l’eau et circule par les réseaux : les caves et jardins proches des berges sont les plus exposés après une crue."},
+        ...FAQ_COMMUNE("à Chatou"),
+      ]
+    },
+  {
+      "slug": "guyancourt",
+      "nom": "Guyancourt",
+      "a": "à Guyancourt",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Guyancourt (78), rats et souris",
+      "description": "Rats et souris à Guyancourt : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Guyancourt, ville nouvelle de Saint-Quentin-en-Yvelines, garde 43 % d’espace rural entre les bois de la Bièvre, les étangs de la Minière et les terres agricoles. Rongeurs des champs et rats des réseaux y côtoient résidences, pavillons et bureaux.",
+          "Nous traitons logements, résidences et entreprises, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisières des bois et champs",
+          "Caves et parkings des résidences",
+          "Fermes et bâtiments anciens",
+          "Bureaux et zones d’activités"
+      ],
+      "proches": [
+          "Montigny-le-Bretonneux",
+          "Versailles",
+          "Voisins-le-Bretonneux",
+          "Trappes"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "Pourquoi des souris dans les maisons de Guyancourt à l’automne ?", "a": "Les champs et les bois voisins abritent mulots et souris qui cherchent un abri chaud quand il fait froid : boucher les bas de porte et les passages de câbles est la meilleure prévention."},
+        ...FAQ_COMMUNE("à Guyancourt"),
+      ]
+    },
+  {
+      "slug": "rambouillet",
+      "nom": "Rambouillet",
+      "a": "à Rambouillet",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Rambouillet (78), rats et souris",
+      "description": "Rats et souris à Rambouillet : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Rambouillet, sous-préfecture du sud des Yvelines, forme une clairière dans sa forêt : château et parc, Bergerie nationale, centre ancien, petits collectifs au nord et grandes zones pavillonnaires à l’est. Rats, souris, mulots et lérots y vivent entre forêt, jardins et bâtiments agricoles.",
+          "Nous traitons maisons, résidences, commerces et bâtiments d’élevage, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Maisons en lisière de forêt",
+          "Jardins des quartiers pavillonnaires",
+          "Caves du centre ancien",
+          "Bâtiments agricoles et d’élevage"
+      ],
+      "proches": [
+          "Le Perray-en-Yvelines",
+          "Gazeran",
+          "Saint-Arnoult-en-Yvelines",
+          "Maurepas"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "rat-compost",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La forêt de Rambouillet amène-t-elle des rongeurs ?", "a": "Mulots, souris et lérots vivent en lisière et cherchent un abri dans les combles et garages à l’automne : fermer les accès avant l’hiver évite leur installation."},
+        ...FAQ_COMMUNE("à Rambouillet"),
       ]
     }
 ]
