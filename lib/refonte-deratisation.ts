@@ -14344,3 +14344,435 @@ REFONTE_DERATISATION['le-raincy'] = {
   ],
   sources: [geo93('93062', "Le Raincy"), insee93('93062', "Le Raincy"),  wiki93("Le Raincy", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Villetaneuse (30/11/2026) ──
+REFONTE_DERATISATION['villetaneuse'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Le terminus du T8, les bosquets de la Butte Pinson, la passerelle de bois et de métal, l’ancienne église Saint-Liphard et les carrières à plâtre d’autrefois : à Villetaneuse, ville universitaire au pied d’une butte, rats et souris passent des talus aux sous-sols. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Villetaneuse (93430) : centre-ville, campus, Allende, ancien bourg et Butte Pinson",
+    paras: [
+      "À une dizaine de kilomètres au nord de Paris, Villetaneuse compte **12 530 habitants** (Insee, 2023), **4 909 logements** et **4 771 ménages** ; seuls **21,2 %** des ménages possèdent leur logement. D’après Wikipédia, près de trois logements sur quatre sont des appartements.",
+      "Le nord de la commune appartient au **parc de la Butte Pinson**, dont les pentes ont été creusées par les **carrières de gypse** au début du XXe siècle. Au centre, le campus de l’**Université Sorbonne Paris Nord** occupe une trentaine d’hectares depuis 1971, et l’ancien bourg rural a été reconstruit à partir de 1975. Pour une société de dératisation : talus, voies ferrées et sous-sols.",
+      "Nos techniciens rejoignent Villetaneuse depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit à Villetaneuse](/punaises-de-lit/villetaneuse). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "12 530", texte: "habitants (Insee, 2023), code postal 93430.", source: insee93('93079', "Villetaneuse") },
+    { valeur: "21,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, le bailleur fait dératiser.", source: insee93('93079', "Villetaneuse") },
+    { valeur: "73,1 %", texte: "des logements sont des appartements (Wikipédia) : caves et locaux à déchets se traitent ensemble.", source: wiki93("Villetaneuse", "logement") },
+    { valeur: "120 ha", texte: "et plus pour le parc de la Butte Pinson (Wikipédia) : des talus boisés en lisière des maisons.", source: wiki93("Villetaneuse", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Villetaneuse : la ville quartier par quartier",
+    intro: "De quartier en quartier, Villetaneuse change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La Butte Pinson", texte: "Au nord de la ville, le **parc de la Butte Pinson** s’étend sur Villetaneuse, Pierrefitte, Montmagny et Groslay. Prairies et bosquets abritent des terriers : les maisons et immeubles de lisière gardent soupiraux, caves et composts fermés. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/villetaneuse/butte-pinson.jpg', alt: "Un coin boisé du parc de la Butte Pinson à Villetaneuse", legende: "La **Butte Pinson** : talus boisés, terriers voisins.", credit: "Claude Shoshany", licence: "CC BY-SA 3.0", page: W + "VILLETANEUSE_Parc_d%C3%A9partemental.JPG" } },
+      { nom: "Les carrières à plâtre", texte: "Au début du XXe siècle, les **carrières de gypse** creusaient les pentes de la Butte Pinson. Les rats ne vivent pas dans les anciennes galeries, mais dans les talus, jardins et vides sanitaires qui les surmontent : ce sont ces accès que nous fermons.", photo: { src: '/villes/villetaneuse/carrieres.jpg', alt: "Carte postale ancienne des carrières à plâtre de Villetaneuse", legende: "Les **carrières** : talus et jardins au-dessus.", credit: "Scan Claude Shoshany", licence: "Domaine public", page: W + "Villetaneuse_carri%C3%A8res.JPG" } },
+      { nom: "Le terminus du T8", texte: "Depuis **2014**, le **tramway T8** a son terminus à **Villetaneuse-Université**, à côté de la gare du **T11**. Talus et emprises ferroviaires servent de couloirs aux rongeurs : les résidences riveraines protègent caves et locaux à poubelles.", photo: { src: '/villes/villetaneuse/tramway.jpg', alt: "Le tramway T8 à son terminus de Villetaneuse-Université", legende: "Le **T8** : talus et résidences voisines.", credit: "Remontees", licence: "CC BY-SA 4.0", page: W + "Tramway_au_terminus_de_Villetaneuse-Universit%C3%A9.jpg" } },
+      { nom: "La passerelle et le centre rénové", texte: "Sa coque de bois et de métal enjambe les voies et relie les deux côtés de la commune. Les résidences récentes du centre ont parkings et locaux techniques : postes verrouillés, portes et grilles contrôlées dès la livraison.", photo: { src: '/villes/villetaneuse/passerelle.jpg', alt: "L’intérieur de la passerelle courbe en bois et métal de Villetaneuse", legende: "La **passerelle** : résidences récentes, parkings à protéger.", credit: "Claude villetaneuse", licence: "CC BY-SA 3.0", page: W + "Passerelle_de_Villetaneuse_2012-06-06_-_I.jpg" } },
+      { nom: "L’ancienne église et le bourg", texte: "Sur cette carte postale, l’ancienne **église Saint-Liphard**, bâtie en 1857 ; l’église actuelle a été inaugurée en 1991. Les maisons anciennes du bourg ont murs de pierre et caves : la souris passe par les joints, que nous rebouchons après la pose de pièges.", photo: { src: '/villes/villetaneuse/ancienne-eglise.jpg', alt: "Carte postale ancienne de l’église de Villetaneuse", legende: "L’**ancien bourg** : murs de pierre, joints à reboucher.", credit: "Scan Claude Shoshany", licence: "Domaine public", page: W + "VILLETANEUSE-Eglise_(apr%C3%A8s_1908).JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Villetaneuse (93430) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Villetaneuse (93430) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un jardin près de la Butte Pinson", x: "Traitement des terriers, compost fermé, grilles sur les soupiraux." },
+      { t: "Des rongeurs dans une cité d’Allende", x: "Intervention sur tout le sous-sol avec le bailleur." },
+      { t: "Des souris dans une maison de l’ancien bourg", x: "Pièges, rebouchage des joints." },
+      { t: "Des rats au parking d’une résidence du centre", x: "Postes verrouillés, contrôle des portes." },
+      { t: "Un commerce près du campus", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Villetaneuse",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Épinay-sur-Seine](/deratisation/epinay-sur-seine), [Saint-Denis](/deratisation/saint-denis), [Stains](/deratisation/stains). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Villetaneuse ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Butte Pinson amène-t-elle des rongeurs ?", a: "Talus et bosquets abritent des terriers : immeubles et maisons voisins gardent soupiraux, caves et composts fermés." },
+    { q: "Les anciennes carrières de gypse posent-elles problème ?", a: "Les rats vivent dans les talus, jardins et vides sanitaires, pas dans les galeries : ce sont ces accès qu’il faut fermer." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Villetaneuse ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93079', "Villetaneuse"), insee93('93079', "Villetaneuse"),  wiki93("Villetaneuse", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Dugny (30/11/2026) ──
+REFONTE_DERATISATION['dugny'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Denys et son clocher métallique, la cité-jardin de l’Eguillez, les hangars du musée de l’Air, les pelouses de l’aire des Vents et le nouveau quartier de l’ancien village des médias : à Dugny, ville coupée par l’aéroport, le rat suit le Croult et les réseaux. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Dugny (93440) : centre-ville, Pont-Yblon, Eguillez, aire des Vents et village des médias",
+    paras: [
+      "À 8 km des boulevards des Maréchaux, Dugny compte **11 700 habitants** (Insee, 2023), **4 650 logements** et **4 406 ménages** ; à peine **13,3 %** des ménages possèdent leur logement. D’après Wikipédia, neuf logements sur dix sont des appartements : la dératisation se décide avec le bailleur.",
+      "L’**aéroport du Bourget** couvre à peu près la **moitié du territoire**, selon Wikipédia ; ses pistes séparent le **centre**, le long de la RD 114, et le **Pont-Yblon**. Au sud, l’**aire des Vents**, partie dugnysienne du parc Georges-Valbon, garde le **Croult** à l’air libre. Pour une société de dératisation : berges, sous-sols et locaux techniques.",
+      "Nos techniciens rejoignent Dugny depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Dugny](/punaises-de-lit/dugny). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "11 700", texte: "habitants (Insee, 2023), code postal 93440.", source: insee93('93030', "Dugny") },
+    { valeur: "13,3 %", texte: "des ménages sont propriétaires (Insee, 2023) : le bailleur fait traiter caves et locaux à poubelles.", source: insee93('93030', "Dugny") },
+    { valeur: "90,5 %", texte: "des logements sont des appartements (Wikipédia) : un traitement efficace couvre tout le sous-sol.", source: wiki93("Dugny", "logement") },
+    { valeur: "50 %", texte: "du territoire environ occupé par l’aéroport du Bourget (Wikipédia) : hangars et locaux techniques à protéger.", source: wiki93("Dugny", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Dugny : la ville quartier par quartier",
+    intro: "De quartier en quartier, Dugny change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’aire des Vents et le Croult", texte: "La partie dugnysienne du **parc Georges-Valbon** comprend l’**aire des Vents** et le bassin du Brouillard ; le **Croult**, busé ailleurs, y reste visible. Le surmulot vit au bord de l’eau : les résidences voisines gardent caves et locaux à poubelles fermés. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/dugny/aire-des-vents.jpg', alt: "Les pelouses vallonnées de l’aire des Vents à Dugny", legende: "L’**aire des Vents** : le Croult à l’air libre.", credit: "Claude Villetaneuse", licence: "CC BY-SA 3.0", page: W + "Parc_de_la_Courneuve_-_01.JPG" } },
+      { nom: "L’église Saint-Denys et le centre", texte: "Avec son clocher métallique dressé à côté de l’édifice, l’**église Saint-Denys** se trouve dans le **centre**, le long de la RD 114. Petits immeubles et maisons y partagent caves et cours : traitement du sous-sol et rebouchage des passages.", photo: { src: '/villes/dugny/saint-denys.jpg', alt: "L’église Saint-Denys de Dugny et son clocher métallique", legende: "Le **centre** : caves et cours partagées.", credit: "Ykmyks", licence: "CC BY-SA 3.0", page: W + "Eglise_Dugny.jpg" } },
+      { nom: "La cité-jardin de l’Eguillez", texte: "Construite en **1932**, la **cité-jardin de l’Eguillez** aligne ses immeubles de brique autour de jardins. Caves et jardins se traitent avec le bailleur, sur tout l’ensemble : les rats passent d’un bâtiment à l’autre. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/dugny/eguillez.jpg', alt: "Carte postale ancienne des immeubles HBM de la cité de l’Eguillez à Dugny", legende: "L’**Eguillez** : caves et jardins, traitement d’ensemble.", credit: "Scan Claude Shoshany", licence: "Domaine public", page: W + "GODNEFF_500-_DUGNY_-_Les_HBM.JPG" } },
+      { nom: "Les hangars du musée de l’Air", texte: "Dans les hangars du **musée de l’Air et de l’Espace**, dont une grande partie se trouve sur Dugny, des centaines d’avions sont exposés. Hangars et locaux techniques se protègent comme des entrepôts : bas de portes, gaines et grilles d’aération fermés.", photo: { src: '/villes/dugny/musee-air.jpg', alt: "Un avion de chasse de 1941 dans un hangar du musée de l’Air et de l’Espace", legende: "Les **hangars** : locaux techniques à fermer.", credit: "Pline", licence: "CC BY-SA 3.0", page: W + "P-47D_THunderbolt_Musee_du_Bourget_P1010978.JPG" } },
+      { nom: "L’ancien village des médias", texte: "Sur six hectares de l’aire des Vents, le **village des médias** des Jeux de 2024 a été reconverti en quartier de logements. Les chantiers dérangent les colonies : parkings et locaux techniques des immeubles neufs se protègent dès la livraison.", photo: { src: '/villes/dugny/village-medias.jpg', alt: "Immeubles en construction de l’ancien village des médias à Dugny", legende: "Le **village des médias** : immeubles neufs, parkings à protéger.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Chantier_Construction_Village_M%C3%A9dias_-_Dugny_(FR93)_-_2023-03-11_-_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Dugny (93440) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Dugny (93440) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats près de l’aire des Vents", x: "Traitement des terriers des espaces verts, locaux à poubelles fermés." },
+      { t: "Des rongeurs dans la cité de l’Eguillez", x: "Intervention sur tout l’ensemble avec le bailleur." },
+      { t: "Des rats au parking d’un immeuble neuf", x: "Postes verrouillés, contrôle des portes et des gaines." },
+      { t: "Des souris dans un appartement du centre", x: "Pièges, colmatage des passages de tuyaux." },
+      { t: "Des rongeurs dans un local technique", x: "Bas de porte et grilles d’aération fermés, postes sécurisés." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Dugny",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Le Bourget](/deratisation/le-bourget), [La Courneuve](/deratisation/la-courneuve), [Le Blanc-Mesnil](/deratisation/le-blanc-mesnil), [Stains](/deratisation/stains). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Dugny ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le Croult amène-t-il des rats ?", a: "Le surmulot vit au bord de l’eau et circule par les réseaux : immeubles et résidences voisins gardent caves et locaux à poubelles fermés." },
+    { q: "Les chantiers du nouveau quartier font-ils sortir les rats ?", a: "Les travaux dérangent les colonies, qui cherchent d’autres abris : caves et parkings voisins doivent être bien fermés." },
+    { q: "Je suis locataire HLM : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Signalez les rats par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Dugny ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93030', "Dugny"), insee93('93030', "Dugny"),  wiki93("Dugny", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── L’Île-Saint-Denis (30/11/2026) ──
+REFONTE_DERATISATION['l-ile-saint-denis'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Le clocher d’ardoise de Saint-Pierre, la pointe sud face à Saint-Ouen, le pont de Villeneuve-la-Garenne peint en 1872, l’ancien pont suspendu et la Grande Nef de l’Île-des-Vannes : à L’Île-Saint-Denis, commune entourée par la Seine, le surmulot n’est jamais loin des caves. Nous traitons chaque adresse selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à L’Île-Saint-Denis (93450) : rue Méchin, centre, parc départemental, pointe sud et Île-des-Vannes",
+    paras: [
+      "À 9 km au nord de Paris, L’Île-Saint-Denis compte **8 696 habitants** (Insee, 2023), **3 569 logements** et **3 356 ménages** ; **31 %** des ménages possèdent leur logement.",
+      "Avec Béhuard, sur la Loire, c’est l’une des deux seules communes françaises dont le territoire coïncide exactement avec une **île fluviale**, selon Wikipédia. L’île s’étire sur **6,5 km** en croissant, pour une largeur de 100 à 300 mètres : aucune adresse n’est loin de l’eau. Pour une société de dératisation : berges, caves du centre ancien et sous-sols des résidences.",
+      "Nos techniciens rejoignent L’Île-Saint-Denis depuis Saint-Maurice par l’A86. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, au tarif habituel.",
+      "Pour la même ville : [punaises de lit à L’Île-Saint-Denis](/punaises-de-lit/l-ile-saint-denis). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "8 696", texte: "habitants (Insee, 2023), code postal 93450.", source: insee93('93039', "L’Île-Saint-Denis") },
+    { valeur: "31 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, le bailleur ou le syndic fait dératiser.", source: insee93('93039', "L’Île-Saint-Denis") },
+    { valeur: "6,5 km", texte: "de long pour l’île, sur 100 à 300 m de large (Wikipédia) : toutes les adresses sont proches des berges.", source: wiki93("L’Île-Saint-Denis", "géographie") },
+    { valeur: "3 569", texte: "logements (Insee, 2023) : caves et locaux à déchets à garder fermés.", source: insee93('93039', "L’Île-Saint-Denis") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à L’Île-Saint-Denis : la ville quartier par quartier",
+    intro: "De quartier en quartier, L’Île-Saint-Denis change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La pointe sud", texte: "À l’extrémité amont de l’île, la **pointe sud** fait face aux tours de Saint-Ouen. Le **surmulot** vit sur les berges et remonte vers les résidences par les réseaux : postes verrouillés dans les parkings, grilles sur les regards.", photo: { src: '/villes/l-ile-saint-denis/pointe-sud.jpg', alt: "La pointe sud de L’Île-Saint-Denis vue depuis la Seine", legende: "La **pointe sud** : berges, territoire du surmulot.", credit: "Olivier2000", licence: "CC BY-SA 1.0", page: W + "%C3%8Ele-Saint-Denis_93.jpg" } },
+      { nom: "Saint-Pierre et la rue Méchin", texte: "Construite en **1884**, l’**église Saint-Pierre** dresse son clocher au cœur du **centre**, autour de la **rue Méchin**, l’axe principal de l’île. Les maisons et petits immeubles anciens ont des caves proches du niveau de l’eau : traitement du sous-sol et rebouchage des passages.", photo: { src: '/villes/l-ile-saint-denis/saint-pierre.jpg', alt: "Le clocher d’ardoise de l’église Saint-Pierre de L’Île-Saint-Denis", legende: "La **rue Méchin** : caves anciennes, proches de l’eau.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Pierre_-_L%27%C3%8Ele-Saint-Denis_(FR93)_-_2021-05-20_-_3.jpg" } },
+      { nom: "Le pont de Villeneuve-la-Garenne en 1872", texte: "Ce tableau de **1872** montre le pont vers Villeneuve-la-Garenne, les maisons de la rive et les barques amarrées. Le pain jeté aux canards et aux cygnes, le long des quais, nourrit aussi les rats. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/l-ile-saint-denis/sisley.jpg', alt: "Tableau de 1872 du pont de Villeneuve-la-Garenne et des maisons de la rive", legende: "Le **pont de 1872** : quais, pain jeté aux oiseaux.", credit: "Alfred Sisley", licence: "Domaine public", page: W + "Sisley-Bridge_at_Villeneuve-la-Garenne.jpg" } },
+      { nom: "Le pont suspendu", texte: "De **1844 à 1905**, ce **pont suspendu** reliait l’île à Saint-Denis. Aujourd’hui, les ponts relient la commune à ses voisines : les réseaux d’égout aussi, et le surmulot les emprunte. Les immeubles gardent siphons et regards en bon état.", photo: { src: '/villes/l-ile-saint-denis/pont-suspendu.jpg', alt: "Carte postale ancienne du pont suspendu de L’Île-Saint-Denis", legende: "Le **pont suspendu** : réseaux partagés avec les voisines.", credit: "Scan Claude Shoshany", licence: "Domaine public", page: W + "ST_DENIS-Le_Pont_suspendu.JPG" } },
+      { nom: "La Grande Nef de l’Île-des-Vannes", texte: "Bâtie en **1971**, la **Grande Nef** couvre 3 000 m² sous une toiture courbe. Les équipements sportifs ont buvettes, vestiaires et locaux techniques : poubelles fermées, bas de portes et grilles en bon état.", photo: { src: '/villes/l-ile-saint-denis/grande-nef.jpg', alt: "La Grande Nef de l’Île-des-Vannes et sa toiture courbe", legende: "La **Grande Nef** : locaux techniques et buvettes.", credit: "BombyxII", licence: "CC BY-SA 3.0", page: W + "Grande_Nef_Ile-des-Vannes_(palais_des_sports)_(vue_des_docks_de_St-Ouen).jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à L’Île-Saint-Denis (93450) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à L’Île-Saint-Denis (93450) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans la cave d’une maison de la rue Méchin", x: "Traitement du sous-sol, rebouchage des passages, regards vérifiés." },
+      { t: "Des rongeurs au parking d’une résidence près des berges", x: "Postes verrouillés, grilles sur les regards." },
+      { t: "Des souris dans un appartement ancien", x: "Pièges, colmatage des passages de tuyaux." },
+      { t: "Des rats au local à poubelles d’un immeuble", x: "Traitement, porte et grilles d’aération vérifiées." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à L’Île-Saint-Denis",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Saint-Denis](/deratisation/saint-denis), [Épinay-sur-Seine](/deratisation/epinay-sur-seine), [Saint-Ouen-sur-Seine](/deratisation/saint-ouen-sur-seine), [Gennevilliers](/deratisation/gennevilliers). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à L’Île-Saint-Denis ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Vivre sur une île expose-t-il davantage aux rats ?", a: "Toutes les adresses sont proches des berges, où vit le surmulot : caves, regards et locaux à poubelles doivent rester bien fermés." },
+    { q: "Les crues de la Seine font-elles remonter les rats ?", a: "Quand l’eau monte, le surmulot quitte berges et égouts : clapets anti-retour et regards en bon état protègent les caves." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à L’Île-Saint-Denis ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93039', "L’Île-Saint-Denis"), insee93('93039', "L’Île-Saint-Denis"),  wiki93("L’Île-Saint-Denis", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Vaujours (30/11/2026) ──
+REFONTE_DERATISATION['vaujours'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Le château et sa grange dîmière, l’église Saint-Nicolas et son presbytère, la borne de l’ancienne nationale 3, l’annexe de la mairie et le complexe sportif : à Vaujours, ville de coteau traversée par le canal de l’Ourcq, rats et souris passent des bois et des berges aux jardins. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Vaujours (93410) : centre-Poudrerie, Vert-Galant, Fénelon, Marlières et canal de l’Ourcq",
+    paras: [
+      "Au nord-est de Paris, Vaujours compte **8 007 habitants** (Insee, 2023), **3 517 logements** et **3 251 ménages** ; **52,5 %** des ménages possèdent leur logement. D’après Wikipédia, près de quatre logements sur dix (**38 %**) sont des maisons.",
+      "La ville s’est bâtie sur le **flanc de coteau** qui domine la plaine de France, entre 61 et 127 mètres d’altitude. Le **canal de l’Ourcq** la traverse, l’ex-nationale 3 la parcourt d’est en ouest, et Wikipédia rappelle que le **gypse** y est encore exploité à ciel ouvert. Quatre quartiers : centre et **Poudrerie**, **Vert-Galant**, **Fénelon** et les **Marlières**. Pour une société de dératisation : jardins, berges et lisières.",
+      "Nos techniciens rejoignent Vaujours depuis Saint-Maurice par l’A86, l’A3 et l’ex-nationale 3. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit à Vaujours](/punaises-de-lit/vaujours). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "8 007", texte: "habitants (Insee, 2023), code postal 93410.", source: insee93('93074', "Vaujours") },
+    { valeur: "52,5 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93074', "Vaujours") },
+    { valeur: "38 %", texte: "des logements sont des maisons (Wikipédia) : vides sanitaires, abris et composts à surveiller.", source: wiki93("Vaujours", "logement") },
+    { valeur: "127 m", texte: "d’altitude sur le haut du coteau, contre 61 m en bas (Wikipédia) : des jardins en pente où les rongeurs creusent.", source: wiki93("Vaujours", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Vaujours : la ville quartier par quartier",
+    intro: "De quartier en quartier, Vaujours change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le château et la grange dîmière", texte: "Construit à la fin du **XVIIIe siècle**, le **château de Vaujours** accueille un établissement d’enseignement horticole ; à côté subsiste une **grange**. Serres, remises et réserves de terreau attirent les rongeurs : stockage surélevé, sacs fermés et postes sécurisés.", photo: { src: '/villes/vaujours/chateau.jpg', alt: "Le château de Vaujours derrière sa grille", legende: "Le **château** : serres et remises à protéger.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_Vaujours_1.jpg" } },
+      { nom: "Saint-Nicolas et le presbytère", texte: "Reconstruite en **1769**, l’**église Saint-Nicolas** a gardé le clocher de l’édifice précédent ; tout près, le **presbytère** de 1730. Les maisons anciennes du bourg ont caves et murs de pierre : la souris passe par les joints, que nous rebouchons après la pose de pièges.", photo: { src: '/villes/vaujours/saint-nicolas.jpg', alt: "L’église Saint-Nicolas de Vaujours et son clocher de pierre", legende: "**Saint-Nicolas** : bourg ancien, joints à reboucher.", credit: "Maryanna", licence: "CC BY 2.5", page: W + "Vaujours_Eglise_Saint_Nicolas.jpg" } },
+      { nom: "La borne de la nationale 3", texte: "Rouge et blanche, cette **borne kilométrique** de l’ancienne **nationale 3** indique encore Meaux à 22,4 km. Le long de la RD 933, commerces et pavillons : réserves, garages et vides sanitaires sont les points d’entrée. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/vaujours/borne-rn3.jpg', alt: "Une borne kilométrique de l’ancienne route nationale 3 à Vaujours", legende: "La **nationale 3** : commerces et pavillons riverains.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Borne_Kilom%C3%A9trique_Route_N3_Rue_Meaux_-_Vaujours_(FR93)_-_2023-04-07_-_1.jpg" } },
+      { nom: "L’annexe de la mairie et le bourg", texte: "Petite maison au toit de tuiles, l’**annexe de l’hôtel de ville** accueille des services municipaux au cœur du bourg. Autour, maisons de ville et jardins : composts et tas de bois à tenir fermés et surélevés. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/vaujours/annexe-mairie.jpg', alt: "L’annexe de l’hôtel de ville de Vaujours", legende: "Le **bourg** : jardins et composts.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Annexe_H%C3%B4tel_ville_Vaujours_1.jpg" } },
+      { nom: "Le complexe sportif", texte: "Briques rouges, verrières et toits en dents de scie : le **complexe sportif** accueille les sportifs de la ville. Buvettes, vestiaires et locaux techniques se protègent comme les maisons : poubelles fermées, bas de portes et grilles en bon état.", photo: { src: '/villes/vaujours/complexe-sportif.jpg', alt: "Le complexe sportif de Vaujours en brique et verre", legende: "Le **complexe sportif** : buvettes et locaux techniques.", credit: "Marianna", licence: "CC BY 2.5", page: W + "Vaujours_Conservatoire.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Vaujours (93410) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Vaujours (93410) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats sous un pavillon du Vert-Galant", x: "Traitement des galeries, grilles sur les soupiraux." },
+      { t: "Des souris dans une maison du bourg", x: "Pièges, rebouchage des joints de pierre." },
+      { t: "Des mulots dans un garage en lisière de la Poudrerie", x: "Pièges, garage et combles fermés avant l’hiver." },
+      { t: "Des rats dans un jardin près du canal", x: "Traitement des terriers, compost fermé, regards vérifiés." },
+      { t: "Un commerce de la RD 933", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Vaujours",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Livry-Gargan](/deratisation/livry-gargan), [Sevran](/deratisation/sevran), [Tremblay-en-France](/deratisation/tremblay-en-france), [Villeparisis](/deratisation/villeparisis). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Vaujours ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le canal de l’Ourcq amène-t-il des rats à Vaujours ?", a: "Le surmulot vit sur les berges : maisons et résidences proches du canal surveillent caves, regards et composts." },
+    { q: "Les jardins en pente sont-ils plus exposés ?", a: "Talus et murets de soutènement sont faciles à creuser : nous traitons les terriers et vérifions les murs." },
+    { q: "Je suis propriétaire : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Vaujours ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93074', "Vaujours"), insee93('93074', "Vaujours"),  wiki93("Vaujours", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Gournay-sur-Marne (30/11/2026) ──
+REFONTE_DERATISATION['gournay-sur-marne'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Les pigeonniers du parc du château, l’église Saint-Arnoult, les plafonds peints de la mairie, la gare de Chelles-Gournay et une enluminure du siège de 1107 : à Gournay-sur-Marne, ville de maisons entre la rivière et le canal de Chelles, le surmulot suit l’eau et la souris les jardins. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Gournay-sur-Marne (93460) : centre, château, bords de Marne, canal de Chelles et pavillons",
+    paras: [
+      "À 12 km de la porte de Vincennes, Gournay-sur-Marne compte **7 320 habitants** (Insee, 2023), **3 339 logements** et **3 137 ménages** ; plus de deux ménages sur trois (**68,6 %**) possèdent leur logement.",
+      "C’est la commune la plus à l’**est** et la plus au **sud** de la Seine-Saint-Denis, sur la plaine de la Marne. Selon Wikipédia, la rivière la traverse du nord-est au sud-ouest, le **canal de Chelles** longe son nord-ouest, et le ru de Nesles, aujourd’hui enterré, marque la limite avec Champs-sur-Marne. Pour une société de dératisation : berges, réseaux et jardins.",
+      "Nos techniciens rejoignent Gournay-sur-Marne depuis Saint-Maurice par l’A4. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Gournay-sur-Marne](/punaises-de-lit/gournay-sur-marne). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "7 320", texte: "habitants (Insee, 2023), code postal 93460.", source: insee93('93033', "Gournay-sur-Marne") },
+    { valeur: "68,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93033', "Gournay-sur-Marne") },
+    { valeur: "3 339", texte: "logements (Insee, 2023) : maisons et petits collectifs.", source: insee93('93033', "Gournay-sur-Marne") },
+    { valeur: "2", texte: "voies d’eau, la Marne et le canal de Chelles (Wikipédia) : des berges où vit le surmulot.", source: wiki93("Gournay-sur-Marne", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Gournay-sur-Marne : la ville quartier par quartier",
+    intro: "De quartier en quartier, Gournay-sur-Marne change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Les pigeonniers et le bras Saint-Arnoult", texte: "Dans le **parc du château**, deux **pigeonniers** ronds rappellent l’ancien domaine ; le parc est délimité par le **bras Saint-Arnoult**, ancien bras de la Marne. Berges et graines laissées aux oiseaux attirent les rats. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/gournay-sur-marne/pigeonniers.jpg', alt: "Un pigeonnier rond dans le parc du château de Gournay-sur-Marne", legende: "Les **pigeonniers** : berges et graines au sol.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Pigeonnier_ouest_Mairie_Gournay_Marne_9.jpg" } },
+      { nom: "L’église Saint-Arnoult", texte: "Datée du **XVIIIe siècle**, l’**église Saint-Arnoult** a été déplacée lors de l’agrandissement du château. Autour, maisons anciennes à caves et murs de pierre : la souris passe par les joints, que nous rebouchons après la pose de pièges.", photo: { src: '/villes/gournay-sur-marne/saint-arnoult.jpg', alt: "L’église Saint-Arnoult de Gournay-sur-Marne et son clocher pointu", legende: "**Saint-Arnoult** : maisons anciennes, joints à reboucher.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Arnoult_-_Gournay-sur-Marne_(FR93)_-_2021-10-04_-_6.jpg" } },
+      { nom: "Le château et ses plafonds peints", texte: "Le **château**, inscrit aux monuments historiques en **1945**, accueille la mairie et conserve des **plafonds peints**. Les grandes maisons anciennes de Gournay ont combles et greniers : à l’automne, souris et lérots y entrent par la toiture. Voir [lérot au grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/gournay-sur-marne/plafond-chateau.jpg', alt: "Un plafond peint à décor mythologique dans le château de Gournay-sur-Marne", legende: "Le **château** : grandes maisons, combles à fermer.", credit: "VladoubidoOo", licence: "CC0", page: W + "Gournay-sur-Marne_plafond_ch%C3%A2teau_1.jpg" } },
+      { nom: "La gare de Chelles-Gournay", texte: "Juste au-delà de la limite communale, la **gare de Chelles-Gournay** dessert la ville par le **RER E** et la ligne P. Talus ferroviaires et pavillons voisins : vides sanitaires et soupiraux à griller. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/gournay-sur-marne/gare.jpg', alt: "La façade de la gare de Chelles-Gournay", legende: "La **gare** : talus et pavillons voisins.", credit: "Eole99", licence: "CC BY-SA 3.0", page: W + "GareChelles.jpg" } },
+      { nom: "Le siège de 1107", texte: "Cette **enluminure** des Grandes Chroniques de France montre le siège du château de Gournay en **1107**. Le fief médiéval a laissé place à une ville de maisons au bord de l’eau : après une crue, le surmulot cherche refuge dans les caves, qu’il faut garder fermées.", photo: { src: '/villes/gournay-sur-marne/siege-1107.jpg', alt: "Enluminure médiévale représentant le siège de Gournay-sur-Marne en 1107", legende: "Le **siège de 1107** : aujourd’hui, des maisons au bord de l’eau.", credit: "Grandes Chroniques de France", licence: "Domaine public", page: W + "Gournay-sur-Marne.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Gournay-sur-Marne (93460) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Gournay-sur-Marne (93460) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une maison au bord de la Marne", x: "Traitement des galeries, clapet anti-retour vérifié, regards grillagés." },
+      { t: "Des souris dans une maison ancienne du centre", x: "Pièges, rebouchage des joints." },
+      { t: "Des lérots dans des combles", x: "Pièges adaptés, fermeture des accès en toiture." },
+      { t: "Un rat dans le compost d’un jardin", x: "Bac fermé, traitement des terriers." },
+      { t: "Des rongeurs près du canal de Chelles", x: "Traitement des terriers, grilles sur les soupiraux." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Gournay-sur-Marne",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Noisy-le-Grand](/deratisation/noisy-le-grand), [Neuilly-sur-Marne](/deratisation/neuilly-sur-marne), [Chelles](/deratisation/chelles), [Champs-sur-Marne](/deratisation/champs-sur-marne). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Gournay-sur-Marne ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les crues de la Marne font-elles remonter les rats ?", a: "Quand l’eau monte, le surmulot quitte berges et égouts : clapets anti-retour et regards en bon état protègent les maisons." },
+    { q: "Que faire contre les lérots dans les combles ?", a: "Le lérot entre à l’automne par la toiture : pièges adaptés, puis fermeture des accès. C’est une espèce sauvage, pas un rat." },
+    { q: "Je suis propriétaire : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Gournay-sur-Marne ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93033', "Gournay-sur-Marne"), insee93('93033', "Gournay-sur-Marne"),  wiki93("Gournay-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Coubron (30/11/2026) ──
+REFONTE_DERATISATION['coubron'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Christophe, la borne armoriée de la place de la Mairie, l’étang du Moulin, le parc de la mairie et un paysage peint au XIXe siècle : à Coubron, village entouré par la forêt de Bondy, mulots, souris et lérots passent des bois aux maisons. Nous traitons chaque adresse selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Coubron (93470) : bourg, Coudreaux, Renardière, Hautes Bruyères et forêt de Bondy",
+    paras: [
+      "Coubron compte **5 175 habitants** (Insee, 2023), **2 120 logements** et **1 938 ménages** ; **83 %** des ménages possèdent leur logement. Avec à peine **1 250 habitants au km²** : la **forêt régionale de Bondy**, dont l’essentiel du massif est sur la commune, occupe une grande partie du territoire.",
+      "Le village s’est installé au **fond d’un vallon**, entouré par les collines boisées de Vaujours, Livry-Gargan, Clichy-sous-Bois et Montfermeil. Selon Wikipédia, le bourg ancien et les résidences occupent un peu plus d’un tiers du territoire ; le reste se partage entre bois, étangs et lieux-dits. Pour une société de dératisation : lisières, combles et jardins.",
+      "Nos techniciens rejoignent Coubron depuis Saint-Maurice par l’A86 et l’A3. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Coubron](/punaises-de-lit/coubron). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "5 175", texte: "habitants (Insee, 2023), code postal 93470.", source: insee93('93015', "Coubron") },
+    { valeur: "83 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93015', "Coubron") },
+    { valeur: "2 120", texte: "logements (Insee, 2023) : des maisons entourées de verdure.", source: insee93('93015', "Coubron") },
+    { valeur: "1 250", texte: "habitants au km² à peine : la forêt et les étangs occupent la plus grande partie du territoire.", source: geo93('93015', "Coubron") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Coubron : la ville quartier par quartier",
+    intro: "De quartier en quartier, Coubron change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’étang du Moulin", texte: "Entouré de saules et de roseaux, l’**étang du Moulin** fait partie des plans d’eau de la commune, avec la mare Corot et les étangs de la forêt. Le surmulot vit sur les berges : les jardins voisins gardent composts et abris fermés.", photo: { src: '/villes/coubron/etang-moulin.jpg', alt: "L’étang du Moulin à Coubron entouré de saules", legende: "L’**étang du Moulin** : berges, jardins voisins.", credit: "Maryanna", licence: "CC BY 2.5", page: W + "Coubron_Etang_du_Moulin.jpg" } },
+      { nom: "L’église Saint-Christophe et le bourg", texte: "L’édifice actuel de l’**église Saint-Christophe** date de **1854** et domine le **bourg**, aux maisons anciennes. Caves, murs de pierre et dépendances laissent passer la souris : pièges, puis rebouchage au mortier et à la laine d’acier.", photo: { src: '/villes/coubron/saint-christophe.jpg', alt: "La façade de l’église Saint-Christophe de Coubron et son clocher à horloge", legende: "Le **bourg** : maisons anciennes, murs de pierre.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Coubron_-_Facade_de_l_eglise.jpg" } },
+      { nom: "La borne armoriée", texte: "Gravée au **XVIIe siècle**, cette **borne de pierre** séparait les terres de la seigneurie de celles de l’abbaye de Chelles ; elle se trouve place de la Mairie. Autour, maisons et jardins : vides sanitaires et garages sont les points d’entrée. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/coubron/borne.jpg', alt: "Une borne de pierre armoriée du XVIIe siècle à Coubron", legende: "La **place de la Mairie** : maisons et jardins voisins.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Coubron_-_Borne_armoriee.jpg" } },
+      { nom: "Le parc de la mairie", texte: "Grands arbres, pelouses et allées : le **parc de la mairie** prolonge le bourg vers les quartiers résidentiels. Graines et fruits tombés nourrissent les rongeurs ; dans les jardins voisins, composts en bac fermé. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/coubron/parc-mairie.jpg', alt: "Les pelouses et les grands arbres du parc de la mairie de Coubron", legende: "Le **parc de la mairie** : jardins voisins, composts fermés.", credit: "Maryanna", licence: "CC BY 2.5", page: W + "Coubron_Parc_de_la_Mairie_Jardin.jpg" } },
+      { nom: "Coubron vu par un peintre", texte: "Au XIXe siècle, un grand paysagiste a peint ce **Souvenir de Coubron** : saules, prairies et lumière douce. Le village a gardé ce caractère champêtre ; à l’automne, mulots, souris et lérots quittent la forêt pour les combles et les garages. Voir [lérot au grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/coubron/corot.jpg', alt: "Tableau du XIXe siècle représentant un paysage de Coubron", legende: "Le **Souvenir de Coubron** : maisons de lisière, combles à fermer.", credit: "Camille Corot", licence: "Domaine public", page: W + "Souvenir_de_Coubron_Camille_Corot.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Coubron (93470) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Coubron (93470) : les situations que nous traitons",
+    cas: [
+      { t: "Des lérots dans les combles d’une maison de lisière", x: "Pièges adaptés, fermeture des accès en toiture." },
+      { t: "Des mulots dans un garage", x: "Pièges, bas de porte et passages fermés." },
+      { t: "Des souris dans une maison du bourg", x: "Pièges, rebouchage des murs de pierre." },
+      { t: "Un rat dans le compost d’un jardin", x: "Bac fermé, traitement des terriers." },
+      { t: "Des rongeurs près de l’étang", x: "Traitement des terriers, abris de jardin fermés." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Coubron",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Vaujours](/deratisation/vaujours), [Livry-Gargan](/deratisation/livry-gargan), [Clichy-sous-Bois](/deratisation/clichy-sous-bois), [Montfermeil](/deratisation/montfermeil). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Coubron ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt de Bondy amène-t-elle des rongeurs ?", a: "À l’automne, mulots, souris et lérots quittent les bois pour les maisons de lisière : fermer garages, combles et passages de tuyaux." },
+    { q: "Que faire contre les lérots dans les combles ?", a: "Le lérot entre à l’automne par la toiture : pièges adaptés, puis fermeture des accès. C’est une espèce sauvage, pas un rat." },
+    { q: "Je suis propriétaire : qui paie ?", a: "Vous, pour la maison et le jardin." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Coubron ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93015', "Coubron"), insee93('93015', "Coubron"),  wiki93("Coubron", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}

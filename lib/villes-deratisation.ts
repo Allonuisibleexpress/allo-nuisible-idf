@@ -5796,6 +5796,216 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Pourquoi des rats dans les jardins du Raincy ?", "a": "Grands jardins, composts et vides sanitaires leur offrent abri et nourriture : bacs fermés, grilles sur les soupiraux et traitement des terriers."},
         ...FAQ_COMMUNE("au Raincy"),
       ]
+    },
+  {
+      "slug": "villetaneuse",
+      "nom": "Villetaneuse",
+      "a": "à Villetaneuse",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Villetaneuse (93), rats et souris",
+      "description": "Rats et souris à Villetaneuse : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Villetaneuse, au pied de la Butte Pinson creusée autrefois par les carrières de gypse, mêle campus universitaire, résidences du centre rénové, cités et maisons de l’ancien bourg. Rats et souris passent des talus boisés et des voies aux sous-sols.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière du parc de la Butte Pinson",
+          "Sous-sols des résidences et des cités",
+          "Talus des voies ferrées",
+          "Jardins de l’ancien bourg"
+      ],
+      "proches": [
+          "Épinay-sur-Seine",
+          "Saint-Denis",
+          "Pierrefitte-sur-Seine",
+          "Stains"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "trou-dans-le-jardin",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "La Butte Pinson amène-t-elle des rongeurs ?", "a": "Talus et bosquets abritent des terriers : les immeubles et maisons voisins gardent soupiraux, caves et composts fermés."},
+        ...FAQ_COMMUNE("à Villetaneuse"),
+      ]
+    },
+  {
+      "slug": "dugny",
+      "nom": "Dugny",
+      "a": "à Dugny",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Dugny (93), rats et souris",
+      "description": "Rats et souris à Dugny : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Dugny est partagée par l’aéroport du Bourget, qui couvre la moitié de son territoire : centre le long de la RD 114, Pont-Yblon, cité-jardin de l’Eguillez et nouveau quartier de l’ancien village des médias, au bord de l’aire des Vents où coule encore le Croult. Le rat suit l’eau et les réseaux.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Sous-sols des immeubles",
+          "Lisière de l’aire des Vents et du Croult",
+          "Hangars et locaux techniques",
+          "Parkings du nouveau quartier"
+      ],
+      "proches": [
+          "Le Bourget",
+          "La Courneuve",
+          "Le Blanc-Mesnil",
+          "Stains"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Le Croult amène-t-il des rats à Dugny ?", "a": "Le surmulot vit au bord de l’eau et circule par les réseaux : immeubles et résidences voisins gardent caves et locaux à poubelles fermés."},
+        ...FAQ_COMMUNE("à Dugny"),
+      ]
+    },
+  {
+      "slug": "l-ile-saint-denis",
+      "nom": "L’Île-Saint-Denis",
+      "a": "à L’Île-Saint-Denis",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à L’Île-Saint-Denis (93), rats et souris",
+      "description": "Rats et souris à L’Île-Saint-Denis : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "L’Île-Saint-Denis, commune qui coïncide exactement avec une île de la Seine, s’étire sur 6,5 km : rue Méchin et centre ancien, parc départemental au nord, quartiers d’immeubles et Île-des-Vannes au sud. Entourée d’eau, elle voit le surmulot remonter des berges vers les caves.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Seine",
+          "Caves du centre ancien",
+          "Sous-sols des résidences",
+          "Parc départemental"
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Épinay-sur-Seine",
+          "Saint-Ouen-sur-Seine",
+          "Villeneuve-la-Garenne"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "nourrir-oiseaux-pigeons-attire-rats"
+      ],
+      "faq": [
+        {"q": "La Seine amène-t-elle des rats à L’Île-Saint-Denis ?", "a": "Le surmulot vit sur les berges et circule par les réseaux : sur une île, toutes les adresses sont proches de l’eau, et les caves doivent rester bien fermées."},
+        ...FAQ_COMMUNE("à L’Île-Saint-Denis"),
+      ]
+    },
+  {
+      "slug": "vaujours",
+      "nom": "Vaujours",
+      "a": "à Vaujours",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Vaujours (93), rats et souris",
+      "description": "Rats et souris à Vaujours : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Vaujours s’étage sur un coteau au-dessus de la plaine de France, traversée par le canal de l’Ourcq et l’ex-nationale 3 : centre et Poudrerie, Vert-Galant, Fénelon, Marlières. Près de quatre logements sur dix sont des maisons ; rats et souris passent des bois et du canal aux jardins.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins et vides sanitaires des pavillons",
+          "Berges du canal de l’Ourcq",
+          "Lisière de la Poudrerie et des bois",
+          "Granges et dépendances anciennes"
+      ],
+      "proches": [
+          "Livry-Gargan",
+          "Sevran",
+          "Tremblay-en-France",
+          "Coubron"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "Le canal de l’Ourcq amène-t-il des rats à Vaujours ?", "a": "Le surmulot vit sur les berges : maisons et résidences proches du canal surveillent caves, regards et composts."},
+        ...FAQ_COMMUNE("à Vaujours"),
+      ]
+    },
+  {
+      "slug": "gournay-sur-marne",
+      "nom": "Gournay-sur-Marne",
+      "a": "à Gournay-sur-Marne",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Gournay-sur-Marne (93), rats et souris",
+      "description": "Rats et souris à Gournay-sur-Marne : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Gournay-sur-Marne, la commune la plus à l’est du département, est posée sur la plaine de la Marne, entre la rivière, le canal de Chelles et le bras Saint-Arnoult. Plus de deux ménages sur trois sont propriétaires, en maison ou en petit collectif ; le surmulot suit l’eau, la souris les jardins.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Marne et du canal de Chelles",
+          "Jardins des quartiers pavillonnaires",
+          "Parc du château et bras Saint-Arnoult",
+          "Maisons anciennes du centre"
+      ],
+      "proches": [
+          "Noisy-le-Grand",
+          "Neuilly-sur-Marne",
+          "Chelles",
+          "Champs-sur-Marne"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Les crues de la Marne font-elles remonter les rats à Gournay ?", "a": "Quand l’eau monte, le surmulot quitte berges et égouts : clapets anti-retour et regards en bon état protègent les maisons."},
+        ...FAQ_COMMUNE("à Gournay-sur-Marne"),
+      ]
+    },
+  {
+      "slug": "coubron",
+      "nom": "Coubron",
+      "a": "à Coubron",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Coubron (93), rats et souris",
+      "description": "Rats et souris à Coubron : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Coubron, village au fond d’un vallon, est entouré par la forêt régionale de Bondy, dont l’essentiel du massif est sur la commune, avec ses étangs. Plus de huit ménages sur dix sont propriétaires de leur maison : mulots, souris et lérots passent de la forêt aux jardins et aux combles.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière de la forêt de Bondy",
+          "Jardins et combles des maisons",
+          "Bords de l’étang du Moulin",
+          "Bourg ancien"
+      ],
+      "proches": [
+          "Vaujours",
+          "Livry-Gargan",
+          "Clichy-sous-Bois",
+          "Montfermeil"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "La forêt de Bondy amène-t-elle des rongeurs à Coubron ?", "a": "À l’automne, mulots, souris et lérots quittent les bois pour les maisons de lisière : fermer garages, combles et passages de tuyaux."},
+        ...FAQ_COMMUNE("à Coubron"),
+      ]
     }
 ]
 
