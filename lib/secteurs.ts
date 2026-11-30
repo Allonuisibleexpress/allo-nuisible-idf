@@ -60,7 +60,7 @@ export function secteurService(path: string): Secteur | undefined {
         .sort(alpha)
       return {
         code: d.code, nom: d.nom, villes,
-        pageDep: d.code === '95' ? { href: '/zones/val-d-oise', label: 'Nos interventions dans le Val-d’Oise (95)' } : s.depBase ? { href: `${s.depBase}/${d.slug}`, label: `${s.service} : tout le département ${d.nom === 'Paris' ? 'de Paris' : `(${d.code})`}` } : undefined,
+        pageDep: s.depBase ? { href: `${s.depBase}/${d.slug}`, label: `${s.service} : tout le département ${d.nom === 'Paris' ? 'de Paris' : `(${d.code})`}` } : undefined,
       }
     }).filter((d) => d.villes.length || d.pageDep)
     return { service: s.service, deps }

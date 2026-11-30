@@ -72,7 +72,7 @@ import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 // Maillage blog → pages dératisation par ville (12/11/2026) : sur chaque article rongeurs,
 // les départements et les villes où nos pages sont déjà vues par Google.
 const RONGEURS = /(^|-)(rats?|souris|rongeurs?|lerot|deratisation|mulot|campagnol)(-|$)/
-const DERAT_DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)']]
+const DERAT_DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']]
 
 export function generateStaticParams() {
   return ARTICLES.map((a) => ({ slug: a.slug }))

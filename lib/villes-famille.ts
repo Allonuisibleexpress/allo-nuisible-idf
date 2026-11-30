@@ -57,6 +57,7 @@ export const existePage = (base: string, slug: string) => (VILLES_PAR_SERVICE[ba
 const DEPS_CODE: Record<string, { slug: string; dans: string }> = {
   '75': { slug: 'paris', dans: 'à Paris' }, '94': { slug: 'val-de-marne', dans: 'dans le Val-de-Marne' }, '92': { slug: 'hauts-de-seine', dans: 'dans les Hauts-de-Seine' },
   '91': { slug: 'essonne', dans: 'en Essonne' }, '78': { slug: 'yvelines', dans: 'dans les Yvelines' }, '77': { slug: 'seine-et-marne', dans: 'en Seine-et-Marne' },
+  '93': { slug: 'seine-saint-denis', dans: 'en Seine-Saint-Denis' }, '95': { slug: 'val-d-oise', dans: 'dans le Val-d’Oise' },
 }
 export const depDeCode = (code: string) => DEPS_CODE[code]
 

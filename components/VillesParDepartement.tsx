@@ -16,7 +16,7 @@ const DEPS: { code: string; slug: string; nom: string; dans: string }[] = [
   { code: '77', slug: 'seine-et-marne', nom: 'Seine-et-Marne (77)', dans: 'en Seine-et-Marne' },
   { code: '95', slug: 'val-d-oise', nom: 'Val-d’Oise (95)', dans: 'dans le Val-d’Oise' },
 ]
-const DEP_PAGES = new Set(['paris', 'hauts-de-seine', 'val-de-marne', 'seine-saint-denis', 'essonne', 'yvelines', 'seine-et-marne'])
+const DEP_PAGES = new Set(['paris', 'hauts-de-seine', 'val-de-marne', 'seine-saint-denis', 'essonne', 'yvelines', 'seine-et-marne', 'val-d-oise'])
 const depDe = (slug: string) => (slug.startsWith('paris-') ? '75' : codePostal(slug).slice(0, 2))
 const tri = <T extends { nom: string }>(l: T[]) => [...l].sort((a, b) => a.nom.localeCompare(b.nom, 'fr', { numeric: true }))
 

@@ -31,7 +31,7 @@ function riche(t: string) {
     return s
   })
 }
-const DEPS = [['val-de-marne', 'Val-de-Marne'], ['paris', 'Paris'], ['hauts-de-seine', 'Hauts-de-Seine'], ['seine-saint-denis', 'Seine-Saint-Denis'], ['essonne', 'Essonne'], ['yvelines', 'Yvelines'], ['seine-et-marne', 'Seine-et-Marne']]
+const DEPS = [['val-de-marne', 'Val-de-Marne'], ['paris', 'Paris'], ['hauts-de-seine', 'Hauts-de-Seine'], ['seine-saint-denis', 'Seine-Saint-Denis'], ['essonne', 'Essonne'], ['yvelines', 'Yvelines'], ['seine-et-marne', 'Seine-et-Marne'], ['val-d-oise', 'Val-d’Oise']]
 
 export default function PagePrixNuisible({ params }: { params: { nuisible: string } }) {
   const p = getPagePrix(params.nuisible)

@@ -8,7 +8,7 @@ type V = { slug: string; nom: string; a: string; code: string }
 type Voisine = { slug: string; nom: string }
 
 const nf = (n: number) => n.toLocaleString('fr-FR')
-const DEP: Record<string, [string, string]> = { '75': ['paris', 'à Paris'], '94': ['val-de-marne', 'dans le Val-de-Marne'], '92': ['hauts-de-seine', 'dans les Hauts-de-Seine'], '91': ['essonne', 'en Essonne'], '78': ['yvelines', 'dans les Yvelines'], '77': ['seine-et-marne', 'en Seine-et-Marne'] }
+const DEP: Record<string, [string, string]> = { '75': ['paris', 'à Paris'], '94': ['val-de-marne', 'dans le Val-de-Marne'], '92': ['hauts-de-seine', 'dans les Hauts-de-Seine'], '91': ['essonne', 'en Essonne'], '78': ['yvelines', 'dans les Yvelines'], '77': ['seine-et-marne', 'en Seine-et-Marne'], '95': ['val-d-oise', 'dans le Val-d’Oise'] }
 
 function liste(l: string[]) { return l.length <= 1 ? l.join('') : `${l.slice(0, -1).join(', ')} et ${l[l.length - 1]}` }
 function liensVoisines(base: string, vs: Voisine[]) { return liste(vs.slice(0, 4).map((x) => `[${x.nom}](${base}/${x.slug})`)) }

@@ -21,7 +21,7 @@ import { ETAPES_DERAT_ECO, DISPOSITIFS_SANS_BIOCIDE } from '@/lib/intervention-d
 const U = 'https://allonuisibleidf.fr'
 const DEPS: [string, string, string][] = [
   ['75', 'paris', 'Paris'], ['94', 'val-de-marne', 'Val-de-Marne (94)'], ['92', 'hauts-de-seine', 'Hauts-de-Seine (92)'],
-  ['91', 'essonne', 'Essonne (91)'], ['78', 'yvelines', 'Yvelines (78)'], ['77', 'seine-et-marne', 'Seine-et-Marne (77)'],
+  ['91', 'essonne', 'Essonne (91)'], ['78', 'yvelines', 'Yvelines (78)'], ['77', 'seine-et-marne', 'Seine-et-Marne (77)'], ['95', 'val-d-oise', 'Val-d’Oise (95)'],
 ]
 
 const INTRO = `# Allo Nuisible IDF

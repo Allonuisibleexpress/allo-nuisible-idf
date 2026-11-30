@@ -103,7 +103,7 @@ const data: ServiceData = {
     { q: 'Faut-il quitter le logement ?', a: 'Non. Les pièges ne diffusent aucun produit ; ils sont placés hors de portée des enfants et des animaux.' },
   ],
   related: {
-    villes: { title: 'Dératisation sans raticide : nos départements', links: [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)']].map(([d, n]) => ({ href: `/deratisation/${d}`, label: `Dératisation : ${n}` })) },
+    villes: { title: 'Dératisation sans raticide : nos départements', links: [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']].map(([d, n]) => ({ href: `/deratisation/${d}`, label: `Dératisation : ${n}` })) },
     guides: { title: 'Pour aller plus loin', links: [
       { href: '/services/traitements-sans-produit-chimique', label: 'Tous nos traitements sans produit chimique' },
       { href: '/services/deratisation', label: 'Dératisation : toutes nos méthodes' },

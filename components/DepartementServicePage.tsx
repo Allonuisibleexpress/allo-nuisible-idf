@@ -38,7 +38,7 @@ import { enrichi } from '@/components/ArticleService'
 import VideosEnHaut from '@/components/VideosEnHaut'
 import { MiniaturesChantier } from '@/components/ContenuNuisible'
 import { CHANTIER_DIOGENE } from '@/lib/photos-chantiers'
-const LE_DEP: Record<DepSlug, string> = { paris: 'Paris', 'val-de-marne': 'le Val-de-Marne', 'hauts-de-seine': 'les Hauts-de-Seine', 'seine-saint-denis': 'la Seine-Saint-Denis', essonne: 'l’Essonne', yvelines: 'les Yvelines', 'seine-et-marne': 'la Seine-et-Marne' }
+const LE_DEP: Record<DepSlug, string> = { paris: 'Paris', 'val-de-marne': 'le Val-de-Marne', 'hauts-de-seine': 'les Hauts-de-Seine', 'seine-saint-denis': 'la Seine-Saint-Denis', essonne: 'l’Essonne', yvelines: 'les Yvelines', 'seine-et-marne': 'la Seine-et-Marne', 'val-d-oise': 'le Val-d’Oise' }
 const brut = (x: string) => x.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
 const ACCENT = '#E8441A'
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
