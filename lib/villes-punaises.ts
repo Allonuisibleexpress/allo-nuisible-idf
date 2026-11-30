@@ -3666,6 +3666,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "les-pavillons-sous-bois",
+      "nom": "Les Pavillons-sous-Bois",
+      "a": "aux Pavillons-sous-Bois",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit aux Pavillons-sous-Bois (93) : cryogénie, vapeur",
+      "description": "Punaises de lit aux Pavillons-sous-Bois : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Les Pavillons-sous-Bois, commune née en 1905 autour des deux pavillons de garde du domaine du Raincy, est coupée par le canal de l’Ourcq et la RN 3 : quartiers d’habitat au sud (Basoche, Chanzy, Coquetiers, Fourche), zone d’activités de la Poudrette au nord, et deux stations du tram-train T4.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Bondy",
+          "Livry-Gargan",
+          "Le Raincy",
+          "Villemomble"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-reviennent-apres-traitement"
+      ],
+      "faq": [
+        {"q": "Aux Pavillons-sous-Bois, traitez-vous les maisons anciennes ?", "a": "Oui : la literie est traitée au froid et les planchers ou escaliers de bois à la vapeur sèche, pièce par pièce."},
+        ...FAQ_COMMUNE("aux Pavillons-sous-Bois"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
