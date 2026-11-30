@@ -3840,6 +3840,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "villetaneuse",
+      "nom": "Villetaneuse",
+      "a": "à Villetaneuse",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Villetaneuse (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Villetaneuse : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Villetaneuse, au nord de Saint-Denis et au pied de la Butte Pinson, est une ville universitaire : campus de l’Université Sorbonne Paris Nord depuis 1971, centre-ville reconstruit près du campus, cité Salvador-Allende rénovée, terminus du tramway T8 et gare du T11.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Épinay-sur-Seine",
+          "Stains",
+          "Pierrefitte-sur-Seine"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit-foyer-enfants",
+          "nuisibles-location-copropriete-qui-paie"
+      ],
+      "faq": [
+        {"q": "À Villetaneuse, intervenez-vous dans les logements étudiants ?", "a": "Oui : une chambre ou un studio se traite au froid en une matinée, et le gestionnaire de la résidence reçoit un certificat par logement."},
+        ...FAQ_COMMUNE("à Villetaneuse"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
