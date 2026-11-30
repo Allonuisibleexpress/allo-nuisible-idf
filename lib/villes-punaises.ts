@@ -2477,6 +2477,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "le-mee-sur-seine",
+      "nom": "Le Mée-sur-Seine",
+      "a": "au Mée-sur-Seine",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit au Mée-sur-Seine (77) : cryogénie, vapeur",
+      "description": "Punaises de lit au Mée-sur-Seine : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Le Mée-sur-Seine, voisine de Melun sur les coteaux de la Seine, réunit le Vieux Mée autour de l’église Notre-Dame-de-la-Nativité, les quartiers de la Croix-Blanche, des Courtilleraies et de Plein-Ciel, où près d’un logement sur deux est social.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Melun",
+          "Dammarie-les-Lys",
+          "Vert-Saint-Denis",
+          "Boissise-la-Bertrand"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "insecticide-interdit-sniper-1000-danger"
+      ],
+      "faq": [
+        {"q": "Au Mée-sur-Seine, les logements voisins sont-ils traités ?", "a": "Quand l’insecte est présent chez eux, oui : nous les inspectons et le bailleur organise un traitement commun."},
+        ...FAQ_COMMUNE("au Mée-sur-Seine"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

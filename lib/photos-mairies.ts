@@ -167,4 +167,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'lagny-sur-marne': { src: '/mairies/lagny-sur-marne.jpg', credit: "Benjism89", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Lagny-sur-Marne_-_Town_Hall_-_2.jpg" },
   'ozoir-la-ferriere': { src: '/mairies/ozoir-la-ferriere.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Ozoir_Ferri%C3%A8re_1.jpg" },
   'mitry-mory': { src: '/mairies/mitry-mory.jpg', credit: "Thor19", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Mitry-Mory_mairie.jpg" },
+  'le-mee-sur-seine': { src: '/mairies/le-mee-sur-seine.jpg', credit: "Thor19", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Le_M%C3%A9e-sur-Seine_mairie.jpg" },
 }
