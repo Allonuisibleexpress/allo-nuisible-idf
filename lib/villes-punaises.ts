@@ -4565,6 +4565,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "montmorency",
+      "nom": "Montmorency",
+      "a": "à Montmorency",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Montmorency (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Montmorency : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Montmorency, perchée sur son escarpement au-dessus du lac d’Enghien, réunit une vieille ville serrée autour de la collégiale Saint-Martin, des lotissements sur les anciens domaines boisés, neuf parcs publics et la forêt qui porte son nom.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Soisy-sous-Montmorency",
+          "Deuil-la-Barre",
+          "Enghien-les-Bains",
+          "Groslay"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-des-bois-maison",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Montmorency, traitez-vous les maisons accolées de la vieille ville ?", "a": "Oui : nous traitons votre maison et, avec son accord, celle du voisin qui partage vos murs, dans la même tournée."},
+        ...FAQ_COMMUNE("à Montmorency"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
