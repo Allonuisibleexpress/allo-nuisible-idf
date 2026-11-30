@@ -3376,6 +3376,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "bagnolet",
+      "nom": "Bagnolet",
+      "a": "à Bagnolet",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Bagnolet (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Bagnolet : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Bagnolet, collée à Paris par la porte de Bagnolet, occupe un creux entre Ménilmontant et les hauteurs de Romainville : pavillons de la Dhuys et des Coutures, grands ensembles des Malassis et du plateau, tours et dalles du Centre Sud, métro 3 à Gallieni et autoroute A3 qui coupe la ville.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Montreuil",
+          "Les Lilas",
+          "Romainville",
+          "Noisy-le-Sec"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-traitement-insecticide-appartement",
+          "comment-attrape-t-on-des-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Bagnolet, intervenez-vous dans les tours du Centre Sud ?", "a": "Oui : l’appartement signalé est traité au froid ou à la vapeur, et les logements voisins sont contrôlés avec l’accord du syndic ou du bailleur."},
+        ...FAQ_COMMUNE("à Bagnolet"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
