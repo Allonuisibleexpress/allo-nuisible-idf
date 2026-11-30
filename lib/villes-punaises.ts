@@ -3898,6 +3898,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "l-ile-saint-denis",
+      "nom": "L’Île-Saint-Denis",
+      "a": "à L’Île-Saint-Denis",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à L’Île-Saint-Denis (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à L’Île-Saint-Denis : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "L’Île-Saint-Denis est une commune posée sur une île de la Seine de 6,5 km de long : rue Méchin et église Saint-Pierre au centre, parc départemental au nord, Île-des-Vannes et sa Grande Nef au sud, reliée à Saint-Denis et à Villeneuve-la-Garenne par ses ponts et desservie par le tramway T1.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Saint-Ouen-sur-Seine",
+          "Épinay-sur-Seine",
+          "Villeneuve-la-Garenne"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "nuisibles-location-copropriete-qui-paie"
+      ],
+      "faq": [
+        {"q": "À L’Île-Saint-Denis, intervenez-vous des deux côtés de l’île ?", "a": "Oui : du parc départemental au nord jusqu’à l’Île-des-Vannes au sud, avec les mêmes méthodes et la même garantie."},
+        ...FAQ_COMMUNE("à L’Île-Saint-Denis"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
