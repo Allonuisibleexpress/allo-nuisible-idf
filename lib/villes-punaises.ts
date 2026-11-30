@@ -3260,6 +3260,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "livry-gargan",
+      "nom": "Livry-Gargan",
+      "a": "à Livry-Gargan",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Livry-Gargan (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Livry-Gargan : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Livry-Gargan, entre le canal de l’Ourcq et les coteaux de l’Aulnoye, est une ville pavillonnaire et verte : vieux Livry autour de l’ancienne abbaye, quartier de Gargan né à la fin du XIXe siècle, lac de Sévigné et parc de la Poudrerie, avec quelques immeubles de grande hauteur.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Les Pavillons-sous-Bois",
+          "Sevran",
+          "Le Raincy",
+          "Clichy-sous-Bois"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Livry-Gargan, traitez-vous les pavillons sur les coteaux ?", "a": "Oui : chaque chambre est inspectée, et seules celles où se cache l’insecte sont traitées, au froid ou à la vapeur."},
+        ...FAQ_COMMUNE("à Livry-Gargan"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
