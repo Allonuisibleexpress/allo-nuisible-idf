@@ -216,4 +216,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'franconville': { src: '/mairies/franconville.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Franconville_(FR95)_-_2024-10-26_-_1.jpg" },
   'villiers-le-bel': { src: '/mairies/villiers-le-bel.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_-_Villiers-le-Bel_(FR95)_-_2023-11-19_-_3.jpg" },
   'ermont': { src: '/mairies/ermont.jpg', credit: "Clicsouris", licence: "CC BY-SA 2.5", page: "https://commons.wikimedia.org/wiki/File:Ermont_-_Hotel-de-Ville_01.jpg" },
+  'gonesse': { src: '/mairies/gonesse.jpg', credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: "https://commons.wikimedia.org/wiki/File:Gonesse_(95),_H%C3%B4tel_de_ville,_rue_de_Paris,_fa%C3%A7ade_sud.jpg" },
 }

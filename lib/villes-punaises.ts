@@ -4333,6 +4333,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "gonesse",
+      "nom": "Gonesse",
+      "a": "à Gonesse",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Gonesse (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Gonesse : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Gonesse, longtemps réputée pour son pain, s’étend des deux côtés de la vallée du Croult : centre ancien autour de l’église Saint-Pierre-Saint-Paul, fermes à colombiers, paroisse Saint-Nicolas, quartiers d’immeubles comme la Fauconnière et pavillons, aux portes de Roissy.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Goussainville",
+          "Villiers-le-Bel",
+          "Le Thillay",
+          "Tremblay-en-France"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Gonesse, traitez-vous les maisons anciennes du centre ?", "a": "Oui : la vapeur sèche traite planchers et escaliers sans les mouiller, et chaque chambre est examinée avant le traitement."},
+        ...FAQ_COMMUNE("à Gonesse"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
