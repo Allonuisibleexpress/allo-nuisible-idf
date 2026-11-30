@@ -1781,6 +1781,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "chatou",
+      "nom": "Chatou",
+      "a": "à Chatou",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Chatou (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Chatou : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Chatou mêle villas de la Belle Époque, immeubles des années 1970 du quartier de l'Europe et résidences sociales des Marolles, des Landes ou des Sabinettes, autour de la gare RER A de Chatou-Croissy.",
+          "Dans une villa ancienne, parquets et boiseries offrent des cachettes ; dans un immeuble, l'insecte passe d'un logement à l'autre par les gaines. La méthode s'adapte à chaque bâti."
+      ],
+      "proches": [
+          "Le Vésinet",
+          "Croissy-sur-Seine",
+          "Montesson",
+          "Carrières-sur-Seine"
+      ],
+      "guides": [
+          "vapeur-seche-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "Peut-on traiter une villa ancienne de Chatou sans abîmer les parquets ?", "a": "Oui : la vapeur sèche et la neige carbonique ne mouillent pas le bois et n'utilisent aucun produit."},
+        ...FAQ_COMMUNE("à Chatou"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
