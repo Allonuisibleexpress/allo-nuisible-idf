@@ -3869,6 +3869,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "dugny",
+      "nom": "Dugny",
+      "a": "à Dugny",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Dugny (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Dugny : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Dugny, dont l’aéroport du Bourget occupe près de la moitié du territoire, est une ville d’appartements à plus de neuf logements sur dix : centre le long de la RD 114, quartier du Pont-Yblon de l’autre côté des pistes, cité-jardin de l’Eguillez, ancien village des médias des Jeux de 2024 et gare du T11.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Le Bourget",
+          "La Courneuve",
+          "Stains",
+          "Le Blanc-Mesnil"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Dugny, intervenez-vous dans les nouveaux immeubles de l’ancien village des médias ?", "a": "Oui : dans un logement neuf, l’insecte arrive avec les meubles ; l’appartement est traité au froid et les voisins vérifiés avec le syndic."},
+        ...FAQ_COMMUNE("à Dugny"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
