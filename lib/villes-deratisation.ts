@@ -6251,6 +6251,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Les champs du nord amènent-ils des rongeurs à Villiers-le-Bel ?", "a": "Après les moissons, mulots et souris cherchent un abri : les maisons de lisière ferment garages, soupiraux et passages de tuyaux."},
         ...FAQ_COMMUNE("à Villiers-le-Bel"),
       ]
+    },
+  {
+      "slug": "ermont",
+      "nom": "Ermont",
+      "a": "à Ermont",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Ermont (95), rats et souris",
+      "description": "Rats et souris à Ermont : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Ermont, ville dense de la vallée de Montmorency, a grandi autour de ses quatre gares : centre et église Saint-Flaive, Ermont-Eaubonne, Cernay, Gros Noyer, Foirail. Sept logements sur dix sont des appartements ; le rat suit les talus ferroviaires et les sous-sols.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Talus des voies ferrées",
+          "Caves et parkings des résidences",
+          "Jardins des maisons anciennes",
+          "Commerces du centre"
+      ],
+      "proches": [
+          "Eaubonne",
+          "Franconville",
+          "Sannois",
+          "Saint-Gratien"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "souris-par-ou-entrent-elles",
+          "rat-dans-les-murs-cloisons"
+      ],
+      "faq": [
+        {"q": "Les voies ferrées amènent-elles des rats à Ermont ?", "a": "Talus et emprises ferroviaires servent de couloirs : les résidences riveraines protègent caves, parkings et locaux à poubelles."},
+        ...FAQ_COMMUNE("à Ermont"),
+      ]
+    },
+  {
+      "slug": "gonesse",
+      "nom": "Gonesse",
+      "a": "à Gonesse",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Gonesse (95), rats et souris",
+      "description": "Rats et souris à Gonesse : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Gonesse s’étend sur plus de vingt kilomètres carrés de part et d’autre du Croult, entre centre ancien, Saint-Nicolas, fermes à colombier, quartiers d’immeubles et terres agricoles de la Plaine de France. Le surmulot suit la rivière, le mulot les champs.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges du Croult",
+          "Granges et fermes anciennes",
+          "Caves des immeubles",
+          "Lisière des champs"
+      ],
+      "proches": [
+          "Garges-lès-Gonesse",
+          "Goussainville",
+          "Villiers-le-Bel",
+          "Aulnay-sous-Bois"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "Le Croult amène-t-il des rats à Gonesse ?", "a": "Le surmulot vit sur ses berges et dans les ouvrages : les maisons du centre ancien et de Saint-Nicolas surveillent caves et regards."},
+        ...FAQ_COMMUNE("à Gonesse"),
+      ]
+    },
+  {
+      "slug": "taverny",
+      "nom": "Taverny",
+      "a": "à Taverny",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Taverny (95), rats et souris",
+      "description": "Rats et souris à Taverny : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Taverny s’étend de la vallée, urbanisée, jusqu’à la forêt de Montmorency qui couvre la moitié nord de la commune : centre ancien autour de Notre-Dame, Vaucelles, quartiers résidentiels et demeures de lisière. Mulots, souris et lérots descendent des bois.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière de la forêt de Montmorency",
+          "Combles et garages des maisons",
+          "Caves du centre ancien",
+          "Résidences de la vallée"
+      ],
+      "proches": [
+          "Saint-Leu-la-Forêt",
+          "Bessancourt",
+          "Beauchamp",
+          "Franconville"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "souris-par-ou-entrent-elles",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La forêt de Montmorency amène-t-elle des rongeurs à Taverny ?", "a": "À l’automne, mulots, souris et lérots quittent les bois pour les maisons de lisière : fermer garages, combles et passages de tuyaux."},
+        ...FAQ_COMMUNE("à Taverny"),
+      ]
+    },
+  {
+      "slug": "cormeilles-en-parisis",
+      "nom": "Cormeilles-en-Parisis",
+      "a": "à Cormeilles-en-Parisis",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Cormeilles-en-Parisis (95), rats et souris",
+      "description": "Rats et souris à Cormeilles-en-Parisis : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Cormeilles-en-Parisis descend de la butte, longtemps creusée de carrières de gypse, jusqu’aux bords de Seine : centre ancien autour de Saint-Martin, villas, pavillons des Bois-Rochefort. Une maison sur deux : jardins, combles et vides sanitaires attirent souris et rats.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Talus de la butte et anciennes carrières",
+          "Jardins en terrasses du centre",
+          "Vides sanitaires des pavillons",
+          "Bords de Seine"
+      ],
+      "proches": [
+          "Argenteuil",
+          "Sartrouville",
+          "Sannois",
+          "Montigny-lès-Cormeilles"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "La butte de Cormeilles amène-t-elle des rongeurs ?", "a": "Bois et talus abritent mulots et lérots : les maisons de la pente ferment combles, garages et soupiraux à l’automne."},
+        ...FAQ_COMMUNE("à Cormeilles-en-Parisis"),
+      ]
+    },
+  {
+      "slug": "sannois",
+      "nom": "Sannois",
+      "a": "à Sannois",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Sannois (95), rats et souris",
+      "description": "Rats et souris à Sannois : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Sannois s’adosse aux buttes de Cormeilles et d’Orgemont : centre autour de Saints-Pierre-et-Paul, rues pavillonnaires du mont Trouillet et de son moulin, résidences du boulevard Charles-de-Gaulle. Un logement sur trois est une maison ; la souris descend des buttes, le rat suit les réseaux.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pentes du mont Trouillet",
+          "Caves et parkings des résidences",
+          "Maisons anciennes du centre",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Argenteuil",
+          "Ermont",
+          "Franconville",
+          "Cormeilles-en-Parisis"
+      ],
+      "guides": [
+          "souris-par-ou-entrent-elles",
+          "trou-dans-le-jardin",
+          "rat-mode-de-vie"
+      ],
+      "faq": [
+        {"q": "Les buttes amènent-elles des rongeurs à Sannois ?", "a": "Bois et talus abritent mulots et souris : les maisons de la pente ferment garages, soupiraux et passages de tuyaux à l’automne."},
+        ...FAQ_COMMUNE("à Sannois"),
+      ]
     }
 ]
 

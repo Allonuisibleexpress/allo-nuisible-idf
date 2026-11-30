@@ -15503,3 +15503,363 @@ REFONTE_DERATISATION['villiers-le-bel'] = {
   ],
   sources: [geo95('95680', "Villiers-le-Bel"), insee95('95680', "Villiers-le-Bel"),  wiki95("Villiers-le-Bel", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Ermont (30/11/2026) ──
+REFONTE_DERATISATION['ermont'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "La tour de Saint-Flaive entre les platanes, les résidences vues du clocher, la place du marché vers 1920, la grande gare d’Ermont-Eaubonne et l’ancienne mairie : à Ermont, ville des quatre gares, le rat suit les talus ferroviaires et les sous-sols des résidences, la souris les maisons anciennes. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Ermont (95120) : centre, Ermont-Eaubonne, Cernay, Gros Noyer, Foirail et voies ferrées",
+    paras: [
+      "Sur 4,16 km², à quinze kilomètres au nord-ouest de Paris, Ermont compte **29 489 habitants** (Insee, 2023), **13 233 logements** et **12 694 ménages** ; **49,6 %** des ménages sont propriétaires.",
+      "Wikipédia décrit une ville très urbanisée, dont l’histoire est liée au **chemin de fer** : quatre gares, **Ermont-Eaubonne**, **Cernay**, **Ermont-Halte** et **Gros Noyer-Saint-Prix**. En 2021, **70 %** des logements étaient des appartements. Pour une société de dératisation : talus ferroviaires, caves et parkings.",
+      "Nos techniciens rejoignent Ermont depuis Saint-Maurice par l’A86 et l’A15. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Ermont](/punaises-de-lit/ermont). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "29 489", texte: "habitants (Insee, 2023), code postal 95120.", source: insee95('95219', "Ermont") },
+    { valeur: "49,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : en copropriété, le syndic fait traiter les caves.", source: insee95('95219', "Ermont") },
+    { valeur: "4", texte: "gares sur la commune (Wikipédia) : des kilomètres de talus ferroviaires au contact des maisons.", source: wiki95("Ermont", "transports") },
+    { valeur: "70 %", texte: "des logements sont des appartements (Wikipédia) : caves, parkings et locaux à poubelles à protéger.", source: wiki95("Ermont", "logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Ermont : la ville quartier par quartier",
+    intro: "De quartier en quartier, Ermont change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Flaive et le centre", texte: "La tour de l’**église Saint-Flaive** domine les platanes du centre. Copropriétés et maisons anciennes y partagent cours et caves : la souris passe par les joints et les gaines, que nous rebouchons après les pièges.", photo: { src: '/villes/ermont/saint-flaive.jpg', alt: "La tour de l’église Saint-Flaive d’Ermont entre les platanes", legende: "Le **centre** : cours, caves et gaines.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Ermont_-_Eglise_Saint-Flaive.jpg" } },
+      { nom: "Les résidences", texte: "Vue du clocher, Ermont déroule ses **résidences** de plusieurs étages. Parkings souterrains et locaux à poubelles attirent le rat : postes verrouillés, contrôle des portes et des grilles avec le syndic.", photo: { src: '/villes/ermont/vue-clocher.jpg', alt: "Les résidences d’Ermont vues depuis le clocher", legende: "Les **résidences** : parkings et locaux à poubelles.", credit: "BastienM", licence: "CC BY-SA 3.0", page: W + "Ermont_vu_du_clocher.jpg" } },
+      { nom: "La place du marché", texte: "Sur cette carte postale, la **place du marché** vers 1920. Aujourd’hui, marchés et commerces alimentaires produisent des déchets qui nourrissent les rongeurs : bacs fermés et sortis à l’heure, réserves équipées de postes.", photo: { src: '/villes/ermont/place-marche.jpg', alt: "Carte postale ancienne de la place du marché d’Ermont vers 1920", legende: "Le **marché** : déchets et réserves.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "Ermont-Place_du_Marche.jpg" } },
+      { nom: "La gare d’Ermont-Eaubonne", texte: "La **gare d’Ermont-Eaubonne** relie la ville à Paris-Nord. Talus et emprises ferroviaires servent de couloirs aux rats : les immeubles riverains ferment soupiraux et locaux techniques. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/ermont/gare-ermont-eaubonne.jpg', alt: "La façade vitrée de la gare d’Ermont-Eaubonne", legende: "La **gare** : talus et emprises ferroviaires.", credit: "Clicsouris", licence: "CC BY-SA 3.0", page: W + "Gare_d_Ermont_-_Eaubonne_-_Facade_sud_04.jpg" } },
+      { nom: "L’ancienne mairie", texte: "Sur cette carte postale colorisée, l’**ancienne mairie** au temps du village. Les maisons anciennes qui subsistent ont caves et greniers : lérots et souris s’y installent à l’automne.", photo: { src: '/villes/ermont/mairie-ancienne.jpg', alt: "Carte postale colorisée de l’ancienne mairie d’Ermont", legende: "Les **maisons anciennes** : caves et greniers.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "Ermont.La_mairie,_carte_coloris%C3%A9e.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Ermont (95120) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Ermont (95120) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au parking d’une résidence", x: "Postes verrouillés, contrôle des portes et des grilles." },
+      { t: "Des rongeurs près des voies ferrées", x: "Soupiraux grillagés, terriers traités dans le jardin." },
+      { t: "Des souris dans un appartement du centre", x: "Pièges, gaines et passages de tuyaux rebouchés." },
+      { t: "Des lérots dans le grenier d’une maison ancienne", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Un commerce de bouche près du marché", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Ermont",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Franconville](/deratisation/franconville), [Sannois](/deratisation/sannois), [Taverny](/deratisation/taverny). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Ermont ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les voies ferrées amènent-elles des rats à Ermont ?", a: "Talus et emprises servent de couloirs : les résidences riveraines ferment caves, parkings et locaux à poubelles." },
+    { q: "Des souris dans ma copropriété : qui appeler ?", a: "Le syndic pour les caves et parties communes ; vous pour votre appartement. Un traitement commun est plus efficace." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Ermont ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95219', "Ermont"), insee95('95219', "Ermont"),  wiki95("Ermont", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Gonesse (30/11/2026) ──
+REFONTE_DERATISATION['gonesse'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le chevet de Saint-Pierre-Saint-Paul, le colombier d’Orgemont, l’ancien moulin sur le Croult, le porche de la ferme de Coulanges et l’Hôtel-Dieu de 1839 : à Gonesse, vaste commune en partie agricole, le surmulot suit la rivière, le mulot quitte les champs pour les fermes et les maisons. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Gonesse (95500) : centre ancien, Saint-Nicolas, Fauconnière, bords du Croult et Plaine de France",
+    paras: [
+      "À seize kilomètres au nord-nord-est de Paris, Gonesse compte **27 707 habitants** (Insee, 2023), **10 758 logements** et **10 214 ménages**, sur **20,09 km²** encore en partie agricoles ; **43,2 %** des ménages sont propriétaires.",
+      "Selon Wikipédia, la ville s’étend de part et d’autre de la vallée du **Croult**. Le centre ancien, autour de l’**église Saint-Pierre-Saint-Paul**, et **Saint-Nicolas**, sur l’autre rive, gardent fermes, colombiers et maisons de bourg ; autour, quartiers d’immeubles et pavillons. Pour une société de dératisation : berges, granges et lisière des champs.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Gonesse par l’A86 et l’A1. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Gonesse](/punaises-de-lit/gonesse). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "27 707", texte: "habitants (Insee, 2023), code postal 95500.", source: insee95('95277', "Gonesse") },
+    { valeur: "43,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les locataires, le bailleur fait dératiser.", source: insee95('95277', "Gonesse") },
+    { valeur: "20,09 km²", texte: "de territoire, en partie agricole (Wikipédia) : mulots et souris à la lisière des quartiers.", source: wiki95("Gonesse", "géographie") },
+    { valeur: "1839", texte: "reconstruction de l’Hôtel-Dieu (Wikipédia) : un établissement où l’on dort, à protéger par contrat.", source: wiki95("Gonesse", "patrimoine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Gonesse : la ville quartier par quartier",
+    intro: "De quartier en quartier, Gonesse change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Pierre-Saint-Paul", texte: "Des XIIe et XIIIe siècles, l’**église Saint-Pierre-Saint-Paul** veille sur le centre ancien. Maisons de bourg, caves voûtées et cours : le rat y passe par les canalisations anciennes, la souris par les joints.", photo: { src: '/villes/gonesse/saint-pierre.jpg', alt: "Le chevet et le clocher de l’église Saint-Pierre-Saint-Paul de Gonesse", legende: "Le **centre ancien** : caves et canalisations anciennes.", credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: W + "Gonesse_(95),_%C3%A9glise_St-Pierre-et-St-Paul,_fa%C3%A7ade_est,_rue_de_l%27H%C3%B4tel-dieu_(1).jpg" } },
+      { nom: "Le colombier d’Orgemont", texte: "Le **colombier d’Orgemont**, du XVIIe siècle, rappelle les grandes fermes du Pays de France. Granges, greniers et dépendances stockaient le grain : ce sont encore aujourd’hui des abris recherchés par rats et souris.", photo: { src: '/villes/gonesse/colombier.jpg', alt: "Le colombier rond d’Orgemont à Gonesse", legende: "Le **colombier** : granges et greniers.", credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: W + "Gonesse_(95),_colombier_d%27Orgemont,_XVIIe_s.,_rue_de_Paris.jpg" } },
+      { nom: "Le moulin sur le Croult", texte: "Rue Saint-Nicolas, l’**ancien moulin de la Ville** est transformé en logements. Le **Croult**, qui faisait tourner les moulins, abrite le surmulot sur ses berges : regards, caves et soupiraux des maisons riveraines sont à surveiller. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/gonesse/moulin-croult.jpg', alt: "L’ancien moulin de la Ville sur le Croult à Gonesse", legende: "Le **Croult** : berges et caves riveraines.", credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: W + "Gonesse_(95),_ancien_moulin_de_la_Ville_sur_le_Croult,_6_rue_St-Nicolas.jpg" } },
+      { nom: "La ferme de Coulanges", texte: "Le **porche à pigeonnier** de la ferme de Coulanges ouvre sur une ancienne cour agricole. Dans les fermes reconverties, les greniers devenus chambres et les dépendances attirent lérots et souris : capture, puis rebouchage des passages.", photo: { src: '/villes/gonesse/ferme-coulanges.jpg', alt: "Le porche à pigeonnier de la ferme de Coulanges à Gonesse", legende: "Les **fermes** : greniers et dépendances.", credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: W + "Gonesse_(95),_ancienne_ferme_de_Coulanges_avec_pigeonnier,_XVIIIe_s.,_rue_de_Paris.jpg" } },
+      { nom: "L’Hôtel-Dieu", texte: "Reconstruit en **1839**, l’**Hôtel-Dieu** accueille aujourd’hui un foyer. Dans un établissement de ce type, nous posons des postes sécurisés inaccessibles aux résidents et tenons un registre des passages, avec attestation.", photo: { src: '/villes/gonesse/hotel-dieu.jpg', alt: "La façade blanche et les jardins de l’Hôtel-Dieu de Gonesse", legende: "L’**Hôtel-Dieu** : postes sécurisés et registre.", credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: W + "Gonesse_(95),_H%C3%B4tel-dieu_de_1839,_rue_Pierre-de-Theilley.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Gonesse (95500) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Gonesse (95500) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats près du Croult", x: "Regards et soupiraux contrôlés, terriers traités." },
+      { t: "Des mulots dans une grange réhabilitée", x: "Pièges, bas de porte et passages refermés." },
+      { t: "Des rongeurs dans les caves d’un immeuble", x: "Traitement de tout le sous-sol avec le bailleur." },
+      { t: "Des souris dans une maison de bourg", x: "Pièges, joints rebouchés." },
+      { t: "Un établissement recevant du public", x: "Postes sécurisés, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Gonesse",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Garges-lès-Gonesse](/deratisation/garges-les-gonesse), [Goussainville](/deratisation/goussainville), [Villiers-le-Bel](/deratisation/villiers-le-bel), [Aulnay-sous-Bois](/deratisation/aulnay-sous-bois). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Gonesse ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le Croult amène-t-il des rats à Gonesse ?", a: "Le surmulot vit sur ses berges et dans les ouvrages : les maisons riveraines surveillent caves, regards et soupiraux." },
+    { q: "Les champs autour de Gonesse amènent-ils des rongeurs ?", a: "Après les moissons, mulots et souris cherchent un abri : les maisons de lisière ferment garages et passages de tuyaux." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Gonesse ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95277', "Gonesse"), insee95('95277', "Gonesse"),  wiki95("Gonesse", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Taverny (30/11/2026) ──
+REFONTE_DERATISATION['taverny'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "La rosace de Notre-Dame, son chevet gothique, le château de la Tuyolle et ses communs, le pont du Diable perdu dans la forêt : à Taverny, au pied du massif de Montmorency, mulots, souris et lérots descendent des bois vers les maisons de lisière, le rat suit les réseaux de la vallée. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Taverny (95150) : centre ancien, Vaucelles, vallée et lisière de la forêt de Montmorency",
+    paras: [
+      "Sur 10,48 km² au pied de la **forêt de Montmorency**, Taverny compte **27 593 habitants** (Insee, 2023), **11 762 logements** et **10 860 ménages** ; **63,1 %** des ménages sont propriétaires.",
+      "D’après Wikipédia, la moitié sud, urbanisée, occupe la vallée entre 55 et 90 mètres d’altitude ; la moitié nord est couverte par le massif forestier, sur une butte qui monte à **188 mètres**. Pour une société de dératisation : lisière des bois, jardins, combles et garages.",
+      "Nos techniciens rejoignent Taverny depuis Saint-Maurice par l’A86 et l’A115. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Taverny](/punaises-de-lit/taverny). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "27 593", texte: "habitants (Insee, 2023), code postal 95150.", source: insee95('95607', "Taverny") },
+    { valeur: "63,1 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95607', "Taverny") },
+    { valeur: "188 m", texte: "au sommet de la butte boisée, au nord de la commune (Wikipédia) : la forêt touche les maisons.", source: wiki95("Taverny", "géographie") },
+    { valeur: "1240", texte: "achèvement de l’église Notre-Dame, au cœur du centre ancien (Wikipédia).", source: wiki95("Taverny", "patrimoine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Taverny : la ville quartier par quartier",
+    intro: "De quartier en quartier, Taverny change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Notre-Dame et le centre ancien", texte: "Terminée vers **1240**, l’**église Notre-Dame** domine le centre ancien. Maisons de bourg, caves et greniers : la souris passe par les joints, le lérot par les toitures. Pièges, puis rebouchage. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/taverny/notre-dame.jpg', alt: "La façade gothique et la rosace de l’église Notre-Dame de Taverny", legende: "Le **centre ancien** : caves, greniers, toitures.", credit: "GFreihalter", licence: "CC BY-SA 3.0", page: W + "Taverny_Notre-Dame_268.JPG" } },
+      { nom: "Le chevet", texte: "Vu de l’est, le **chevet** dresse ses contreforts au-dessus des rues. Wikipédia y signale un ancien prieuré du XVIIe siècle ; dans ces bâtiments anciens transformés en logements, caves et murs épais offrent des cavités aux rongeurs.", photo: { src: '/villes/taverny/chevet.jpg', alt: "Le chevet gothique de l’église Notre-Dame de Taverny", legende: "Le **chevet** : bâtiments anciens, murs épais.", credit: "Pierre Poschadel", licence: "CC BY-SA 3.0", page: W + "Taverny_(95),_%C3%A9glise_Notre-Dame,_chevet_4.jpg" } },
+      { nom: "Le château de la Tuyolle", texte: "Bâti vers **1860**, le **château de la Tuyolle** illustre les demeures installées à la lisière de la forêt. Dans ces grandes maisons, combles, caves et dépendances sont visités un à un : mulots et lérots y cherchent un abri à l’automne.", photo: { src: '/villes/taverny/tuyolle.jpg', alt: "La façade claire du château de la Tuyolle à Taverny", legende: "La **Tuyolle** : demeures de lisière.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Taverny_(95),_ch%C3%A2teau_de_la_Tuyolle.jpg" } },
+      { nom: "Les communs", texte: "Au pied des arbres, les **communs** du domaine alignent leurs façades blanches. Bâtiments de plain-pied au contact du sous-bois : bas de portes, grilles de ventilation et passages de tuyaux sont les premières entrées à fermer.", photo: { src: '/villes/taverny/tuyolle-communs.jpg', alt: "Les communs blancs du château de la Tuyolle sous les arbres", legende: "Les **communs** : bas de portes et ventilations.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Taverny_(95),_ch%C3%A2teau_de_la_Tuyolle,_communs.jpg" } },
+      { nom: "Le pont du Diable", texte: "En forêt de Montmorency, le **pont du Diable**, du XVIe siècle, se couvre de lierre. La forêt abrite mulots et campagnols ; à l’automne, ils gagnent les garages et les caves des maisons de lisière. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/taverny/pont-diable.jpg', alt: "Le pont du Diable couvert de lierre dans la forêt de Montmorency à Taverny", legende: "La **forêt** : mulots à l’automne.", credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: W + "Taverny_(95),_le_pont_du_Diable,_for%C3%AAt_de_Montmorency.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Taverny (95150) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Taverny (95150) : les situations que nous traitons",
+    cas: [
+      { t: "Des mulots dans une maison de lisière", x: "Pièges, garage et soupiraux refermés." },
+      { t: "Des lérots dans les combles du centre ancien", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des rats dans les caves d’une résidence de la vallée", x: "Traitement du sous-sol avec le syndic." },
+      { t: "Des terriers dans un jardin", x: "Traitement des galeries, compost fermé." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Taverny",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Franconville](/deratisation/franconville), [Ermont](/deratisation/ermont). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Taverny ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt de Montmorency amène-t-elle des rongeurs à Taverny ?", a: "À l’automne, mulots, souris et lérots quittent les bois : les maisons de lisière ferment garages, combles et passages de tuyaux." },
+    { q: "J’entends courir dans mes combles la nuit : souris ou lérot ?", a: "Le lérot est actif la nuit et bruyant, surtout à l’automne ; une photo des crottes nous permet de trancher avant de venir." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Taverny ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95607', "Taverny"), insee95('95607', "Taverny"),  wiki95("Taverny", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Cormeilles-en-Parisis (30/11/2026) ──
+REFONTE_DERATISATION['cormeilles-en-parisis'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Saint-Martin et sa crypte du XIIe siècle, le bourg sous la neige vu de la butte, l’hôtel de la Prévôté, une villa mauresque et les pavillons des Bois-Rochefort : à Cormeilles-en-Parisis, de la butte de gypse aux bords de Seine, souris et mulots s’installent dans les jardins et les combles, le rat suit les réseaux. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Cormeilles-en-Parisis (95240) : centre ancien, butte, Bois-Rochefort, gare et bords de Seine",
+    paras: [
+      "Sur un peu plus de 8 km² entre Argenteuil et Sartrouville, Cormeilles-en-Parisis compte **27 292 habitants** (Insee, 2023), **11 839 logements** et **10 892 ménages** ; **66,3 %** des ménages sont propriétaires et un logement sur deux (**51,5 %**) est une maison.",
+      "La commune descend de **170 mètres**, sur la crête, à **22 mètres** au bord de la **Seine**. Le **gypse** de la butte, connu depuis l’époque gallo-romaine selon Wikipédia, a longtemps alimenté carrières et fours à plâtre. Pour une société de dératisation : talus boisés, jardins en terrasses, vides sanitaires.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Cormeilles-en-Parisis par l’A86. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Cormeilles-en-Parisis](/punaises-de-lit/cormeilles-en-parisis). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "27 292", texte: "habitants (Insee, 2023), code postal 95240.", source: insee95('95176', "Cormeilles-en-Parisis") },
+    { valeur: "66,3 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95176', "Cormeilles-en-Parisis") },
+    { valeur: "51,5 %", texte: "des logements sont des maisons (Wikipédia) : jardins, combles et vides sanitaires.", source: wiki95("Cormeilles-en-Parisis", "logement") },
+    { valeur: "170 m", texte: "sur la crête de la butte, 22 m au bord de la Seine (Wikipédia) : des maisons étagées sur la pente.", source: wiki95("Cormeilles-en-Parisis", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Cormeilles-en-Parisis : la ville quartier par quartier",
+    intro: "De quartier en quartier, Cormeilles-en-Parisis change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Saint-Martin", texte: "Classée en **1997**, l’**église Saint-Martin** conserve une crypte du XIIe siècle. Les maisons anciennes voisines ont caves et murs de pierre : la souris passe par les joints, que nous rebouchons après les pièges.", photo: { src: '/villes/cormeilles-en-parisis/saint-martin.jpg', alt: "L’église Saint-Martin de Cormeilles-en-Parisis", legende: "Le **centre ancien** : caves et murs de pierre.", credit: "Reinhardhauke", licence: "CC BY-SA 3.0", page: W + "Cormeilles-en-Parisis_Saint-Martin_11.JPG" } },
+      { nom: "Le bourg sur la pente", texte: "Sous la neige, le clocher émerge des toits. Le centre ancien s’accroche à la pente : jardins en terrasses, murets et composts abritent les terriers. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/cormeilles-en-parisis/vue-4.jpg', alt: "Les toits enneigés de Cormeilles-en-Parisis vus de la butte", legende: "La **pente** : terrasses, murets, composts.", credit: "Jean-Noël Lafargue", licence: "FAL", page: W + "Cormeilles-en-parisis-4.jpg" } },
+      { nom: "L’hôtel de la Prévôté", texte: "L’**hôtel de la Prévôté** rappelle l’importance passée du bourg. Les grandes maisons de ville ont caves, greniers et dépendances : lérots et souris s’y installent à l’automne, que nous capturons avant de fermer les passages.", photo: { src: '/villes/cormeilles-en-parisis/prevote.jpg', alt: "La façade de l’hôtel de la Prévôté à Cormeilles-en-Parisis", legende: "La **Prévôté** : grandes maisons, greniers.", credit: "Reinhardhauke", licence: "CC BY-SA 3.0", page: W + "Cormeilles-en-Parisis_H%C3%B4tel_de_la_Pr%C3%A9v%C3%B4t%C3%A9_9.JPG" } },
+      { nom: "La villa mauresque", texte: "Créneaux et coupoles : cette **villa mauresque** témoigne des fantaisies des villas de banlieue. Ces maisons à étages, entourées de jardins, ont en général un sous-sol et un garage : deux accès à surveiller.", photo: { src: '/villes/cormeilles-en-parisis/villa-mauresque.jpg', alt: "La villa mauresque blanche à créneaux de Cormeilles-en-Parisis", legende: "Les **villas** : sous-sols et garages.", credit: "Pierre Poschadel", licence: "CC BY-SA 3.0", page: W + "Cormeilles-en-Parisis_(95),_villa_mauresque,_rue_Jean_Charcot_-_rue_de_la_Mardelle.JPG" } },
+      { nom: "Les Bois-Rochefort", texte: "Au sud, les **Bois-Rochefort** alignent des pavillons récents. Vides sanitaires, gaines et coffrets techniques : la souris entre par des passages de quelques millimètres, que nous rebouchons après la pose de pièges. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/cormeilles-en-parisis/bois-rochefort.jpg', alt: "Les pavillons aux toits rouges des Bois-Rochefort", legende: "Les **Bois-Rochefort** : vides sanitaires et gaines.", credit: "Auteur inconnu", licence: "FAL", page: W + "Cormeilles_en_parisis_down_houses.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Cormeilles-en-Parisis (95240) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Cormeilles-en-Parisis (95240) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans un pavillon des Bois-Rochefort", x: "Pièges, vide sanitaire et gaines refermés." },
+      { t: "Des terriers dans un jardin en terrasse", x: "Traitement des galeries, compost fermé." },
+      { t: "Des lérots dans les combles d’une maison du centre", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des rats dans les caves d’une résidence près de la gare", x: "Traitement du sous-sol avec le syndic." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Cormeilles-en-Parisis",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Sartrouville](/deratisation/sartrouville), [Sannois](/deratisation/sannois). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Cormeilles-en-Parisis ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La butte de Cormeilles amène-t-elle des rongeurs ?", a: "Bois et talus abritent mulots et lérots : les maisons de la pente ferment combles, garages et soupiraux à l’automne." },
+    { q: "Ma maison a un vide sanitaire : faut-il le traiter ?", a: "Oui s’il y a des traces : pièges ou postes, puis grilles de ventilation remplacées si elles sont abîmées." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Cormeilles-en-Parisis ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95176', "Cormeilles-en-Parisis"), insee95('95176', "Cormeilles-en-Parisis"),  wiki95("Cormeilles-en-Parisis", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Sannois (30/11/2026) ──
+REFONTE_DERATISATION['sannois'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le moulin à vent du mont Trouillet, le haut clocher de Saints-Pierre-et-Paul, l’ancienne mairie devenue musée, les maisons de ville du boulevard Charles-de-Gaulle et une rue peinte au début du XXe siècle : à Sannois, au pied des buttes, la souris descend des pentes vers les jardins, le rat suit les réseaux. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Sannois (95110) : centre, mont Trouillet, boulevard Charles-de-Gaulle, gare et quartiers résidentiels",
+    paras: [
+      "Sur 4,78 km² au pied des buttes de Cormeilles et d’Orgemont, Sannois compte **26 924 habitants** (Insee, 2023), **12 193 logements** et **11 687 ménages** ; **52,6 %** des ménages sont propriétaires.",
+      "Wikipédia rappelle que le village s’est installé aux XIe et XIIe siècles autour de son église et de son château, au pied du **mont Trouillet**, où se dressaient trois moulins à vent au XVIIIe siècle. En 2018, **66,3 %** des logements étaient des appartements et **33,1 %** des maisons.",
+      "Nos techniciens rejoignent Sannois depuis Saint-Maurice par l’A86 et l’A15. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Sannois](/punaises-de-lit/sannois). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "26 924", texte: "habitants (Insee, 2023), code postal 95110.", source: insee95('95582', "Sannois") },
+    { valeur: "52,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : en copropriété, le syndic fait traiter les caves.", source: insee95('95582', "Sannois") },
+    { valeur: "33,1 %", texte: "des logements sont des maisons (Wikipédia) : jardins et garages sur les pentes.", source: wiki95("Sannois", "logement") },
+    { valeur: "1759", texte: "construction du moulin du mont Trouillet (Wikipédia) : la butte domine les rues pavillonnaires.", source: wiki95("Sannois", "patrimoine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Sannois : la ville quartier par quartier",
+    intro: "De quartier en quartier, Sannois change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le moulin du mont Trouillet", texte: "Bâti en **1759**, le **moulin à vent** domine les rues pavillonnaires de la butte. Talus, jardins et bosquets abritent mulots et souris : à l’automne, ils gagnent garages et caves des maisons de la pente.", photo: { src: '/villes/sannois/moulin.jpg', alt: "Le moulin à vent restauré du mont Trouillet à Sannois", legende: "Le **mont Trouillet** : talus et jardins.", credit: "Sys32bis", licence: "CC BY-SA 3.0", page: W + "Le_moulin_de_Sannois_apr%C3%A8s_sa_r%C3%A9novation.jpg" } },
+      { nom: "Saints-Pierre-et-Paul", texte: "Le haut clocher de **Saints-Pierre-et-Paul** marque le centre. Immeubles et maisons de ville y partagent murs et caves : quand deux voisins entendent des grattements, nous traitons les deux logements le même jour.", photo: { src: '/villes/sannois/saints-pierre-paul.jpg', alt: "L’église Saints-Pierre-et-Paul de Sannois", legende: "Le **centre** : murs et caves partagés.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saints_Pierre_Paul_-_Sannois_(FR95)_-_2024-10-26_-_1.jpg" } },
+      { nom: "L’ancienne mairie", texte: "Avec son campanile, l’**ancienne mairie** abrite un musée. Dans un établissement recevant du public, nous posons des postes sécurisés et tenons un registre des passages ; les immeubles voisins de la place se traitent avec leur syndic.", photo: { src: '/villes/sannois/ancienne-mairie.jpg', alt: "L’ancienne mairie de Sannois et son campanile", legende: "L’**ancienne mairie** : postes sécurisés et registre.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Sannois_-_Mus%C3%A9e_Maurice_Utrillo_(ancienne_mairie).jpg" } },
+      { nom: "Le boulevard Charles-de-Gaulle", texte: "Façade ocre et balcons : les **maisons de ville** du boulevard ont caves et combles. La souris entre par les passages de canalisations, le lérot par la toiture : deux points que nous vérifions systématiquement.", photo: { src: '/villes/sannois/maison-charles-de-gaulle.jpg', alt: "Une maison de ville ocre à balcons, boulevard Charles-de-Gaulle à Sannois", legende: "Le **boulevard** : caves et combles.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Maison_20_Boulevard_Charles_Gaulle_-_Sannois_(FR95)_-_2024-10-26_-_2.jpg" } },
+      { nom: "Les rues anciennes", texte: "Sur cette toile du début du XXe siècle, une **rue de Sannois** et ses maisons au milieu des arbres. Ces maisons anciennes ont gardé leurs jardins et leurs dépendances : compost fermé, abri rangé, soupirail grillagé.", photo: { src: '/villes/sannois/rue-peinte.jpg', alt: "Tableau du début du XXe siècle représentant une rue de Sannois", legende: "Les **rues anciennes** : jardins et dépendances.", credit: "Maurice Utrillo", licence: "Domaine public", page: W + "Straat_in_Sannois-Maurice_Utrillo-KMSKA.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Sannois (95110) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Sannois (95110) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans une maison du mont Trouillet", x: "Pièges, garage et soupiraux refermés." },
+      { t: "Des rats dans les caves d’une copropriété du centre", x: "Traitement du sous-sol avec le syndic." },
+      { t: "Des lérots dans les combles d’une maison de ville", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des terriers dans un jardin", x: "Traitement des galeries, compost fermé." },
+      { t: "Un commerce près de la gare", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Sannois",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Ermont](/deratisation/ermont), [Franconville](/deratisation/franconville), [Cormeilles-en-Parisis](/deratisation/cormeilles-en-parisis). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Sannois ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les buttes amènent-elles des rongeurs à Sannois ?", a: "Bois et talus abritent mulots et souris : les maisons de la pente ferment garages, soupiraux et passages de tuyaux à l’automne." },
+    { q: "Des rats dans les caves de ma copropriété : qui appeler ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Sannois ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95582', "Sannois"), insee95('95582', "Sannois"),  wiki95("Sannois", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
