@@ -2216,6 +2216,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "marly-le-roi",
+      "nom": "Marly-le-Roi",
+      "a": "à Marly-le-Roi",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Marly-le-Roi (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Marly-le-Roi : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Marly-le-Roi, ville du parc royal et de l'abreuvoir de Mansart, se partage entre le Vieux Marly et ses hôtels particuliers, les maisons du Plateau et des Vergers, le domaine piétonnier des Grandes Terres, Montval et les Coteaux.",
+          "Deux foyers sur trois y sont propriétaires : dans une maison ancienne, parquets, boiseries et meubles de famille se traitent à la vapeur sèche et au froid, sans produit."
+      ],
+      "proches": [
+          "Le Pecq",
+          "Louveciennes",
+          "Mareil-Marly",
+          "Saint-Germain-en-Laye"
+      ],
+      "guides": [
+          "vapeur-seche-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "J'habite le domaine des Grandes Terres : qui organise le traitement des parties communes ?", "a": "Votre logement reste à votre charge ; si des parties communes ou plusieurs logements sont touchés, le syndic ou l'association du domaine organise un traitement groupé."},
+        ...FAQ_COMMUNE("à Marly-le-Roi"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
