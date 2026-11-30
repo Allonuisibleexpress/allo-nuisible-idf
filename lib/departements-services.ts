@@ -48,7 +48,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
     contenu: {
       ...CONTENU_GC.deratisation, // Essonne, Yvelines, Seine-et-Marne (11/11/2026)
       'seine-saint-denis': CONTENU_93.deratisation, // 20/11/2026
-      'val-d-oise': CONTENU_95.deratisation, // 01/12/2026
+      'val-d-oise': CONTENU_95.deratisation, // 30/11/2026
       paris: {
         accroche: 'Caves, cours d’immeuble, locaux poubelles, restaurants : à Paris, les rats et les souris trouvent partout de quoi se nourrir et se cacher.',
         paras: [
@@ -120,7 +120,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
     contenu: {
       ...CONTENU_GC.punaises, // Essonne, Yvelines, Seine-et-Marne (11/11/2026)
       'seine-saint-denis': CONTENU_93.punaises, // 20/11/2026
-      'val-d-oise': CONTENU_95.punaises, // 01/12/2026
+      'val-d-oise': CONTENU_95.punaises, // 30/11/2026
       paris: {
         accroche: 'Hôtels, locations meublées, transports, immeubles anciens : Paris est l’un des endroits où les punaises de lit voyagent le plus facilement.',
         paras: [
@@ -192,7 +192,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
     contenu: {
       ...CONTENU_GC.frelons, // Essonne, Yvelines, Seine-et-Marne (11/11/2026)
       'seine-saint-denis': CONTENU_93.frelons, // 20/11/2026
-      'val-d-oise': CONTENU_95.frelons, // 01/12/2026
+      'val-d-oise': CONTENU_95.frelons, // 30/11/2026
       paris: {
         accroche: 'Arbres d’alignement, cours intérieures, balcons, toits : à Paris aussi, les frelons et les guêpes installent leurs nids.',
         paras: [
@@ -264,7 +264,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
     contenu: {
       ...CONTENU_GC.cafards, // Essonne, Yvelines, Seine-et-Marne (11/11/2026)
       'seine-saint-denis': CONTENU_93.cafards, // 20/11/2026
-      'val-d-oise': CONTENU_95.cafards, // 01/12/2026
+      'val-d-oise': CONTENU_95.cafards, // 30/11/2026
       paris: {
         accroche: 'Cuisines, colonnes d’eau, gaines techniques et commerces de bouche : à Paris, les cafards passent facilement d’un logement à l’autre.',
         paras: [
@@ -336,7 +336,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
     contenu: {
       ...CONTENU_GC.puces, // Essonne, Yvelines, Seine-et-Marne (11/11/2026)
       'seine-saint-denis': CONTENU_93.puces, // 20/11/2026
-      'val-d-oise': CONTENU_95.puces, // 01/12/2026
+      'val-d-oise': CONTENU_95.puces, // 30/11/2026
       paris: {
         accroche: 'Parquets anciens, tapis, chiens en promenade dans les parcs : à Paris, les puces s’installent vite dans les appartements.',
         paras: [
@@ -408,7 +408,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
     contenu: {
       ...CONTENU_GC.souris, // Essonne, Yvelines, Seine-et-Marne (11/11/2026)
       'seine-saint-denis': CONTENU_93.souris, // 20/11/2026
-      'val-d-oise': CONTENU_95.souris, // 01/12/2026
+      'val-d-oise': CONTENU_95.souris, // 30/11/2026
       paris: {
         accroche: 'Cloisons, faux plafonds, cuisines : à Paris, les souris passent d’un appartement à l’autre par les moindres interstices.',
         paras: [

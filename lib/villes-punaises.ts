@@ -2883,6 +2883,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "saint-denis",
+      "nom": "Saint-Denis",
+      "a": "à Saint-Denis",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Saint-Denis (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Denis : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Saint-Denis, commune nouvelle réunie avec Pierrefitte-sur-Seine depuis 2025, est une ville d’immeubles : centre historique autour de la basilique, Plaine Saint-Denis, Pleyel, Franc-Moisin, Cosmonautes, Floréal, et neuf logements sur dix en appartement.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Ouen-sur-Seine",
+          "Aubervilliers",
+          "La Courneuve",
+          "Stains"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Saint-Denis, traitez-vous les immeubles anciens du centre et de la gare ?", "a": "Oui : planchers et boiseries passent à la vapeur sèche, la literie au froid, et les logements voisins sont inspectés avec l’accord du propriétaire ou du syndic."},
+        ...FAQ_COMMUNE("à Saint-Denis"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

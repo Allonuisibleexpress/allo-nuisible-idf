@@ -1,4 +1,4 @@
-// Pages « service + département » pour le Val-d'Oise (95), créées le 01/12/2026.
+// Pages « service + département » pour le Val-d'Oise (95), créées le 30/11/2026.
 // Contenu propre à chaque service. Population et nombre de communes : geo.api.gouv.fr (Insee, 183 communes).
 // Pas de chiffre inventé, pas de tiret long, pas de « naturel », « non toxique », « sans danger ».
 import type { Contenu, ServiceDep } from './departements-services'
