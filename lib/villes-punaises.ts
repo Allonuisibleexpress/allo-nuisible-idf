@@ -2361,6 +2361,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "montereau-fault-yonne",
+      "nom": "Montereau-Fault-Yonne",
+      "a": "à Montereau-Fault-Yonne",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Montereau-Fault-Yonne (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Montereau-Fault-Yonne : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Montereau-Fault-Yonne, au confluent de la Seine et de l’Yonne, se partage entre la ville basse autour de la collégiale et de la gare, et le plateau de Surville, où se concentre l’habitat collectif.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Varennes-sur-Seine",
+          "La Grande-Paroisse",
+          "Marolles-sur-Seine",
+          "Cannes-Écluse"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "insecticide-interdit-sniper-1000-danger"
+      ],
+      "faq": [
+        {"q": "À Surville, faut-il traiter tout l’immeuble ?", "a": "Le logement signalé et ses voisins directs sont inspectés ; le bailleur fait traiter ensemble ceux où l’insecte est présent."},
+        ...FAQ_COMMUNE("à Montereau-Fault-Yonne"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
