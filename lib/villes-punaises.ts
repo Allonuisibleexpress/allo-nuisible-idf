@@ -4420,6 +4420,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "sannois",
+      "nom": "Sannois",
+      "a": "à Sannois",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Sannois (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Sannois : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Sannois s’adosse aux buttes de Cormeilles et d’Orgemont : vieux bourg autour de l’église Saints-Pierre-et-Paul, moulin à vent de 1759 sur le mont Trouillet, maisons et villas du boulevard Charles-de-Gaulle, résidences près de la gare de la ligne J.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Ermont",
+          "Saint-Gratien",
+          "Argenteuil",
+          "Cormeilles-en-Parisis"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Sannois, traitez-vous les résidences près de la gare ?", "a": "Oui : l’appartement concerné est traité et ses voisins sont vérifiés avec le syndic, lors du même passage."},
+        ...FAQ_COMMUNE("à Sannois"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
