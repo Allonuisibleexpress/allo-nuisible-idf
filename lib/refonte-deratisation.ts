@@ -7849,3 +7849,291 @@ REFONTE_DERATISATION['saint-germain-en-laye'] = {
   ],
   sources: [geo78('78551', 'Saint-Germain-en-Laye'), insee78('78551', 'Saint-Germain-en-Laye'), wiki78('Saint-Germain-en-Laye', 'urbanisme, forêt, Fourqueux'), LOI_89, SPF_LEPTO],
 }
+
+// ── Mantes-la-Jolie (30/11/2026) ──
+REFONTE_DERATISATION['mantes-la-jolie'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "La collégiale Notre-Dame et le centre ancien, Gassicourt et ses pavillons, le grand ensemble du Val Fourré, les Hautes Garennes, la gare et les berges de Seine : Mantes-la-Jolie s’étire sur près de 4 kilomètres le long du fleuve. Les rats suivent l’eau et les réseaux, les souris les immeubles. Nous traitons chaque secteur selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Mantes-la-Jolie (78200) : centre ancien, Val Fourré, Gassicourt et bords de Seine",
+    paras: [
+      "Mantes-la-Jolie compte **43 526 habitants** (Insee, 2023) et **18 334 logements** ; seuls **30,7 %** des ménages sont propriétaires. D’après Wikipédia, la ville s’est développée d’est en ouest, du **centre-ville** au **Val Fourré**, sur près de **4 kilomètres** entre la **Seine** au nord et les voies ferrées au sud.",
+      "Wikipédia y distingue quatre secteurs : le centre-ville, **Gassicourt** (quartier pavillonnaire), le **Val Fourré** (grand ensemble) et les **Hautes Garennes**, secteur non urbanisé au bord du fleuve. Pour une société de dératisation, cela veut dire caves et vide-ordures dans les tours, jardins et sous-sols à Gassicourt, réseaux et berges partout.",
+      "Nos techniciens rejoignent Mantes depuis Saint-Maurice par l’A13, tous les jours. Notre **société de dératisation** intervient aussi en **urgence** le soir et le week-end, sans majoration.",
+      "Nos autres pages pour la ville : [punaises de lit à Mantes-la-Jolie](/punaises-de-lit/mantes-la-jolie), [souris à Mantes-la-Jolie](/souris/mantes-la-jolie) et [cafards à Mantes-la-Jolie](/cafards/mantes-la-jolie).",
+    ],
+  },
+  chiffres: [
+    { valeur: "43 526", texte: "habitants (Insee, 2023), code postal 78200.", source: insee78('78361', "Mantes-la-Jolie") },
+    { valeur: "18 334", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78361', "Mantes-la-Jolie") },
+    { valeur: "4 km", texte: "de ville d’est en ouest, du centre au Val Fourré, entre Seine et voies ferrées (Wikipédia) : des kilomètres de réseaux à surveiller.", source: wiki78("Mantes-la-Jolie", "géographie, quartiers") },
+    { valeur: "30,7 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78361', "Mantes-la-Jolie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Mantes-la-Jolie : la ville quartier par quartier",
+    intro: "De quartier en quartier, Mantes-la-Jolie change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre-ville et la collégiale", texte: "Autour de la **collégiale Notre-Dame**, immeubles anciens, caves voûtées, commerces de bouche et marché : les rats montent des réseaux vers les caves et les cours. Nous traitons les sous-sols et posons un plan de postes chez les commerçants. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/mantes-la-jolie/collegiale.jpg', alt: "La collégiale Notre-Dame de Mantes-la-Jolie vue depuis le nord", legende: "La **collégiale Notre-Dame** : caves anciennes et commerces du centre.", credit: "Pierre Poschadel", licence: "CC BY-SA 4.0", page: W + "Mantes-la-Jolie_(78),_coll%C3%A9giale_Notre-Dame,_vue_g%C3%A9n%C3%A9rale_depuis_le_nord_7.jpg" } },
+      { nom: "Le Val Fourré", texte: "Grand ensemble de logements : **caves**, colonnes de **vide-ordures** et locaux à poubelles communs. Une dératisation efficace se fait avec le **bailleur**, sur tout le sous-sol de la tour, avec rebouchage des passages de canalisations.", photo: { src: '/villes/mantes-la-jolie/val-fourre.jpg', alt: "Des immeubles du quartier du Val Fourré à Mantes-la-Jolie", legende: "Le **Val Fourré** : caves et vide-ordures, à traiter avec le bailleur.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Mantes-la-Jolie_Val_Fourre01.jpg" } },
+      { nom: "Gassicourt", texte: "Quartier **pavillonnaire** autour de l’église Sainte-Anne : jardins, abris, composteurs et vides sanitaires. Les rats creusent sous les dalles et entrent par les aérations : traitement des terriers et grilles posées. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/mantes-la-jolie/gassicourt.jpg', alt: "L’église Sainte-Anne de Gassicourt", legende: "**Gassicourt** et son église Sainte-Anne : pavillons et jardins.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Mantes-la-Jolie_-_%C3%89glise_Sainte-Anne_de_Gassicourt01.jpg" } },
+      { nom: "La gare et ses abords", texte: "Autour de la **gare**, résidences, commerces de passage et parkings : locaux à déchets et sous-sols sont les points sensibles, à traiter avec les syndics et les gestionnaires.", photo: { src: '/villes/mantes-la-jolie/gare.jpg', alt: "Le bâtiment voyageurs de la gare de Mantes-la-Jolie", legende: "La **gare de Mantes-la-Jolie** : résidences et commerces de passage.", credit: "Tomtom24", licence: "CC BY-SA 3.0", page: W + "Gare_sncf_mantes_la_jolie.JPG" } },
+      { nom: "Les Hautes Garennes et la Seine", texte: "Les **Hautes Garennes**, secteur non urbanisé au bord du fleuve, et les lacs de Gassicourt et des Pêcheurs : le **surmulot** vit près de l’eau. La ville a été inondée lors de la crue de 1910 ; après une montée des eaux, les rats remontent vers les caves les plus proches. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/mantes-la-jolie/hautes-garennes.jpg', alt: "Le secteur des Hautes Garennes à Mantes-la-Jolie", legende: "Les **Hautes Garennes**, en bord de Seine : territoire du surmulot.", credit: "Tomtom24", licence: "CC BY-SA 3.0", page: W + "Hautes_garennes_mantes.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Mantes-la-Jolie (78200) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Mantes-la-Jolie (78200) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’une tour du Val Fourré", x: "Traitement de tout le sous-sol avec le bailleur, local à poubelles et vide-ordures compris." },
+      { t: "Des terriers au jardin à Gassicourt", x: "Voir [trou dans le jardin](/blog/trou-dans-le-jardin) : nous identifions l’animal avant de traiter." },
+      { t: "Des rongeurs dans un commerce du centre", x: "Plan de postes, passages hors des heures d’ouverture, registre et attestation." },
+      { t: "Des rats après une montée de la Seine", x: "Contrôle des caves et des regards, postes verrouillés, rebouchage." },
+      { t: "Des souris dans l’appartement", x: "Voir [souris à Mantes-la-Jolie](/souris/mantes-la-jolie) : passages autour des tuyaux et des gaines." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Mantes-la-Jolie",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Mantes-la-Ville](/punaises-de-lit/mantes-la-ville), [Limay](/punaises-de-lit/limay), [Les Mureaux](/deratisation/les-mureaux). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Mantes-la-Jolie ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rats au Val Fourré ?", a: "Caves, vide-ordures et locaux à poubelles communs offrent abri et nourriture : seul un traitement de tout le sous-sol, organisé par le bailleur, est durable." },
+    { q: "Je suis locataire HLM : qui paie ?", a: "Le bailleur : il doit fournir un logement exempt de nuisibles (loi de 1989). Signalez les rats par écrit, avec photos." },
+    { q: "La Seine amène-t-elle des rats ?", a: "Le surmulot vit près de l’eau ; après une crue, les caves proches du fleuve sont plus exposées." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Mantes-la-Jolie ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78361', "Mantes-la-Jolie"), insee78('78361', "Mantes-la-Jolie"), wiki78("Mantes-la-Jolie", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Poissy (30/11/2026) ──
+REFONTE_DERATISATION['poissy'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "La collégiale Notre-Dame et le centre ancien, le plateau de Beauregard, le pont sur la Seine, l’île de Migneaux habitée et le parc Meissonier : à Poissy, ville de bord de Seine et pôle industriel des Yvelines, les rats suivent le fleuve et les réseaux. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Poissy (78300) : centre ancien, Beauregard, quais et île de Migneaux",
+    paras: [
+      "Poissy compte **40 983 habitants** (Insee, 2023) et **19 344 logements** ; **41,6 %** des ménages sont propriétaires. D’après Wikipédia, son territoire de plus de **1 300 hectares** englobe plusieurs **îles de la Seine**, dont l’**île de Migneaux**, habitée.",
+      "Ville marquée depuis le début du XXe siècle par la **construction automobile**, Poissy reste l’un des pôles industriels du département. Pour une société de dératisation : caves et commerces au centre, pavillons et jardins sur le plateau de **Beauregard**, berges et îles le long du fleuve, sites d’activité à part.",
+      "Nos techniciens rejoignent Poissy depuis Saint-Maurice par l’A86 et l’A14, tous les jours. Notre **société de dératisation** se déplace aussi en **urgence** le soir et le week-end, au même tarif.",
+      "Nos autres pages pour la ville : [punaises de lit à Poissy](/punaises-de-lit/poissy), [souris à Poissy](/souris/poissy) et [cafards à Poissy](/cafards/poissy).",
+    ],
+  },
+  chiffres: [
+    { valeur: "40 983", texte: "habitants (Insee, 2023), code postal 78300.", source: insee78('78498', "Poissy") },
+    { valeur: "19 344", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78498', "Poissy") },
+    { valeur: "1 300 ha", texte: "de territoire et plusieurs îles de la Seine, dont l’île de Migneaux, habitée (Wikipédia) : des kilomètres de berges.", source: wiki78("Poissy", "géographie, îles") },
+    { valeur: "41,6 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78498', "Poissy") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Poissy : la ville quartier par quartier",
+    intro: "De quartier en quartier, Poissy change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre ancien et la collégiale", texte: "Autour de la **collégiale Notre-Dame** et de ses deux clochers, rues commerçantes, restaurants et immeubles à caves : réserves et locaux à déchets attirent les rats. Plan de postes et registre pour les commerçants. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/poissy/collegiale.jpg', alt: "La collégiale Notre-Dame de Poissy et ses deux clochers", legende: "La **collégiale Notre-Dame** : caves et commerces du centre ancien.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Coll%C3%A9giale_de_Poissy01.jpg" } },
+      { nom: "Le plateau de Beauregard", texte: "Au sud, le **plateau de Beauregard** réunit résidences et maisons autour de l’église Saint-Louis : caves d’immeubles d’un côté, jardins et vides sanitaires de l’autre. Nous traitons les deux et fermons les accès. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/poissy/beauregard.jpg', alt: "L’église Saint-Louis de Beauregard à Poissy", legende: "Le **plateau de Beauregard** : résidences et maisons, deux bâtis à traiter.", credit: "Peter Potrowl", licence: "CC BY-SA 4.0", page: W + "Poissy_-_%C3%89glise_Saint-Louis_de_Beauregard_-_2.jpg" } },
+      { nom: "Le pont et les quais", texte: "Le long des **quais de Seine**, le **surmulot** circule entre berges, réseaux d’eaux pluviales et sous-sols des immeubles riverains. Après de fortes pluies, nous contrôlons les caves les plus proches du fleuve.", photo: { src: '/villes/poissy/pont.jpg', alt: "Le pont routier de Poissy au-dessus de la Seine", legende: "Le **pont de Poissy** : quais et réseaux, couloirs du surmulot.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Poissy_-_Pont01.jpg" } },
+      { nom: "L’île de Migneaux", texte: "Seule île habitée de la commune, **Migneaux** aligne maisons et jardins au ras de l’eau : les rats y trouvent abri sous les terrasses et dans les abris de jardin. Postes extérieurs verrouillés et rebouchage. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/poissy/migneaux.jpg', alt: "Le bras de Seine qui longe l’île de Migneaux à Poissy", legende: "Le **bras de l’île de Migneaux** : maisons au bord de l’eau.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Poissy_-_Bras_de_l%27%C3%AEle_Migneaux01.jpg" } },
+      { nom: "Le parc Meissonier", texte: "Le **parc Meissonier**, zone verte du centre, et ses pièces d’eau attirent oiseaux et promeneurs : le pain jeté aux canards nourrit aussi les rats. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/poissy/meissonier.jpg', alt: "Une pièce d’eau dans le grand parc du centre de Poissy", legende: "Le **parc Meissonier** : pièces d’eau et pain jeté, une source de nourriture.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Poissy_-_Parc_Meissonier02.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Poissy (78300) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Poissy (78300) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un local d’activité", x: "Plan de postes, contrôles réguliers, registre et attestation : voir [nos contrats professionnels](/professionnels)." },
+      { t: "Des rats sous une terrasse à Migneaux", x: "Traitement des galeries, postes verrouillés et fermeture des passages vers la maison." },
+      { t: "Des rats dans la cave d’un immeuble du centre", x: "Tout le sous-sol est traité avec le syndic, rebouchage des passages de canalisations." },
+      { t: "Un rat dans le compost à Beauregard", x: "Voir [rat dans le compost](/blog/rat-compost) : bac fermé, traitement des galeries." },
+      { t: "Des souris dans la cuisine", x: "Voir [souris à Poissy](/souris/poissy) : passages autour des tuyaux." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Poissy",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye), [Carrières-sous-Poissy](/punaises-de-lit/carrieres-sous-poissy), [Achères](/punaises-de-lit/acheres). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Poissy ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les maisons de l’île de Migneaux sont-elles exposées ?", a: "Au bord de l’eau, oui : le surmulot vit près des berges. Postes extérieurs et rebouchage protègent la maison." },
+    { q: "Traitez-vous les sites industriels et entrepôts ?", a: "Oui, avec un contrat : plan de postes, passages réguliers et registre. Devis sur visite." },
+    { q: "Je suis locataire : que faire ?", a: "Prévenir le bailleur par écrit, avec photos : il doit fournir un logement exempt de nuisibles (loi de 1989)." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Poissy ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78498', "Poissy"), insee78('78498', "Poissy"), wiki78("Poissy", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Conflans-Sainte-Honorine (30/11/2026) ──
+REFONTE_DERATISATION['conflans-sainte-honorine'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "Le confluent de la Seine et de l’Oise, les péniches amarrées, la tour Montjoie et le parc du Prieuré, la gare de Fin-d’Oise, les quartiers pavillonnaires du plateau : à Conflans-Sainte-Honorine, capitale de la batellerie, les rats vivent au bord de deux rivières. Nous traitons chaque secteur selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Conflans-Sainte-Honorine (78700) : confluent, quais, coteaux et Fin-d’Oise",
+    paras: [
+      "Conflans-Sainte-Honorine compte **36 958 habitants** (Insee, 2023) et **15 970 logements** ; **61,1 %** des ménages sont propriétaires. D’après Wikipédia, c’est la **principale ville française de la batellerie**, au **confluent de la Seine et de l’Oise**, au lieu appelé le Pointil.",
+      "Le centre ancien s’étage au pied de la **tour Montjoie** et du **Prieuré** ; les quais accueillent les **péniches** ; le plateau et Fin-d’Oise réunissent maisons, résidences et commerces. Pour une société de dératisation : berges et quais d’un côté, jardins, sous-sols et caves de l’autre.",
+      "Nos techniciens rejoignent Conflans depuis Saint-Maurice par l’A86 et l’A15, tous les jours. Notre **société de dératisation** intervient aussi en **urgence** le soir et le week-end, sans majoration.",
+      "Nos autres pages pour la ville : [punaises de lit à Conflans-Sainte-Honorine](/punaises-de-lit/conflans-sainte-honorine), [souris à Conflans-Sainte-Honorine](/souris/conflans-sainte-honorine) et [cafards à Conflans-Sainte-Honorine](/cafards/conflans-sainte-honorine).",
+    ],
+  },
+  chiffres: [
+    { valeur: "36 958", texte: "habitants (Insee, 2023), code postal 78700.", source: insee78('78172', "Conflans-Sainte-Honorine") },
+    { valeur: "15 970", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78172', "Conflans-Sainte-Honorine") },
+    { valeur: "2", texte: "rivières, la Seine et l’Oise, se rejoignent à Conflans (Wikipédia) : des kilomètres de berges et de quais.", source: wiki78("Conflans-Sainte-Honorine", "hydrographie, batellerie") },
+    { valeur: "61,1 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78172', "Conflans-Sainte-Honorine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Conflans-Sainte-Honorine : la ville quartier par quartier",
+    intro: "De quartier en quartier, Conflans-Sainte-Honorine change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le confluent et le centre ancien", texte: "Au **confluent**, le centre ancien descend vers les quais : caves anciennes, commerces et réseaux qui débouchent sur la rivière. Le **surmulot** remonte des berges vers les sous-sols : nous traitons les caves et rebouchons les passages.", photo: { src: '/villes/conflans-sainte-honorine/confluence.jpg', alt: "Le centre ancien de Conflans-Sainte-Honorine vu depuis la passerelle Saint-Nicolas", legende: "Le **centre ancien** vu de la passerelle Saint-Nicolas : caves au ras des quais.", credit: "Pierre Poschadel", licence: "CC BY-SA 4.0", page: W + "Conflans-Sainte-Honorine_(78),_vue_depuis_la_passerelle_Saint-Nicolas_4.jpg" } },
+      { nom: "Les quais et les péniches", texte: "Les **péniches** amarrées, les quais et leurs dépôts : nourriture, déchets et abris au bord de l’eau. Pour les bateaux-logements, nous traitons l’accès à quai et posons des postes verrouillés hors de portée des enfants et des animaux.", photo: { src: '/villes/conflans-sainte-honorine/batellerie.jpg', alt: "Le château du Prieuré, musée de la batellerie à Conflans-Sainte-Honorine", legende: "Le **musée de la batellerie** : la ville vit au rythme des quais.", credit: "Nitot", licence: "CC BY-SA 3.0", page: W + "Conflans-ste-honorine-musee-batellerie.jpg" } },
+      { nom: "La tour Montjoie et les coteaux", texte: "Sur les **coteaux**, maisons anciennes, murs de pierre et jardins en terrasse : les rats creusent au pied des murs et sous les escaliers. Traitement des terriers, grilles et rebouchage. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/conflans-sainte-honorine/tour-montjoie.jpg', alt: "La tour Montjoie, donjon roman de Conflans-Sainte-Honorine", legende: "La **tour Montjoie** : coteaux, murs de pierre et jardins en terrasse.", credit: "Nitot", licence: "CC BY-SA 3.0", page: W + "Conflans-ste-honorine-tour-montjoie.jpg" } },
+      { nom: "Fin-d’Oise et le plateau", texte: "Autour de la **gare de Fin-d’Oise** et sur le plateau, **pavillons** avec jardin et résidences : vides sanitaires, garages et locaux à poubelles sont les points d’entrée. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/conflans-sainte-honorine/fin-d-oise.jpg', alt: "Le bâtiment de la gare de Conflans-Fin-d’Oise", legende: "La **gare de Fin-d’Oise** : pavillons et résidences du plateau.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Conflans_Gare_Fin_d%27Oise1.jpg" } },
+      { nom: "Le parc du Prieuré", texte: "Le **parc du Prieuré** et ses serres : végétation dense, compost et points d’eau. Les jardins voisins voient passer les rongeurs ; ne pas laisser de nourriture pour les oiseaux au sol. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/conflans-sainte-honorine/prieure.jpg', alt: "La grande serre du parc du Prieuré à Conflans-Sainte-Honorine", legende: "Le **parc du Prieuré** : végétation dense et jardins voisins.", credit: "Pierre Poschadel", licence: "CC BY-SA 3.0", page: W + "Conflans-Sainte-Honorine_(78),_serre_du_parc_du_Prieur%C3%A9_2.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Conflans-Sainte-Honorine (78700) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Conflans-Sainte-Honorine (78700) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats sur une péniche ou à quai", x: "Postes verrouillés à l’accès, pièges mécaniques, conseils de stockage des déchets à bord." },
+      { t: "Des rats dans une cave du centre ancien", x: "Traitement du sous-sol et rebouchage des passages vers les quais." },
+      { t: "Des terriers au jardin sur le plateau", x: "Nous identifions l’animal (rat, campagnol, taupe) avant de traiter." },
+      { t: "Un rat dans le compost", x: "Voir [rat dans le compost](/blog/rat-compost) : bac fermé, pas de restes cuits." },
+      { t: "Des souris dans la maison", x: "Voir [souris à Conflans-Sainte-Honorine](/souris/conflans-sainte-honorine)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Conflans-Sainte-Honorine",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Achères](/punaises-de-lit/acheres), [Les Mureaux](/deratisation/les-mureaux), [Sartrouville](/deratisation/sartrouville). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Conflans-Sainte-Honorine ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Traitez-vous les péniches et bateaux-logements ?", a: "Oui : traitement de l’accès à quai, postes verrouillés hors de portée, pièges à bord si besoin. Devis sur photo." },
+    { q: "Le confluent amène-t-il plus de rats ?", a: "Le surmulot vit près de l’eau : les caves et jardins proches des quais sont les plus exposés, surtout après une crue." },
+    { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous : la maison et le jardin sont à la charge de leur propriétaire. En location, c’est au bailleur (loi de 1989)." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Conflans-Sainte-Honorine ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78172', "Conflans-Sainte-Honorine"), insee78('78172', "Conflans-Sainte-Honorine"), wiki78("Conflans-Sainte-Honorine", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Trappes (30/11/2026) ──
+REFONTE_DERATISATION['trappes'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "La gare et le grand dépôt ferroviaire, la cité cheminote des Dents de Scie, l’église Saint-Georges, les immeubles au pied de la colline de la Revanche, l’étang de Saint-Quentin : à Trappes, ville de cheminots au cœur de Saint-Quentin-en-Yvelines, les rats suivent les voies, les réseaux et l’eau.",
+  societe: {
+    titre: "Société de dératisation à Trappes (78190) : gare, Dents de Scie, grands ensembles et étang",
+    paras: [
+      "Trappes compte **34 689 habitants** (Insee, 2023) et **13 610 logements** ; **34,1 %** des ménages sont propriétaires. D’après Wikipédia, la ville abrite un **très grand dépôt ferroviaire** et s’est construite autour du rail : les **cités cheminotes** des années 1930, dont les **Dents de Scie**, en témoignent.",
+      "Grands ensembles, quartiers pavillonnaires, emprises ferroviaires et, au nord, l’**étang de Saint-Quentin** : Trappes juxtapose des bâtis très différents. Pour une société de dératisation : caves et locaux à poubelles des immeubles, jardins des pavillons, talus et réseaux le long des voies.",
+      "Nos techniciens rejoignent Trappes depuis Saint-Maurice par l’A86 et la RN 10, tous les jours. Notre **société de dératisation** intervient aussi en **urgence** le soir et le week-end, sans majoration.",
+      "Nos autres pages pour la ville : [punaises de lit à Trappes](/punaises-de-lit/trappes), [souris à Trappes](/souris/trappes) et [cafards à Trappes](/cafards/trappes).",
+    ],
+  },
+  chiffres: [
+    { valeur: "34 689", texte: "habitants (Insee, 2023), code postal 78190.", source: insee78('78621', "Trappes") },
+    { valeur: "13 610", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78621', "Trappes") },
+    { valeur: "1930", texte: "construction des cités cheminotes, dont les Dents de Scie (Wikipédia) : une ville née du rail.", source: wiki78("Trappes", "histoire, urbanisme") },
+    { valeur: "34,1 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78621', "Trappes") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Trappes : la ville quartier par quartier",
+    intro: "De quartier en quartier, Trappes change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La gare et les emprises ferroviaires", texte: "Autour de la **gare** et du grand **dépôt**, talus, locaux techniques et réseaux : les rats circulent le long des voies et gagnent les immeubles et commerces voisins. Nous traitons les sous-sols riverains et fermons les accès.", photo: { src: '/villes/trappes/gare.jpg', alt: "Le bâtiment voyageurs de la gare de Trappes", legende: "La **gare de Trappes** : talus et réseaux le long des voies.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Trappes_Gare.JPG" } },
+      { nom: "Les Dents de Scie et les pavillons", texte: "La **cité cheminote des Dents de Scie** et les quartiers pavillonnaires : jardins, abris et vides sanitaires. Les rats creusent sous les dalles : traitement des terriers et grilles d’aération. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/trappes/dents-de-scie.jpg', alt: "Une maison de la cité cheminote des Dents de Scie à Trappes", legende: "Les **Dents de Scie**, cité cheminote : jardins et vides sanitaires.", credit: "Langladure", licence: "CC BY-SA 3.0", page: W + "Trappes_en_Yvelines_Dents_de_scie.JPG" } },
+      { nom: "Le centre et l’église Saint-Georges", texte: "Autour de l’**église Saint-Georges**, commerces, marché et restaurants : réserves et locaux à déchets demandent un plan de postes et un registre. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/trappes/eglise.jpg', alt: "L’église Saint-Georges de Trappes", legende: "L’**église Saint-Georges** : commerces et marché du centre.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Trappes_%C3%89glise.JPG" } },
+      { nom: "Les grands ensembles", texte: "Les immeubles collectifs vus de la **colline de la Revanche**, butte artificielle de 231 m : caves, vide-ordures et locaux à poubelles communs. La dératisation se fait avec le **bailleur**, sur tout le sous-sol.", photo: { src: '/villes/trappes/revanche.jpg', alt: "Vue des immeubles de Trappes depuis la colline de la Revanche", legende: "Les **immeubles** vus de la colline de la Revanche : caves à traiter avec le bailleur.", credit: "Colette PARENT", licence: "CC BY-SA 4.0", page: W + "Revanche_240731859_3135997993343227_1111357549638551526_n.jpg" } },
+      { nom: "L’étang de Saint-Quentin", texte: "L’**étang de Saint-Quentin** et ses berges : eau, végétation et pique-niques. Le **surmulot** vit près de l’eau et gagne les quartiers proches par les réseaux. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/trappes/etang.jpg', alt: "L’étang de Saint-Quentin à Trappes", legende: "L’**étang de Saint-Quentin** : berges et végétation, territoire du surmulot.", credit: "Colette PARENT", licence: "CC BY-SA 4.0", page: W + "2022_%C3%A9tang_trappes_8661598M.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Trappes (78190) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Trappes (78190) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’un immeuble", x: "Traitement de tout le sous-sol avec le bailleur, vide-ordures et local à poubelles compris." },
+      { t: "Des rats près des voies", x: "Postes verrouillés côté propriété, rebouchage des passages vers les caves et garages." },
+      { t: "Des terriers au jardin", x: "Voir [trou dans le jardin](/blog/trou-dans-le-jardin) : identification avant traitement." },
+      { t: "Des rongeurs dans un commerce", x: "Plan de postes, registre et attestation : [nos contrats professionnels](/professionnels)." },
+      { t: "Des souris dans l’appartement", x: "Voir [souris à Trappes](/souris/trappes)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Trappes",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Élancourt](/deratisation/elancourt), [Montigny-le-Bretonneux](/deratisation/montigny-le-bretonneux), [Plaisir](/punaises-de-lit/plaisir). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Trappes ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les voies ferrées amènent-elles des rats ?", a: "Talus et réseaux servent de couloirs : les caves et garages riverains sont à fermer et à surveiller." },
+    { q: "Je suis locataire HLM : qui paie ?", a: "Le bailleur : il doit fournir un logement exempt de nuisibles (loi de 1989). Signalez les rats par écrit." },
+    { q: "L’étang attire-t-il les rats ?", a: "Le surmulot vit près de l’eau ; ne pas laisser de restes de pique-nique ni nourrir les oiseaux limite leur présence." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Trappes ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78621', "Trappes"), insee78('78621', "Trappes"), wiki78("Trappes", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
