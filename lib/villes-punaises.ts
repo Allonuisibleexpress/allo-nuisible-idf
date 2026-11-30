@@ -4362,6 +4362,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "taverny",
+      "nom": "Taverny",
+      "a": "à Taverny",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Taverny (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Taverny : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Taverny s’étage entre la vallée de Montmorency et la forêt qui couvre la moitié nord de la commune : vieux bourg autour de l’église Notre-Dame, achevée vers 1240, demeures du XIXe siècle comme le château de la Tuyolle, pavillons et résidences, gares de Taverny et de Vaucelles.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Leu-la-Forêt",
+          "Bessancourt",
+          "Beauchamp",
+          "Franconville"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-des-bois-maison",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Taverny, traitez-vous les maisons en lisière de la forêt ?", "a": "Oui : chaque chambre est examinée, combles compris ; les punaises des bois ne piquent pas, la punaise de lit arrive avec les bagages et les meubles."},
+        ...FAQ_COMMUNE("à Taverny"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
