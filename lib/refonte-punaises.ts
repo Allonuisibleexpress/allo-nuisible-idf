@@ -15925,7 +15925,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         {
           nom: 'Le centre-ville et la rue René-Roeckel',
           texte: 'Entre la **gare** et l’**hôtel de ville**, bâti en 1844, la **rue René-Roeckel** est réservée aux piétons. Commerces en rez-de-chaussée, appartements aux étages : dans ces immeubles anciens, la punaise suit les gaines et les plinthes d’un logement à l’autre. Nous traitons l’appartement signalé, puis nous indiquons au syndic les lots à vérifier.',
-          photo: { src: '/villes/bourg-la-reine/rue-pietonne.jpg', alt: 'La rue piétonne commerçante du centre de Bourg-la-Reine', legende: 'La **rue piétonne** du centre : des appartements au-dessus des boutiques, à contrôler lot par lot.', credit: 'Auteur Wikimedia', licence: 'CC BY-SA 3.0', page: W + 'Bourg-la-Reine_(la_rue_pi%C3%A9tonne).JPG' },
+          photo: { src: '/villes/bourg-la-reine/rue-pietonne.jpg', alt: 'La rue piétonne commerçante du centre de Bourg-la-Reine', legende: 'La **rue piétonne** du centre : des appartements au-dessus des boutiques, à contrôler lot par lot.', credit: 'Henrysalome', licence: 'CC BY-SA 3.0', page: W + 'Bourg-la-Reine_(la_rue_pi%C3%A9tonne).JPG' },
         },
         {
           nom: 'La gare et les deux branches du RER B',
@@ -15940,7 +15940,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         {
           nom: 'Les pavillons du sud et de l’est',
           texte: 'Au **Petit-Chambord**, à **Mirebeau**, vers la **Faïencerie** et le long de l’avenue du Lycée-Lakanal, où se dresse la **villa Hennebique** (1901-1904), les maisons dominent. Dans un pavillon, l’insecte passe d’une chambre à l’autre par le palier : nous inspectons chaque couchage, même celui qui ne sert plus, et ne facturons que les pièces touchées.',
-          photo: { src: '/villes/bourg-la-reine/villa-hennebique.jpg', alt: 'La villa Hennebique et sa tour à Bourg-la-Reine', legende: 'La **villa Hennebique** : dans les quartiers pavillonnaires, chaque chambre de la maison est inspectée.', credit: 'Auteur Wikimedia', licence: 'CC BY 2.5', page: W + 'Hennebique_houseblr.jpg' },
+          photo: { src: '/villes/bourg-la-reine/villa-hennebique.jpg', alt: 'La villa Hennebique et sa tour à Bourg-la-Reine', legende: 'La **villa Hennebique** : dans les quartiers pavillonnaires, chaque chambre de la maison est inspectée.', credit: 'Henrysalome', licence: 'CC BY 2.5', page: W + 'Hennebique_houseblr.jpg' },
         },
         {
           nom: 'Les Bas-Coquarts et les Blagis',
@@ -21790,7 +21790,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         {
           nom: 'Fourqueux',
           texte: 'Rattachée en 2019, l’ancienne commune de **Fourqueux** a gardé son église, son vieux village et ses quartiers pavillonnaires jusqu’à la gare de Bel-Air. Dans une maison de village, l’insecte monte et descend par l’escalier : chaque couchage est inspecté, mais le devis ne compte que les pièces atteintes.',
-          photo: { src: '/villes/saint-germain-en-laye/fourqueux.jpg', alt: 'L’église du vieux village de Fourqueux', legende: 'L’**église de Fourqueux** : maisons du vieux village et pavillons, chambre par chambre.', credit: 'Auteur Wikimedia', licence: 'CC BY-SA 3.0', page: W + 'Fourqueux_%C3%89glise1.JPG' },
+          photo: { src: '/villes/saint-germain-en-laye/fourqueux.jpg', alt: 'L’église du vieux village de Fourqueux', legende: 'L’**église de Fourqueux** : maisons du vieux village et pavillons, chambre par chambre.', credit: 'Henrysalome', licence: 'CC BY-SA 3.0', page: W + 'Fourqueux_%C3%89glise1.JPG' },
         },
       ],
     },

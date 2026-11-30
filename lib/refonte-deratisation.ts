@@ -7665,3 +7665,187 @@ REFONTE_DERATISATION['versailles'] = {
   ],
   sources: [geo78('78646', 'Versailles'), insee78('78646', 'Versailles'), wiki78('Versailles', 'urbanisme, quartiers, hydrographie, espaces verts'), LOI_89, SPF_LEPTO],
 }
+
+// ── Sartrouville (30/11/2026) ──
+REFONTE_DERATISATION['sartrouville'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: 'Le plus vaste ensemble pavillonnaire des Yvelines, les berges de la Seine face à Maisons-Laffitte, les immeubles du Plateau et de la Cité des Indes, la gare du RER A : à Sartrouville, les rats vivent au bord de l’eau et dans les jardins, les souris dans les maisons. Nous traitons chaque quartier selon son bâti.',
+  societe: {
+    titre: 'Société de dératisation à Sartrouville (78500) : pavillons, Plateau, centre et bords de Seine',
+    paras: [
+      'Deuxième ville des Yvelines, Sartrouville compte **52 763 habitants** (Insee, 2023) et **23 357 logements** ; **58 %** des ménages sont propriétaires. D’après Wikipédia, la ville abrite le **plus important ensemble pavillonnaire des Yvelines**, qui s’étend vers Montesson, Houilles et Maisons-Laffitte.',
+      'Au nord, les quartiers du **Plateau**, dont la **Cité des Indes**, regroupent des immeubles collectifs ; au sud et à l’ouest, la **Seine** longe la ville. Pour une société de dératisation, ce sont deux métiers : jardins, abris et vides sanitaires dans les pavillons, caves et locaux à poubelles dans les immeubles, berges et réseaux entre les deux.',
+      'Nos techniciens rejoignent Sartrouville depuis Saint-Maurice par l’A86, tous les jours. Notre **société de dératisation** répond aussi en **urgence** le soir et le week-end, sans majoration.',
+      'Nos autres pages pour la ville : [punaises de lit à Sartrouville](/punaises-de-lit/sartrouville), [souris à Sartrouville](/souris/sartrouville) et [cafards à Sartrouville](/cafards/sartrouville).',
+    ],
+  },
+  chiffres: [
+    { valeur: '52 763', texte: 'habitants (Insee, 2023) : la deuxième ville des Yvelines, code postal 78500.', source: insee78('78586', 'Sartrouville') },
+    { valeur: '58 %', texte: 'des ménages sont propriétaires (Insee, 2023) : jardins, abris et sous-sols sont à leur charge.', source: insee78('78586', 'Sartrouville') },
+    { valeur: '1er', texte: 'ensemble pavillonnaire des Yvelines par sa taille, d’après Wikipédia : des milliers de jardins où les rongeurs creusent.', source: wiki78('Sartrouville', 'urbanisme') },
+    { valeur: '23 357', texte: 'logements (Insee, 2023), entre pavillons du sud et immeubles du Plateau.', source: insee78('78586', 'Sartrouville') },
+  ],
+  quartiers: {
+    titre: 'Où se cachent les rats à Sartrouville : la ville quartier par quartier',
+    intro: 'Entre la Seine et le Plateau, Sartrouville mêle un vieux centre, un immense tissu pavillonnaire, des immeubles et des berges.',
+    zones: [
+      {
+        nom: 'Le grand ensemble pavillonnaire',
+        texte: 'Des rues entières de **pavillons** avec jardin : composteurs, abris, tas de bois et vides sanitaires offrent aux rats et aux souris abri et nourriture. Nous traitons les terriers, posons des postes verrouillés en extérieur et fermons les accès à la maison. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).',
+        photo: { src: '/villes/sartrouville/eglise-saint-joseph.jpg', alt: 'L’église Saint-Joseph de Sartrouville au milieu des quartiers résidentiels', legende: 'Les **quartiers pavillonnaires** autour de Saint-Joseph : jardins et vides sanitaires à contrôler.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Saint_Joseph_-_Sartrouville_(FR78)_-_2025-07-14_-_1.jpg' },
+      },
+      {
+        nom: 'Le Plateau et la Cité des Indes',
+        texte: 'Au nord, les immeubles collectifs du **Plateau** et de la **Cité des Indes** partagent caves, colonnes de vide-ordures et locaux à poubelles. La dératisation se fait avec le **bailleur** ou le syndic, sur tout le sous-sol, avec rebouchage des passages.',
+        photo: { src: '/villes/sartrouville/vignes.jpg', alt: 'Les rangs de vigne de Sartrouville', legende: 'Les **vignes de Sartrouville**, sur les coteaux : à deux pas, les immeubles du Plateau.', credit: 'Bendk97', licence: 'CC BY-SA 3.0', page: W + 'VignesSartrouville.jpg' },
+      },
+      {
+        nom: 'Le vieux centre et l’église Saint-Martin',
+        texte: 'Autour de l’**église Saint-Martin**, maisons anciennes, caves et commerces : les rats suivent les réseaux et les cours. Les commerces de bouche demandent un plan de postes et un registre. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).',
+        photo: { src: '/villes/sartrouville/eglise-saint-martin.jpg', alt: 'L’église Saint-Martin de Sartrouville', legende: 'L’**église Saint-Martin**, au vieux centre : caves anciennes et commerces.', credit: 'Benjamin Labadie', licence: 'CC BY-SA 3.0', page: W + 'Eglise_saint_Martin,_Sartrouville_01.JPG' },
+      },
+      {
+        nom: 'La gare et le centre moderne',
+        texte: 'Autour de la **gare** du RER A et de la ligne L, résidences, parkings souterrains et commerces : locaux à déchets et sous-sols sont les points sensibles, à traiter avec les gestionnaires d’immeuble.',
+        photo: { src: '/villes/sartrouville/gare.jpg', alt: 'Le bâtiment de la gare de Sartrouville', legende: 'La **gare de Sartrouville** : résidences et parkings, locaux à déchets à surveiller.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Gare_Sartrouville_-_Sartrouville_(FR78)_-_2025-07-14_-_1.jpg' },
+      },
+      {
+        nom: 'Les bords de Seine',
+        texte: 'Le **surmulot** vit près de l’eau : berges, jardins riverains et réseaux d’eaux pluviales lui servent de couloirs vers les caves. Après une crue ou de fortes pluies, nous contrôlons les sous-sols des maisons les plus proches du fleuve. Voir [mode de vie du rat](/blog/rat-mode-de-vie).',
+        photo: { src: '/villes/sartrouville/bords-de-seine.jpg', alt: 'La Seine et ses berges à Sartrouville', legende: 'Les **berges de la Seine** : un couloir naturel pour le surmulot.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Fleuve_Seine_-_Sartrouville_(FR78)_-_2025-07-14_-_1.jpg' },
+      },
+    ],
+  },
+  intervention: {
+    titre: 'Intervention contre les rats à Sartrouville (78500) : notre dératisation, pas à pas',
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Pavillon : jardin, abri, composteur, vide sanitaire, garage. Immeuble : caves, local à poubelles, gaines. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles d’aération posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: 'Dératiseur à Sartrouville (78500) : les situations que nous traitons',
+    cas: [
+      { t: 'Des trous dans le jardin', x: 'Rat, campagnol ou taupe ? Voir [trou dans le jardin](/blog/trou-dans-le-jardin). Nous identifions l’animal avant de traiter.' },
+      { t: 'Des rats sous la maison', x: 'Vide sanitaire et garage : traitement, puis grilles et rebouchage des passages vers le logement.' },
+      { t: 'Des rats dans les caves d’un immeuble du Plateau', x: 'Tout le sous-sol est traité avec le bailleur, local à poubelles compris.' },
+      { t: 'Un rat dans le compost', x: 'Voir [rat dans le compost](/blog/rat-compost) : bac fermé, pas de restes cuits, traitement des galeries.' },
+      { t: 'Des souris dans la cuisine', x: 'Elles passent par le pourtour des tuyaux : voir [souris à Sartrouville](/souris/sartrouville).' },
+    ],
+  },
+  mairie: {
+    titre: 'Entreprise de dératisation, syndic, bailleur : qui fait quoi à Sartrouville',
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; un pavillon et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. Nourrir pigeons et animaux errants attire aussi les rats : mieux vaut s’en abstenir. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).',
+      'Nous intervenons aussi tout autour : [Houilles](/deratisation/houilles), [Maisons-Laffitte](/deratisation/maisons-laffitte) et [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).',
+    ],
+  },
+  faq: [
+    { q: 'Combien coûte une dératisation à Sartrouville ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Pavillon, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an.' },
+    { q: 'Pourquoi tant de rongeurs dans les jardins de Sartrouville ?', a: 'Un immense tissu pavillonnaire, des composteurs, des abris et la proximité de la Seine : abri, eau et nourriture réunis.' },
+    { q: 'Qui paie dans un immeuble du Plateau ?', a: 'Les caves et locaux à poubelles sont des parties communes : c’est au bailleur ou au syndic d’organiser le traitement.' },
+    { q: 'Je suis locataire d’un pavillon : que faire ?', a: 'Prévenir le bailleur par écrit, avec photos : il doit fournir un logement exempt de nuisibles (loi de 1989).' },
+    { q: 'La Seine amène-t-elle des rats ?', a: 'Le surmulot vit près de l’eau et circule par les réseaux : les maisons proches des berges sont plus exposées après les crues.' },
+    { q: 'Peut-on dératiser sans poison ?', a: 'Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès.' },
+    { q: 'Rat ou souris : comment savoir ?', a: 'Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit.' },
+    { q: 'Intervenez-vous vite à Sartrouville ?', a: 'Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés.' },
+  ],
+  sources: [geo78('78586', 'Sartrouville'), insee78('78586', 'Sartrouville'), wiki78('Sartrouville', 'urbanisme, quartiers, Seine'), LOI_89, SPF_LEPTO],
+}
+
+// ── Saint-Germain-en-Laye (30/11/2026) ──
+REFONTE_DERATISATION['saint-germain-en-laye'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: 'Le château et sa terrasse au-dessus de la Seine, les rues commerçantes du centre ancien, la gare du RER A, les quartiers en lisière de la forêt domaniale, qui fait de la commune la plus vaste des Yvelines, et le village de Fourqueux : à Saint-Germain-en-Laye, rats des caves et rongeurs des bois se partagent la ville.',
+  societe: {
+    titre: 'Société de dératisation à Saint-Germain-en-Laye (78100) : centre ancien, gare, lisières de forêt et Fourqueux',
+    paras: [
+      'Saint-Germain-en-Laye compte **45 931 habitants** (Insee, 2023) et **22 547 logements**. Depuis 2019, la commune nouvelle intègre **Fourqueux**. Le site historique occupe le rebord d’un plateau calcaire qui domine la Seine d’environ 60 mètres, au bord de la **forêt de Saint-Germain**.',
+      'Le **centre ancien**, où le marché a été déplacé en 1776 vers une grande place le long de la rue de Poissy, réunit immeubles à caves, commerces de bouche et restaurants ; les quartiers de lisière et Fourqueux, des maisons avec jardin. Pour une société de dératisation : caves et réserves au centre, jardins, combles et sous-sols près des bois.',
+      'Nos techniciens gagnent Saint-Germain depuis Saint-Maurice par l’A86 puis la RN 13, tous les jours. Notre **société de dératisation** se déplace aussi en **urgence** le soir et le week-end, au même tarif.',
+      'Nos autres pages pour la ville : [punaises de lit à Saint-Germain-en-Laye](/punaises-de-lit/saint-germain-en-laye), [souris à Saint-Germain-en-Laye](/souris/saint-germain-en-laye) et [fourmis à Saint-Germain-en-Laye](/fourmis/saint-germain-en-laye).',
+    ],
+  },
+  chiffres: [
+    { valeur: '45 931', texte: 'habitants (Insee, 2023), Fourqueux compris depuis 2019, code postal 78100.', source: insee78('78551', 'Saint-Germain-en-Laye') },
+    { valeur: '22 547', texte: 'logements (Insee, 2023) : immeubles anciens au centre, maisons en lisière de forêt.', source: insee78('78551', 'Saint-Germain-en-Laye') },
+    { valeur: '4 800 ha', texte: 'de superficie avec la forêt domaniale : la plus vaste commune des Yvelines, d’après Wikipédia.', source: wiki78('Saint-Germain-en-Laye', 'urbanisme') },
+    { valeur: '49,1 %', texte: 'des ménages sont propriétaires (Insee, 2023) : une ville partagée entre copropriétés et maisons.', source: insee78('78551', 'Saint-Germain-en-Laye') },
+  ],
+  quartiers: {
+    titre: 'Où se cachent les rats à Saint-Germain-en-Laye : la ville quartier par quartier',
+    intro: 'Du château à Fourqueux, la ville passe des rues anciennes aux maisons de lisière : chaque secteur a ses points sensibles.',
+    zones: [
+      {
+        nom: 'Le château et la terrasse',
+        texte: 'Autour du **château** et de la terrasse qui domine la Seine, jardins, pelouses et hôtels particuliers voisinent. Les rongeurs du coteau remontent vers les jardins et les sous-sols : nous posons des postes en extérieur et fermons les accès des bâtiments.',
+        photo: { src: '/villes/saint-germain-en-laye/chateau.jpg', alt: 'Le château de Saint-Germain-en-Laye et ses façades de brique et de pierre', legende: 'Le **château** et ses abords : jardins et hôtels particuliers, accès des sous-sols à fermer.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Ch%C3%A2teau_Saint_Germain_Laye_-_Saint-Germain-en-Laye_(FR78)_-_2024-06-08_-_12.jpg' },
+      },
+      {
+        nom: 'Le centre ancien et la rue Saint-Louis',
+        texte: 'Rues commerçantes, marché, restaurants et immeubles à caves : la nourriture et les poubelles de fin de journée attirent les rats. Nous traitons réserves, caves et locaux à déchets, avec registre pour les commerçants. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).',
+        photo: { src: '/villes/saint-germain-en-laye/rue-saint-louis.jpg', alt: 'Une rue du centre ancien de Saint-Germain-en-Laye et ses façades', legende: 'La **rue Saint-Louis** : commerces et caves du centre ancien.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Saint_Louis_-_Saint-Germain-en-Laye_(FR78)_-_2024-06-08_-_2.jpg' },
+      },
+      {
+        nom: 'La gare et Sous-préfecture-Pontel',
+        texte: 'Autour de la **gare du RER A**, résidences, parkings souterrains et bureaux : locaux techniques et sous-sols sont à contrôler avec les gestionnaires.',
+        photo: { src: '/villes/saint-germain-en-laye/gare-rer.jpg', alt: 'L’entrée de la gare du RER A à Saint-Germain-en-Laye', legende: 'La **gare du RER A** : résidences et parkings souterrains à surveiller.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Gare_Saint_Germain_Laye_RER_IdF_Ligne_A_-_Saint-Germain-en-Laye_(FR78)_-_2026-09-05_-_1.jpg' },
+      },
+      {
+        nom: 'Les quartiers de lisière',
+        texte: 'Près de la **forêt** et de l’étang du Corra, maisons et résidences voient arriver mulots, souris et parfois lérots à l’automne. Combles, garages et vides sanitaires sont les points d’entrée. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).',
+        photo: { src: '/villes/saint-germain-en-laye/etang-du-corra.jpg', alt: 'L’étang du Corra, en lisière de la forêt de Saint-Germain', legende: 'L’**étang du Corra** en lisière de forêt : les rongeurs des bois se rapprochent des maisons à l’automne.', credit: 'Stefi123', licence: 'CC BY-SA 3.0', page: W + 'P1030704_Etang_du_Corra.JPG' },
+      },
+      {
+        nom: 'Fourqueux',
+        texte: 'Ancien village rattaché en 2019, **Fourqueux** garde maisons anciennes, jardins et murs de pierre. Les rats creusent au pied des murs et des haies : traitement des terriers et rebouchage des passages vers les caves. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).',
+        photo: { src: '/villes/saint-germain-en-laye/fourqueux.jpg', alt: 'L’église du vieux village de Fourqueux', legende: 'Le **vieux village de Fourqueux** : murs de pierre et jardins, terriers à traiter.', credit: 'Henrysalome', licence: 'CC BY-SA 3.0', page: W + 'Fourqueux_%C3%89glise1.JPG' },
+      },
+    ],
+  },
+  intervention: {
+    titre: 'Intervention contre les rats à Saint-Germain-en-Laye (78100) : notre dératisation, pas à pas',
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Une photo des crottes ou des dégâts suffit pour identifier le rongeur et chiffrer. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble ancien : caves, cours, local à poubelles. Maison : jardin, combles, garage, vide sanitaire. Commerce : réserves et cuisine.' },
+      { t: 'Le dispositif', x: 'Postes verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, contrôles jusqu’à l’arrêt des consommations, garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: 'Dératiseur à Saint-Germain-en-Laye (78100) : les situations que nous traitons',
+    cas: [
+      { t: 'Des rats dans la cave d’un immeuble du centre', x: 'Traitement de tout le sous-sol avec le syndic, rebouchage des passages de canalisations.' },
+      { t: 'Des rongeurs dans un restaurant', x: 'Plan de postes, passages hors service, registre et attestation pour les contrôles.' },
+      { t: 'Des bruits dans les combles près de la forêt', x: 'Souris, rat ou lérot : nous identifions l’animal avant tout traitement.' },
+      { t: 'Des terriers au jardin à Fourqueux', x: 'Traitement des galeries et fermeture des accès à la maison.' },
+      { t: 'Des câbles rongés dans le garage', x: 'Voir [câbles de voiture rongés](/blog/rongeur-moteur-voiture-cables) : rat, souris ou fouine.' },
+    ],
+  },
+  mairie: {
+    titre: 'Entreprise de dératisation, syndic, bailleur : qui fait quoi à Saint-Germain-en-Laye',
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves, cours et locaux à poubelles relèvent du **syndic** ; une maison, de son propriétaire.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** encadre l’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      'Nous intervenons aussi tout autour : [Poissy](/deratisation/poissy), [Maisons-Laffitte](/deratisation/maisons-laffitte), [Sartrouville](/deratisation/sartrouville) et [Versailles](/deratisation/versailles). Toutes nos villes : [dératisation dans les Yvelines](/deratisation/yvelines).',
+    ],
+  },
+  faq: [
+    { q: 'Combien coûte une dératisation à Saint-Germain-en-Laye ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit, garantie 1 an.' },
+    { q: 'La forêt de Saint-Germain amène-t-elle des rongeurs ?', a: 'Les maisons de lisière voient arriver mulots, souris et lérots à l’automne : boucher les accès des combles et des sous-sols est la meilleure prévention.' },
+    { q: 'Qui paie la dératisation d’une cave en copropriété ?', a: 'Le syndic, car caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui.' },
+    { q: 'Je suis locataire : que faire ?', a: 'Signaler les rats au bailleur par écrit : il doit fournir un logement exempt de nuisibles (loi de 1989).' },
+    { q: 'Traitez-vous les commerces du centre ?', a: 'Oui : plan de postes, passages hors des heures d’ouverture, registre et attestation. Voir [nos contrats professionnels](/professionnels).' },
+    { q: 'Peut-on dératiser sans poison ?', a: 'Oui : pièges, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès.' },
+    { q: 'Rat, souris ou lérot : comment savoir ?', a: 'Taille des crottes, bruits, heures d’activité : envoyez-nous une photo, nous identifions l’animal ([rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)).' },
+    { q: 'Intervenez-vous vite à Saint-Germain ?', a: 'Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés.' },
+  ],
+  sources: [geo78('78551', 'Saint-Germain-en-Laye'), insee78('78551', 'Saint-Germain-en-Laye'), wiki78('Saint-Germain-en-Laye', 'urbanisme, forêt, Fourqueux'), LOI_89, SPF_LEPTO],
+}
