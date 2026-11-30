@@ -2419,6 +2419,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "ozoir-la-ferriere",
+      "nom": "Ozoir-la-Ferrière",
+      "a": "à Ozoir-la-Ferrière",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Ozoir-la-Ferrière (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Ozoir-la-Ferrière : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Ozoir-la-Ferrière, en lisière de la forêt d’Armainvilliers, est une ville de maisons : deux logements sur trois sont des pavillons, autour du vieux village, de la gare du RER E et des quartiers de Belle-Croix, de l’Archevêché ou de la Brèche-aux-Loups.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Roissy-en-Brie",
+          "Pontault-Combault",
+          "Lésigny",
+          "Gretz-Armainvilliers"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Dans un pavillon d’Ozoir, toute la maison est-elle traitée ?", "a": "Toutes les pièces sont inspectées ; seules celles où l’insecte est présent sont traitées."},
+        ...FAQ_COMMUNE("à Ozoir-la-Ferrière"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
