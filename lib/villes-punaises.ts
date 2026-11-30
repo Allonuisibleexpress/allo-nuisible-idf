@@ -1752,6 +1752,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "le-chesnay-rocquencourt",
+      "nom": "Le Chesnay-Rocquencourt",
+      "a": "au Chesnay-Rocquencourt",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit au Chesnay-Rocquencourt (78) : cryogénie, vapeur",
+      "description": "Punaises de lit au Chesnay-Rocquencourt : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Le Chesnay-Rocquencourt réunit depuis 2019 deux communes voisines de Versailles : la copropriété de Parly 2, la plus vaste de France, les résidences et pavillons du Chesnay, et Rocquencourt, plus rurale, autour de l'arboretum de Chèvreloup.",
+          "Dans une grande copropriété, l'insecte passe d'un appartement à l'autre par les gaines et les paliers : le syndic gagne à grouper les traitements des lots touchés."
+      ],
+      "proches": [
+          "Versailles",
+          "La Celle-Saint-Cloud",
+          "Vaucresson",
+          "Bailly"
+      ],
+      "guides": [
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "J'habite une résidence de Parly 2 : le syndic doit-il intervenir ?", "a": "Votre appartement reste à votre charge ; si les parties communes sont atteintes ou si plusieurs lots sont touchés, le syndic organise un traitement groupé."},
+        ...FAQ_COMMUNE("au Chesnay-Rocquencourt"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
