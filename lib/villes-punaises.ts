@@ -4072,6 +4072,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "sarcelles",
+      "nom": "Sarcelles",
+      "a": "à Sarcelles",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Sarcelles (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Sarcelles : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Sarcelles, sous-préfecture du Val-d’Oise, réunit un village ancien au bord du Petit Rosne, autour de l’église Saint-Pierre-et-Saint-Paul, et le grand ensemble de Lochères, l’un des premiers de France, avec les pavillons des Chardonnerettes au nord.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Garges-lès-Gonesse",
+          "Villiers-le-Bel",
+          "Saint-Brice-sous-Forêt",
+          "Stains"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-reviennent-apres-traitement",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Sarcelles, traitez-vous les tours du grand ensemble ?", "a": "Oui : le logement signalé est traité et ses voisins du dessus, du dessous et du palier sont contrôlés le même jour, avec le bailleur."},
+        ...FAQ_COMMUNE("à Sarcelles"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
