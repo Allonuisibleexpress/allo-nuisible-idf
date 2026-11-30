@@ -3637,6 +3637,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "montfermeil",
+      "nom": "Montfermeil",
+      "a": "à Montfermeil",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Montfermeil (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Montfermeil : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Montfermeil, sur le flanc sud du plateau de la forêt de Bondy, compte six maisons pour quatre appartements : Franceville et les Coudreaux côté Chelles, centre autour de l’église Saint-Pierre-Saint-Paul, grands ensembles des Bosquets près de la forêt, moulin, arboretum et tram-train T4.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Clichy-sous-Bois",
+          "Gagny",
+          "Coubron",
+          "Chelles"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "comment-attrape-t-on-des-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Montfermeil, traitez-vous les pavillons de Franceville et des Coudreaux ?", "a": "Oui : chaque chambre est inspectée, et seules celles où l’insecte se cache sont traitées, au froid ou à la vapeur."},
+        ...FAQ_COMMUNE("à Montfermeil"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
