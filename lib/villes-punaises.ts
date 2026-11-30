@@ -2158,6 +2158,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "viroflay",
+      "nom": "Viroflay",
+      "a": "à Viroflay",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Viroflay (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Viroflay : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Viroflay s'étire le long de l'ancienne route de Paris à Versailles, entre les forêts de Meudon, de Fausses-Reposes et de Versailles, avec trois gares sur son territoire et un habitat dense de maisons et de petits immeubles.",
+          "Six foyers sur dix y sont propriétaires : en maison comme en copropriété, chaque logement atteint se traite sur devis écrit, et les voisins touchés sur les mêmes jours."
+      ],
+      "proches": [
+          "Versailles",
+          "Chaville",
+          "Vélizy-Villacoublay",
+          "Ville-d'Avray"
+      ],
+      "guides": [
+          "cryogenie-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "Viroflay compte trois gares : les trains peuvent-ils apporter des punaises de lit ?", "a": "C'est très peu probable : la punaise de lit s'installe là où l'on dort ; elle arrive dans les bagages après une nuit dans un lieu infesté."},
+        ...FAQ_COMMUNE("à Viroflay"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
