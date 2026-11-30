@@ -4101,6 +4101,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "garges-les-gonesse",
+      "nom": "Garges-lès-Gonesse",
+      "a": "à Garges-lès-Gonesse",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Garges-lès-Gonesse (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Garges-lès-Gonesse : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Garges-lès-Gonesse, ancien village du Pays de France, réunit le Vieux-Pays autour de l’église Saint-Martin, les lotissements de la Lutèce, de la Croix Buard et de Carnot nés vers 1910, et les grands ensembles de la Dame Blanche et de la Muette, le long du Croult.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Sarcelles",
+          "Arnouville",
+          "Bonneuil-en-France",
+          "Dugny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Garges-lès-Gonesse, intervenez-vous dans les barres de la Dame Blanche ?", "a": "Oui : nous traitons le logement signalé et contrôlons les appartements voisins le même jour, en lien avec le bailleur."},
+        ...FAQ_COMMUNE("à Garges-lès-Gonesse"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

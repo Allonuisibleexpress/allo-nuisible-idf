@@ -212,4 +212,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'argenteuil': { src: '/mairies/argenteuil.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Argenteuil_(FR95)_-_2023-11-11_-_1.jpg" },
   'cergy': { src: '/mairies/cergy.jpg', credit: "P.poschadel", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Cergy_(95),_mairie-%C3%A9cole_du_village,_rue_Nationale.jpg" },
   'sarcelles': { src: '/mairies/sarcelles.jpg', credit: "Pierre Poschadel", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Sarcelles_(95),_h%C3%B4tel_de_ville_1.JPG" },
+  'garges-les-gonesse': { src: '/mairies/garges-les-gonesse.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Garges-l%C3%A8s-Gonesse_(FR95)_-_2023-11-19_-_1.jpg" },
 }
