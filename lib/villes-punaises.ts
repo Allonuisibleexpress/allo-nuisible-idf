@@ -3782,6 +3782,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "le-bourget",
+      "nom": "Le Bourget",
+      "a": "au Bourget",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit au Bourget (93) : cryogénie, vapeur",
+      "description": "Punaises de lit au Bourget : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Le Bourget, ville de l’aéroport et du musée de l’Air et de l’Espace, est coupée en deux par l’ex-RN 2 : le Haut-Bourget à l’ouest, avec la mairie et l’aéroport, la Molette à l’est, avec la gare du RER B et du T11 ; plus de huit logements sur dix sont des appartements.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Drancy",
+          "Le Blanc-Mesnil",
+          "La Courneuve",
+          "Dugny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "cryogenie-punaises-de-lit-foyer-enfants"
+      ],
+      "faq": [
+        {"q": "Au Bourget, intervenez-vous dans les hôtels proches de l’aéroport et du parc des expositions ?", "a": "Oui : les chambres sont traitées au froid, une par une, sans fermer l’établissement, avec un certificat pour chacune."},
+        ...FAQ_COMMUNE("au Bourget"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

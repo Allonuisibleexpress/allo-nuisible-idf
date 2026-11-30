@@ -201,4 +201,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'les-pavillons-sous-bois': { src: '/mairies/les-pavillons-sous-bois.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Pavillons_Bois_1.jpg" },
   'neuilly-plaisance': { src: '/mairies/neuilly-plaisance.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Neuilly_Plaisance_2.jpg" },
   'le-pre-saint-gervais': { src: '/mairies/le-pre-saint-gervais.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Le_Pr%C3%A9-Saint-Gervais_(FR93)_-_2021-04-28_-_1.jpg" },
+  'le-bourget': { src: '/mairies/le-bourget.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Le_Bourget_(FR93)_-_2022-08-01_-_1.jpg" },
 }
