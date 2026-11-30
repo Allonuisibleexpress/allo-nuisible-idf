@@ -1839,6 +1839,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "rambouillet",
+      "nom": "Rambouillet",
+      "a": "à Rambouillet",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Rambouillet (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Rambouillet : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Sous-préfecture du sud des Yvelines, Rambouillet est une clairière au milieu de sa forêt : maisons de ville du centre autour du château, petits ensembles collectifs au nord, grandes zones pavillonnaires à l'est entre la N10 et la Drouette.",
+          "La gare relie Paris-Montparnasse en une demi-heure environ et accueille aussi les trains vers Chartres : les voyageurs rapportent parfois l'insecte d'un hôtel, dans leurs bagages."
+      ],
+      "proches": [
+          "Gazeran",
+          "Le Perray-en-Yvelines",
+          "Vieille-Église-en-Yvelines",
+          "Poigny-la-Forêt"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-airbnb-location-courte-duree"
+      ],
+      "faq": [
+        {"q": "Intervenez-vous jusqu'à Rambouillet, dans le sud des Yvelines ?", "a": "Oui, tous les jours ; le prix vous est donné par écrit avant notre venue, contre-visite comprise."},
+        ...FAQ_COMMUNE("à Rambouillet"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
