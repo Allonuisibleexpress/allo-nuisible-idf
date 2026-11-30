@@ -1897,6 +1897,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "maisons-laffitte",
+      "nom": "Maisons-Laffitte",
+      "a": "à Maisons-Laffitte",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Maisons-Laffitte (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Maisons-Laffitte : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Maisons-Laffitte, la « cité du cheval », se partage entre le Parc, vaste lotissement de villas qui couvre 60 % de la commune, et le vieux village et les immeubles proches de la gare RER A.",
+          "Dans une grande villa, l'insecte se cache dans les parquets, les boiseries et les meubles anciens : la cryogénie et la vapeur sèche les traitent sans abîmer le bois."
+      ],
+      "proches": [
+          "Le Mesnil-le-Roi",
+          "Sartrouville",
+          "Saint-Germain-en-Laye",
+          "Houilles"
+      ],
+      "guides": [
+          "vapeur-seche-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "Peut-on traiter une villa du Parc sans abîmer les parquets ni les meubles anciens ?", "a": "Oui : la neige carbonique et la vapeur sèche ne mouillent pas le bois et n'emploient aucun produit."},
+        ...FAQ_COMMUNE("à Maisons-Laffitte"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
