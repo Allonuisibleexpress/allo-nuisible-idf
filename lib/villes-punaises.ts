@@ -2129,6 +2129,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "limay",
+      "nom": "Limay",
+      "a": "à Limay",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Limay (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Limay : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Limay, sur la rive droite de la Seine face à Mantes-la-Jolie, s'étage du fleuve au plateau du Vexin : vieux bourg autour de l'église Saint-Aubin, maisons de pierre, ensembles d'habitat social et quartiers pavillonnaires.",
+          "Près de la moitié des logements y sont des maisons, et près d'un tiers des résidences principales sont sociales : selon le cas, le propriétaire occupant ou le bailleur fait traiter."
+      ],
+      "proches": [
+          "Mantes-la-Jolie",
+          "Mantes-la-Ville",
+          "Porcheville",
+          "Guerville"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "insecticide-punaises-de-lit",
+          "cryogenie-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "J'habite un logement social à Limay : dois-je payer le traitement ?", "a": "Non, votre bailleur doit faire traiter. Prévenez-le par écrit avec des photos ; nous remettons un constat daté."},
+        ...FAQ_COMMUNE("à Limay"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
