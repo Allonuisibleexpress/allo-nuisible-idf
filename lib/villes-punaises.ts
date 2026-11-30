@@ -2941,6 +2941,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "aubervilliers",
+      "nom": "Aubervilliers",
+      "a": "à Aubervilliers",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Aubervilliers (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Aubervilliers : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Aubervilliers, collée au nord de Paris, est une ville d’immeubles : centre-ville autour de Notre-Dame-des-Vertus, Quatre-Chemins, Maladrerie, Landy, Plaine Saint-Denis et bords du canal, avec neuf logements sur dix en appartement.",
+          "Nous y détruisons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Pantin",
+          "La Courneuve",
+          "Paris 19e"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "insecticide-interdit-sniper-1000-danger"
+      ],
+      "faq": [
+        {"q": "À Aubervilliers, les logements autour du logement touché sont-ils contrôlés ?", "a": "Oui : dans un immeuble, nous examinons le dessus, le dessous et le palier, avec l’accord du bailleur ou du syndic."},
+        ...FAQ_COMMUNE("à Aubervilliers"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

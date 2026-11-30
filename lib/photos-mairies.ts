@@ -179,4 +179,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'claye-souilly': { src: '/mairies/claye-souilly.jpg', credit: "Pline", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Town_Hall_of_Claye-Souilly_P1050530.JPG" },
   'nemours': { src: '/mairies/nemours.jpg', credit: "Thor19", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Nemours_Mairie.JPG" },
   'saint-denis': { src: '/mairies/saint-denis.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_St_Denis_Seine_St_Denis_4.jpg" },
+  'aubervilliers': { src: '/mairies/aubervilliers.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Aubervilliers_5.jpg" },
 }
