@@ -15,7 +15,7 @@ export function faqLongueTraine(slug: string, a: string): Q[] {
     // 27/11/2026 (demande de l'utilisateur) : la question « qui paie ? » sur toutes les pages, propriétaire ou locataire
     { q: `Qui paie la dératisation ${a} : le propriétaire ou le locataire ?`, a: v([
       'En règle générale, le propriétaire. Il doit louer un logement décent, exempt de toute infestation de nuisibles (loi du 6 juillet 1989, article 6). En copropriété, les caves, parkings et locaux à poubelles relèvent du syndic. Le locataire n’a pas à payer un problème qui existait à son arrivée ou qui vient de l’immeuble : signalez-le par écrit, avec photos.',
-      'Le plus souvent, c’est le propriétaire : la loi du 6 juillet 1989 (article 6) l’oblige à fournir un logement exempt de nuisibles. Les parties communes (caves, locaux à poubelles, parkings) se traitent à la demande du syndic ou du bailleur. Locataire, prévenez votre propriétaire par écrit, avec photos et dates, et gardez une copie.',
+      'En général, c’est le propriétaire : la loi du 6 juillet 1989 (article 6) l’oblige à fournir un logement exempt de nuisibles. Les parties communes (caves, locaux à poubelles, parkings) se traitent à la demande du syndic ou du bailleur. Locataire, prévenez votre propriétaire par écrit, avec photos et dates, et gardez une copie.',
     ]) },
     { q: `Combien de temps dure une dératisation ${a} ?`, a: v([
       'Le premier passage sert au diagnostic, à la pose des postes et au rebouchage. Nous revenons ensuite contrôler les consommations jusqu’à ce qu’elles s’arrêtent : la durée totale dépend de l’ampleur de l’infestation et du lieu.',
@@ -26,8 +26,8 @@ export function faqLongueTraine(slug: string, a: string): Q[] {
       'Non, vous restez chez vous. Le dispositif est sécurisé : postes fermés à clé, pièges hors de portée. Nous vous indiquons simplement où ils se trouvent pour ne pas les déplacer.',
     ]) },
     { q: 'Pourquoi les rats ne touchent-ils pas aux pièges les premiers jours ?', a: v([
-      'Le rat se méfie de tout objet nouveau sur son trajet. Il faut souvent quelques jours avant qu’il s’en approche : c’est normal, et c’est pour cela que nous revenons contrôler plutôt que de déplacer les postes.',
-      'Par méfiance : un objet nouveau sur son passage l’inquiète. Les consommations commencent souvent après quelques jours. Surtout, ne déplacez pas les postes : cela retarderait le résultat ([le mode de vie du rat](/blog/rat-mode-de-vie)).',
+      'Le rat se méfie de tout objet nouveau sur son trajet. Il faut en général quelques jours avant qu’il s’en approche : c’est normal, et c’est pour cela que nous revenons contrôler plutôt que de déplacer les postes.',
+      'Par méfiance : un objet nouveau sur son passage l’inquiète. Les consommations commencent en général après quelques jours. Surtout, ne déplacez pas les postes : cela retarderait le résultat ([le mode de vie du rat](/blog/rat-mode-de-vie)).',
     ]) },
     { q: `Les rats d’un voisin peuvent-ils venir chez moi ${a} ?`, a: v([
       'Oui. Une colonie se déplace par les caves, les jardins mitoyens, les réseaux et les gaines. Prévenir vos voisins, le syndic ou le bailleur permet de traiter le secteur entier, sinon les rats reviennent.',

@@ -7747,7 +7747,7 @@ REFONTE_DERATISATION['sartrouville'] = {
   },
   faq: [
     { q: 'Combien coûte une dératisation à Sartrouville ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Pavillon, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an.' },
-    { q: 'Pourquoi tant de rongeurs dans les jardins de Sartrouville ?', a: 'Un immense tissu pavillonnaire, des composteurs, des abris et la proximité de la Seine : abri, eau et nourriture réunis.' },
+    { q: 'Pourquoi autant de rongeurs dans les jardins de Sartrouville ?', a: 'Un immense tissu pavillonnaire, des composteurs, des abris et la proximité de la Seine : abri, eau et nourriture réunis.' },
     { q: 'Qui paie dans un immeuble du Plateau ?', a: 'Les caves et locaux à poubelles sont des parties communes : c’est au bailleur ou au syndic d’organiser le traitement.' },
     { q: 'Je suis locataire d’un pavillon : que faire ?', a: 'Prévenir le bailleur par écrit, avec photos : il doit fournir un logement exempt de nuisibles (loi de 1989).' },
     { q: 'La Seine amène-t-elle des rats ?', a: 'Le surmulot vit près de l’eau et circule par les réseaux : les maisons proches des berges sont plus exposées après les crues.' },
@@ -7906,7 +7906,7 @@ REFONTE_DERATISATION['mantes-la-jolie'] = {
     paras: [
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental des Yvelines**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
-      "Nous intervenons aussi tout autour : [Mantes-la-Ville](/punaises-de-lit/mantes-la-ville), [Limay](/punaises-de-lit/limay), [Les Mureaux](/deratisation/les-mureaux). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Les Mureaux](/deratisation/les-mureaux), [Mantes-la-Ville](/deratisation/mantes-la-ville), [Limay](/deratisation/limay). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -7978,7 +7978,7 @@ REFONTE_DERATISATION['poissy'] = {
     paras: [
       "Un rat dans la cave commune ? C’est au **syndic** d’agir. Dans un appartement loué, au **bailleur** (**loi du 6 juillet 1989**, article 6). Dans une maison, à son propriétaire. Gardez une trace **écrite** de vos signalements.",
       "Les espaces publics sont du ressort de la ville ; les bâtiments privés, de leurs propriétaires et gestionnaires, selon le **règlement sanitaire départemental des Yvelines**. Nous intervenons à la demande de l’un ou de l’autre.",
-      "Nous intervenons aussi tout autour : [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye), [Carrières-sous-Poissy](/punaises-de-lit/carrieres-sous-poissy), [Achères](/punaises-de-lit/acheres). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye), [Carrières-sous-Poissy](/deratisation/carrieres-sous-poissy), [Achères](/deratisation/acheres). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8050,7 +8050,7 @@ REFONTE_DERATISATION['conflans-sainte-honorine'] = {
     paras: [
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
-      "Nous intervenons aussi tout autour : [Achères](/punaises-de-lit/acheres), [Les Mureaux](/deratisation/les-mureaux), [Sartrouville](/deratisation/sartrouville). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Les Mureaux](/deratisation/les-mureaux), [Sartrouville](/deratisation/sartrouville), [Achères](/deratisation/acheres), [Herblay-sur-Seine](/deratisation/herblay-sur-seine), [Éragny-sur-Oise](/deratisation/eragny-sur-oise), [Jouy-le-Moutier](/deratisation/jouy-le-moutier). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8122,7 +8122,7 @@ REFONTE_DERATISATION['trappes'] = {
     paras: [
       "Locataire à Trappes ? Votre **bailleur** doit vous louer un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6) : écrivez-lui, photos à l’appui. Les caves et locaux à poubelles d’une copropriété relèvent du **syndic** ; une maison, de son propriétaire.",
       "Le **règlement sanitaire départemental des Yvelines** encadre l’hygiène des bâtiments ; la commune s’occupe des parcs, des rues et des réseaux publics. Chez vous, c’est à vous, au syndic ou au bailleur de commander le traitement.",
-      "Nous intervenons aussi tout autour : [Élancourt](/deratisation/elancourt), [Montigny-le-Bretonneux](/deratisation/montigny-le-bretonneux), [Plaisir](/punaises-de-lit/plaisir). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Élancourt](/deratisation/elancourt), [Montigny-le-Bretonneux](/deratisation/montigny-le-bretonneux), [Guyancourt](/deratisation/guyancourt), [Plaisir](/deratisation/plaisir), [Bois-d’Arcy](/deratisation/bois-d-arcy). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8266,7 +8266,7 @@ REFONTE_DERATISATION['houilles'] = {
     paras: [
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental des Yvelines**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
-      "Nous intervenons aussi tout autour : [Sartrouville](/deratisation/sartrouville), [Chatou](/punaises-de-lit/chatou), [Maisons-Laffitte](/deratisation/maisons-laffitte). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Sartrouville](/deratisation/sartrouville), [Maisons-Laffitte](/deratisation/maisons-laffitte), [Bezons](/deratisation/bezons). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8338,7 +8338,7 @@ REFONTE_DERATISATION['montigny-le-bretonneux'] = {
     paras: [
       "Un rat dans la cave commune ? C’est au **syndic** d’agir. Dans un appartement loué, au **bailleur** (**loi du 6 juillet 1989**, article 6). Dans une maison, à son propriétaire. Gardez une trace **écrite** de vos signalements.",
       "Les espaces publics sont du ressort de la ville ; les bâtiments privés, de leurs propriétaires et gestionnaires, selon le **règlement sanitaire départemental des Yvelines**. Nous intervenons à la demande de l’un ou de l’autre.",
-      "Nous intervenons aussi tout autour : [Trappes](/deratisation/trappes), [Guyancourt](/punaises-de-lit/guyancourt), [Versailles](/deratisation/versailles). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Trappes](/deratisation/trappes), [Versailles](/deratisation/versailles), [Guyancourt](/deratisation/guyancourt), [Élancourt](/deratisation/elancourt). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8410,7 +8410,7 @@ REFONTE_DERATISATION['elancourt'] = {
     paras: [
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
-      "Nous intervenons aussi tout autour : [Trappes](/deratisation/trappes), [Maurepas](/punaises-de-lit/maurepas), [Plaisir](/punaises-de-lit/plaisir). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Trappes](/deratisation/trappes), [Maurepas](/deratisation/maurepas), [Plaisir](/deratisation/plaisir), [Montigny-le-Bretonneux](/deratisation/montigny-le-bretonneux). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8554,7 +8554,7 @@ REFONTE_DERATISATION['plaisir'] = {
     paras: [
       "Qui appelle le dératiseur à Plaisir ? Pour une maison, son **propriétaire** ; pour les parties communes d’un immeuble, le **syndic** ; pour un logement loué, le **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement sans nuisibles.",
       "Un rat sur un trottoir ou dans un square relève de la commune ; un rat dans votre cave, de la propriété. Les règles d’hygiène des immeubles sont posées par le **règlement sanitaire départemental des Yvelines**.",
-      "Nous intervenons aussi tout autour : [Les Clayes-sous-Bois](/punaises-de-lit/les-clayes-sous-bois), [Élancourt](/deratisation/elancourt), [Trappes](/deratisation/trappes). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Élancourt](/deratisation/elancourt), [Trappes](/deratisation/trappes), [Les Clayes-sous-Bois](/deratisation/les-clayes-sous-bois), [Bois-d’Arcy](/deratisation/bois-d-arcy). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8626,7 +8626,7 @@ REFONTE_DERATISATION['le-chesnay-rocquencourt'] = {
     paras: [
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental des Yvelines**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
-      "Nous intervenons aussi tout autour : [Versailles](/deratisation/versailles), [La Celle-Saint-Cloud](/punaises-de-lit/la-celle-saint-cloud), [Viroflay](/punaises-de-lit/viroflay). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Versailles](/deratisation/versailles), [La Celle-Saint-Cloud](/deratisation/la-celle-saint-cloud). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8914,7 +8914,7 @@ REFONTE_DERATISATION['velizy-villacoublay'] = {
     paras: [
       "Qui appelle le dératiseur à Vélizy-Villacoublay ? Pour une maison, son **propriétaire** ; pour les parties communes d’un immeuble, le **syndic** ; pour un logement loué, le **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement sans nuisibles.",
       "Un rat sur un trottoir ou dans un square relève de la commune ; un rat dans votre cave, de la propriété. Les règles d’hygiène des immeubles sont posées par le **règlement sanitaire départemental des Yvelines**.",
-      "Nous intervenons aussi tout autour : [Viroflay](/punaises-de-lit/viroflay), [Versailles](/deratisation/versailles), [Meudon](/deratisation/meudon). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Versailles](/deratisation/versailles), [Meudon](/deratisation/meudon), [Viroflay](/deratisation/viroflay). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -8986,7 +8986,7 @@ REFONTE_DERATISATION['mantes-la-ville'] = {
     paras: [
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental des Yvelines**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
-      "Nous intervenons aussi tout autour : [Mantes-la-Jolie](/deratisation/mantes-la-jolie), [Limay](/punaises-de-lit/limay), [Les Mureaux](/deratisation/les-mureaux). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Mantes-la-Jolie](/deratisation/mantes-la-jolie), [Les Mureaux](/deratisation/les-mureaux). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -9130,7 +9130,7 @@ REFONTE_DERATISATION['saint-cyr-l-ecole'] = {
     paras: [
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
-      "Nous intervenons aussi tout autour : [Versailles](/deratisation/versailles), [Bois-d’Arcy](/punaises-de-lit/bois-d-arcy), [Guyancourt](/deratisation/guyancourt). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Versailles](/deratisation/versailles), [Guyancourt](/deratisation/guyancourt), [Bois-d’Arcy](/deratisation/bois-d-arcy). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -9202,7 +9202,7 @@ REFONTE_DERATISATION['carrieres-sous-poissy'] = {
     paras: [
       "Locataire à Carrières-sous-Poissy ? Votre **bailleur** doit vous louer un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6) : écrivez-lui, photos à l’appui. Les caves et locaux à poubelles d’une copropriété relèvent du **syndic** ; une maison, de son propriétaire.",
       "Le **règlement sanitaire départemental des Yvelines** encadre l’hygiène des bâtiments ; la commune s’occupe des parcs, des rues et des réseaux publics. Chez vous, c’est à vous, au syndic ou au bailleur de commander le traitement.",
-      "Nous intervenons aussi tout autour : [Poissy](/deratisation/poissy), [Achères](/deratisation/acheres), [Verneuil-sur-Seine](/punaises-de-lit/verneuil-sur-seine). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+      "Nous intervenons aussi tout autour : [Poissy](/deratisation/poissy), [Achères](/deratisation/acheres). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
     ],
   },
   faq: [
@@ -14840,7 +14840,7 @@ REFONTE_DERATISATION['argenteuil'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Bezons](/deratisation/bezons), [Épinay-sur-Seine](/deratisation/epinay-sur-seine). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Bezons](/deratisation/bezons), [Sannois](/deratisation/sannois), [Cormeilles-en-Parisis](/deratisation/cormeilles-en-parisis), [Épinay-sur-Seine](/deratisation/epinay-sur-seine), [Colombes](/deratisation/colombes). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -14912,7 +14912,7 @@ REFONTE_DERATISATION['cergy'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Pontoise](/deratisation/pontoise). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Pontoise](/deratisation/pontoise), [Osny](/deratisation/osny), [Vauréal](/deratisation/vaureal), [Éragny-sur-Oise](/deratisation/eragny-sur-oise), [Saint-Ouen-l’Aumône](/deratisation/saint-ouen-l-aumone), [Jouy-le-Moutier](/deratisation/jouy-le-moutier). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -14984,7 +14984,7 @@ REFONTE_DERATISATION['sarcelles'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Garges-lès-Gonesse](/deratisation/garges-les-gonesse), [Stains](/deratisation/stains), [Saint-Denis](/deratisation/saint-denis). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Garges-lès-Gonesse](/deratisation/garges-les-gonesse), [Villiers-le-Bel](/deratisation/villiers-le-bel), [Saint-Brice-sous-Forêt](/deratisation/saint-brice-sous-foret), [Montmagny](/deratisation/montmagny), [Stains](/deratisation/stains). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15056,7 +15056,7 @@ REFONTE_DERATISATION['garges-les-gonesse'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Sarcelles](/deratisation/sarcelles), [Stains](/deratisation/stains). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Sarcelles](/deratisation/sarcelles), [Gonesse](/deratisation/gonesse), [Stains](/deratisation/stains), [Dugny](/deratisation/dugny). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15128,7 +15128,7 @@ REFONTE_DERATISATION['franconville'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Ermont](/deratisation/ermont), [Sannois](/deratisation/sannois), [Montigny-lès-Cormeilles](/deratisation/montigny-les-cormeilles), [Cormeilles-en-Parisis](/deratisation/cormeilles-en-parisis). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15200,7 +15200,7 @@ REFONTE_DERATISATION['goussainville'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Garges-lès-Gonesse](/deratisation/garges-les-gonesse), [Sarcelles](/deratisation/sarcelles). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Gonesse](/deratisation/gonesse), [Garges-lès-Gonesse](/deratisation/garges-les-gonesse), [Sarcelles](/deratisation/sarcelles). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15272,7 +15272,7 @@ REFONTE_DERATISATION['pontoise'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Cergy](/deratisation/cergy). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Cergy](/deratisation/cergy), [Osny](/deratisation/osny), [Saint-Ouen-l’Aumône](/deratisation/saint-ouen-l-aumone), [Éragny-sur-Oise](/deratisation/eragny-sur-oise). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15344,7 +15344,7 @@ REFONTE_DERATISATION['bezons'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Houilles](/deratisation/houilles), [Colombes](/deratisation/colombes), [Nanterre](/deratisation/nanterre). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Houilles](/deratisation/houilles), [Colombes](/deratisation/colombes), [Nanterre](/deratisation/nanterre), [Cormeilles-en-Parisis](/deratisation/cormeilles-en-parisis). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15416,7 +15416,7 @@ REFONTE_DERATISATION['herblay-sur-seine'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Conflans-Sainte-Honorine](/deratisation/conflans-sainte-honorine), [Sartrouville](/deratisation/sartrouville). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Montigny-lès-Cormeilles](/deratisation/montigny-les-cormeilles), [Conflans-Sainte-Honorine](/deratisation/conflans-sainte-honorine), [Sartrouville](/deratisation/sartrouville), [Cormeilles-en-Parisis](/deratisation/cormeilles-en-parisis). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15488,7 +15488,7 @@ REFONTE_DERATISATION['villiers-le-bel'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Sarcelles](/deratisation/sarcelles), [Garges-lès-Gonesse](/deratisation/garges-les-gonesse). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Sarcelles](/deratisation/sarcelles), [Gonesse](/deratisation/gonesse), [Garges-lès-Gonesse](/deratisation/garges-les-gonesse). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15560,7 +15560,7 @@ REFONTE_DERATISATION['ermont'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Franconville](/deratisation/franconville), [Sannois](/deratisation/sannois), [Taverny](/deratisation/taverny). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Eaubonne](/deratisation/eaubonne), [Franconville](/deratisation/franconville), [Sannois](/deratisation/sannois), [Saint-Gratien](/deratisation/saint-gratien). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15704,7 +15704,7 @@ REFONTE_DERATISATION['taverny'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Franconville](/deratisation/franconville), [Ermont](/deratisation/ermont). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Saint-Leu-la-Forêt](/deratisation/saint-leu-la-foret), [Franconville](/deratisation/franconville), [Ermont](/deratisation/ermont). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15776,7 +15776,7 @@ REFONTE_DERATISATION['cormeilles-en-parisis'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Sartrouville](/deratisation/sartrouville), [Sannois](/deratisation/sannois). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Sartrouville](/deratisation/sartrouville), [Sannois](/deratisation/sannois), [Montigny-lès-Cormeilles](/deratisation/montigny-les-cormeilles), [Herblay-sur-Seine](/deratisation/herblay-sur-seine), [Franconville](/deratisation/franconville). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15848,7 +15848,7 @@ REFONTE_DERATISATION['sannois'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Ermont](/deratisation/ermont), [Franconville](/deratisation/franconville), [Cormeilles-en-Parisis](/deratisation/cormeilles-en-parisis). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Ermont](/deratisation/ermont), [Franconville](/deratisation/franconville), [Cormeilles-en-Parisis](/deratisation/cormeilles-en-parisis), [Saint-Gratien](/deratisation/saint-gratien), [Eaubonne](/deratisation/eaubonne). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15920,7 +15920,7 @@ REFONTE_DERATISATION['eaubonne'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Ermont](/deratisation/ermont), [Montmorency](/deratisation/montmorency). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Ermont](/deratisation/ermont), [Montmorency](/deratisation/montmorency), [Soisy-sous-Montmorency](/deratisation/soisy-sous-montmorency), [Saint-Gratien](/deratisation/saint-gratien). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -15992,7 +15992,7 @@ REFONTE_DERATISATION['saint-ouen-l-aumone'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Pontoise](/deratisation/pontoise), [Cergy](/deratisation/cergy). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Pontoise](/deratisation/pontoise), [Éragny-sur-Oise](/deratisation/eragny-sur-oise), [Cergy](/deratisation/cergy). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -16064,7 +16064,7 @@ REFONTE_DERATISATION['deuil-la-barre'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Montmorency](/deratisation/montmorency), [Épinay-sur-Seine](/deratisation/epinay-sur-seine), [Villetaneuse](/deratisation/villetaneuse). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Montmorency](/deratisation/montmorency), [Montmagny](/deratisation/montmagny), [Épinay-sur-Seine](/deratisation/epinay-sur-seine), [Villetaneuse](/deratisation/villetaneuse). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -16208,7 +16208,7 @@ REFONTE_DERATISATION['montmorency'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Eaubonne](/deratisation/eaubonne), [Deuil-la-Barre](/deratisation/deuil-la-barre). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Eaubonne](/deratisation/eaubonne), [Deuil-la-Barre](/deratisation/deuil-la-barre), [Soisy-sous-Montmorency](/deratisation/soisy-sous-montmorency), [Domont](/deratisation/domont), [Saint-Brice-sous-Forêt](/deratisation/saint-brice-sous-foret). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -16280,7 +16280,7 @@ REFONTE_DERATISATION['saint-gratien'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Eaubonne](/deratisation/eaubonne), [Sannois](/deratisation/sannois), [Ermont](/deratisation/ermont), [Épinay-sur-Seine](/deratisation/epinay-sur-seine). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Eaubonne](/deratisation/eaubonne), [Sannois](/deratisation/sannois), [Ermont](/deratisation/ermont), [Épinay-sur-Seine](/deratisation/epinay-sur-seine), [Soisy-sous-Montmorency](/deratisation/soisy-sous-montmorency), [Argenteuil](/deratisation/argenteuil). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -16568,7 +16568,7 @@ REFONTE_DERATISATION['jouy-le-moutier'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Conflans-Sainte-Honorine](/deratisation/conflans-sainte-honorine), [Éragny-sur-Oise](/deratisation/eragny-sur-oise), [Cergy](/deratisation/cergy). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Conflans-Sainte-Honorine](/deratisation/conflans-sainte-honorine), [Éragny-sur-Oise](/deratisation/eragny-sur-oise), [Cergy](/deratisation/cergy), [Vauréal](/deratisation/vaureal). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -16712,7 +16712,7 @@ REFONTE_DERATISATION['vaureal'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Cergy](/deratisation/cergy), [Jouy-le-Moutier](/deratisation/jouy-le-moutier), [Osny](/deratisation/osny). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Cergy](/deratisation/cergy), [Jouy-le-Moutier](/deratisation/jouy-le-moutier). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [
@@ -16784,7 +16784,7 @@ REFONTE_DERATISATION['domont'] = {
     paras: [
       'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
       'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
-      "Nous intervenons aussi tout autour : [Montmorency](/deratisation/montmorency), [Sarcelles](/deratisation/sarcelles). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+      "Nous intervenons aussi tout autour : [Montmorency](/deratisation/montmorency), [Saint-Brice-sous-Forêt](/deratisation/saint-brice-sous-foret). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
     ],
   },
   faq: [

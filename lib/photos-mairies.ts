@@ -233,4 +233,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'domont': { src: '/mairies/domont.jpg', credit: 'BastienM', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Domont_-_mairie.jpg' },
   'montmagny': { src: '/mairies/montmagny.jpg', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Montmagny_(FR95)_-_2024-10-13_-_3.jpg' },
   'saint-brice-sous-foret': { src: '/mairies/saint-brice-sous-foret.jpg', credit: 'P.poschadel', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Saint-Brice-sous-For%C3%AAt_(95),_mairie,_1970,_14_rue_de_Paris.jpg' },
+  'noisiel': { src: '/mairies/noisiel.jpg', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Noisiel_(FR77)_-_2024-07-20_-_5.jpg' },
 }

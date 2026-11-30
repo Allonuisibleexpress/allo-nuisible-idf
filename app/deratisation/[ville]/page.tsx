@@ -101,14 +101,14 @@ const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(25
 // Accroche du haut de page, en rotation d'une ville à l'autre
 const ACCROCHES = [
   'Rats ou souris : un technicien certifié trouve par où ils entrent, pose les bons dispositifs et rebouche les accès.',
-  'Bruits la nuit, crottes, emballages rongés ? Nous intervenons vite, souvent le jour même, avec une garantie d’un an.',
+  'Bruits la nuit, crottes, emballages rongés ? Nous intervenons vite, en général le jour même, avec une garantie d’un an.',
   'Postes sécurisés, pièges ou piège Ekomille sans raticide : la méthode est choisie avec vous selon le lieu.',
   'Appartement, maison, commerce ou copropriété : diagnostic, traitement et colmatage, avec attestation pour les pros.',
   'Le plus important n’est pas seulement d’éliminer les rongeurs, mais de les empêcher de revenir : c’est notre méthode.',
 ]
 
 const ETAPES = [
-  ['Appel ou photo|Une photo des crottes ou des dégâts suffit souvent pour savoir s’il s’agit de rats ou de souris. Vous avez le prix tout de suite.', 'Devis gratuit|Vous décrivez la situation, nous vous annonçons le tarif avant de nous déplacer.', 'Premier contact|Un appel ou un message WhatsApp : nous identifions le rongeur et fixons le prix, sans engagement.'],
+  ['Appel ou photo|Une photo des crottes ou des dégâts suffit en général pour savoir s’il s’agit de rats ou de souris. Vous avez le prix tout de suite.', 'Devis gratuit|Vous décrivez la situation, nous vous annonçons le tarif avant de nous déplacer.', 'Premier contact|Un appel ou un message WhatsApp : nous identifions le rongeur et fixons le prix, sans engagement.'],
   ['Diagnostic|Le technicien identifie l’espèce (surmulot, rat noir, souris), les couloirs de passage et les points d’entrée.', 'Recherche des accès|Gaines, passages de tuyaux, bas de portes, grilles : chaque entrée possible est repérée.', 'Inspection|Caves, cuisine, combles et extérieurs sont contrôlés pour localiser les nids et les passages.'],
   ['Dispositif adapté|Postes d’appâtage sécurisés et verrouillés, pièges mécaniques ou connectés, ou piège Ekomille sans raticide.', 'Traitement|Les dispositifs sont placés sur les passages, hors de portée des enfants et des animaux.', 'Pose des postes|Raticide professionnel en postes fermés à clé, ou pièges selon le lieu et vos préférences.'],
   ['Colmatage et garantie|Les accès trouvés sont rebouchés, les postes contrôlés. Garantie 1 an, attestation pour les professionnels.', 'Suivi|Contrôle des dispositifs, accès fermés pour éviter le retour des rongeurs, garantie 1 an.', 'Fermeture des accès|Sans colmatage, d’autres rongeurs reviennent : nous bouchons les passages et vous garantissons 1 an.'],
@@ -240,7 +240,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
 
         {r ? (
           <>
-            <RefonteEssentiel r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={v.code === '93' ? deVille(v.nom) : undefined} />
+            <RefonteEssentiel r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={deVille(v.nom)} />
             <RefonteSociete r={r} />
             <PhotoNuisibleVille basePath="/deratisation" a={r ? '' : v.a} />
             <RefonteQuartiers r={r} />
@@ -298,7 +298,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             <RefonteIntervention r={r} />
             <RefonteLieux r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} />
             <RefonteDeratiseur r={r} />
-            <RefonteSoiMeme r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={v.code === '93' ? deVille(v.nom) : undefined} />
+            <RefonteSoiMeme r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={deVille(v.nom)} />
           </>
         ) : (
           <>

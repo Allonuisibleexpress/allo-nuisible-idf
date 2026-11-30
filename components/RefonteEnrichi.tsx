@@ -45,8 +45,8 @@ export function RefonteEssentiel({ r, slug, nom, a, cp, de }: Ctx) {
   const points = [
     `**Prix** : à partir de **120 € TTC** pour un appartement ${a} (${cp}), rats ou souris. Devis gratuit, donné avant l’intervention.`,
     km !== undefined && km > 0
-      ? `**Délai** : notre base de Saint-Maurice est à **${km.toLocaleString('fr-FR')} km** ${de ?? `de ${nom}`}. Nous intervenons **7j/7**, souvent le jour même, **sans majoration** la nuit, le week-end ou les jours fériés.`
-      : `**Délai** : nous sommes basés à Saint-Maurice et intervenons **7j/7**, souvent le jour même, **sans majoration** la nuit, le week-end ou les jours fériés.`,
+      ? `**Délai** : notre base de Saint-Maurice est à **${km.toLocaleString('fr-FR')} km** ${de ?? `de ${nom}`}. Nous intervenons **7j/7**, en général le jour même, **sans majoration** la nuit, le week-end ou les jours fériés.`
+      : `**Délai** : nous sommes basés à Saint-Maurice et intervenons **7j/7**, en général le jour même, **sans majoration** la nuit, le week-end ou les jours fériés.`,
     k ? '**Méthode** : diagnostic des entrées, postes d’appâtage **verrouillés** ou pièges, **rebouchage** des passages, puis visites de contrôle jusqu’à l’arrêt des consommations.'
       : '**Méthode** : on cherche d’abord par où passent les rongeurs, on pose des postes **sécurisés** ou des pièges, on **bouche** les accès et on revient contrôler.',
     '**Sans biocide si besoin** : pièges mécaniques et piège multicapture **Ekomille**, pour les foyers avec enfants, animaux ou potager. Voir la [dératisation écologique](/services/deratisation-ecologique).',
@@ -78,24 +78,24 @@ export function RefonteSignes({ slug, a }: Ctx) {
   const trou = pick(slug, 'trou', ['trouRat1', 'trouRat2', 'trouRat3'] as PhotoKey[])
   const signes: { t: string; x: [string, string]; img?: Img }[] = [
     { t: 'Des crottes noires de 1 à 2 cm', x: [
-      'Les crottes de rat ressemblent à de gros grains de riz noirs, souvent regroupées le long des murs, derrière les meubles ou sur les étagères. Fraîches, elles sont brillantes et molles ; anciennes, ternes et sèches. Elles indiquent les trajets et l’ancienneté de la présence.',
-      'C’est le signe le plus fréquent. Celles du rat mesurent 1 à 2 cm, en forme de fuseau ; celles de la souris quelques millimètres. Leur nombre et leur aspect, frais ou sec, nous disent depuis combien de temps les rongeurs sont là.',
+      'Les crottes de rat ressemblent à de gros grains de riz noirs, en général regroupées le long des murs, derrière les meubles ou sur les étagères. Fraîches, elles sont brillantes et molles ; anciennes, ternes et sèches. Elles indiquent les trajets et l’ancienneté de la présence.',
+      'C’est le signe le plus courant. Celles du rat mesurent 1 à 2 cm, en forme de fuseau ; celles de la souris quelques millimètres. Leur nombre et leur aspect, frais ou sec, nous disent depuis combien de temps les rongeurs sont là.',
     ], img: reel('diogeneCrottes') },
     { t: 'Des trous au ras des murs et des plinthes', x: [
       'Un rat agrandit le moindre jour autour d’un tuyau ou d’une plinthe, et une souris passe par un trou de la taille d’un stylo. Les bords rongés et les débris au sol trahissent un passage actif.',
       'Le rat creuse ou ronge pour circuler entre deux pièces ou deux logements : angle de mur, bas de cloison, passage de canalisation. Ces trous sont ce que nous rebouchons en fin d’intervention.',
     ], img: reel(trou) },
     { t: 'Des terriers dans le jardin ou au pied des murs', x: [
-      'Dehors, le surmulot creuse des galeries au pied des murs, sous les dalles, les abris ou les haies, souvent reliées par des coulées dans l’herbe.',
+      'Dehors, le surmulot creuse des galeries au pied des murs, sous les dalles, les abris ou les haies, en général reliées par des coulées dans l’herbe.',
       'Un trou net dans la terre, sans monticule comme chez la taupe, avec un sentier tassé qui y mène : c’est un terrier de rat. On les trouve sous les terrasses, les abris de jardin et le long des clôtures.',
     ], img: { src: '/identifier/terrier-de-rat.jpg', alt: 'Entrée d’un terrier de rat au pied d’un arbre', legende: 'Entrée de terrier de rat au pied d’un arbre, avec la terre tassée du passage.', credit: IPM.credit, licence: IPM.licence, page: IPM.base + 'Norway_Rat_Burrow_(10069496005).jpg' } },
     { t: 'Des bruits de grattement la nuit', x: [
       'Grattements dans les cloisons, le faux plafond ou sous le plancher, surtout le soir et la nuit : les rongeurs sont surtout actifs dans l’obscurité.',
-      'Des courses ou des grattements entendus quand la maison est calme signalent souvent des rongeurs dans les doublages, les combles ou le vide sanitaire.',
+      'Des courses ou des grattements entendus quand la maison est calme signalent en général des rongeurs dans les doublages, les combles ou le vide sanitaire.',
     ] },
     { t: 'Des traces grasses et une odeur d’ammoniaque', x: [
       'À force de longer les mêmes murs, le rat laisse des traînées sombres et grasses sur les plinthes et autour des passages. Une forte odeur d’urine signale une présence installée.',
-      'Traînées noirâtres le long des murs, odeur âcre dans une cave ou un placard : ce sont les marques d’un passage répété, souvent depuis plusieurs semaines.',
+      'Traînées noirâtres le long des murs, odeur âcre dans une cave ou un placard : ce sont les marques d’un passage répété, en général depuis plusieurs semaines.',
     ] },
     { t: 'Des emballages, câbles et isolants rongés', x: [
       'Sacs de croquettes percés, fils électriques dénudés, isolant arraché : les incisives du rat poussent en continu et il ronge tout ce qu’il trouve. Les câbles rongés présentent un vrai risque.',
@@ -127,7 +127,7 @@ export function RefonteSoiMeme({ slug, a, nom, de }: Ctx) {
   const k = h(slug + 'd') % 2
   const lignes: [string, string, string][] = [
     ['Trouver d’où viennent les rongeurs', 'Difficile sans expérience', 'Diagnostic complet des entrées et des nids'],
-    ['Produits utilisables', 'Appâts du commerce, souvent posés à nu', 'Postes verrouillés, pièges professionnels, Ekomille'],
+    ['Produits utilisables', 'Appâts du commerce, en général posés à nu', 'Postes verrouillés, pièges professionnels, Ekomille'],
     ['Sécurité des enfants et des animaux', 'Risque d’intoxication accidentelle', 'Appâts hors de portée, plan des postes'],
     ['Rebouchage des accès', 'Rarement fait', 'Passages bouchés, grilles posées'],
     ['Suivi', 'Aucun', 'Visites de contrôle jusqu’à l’arrêt des consommations'],
@@ -135,7 +135,7 @@ export function RefonteSoiMeme({ slug, a, nom, de }: Ctx) {
   ]
   const intro = k
     ? `Peut-on dératiser soi-même ${a} ? Pour une souris isolée, oui. Contre des rats installés dans une cave, un jardin ou un immeuble, les essais en solitaire font surtout perdre du temps pendant que la colonie grandit.`
-    : `Beaucoup d’habitants ${de ?? `de ${nom}`} essaient d’abord de dératiser seuls. Ça peut suffire pour une souris de passage ; face à des rats, le recours à un dératiseur professionnel évite que l’infestation s’étende aux voisins.`
+    : `Bien des habitants ${de ?? `de ${nom}`} essaient d’abord de dératiser seuls. Ça peut suffire pour une souris de passage ; face à des rats, le recours à un dératiseur professionnel évite que l’infestation s’étende aux voisins.`
   return (
     <section className="py-14 md:py-20 px-4" style={{ background: '#080808' }}>
       <div className="max-w-5xl mx-auto text-center">
@@ -185,12 +185,12 @@ export function RefonteLieux({ r, slug, a, nom, le }: Ctx) {
   const k = h(slug + 'l') % 2
   const lieux: { t: string; x: [string, string]; img?: Img }[] = [
     { t: `Rats ou souris ${/^dans /.test(a) ? 'en appartement' : 'dans un appartement'} ${a}`, x: [
-      'Nous cherchons le passage, souvent autour des tuyaux de cuisine, derrière l’électroménager ou dans les gaines. Pièges et postes verrouillés sont posés aux points de passage, puis les jours sont bouchés. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).',
+      'Nous cherchons le passage, en général autour des tuyaux de cuisine, derrière l’électroménager ou dans les gaines. Pièges et postes verrouillés sont posés aux points de passage, puis les jours sont bouchés. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).',
       'Dans un logement, la priorité est de couper le passage : pourtour des canalisations, plinthes, gaines techniques. Le dispositif reste discret et sécurisé, vous continuez à vivre normalement chez vous.',
     ], img: reel(pick(slug, 'appart', ['sourisAirbnb', 'ratPiege'] as PhotoKey[])) },
     { t: 'Maison, jardin et vide sanitaire', x: [
       'Terriers, abri de jardin, composteur, garage, vide sanitaire : nous traitons les galeries, protégeons le compost et posons des grilles sur les aérations. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).',
-      'En pavillon, les rats viennent souvent du jardin. Nous fermons l’accès au vide sanitaire, traitons les terriers et vous conseillons sur le compost et les mangeoires ([rat dans le compost](/blog/rat-compost)).',
+      'En pavillon, les rats viennent en général du jardin. Nous fermons l’accès au vide sanitaire, traitons les terriers et vous conseillons sur le compost et les mangeoires ([rat dans le compost](/blog/rat-compost)).',
     ] },
     { t: 'Rats dans une cave ou un parking', x: [
       'Sous-sols, caves et parkings sont le repaire préféré du surmulot. Postes numérotés le long des murs, contrôle des regards et des vide-ordures, rebouchage des passages vers les logements.',

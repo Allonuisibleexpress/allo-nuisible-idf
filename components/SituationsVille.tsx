@@ -51,9 +51,9 @@ const SITUATIONS: Record<FamilleVille, { titre: (a: string) => string; liste: Si
     titre: (a) => `Cafards ${a} : là où nous intervenons le plus`,
     liste: [
       { t: (a) => `Cafards dans la cuisine ${a}`, x: 'Chaleur et nourriture : derrière le frigo, le four et sous l’évier, les blattes trouvent tout ce qu’il leur faut.' },
-      { t: (a) => `Cafards dans la salle de bain ${a}`, x: 'Siphons, gaines et joints humides : les blattes orientales remontent souvent par les canalisations.' },
+      { t: (a) => `Cafards dans la salle de bain ${a}`, x: 'Siphons, gaines et joints humides : les blattes orientales remontent en général par les canalisations.' },
       { t: (a) => `Cafards qui viennent des voisins ${a}`, x: 'En immeuble, ils passent par les gaines et les bouches d’aération : traiter un seul logement ne suffit pas toujours.' },
-      { t: (a) => `Petits cafards bruns ${a}`, x: 'Ce sont souvent des blattes germaniques, les plus courantes en appartement. Elles se reproduisent très vite.' },
+      { t: (a) => `Petits cafards bruns ${a}`, x: 'Ce sont en général des blattes germaniques, les plus courantes en appartement. Elles se reproduisent très vite.' },
       { t: (a) => `Cafards dans un restaurant ${a}`, x: 'Traitement discret hors service, suivi et attestation pour vos contrôles d’hygiène.', lien: { href: '/blog/restaurant-plan-lutte-nuisibles', label: 'Plan de lutte en restaurant' } },
       { t: (a) => `Le gel anti-cafards ne marche pas ${a} ?`, x: 'Mal placé ou mélangé à un spray, le gel perd son efficacité. Voici pourquoi un traitement pro réussit.', lien: { href: '/blog/gel-anti-cafard-ne-marche-pas', label: 'Pourquoi le gel ne suffit pas' } },
     ],
@@ -61,9 +61,9 @@ const SITUATIONS: Record<FamilleVille, { titre: (a: string) => string; liste: Si
   fourmis: {
     titre: (a) => `Fourmis ${a} : les invasions que nous traitons le plus`,
     liste: [
-      { t: (a) => `Fourmis dans la cuisine ${a}`, x: 'Longues files vers le sucre au printemps : elles viennent souvent du jardin ou d’une fissure.' },
+      { t: (a) => `Fourmis dans la cuisine ${a}`, x: 'Longues files vers le sucre au printemps : elles viennent en général du jardin ou d’une fissure.' },
       { t: (a) => `Fourmis volantes ${a}`, x: 'Ce sont les futures reines et les mâles d’une colonie : si elles sortent chez vous, le nid est tout proche.' },
-      { t: (a) => `Petites fourmis jaunes ${a}`, x: 'Minuscules et présentes toute l’année en immeuble chauffé : c’est souvent la fourmi pharaon, à ne jamais traiter au spray.', lien: { href: '/fourmis', label: 'Les 11 types de fourmis' } },
+      { t: (a) => `Petites fourmis jaunes ${a}`, x: 'Minuscules et présentes toute l’année en immeuble chauffé : c’est en général la fourmi pharaon, à ne jamais traiter au spray.', lien: { href: '/fourmis', label: 'Les 11 types de fourmis' } },
       { t: (a) => `Fourmis dans la salle de bain ${a}`, x: 'Joints, plinthes et prises : elles cherchent l’eau et la chaleur. On remonte la piste jusqu’au nid.' },
       { t: (a) => `Fourmis sur la terrasse ${a}`, x: 'Petits tas de sable entre les dalles : la colonie est installée dessous. On traite sans soulever les dalles.' },
       { t: (a) => `Fourmis Tapinoma ${a}`, x: 'Noires, brillantes et en très grand nombre : cette espèce envahissante demande un traitement spécifique.', lien: { href: '/blog/tapinoma-magnum-fourmi-invasive', label: 'Tout savoir sur Tapinoma' } },
@@ -95,7 +95,7 @@ const SITUATIONS: Record<FamilleVille, { titre: (a: string) => string; liste: Si
     liste: [
       { t: (a) => `Larves d’anthrènes sous le tapis ${a}`, x: 'Un tapis en laine jamais déplacé est le foyer le plus courant : on l’aspire des deux côtés et on le traite.', lien: { href: '/blog/cycle-de-vie-anthrene', label: 'Cycle de l’anthrène' } },
       { t: (a) => `Pulls troués au fond du placard ${a}`, x: 'Les larves fuient la lumière : les lainages rangés sans être lavés sont leurs préférés.' },
-      { t: (a) => `Petits insectes ronds sur la fenêtre ${a}`, x: 'Des adultes sur les vitres au printemps signalent souvent des larves dans le logement.' },
+      { t: (a) => `Petits insectes ronds sur la fenêtre ${a}`, x: 'Des adultes sur les vitres au printemps signalent en général des larves dans le logement.' },
       { t: (a) => `Anthrènes dans le lit ${a}`, x: 'Couette ou oreillers en plumes : la larve velue n’est pas une punaise de lit, elle ne pique pas.', lien: { href: '/blog/anthrenes-origine-traitement', label: 'Anthrène ou punaise ?' } },
       { t: (a) => `Nid d’oiseaux sous la toiture ${a}`, x: 'Un nid abandonné nourrit les larves pendant longtemps : il se retire hors période de nidification.' },
     ],
@@ -113,7 +113,7 @@ const SITUATIONS: Record<FamilleVille, { titre: (a: string) => string; liste: Si
   frelons: {
     titre: (a) => `Nids de frelons ${a} : là où nous les trouvons`,
     liste: [
-      { t: (a) => `Nid de frelons asiatiques dans un arbre ${a}`, x: 'Souvent très haut et caché par le feuillage : notre perche télescopique le traite sans grimper.', lien: { href: '/blog/frelon-asiatique-tout-savoir', label: 'Tout savoir sur le frelon asiatique' } },
+      { t: (a) => `Nid de frelons asiatiques dans un arbre ${a}`, x: 'En général très haut et caché par le feuillage : notre perche télescopique le traite sans grimper.', lien: { href: '/blog/frelon-asiatique-tout-savoir', label: 'Tout savoir sur le frelon asiatique' } },
       { t: (a) => `Nid dans un volet roulant ${a}`, x: 'Le coffre du volet est un abri parfait : n’actionnez plus le volet et appelez-nous.' },
       { t: (a) => `Nid de guêpes sous la toiture ${a}`, x: 'Va-et-vient sous une tuile ou un rebord de toit : le nid est dans les combles ou sous la couverture.' },
       { t: (a) => `Frelons dans la cheminée ${a}`, x: 'Le conduit est un abri recherché : surtout, n’allumez pas de feu pour les déloger.', lien: { href: '/blog/nid-frelons-cheminee-nogent-sur-marne', label: 'Un nid dans une cheminée' } },

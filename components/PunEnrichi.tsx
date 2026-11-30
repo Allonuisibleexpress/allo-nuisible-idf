@@ -21,7 +21,7 @@ export function PunEssentiel({ slug, a, cp }: Ctx) {
     `**Deux passages** toujours inclus, à **10 à 15 jours** d’intervalle, car les œufs éclosent en 7 à 15 jours.`,
     `**Méthodes** : cryogénie à environ −78 °C, vapeur sèche, insecticide professionnel ciblé, seuls ou combinés.`,
     `**Garantie 1 an** et **attestation d’intervention** pour le bailleur, le syndic ou l’assurance.`,
-    `**Urgence** : intervention 7j/7, souvent rapide, sans majoration le soir, le week-end ni les jours fériés.`,
+    `**Urgence** : intervention 7j/7, en général rapide, sans majoration le soir, le week-end ni les jours fériés.`,
     `**Qui paie** : en location, en principe le **propriétaire** (loi du 6 juillet 1989, stop-punaises.gouv.fr).`,
     `**Techniciens certifiés Certibiocide**, entreprise basée à Saint-Maurice (94), à quelques minutes ${a}.`,
   ]
@@ -44,7 +44,7 @@ const SIGNES = [
   { src: '/blog/larve-punaise-de-lit-gorgee.jpg', t: 'Les larves', x: 'De 1,5 à 4,5 mm, pâles, rouge vif après le repas : 5 stades avant l’âge adulte.', credit: 'NY State IPM Program at Cornell University', licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Bed_bug_nymph_after_a_blood_meal_(9789549934).jpg' },
   { src: '/blog/punaise-et-oeufs-dans-un-trou.jpg', t: 'Les œufs', x: 'Environ 1 mm, blanc nacré, collés dans les fentes, les coutures et les trous de vis.', credit: 'Thomas Oldani', licence: 'CC BY 3.0', page: 'https://commons.wikimedia.org/wiki/File:Bedbug_with_eggs.jpg' },
   { src: '/piqures/dejections-punaises-latte-sommier.jpg', t: 'Les taches noires', x: 'Déjections (sang digéré) sur les lattes, le matelas et la tête de lit : le signe le plus fiable.', credit: 'NY State IPM Program at Cornell University', licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Bed_Bug_Evidence.jpg' },
-  { src: '/piqures/piqures-punaises-poignet-en-ligne.jpg', t: 'Les piqûres', x: 'Boutons qui grattent, souvent alignés ou groupés, sur les zones découvertes la nuit.', credit: 'Oliver Arend', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Bed_bug_bites_around_left_wrist.jpg' },
+  { src: '/piqures/piqures-punaises-poignet-en-ligne.jpg', t: 'Les piqûres', x: 'Boutons qui grattent, en général alignés ou groupés, sur les zones découvertes la nuit.', credit: 'Oliver Arend', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Bed_bug_bites_around_left_wrist.jpg' },
   { src: '/blog/matelas-infeste-punaises.jpg', t: 'Le foyer', x: 'Punaises, mues et déjections regroupées dans le passepoil du matelas : c’est là qu’il faut traiter.', credit: 'NY State IPM Program at Cornell University', licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Infested_Mattress_(11555822213).jpg' },
 ]
 
@@ -169,7 +169,7 @@ export function PunPourquoi({ slug, a, cp }: Ctx) {
     { t: 'Avec ou sans insecticide', x: '**Cryogénie** et **vapeur sèche** sans produit, **insecticide professionnel** ciblé quand l’infestation l’exige : la méthode est choisie avec vous, selon le logement et les occupants.' },
     { t: 'Techniciens certifiés Certibiocide', x: 'La certification obligatoire pour utiliser des insecticides professionnels, uniquement des produits autorisés en France. Jamais de produit interdit.' },
     { t: 'Garantie 1 an et attestation', x: 'Si les punaises reviennent pendant la garantie, nous revenons. L’**attestation d’intervention** sert auprès du bailleur, du syndic, de l’assurance ou d’une plateforme de location.' },
-    { t: 'Basés à côté, à Saint-Maurice', x: `Notre équipe est installée à Saint-Maurice (94) : nous connaissons les logements du secteur et intervenons ${a} 7j/7, souvent rapidement.` },
+    { t: 'Basés à côté, à Saint-Maurice', x: `Notre équipe est installée à Saint-Maurice (94) : nous connaissons les logements du secteur et intervenons ${a} 7j/7, en général rapidement.` },
   ]
   return (
     <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
@@ -238,7 +238,7 @@ export function PunPrevention({ slug, a }: Ctx) {
     '**Meuble, matelas ou canapé d’occasion** : inspection à la lampe avant de le monter chez vous ; ne récupérez jamais un matelas sur le trottoir.',
     '**Dans les transports**, ne posez pas votre sac par terre ni sur les sièges ([punaises de lit dans les transports](/blog/punaises-de-lit-transports-en-commun)).',
     '**Housse intégrale** sur le matelas après un traitement, à garder plusieurs mois.',
-    '**Inspection régulière** du lit si vous voyagez souvent ou recevez beaucoup : coutures, lattes, tête de lit.',
+    '**Inspection régulière** du lit si vous voyagez en général ou recevez beaucoup : coutures, lattes, tête de lit.',
   ]
   return (
     <section className="py-14 md:py-20 px-4" style={{ background: '#080808' }}>

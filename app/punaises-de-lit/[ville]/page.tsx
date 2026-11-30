@@ -90,7 +90,7 @@ const ACCROCHES = [
   'Un technicien certifié vient chez vous 7j/7, avec ou sans insecticide, et revient pour un deuxième passage.',
   'Inspection complète, traitement adapté à votre logement et deuxième passage inclus : on règle le problème pour de bon.',
   'Cryogénie, vapeur sèche ou insecticide professionnel : nous choisissons avec vous la méthode la plus efficace.',
-  'Piqûres au réveil, taches sur les draps ? Nous intervenons vite, souvent le jour même, avec une garantie d’un an.',
+  'Piqûres au réveil, taches sur les draps ? Nous intervenons vite, en général le jour même, avec une garantie d’un an.',
   'Logement, location saisonnière ou hôtel : nous traitons chaque pièce touchée et vous laissons des consignes simples pour la suite.',
 ]
 

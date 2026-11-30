@@ -24,13 +24,13 @@ export default function UrgenceDeratisation({ slug, a, cp }: P) {
   ], 1)
 
   const urgence = v([
-    `Un rat dans la cuisine, des souris dans la chambre d'un enfant, des rongeurs dans les réserves d'un restaurant : ce sont des **urgences**. Notre **société de dératisation** intervient ${a} **7 jours sur 7**, souvent **le jour même**, sans majoration le soir, le week-end ni les jours fériés. Le **dératiseur** arrive avec tout le matériel pour poser un premier **traitement** dès la visite.`,
+    `Un rat dans la cuisine, des souris dans la chambre d'un enfant, des rongeurs dans les réserves d'un restaurant : ce sont des **urgences**. Notre **société de dératisation** intervient ${a} **7 jours sur 7**, en général **le jour même**, sans majoration le soir, le week-end ni les jours fériés. Le **dératiseur** arrive avec tout le matériel pour poser un premier **traitement** dès la visite.`,
     `Quand les rats sont dans le logement, il ne faut pas attendre : une femelle surmulot peut se reproduire dès **8 semaines** (Ville de Paris). Pour une **dératisation en urgence** ${a}, appelez-nous ou envoyez une photo : notre **entreprise de dératisation** vous donne un créneau rapidement, **7j/7**, au même tarif le soir et le week-end.`,
-    `Bruits dans le plafond la nuit, crottes sur le plan de travail, rat aperçu dans la cour : ${a}, nous traitons ces appels **en priorité**. En **urgence**, notre **dératiseur** se déplace souvent **le jour même**, 7j/7, avec postes sécurisés et pièges, pour freiner l'infestation dès le premier passage.`,
+    `Bruits dans le plafond la nuit, crottes sur le plan de travail, rat aperçu dans la cour : ${a}, nous traitons ces appels **en priorité**. En **urgence**, notre **dératiseur** se déplace en général **le jour même**, 7j/7, avec postes sécurisés et pièges, pour freiner l'infestation dès le premier passage.`,
   ], 3)
 
   const exterminateur = v([
-    `On nous appelle souvent **exterminateur de rats** : notre métier consiste surtout à trouver d'où viennent les rongeurs. **Élimination des rats et des souris**, recherche des accès, rebouchage, puis contrôle : c'est ce qui distingue une **société de dératisation** sérieuse d'un simple passage de produit.`,
+    `On nous appelle en général **exterminateur de rats** : notre métier consiste surtout à trouver d'où viennent les rongeurs. **Élimination des rats et des souris**, recherche des accès, rebouchage, puis contrôle : c'est ce qui distingue une **société de dératisation** sérieuse d'un simple passage de produit.`,
     `**Exterminateur**, **dératiseur**, **société de dératisation** : quel que soit le nom, ce qui compte est la méthode. Nous assurons l'**élimination des rats et des souris** par postes d'appâtage sécurisés, pièges ou [piège Ekomille sans raticide](/services/deratisation-ecologique), puis nous bouchons les passages pour éviter leur retour.`,
     `Choisir un **exterminateur de rats** ${a}, c'est choisir une **entreprise de dératisation** certifiée **Certibiocide**, qui annonce son prix avant de venir, assure l'**élimination des rongeurs** avec des produits autorisés et remet une **attestation**. C'est notre engagement, à chaque intervention.`,
   ], 9)
@@ -42,7 +42,7 @@ export default function UrgenceDeratisation({ slug, a, cp }: P) {
   ], 27)
 
   const points = [
-    { icon: Siren, t: v(['Urgence 7j/7', 'Intervention en urgence', 'Dératiseur disponible 7j/7'], 81), x: 'Souvent le jour même, sans majoration le soir, le week-end ni les jours fériés.' },
+    { icon: Siren, t: v(['Urgence 7j/7', 'Intervention en urgence', 'Dératiseur disponible 7j/7'], 81), x: 'En général le jour même, sans majoration le soir, le week-end ni les jours fériés.' },
     { icon: SprayCan, t: v(['Traitement dès 120 €', 'Traitement anti-rats dès 120 €', 'Dératisation dès 120 €'], 243), x: 'Prix annoncé avant de venir, garantie 1 an. Voir [nos prix](/tarifs/deratisation).' },
     { icon: ShieldCheck, t: v(['Élimination et rebouchage', 'Élimination des rongeurs', 'Accès rebouchés'], 729), x: 'Postes sécurisés, pièges ou méthode sans raticide, puis fermeture des passages.' },
     { icon: Clock, t: v(['Désinfection dès 150 €', 'Désinfection après rats', 'Nettoyage et désinfection'], 2187), x: 'Caves, locaux, combles souillés : désinfection proposée après la dératisation.' },

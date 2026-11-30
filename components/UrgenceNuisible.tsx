@@ -19,7 +19,7 @@ type F = {
   traitement: string // « traitement des punaises de lit »
   elimination: string // « élimination des punaises et de leurs œufs »
   methode: string // méthode résumée
-  delai: string // « souvent le jour même »
+  delai: string // « en général le jour même »
   prix: string; garantie: string; tarifs: string; service: string
   situations: string // exemples concrets d'urgence
   plus: string // spécificité (2 passages, reine, perche…)
@@ -39,7 +39,7 @@ const FAMILLES: Record<FamilleUrgence, F> = {
     nuisible: 'les cafards', court: 'cafards', urgenceMot: 'urgence cafards', societe: 'société de désinsectisation',
     extTitre: 'exterminateur de blattes', socTitre: 'société de désinsectisation',
     exterminateur: 'exterminateur de cafards', traitement: 'traitement anti-cafards', elimination: 'élimination des blattes et de leurs oothèques',
-    methode: 'gel appât professionnel, traitement ciblé des fentes et vapeur sèche', delai: 'souvent le jour même',
+    methode: 'gel appât professionnel, traitement ciblé des fentes et vapeur sèche', delai: 'en général le jour même',
     prix: '120 €', garantie: '1 an', tarifs: '/tarifs/cafards', service: '/services/cafards-blattes',
     situations: 'Des cafards dans la cuisine d’un restaurant avant un contrôle, des blattes qui sortent des gaines, des bébés cafards sous l’évier',
     plus: 'Un **second passage** élimine les jeunes sortis des oothèques après le premier traitement.',
@@ -48,7 +48,7 @@ const FAMILLES: Record<FamilleUrgence, F> = {
     nuisible: 'les souris', court: 'souris', urgenceMot: 'urgence souris', societe: 'société de dératisation',
     extTitre: 'exterminateur de rongeurs', socTitre: 'société de dératisation',
     exterminateur: 'exterminateur de souris', traitement: 'traitement contre les souris', elimination: 'élimination des souris',
-    methode: 'postes d’appâtage sécurisés, pièges mécaniques ou connectés, et rebouchage des passages', delai: 'souvent le jour même',
+    methode: 'postes d’appâtage sécurisés, pièges mécaniques ou connectés, et rebouchage des passages', delai: 'en général le jour même',
     prix: '120 €', garantie: '1 an', tarifs: '/tarifs/deratisation', service: '/services/deratisation',
     situations: 'Des crottes dans les placards, des emballages grignotés, des grattements la nuit dans les cloisons',
     plus: 'Une souris passe par un trou d’environ **6 mm** : nous bouchons chaque accès après la capture.',
@@ -57,7 +57,7 @@ const FAMILLES: Record<FamilleUrgence, F> = {
     nuisible: 'les guêpes et les frelons', court: 'guêpes et frelons', urgenceMot: 'urgence nid de guêpes ou de frelons', societe: 'société de destruction de nids de guêpes et frelons',
     extTitre: 'exterminateur de nids', socTitre: 'société spécialisée en destruction de nids',
     exterminateur: 'exterminateur de frelons', traitement: 'traitement du nid', elimination: 'destruction du nid de guêpes ou de frelons',
-    methode: 'traitement dans l’entrée du nid en tenue complète, à la perche jusqu’à 23 m, nacelle pour les cas extrêmes', delai: 'souvent dans l’heure',
+    methode: 'traitement dans l’entrée du nid en tenue complète, à la perche jusqu’à 23 m, nacelle pour les cas extrêmes', delai: 'en général dans l’heure',
     prix: '89 €', garantie: '3 mois', tarifs: '/tarifs/guepes-frelons', service: '/services/guepes-frelons',
     situations: 'Un nid au-dessus d’une porte, des frelons asiatiques dans un arbre près d’une école, des guêpes dans un coffre de volet',
     plus: 'Nous intervenons de préférence **en fin de journée**, quand la colonie est rentrée au nid.',
@@ -138,7 +138,7 @@ export default function UrgenceNuisible({ famille, slug, a, cp, variante }: { fa
   ], 3)
 
   const p2 = v([
-    `On nous appelle souvent **${f.exterminateur}** : notre métier consiste surtout à trouver l’origine du problème. **${maj(f.elimination)}**, recherche du foyer, conseils pour éviter le retour : c’est ce qui distingue une **${f.societe}** sérieuse d’un simple passage de produit.`,
+    `On nous appelle en général **${f.exterminateur}** : notre métier consiste surtout à trouver l’origine du problème. **${maj(f.elimination)}**, recherche du foyer, conseils pour éviter le retour : c’est ce qui distingue une **${f.societe}** sérieuse d’un simple passage de produit.`,
     `**${maj(f.exterminateur)}**, **${f.societe}**, entreprise spécialisée : quel que soit le nom, ce qui compte est la méthode. Nous assurons l’**${f.elimination}** avec ${f.methode}.`,
     `Choisir un **${f.exterminateur}** ${a}, c’est choisir une entreprise certifiée, qui annonce son prix avant de venir, assure l’**${f.elimination}** avec des produits autorisés ou sans produit, et remet une **attestation d’intervention**.`,
   ], 9)
