@@ -4130,6 +4130,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "franconville",
+      "nom": "Franconville",
+      "a": "à Franconville",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Franconville (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Franconville : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Franconville, au fond de la vallée de Montmorency, s’est urbanisée à partir de 1962 : résidences et copropriétés des années 1960 et 1970, vieux bourg autour de l’église Sainte-Madeleine, château Cadet-de-Vaux, gare de Franconville-Le Plessis-Bouchard et bois des Rinvals sur les buttes.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Ermont",
+          "Le Plessis-Bouchard",
+          "Montigny-lès-Cormeilles",
+          "Cormeilles-en-Parisis"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-des-bois-maison",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Franconville, traitez-vous les appartements en copropriété ?", "a": "Oui : nous traitons l’appartement concerné et vérifions les logements voisins avec le syndic, lors du même passage."},
+        ...FAQ_COMMUNE("à Franconville"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
