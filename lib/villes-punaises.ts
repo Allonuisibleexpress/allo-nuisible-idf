@@ -1810,6 +1810,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "guyancourt",
+      "nom": "Guyancourt",
+      "a": "à Guyancourt",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Guyancourt (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Guyancourt : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Guyancourt est passée d'un gros bourg agricole à une ville de près de 30 000 habitants avec la ville nouvelle de Saint-Quentin-en-Yvelines : quartiers des Saules, du Parc, des Garennes, de l'Europe et de Villaroy autour du vieux village.",
+          "Près de deux ménages sur trois y sont locataires : dans ce cas, c'est au bailleur de faire traiter le logement et, en immeuble, les appartements voisins atteints."
+      ],
+      "proches": [
+          "Montigny-le-Bretonneux",
+          "Voisins-le-Bretonneux",
+          "Versailles",
+          "Saint-Cyr-l'École"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "insecticide-punaises-de-lit",
+          "cryogenie-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Je suis étudiant locataire à Guyancourt : dois-je payer le traitement ?", "a": "Non : le propriétaire doit faire traiter. Prévenez-le par écrit avec des photos ; nous remettons un constat daté."},
+        ...FAQ_COMMUNE("à Guyancourt"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
