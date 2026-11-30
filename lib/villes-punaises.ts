@@ -4304,6 +4304,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "ermont",
+      "nom": "Ermont",
+      "a": "à Ermont",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Ermont (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Ermont : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Ermont, au cœur de la vallée de Montmorency, a grandi avec le chemin de fer : quatre gares dont Ermont-Eaubonne, copropriétés autour de l’église Saint-Flaive et du quartier de la gare, pavillons de Cernay et du Gros Noyer, conservatoire et ferme pédagogique au Foirail.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Eaubonne",
+          "Franconville",
+          "Sannois",
+          "Saint-Gratien"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Ermont, traitez-vous les copropriétés près des gares ?", "a": "Oui : l’appartement concerné est traité et les logements mitoyens sont vérifiés avec le syndic, lors du même passage."},
+        ...FAQ_COMMUNE("à Ermont"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
