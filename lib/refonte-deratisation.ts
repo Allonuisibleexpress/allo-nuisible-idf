@@ -15863,3 +15863,363 @@ REFONTE_DERATISATION['sannois'] = {
   ],
   sources: [geo95('95582', "Sannois"), insee95('95582', "Sannois"),  wiki95("Sannois", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Eaubonne (30/11/2026) ──
+REFONTE_DERATISATION['eaubonne'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher d’ardoise de Sainte-Marie, le château des Cèdres, les pavillons de garde du XVIIIe siècle, le parc du Val-Joli et le petit lavoir d’autrefois : à Eaubonne, ville de grands domaines lotis, la souris et le lérot s’installent dans les maisons et leurs combles, le rat suit le ru et les réseaux. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Eaubonne (95600) : Mont-d’Eaubonne, Cerisaie, gare, centre et parcs",
+    paras: [
+      "Sur 4,42 km² entre Ermont et Montmorency, Eaubonne compte **26 211 habitants** (Insee, 2023), **11 724 logements** et **10 818 ménages** ; **65,4 %** des ménages sont propriétaires.",
+      "D’après Wikipédia, la commune s’est urbanisée au XXe siècle, avec les lotissements puis les grands ensembles, et sa population a été multipliée par dix en un siècle ; les grands domaines ont été lotis un à un. Le **ru d’Enghien** coule en grande partie sous terre. Pour une société de dératisation : jardins, caves et grands arbres.",
+      "Nos techniciens rejoignent Eaubonne depuis Saint-Maurice par l’A86 et l’A15. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Eaubonne](/punaises-de-lit/eaubonne). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "26 211", texte: "habitants (Insee, 2023), code postal 95600.", source: insee95('95203', "Eaubonne") },
+    { valeur: "65,4 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95203', "Eaubonne") },
+    { valeur: "×10", texte: "population multipliée par dix en un siècle (Wikipédia) : les domaines lotis ont gardé leurs grands jardins.", source: wiki95("Eaubonne", "histoire") },
+    { valeur: "1942", texte: "inscription des pavillons de garde du XVIIIe siècle aux monuments historiques (Wikipédia).", source: wiki95("Eaubonne", "patrimoine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Eaubonne : la ville quartier par quartier",
+    intro: "De quartier en quartier, Eaubonne change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Sainte-Marie", texte: "L’**église Sainte-Marie** se dresse au milieu d’un quartier de maisons et de petits immeubles. Garages, soupiraux et passages de tuyaux sont les entrées de la souris : nous les rebouchons après la pose de pièges.", photo: { src: '/villes/eaubonne/sainte-marie.jpg', alt: "L’église Sainte-Marie d’Eaubonne et son clocher d’ardoise", legende: "**Sainte-Marie** : garages, soupiraux, passages de tuyaux.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Sainte_Marie_-_Eaubonne_(FR95)_-_2024-10-26_-_1.jpg" } },
+      { nom: "Le château des Cèdres", texte: "Avenue de Paris, le **château des Cèdres** rappelle les grandes propriétés peu à peu loties. Ces demeures sur trois niveaux ont caves et greniers : lérots et souris s’y installent à l’automne. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/eaubonne/cedres.jpg', alt: "La façade blanche du château des Cèdres à Eaubonne", legende: "Les **grandes demeures** : caves et greniers.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Eaubonne_-_Chateau_des_Cedres.jpg" } },
+      { nom: "Les pavillons de garde", texte: "Inscrits en **1942**, les **pavillons de garde** bordent la rue du Docteur-Peyrot. Petits bâtiments anciens à murs épais : la souris passe par les joints et les fissures, que nous rebouchons au mortier.", photo: { src: '/villes/eaubonne/pavillons-garde.jpg', alt: "Les pavillons de garde du XVIIIe siècle à Eaubonne", legende: "Les **pavillons de garde** : joints et fissures.", credit: "BastienM", licence: "CC BY-SA 3.0", page: W + "Eaubonne_-_Pavillons_de_garde.jpg" } },
+      { nom: "Le parc du Val-Joli", texte: "Pelouses, grands arbres et château à tourelles : le **parc du Val-Joli** abrite mulots et écureuils. Les maisons voisines gardent composts fermés et mangeoires hors de portée, qui attirent aussi les rats.", photo: { src: '/villes/eaubonne/val-joli.jpg', alt: "Les pelouses et le château du parc du Val-Joli à Eaubonne", legende: "Le **Val-Joli** : mulots et mangeoires.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Eaubonne_-_Le_Val_Joli.jpg" } },
+      { nom: "Le petit lavoir", texte: "Sur cette carte postale, le **petit lavoir** au temps du village. Le **ru d’Enghien** coule aujourd’hui sous terre : le surmulot circule dans ces ouvrages et remonte par les regards. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/eaubonne/petit-lavoir.jpg', alt: "Carte postale colorisée du petit lavoir et de l’église d’Eaubonne", legende: "Le **ru** : ouvrages souterrains et regards.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "Eaubonne-Le_Petit_Lavoir_et_l_Eglise.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Eaubonne (95600) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Eaubonne (95600) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans un pavillon du Mont-d’Eaubonne", x: "Pièges, garage et passages de tuyaux refermés." },
+      { t: "Des lérots dans les combles d’une grande maison", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des rats dans les caves d’une copropriété", x: "Traitement du sous-sol avec le syndic." },
+      { t: "Un rat remonté par un regard", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Un commerce près de la gare", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Eaubonne",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Ermont](/deratisation/ermont), [Montmorency](/deratisation/montmorency). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Eaubonne ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les parcs d’Eaubonne attirent-ils les rongeurs ?", a: "Grands arbres et massifs abritent mulots et lérots : les maisons voisines ferment combles, garages et soupiraux à l’automne." },
+    { q: "J’entends courir dans mes combles : que faire ?", a: "Envoyez une photo des crottes : souris, rat ou lérot, nous adaptons les pièges et rebouchons les passages de toiture." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Eaubonne ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95203', "Eaubonne"), insee95('95203', "Eaubonne"),  wiki95("Eaubonne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Saint-Ouen-l’Aumône (30/11/2026) ──
+REFONTE_DERATISATION['saint-ouen-l-aumone'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Les longs bâtiments de l’abbaye de Maubuisson, l’église Saint-Ouen, les bords de l’Oise peints en 1876, la rivière vue du pont et la coulée verte : à Saint-Ouen-l’Aumône, face à Pontoise, le surmulot suit l’Oise et le ru de Liesse, et les zones d’activité demandent un suivi régulier. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Saint-Ouen-l’Aumône (95310) : centre, Prairie, Église, Maubuisson, Chennevières et bords de l’Oise",
+    paras: [
+      "Sur la rive gauche de l’**Oise**, face à Pontoise, Saint-Ouen-l’Aumône compte **25 578 habitants** (Insee, 2023), **10 905 logements** et **10 504 ménages** sur 12,21 km² ; **47 %** des ménages sont propriétaires.",
+      "Wikipédia décrit un ancien faubourg agricole, devenu ouvrier après 1860, aujourd’hui dans l’agglomération de Cergy-Pontoise : le **centre** au débouché du pont, la **Prairie**, le quartier de l’**Église**, **Maubuisson** et son abbaye fondée en 1236, **Chennevières** et les **Épluches**. Pour une société de dératisation : berges, ru, entrepôts.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Saint-Ouen-l’Aumône par l’A86 et l’A15. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Saint-Ouen-l’Aumône](/punaises-de-lit/saint-ouen-l-aumone). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "25 578", texte: "habitants (Insee, 2023), code postal 95310.", source: insee95('95572', "Saint-Ouen-l’Aumône") },
+    { valeur: "47 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les locataires, le bailleur fait dératiser.", source: insee95('95572', "Saint-Ouen-l’Aumône") },
+    { valeur: "1236", texte: "fondation de l’abbaye de Maubuisson, traversée par le ru de Liesse (Wikipédia).", source: wiki95("Saint-Ouen-l'Aumône", "histoire") },
+    { valeur: "12,21 km²", texte: "de territoire, des berges de l’Oise aux zones d’activité (Wikipédia).", source: wiki95("Saint-Ouen-l'Aumône", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Saint-Ouen-l’Aumône : la ville quartier par quartier",
+    intro: "De quartier en quartier, Saint-Ouen-l’Aumône change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’abbaye de Maubuisson", texte: "Fondée en **1236**, l’**abbaye de Maubuisson** a conservé sa grange aux dîmes au milieu d’un parc traversé par le **ru de Liesse**. Le surmulot suit le ru ; les résidences voisines surveillent caves, locaux à poubelles et regards.", photo: { src: '/villes/saint-ouen-l-aumone/maubuisson.jpg', alt: "Les bâtiments de l’abbaye de Maubuisson et ses pelouses", legende: "**Maubuisson** : le ru de Liesse et les résidences.", credit: "BastienM", licence: "CC BY-SA 3.0", page: W + "Abbaye_de_Maubuisson-batiment_g%C3%A9n%C3%A9ral.JPG" } },
+      { nom: "L’église Saint-Ouen", texte: "L’**église Saint-Ouen** marque le quartier de l’Église, à l’emplacement du village médiéval. Maisons anciennes, caves et jardins : la souris passe par les joints, le rat creuse sous les abris de jardin.", photo: { src: '/villes/saint-ouen-l-aumone/eglise.jpg', alt: "L’église Saint-Ouen de Saint-Ouen-l’Aumône", legende: "L’**Église** : maisons anciennes et jardins.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Saint-Ouen-l%27Aum%C3%B4ne_(95),_%C3%A9glise_Saint-Ouen,_vue_depuis_le_nord-ouest_2.jpg" } },
+      { nom: "Les bords de l’Oise", texte: "En **1876**, un impressionniste a peint les **bords de l’Oise**, avec usines et maisons. Le surmulot vit sur les berges et remonte par les réseaux après les crues. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/saint-ouen-l-aumone/bords-oise-1876.jpg', alt: "Tableau impressionniste des bords de l’Oise à Saint-Ouen-l’Aumône en 1876", legende: "Les **berges** : le surmulot remonte après les crues.", credit: "Camille Pissarro", licence: "Domaine public", page: W + "Camille_Pissarro_-_Bords_de_l%C2%B4Oise,_Saint-Ouen-l%C2%B4Aum%C3%B4ne_-_1876.jpg" } },
+      { nom: "Le centre au bord de l’eau", texte: "Vue du pont ferroviaire, l’Oise longe les immeubles du **centre**. Caves au niveau de la rivière et locaux à poubelles en rez-de-chaussée : postes verrouillés en sous-sol et contrôle des portes.", photo: { src: '/villes/saint-ouen-l-aumone/oise-pont.jpg', alt: "L’Oise et les immeubles du centre de Saint-Ouen-l’Aumône", legende: "Le **centre** : caves au ras de l’eau.", credit: "Akiry", licence: "CC BY-SA 3.0", page: W + "Saint-Ouen_l%27aumone_et_Oise_vu_depuis_le_pont_SNCF.JPG" } },
+      { nom: "La coulée verte", texte: "Passerelle de bois et saules : la **coulée verte** traverse la ville. Massifs et berges abritent terriers et mulots ; les jardins riverains gardent composts fermés et grillages enterrés.", photo: { src: '/villes/saint-ouen-l-aumone/coulee-verte.jpg', alt: "Une passerelle de bois dans la coulée verte de Saint-Ouen-l’Aumône", legende: "La **coulée verte** : terriers et mulots.", credit: "Mairie de Saint-Ouen-l’Aumône", licence: "CC BY-SA 4.0", page: W + "Coul%C3%A9e_verte_Saint-Ouen_l%27Aum%C3%B4ne.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Saint-Ouen-l’Aumône (95310) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Saint-Ouen-l’Aumône (95310) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un entrepôt de zone d’activité", x: "Contrat avec plan de postes, registre et attestation." },
+      { t: "Un rat remonté par les toilettes près de l’Oise", x: "Clapet anti-retour conseillé, réseau contrôlé." },
+      { t: "Des rongeurs dans les caves d’une résidence de Maubuisson", x: "Traitement du sous-sol avec le syndic." },
+      { t: "Des souris dans une maison du quartier de l’Église", x: "Pièges, joints rebouchés." },
+      { t: "Des terriers près de la coulée verte", x: "Traitement des galeries, compost fermé." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Saint-Ouen-l’Aumône",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Pontoise](/deratisation/pontoise), [Cergy](/deratisation/cergy). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Saint-Ouen-l’Aumône ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Oise amène-t-elle des rats à Saint-Ouen-l’Aumône ?", a: "Le surmulot vit sur les berges et remonte par les réseaux après les crues : les immeubles du centre surveillent caves et regards." },
+    { q: "Mon entreprise est en zone d’activité : que proposez-vous ?", a: "Un contrat avec plan de postes, passages réguliers, registre et attestation pour vos audits." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Saint-Ouen-l’Aumône ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95572', "Saint-Ouen-l’Aumône"), insee95('95572', "Saint-Ouen-l’Aumône"),  wiki95("Saint-Ouen-l'Aumône", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Deuil-la-Barre (30/11/2026) ──
+REFONTE_DERATISATION['deuil-la-barre'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher de Notre-Dame-et-Saint-Eugène au-dessus de sa place, la grille et la gravure du château disparu de la Chevrette, les façades serrées de la rue Haute et l’avenue de la Gare vers 1900 : à Deuil-la-Barre, souris et lérots descendent du coteau boisé et des vergers vers les maisons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Deuil-la-Barre (95170) : centre ancien, La Barre, Chevrette, gares et coteau",
+    paras: [
+      "Sur 3,76 km² entre Montmorency et Épinay-sur-Seine, Deuil-la-Barre compte **23 099 habitants** (Insee, 2023), **11 115 logements** et **9 991 ménages** ; **58,5 %** des ménages sont propriétaires.",
+      "Wikipédia décrit une ville résidentielle, avec encore des **vergers** et un **coteau boisé** aux portes de Paris, et **deux gares** de la ligne H : Deuil-Montmagny et La Barre-Ormesson. Pour une société de dératisation : jardins et vergers, maisons accolées du bourg, talus ferroviaires.",
+      "Nos techniciens rejoignent Deuil-la-Barre depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Deuil-la-Barre](/punaises-de-lit/deuil-la-barre). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "23 099", texte: "habitants (Insee, 2023), code postal 95170.", source: insee95('95197', "Deuil-la-Barre") },
+    { valeur: "58,5 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95197', "Deuil-la-Barre") },
+    { valeur: "2", texte: "gares de la ligne H sur la commune (Wikipédia) : des talus ferroviaires au contact des jardins.", source: wiki95("Deuil-la-Barre", "transports") },
+    { valeur: "1786", texte: "destruction du château de la Chevrette, dont le domaine a été loti (Wikipédia).", source: wiki95("Deuil-la-Barre", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Deuil-la-Barre : la ville quartier par quartier",
+    intro: "De quartier en quartier, Deuil-la-Barre change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Notre-Dame-et-Saint-Eugène", texte: "Classée monument historique, l’**église Notre-Dame-et-Saint-Eugène** domine une place à fontaine. Les maisons anciennes du bourg ont caves et murs de pierre : la souris passe par les joints, que nous rebouchons après les pièges.", photo: { src: '/villes/deuil-la-barre/notre-dame.jpg', alt: "Le clocher de l’église Notre-Dame de Deuil-la-Barre", legende: "Le **bourg** : caves et murs de pierre.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Deuil-la-Barre_(95),_%C3%A9glise_Notre-Dame,_vue_depuis_le_sud-est_1.jpg" } },
+      { nom: "La grille de la Chevrette", texte: "Deux piliers et une grille marquent l’entrée de l’ancien **château de la Chevrette**, détruit en **1786**. Les maisons bâties sur le domaine ont de grands jardins : abris, composts et tas de bois sont les premiers refuges que nous vérifions.", photo: { src: '/villes/deuil-la-barre/chevrette.jpg', alt: "Les piliers et la grille de l’ancien château de la Chevrette", legende: "La **Chevrette** : jardins, abris, tas de bois.", credit: "VVVCFFrance", licence: "CC BY-SA 4.0", page: W + "Entr%C3%A9e_de_l%27ancien_ch%C3%A2teau_de_la_Chevrette.jpg" } },
+      { nom: "Le domaine vers 1750", texte: "Cette **gravure** montre le château, ses parterres et son bassin. Les grands domaines du coteau ont laissé place à des pavillons ; la lisière boisée reste toute proche, et mulots comme lérots en descendent à l’automne. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/deuil-la-barre/chevrette-1750.jpg', alt: "Gravure du château de la Chevrette vers 1750", legende: "Le **coteau** : lisière boisée, lérots.", credit: "Gravure ancienne", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_de_la_Chevrette_vers1750.png" } },
+      { nom: "La rue Haute", texte: "Façades serrées et volets : les maisons de la **rue Haute** sont accolées. Caves et murs communs relient les logements ; quand deux voisins entendent des grattements, nous les traitons le même jour.", photo: { src: '/villes/deuil-la-barre/rue-haute.jpg', alt: "Les façades serrées de la rue Haute à Deuil-la-Barre", legende: "La **rue Haute** : caves et murs communs.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Deuil-la-Barre_-_Rue_Haute.jpg" } },
+      { nom: "L’avenue de la Gare", texte: "Vers 1900, l’**avenue de la Gare** et ses premiers immeubles. Talus ferroviaires et locaux à poubelles des petits collectifs attirent le rat : postes verrouillés, portes et soupiraux contrôlés.", photo: { src: '/villes/deuil-la-barre/avenue-gare.jpg', alt: "Carte postale ancienne de l’avenue de la Gare à Deuil-la-Barre", legende: "L’**avenue de la Gare** : talus et locaux à poubelles.", credit: "Scanné par Claude_villetaneuse", licence: "Domaine public", page: W + "EM_4407_-_DEUIL_-_Avenue_de_la_Gare.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Deuil-la-Barre (95170) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Deuil-la-Barre (95170) : les situations que nous traitons",
+    cas: [
+      { t: "Des lérots dans les combles d’une maison du coteau", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des souris dans une maison de la rue Haute", x: "Pièges, joints et caves contrôlés avec le voisin." },
+      { t: "Des terriers dans un jardin près d’un verger", x: "Traitement des galeries, compost fermé." },
+      { t: "Des rats près des voies ferrées", x: "Soupiraux grillagés, locaux à poubelles traités." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Deuil-la-Barre",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Montmorency](/deratisation/montmorency), [Épinay-sur-Seine](/deratisation/epinay-sur-seine), [Villetaneuse](/deratisation/villetaneuse). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Deuil-la-Barre ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le coteau boisé amène-t-il des rongeurs à Deuil-la-Barre ?", a: "À l’automne, mulots, souris et lérots quittent bois et vergers : les maisons de la pente ferment combles, garages et soupiraux." },
+    { q: "Mon voisin a aussi des souris : faut-il traiter ensemble ?", a: "Oui : dans les maisons accolées, caves et murs communs relient les logements. Un passage commun évite les retours." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Deuil-la-Barre ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95197', "Deuil-la-Barre"), insee95('95197', "Deuil-la-Barre"),  wiki95("Deuil-la-Barre", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Montigny-lès-Cormeilles (30/11/2026) ──
+REFONTE_DERATISATION['montigny-les-cormeilles'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher pointu de Saint-Martin et son retable sculpté, l’église Saint-Joseph de 2019, la gare de Montigny-Beauchamp et les buttes boisées du Parisis : à Montigny-lès-Cormeilles, étagée de 61 à 188 mètres, mulots et souris descendent des bois vers les lotissements, le rat suit les réseaux. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Montigny-lès-Cormeilles (95370) : vieux village, Hameau du Parisis, Arcades, Hauts de Bruyères et gares",
+    paras: [
+      "Sur 4,07 km², entre 61 et 188 mètres d’altitude, Montigny-lès-Cormeilles compte **22 457 habitants** (Insee, 2023), **8 202 logements** et **7 969 ménages** ; **56,8 %** des ménages sont propriétaires et Wikipédia comptait **43,7 %** de maisons en 2021.",
+      "Le **vieux village** occupe le versant nord-ouest des **buttes du Parisis**, faites de marne et de sable, selon Wikipédia ; autour, lotissements et copropriétés, du Hameau du Parisis aux Arcades et aux Hauts de Bruyères. Pour une société de dératisation : lisière des bois, jardins, parkings.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Montigny-lès-Cormeilles par l’A86 et l’A15. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Montigny-lès-Cormeilles](/punaises-de-lit/montigny-les-cormeilles). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "22 457", texte: "habitants (Insee, 2023), code postal 95370.", source: insee95('95424', "Montigny-lès-Cormeilles") },
+    { valeur: "56,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95424', "Montigny-lès-Cormeilles") },
+    { valeur: "43,7 %", texte: "des logements sont des maisons (Wikipédia) : jardins, garages et vides sanitaires.", source: wiki95("Montigny-lès-Cormeilles", "logement") },
+    { valeur: "188 m", texte: "au sommet des buttes du Parisis (Wikipédia) : des bois au-dessus des maisons.", source: wiki95("Montigny-lès-Cormeilles", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Montigny-lès-Cormeilles : la ville quartier par quartier",
+    intro: "De quartier en quartier, Montigny-lès-Cormeilles change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Martin et le vieux village", texte: "L’**église Saint-Martin** marque le vieux village, aux rues anciennes. Maisons de pierre, caves et greniers : la souris passe par les joints, le lérot par les toitures. Pièges, puis rebouchage.", photo: { src: '/villes/montigny-les-cormeilles/saint-martin.jpg', alt: "L’église Saint-Martin de Montigny-lès-Cormeilles", legende: "Le **vieux village** : caves et greniers.", credit: "BastienM", licence: "CC BY-SA 3.0", page: W + "Montigny-l%C3%A8s-Cormeilles_-_%C3%A9glise.jpg" } },
+      { nom: "Le retable", texte: "À l’intérieur, un **retable de bois sculpté** encadre le chœur. Dans un édifice ancien comme dans une maison, le bois et les cavités des murs attirent les rongeurs : nous contrôlons sacristies et réserves des bâtiments recevant du public.", photo: { src: '/villes/montigny-les-cormeilles/boiseries.jpg', alt: "Le retable de bois sculpté de l’église de Montigny-lès-Cormeilles", legende: "Le **retable** : bois et cavités à contrôler.", credit: "BastienM", licence: "CC BY-SA 3.0", page: W + "Montigny-L%C3%A8s-Cormeilles_-_Boiseries_%C3%A9glise.jpg" } },
+      { nom: "L’église Saint-Joseph", texte: "Consacrée en **2019**, l’**église Saint-Joseph** se trouve dans un quartier de résidences récentes. Parkings souterrains et locaux à poubelles : postes verrouillés et portes contrôlées dès la livraison des bâtiments.", photo: { src: '/villes/montigny-les-cormeilles/saint-joseph.jpg', alt: "L’église Saint-Joseph de Montigny-lès-Cormeilles", legende: "**Saint-Joseph** : résidences récentes, parkings.", credit: "Mairie de Montigny-lès-Cormeilles", licence: "CC BY-SA 4.0", page: W + "Eglise_St_Joseph.jpg" } },
+      { nom: "La gare de Montigny-Beauchamp", texte: "Au nord, la **gare de Montigny-Beauchamp** est desservie par le RER C et la ligne H. Talus ferroviaires et friches voisines servent de couloirs aux rats : les jardins riverains ferment composts et abris.", photo: { src: '/villes/montigny-les-cormeilles/gare.jpg', alt: "Le bâtiment de la gare de Montigny-Beauchamp", legende: "La **gare** : talus et friches.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Gare_de_Montigny_-_Beauchamp_01.jpg" } },
+      { nom: "Les buttes du Parisis", texte: "Les **buttes du Parisis**, boisées au sommet, dominent les maisons de leurs flancs. À l’automne, mulots et souris quittent les bois pour les garages et les caves. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/montigny-les-cormeilles/buttes.jpg', alt: "Les buttes du Parisis boisées vues de loin", legende: "Les **buttes** : mulots à l’automne.", credit: "Romain Pajda", licence: "CC BY 4.0", page: W + "Buttes_du_Parisis_depuis_l%27Hautil.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Montigny-lès-Cormeilles (95370) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Montigny-lès-Cormeilles (95370) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans un pavillon des Hauts de Bruyères", x: "Pièges, garage et passages de tuyaux refermés." },
+      { t: "Des mulots dans une maison de lisière", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Des rats au parking d’une copropriété", x: "Postes verrouillés, contrôle des portes." },
+      { t: "Des lérots dans les combles du vieux village", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Un commerce près de la gare", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montigny-lès-Cormeilles",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Cormeilles-en-Parisis](/deratisation/cormeilles-en-parisis), [Franconville](/deratisation/franconville), [Herblay-sur-Seine](/deratisation/herblay-sur-seine). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Montigny-lès-Cormeilles ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les buttes du Parisis amènent-elles des rongeurs ?", a: "Bois et talus abritent mulots et lérots : les maisons de la pente ferment garages, combles et passages de tuyaux à l’automne." },
+    { q: "Des rats dans le parking de ma copropriété : qui appeler ?", a: "Le syndic : parkings et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Montigny-lès-Cormeilles ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95424', "Montigny-lès-Cormeilles"), insee95('95424', "Montigny-lès-Cormeilles"),  wiki95("Montigny-lès-Cormeilles", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Montmorency (30/11/2026) ──
+REFONTE_DERATISATION['montmorency'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "La flèche gothique de la collégiale, le pavillon chinois sous les cèdres, les châtaigniers tortueux, l’ancienne gare des « Refoulons » et le pont de la rue des Granges : à Montmorency, perchée au bord de sa forêt, lérots, mulots et souris passent des bois et des grands jardins aux combles. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Montmorency (95160) : vieille ville, collégiale, Mont-Griffard, Berceaux et lisière de la forêt",
+    paras: [
+      "Perchée sur 5,37 km² au sud de la forêt qui porte son nom, Montmorency compte **21 763 habitants** (Insee, 2023), **10 133 logements** et **9 123 ménages** ; **58,2 %** des ménages sont propriétaires.",
+      "La ville occupe un **escarpement rocheux** à l’extrémité sud de la butte boisée, au-dessus du **lac d’Enghien**, selon Wikipédia. Le vieux centre s’est serré autour de la collégiale ; au nord et au sud, des lotissements comme le **Mont-Griffard** ou les **Berceaux**. Pour une société de dératisation : lisière, murs de propriété, combles.",
+      "Nos techniciens rejoignent Montmorency depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Montmorency](/punaises-de-lit/montmorency). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "21 763", texte: "habitants (Insee, 2023), code postal 95160.", source: insee95('95428', "Montmorency") },
+    { valeur: "58,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95428', "Montmorency") },
+    { valeur: "9", texte: "parcs publics dans la ville (Wikipédia) : grands arbres, châtaigniers et massifs.", source: wiki95("Montmorency (Val-d'Oise)", "patrimoine") },
+    { valeur: "1954", texte: "fermeture de la petite ligne d’Enghien et de la gare de Montmorency (Wikipédia).", source: wiki95("Montmorency (Val-d'Oise)", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Montmorency : la ville quartier par quartier",
+    intro: "De quartier en quartier, Montmorency change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La collégiale et la vieille ville", texte: "La flèche de la **collégiale Saint-Martin** domine la vieille ville, aux rues pentues et aux maisons accolées. Caves et greniers : souris et lérots y circulent d’une maison à l’autre ; nous traitons les voisins ensemble.", photo: { src: '/villes/montmorency/collegiale.jpg', alt: "La flèche gothique de la collégiale Saint-Martin de Montmorency", legende: "La **vieille ville** : caves, greniers, maisons accolées.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Montmorency_(95),_coll%C3%A9giale_Saint-Martin,_vue_depuis_l%27avenue_du_Lac.jpg" } },
+      { nom: "Le parc de la mairie", texte: "Sous les grands cèdres, le **pavillon chinois** du parc de la mairie. Pelouses et massifs attirent écureuils et mulots ; les restes de pique-nique nourrissent les rats. Les maisons voisines gardent composts et poubelles fermés.", photo: { src: '/villes/montmorency/pavillon-chinois.jpg', alt: "Le pavillon chinois du parc de la mairie de Montmorency", legende: "Le **parc de la mairie** : massifs et restes de repas.", credit: "Pierre Poschadel", licence: "CC BY-SA 3.0", page: W + "Montmorency_(95),_parc_de_la_Mairie,_pavillon_chinois_1.JPG" } },
+      { nom: "La Châtaigneraie", texte: "Aux portes de la forêt, la **Châtaigneraie** et ses troncs tortueux. Châtaignes et glands nourrissent mulots et lérots, qui gagnent les combles des maisons voisines à l’automne. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/montmorency/chataigneraie.jpg', alt: "Les vieux châtaigniers de la Châtaigneraie à Montmorency en hiver", legende: "La **Châtaigneraie** : lérots à l’automne.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "La_Ch%C3%A2taigneraie_Montmorency1.JPG" } },
+      { nom: "L’ancienne gare", texte: "Sur cette carte postale, la **gare de Montmorency**, terminus des « Refoulons », fermée en 1954. Les quartiers lotis autour gardent leurs pavillons de pierre : vides sanitaires et caves sont les accès que nous fermons.", photo: { src: '/villes/montmorency/gare-ancienne.jpg', alt: "Carte postale ancienne de la gare de Montmorency", legende: "L’**ancienne gare** : pavillons de pierre, vides sanitaires.", credit: "Scanné par Claude_villetaneuse", licence: "Domaine public", page: W + "ABEILLE_49_-_MONTMORENCY_-_La_Gare.JPG" } },
+      { nom: "La rue des Granges", texte: "Une arche de pierre enjambe la **rue des Granges**, entre deux murs couverts de lierre. Derrière, maisons anciennes et dépendances : le lierre et les vieux murs offrent des passages aux rongeurs, que nous repérons avant de reboucher.", photo: { src: '/villes/montmorency/pont-granges.jpg', alt: "L’arche de pierre du pont de la rue des Granges à Montmorency", legende: "La **rue des Granges** : vieux murs et lierre.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Montmorency_(95),_pont_de_la_rue_des_Granges_2.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Montmorency (95160) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Montmorency (95160) : les situations que nous traitons",
+    cas: [
+      { t: "Des lérots dans les combles près de la forêt", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des souris dans une maison de la vieille ville", x: "Pièges, caves contrôlées avec les voisins." },
+      { t: "Des mulots dans un garage du Mont-Griffard", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Des rats près d’un compost", x: "Traitement des terriers, compost fermé." },
+      { t: "Un restaurant de la vieille ville", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montmorency",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Eaubonne](/deratisation/eaubonne), [Deuil-la-Barre](/deratisation/deuil-la-barre). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Montmorency ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt de Montmorency amène-t-elle des rongeurs ?", a: "À l’automne, lérots, mulots et souris quittent les bois : les maisons de lisière ferment combles, garages et soupiraux." },
+    { q: "J’entends courir la nuit dans mon grenier : lérot ou souris ?", a: "Le lérot est nocturne et bruyant, surtout à l’automne ; une photo des crottes nous permet de trancher avant de venir." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Montmorency ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95428', "Montmorency"), insee95('95428', "Montmorency"),  wiki95("Montmorency (Val-d'Oise)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}

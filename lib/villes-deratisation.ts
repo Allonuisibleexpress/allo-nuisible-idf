@@ -6426,6 +6426,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Les buttes amènent-elles des rongeurs à Sannois ?", "a": "Bois et talus abritent mulots et souris : les maisons de la pente ferment garages, soupiraux et passages de tuyaux à l’automne."},
         ...FAQ_COMMUNE("à Sannois"),
       ]
+    },
+  {
+      "slug": "eaubonne",
+      "nom": "Eaubonne",
+      "a": "à Eaubonne",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Eaubonne (95), rats et souris",
+      "description": "Rats et souris à Eaubonne : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Eaubonne, entre Ermont et Montmorency, s’est urbanisée au XXe siècle en lotissant ses grands domaines : Mont-d’Eaubonne, Cerisaie, quartier de la gare, parcs du Val-Joli et des Cèdres. Deux ménages sur trois sont propriétaires ; la souris s’installe dans les maisons, le rat suit le ru et les réseaux.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des anciens domaines lotis",
+          "Caves des copropriétés",
+          "Parcs et grands arbres",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Ermont",
+          "Montmorency",
+          "Soisy-sous-Montmorency",
+          "Saint-Gratien"
+      ],
+      "guides": [
+          "souris-par-ou-entrent-elles",
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "Les parcs d’Eaubonne attirent-ils les rongeurs ?", "a": "Grands arbres et massifs abritent mulots et lérots : les maisons voisines ferment combles, garages et soupiraux à l’automne."},
+        ...FAQ_COMMUNE("à Eaubonne"),
+      ]
+    },
+  {
+      "slug": "saint-ouen-l-aumone",
+      "nom": "Saint-Ouen-l’Aumône",
+      "a": "à Saint-Ouen-l’Aumône",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Saint-Ouen-l’Aumône (95), rats et souris",
+      "description": "Rats et souris à Saint-Ouen-l’Aumône : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Saint-Ouen-l’Aumône, sur la rive gauche de l’Oise face à Pontoise, réunit le centre au débouché du pont, la Prairie, le quartier de l’Église, Maubuisson et son abbaye, Chennevières et les Épluches, avec de vastes zones d’activité. Le surmulot suit la rivière et le ru de Liesse.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de l’Oise",
+          "Abords du ru de Liesse",
+          "Entrepôts des zones d’activité",
+          "Caves des immeubles du centre"
+      ],
+      "proches": [
+          "Pontoise",
+          "Éragny-sur-Oise",
+          "Cergy",
+          "Méry-sur-Oise"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-toilettes",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "L’Oise amène-t-elle des rats à Saint-Ouen-l’Aumône ?", "a": "Le surmulot vit sur les berges et remonte par les réseaux après les crues : les immeubles du centre surveillent caves et regards."},
+        ...FAQ_COMMUNE("à Saint-Ouen-l’Aumône"),
+      ]
+    },
+  {
+      "slug": "deuil-la-barre",
+      "nom": "Deuil-la-Barre",
+      "a": "à Deuil-la-Barre",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Deuil-la-Barre (95), rats et souris",
+      "description": "Rats et souris à Deuil-la-Barre : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Deuil-la-Barre, ville résidentielle au pied du coteau, garde vergers et bois entre le vieux bourg de la rue Haute, La Barre, le domaine disparu de la Chevrette et ses deux gares. Six ménages sur dix sont propriétaires ; souris et lérots descendent du coteau.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins et vergers du coteau",
+          "Maisons accolées du vieux bourg",
+          "Caves des petits collectifs",
+          "Talus ferroviaires"
+      ],
+      "proches": [
+          "Montmorency",
+          "Épinay-sur-Seine",
+          "Montmagny",
+          "Saint-Gratien"
+      ],
+      "guides": [
+          "souris-par-ou-entrent-elles",
+          "lerot-grenier-combles",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "Le coteau boisé amène-t-il des rongeurs à Deuil-la-Barre ?", "a": "À l’automne, mulots, souris et lérots quittent bois et vergers : les maisons de la pente ferment combles, garages et soupiraux."},
+        ...FAQ_COMMUNE("à Deuil-la-Barre"),
+      ]
+    },
+  {
+      "slug": "montigny-les-cormeilles",
+      "nom": "Montigny-lès-Cormeilles",
+      "a": "à Montigny-lès-Cormeilles",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Montigny-lès-Cormeilles (95), rats et souris",
+      "description": "Rats et souris à Montigny-lès-Cormeilles : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Montigny-lès-Cormeilles s’étage sur les buttes du Parisis, de 61 à 188 mètres : vieux village, Hameau du Parisis, Arcades, Hauts de Bruyères, lotissements et copropriétés, avec deux gares. Près d’un logement sur deux est une maison ; mulots et souris descendent des bois.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière des bois des buttes",
+          "Jardins des lotissements",
+          "Parkings des copropriétés",
+          "Talus ferroviaires"
+      ],
+      "proches": [
+          "Cormeilles-en-Parisis",
+          "Franconville",
+          "Herblay-sur-Seine",
+          "Beauchamp"
+      ],
+      "guides": [
+          "souris-par-ou-entrent-elles",
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "Les buttes du Parisis amènent-elles des rongeurs ?", "a": "Bois et talus abritent mulots et lérots : les maisons de la pente ferment garages, combles et passages de tuyaux à l’automne."},
+        ...FAQ_COMMUNE("à Montigny-lès-Cormeilles"),
+      ]
+    },
+  {
+      "slug": "montmorency",
+      "nom": "Montmorency",
+      "a": "à Montmorency",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Montmorency (95), rats et souris",
+      "description": "Rats et souris à Montmorency : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Montmorency, perchée sur un escarpement au sud de sa forêt, réunit la vieille ville autour de la collégiale, le Mont-Griffard, les Berceaux, le quartier de l’ancienne gare et neuf parcs publics. Murs de propriété, jardins et lisière : lérots, souris et mulots s’invitent à l’automne.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière de la forêt de Montmorency",
+          "Combles et caves de la vieille ville",
+          "Jardins derrière les murs de propriété",
+          "Parcs et châtaigneraie"
+      ],
+      "proches": [
+          "Eaubonne",
+          "Deuil-la-Barre",
+          "Soisy-sous-Montmorency",
+          "Domont"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "souris-par-ou-entrent-elles",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La forêt de Montmorency amène-t-elle des rongeurs ?", "a": "À l’automne, lérots, mulots et souris quittent les bois : les maisons de lisière ferment combles, garages et soupiraux."},
+        ...FAQ_COMMUNE("à Montmorency"),
+      ]
     }
 ]
 
