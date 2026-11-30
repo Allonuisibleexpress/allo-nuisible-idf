@@ -4536,6 +4536,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "montigny-les-cormeilles",
+      "nom": "Montigny-lès-Cormeilles",
+      "a": "à Montigny-lès-Cormeilles",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Montigny-lès-Cormeilles (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Montigny-lès-Cormeilles : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Montigny-lès-Cormeilles s’étage sur le versant nord des buttes du Parisis : vieux village autour de l’église Saint-Martin, église Saint-Joseph consacrée en 2019, copropriétés privées comme le Hameau du Parisis ou les Hauts de Bruyères, bois ouverts au public et deux gares.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Franconville",
+          "Beauchamp",
+          "Herblay-sur-Seine",
+          "Cormeilles-en-Parisis"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-des-bois-maison",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Montigny-lès-Cormeilles, organisez-vous des visites groupées en copropriété ?", "a": "Oui : à la demande du syndic, nous visitons le même jour chaque logement concerné et remettons une attestation par foyer."},
+        ...FAQ_COMMUNE("à Montigny-lès-Cormeilles"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
