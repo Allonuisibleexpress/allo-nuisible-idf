@@ -3347,6 +3347,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "noisy-le-sec",
+      "nom": "Noisy-le-Sec",
+      "a": "à Noisy-le-Sec",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Noisy-le-Sec (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Noisy-le-Sec : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Noisy-le-Sec descend du plateau de Romainville jusqu’au canal de l’Ourcq : ville de cheminots reconstruite après 1944, elle garde la cité expérimentale de Merlan, des immeubles des années 1950 et 1960, des pavillons sur les pentes et une gare desservie par le RER E et le tramway T1.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Bobigny",
+          "Bondy",
+          "Romainville",
+          "Rosny-sous-Bois"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-reviennent-apres-traitement",
+          "detection-canine-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Noisy-le-Sec, traitez-vous les maisons de la cité de Merlan ?", "a": "Oui : ces petites maisons se traitent pièce par pièce, au froid pour la literie et à la vapeur pour les boiseries, sans abîmer les matériaux d’origine."},
+        ...FAQ_COMMUNE("à Noisy-le-Sec"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
