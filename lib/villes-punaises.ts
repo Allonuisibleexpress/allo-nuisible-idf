@@ -2912,6 +2912,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "montreuil",
+      "nom": "Montreuil",
+      "a": "à Montreuil",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Montreuil (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Montreuil : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Montreuil, aux portes de Paris, se partage entre le Bas-Montreuil des anciens ateliers et le Haut-Montreuil sur le plateau, des grands ensembles de La Noue ou du Bel-Air aux pavillons et aux murs à pêches ; plus de huit logements sur dix sont des appartements.",
+          "Nous y éliminons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Bagnolet",
+          "Vincennes",
+          "Fontenay-sous-Bois",
+          "Rosny-sous-Bois"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-airbnb-location-courte-duree"
+      ],
+      "faq": [
+        {"q": "À Montreuil, traitez-vous les lofts et anciens ateliers du Bas-Montreuil ?", "a": "Oui : grandes pièces, mezzanines et planchers anciens se traitent à la vapeur sèche, la literie au froid, pièce par pièce."},
+        ...FAQ_COMMUNE("à Montreuil"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
