@@ -2796,6 +2796,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "avon",
+      "nom": "Avon",
+      "a": "à Avon",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Avon (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Avon : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Avon, qui forme une seule agglomération avec Fontainebleau, loge trois habitants sur quatre en appartement, de la Butte Montceau aux Fougères, de Changis aux Basses-Loges et jusqu’à Valvins, au bord de la Seine.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Fontainebleau",
+          "Samoreau",
+          "Thomery",
+          "Samois-sur-Seine"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "insecticide-interdit-sniper-1000-danger"
+      ],
+      "faq": [
+        {"q": "À Avon, un logement resté vide peut-il abriter des punaises de lit ?", "a": "Oui, si elles y étaient avant le départ de l’occupant : une inspection avant la remise en location permet de le vérifier."},
+        ...FAQ_COMMUNE("à Avon"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
