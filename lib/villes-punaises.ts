@@ -4594,6 +4594,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "saint-gratien",
+      "nom": "Saint-Gratien",
+      "a": "à Saint-Gratien",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Saint-Gratien (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Gratien : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Saint-Gratien, petite commune très dense entre Enghien-les-Bains et Argenteuil, réunit un centre de tours des années 1970 autour du forum, le grand ensemble des Raguenets au sud des voies et, au nord, des pavillons autour d’un petit lac prolongeant celui d’Enghien.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Enghien-les-Bains",
+          "Sannois",
+          "Eaubonne",
+          "Épinay-sur-Seine"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Saint-Gratien, contrôlez-vous les étages voisins dans les tours ?", "a": "Oui : nous traitons le logement signalé et contrôlons ceux du dessus, du dessous et du palier, avec le syndic ou le bailleur."},
+        ...FAQ_COMMUNE("à Saint-Gratien"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
