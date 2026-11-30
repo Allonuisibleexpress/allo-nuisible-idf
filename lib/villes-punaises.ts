@@ -2332,6 +2332,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "torcy",
+      "nom": "Torcy",
+      "a": "à Torcy",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Torcy (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Torcy : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Torcy, sous-préfecture de Seine-et-Marne, se partage entre le Vieux Torcy, l’Arche-Guédon et la ville nouvelle autour de la gare du RER A, avec l’étang du Segrais et la base de loisirs de Vaires-Torcy.",
+          "Nous y traitons les punaises de lit en deux passages, par la cryogénie, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Noisiel",
+          "Lognes",
+          "Champs-sur-Marne",
+          "Bussy-Saint-Georges"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "cryogenie-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Dans les résidences de Torcy, faut-il traiter les voisins ?", "a": "Si l’insecte est présent chez eux, oui : nous les inspectons et le bailleur organise un traitement commun."},
+        ...FAQ_COMMUNE("à Torcy"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

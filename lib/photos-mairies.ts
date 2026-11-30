@@ -162,4 +162,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'bois-d-arcy': { src: '/mairies/bois-d-arcy.jpg', credit: "Henry Salomé", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Bois-d%27Arcy_78_Mairie.JPG" },
   'verneuil-sur-seine': { src: '/mairies/verneuil-sur-seine.jpg', credit: "Comverneuil", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_de_Verneuil-sur-Seine.jpg" },
   'roissy-en-brie': { src: '/mairies/roissy-en-brie.jpg', credit: "Service Communication", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Ville_Roissy-en-Brie.jpg" },
+  'torcy': { src: '/mairies/torcy.jpg', credit: "Benjism89", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Torcy_-_Town_Hall_-_2.jpg" },
 }
