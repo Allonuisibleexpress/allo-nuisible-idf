@@ -3057,6 +3057,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "le-blanc-mesnil",
+      "nom": "Le Blanc-Mesnil",
+      "a": "au Blanc-Mesnil",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit au Blanc-Mesnil (93) : cryogénie, vapeur",
+      "description": "Punaises de lit au Blanc-Mesnil : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Le Blanc-Mesnil, à mi-chemin entre le Stade de France et Roissy, réunit le Vieux Pays, les pavillons du centre et du sud, et les grands ensembles du nord comme les Tilleuls ; plus de six habitants sur dix vivent en appartement.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Drancy",
+          "Aulnay-sous-Bois",
+          "Le Bourget",
+          "Dugny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Au Blanc-Mesnil, traitez-vous les immeubles à structure en bois ?", "a": "Oui : la vapeur sèche, très peu humide, convient au bois ; la literie et les textiles sont traités au froid."},
+        ...FAQ_COMMUNE("au Blanc-Mesnil"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
