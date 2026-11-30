@@ -11961,3 +11961,298 @@ REFONTE_DERATISATION['nemours'] = {
   ],
   sources: [geo77('77333', "Nemours"), insee77('77333', "Nemours"), wiki77("Nemours", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Seine-Saint-Denis (93) : blocs communs (30/11/2026) ──
+const QUI_PAIE_93 = '**Qui paie** : dans un logement loué, le bailleur doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989, **article 6**) ; en copropriété, caves et locaux à poubelles relèvent du **syndic** ; dans une cité HLM, de l’**organisme bailleur** ; une maison, de son propriétaire.'
+const REGLEMENT_93 = 'loi du 6 juillet 1989 et règlement sanitaire départemental de la Seine-Saint-Denis'
+const geo93 = geo78
+const insee93 = insee78
+const wiki93 = wiki78
+
+// ── Montreuil (30/11/2026) ──
+REFONTE_DERATISATION['montreuil'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Les anciens ateliers du Bas-Montreuil, le centre autour de Saint-Pierre-Saint-Paul, les murs à pêches du Haut-Montreuil, le parc des Beaumonts et le parc Montreau : à Montreuil, deuxième ville de la Seine-Saint-Denis, le rat suit les réseaux et les cours, la souris les caves et les vieux murs. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Montreuil (93100) : Bas-Montreuil, centre, Murs à pêches, Beaumonts et Montreau",
+    paras: [
+      "Limitrophe de Paris, Montreuil compte **111 934 habitants** (Insee, 2023) et **54 472 logements** ; un peu plus d’un ménage sur trois (**35,4 %**) possède son logement. Avec plus de **12 500 habitants au km²**, la ville vit en immeubles serrés autour de cours, de caves et de locaux à poubelles partagés.",
+      "Wikipédia distingue le **Bas-Montreuil**, ancien faubourg d’ateliers au contact de Paris, et le **Haut-Montreuil**, sur le plateau, avec ses cités, ses pavillons et les dernières parcelles des **murs à pêches**. Pour une société de dératisation, ce sont deux terrains : sous-sols anciens et cours intérieures en bas, jardins, friches et vides sanitaires en haut.",
+      "Nos techniciens rejoignent Montreuil depuis Saint-Maurice en quelques minutes, par la porte de Vincennes ou par Fontenay-sous-Bois. Notre **société de dératisation** se déplace en **urgence** le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit à Montreuil](/punaises-de-lit/montreuil). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "111 934", texte: "habitants (Insee, 2023), code postal 93100 : la deuxième ville du département.", source: insee93('93048', "Montreuil") },
+    { valeur: "54 472", texte: "logements (Insee, 2023) : caves, cours et locaux à déchets à protéger.", source: insee93('93048', "Montreuil") },
+    { valeur: "35,4 %", texte: "des ménages sont propriétaires (Insee, 2023) ; en location, c’est au bailleur de faire dératiser.", source: insee93('93048', "Montreuil") },
+    { valeur: "2", texte: "grands ensembles géographiques, le Bas et le Haut-Montreuil, d’après Wikipédia : sous-sols anciens d’un côté, jardins et friches de l’autre.", source: wiki93("Montreuil (Seine-Saint-Denis)", "géographie, quartiers") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Montreuil : la ville quartier par quartier",
+    intro: "De quartier en quartier, Montreuil change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre et Saint-Pierre-Saint-Paul", texte: "Autour de l’**église Saint-Pierre-Saint-Paul** et de la mairie, commerces de bouche, marché et immeubles d’époques variées : le rat remonte des égouts vers les caves et les arrière-cours. Nous traitons les sous-sols avec le syndic et posons un plan de postes chez les commerçants. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/montreuil/saint-pierre.jpg', alt: "La façade de l’église Saint-Pierre-Saint-Paul de Montreuil", legende: "**Saint-Pierre-Saint-Paul** : caves et commerces du centre-ville.", credit: "Damien Boilley", licence: "CC BY 2.0", page: W + "Montreuil_%C3%A9glise_Saint-Pierre-Saint-Paul_facade.jpg" } },
+      { nom: "Le Bas-Montreuil et ses ateliers", texte: "Au pied de l’**église Saint-André**, le **Bas-Montreuil** aligne anciens ateliers, lofts, cours pavées et petits immeubles. Les vieux murs et les passages de canalisations laissent entrer la souris : nous cherchons chaque trou, posons des pièges et rebouchons à la laine d’acier et au mortier.", photo: { src: '/villes/montreuil/saint-andre.jpg', alt: "Le tympan sculpté de l’église Saint-André du Bas-Montreuil", legende: "Le **Bas-Montreuil** : ateliers et cours anciennes, souris dans les murs.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Andr%C3%A9_Bas_Montreuil_-_Montreuil_(FR93)_-_2021-10-18_-_1.jpg" } },
+      { nom: "Les murs à pêches", texte: "Inventés au XVIIe siècle pour abriter les pêchers, les **murs à pêches** subsistent par parcelles au Haut-Montreuil, entre jardins et friches. Murets de plâtre, tas de bois et composts offrent des abris aux rongeurs : nous traitons les terriers et conseillons des bacs fermés. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/montreuil/murs-peches.jpg', alt: "Carte postale ancienne du clos des pêches à Montreuil-sous-Bois", legende: "Les **murs à pêches** : jardins, murets et composts, abris de rongeurs.", credit: "Claude Villetaneuse", licence: "Domaine public", page: W + "MONTREUIL_-_Le_clos_des_peches.jpg" } },
+      { nom: "Les Beaumonts et le Bel-Air", texte: "Le **parc des Beaumonts**, en limite de Fontenay-sous-Bois, domine les cités du **Bel-Air** et des **Grands-Pêchers**. Dans ces immeubles, caves et vide-ordures se traitent avec le bailleur, sur tout le sous-sol, sans quoi les rats passent d’une cage à l’autre.", photo: { src: '/villes/montreuil/beaumonts.jpg', alt: "Les pelouses et les arbres du parc des Beaumonts à Montreuil", legende: "Les **Beaumonts** : cités voisines, caves à traiter avec le bailleur.", credit: "Damien Boilley", licence: "CC BY 2.0", page: W + "Montreuil_parc_des_Beaumonts_1.jpg" } },
+      { nom: "Le parc Montreau et les Ruffins", texte: "À l’est, le **parc Montreau** et les quartiers des **Ruffins** et de **Montreau** mêlent tours et pavillons. Côté maisons, garages, abris de jardin et vides sanitaires sont les points d’entrée : nous les fermons par des grilles. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/montreuil/parc-montreau.jpg', alt: "Une allée du parc Montreau à Montreuil en automne", legende: "Le **parc Montreau** : pavillons voisins, vides sanitaires à fermer.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Parc_Montreau_Montreuil_Seine_St_Denis_12.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Montreuil (93100) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Montreuil (93100) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans la cour d’un immeuble du Bas-Montreuil", x: "Traitement de la cave et de la cour avec le syndic, rebouchage des passages de canalisations." },
+      { t: "Des souris dans un loft d’ancien atelier", x: "Recherche des trous dans les vieux murs, pièges, colmatage à la laine d’acier." },
+      { t: "Un rat dans le compost d’une parcelle des murs à pêches", x: "Bac fermé, traitement des galeries, pas de restes cuits au compost." },
+      { t: "Des rats au local à poubelles d’une cité du Bel-Air", x: "Traitement de tout le sous-sol avec le bailleur, vide-ordures compris." },
+      { t: "Des rongeurs dans un restaurant du centre", x: "Plan de postes, passages hors des heures d’ouverture, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montreuil",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Bagnolet](/deratisation/bagnolet), [Vincennes](/deratisation/vincennes), [Fontenay-sous-Bois](/deratisation/fontenay-sous-bois), [Paris 20e](/deratisation/paris-20). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Montreuil ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des souris dans les anciens ateliers du Bas-Montreuil ?", a: "Les vieux murs, les planchers et les passages de tuyaux laissent des fentes de quelques millimètres : une souris y passe. La solution durable, c’est le rebouchage après les pièges." },
+    { q: "Les murs à pêches attirent-ils les rats ?", a: "Les parcelles de jardin, les composts et les tas de bois leur servent d’abri. Bacs fermés, pas de nourriture au sol et traitement des terriers suffisent en général." },
+    { q: "Je suis locataire en cité : qui paie ?", a: "Le bailleur : il doit fournir un logement exempt de nuisibles (loi de 1989). Signalez les rats par écrit, avec photos." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Montreuil ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93048', "Montreuil"), insee93('93048', "Montreuil"),  wiki93("Montreuil (Seine-Saint-Denis)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Pantin (30/11/2026) ──
+REFONTE_DERATISATION['pantin'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Les Grands Moulins au bord du canal de l’Ourcq, l’église Saint-Germain sur son perron, la gare de Pantin et ses voies, les maisons de brique des anciens faubourgs industriels : à Pantin, ville de canal et de rails aux portes de Paris, le rat longe l’eau et les réseaux. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Pantin (93500) : Quatre-Chemins, Église, Hoche, Courtillières et canal de l’Ourcq",
+    paras: [
+      "Limitrophe de Paris, Pantin compte **61 929 habitants** (Insee, 2023) et **28 931 logements** ; seuls **27,2 %** des ménages sont propriétaires. D’après Wikipédia, plus de **neuf logements sur dix** sont des appartements, et les logements sociaux forment environ un tiers des résidences principales.",
+      "La ville est traversée par le **canal de l’Ourcq** et par les voies de la ligne de Paris-Est. Ses quartiers, des **Quatre-Chemins** à **Mairie-Hoche**, de l’**Église** au **Petit Pantin** et à la cité des **Courtillières**, mêlent immeubles anciens, grands ensembles et résidences neuves au bord de l’eau. Pour une société de dératisation : berges, caves et locaux à déchets d’abord.",
+      "Nos techniciens rejoignent Pantin depuis Saint-Maurice par le périphérique, porte de Pantin. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Pantin](/punaises-de-lit/pantin). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "61 929", texte: "habitants (Insee, 2023), code postal 93500.", source: insee93('93055', "Pantin") },
+    { valeur: "28 931", texte: "logements (Insee, 2023) : caves, parkings et locaux à poubelles à surveiller.", source: insee93('93055', "Pantin") },
+    { valeur: "27,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : dans les autres cas, le bailleur doit faire traiter.", source: insee93('93055', "Pantin") },
+    { valeur: "94,4 %", texte: "des logements étaient des appartements en 2019 (Wikipédia) : la dératisation se règle avec le syndic ou le bailleur.", source: wiki93("Pantin", "logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Pantin : la ville quartier par quartier",
+    intro: "De quartier en quartier, Pantin change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le canal et les Grands Moulins", texte: "Le long du **canal de l’Ourcq**, les **Grands Moulins** reconvertis et les résidences neuves bordent l’eau. Le **surmulot** vit près des berges et remonte par les réseaux d’eaux pluviales vers les parkings et les locaux à déchets : postes verrouillés et rebouchage des accès.", photo: { src: '/villes/pantin/grands-moulins.jpg', alt: "Les Grands Moulins de Pantin illuminés au bord du canal de l’Ourcq", legende: "Les **Grands Moulins** et le canal : berges, territoire du surmulot.", credit: "Benh LIEU SONG (Flickr)", licence: "CC BY-SA 3.0", page: W + "Grands_Moulins_de_Pantin.jpg" } },
+      { nom: "Le quartier de l’Église", texte: "Autour de l’**église Saint-Germain**, immeubles anciens et grands ensembles se côtoient. Les caves anciennes, aux murs fissurés, laissent passer les rats depuis l’égout : nous traitons tout le sous-sol avec le syndic et rebouchons les passages.", photo: { src: '/villes/pantin/eglise.jpg', alt: "L’église Saint-Germain de Pantin et son perron", legende: "Le **quartier de l’Église** : caves anciennes à traiter avec le syndic.", credit: "Basili", licence: "CC BY-SA 3.0", page: W + "Eglise_de_Pantin_-_P1250166.JPG" } },
+      { nom: "La gare et les voies", texte: "La **gare de Pantin** et les emprises ferroviaires longent la ville : talus, ballast et locaux techniques sont des couloirs pour les rongeurs. Les immeubles riverains sont les plus exposés ; nous protégeons leurs sous-sols et leurs locaux à poubelles.", photo: { src: '/villes/pantin/gare.jpg', alt: "La passerelle et les voies de la gare de Pantin", legende: "La **gare de Pantin** : talus et voies, couloirs des rongeurs.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Pantin_2.jpg" } },
+      { nom: "Les maisons de brique", texte: "Dans les anciens faubourgs industriels, petites maisons de brique et de meulière et immeubles de ville : sous-sols, courettes et jardinets attirent rats et souris. Nous traitons les terriers, posons des grilles sur les soupiraux et fermons les accès autour des tuyaux.", photo: { src: '/villes/pantin/briques.jpg', alt: "Une façade de brique et de céramique rue Jacquart à Pantin", legende: "Les **maisons de brique** : sous-sols et soupiraux à fermer.", credit: "Parisette", licence: "CC BY-SA 3.0", page: W + "Briques7.JPG" } },
+      { nom: "Le canal d’autrefois", texte: "Sur cette carte postale ancienne, le **canal de l’Ourcq**, ses entrepôts et ses lavoirs. Les berges sont aujourd’hui une promenade : le pain jeté aux canards nourrit aussi les rats. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/pantin/canal.jpg', alt: "Carte postale ancienne du canal de l’Ourcq à Pantin", legende: "Le **canal d’autrefois** : aujourd’hui, le pain jeté nourrit les rats.", credit: "Scanné par Claude Shoshany", licence: "Domaine public", page: W + "PANTIN_-_Vue_du_Canal.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Pantin (93500) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Pantin (93500) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au parking d’une résidence au bord du canal", x: "Postes verrouillés, rebouchage des grilles d’eaux pluviales, contrôle des locaux à déchets." },
+      { t: "Des rats dans la cave d’un immeuble ancien de l’Église", x: "Traitement de tout le sous-sol avec le syndic, rebouchage des fissures." },
+      { t: "Des souris dans une maison de brique", x: "Recherche des passages autour des tuyaux et des soupiraux, pièges, colmatage." },
+      { t: "Des rongeurs aux Courtillières", x: "Intervention organisée avec le bailleur sur caves et locaux à poubelles." },
+      { t: "Un commerce de bouche aux Quatre-Chemins", x: "Plan de postes, registre et attestation pour les contrôles d’hygiène." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Pantin",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Les Lilas](/deratisation/les-lilas), [Bobigny](/deratisation/bobigny), [Paris 19e](/deratisation/paris-19). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Pantin ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le canal de l’Ourcq amène-t-il des rats ?", a: "Le surmulot vit près de l’eau et circule par les réseaux d’eaux pluviales : les parkings et locaux à déchets proches du canal sont les plus exposés." },
+    { q: "Habiter près des voies ferrées augmente-t-il le risque ?", a: "Les talus et emprises ferroviaires servent de couloirs ; les sous-sols des immeubles riverains doivent être bien fermés." },
+    { q: "Je suis locataire HLM : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Pantin ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93055', "Pantin"), insee93('93055', "Pantin"),  wiki93("Pantin", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Bagnolet (30/11/2026) ──
+REFONTE_DERATISATION['bagnolet'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Leu-Saint-Gilles au creux du « fossé de Bagnolet », le château de l’Étang et son parc, Notre-Dame-de-Pontmain, les barres de La Noue au bord du parc Jean-Moulin et l’ancienne mairie : à Bagnolet, ville très dense aux portes de Paris, les rongeurs trouvent caves, dalles et jardins côte à côte. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Bagnolet (93170) : centre, Dhuys, plateau, Malassis, La Noue, Centre Sud et Coutures",
+    paras: [
+      "Limitrophe de Paris, Bagnolet compte **43 086 habitants** sur seulement **2,57 km²** (population légale publiée par l’État) : plus de **16 000 habitants au km²**. Dans une ville aussi serrée, une cave mal fermée ou un local à poubelles ouvert suffit à installer une colonie de rats pour tout un îlot.",
+      "D’après Wikipédia, la ville compte sept quartiers : le **centre-ville**, le **plateau**, la **Dhuys**, les **Malassis**, **La Noue**, le **Centre Sud** et les **Coutures**. Grands ensembles et dalles du Centre Sud, pavillons de la Dhuys et des Coutures, ancien sous-sol de **gypse** : pour une société de dératisation, chaque quartier demande sa méthode.",
+      "Nos techniciens rejoignent Bagnolet depuis Saint-Maurice par le périphérique, porte de Bagnolet. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, au tarif habituel.",
+      "Pour la même ville : [punaises de lit à Bagnolet](/punaises-de-lit/bagnolet). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "43 086", texte: "habitants (population légale, État), code postal 93170.", source: geo93('93006', "Bagnolet") },
+    { valeur: "16 000", texte: "habitants au km² et plus : une ville où un îlot mal protégé expose tous ses voisins.", source: geo93('93006', "Bagnolet") },
+    { valeur: "3 200", texte: "logements construits lors de l’opération Centre Sud, sur dalles et en hauteur (Wikipédia) : parkings et locaux à déchets à surveiller.", source: wiki93("Bagnolet", "depuis 1945") },
+    { valeur: "7", texte: "quartiers selon Wikipédia, des pavillons de la Dhuys aux tours du Centre Sud.", source: wiki93("Bagnolet", "morphologie urbaine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Bagnolet : la ville quartier par quartier",
+    intro: "De quartier en quartier, Bagnolet change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre et Saint-Leu-Saint-Gilles", texte: "Au creux de la vallée, autour de l’**église Saint-Leu-Saint-Gilles**, pavillons et grands immeubles locatifs se mêlent. Les caves anciennes et les réseaux du centre sont les premiers points d’entrée : nous traitons les sous-sols et posons des postes dans les locaux à déchets.", photo: { src: '/villes/bagnolet/saint-leu.jpg', alt: "L’église Saint-Leu-Saint-Gilles de Bagnolet", legende: "**Saint-Leu-Saint-Gilles** : caves et réseaux du centre ancien.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Sts_Leu_Gilles_Bagnolet_11.jpg" } },
+      { nom: "Le château de l’Étang", texte: "Le **château de l’Étang** et son parc d’un hectare offrent massifs, arbres et pelouses au milieu des immeubles. Les jardins voisins voient passer les rongeurs : ne pas laisser de nourriture pour les oiseaux au sol. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/bagnolet/chateau-etang.jpg', alt: "La façade du château de l’Étang à Bagnolet, entre les arbres de son parc", legende: "Le **château de l’Étang** : parc et jardins voisins, nourriture à ne pas laisser au sol.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_%C3%89tang_-_Bagnolet_(FR93)_-_2023-08-25_-_1.jpg" } },
+      { nom: "Notre-Dame-de-Pontmain et les lotissements", texte: "Autour de **Notre-Dame-de-Pontmain**, bâtie de 1927 à 1931, lotissements et petits immeubles de l’entre-deux-guerres : sous-sols, vides sanitaires et courettes. Nous fermons les soupiraux par des grilles et traitons les terriers. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/bagnolet/pontmain.jpg', alt: "La façade de brique de l’église Notre-Dame-de-Pontmain à Bagnolet", legende: "**Notre-Dame-de-Pontmain** : lotissements anciens, soupiraux à griller.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Notre-Dame_Pontmain_Bagnolet_1.jpg" } },
+      { nom: "La Noue et le parc Jean-Moulin", texte: "À **La Noue**, grand ensemble et zone d’activités bordent le **parc Jean-Moulin**. Caves, vide-ordures et locaux à poubelles se traitent avec le bailleur, sur tout le sous-sol ; côté parc, les berges des allées et les poubelles publiques attirent les rats la nuit.", photo: { src: '/villes/bagnolet/jean-moulin.jpg', alt: "Les immeubles de La Noue vus depuis le parc Jean-Moulin à Bagnolet", legende: "**La Noue** : caves et vide-ordures à traiter avec le bailleur.", credit: "*_*", licence: "CC BY 2.0", page: W + "Parc_d%C3%A9partemental_Jean-Moulin_les_Guilands_@_Bagnolet_@_Paris_(31330251361).jpg" } },
+      { nom: "L’ancienne mairie et le centre dense", texte: "Sur cette **carte postale de 1918**, la mairie domine une place encore calme. La ville s’est depuis densifiée : immeubles anciens et commerces de rez-de-chaussée partagent caves et arrière-cours, où les rats circulent d’une adresse à l’autre si un seul accès reste ouvert.", photo: { src: '/villes/bagnolet/mairie-1918.jpg', alt: "Carte postale ancienne de la mairie de Bagnolet vers 1918", legende: "L’**ancienne mairie** : aujourd’hui, caves et arrière-cours partagées.", credit: "Fortunapost", licence: "CC BY-SA 4.0", page: W + "Carte_postale_ancienne_Bagnolet_-_la_mairie_vers_1918.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Bagnolet (93170) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Bagnolet (93170) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au parking d’une tour du Centre Sud", x: "Traitement des niveaux de parking et des locaux à déchets avec le gestionnaire, postes verrouillés." },
+      { t: "Des souris dans un pavillon de la Dhuys", x: "Recherche des passages autour des tuyaux et des soupiraux, pièges, rebouchage." },
+      { t: "Des rats dans une cave des Coutures", x: "Traitement du sous-sol, grilles sur les soupiraux, contrôle des voisins." },
+      { t: "Des rongeurs à La Noue", x: "Intervention sur tout le sous-sol avec le bailleur, vide-ordures compris." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Bagnolet",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Montreuil](/deratisation/montreuil), [Les Lilas](/deratisation/les-lilas), [Paris 20e](/deratisation/paris-20). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Bagnolet ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi autant de rongeurs dans une ville si dense ?", a: "Plus les immeubles sont serrés, plus caves et réseaux communiquent : un seul accès ouvert suffit. Le rebouchage est aussi important que le traitement." },
+    { q: "Les parkings sur dalle du Centre Sud sont-ils exposés ?", a: "Oui : locaux à déchets et gaines techniques y offrent abri et nourriture. Le traitement se fait avec le gestionnaire, sur tous les niveaux." },
+    { q: "Je suis en copropriété : qui paie pour la cave ?", a: "Le syndic, car les caves sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Bagnolet ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93006', "Bagnolet"),  wiki93("Bagnolet", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Les Lilas (30/11/2026) ──
+REFONTE_DERATISATION['les-lilas'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Le théâtre du Garde-Chasse, Notre-Dame-du-Rosaire, la tour hertzienne au-dessus du fort, les passages pavés et les anciens ateliers : aux Lilas, la ville la plus haute du département, les rongeurs circulent dans des îlots très serrés, entre caves, cours et petits jardins. Nous traitons chaque adresse selon son bâti.",
+  societe: {
+    titre: "Société de dératisation aux Lilas (93260) : place du Général-de-Gaulle, mairie, Garde-Chasse, fort et Serge-Gainsbourg",
+    paras: [
+      "Aux portes de Paris, Les Lilas comptent **23 843 habitants** sur **1,26 km²** à peine (population légale publiée par l’État) : près de **19 000 habitants au km²**. La ville culmine à **131 mètres**, le point le plus haut de la Seine-Saint-Denis selon Wikipédia.",
+      "Née en 1867 d’un lotissement en étoile tracé dans un ancien bois, la commune aligne maisons du XIXe siècle, petits immeubles, passages et ateliers reconvertis, avec au nord le **fort** et la **tour hertzienne**. Pour une société de dératisation, ce sont des caves anciennes, des cours partagées et des jardins en cœur d’îlot.",
+      "Nos techniciens rejoignent Les Lilas depuis Saint-Maurice par le périphérique, porte des Lilas. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit aux Lilas](/punaises-de-lit/les-lilas), [souris aux Lilas](/souris/les-lilas) et [cafards aux Lilas](/cafards/les-lilas).",
+    ],
+  },
+  chiffres: [
+    { valeur: "23 843", texte: "habitants (population légale, État), code postal 93260.", source: geo93('93045', "Les Lilas") },
+    { valeur: "19 000", texte: "habitants au km² environ : des îlots serrés où caves et cours communiquent.", source: geo93('93045', "Les Lilas") },
+    { valeur: "131 m", texte: "point culminant de la Seine-Saint-Denis, sur le territoire des Lilas (Wikipédia).", source: wiki93("Les Lilas", "géographie") },
+    { valeur: "1867", texte: "création de la commune sur un lotissement en étoile d’environ 300 maisons (Wikipédia) : des sous-sols anciens.", source: wiki93("Les Lilas", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats aux Lilas : la ville quartier par quartier",
+    intro: "De quartier en quartier, Les Lilas change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Garde-Chasse et la rue de Paris", texte: "Le long de la **rue de Paris**, autour du **théâtre du Garde-Chasse**, commerces de bouche et immeubles anciens partagent caves et arrière-cours. Nous traitons les sous-sols avec le syndic et posons un plan de postes chez les restaurateurs. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/les-lilas/garde-chasse.jpg', alt: "La façade Belle Époque du théâtre du Garde-Chasse aux Lilas", legende: "Le **Garde-Chasse** : commerces et caves de la rue de Paris.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Th%C3%A9%C3%A2tre_Garde_Chasse_Lilas_5.jpg" } },
+      { nom: "Notre-Dame-du-Rosaire", texte: "Autour de l’**église Notre-Dame-du-Rosaire**, consacrée en 2011, immeubles et résidences se serrent. Parkings souterrains et locaux à poubelles sont les points sensibles : postes verrouillés, contrôle des portes et des grilles d’aération.", photo: { src: '/villes/les-lilas/notre-dame-rosaire.jpg', alt: "L’église en béton blanc Notre-Dame-du-Rosaire aux Lilas", legende: "**Notre-Dame-du-Rosaire** : parkings et locaux à déchets des résidences.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Notre-Dame_Rosaire_Lilas_5.jpg" } },
+      { nom: "Le fort et la tour hertzienne", texte: "Au nord, l’enceinte du **fort** et la **tour hertzienne** bordent le parc des sports. Talus et espaces verts voisins abritent des terriers : les immeubles qui les bordent doivent garder caves et soupiraux bien fermés.", photo: { src: '/villes/les-lilas/tour-hertzienne.jpg', alt: "Une rue des Lilas avec la tour hertzienne à l’horizon", legende: "La **tour hertzienne** : talus voisins, soupiraux à garder fermés.", credit: "Guilhem Vellut", licence: "CC BY 2.0", page: W + "Pantin_et_tour_hertzienne_de_Romainville.jpg" } },
+      { nom: "Les passages", texte: "Les **passages** pavés desservent des maisons et des ateliers en cœur d’îlot, avec courettes et jardinets. Souris et rats y passent d’une parcelle à l’autre par les murs anciens : pièges, rebouchage et conseils de stockage des déchets.", photo: { src: '/villes/les-lilas/passage.jpg', alt: "Un étroit passage pavé entre deux murs aux Lilas", legende: "Un **passage** : cœurs d’îlot et murs anciens à reboucher.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Passage_Lilas_-_Les_Lilas_(FR93)_-_2021-05-01_-_1.jpg" } },
+      { nom: "Les anciens ateliers", texte: "Comme l’**ancienne fabrique de boutons**, les ateliers reconvertis en lofts ont de grands volumes, des sols anciens et des gaines apparentes : la souris s’y glisse par les passages de tuyaux. Nous les repérons et les colmatons après pose de pièges.", photo: { src: '/villes/les-lilas/fabrique-boutons.jpg', alt: "L’ancienne fabrique de boutons à verrière aux Lilas", legende: "Les **anciens ateliers** : passages de tuyaux à colmater.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Fabrique_Boutons_Lilas_-_Les_Lilas_(FR93)_-_2021-05-03_-_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats aux Lilas (93260) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur aux Lilas (93260) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans la cave d’un immeuble de la rue de Paris", x: "Traitement du sous-sol avec le syndic, rebouchage des fissures et des passages." },
+      { t: "Des souris dans un loft d’ancien atelier", x: "Pièges, recherche des passages de gaines, colmatage." },
+      { t: "Des rats dans un jardin en cœur d’îlot", x: "Traitement des terriers, conseils pour le compost et les poubelles." },
+      { t: "Des rongeurs au parking d’une résidence", x: "Postes verrouillés et contrôle des accès." },
+      { t: "Un restaurant du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi aux Lilas",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Bagnolet](/deratisation/bagnolet), [Pantin](/deratisation/pantin), [Paris 19e](/deratisation/paris-19), [Paris 20e](/deratisation/paris-20). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation aux Lilas ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi les rongeurs passent-ils d’un immeuble à l’autre aux Lilas ?", a: "Les îlots sont très serrés et les caves anciennes communiquent : il faut traiter et reboucher tout le sous-sol concerné, pas une seule cave." },
+    { q: "Le fort et ses talus amènent-ils des rats ?", a: "Les espaces verts voisins abritent des terriers ; les immeubles qui les bordent doivent garder caves et soupiraux fermés." },
+    { q: "Locataire, que dois-je faire ?", a: "Prévenir le bailleur par écrit, avec photos : il doit fournir un logement exempt de nuisibles (loi de 1989)." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite aux Lilas ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93045', "Les Lilas"),  wiki93("Les Lilas", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
