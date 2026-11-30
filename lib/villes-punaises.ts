@@ -4739,6 +4739,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "saint-leu-la-foret",
+      "nom": "Saint-Leu-la-Forêt",
+      "a": "à Saint-Leu-la-Forêt",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Saint-Leu-la-Forêt (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Leu-la-Forêt : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Saint-Leu-la-Forêt, dans la vallée de Montmorency, monte de la plaine jusqu’à la forêt : centre ancien autour de l’église Saint-Leu-Saint-Gilles et de la gare, sentes entre les jardins, pavillons vers la Châtaigneraie.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec un an de garantie."
+      ],
+      "proches": [
+          "Taverny",
+          "Ermont",
+          "Franconville",
+          "Eaubonne"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Saint-Leu-la-Forêt, traitez-vous toute la maison ou seulement les chambres touchées ?", "a": "Toutes les chambres sont inspectées, mais seules celles où l’insecte est présent sont traitées : le prix se calcule sur ce nombre."},
+        ...FAQ_COMMUNE("à Saint-Leu-la-Forêt"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
