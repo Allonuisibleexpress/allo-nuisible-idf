@@ -2709,6 +2709,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "lognes",
+      "nom": "Lognes",
+      "a": "à Lognes",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Lognes (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Lognes : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Lognes, commune de la ville nouvelle de Marne-la-Vallée, compte plus de trois logements sur quatre en appartement, répartis entre le Mandinet, le Segrais, la Maillière, la Tour d’Auvergne, Four-Colliberts et le village ancien.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Torcy",
+          "Noisiel",
+          "Émerainville",
+          "Croissy-Beaubourg"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Lognes, les logements voisins sont-ils inspectés ?", "a": "Oui, quand l’insecte peut passer par les gaines : nous contrôlons les appartements contigus avec l’accord du bailleur ou du syndic."},
+        ...FAQ_COMMUNE("à Lognes"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
