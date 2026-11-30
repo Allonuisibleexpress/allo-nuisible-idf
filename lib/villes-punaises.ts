@@ -2448,6 +2448,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "mitry-mory",
+      "nom": "Mitry-Mory",
+      "a": "à Mitry-Mory",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Mitry-Mory (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Mitry-Mory : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Mitry-Mory, aux portes de l’aéroport Charles-de-Gaulle, se compose de trois secteurs séparés par la plaine agricole et les grands axes : le Bourg, Mory et les Acacias autour de la gare de Mitry-Claye, puis Mitry-le-Neuf et la Villette-aux-Aulnes au sud.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Villeparisis",
+          "Claye-Souilly",
+          "Tremblay-en-France",
+          "Compans"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-airbnb-location-courte-duree"
+      ],
+      "faq": [
+        {"q": "Travaillant à l’aéroport, comment éviter de rapporter des punaises à Mitry-Mory ?", "a": "Valise ouverte dans la salle de bains au retour d’un hôtel, vêtements portés lavés chaud, lit surveillé quelques semaines."},
+        ...FAQ_COMMUNE("à Mitry-Mory"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
