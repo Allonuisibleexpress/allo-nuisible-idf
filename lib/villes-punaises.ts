@@ -2970,6 +2970,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "aulnay-sous-bois",
+      "nom": "Aulnay-sous-Bois",
+      "a": "à Aulnay-sous-Bois",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Aulnay-sous-Bois (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Aulnay-sous-Bois : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Aulnay-sous-Bois s’étire sur 6,5 km du nord au sud : grands ensembles de la Rose-des-Vents et des Mille-Mille au nord, Vieux Pays et église Saint-Sulpice au centre, quartiers pavillonnaires au sud jusqu’au canal de l’Ourcq ; quatre logements sur dix sont des maisons.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Sevran",
+          "Le Blanc-Mesnil",
+          "Villepinte",
+          "Bondy"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Aulnay-sous-Bois, traitez-vous aussi les pavillons du sud de la ville ?", "a": "Oui : dans une maison, nous inspectons chaque chambre et ne traitons que les pièces où l’insecte se trouve."},
+        ...FAQ_COMMUNE("à Aulnay-sous-Bois"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
