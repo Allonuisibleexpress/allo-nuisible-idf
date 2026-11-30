@@ -3202,6 +3202,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "sevran",
+      "nom": "Sevran",
+      "a": "à Sevran",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Sevran (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Sevran : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Sevran, à 18 km au nord-est de Paris, partage ses dix quartiers entre pavillons des Trèfles, de Freinville ou des Sablons et grands ensembles des Beaudottes, de Rougemont ou de Montceleux, autour du parc forestier de la Poudrerie et du canal de l’Ourcq.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Aulnay-sous-Bois",
+          "Villepinte",
+          "Livry-Gargan",
+          "Vaujours"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Sevran, traitez-vous aussi les pavillons des quartiers anciens ?", "a": "Oui : dans une maison, chaque chambre est inspectée, et seules celles où se cache l’insecte sont traitées, au froid ou à la vapeur."},
+        ...FAQ_COMMUNE("à Sevran"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
