@@ -3231,6 +3231,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "bondy",
+      "nom": "Bondy",
+      "a": "à Bondy",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Bondy (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Bondy : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Bondy, à 6 km de la porte de Pantin et traversée par le canal de l’Ourcq, mêle lotissements de brique et de meulière du début du XXe siècle et grands ensembles des quartiers nord ; sept logements sur dix sont des appartements.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Noisy-le-Sec",
+          "Les Pavillons-sous-Bois",
+          "Bobigny",
+          "Villemomble"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Bondy, traitez-vous les pavillons en meulière des lotissements anciens ?", "a": "Oui : planchers et escaliers passent à la vapeur sèche, la literie au froid, et seules les pièces atteintes sont traitées."},
+        ...FAQ_COMMUNE("à Bondy"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
