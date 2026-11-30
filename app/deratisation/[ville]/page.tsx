@@ -240,7 +240,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
 
         {r ? (
           <>
-            <RefonteEssentiel r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} />
+            <RefonteEssentiel r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={v.code === '93' ? deVille(v.nom) : undefined} />
             <RefonteSociete r={r} />
             <PhotoNuisibleVille basePath="/deratisation" a={r ? '' : v.a} />
             <RefonteQuartiers r={r} />
@@ -298,7 +298,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             <RefonteIntervention r={r} />
             <RefonteLieux r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} />
             <RefonteDeratiseur r={r} />
-            <RefonteSoiMeme r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} />
+            <RefonteSoiMeme r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={v.code === '93' ? deVille(v.nom) : undefined} />
           </>
         ) : (
           <>

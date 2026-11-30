@@ -5621,6 +5621,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Pourquoi des souris dans les pavillons de Montfermeil à l’automne ?", "a": "Quand le froid arrive, souris et mulots quittent les bois et les jardins pour les maisons : fermer garages, combles et passages de tuyaux."},
         ...FAQ_COMMUNE("à Montfermeil"),
       ]
+    },
+  {
+      "slug": "les-pavillons-sous-bois",
+      "nom": "Les Pavillons-sous-Bois",
+      "a": "aux Pavillons-sous-Bois",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation aux Pavillons-sous-Bois (93), rats et souris",
+      "description": "Rats et souris aux Pavillons-sous-Bois : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Les Pavillons-sous-Bois, créée en 1905, sont coupés en deux par le canal de l’Ourcq et la RN 3 : au nord, la zone d’activités de la Poudrette et son port ; au sud, maisons de brique et petits immeubles, de la Basoche aux Coquetiers. Le surmulot suit le canal, la souris les maisons.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges du canal de l’Ourcq",
+          "Entrepôts de la Poudrette",
+          "Jardins des maisons de brique",
+          "Caves des petits immeubles"
+      ],
+      "proches": [
+          "Bondy",
+          "Livry-Gargan",
+          "Aulnay-sous-Bois",
+          "Le Raincy"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Le canal de l’Ourcq amène-t-il des rats aux Pavillons-sous-Bois ?", "a": "Le surmulot vit sur les berges et circule par les réseaux : maisons et entrepôts riverains surveillent caves, regards et bas de portes."},
+        ...FAQ_COMMUNE("aux Pavillons-sous-Bois"),
+      ]
+    },
+  {
+      "slug": "neuilly-plaisance",
+      "nom": "Neuilly-Plaisance",
+      "a": "à Neuilly-Plaisance",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Neuilly-Plaisance (93), rats et souris",
+      "description": "Rats et souris à Neuilly-Plaisance : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Neuilly-Plaisance s’étage du plateau d’Avron jusqu’à la Marne, sur l’ancien parc du château d’Avron : centre autour de Saint-Henri, pavillons du plateau, Renouillères, Maltournée, parc des Coteaux d’Avron sur d’anciennes carrières. Le surmulot suit la rivière, la souris les jardins en pente.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Marne",
+          "Jardins en pente des pavillons",
+          "Lisière du parc des Coteaux d’Avron",
+          "Caves des immeubles du centre"
+      ],
+      "proches": [
+          "Neuilly-sur-Marne",
+          "Rosny-sous-Bois",
+          "Villemomble",
+          "Noisy-le-Grand"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "Les Coteaux d’Avron amènent-ils des rongeurs ?", "a": "Prairies et talus abritent des terriers : les maisons voisines ferment soupiraux, garages et composts, surtout à l’automne."},
+        ...FAQ_COMMUNE("à Neuilly-Plaisance"),
+      ]
+    },
+  {
+      "slug": "le-pre-saint-gervais",
+      "nom": "Le Pré-Saint-Gervais",
+      "a": "au Pré-Saint-Gervais",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation au Pré-Saint-Gervais (93), rats et souris",
+      "description": "Rats et souris au Pré-Saint-Gervais : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Le Pré-Saint-Gervais, plus petite commune du département, est aussi l’une des plus denses : immeubles anciens, villas du Belvédère, maisons et ateliers imbriqués sur la colline de Belleville, au sous-sol de gypse. Rats et souris circulent par les caves et les cours partagées.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves des immeubles anciens",
+          "Cours et ateliers imbriqués",
+          "Commerces de la Grande-Rue",
+          "Jardinets des villas du Belvédère"
+      ],
+      "proches": [
+          "Les Lilas",
+          "Pantin",
+          "Romainville",
+          "Paris 19e"
+      ],
+      "guides": [
+          "rat-dans-les-murs-cloisons",
+          "restaurant-plan-lutte-nuisibles",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Pourquoi les rongeurs passent-ils d’un immeuble à l’autre au Pré-Saint-Gervais ?", "a": "Dans une ville aussi serrée, caves et cours communiquent : il faut traiter et reboucher tout le sous-sol concerné, pas une seule cave."},
+        ...FAQ_COMMUNE("au Pré-Saint-Gervais"),
+      ]
+    },
+  {
+      "slug": "le-bourget",
+      "nom": "Le Bourget",
+      "a": "au Bourget",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation au Bourget (93), rats et souris",
+      "description": "Rats et souris au Bourget : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Le Bourget est partagé par l’ancienne nationale 2 : le Haut-Bourget à l’ouest, avec la mairie et l’aéroport, la Molette à l’est, avec la gare et un quartier neuf. Le sol, autrefois marécageux, était traversé par la Molette, aujourd’hui busée : le rat suit les réseaux, la souris les immeubles.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et parkings des immeubles",
+          "Quartier neuf de la Molette",
+          "Talus de la voie ferrée",
+          "Hôtels et restauration près de l’aéroport"
+      ],
+      "proches": [
+          "Drancy",
+          "La Courneuve",
+          "Le Blanc-Mesnil",
+          "Dugny"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "restaurant-plan-lutte-nuisibles",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "La Molette busée amène-t-elle des rats au Bourget ?", "a": "Le surmulot circule dans les réseaux souterrains : les immeubles gardent regards, siphons et caves en bon état."},
+        ...FAQ_COMMUNE("au Bourget"),
+      ]
+    },
+  {
+      "slug": "le-raincy",
+      "nom": "Le Raincy",
+      "a": "au Raincy",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation au Raincy (93), rats et souris",
+      "description": "Rats et souris au Raincy : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Le Raincy, créé en 1869 dans l’ancien parc d’un château, n’a aucune « rue » : allées, avenues et villas suivent le tracé du parc, du centre jusqu’au Plateau. Plus de la moitié des ménages sont propriétaires, en maison ou en copropriété ; rats et souris vivent au jardin et sous les maisons.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des maisons du Plateau",
+          "Vides sanitaires des villas anciennes",
+          "Caves des résidences du centre",
+          "Abords de la gare du RER E"
+      ],
+      "proches": [
+          "Villemomble",
+          "Livry-Gargan",
+          "Clichy-sous-Bois",
+          "Gagny"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Pourquoi des rats dans les jardins du Raincy ?", "a": "Grands jardins, composts et vides sanitaires leur offrent abri et nourriture : bacs fermés, grilles sur les soupiraux et traitement des terriers."},
+        ...FAQ_COMMUNE("au Raincy"),
+      ]
     }
 ]
 

@@ -13984,3 +13984,363 @@ REFONTE_DERATISATION['montfermeil'] = {
   ],
   sources: [geo93('93047', "Montfermeil"), insee93('93047', "Montfermeil"),  wiki93("Montfermeil", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Les Pavillons-sous-Bois (30/11/2026) ──
+REFONTE_DERATISATION['les-pavillons-sous-bois'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Le campanile de Notre-Dame-de-Lourdes, les maisons neuves face au canal de l’Ourcq, le pont de l’Europe, les pavillons de garde de 1785 et la station du T4 : aux Pavillons-sous-Bois, ville coupée par le canal et la RN 3, le surmulot suit l’eau et la souris les maisons de brique. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation aux Pavillons-sous-Bois (93320) : Basoche, Chanzy, Coquetiers, la Fourche, canal et Poudrette",
+    paras: [
+      "À 12 km au nord-est de Notre-Dame, Les Pavillons-sous-Bois comptent **25 804 habitants** (Insee, 2023), **11 122 logements** et **10 213 ménages** ; **52,1 %** des ménages possèdent leur logement. Sur **2,92 km²**, la densité approche **8 800 habitants au km²**.",
+      "Créée en **1905** par détachement de Bondy, la commune doit son nom aux **deux pavillons de garde** de l’allée du château du Raincy. D’après Wikipédia, le **canal de l’Ourcq** et la **RN 3** la coupent en deux : au nord, la zone d’activités de la **Poudrette** et son port ; au sud, les quartiers d’habitation, de la **Basoche** aux **Coquetiers**. Pour une société de dératisation : berges, entrepôts et jardins.",
+      "Nos techniciens rejoignent Les Pavillons-sous-Bois depuis Saint-Maurice par l’A86 et l’A3. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit aux Pavillons-sous-Bois](/punaises-de-lit/les-pavillons-sous-bois). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "25 804", texte: "habitants (Insee, 2023), code postal 93320.", source: insee93('93057', "Les Pavillons-sous-Bois") },
+    { valeur: "52,1 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93057', "Les Pavillons-sous-Bois") },
+    { valeur: "11 122", texte: "logements (Insee, 2023) : maisons de brique et petits immeubles.", source: insee93('93057', "Les Pavillons-sous-Bois") },
+    { valeur: "1905", texte: "création de la commune par détachement de Bondy (Wikipédia) : un bâti du début du XXe siècle, caves et vides sanitaires compris.", source: wiki93("Les Pavillons-sous-Bois", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats aux Pavillons-sous-Bois : la ville quartier par quartier",
+    intro: "De quartier en quartier, Les Pavillons-sous-Bois change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le canal de l’Ourcq", texte: "Le **canal de l’Ourcq** traverse la commune, desservie par le port de la Poudrette ; une rangée de maisons récentes fait face à l’eau. Le **surmulot** vit sur les berges et remonte par les réseaux : regards grillagés, clapets et soupiraux en bon état.", photo: { src: '/villes/les-pavillons-sous-bois/canal.jpg', alt: "Le canal de l’Ourcq bordé de maisons récentes aux Pavillons-sous-Bois", legende: "Le **canal de l’Ourcq** : berges, territoire du surmulot.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Les_Pavillons-sous-Bois_-_le_canal_de_l_Ourcq_02.jpg" } },
+      { nom: "Le pont de l’Europe et la Poudrette", texte: "Le **pont de l’Europe** relie au reste de la ville le secteur de la **Poudrette**, aménagé à la fin du XXe siècle. Entrepôts, bureaux et quais de chargement demandent un plan de postes suivi, avec registre, et des bas de portes fermés.", photo: { src: '/villes/les-pavillons-sous-bois/pont-europe.jpg', alt: "Le pont de l’Europe au-dessus du canal de l’Ourcq aux Pavillons-sous-Bois", legende: "La **Poudrette** : entrepôts et quais à protéger.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Les_Pavillons-sous-Bois_-_Pont_de_l_Europe.jpg" } },
+      { nom: "Notre-Dame-de-Lourdes", texte: "Construite en **1911**, l’**église Notre-Dame-de-Lourdes** dresse son campanile au-dessus d’un quartier de maisons de brique et de petits immeubles. Leurs murs anciens et passages de tuyaux laissent entrer la souris : pièges, puis rebouchage à la laine d’acier.", photo: { src: '/villes/les-pavillons-sous-bois/notre-dame-lourdes.jpg', alt: "L’église Notre-Dame-de-Lourdes et son campanile aux Pavillons-sous-Bois", legende: "**Notre-Dame-de-Lourdes** : maisons de brique, passages à colmater.", credit: "Abbé Etienne Lhomme", licence: "CC BY-SA 4.0", page: W + "Notre_Dame_de_Lourdes_2019_Pavillons_sous_Bois.jpg" } },
+      { nom: "Les pavillons de garde", texte: "Bâtis vers **1785** pour les ducs d’Orléans, les **pavillons de garde** se dressent au carrefour de la RN 3. Autour, maisons et jardins : vides sanitaires, garages et composts sont les points à surveiller. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/les-pavillons-sous-bois/pavillons-garde.jpg', alt: "L’un des deux pavillons de garde de 1785 aux Pavillons-sous-Bois", legende: "Les **pavillons de garde** : maisons et jardins voisins.", credit: "Binche", licence: "CC BY-SA 3.0", page: W + "Parc_%C3%A0_l%27anglaise_du_duc_d%27Orl%C3%A9ans_-_Les_Pavillons-sous-Bois_-_Seine-Saint-Denis_-_France_-_M%C3%A9rim%C3%A9e_PA00079945_(2).jpg" } },
+      { nom: "La station du T4", texte: "Depuis **2006**, le **tram-train T4** reprend le tracé de l’ancienne ligne des Coquetiers. Talus ferroviaires et immeubles voisins : nous protégeons caves et locaux à poubelles, et conseillons des bacs à couvercle. Voir [rat dans le compost](/blog/rat-compost) pour les jardins.", photo: { src: '/villes/les-pavillons-sous-bois/tramway.jpg', alt: "L’abri de la station Les Pavillons-sous-Bois du tram-train T4", legende: "La **station du T4** : talus et immeubles voisins.", credit: "Idris2000", licence: "CC BY-SA 4.0", page: W + "Les_Pavillons-sous-Bois_T4_2023_01.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats aux Pavillons-sous-Bois (93320) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur aux Pavillons-sous-Bois (93320) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une maison au bord du canal", x: "Traitement des galeries, regards grillagés, clapet vérifié." },
+      { t: "Des rongeurs dans un entrepôt de la Poudrette", x: "Plan de postes autour du bâtiment, bas de portes et quais fermés." },
+      { t: "Des souris dans une maison de brique de la Basoche", x: "Pièges, colmatage des passages de tuyaux." },
+      { t: "Un rat dans le compost d’un jardin des Coquetiers", x: "Bac fermé, traitement des terriers." },
+      { t: "Des rats dans la cave d’un petit immeuble", x: "Traitement du sous-sol avec le syndic, rebouchage." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi aux Pavillons-sous-Bois",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Bondy](/deratisation/bondy), [Livry-Gargan](/deratisation/livry-gargan), [Aulnay-sous-Bois](/deratisation/aulnay-sous-bois), [Villemomble](/deratisation/villemomble). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation aux Pavillons-sous-Bois ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le canal de l’Ourcq amène-t-il des rats ?", a: "Le surmulot vit sur les berges et circule par les réseaux : maisons et entrepôts riverains surveillent caves, regards et bas de portes." },
+    { q: "Pourquoi des souris dans les maisons de brique ?", a: "Les murs anciens et les passages de tuyaux laissent des fentes de quelques millimètres : pièges, puis rebouchage durable." },
+    { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite aux Pavillons-sous-Bois ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93057', "Les Pavillons-sous-Bois"), insee93('93057', "Les Pavillons-sous-Bois"),  wiki93("Les Pavillons-sous-Bois", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Neuilly-Plaisance (30/11/2026) ──
+REFONTE_DERATISATION['neuilly-plaisance'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "La flèche de Saint-Henri, Notre-Dame-d’Avron et ses vitraux, la façade de meulière du cinéma La Fauvette, les prairies des Coteaux d’Avron et la gare du RER A sous son viaduc : à Neuilly-Plaisance, ville en pente entre plateau et Marne, rats et souris passent des talus aux jardins. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Neuilly-Plaisance (93360) : centre, plateau d’Avron, Renouillères, Maltournée et bords de Marne",
+    paras: [
+      "À 14 km à l’est de Paris, Neuilly-Plaisance compte **21 941 habitants** (Insee, 2023), **10 591 logements** et **9 631 ménages** ; **55,9 %** des ménages possèdent leur logement. D’après Wikipédia, près de quatre logements sur dix (**38,1 %**) sont des maisons.",
+      "La ville s’étage sur le **flanc sud-est du plateau d’Avron**, de 117 mètres au sommet jusqu’à 37 mètres au bord de la **Marne**. Née en **1892** d’un morceau de Neuilly-sur-Marne, elle occupe l’ancien parc du château d’Avron ; le **parc des Coteaux d’Avron** a été aménagé sur d’anciennes carrières de gypse. Pour une société de dératisation : talus, jardins en pente et berges.",
+      "Nos techniciens rejoignent Neuilly-Plaisance depuis Saint-Maurice par l’A86 et l’A4. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Neuilly-Plaisance](/punaises-de-lit/neuilly-plaisance). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "21 941", texte: "habitants (Insee, 2023), code postal 93360.", source: insee93('93049', "Neuilly-Plaisance") },
+    { valeur: "55,9 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93049', "Neuilly-Plaisance") },
+    { valeur: "38,1 %", texte: "des logements sont des maisons (Wikipédia) : vides sanitaires et composts à surveiller.", source: wiki93("Neuilly-Plaisance", "logement") },
+    { valeur: "80 m", texte: "de dénivelé entre le plateau d’Avron et la Marne (Wikipédia) : des jardins en pente où les rongeurs creusent.", source: wiki93("Neuilly-Plaisance", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Neuilly-Plaisance : la ville quartier par quartier",
+    intro: "De quartier en quartier, Neuilly-Plaisance change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le parc des Coteaux d’Avron", texte: "Sur d’anciennes **carrières de gypse** comblées au début des années 1990, le **parc des Coteaux d’Avron** a ouvert en 1999 : prairies, zones de biotope et coulée verte. Talus et friches abritent des terriers : les maisons voisines ferment soupiraux, garages et composts. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/neuilly-plaisance/coteaux-avron.jpg', alt: "Un chemin dans les prairies du parc des Coteaux d’Avron à Neuilly-Plaisance", legende: "Les **Coteaux d’Avron** : talus et prairies, terriers voisins.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Parc_Coteaux_Avron_Neuilly_Plaisance_23.jpg" } },
+      { nom: "L’église Saint-Henri et le centre", texte: "Au milieu de l’**avenue Victor-Hugo**, l’**église Saint-Henri** dresse sa flèche au cœur du **centre-ville**. Maisons de ville, petits immeubles et commerces y partagent caves et arrière-cours : pièges, rebouchage et plan de postes.", photo: { src: '/villes/neuilly-plaisance/saint-henri.jpg', alt: "L’église Saint-Henri de Neuilly-Plaisance et sa flèche", legende: "Le **centre** : caves et commerces.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Henri_-_Neuilly-Plaisance_(FR93)_-_2021-01-18_-_3.jpg" } },
+      { nom: "Notre-Dame-d’Avron et le plateau", texte: "Édifiée en **1932** en béton et brique, l’**église Notre-Dame-d’Avron** veille sur le **plateau d’Avron**, quartier de pavillons. À l’automne, souris et lérots gagnent les combles et les garages : fermeture des accès avant l’hiver. Voir [lérot au grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/neuilly-plaisance/notre-dame-avron.jpg', alt: "L’église Notre-Dame-d’Avron et son clocher de béton à Neuilly-Plaisance", legende: "Le **plateau d’Avron** : pavillons, combles à fermer.", credit: "MaxouPistou", licence: "CC BY-SA 3.0", page: W + "%C3%89glise_notre-dame_de_l%27assomption_%C3%A0_neuilly-plaisance.jpg" } },
+      { nom: "Le cinéma La Fauvette", texte: "Façade de meulière, horloge et fronton arrondi : le **cinéma La Fauvette** est l’un des lieux de sortie de la ville. Autour, restaurants et commerces de bouche tiennent un plan de postes. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/neuilly-plaisance/fauvette.jpg', alt: "La façade du cinéma La Fauvette à Neuilly-Plaisance", legende: "**La Fauvette** : commerces voisins, plan de postes.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Cin%C3%A9ma_Fauvette_-_Neuilly-Plaisance_(FR93)_-_2023-03-16_-_1.jpg" } },
+      { nom: "La gare du RER A et les bords de Marne", texte: "Sous son viaduc, la **gare de Neuilly-Plaisance** est desservie par le **RER A** ; plus bas, la **Marne** forme la limite sud de la commune. Le **surmulot** vit sur les berges et remonte par les égouts après une crue : regards et clapets anti-retour en bon état.", photo: { src: '/villes/neuilly-plaisance/gare.jpg', alt: "La gare du RER A de Neuilly-Plaisance sous son viaduc", legende: "La **gare** et la **Marne** : berges et égouts.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_RER_Neuilly_Plaisance_4.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Neuilly-Plaisance (93360) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Neuilly-Plaisance (93360) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un jardin près des Coteaux d’Avron", x: "Traitement des terriers, compost fermé, grilles sur les soupiraux." },
+      { t: "Des souris dans une maison du plateau", x: "Pièges, combles et garage fermés." },
+      { t: "Des rats dans une maison des bords de Marne", x: "Traitement des galeries, clapet anti-retour vérifié." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+      { t: "Des rongeurs dans un immeuble de la Maltournée", x: "Traitement de la cave et du local à poubelles avec le syndic." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Neuilly-Plaisance",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Neuilly-sur-Marne](/deratisation/neuilly-sur-marne), [Rosny-sous-Bois](/deratisation/rosny-sous-bois), [Villemomble](/deratisation/villemomble), [Noisy-le-Grand](/deratisation/noisy-le-grand). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Neuilly-Plaisance ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les Coteaux d’Avron amènent-ils des rongeurs ?", a: "Prairies et talus abritent des terriers : les maisons voisines ferment soupiraux, garages et composts, surtout à l’automne." },
+    { q: "Les jardins en pente sont-ils plus exposés ?", a: "Talus et murets de soutènement sont faciles à creuser : nous traitons les terriers et vérifions les murs." },
+    { q: "Je suis propriétaire : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Neuilly-Plaisance ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93049', "Neuilly-Plaisance"), insee93('93049', "Neuilly-Plaisance"),  wiki93("Neuilly-Plaisance", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Le Pré-Saint-Gervais (30/11/2026) ──
+REFONTE_DERATISATION['le-pre-saint-gervais'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "La Sainte-Famille en pierre meulière, le terminus de la ligne 7 bis, la Grande-Rue et sa mairie, l’avenue Édouard-Vaillant et le tramway T3b le long du périphérique : au Pré-Saint-Gervais, ville minuscule et très dense, les rongeurs passent d’une cave à l’autre. Nous traitons chaque adresse selon son bâti.",
+  societe: {
+    titre: "Société de dératisation au Pré-Saint-Gervais (93310) : centre-ville, Belvédère, Villa du Pré, Jean-Jaurès et Gabriel-Péri",
+    paras: [
+      "Sur le flanc nord de la colline de Belleville, Le Pré-Saint-Gervais compte **16 993 habitants** (Insee, 2023), **9 006 logements** et **8 071 ménages** sur **70 hectares** à peine : plus de **24 000 habitants au km²**. Un ménage sur trois (**32,8 %**) possède son logement.",
+      "Le relief monte de 57 à 114 mètres vers Les Lilas. D’après Wikipédia, le sous-sol de **gypse** a été exploité au XIXe siècle et les **sources** de la colline alimentaient Paris dès le Moyen Âge ; au nord, la maison côtoie encore l’atelier dans un tissu très imbriqué. Pour une société de dératisation : caves anciennes, cours et ateliers partagés.",
+      "Nos techniciens rejoignent Le Pré-Saint-Gervais depuis Saint-Maurice par le périphérique, porte du Pré-Saint-Gervais. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, au tarif habituel.",
+      "Pour la même ville : [punaises de lit au Pré-Saint-Gervais](/punaises-de-lit/le-pre-saint-gervais). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "16 993", texte: "habitants (Insee, 2023), code postal 93310.", source: insee93('93061', "Le Pré-Saint-Gervais") },
+    { valeur: "24 000", texte: "habitants au km² et plus : une ville où caves et cours communiquent d’un immeuble à l’autre.", source: geo93('93061', "Le Pré-Saint-Gervais") },
+    { valeur: "32,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : le syndic ou le bailleur fait traiter les caves.", source: insee93('93061', "Le Pré-Saint-Gervais") },
+    { valeur: "70 ha", texte: "de superficie, la plus petite commune du département (Wikipédia).", source: wiki93("Le Pré-Saint-Gervais", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats au Pré-Saint-Gervais : la ville quartier par quartier",
+    intro: "De quartier en quartier, Le Pré-Saint-Gervais change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La Grande-Rue et la mairie", texte: "Sur cette **carte postale ancienne**, la Grande-Rue et la **mairie**, une maison bourgeoise rachetée par la commune en **1840**. Le **centre-ville** a gardé sa place du marché et sa rue commerçante : commerces de bouche et caves anciennes demandent plan de postes et rebouchage. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/le-pre-saint-gervais/grande-rue.jpg', alt: "Carte postale ancienne de la Grande-Rue et de la mairie du Pré-Saint-Gervais", legende: "La **Grande-Rue** : commerces et caves du centre.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "Le_Pr%C3%A9-Saint-Gervais.Grande-Rue.Mairie.jpg" } },
+      { nom: "La Sainte-Famille et le Belvédère", texte: "Bâtie en pierre meulière, l’**église de la Sainte-Famille** borde le **quartier du Belvédère**, aux petites rues de villas anciennes. Jardinets, murets et soupiraux : la souris y passe par les fentes, que nous rebouchons après la pose de pièges.", photo: { src: '/villes/le-pre-saint-gervais/sainte-famille.jpg', alt: "L’église de la Sainte-Famille en pierre meulière au Pré-Saint-Gervais", legende: "Le **Belvédère** : villas, murets et soupiraux.", credit: "~Pyb", licence: "CC BY-SA 3.0", page: W + "Eglise_de_la_Sainte-Famille_-_Pre-Saint-Gervais_-_002.jpg" } },
+      { nom: "L’avenue Édouard-Vaillant", texte: "Au début du XXe siècle, l’**avenue Édouard-Vaillant** se bordait d’immeubles de brique et de petites maisons. Au nord de la ville, maisons et ateliers imbriqués partagent murs et cours : quand une adresse a des rats, nous contrôlons celles qui l’entourent.", photo: { src: '/villes/le-pre-saint-gervais/edouard-vaillant.jpg', alt: "Carte postale ancienne de l’avenue Édouard-Vaillant au Pré-Saint-Gervais", legende: "**Édouard-Vaillant** : maisons et ateliers imbriqués.", credit: "Scan Claude_villetaneuse", licence: "Domaine public", page: W + "EM_5727_-_LE_PRE-S_AINT-GERVAIS_-_Avenue_Edouard-Vaillant.JPG" } },
+      { nom: "Le terminus de la ligne 7 bis", texte: "Le **terminus Pré-Saint-Gervais** de la **ligne 7 bis** se trouve juste de l’autre côté de la limite, dans le 19e arrondissement. Les immeubles de la frontière partagent réseaux et égouts avec Paris : un traitement efficace se coordonne avec les voisins.", photo: { src: '/villes/le-pre-saint-gervais/metro.jpg', alt: "La plaque émaillée de la station de métro Pré-Saint-Gervais", legende: "La **ligne 7 bis** : réseaux partagés avec Paris.", credit: "Clicsouris", licence: "CC BY-SA 3.0", page: W + "Metro_de_Paris_-_Ligne_7bis_-_Pre-Saint-Gervais_03.jpg" } },
+      { nom: "Le tramway T3b et le périphérique", texte: "Le long du périphérique, le **tramway T3b** borde la commune. Talus, espaces verts et chantiers de cette frange servent de couloirs aux rongeurs : les immeubles riverains gardent caves et locaux à poubelles fermés. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/le-pre-saint-gervais/t3b.jpg', alt: "Une station du tramway T3b en limite du Pré-Saint-Gervais", legende: "Le **T3b** : talus du périphérique, immeubles riverains.", credit: "Akiry", licence: "CC BY-SA 3.0", page: W + "Travaux_T3b_-_Station_Hopital_Robert_Debre_-_Juillet_2012.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats au Pré-Saint-Gervais (93310) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur au Pré-Saint-Gervais (93310) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans la cave d’un immeuble de la Grande-Rue", x: "Traitement de tout le sous-sol avec le syndic, rebouchage des fissures." },
+      { t: "Des souris dans une villa du Belvédère", x: "Pièges, colmatage des passages de tuyaux et des murets." },
+      { t: "Des rongeurs dans un atelier reconverti", x: "Recherche des passages de gaines, pièges, colmatage." },
+      { t: "Un commerce de la place du marché", x: "Plan de postes, registre et attestation." },
+      { t: "Des rats au local à poubelles d’une résidence", x: "Traitement, porte et grilles d’aération vérifiées." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi au Pré-Saint-Gervais",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Les Lilas](/deratisation/les-lilas), [Pantin](/deratisation/pantin), [Romainville](/deratisation/romainville), [Paris 19e](/deratisation/paris-19). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation au Pré-Saint-Gervais ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi les rongeurs passent-ils d’un immeuble à l’autre ?", a: "Dans une ville aussi serrée, caves et cours communiquent : il faut traiter et reboucher tout le sous-sol concerné, pas une seule cave." },
+    { q: "Les ateliers reconvertis sont-ils exposés aux souris ?", a: "Leurs sols anciens et leurs gaines apparentes offrent des passages : nous les repérons et les colmatons après la pose de pièges." },
+    { q: "Je suis en copropriété : qui paie pour la cave ?", a: "Le syndic, car les caves sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite au Pré-Saint-Gervais ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93061', "Le Pré-Saint-Gervais"), insee93('93061', "Le Pré-Saint-Gervais"),  wiki93("Le Pré-Saint-Gervais", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Le Bourget (30/11/2026) ──
+REFONTE_DERATISATION['le-bourget'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "La gare du RER B et du T11, le musée de l’Air dans l’ancienne aérogare, les fusées du tarmac, l’ancien étang et le monument de 1870 : au Bourget, ville d’aéroport sur un sol autrefois marécageux, le rat suit les réseaux et la souris les immeubles. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation au Bourget (93350) : Haut-Bourget, la Molette, quartier de la gare et abords de l’aéroport",
+    paras: [
+      "À 7 km des boulevards des Maréchaux, Le Bourget compte **15 925 habitants** (Insee, 2023), **7 461 logements** et **6 708 ménages** ; un peu plus d’un ménage sur trois (**35,8 %**) possède son logement. D’après Wikipédia, plus de huit logements sur dix sont des appartements.",
+      "L’ancienne route nationale 2, devenue avenue de la Division-Leclerc, partage la ville : le **Haut-Bourget** à l’ouest, avec la mairie et l’aéroport, et la **Molette** à l’est, avec la gare et un quartier neuf bâti de 2003 à 2008. Selon Wikipédia, le sol autrefois marécageux comptait un étang et un ruisseau, la **Molette**, aujourd’hui busé. Pour une société de dératisation : réseaux, caves et restauration.",
+      "Nos techniciens rejoignent Le Bourget depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit au Bourget](/punaises-de-lit/le-bourget). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "15 925", texte: "habitants (Insee, 2023), code postal 93350.", source: insee93('93013', "Le Bourget") },
+    { valeur: "7 461", texte: "logements (Insee, 2023) : caves et parkings à protéger.", source: insee93('93013', "Le Bourget") },
+    { valeur: "35,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, le bailleur fait dératiser.", source: insee93('93013', "Le Bourget") },
+    { valeur: "82,3 %", texte: "des logements étaient des appartements en 2020 (Wikipédia) : un traitement efficace couvre tout le sous-sol.", source: wiki93("Le Bourget (Seine-Saint-Denis)", "logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats au Bourget : la ville quartier par quartier",
+    intro: "De quartier en quartier, Le Bourget change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La gare et la Molette", texte: "Ouverte en **1863**, la **gare du Bourget** accueille le **RER B** et le **T11**, dans le quartier de la **Molette**, où un quartier neuf est sorti de terre. Talus ferroviaires et parkings des résidences : postes verrouillés et grilles sur les regards.", photo: { src: '/villes/le-bourget/gare.jpg', alt: "La façade claire de la gare du Bourget", legende: "La **Molette** : talus et parkings des résidences neuves.", credit: "Hegor", licence: "CC BY-SA 3.0", page: W + "RER-LB-Ext.jpg" } },
+      { nom: "Le musée de l’Air et le parc des expositions", texte: "Dans l’ancienne aérogare, le **musée de l’Air et de l’Espace** voisine avec le **parc des expositions**. Hôtels, restaurants et traiteurs du secteur tiennent un plan de postes suivi, avec registre. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/le-bourget/musee-air.jpg', alt: "L’entrée du musée de l’Air et de l’Espace du Bourget, avions et fusée", legende: "Le **musée de l’Air** : hôtels et restauration voisins.", credit: "ignis", licence: "CC BY-SA 3.0", page: W + "Mus%C3%A9e_de_l%27Air_et_de_l%27Espace_Le_Bourget_FRA_001.jpg" } },
+      { nom: "L’ancien étang", texte: "Cette **carte postale ancienne** montre l’**étang** qui occupait une partie de la commune. Le sol de limons et de marnes, et la **Molette** busée, rappellent l’eau d’autrefois : le surmulot circule aujourd’hui dans les réseaux souterrains. Regards et siphons en bon état.", photo: { src: '/villes/le-bourget/etang.jpg', alt: "Carte postale ancienne de l’étang du Bourget", legende: "L’**ancien étang** : sol humide, réseaux souterrains.", credit: "Scan Claude Shoshany", licence: "Domaine public", page: W + "Le_Bourget_-_L%27Etang.jpg" } },
+      { nom: "Les fusées du tarmac", texte: "Sur le tarmac du musée, deux **fusées Ariane** dominent les avions exposés ; l’aéroport sert aujourd’hui à l’aviation d’affaires. Hangars et locaux techniques se protègent comme des entrepôts : bas de portes, gaines et quais fermés.", photo: { src: '/villes/le-bourget/ariane.jpg', alt: "Deux fusées Ariane sur le tarmac du musée de l’Air au Bourget", legende: "Le **tarmac** : hangars et locaux techniques.", credit: "Pline", licence: "CC BY-SA 3.0", page: W + "Fus%C3%A9es-Ariane_Mus%C3%A9e_du_Bourget_P1010730.jpg" } },
+      { nom: "Le Haut-Bourget", texte: "Ce **monument** de 1870 se dresse au cimetière, non loin des immeubles du **Haut-Bourget**. Dans ces collectifs, caves et locaux à poubelles se traitent avec le syndic ou le bailleur, sur tout le sous-sol, sans quoi les rats passent d’une entrée à l’autre.", photo: { src: '/villes/le-bourget/monument-1870.jpg', alt: "Le monument aux défenseurs du Bourget de 1870", legende: "Le **Haut-Bourget** : immeubles, sous-sols à traiter ensemble.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Monument_D%C3%A9fenseurs_Bourget_1870_Bourget_2.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats au Bourget (93350) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur au Bourget (93350) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au parking d’une résidence de la Molette", x: "Postes verrouillés, grilles sur les regards." },
+      { t: "Un hôtel près du parc des expositions", x: "Plan de postes en cuisine et en réserve, registre et attestation." },
+      { t: "Des rats dans la cave d’un immeuble du Haut-Bourget", x: "Traitement de tout le sous-sol avec le syndic." },
+      { t: "Des souris dans un appartement ancien", x: "Pièges, colmatage des passages de tuyaux." },
+      { t: "Des rongeurs dans un local technique", x: "Bas de porte, gaines et grilles d’aération fermés, postes sécurisés." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi au Bourget",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Drancy](/deratisation/drancy), [La Courneuve](/deratisation/la-courneuve), [Le Blanc-Mesnil](/deratisation/le-blanc-mesnil), [Bobigny](/deratisation/bobigny). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation au Bourget ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Molette busée amène-t-elle des rats ?", a: "Le surmulot circule dans les réseaux souterrains : les immeubles gardent regards, siphons et caves en bon état." },
+    { q: "Un hôtel ou un traiteur doit-il faire dératiser ?", a: "Toute activité qui manipule des denrées doit maîtriser les nuisibles : plan de postes suivi, registre et attestation pour les contrôles." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite au Bourget ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93013', "Le Bourget"), insee93('93013', "Le Bourget"),  wiki93("Le Bourget (Seine-Saint-Denis)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Le Raincy (30/11/2026) ──
+REFONTE_DERATISATION['le-raincy'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Les murs de vitraux de Notre-Dame, sa nef de béton, l’église Saint-Louis au bord de la pièce d’eau, le château disparu et l’horloge de la gare : au Raincy, ville tracée sur les allées d’un ancien parc, rats et souris vivent au jardin et sous les maisons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation au Raincy (93340) : Plateau, centre, gare, allées de l’ancien parc et résidences",
+    paras: [
+      "À l’est de Paris, Le Raincy compte **14 735 habitants** (Insee, 2023), **7 473 logements** et **6 712 ménages** ; **56,4 %** des ménages possèdent leur logement. D’après Wikipédia, près d’un logement sur trois (**31,8 %**) est une maison.",
+      "La commune a été créée le **20 mai 1869** dans l’ancien parc d’un château construit à partir de 1640. Selon Wikipédia, **aucune voie ne porte le nom de rue** : allées, avenues et villas reprennent le tracé du parc, du centre jusqu’au **Plateau**, qui culmine à 120 mètres. Pour une société de dératisation : grands jardins, villas anciennes et résidences.",
+      "Nos techniciens rejoignent Le Raincy depuis Saint-Maurice par l’A86 et l’ex-nationale 302. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit au Raincy](/punaises-de-lit/le-raincy). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "14 735", texte: "habitants (Insee, 2023), code postal 93340.", source: insee93('93062', "Le Raincy") },
+    { valeur: "56,4 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93062', "Le Raincy") },
+    { valeur: "7 473", texte: "logements (Insee, 2023) : villas, maisons et résidences.", source: insee93('93062', "Le Raincy") },
+    { valeur: "1869", texte: "création de la commune dans l’ancien parc d’un château (Wikipédia) : des villas aux grands jardins.", source: wiki93("Le Raincy", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats au Raincy : la ville quartier par quartier",
+    intro: "De quartier en quartier, Le Raincy change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Notre-Dame", texte: "Construite en **1923**, l’**église Notre-Dame du Raincy** est la première église bâtie entièrement en **béton** ; ses murs sont presque faits de vitraux. Autour, villas et maisons aux grands jardins : composts, tas de bois et abris attirent les rongeurs. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/le-raincy/notre-dame-vitraux.jpg', alt: "Les murs de vitraux de l’église Notre-Dame du Raincy", legende: "**Notre-Dame** : villas voisines et grands jardins.", credit: "Binche", licence: "CC BY-SA 3.0", page: W + "%C3%89glise_Notre-Dame_du_Raincy_-_Le_Raincy_-_Seine-Saint-Denis_-_France_-_M%C3%A9rim%C3%A9e_PA00079948_(8).jpg" } },
+      { nom: "La nef de béton", texte: "Vue depuis la tribune, la **nef** déroule ses bancs sous une voûte portée par de fins poteaux de béton. Les bâtiments publics se protègent comme les maisons : locaux techniques fermés, poubelles sur socle, grilles d’aération en bon état.", photo: { src: '/villes/le-raincy/notre-dame.jpg', alt: "La nef de l’église Notre-Dame du Raincy vue depuis la tribune", legende: "La **nef** : bâtiments publics, locaux techniques fermés.", credit: "Binche", licence: "CC BY-SA 3.0", page: W + "%C3%89glise_Notre-Dame_du_Raincy_-_Le_Raincy_-_Seine-Saint-Denis_-_France_-_M%C3%A9rim%C3%A9e_PA00079948.jpg" } },
+      { nom: "Saint-Louis et la pièce d’eau", texte: "Aménagée en **1858** dans la grange de l’ancienne ferme du château, l’**église Saint-Louis** est montrée ici au bord de la pièce d’eau du parc. Les maisons anciennes du quartier ont caves et vides sanitaires : grilles sur les soupiraux et traitement des galeries. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/le-raincy/saint-louis.jpg', alt: "Carte postale ancienne de l’église Saint-Louis du Raincy au bord de la pièce d’eau", legende: "**Saint-Louis** : maisons anciennes, vides sanitaires.", credit: "Scan Claude Shoshany", licence: "Domaine public", page: W + "RF_1294_-_LE_RAINCY_-_L%27%C3%A9glise_et_la_Pi%C3%A8ce_d%27eau.jpg" } },
+      { nom: "Le château disparu et les allées", texte: "Bâti à partir de **1640**, le **château du Raincy** était entouré d’un immense parc. Il a disparu, mais son plan subsiste dans les allées de la ville, bordées de villas et de jardins arborés : à l’automne, souris et lérots gagnent les combles. Voir [lérot au grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/le-raincy/chateau.jpg', alt: "Gravure ancienne du château du Raincy", legende: "Les **allées** : villas arborées, combles à fermer.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "Le_Raincy,_Chateau.jpg" } },
+      { nom: "L’horloge de la gare", texte: "Une **horloge sculptée** orne la façade de la gare du **Raincy-Villemomble-Montfermeil**, desservie par le **RER E**. Autour, résidences et immeubles : caves, parkings et locaux à poubelles se traitent avec le syndic, sur tout le sous-sol.", photo: { src: '/villes/le-raincy/gare.jpg', alt: "L’horloge sculptée de la gare du Raincy-Villemomble-Montfermeil", legende: "La **gare** : résidences voisines, sous-sols à traiter.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Raincy_Villemomble_Montfermeil_-_Le_Raincy_(FR93)_-_2025-01-30_-_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats au Raincy (93340) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur au Raincy (93340) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans le jardin d’une villa du Plateau", x: "Traitement des terriers, compost fermé, bois surélevé." },
+      { t: "Des rats sous une maison ancienne", x: "Traitement des galeries, grilles sur les soupiraux." },
+      { t: "Des lérots dans les combles d’une villa", x: "Pièges adaptés, fermeture des accès en toiture." },
+      { t: "Des rongeurs dans une résidence près de la gare", x: "Traitement de la cave et du parking avec le syndic." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi au Raincy",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Villemomble](/deratisation/villemomble), [Livry-Gargan](/deratisation/livry-gargan), [Clichy-sous-Bois](/deratisation/clichy-sous-bois), [Gagny](/deratisation/gagny). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation au Raincy ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rats dans les jardins du Raincy ?", a: "Grands jardins, composts et vides sanitaires leur offrent abri et nourriture : bacs fermés, grilles sur les soupiraux et traitement des terriers." },
+    { q: "Que faire contre les lérots dans les combles ?", a: "Le lérot entre à l’automne par la toiture : pièges adaptés, puis fermeture des accès. C’est une espèce sauvage, pas un rat." },
+    { q: "Je suis propriétaire d’une villa : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite au Raincy ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93062', "Le Raincy"), insee93('93062', "Le Raincy"),  wiki93("Le Raincy", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}

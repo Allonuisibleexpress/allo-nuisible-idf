@@ -37,7 +37,7 @@ function Figure({ img }: { img: Img }) {
 }
 
 /* ── 1. L'essentiel en 7 points ── */
-export function RefonteEssentiel({ r, slug, nom, a, cp }: Ctx) {
+export function RefonteEssentiel({ r, slug, nom, a, cp, de }: Ctx) {
   const km = REPERES[slug]?.km
   // 27/11/2026 : article en minuscule en milieu de phrase (« le canal », « le Mont-Mesly »), sauf noms de communes (« La Varenne », « Le Perreux »), et pas de deux-points imbriqué
   const zones = r.quartiers.zones.slice(0, 3).map((z) => z.nom.replace(/\s*\(.*\)$/, '').replace(' : ', ', ').replace(/^(Le |La |Les |L’)(?!(Varenne|Kremlin|Perreux|Plessis|Lilas|Courneuve|Garenne|Queue|Bourget|Mureaux|Vésinet|Haÿ|Défense)\b)/, (m) => m.toLowerCase())).join(' ; ')
@@ -45,7 +45,7 @@ export function RefonteEssentiel({ r, slug, nom, a, cp }: Ctx) {
   const points = [
     `**Prix** : à partir de **120 € TTC** pour un appartement ${a} (${cp}), rats ou souris. Devis gratuit, donné avant l’intervention.`,
     km !== undefined && km > 0
-      ? `**Délai** : notre base de Saint-Maurice est à **${km.toLocaleString('fr-FR')} km** de ${nom}. Nous intervenons **7j/7**, souvent le jour même, **sans majoration** la nuit, le week-end ou les jours fériés.`
+      ? `**Délai** : notre base de Saint-Maurice est à **${km.toLocaleString('fr-FR')} km** ${de ?? `de ${nom}`}. Nous intervenons **7j/7**, souvent le jour même, **sans majoration** la nuit, le week-end ou les jours fériés.`
       : `**Délai** : nous sommes basés à Saint-Maurice et intervenons **7j/7**, souvent le jour même, **sans majoration** la nuit, le week-end ou les jours fériés.`,
     k ? '**Méthode** : diagnostic des entrées, postes d’appâtage **verrouillés** ou pièges, **rebouchage** des passages, puis visites de contrôle jusqu’à l’arrêt des consommations.'
       : '**Méthode** : on cherche d’abord par où passent les rongeurs, on pose des postes **sécurisés** ou des pièges, on **bouche** les accès et on revient contrôler.',
