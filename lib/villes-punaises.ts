@@ -3086,6 +3086,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "pantin",
+      "nom": "Pantin",
+      "a": "à Pantin",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Pantin (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Pantin : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Pantin, collée au nord-est de Paris et traversée par le canal de l’Ourcq, est une ville presque entièrement en appartements : Quatre-Chemins, Mairie-Hoche, Église, Petit Pantin et cité des Courtillières, avec un tiers de logements sociaux.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Aubervilliers",
+          "Bobigny",
+          "Le Pré-Saint-Gervais",
+          "Les Lilas"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-airbnb-location-courte-duree"
+      ],
+      "faq": [
+        {"q": "À Pantin, intervenez-vous dans les immeubles anciens en brique ?", "a": "Oui : planchers et boiseries passent à la vapeur sèche, la literie au froid, et les logements voisins sont vérifiés avec le syndic."},
+        ...FAQ_COMMUNE("à Pantin"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
