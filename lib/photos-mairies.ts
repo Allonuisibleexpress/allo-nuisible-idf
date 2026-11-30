@@ -181,4 +181,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'saint-denis': { src: '/mairies/saint-denis.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_St_Denis_Seine_St_Denis_4.jpg" },
   'aubervilliers': { src: '/mairies/aubervilliers.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Aubervilliers_5.jpg" },
   'noisy-le-grand': { src: '/mairies/noisy-le-grand.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Noisy_Grand_12.jpg" },
+  'drancy': { src: '/mairies/drancy.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Drancy_5.jpg" },
 }

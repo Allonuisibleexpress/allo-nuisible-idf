@@ -3028,6 +3028,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "drancy",
+      "nom": "Drancy",
+      "a": "à Drancy",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Drancy (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Drancy : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Drancy, au nord-est de Paris, partage ses neuf quartiers entre pavillons en meulière, cités-jardins des années 1920 et grands ensembles construits jusqu’aux années 1970 : six logements sur dix sont des appartements.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Bobigny",
+          "Le Blanc-Mesnil",
+          "Le Bourget",
+          "La Courneuve"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Drancy, traitez-vous les maisons en meulière ?", "a": "Oui : nous inspectons chaque chambre, puis traitons à la vapeur sèche les planchers et au froid la literie, sans abîmer le bâti ancien."},
+        ...FAQ_COMMUNE("à Drancy"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
