@@ -77,6 +77,12 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
   if (!liste.length) return []
   const avecKm = liste.map((v) => ({ ...v, km: km(slug, v.slug) })).sort((a, b) => a.km - b.km || a.nom.localeCompare(b.nom))
   const proches = avecKm.filter((v) => v.km < 999).slice(0, 5)
+  // 30/11/2026 (demande de l'utilisateur) : les 11e, 13e et 20e, arrondissements les plus proches de notre base de
+  // Saint-Maurice avec le 12e, sont liés depuis toutes les pages ville hors Paris
+  if (code !== '75') for (const s of ['paris-11', 'paris-13', 'paris-20']) {
+    const v = avecKm.find((x) => x.slug === s)
+    if (v && !proches.some((x) => x.slug === s)) proches.push(v)
+  }
   const pris = new Set(proches.map((v) => v.slug))
   // Rotation : 4 villes du 92 (sauf sur les pages du 92), puis 3 villes des autres départements hors 94 (le 94 est déjà très relié)
   const du92 = code === '92' ? [] : tourner(avecKm.filter((v) => v.code === '92' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), slug + basePath, 4)
