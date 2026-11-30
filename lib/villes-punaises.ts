@@ -3550,6 +3550,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "romainville",
+      "nom": "Romainville",
+      "a": "à Romainville",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Romainville (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Romainville : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Romainville, au bout de la colline de Belleville, est une ville d’appartements à près de quatre logements sur cinq : centre autour de l’église Saint-Germain-l’Auxerrois et de la mairie, quartiers sur les pentes vers Bobigny, anciennes carrières de gypse devenues la Corniche des forts, et la ligne 11 du métro à Romainville-Carnot depuis 2024.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Les Lilas",
+          "Bagnolet",
+          "Noisy-le-Sec",
+          "Montreuil"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-traitement-insecticide-appartement",
+          "detection-canine-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Romainville, contrôlez-vous les appartements voisins ?", "a": "Oui : avec l’accord du syndic ou du bailleur, les logements qui partagent un mur ou un plancher avec le vôtre sont vérifiés le jour même."},
+        ...FAQ_COMMUNE("à Romainville"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

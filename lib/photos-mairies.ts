@@ -194,4 +194,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'stains': { src: '/mairies/stains.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Stains_4.jpg" },
   'neuilly-sur-marne': { src: '/mairies/neuilly-sur-marne.jpg', credit: "Akiry", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Neuilly-sur-marne_-_mars_2015_-_hotel_de_ville.jpg" },
   'tremblay-en-france': { src: '/mairies/tremblay-en-france.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Tremblay_France_1.jpg" },
+  'romainville': { src: '/mairies/romainville.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Romainville_(FR93)_-_2021-04-25_-_2.jpg" },
 }
