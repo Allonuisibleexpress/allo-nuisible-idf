@@ -12256,3 +12256,291 @@ REFONTE_DERATISATION['les-lilas'] = {
   ],
   sources: [geo93('93045', "Les Lilas"),  wiki93("Les Lilas", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Bobigny (30/11/2026) ──
+REFONTE_DERATISATION['bobigny'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Les tours sur dalle du Chemin-Vert, la préfecture en gradins, l’ancien hôtel de ville de brique, la Bourse du travail et le parc de la Bergère au bord du canal de l’Ourcq : à Bobigny, préfecture de la Seine-Saint-Denis, les rats suivent le canal, les zones d’activité et les sous-sols des grands ensembles. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Bobigny (93000) : centre et dalles, Abreuvoir, Pont-de-Pierre, La Folie, Courtillières et Vignes",
+    paras: [
+      "Préfecture du département depuis 1968, Bobigny compte **56 927 habitants** (Insee, 2023) et **21 924 logements** ; moins d’un ménage sur quatre (**23,8 %**) possède son logement. D’après Wikipédia, les trois quarts des logements sont des appartements : la dératisation se décide avec un bailleur ou un syndic.",
+      "Wikipédia décrit une ville en trois bandes : au sud et à l’ouest, des **zones d’activité économique** comme les **Vignes**, bordées par le **canal de l’Ourcq** ; au centre, un habitat collectif dense de tours et de dalles autour de la mairie et de la préfecture ; au nord, des quartiers pavillonnaires. Pour une société de dératisation, trois terrains : berges et entrepôts, sous-sols sur dalle, jardins et vides sanitaires.",
+      "Nos techniciens rejoignent Bobigny depuis Saint-Maurice par l’A86 ou par la porte de Pantin. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit à Bobigny](/punaises-de-lit/bobigny). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "56 927", texte: "habitants (Insee, 2023), code postal 93000 : la préfecture du département.", source: insee93('93008', "Bobigny") },
+    { valeur: "21 924", texte: "logements (Insee, 2023) : parkings, caves et locaux à poubelles à protéger.", source: insee93('93008', "Bobigny") },
+    { valeur: "23,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, c’est au bailleur de faire dératiser.", source: insee93('93008', "Bobigny") },
+    { valeur: "75,3 %", texte: "des logements étaient des appartements en 2021 (Wikipédia) : un traitement efficace couvre tout le sous-sol de l’immeuble.", source: wiki93("Bobigny", "logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Bobigny : la ville quartier par quartier",
+    intro: "De quartier en quartier, Bobigny change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La dalle du Chemin-Vert", texte: "Le nouvel hôtel de ville, construit en **1974**, s’est installé au cœur du **Chemin-Vert**, grand ensemble de tours sur dalle. Sous la dalle, parkings, gaines et locaux à déchets forment un réseau continu : nous traitons tous les niveaux avec le gestionnaire, postes verrouillés et portes contrôlées.", photo: { src: '/villes/bobigny/chemin-vert.jpg', alt: "Les tours de la dalle du Chemin-Vert à Bobigny", legende: "La **dalle du Chemin-Vert** : parkings et locaux à déchets sous les tours.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Dalle_Chemin_Vert_-_Bobigny_(FR93)_-_2022-08-06_-_1.jpg" } },
+      { nom: "La préfecture et le centre administratif", texte: "Inaugurée en **1971**, la **préfecture** domine un quartier d’administrations, de commerces et de logements. Restauration collective, cuisines et réserves demandent un plan de postes suivi, avec registre et attestation. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/bobigny/prefecture.jpg', alt: "Le bâtiment en gradins de la préfecture de la Seine-Saint-Denis à Bobigny", legende: "La **préfecture** : cuisines et réserves du centre administratif.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "H%C3%B4tel_Pr%C3%A9fecture_Seine_Saint_Denis_-_Bobigny_(FR93)_-_2025-01-25_-_1.jpg" } },
+      { nom: "L’ancien hôtel de ville et le vieux bourg", texte: "De brique et de pierre, l’**ancien hôtel de ville**, élevé entre 1875 et 1899, rappelle le bourg maraîcher. Autour, maisons de ville et petits immeubles anciens ont des caves aux murs fissurés : la souris y entre par les passages de tuyaux, que nous colmatons après la pose de pièges.", photo: { src: '/villes/bobigny/ancienne-mairie.jpg', alt: "L’ancien hôtel de ville de Bobigny, de brique et de pierre", legende: "L’**ancien hôtel de ville** : caves anciennes du vieux bourg.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ancien_H%C3%B4tel_Ville_Bobigny_10.jpg" } },
+      { nom: "La Bourse du travail et ses abords", texte: "Construite de **1973 à 1976**, la **Bourse départementale du travail** s’organise autour d’une place. Les locaux techniques des équipements publics se protègent comme ceux des immeubles : grilles d’aération en bon état, portes fermées, poubelles sur socle.", photo: { src: '/villes/bobigny/bourse-travail.jpg', alt: "La coque blanche de la Bourse du travail de Bobigny", legende: "La **Bourse du travail** : locaux techniques à garder fermés.", credit: "Torres1986", licence: "CC BY-SA 4.0", page: W + "Bourse_du_travail_de_Bobigny.jpg" } },
+      { nom: "Le parc de la Bergère et le canal", texte: "Le **parc départemental de la Bergère** longe le **canal de l’Ourcq**. Le **surmulot** vit près de l’eau et remonte vers les résidences voisines par les réseaux d’eaux pluviales ; le pain laissé aux canards le nourrit aussi. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/bobigny/bergere.jpg', alt: "Les pelouses du parc départemental de la Bergère à Bobigny", legende: "Le **parc de la Bergère** : berges du canal, territoire du surmulot.", credit: "Torres1986", licence: "CC BY-SA 4.0", page: W + "Parc_d%C3%A9partemental_de_la_Berg%C3%A8re.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Bobigny (93000) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Bobigny (93000) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au parking d’une tour du Chemin-Vert", x: "Traitement de tous les niveaux avec le gestionnaire, postes verrouillés, contrôle des portes des locaux à déchets." },
+      { t: "Des souris dans une maison du vieux bourg", x: "Recherche des passages autour des tuyaux, pièges, colmatage à la laine d’acier." },
+      { t: "Des rats dans un entrepôt des Vignes", x: "Plan de postes autour du bâtiment, rebouchage des bas de portes, registre pour l’exploitant." },
+      { t: "Des rongeurs dans une résidence au bord du canal", x: "Traitement des terriers des espaces verts, grilles sur les regards d’eaux pluviales." },
+      { t: "Un jardin pavillonnaire au nord de la ville", x: "Traitement des galeries, vide sanitaire grillagé, compost en bac fermé." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Bobigny",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Pantin](/deratisation/pantin), [Aulnay-sous-Bois](/deratisation/aulnay-sous-bois), [Les Lilas](/deratisation/les-lilas), [Paris 19e](/deratisation/paris-19). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Bobigny ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le canal de l’Ourcq amène-t-il des rats à Bobigny ?", a: "Le surmulot vit près de l’eau et circule par les réseaux d’eaux pluviales : les résidences et entrepôts proches du canal sont les plus exposés." },
+    { q: "Les immeubles sur dalle sont-ils plus difficiles à traiter ?", a: "Parkings, gaines et locaux à déchets communiquent sous la dalle : il faut traiter tous les niveaux en même temps, avec le gestionnaire." },
+    { q: "Je suis locataire dans une tour : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Bobigny ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93008', "Bobigny"), insee93('93008', "Bobigny"),  wiki93("Bobigny", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Aulnay-sous-Bois (30/11/2026) ──
+REFONTE_DERATISATION['aulnay-sous-bois'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Saint-Sulpice au cœur du Vieux Pays, la demeure Gainville dans le parc des Cygnes, la gare du RER B, le parc du Sausset et les berges du canal de l’Ourcq : à Aulnay-sous-Bois, ville de pavillons, de grands ensembles et de zones industrielles, les rongeurs changent d’habitudes d’un quartier à l’autre. Nous traitons chaque secteur selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Aulnay-sous-Bois (93600) : Vieux Pays, Rose-des-Vents, Mille-Mille, Chanteloup, Gare et Nonneville",
+    paras: [
+      "À 8 km de Roissy, Aulnay-sous-Bois compte **87 599 habitants** (Insee, 2023), **33 235 logements** et **31 721 ménages** ; **45,1 %** des ménages possèdent leur logement. Les maisons y tiennent une place bien plus grande que dans les communes au contact de Paris.",
+      "D’après le site de la ville cité par Wikipédia, le territoire se répartit en **44 %** de zones pavillonnaires, **30 %** de zones industrielles et **15 %** de parcs. Au nord, les grands ensembles de la **Rose-des-Vents** et des **Mille-Mille** ; au centre, le **Vieux Pays** ; au sud, les pavillons de **Chanteloup**, du **Centre-Gare** et de **Nonneville**. Pour une société de dératisation, autant de méthodes.",
+      "Nos techniciens rejoignent Aulnay-sous-Bois depuis Saint-Maurice par l’A86 et l’A3. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Aulnay-sous-Bois](/punaises-de-lit/aulnay-sous-bois). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "87 599", texte: "habitants (Insee, 2023), code postal 93600.", source: insee93('93005', "Aulnay-sous-Bois") },
+    { valeur: "45,1 %", texte: "des ménages sont propriétaires (Insee, 2023) : maisons et jardins sont à leur charge.", source: insee93('93005', "Aulnay-sous-Bois") },
+    { valeur: "44 %", texte: "du territoire en zones pavillonnaires (Wikipédia) : vides sanitaires, abris de jardin et composts à surveiller.", source: wiki93("Aulnay-sous-Bois", "géographie, quartiers") },
+    { valeur: "30 %", texte: "du territoire en zones industrielles (Wikipédia) : entrepôts et quais de chargement à protéger.", source: wiki93("Aulnay-sous-Bois", "géographie, quartiers") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Aulnay-sous-Bois : la ville quartier par quartier",
+    intro: "De quartier en quartier, Aulnay-sous-Bois change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux Pays et Saint-Sulpice", texte: "Bâtie au **XIIe siècle**, l’**église Saint-Sulpice** est le cœur du **Vieux Pays**, avec sa ferme et ses maisons de village. Caves voûtées, murs de pierre et dépendances laissent passer la souris : nous cherchons chaque fente, posons des pièges et rebouchons à la laine d’acier et au mortier.", photo: { src: '/villes/aulnay-sous-bois/saint-sulpice.jpg', alt: "L’église Saint-Sulpice du Vieux Pays d’Aulnay-sous-Bois", legende: "Le **Vieux Pays** : caves et murs anciens, souris dans les fentes.", credit: "Reinhardhauke", licence: "CC BY-SA 3.0", page: W + "Aulnay-sous-Bois_Saint-Sulpice_1.JPG" } },
+      { nom: "La demeure Gainville et le parc des Cygnes", texte: "Dans le **parc des Cygnes**, la **demeure Gainville**, du XVIIe siècle, passe pour la plus vieille maison d’Aulnay. Bassin, canards et promeneurs : le pain jeté au sol attire les rats la nuit. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/aulnay-sous-bois/gainville.jpg', alt: "La demeure Gainville dans le parc des Cygnes à Aulnay-sous-Bois", legende: "La **demeure Gainville** : parc et bassin, pain à ne pas jeter.", credit: "Suaudeau", licence: "CC BY-SA 3.0", page: W + "Aulnay-sous-Bois,_Demeure_Gainville.jpg" } },
+      { nom: "La gare et les pavillons du sud", texte: "Ouverte en **1875**, la **gare d’Aulnay** a fait grandir les quartiers pavillonnaires du sud. Ces maisons ont vides sanitaires, garages et abris de jardin : nous traitons les terriers et fermons les soupiraux par des grilles. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/aulnay-sous-bois/gare.jpg', alt: "Le bâtiment de la gare d’Aulnay-sous-Bois", legende: "La **gare d’Aulnay** : pavillons du sud, vides sanitaires à griller.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Aulnay_Bois_-_Aulnay-sous-Bois_(FR93)_-_2022-08-20_-_1.jpg" } },
+      { nom: "Le parc du Sausset et les cités du nord", texte: "À cheval sur Aulnay et Villepinte, le **parc du Sausset** couvre 200 hectares, le deuxième du département selon Wikipédia. Il borde la **Rose-des-Vents** : dans ces immeubles, caves et vide-ordures se traitent avec le bailleur, sur tout le sous-sol, sans quoi les rats passent d’une cage d’escalier à l’autre.", photo: { src: '/villes/aulnay-sous-bois/sausset.jpg', alt: "Les pelouses du parc départemental du Sausset", legende: "Le **parc du Sausset** : cités voisines, caves à traiter avec le bailleur.", credit: "Caroline Léna Becker", licence: "CC BY 3.0", page: W + "Parc_du_Sausset_01.jpg" } },
+      { nom: "Le canal de l’Ourcq", texte: "Au sud-est, le **canal de l’Ourcq** longe la ville vers Livry-Gargan. Wikipédia rappelle aussi que la **Morée**, petite rivière, a été enterrée au XXe siècle : l’eau circule désormais en souterrain, et le surmulot avec elle. Les maisons riveraines gardent leurs regards et leurs siphons en bon état.", photo: { src: '/villes/aulnay-sous-bois/canal.jpg', alt: "Le canal de l’Ourcq bordé de peupliers à Aulnay-sous-Bois", legende: "Le **canal de l’Ourcq** : berges et réseaux, territoire du surmulot.", credit: "Freddyz", licence: "Domaine public", page: W + "Canal_de_l%27Ourcq_Aulnay-sous-Bois.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Aulnay-sous-Bois (93600) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Aulnay-sous-Bois (93600) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans une maison du Vieux Pays", x: "Pièges, recherche des fentes dans les murs de pierre, rebouchage au mortier." },
+      { t: "Des rats sous un pavillon de Chanteloup", x: "Traitement des galeries, grilles sur les soupiraux, vérification du vide sanitaire." },
+      { t: "Des rongeurs à la Rose-des-Vents", x: "Intervention sur tout le sous-sol avec le bailleur, vide-ordures compris." },
+      { t: "Des rats dans un entrepôt de zone industrielle", x: "Plan de postes autour du bâtiment, bas de portes et quais à fermer, registre pour l’exploitant." },
+      { t: "Un rat dans le compost d’un jardin de Nonneville", x: "Bac fermé, traitement des galeries, pas de restes cuits au compost." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Aulnay-sous-Bois",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Livry-Gargan](/deratisation/livry-gargan), [Bobigny](/deratisation/bobigny), [Montreuil](/deratisation/montreuil). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Aulnay-sous-Bois ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rats dans les quartiers pavillonnaires d’Aulnay ?", a: "Jardins, composts, abris de bois et vides sanitaires leur offrent nourriture et abri. Le traitement des terriers va de pair avec la fermeture des accès sous la maison." },
+    { q: "Une entreprise de zone industrielle doit-elle faire dératiser ?", a: "Toute activité qui stocke ou manipule des denrées doit maîtriser les nuisibles : un plan de postes suivi, avec registre, répond à cette exigence." },
+    { q: "Je suis locataire à la Rose-des-Vents : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Signalez les rats par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Aulnay-sous-Bois ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93005', "Aulnay-sous-Bois"), insee93('93005', "Aulnay-sous-Bois"),  wiki93("Aulnay-sous-Bois", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Livry-Gargan (30/11/2026) ──
+REFONTE_DERATISATION['livry-gargan'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Le lac de Sévigné et ses eaux pluviales, le château de la Forêt, le parc de la mairie et ses saules, la gare de Gargan sur la ligne du T4 et le souvenir de l’abbaye : à Livry-Gargan, ville de pavillons et de parcs entre le canal de l’Ourcq et les coteaux, les rongeurs vivent au jardin autant qu’à la cave. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Livry-Gargan (93190) : vieux Livry, Gargan, centre, coteaux de l’Aulnoye et lac de Sévigné",
+    paras: [
+      "À 12 km de Paris, Livry-Gargan compte **47 228 habitants** (Insee, 2023) et **18 797 ménages**, dont **52,5 %** sont propriétaires de leur logement : plus d’un ménage sur deux. Sur **7,4 km²**, c’est l’une des villes les plus étendues des environs de Paris, selon Wikipédia.",
+      "D’après Wikipédia, la ville s’est formée autour du **vieux Livry**, né de l’abbaye fondée en 1186, et du quartier de **Gargan**, créé à la fin du XIXe siècle. Elle s’étire du **canal de l’Ourcq** aux **coteaux de l’Aulnoye**, dont le sous-sol a été creusé par d’anciennes **carrières de gypse**, et près de **22 %** de son territoire est en espaces verts. Pour une société de dératisation : jardins, vides sanitaires et réseaux d’eaux pluviales d’abord.",
+      "Nos techniciens rejoignent Livry-Gargan depuis Saint-Maurice par l’A86 et l’ex-nationale 3. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au tarif habituel.",
+      "Pour la même ville : [punaises de lit à Livry-Gargan](/punaises-de-lit/livry-gargan). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "47 228", texte: "habitants (Insee, 2023), code postal 93190.", source: insee93('93046', "Livry-Gargan") },
+    { valeur: "52,5 %", texte: "des ménages sont propriétaires (Insee, 2023) : la dératisation de la maison et du jardin est à leur charge.", source: insee93('93046', "Livry-Gargan") },
+    { valeur: "22 %", texte: "du territoire en espaces verts (Wikipédia) : parcs, jardins et zones humides où les rongeurs creusent.", source: wiki93("Livry-Gargan", "géographie, quartiers") },
+    { valeur: "1186", texte: "fondation de l’abbaye autour de laquelle est né le vieux Livry (Wikipédia) : un bâti ancien aux caves de pierre.", source: wiki93("Livry-Gargan", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Livry-Gargan : la ville quartier par quartier",
+    intro: "De quartier en quartier, Livry-Gargan change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le lac de Sévigné et le ru du Rouailler", texte: "Devenu bassin de rétention, le **lac de Sévigné** est relié par le **ru du Rouailler**, canalisé, au réseau d’eaux pluviales qui rejoint le canal de l’Ourcq, d’après Wikipédia. Le surmulot suit ces réseaux : les maisons voisines gardent regards et siphons en bon état, et nous traitons les terriers des berges.", photo: { src: '/villes/livry-gargan/lac-sevigne.jpg', alt: "Vue panoramique du lac de Sévigné à Livry-Gargan", legende: "Le **lac de Sévigné** : réseau d’eaux pluviales, chemin du surmulot.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Livry-Gargan_panorama_lac_Sevigne.jpg" } },
+      { nom: "Le château de la Forêt et le centre", texte: "Construit en **1864** dans le style Louis XIII, le **château de la Forêt** est entouré des pavillons du centre. Garages, abris de jardin et vides sanitaires y sont les points d’entrée : grilles sur les soupiraux et traitement des galeries. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/livry-gargan/chateau-foret.jpg', alt: "Le château de la Forêt à Livry-Gargan", legende: "Le **château de la Forêt** : pavillons du centre, vides sanitaires à fermer.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_For%C3%AAt_-_Livry_Gargan_-_2020-08-22_-_8.jpg" } },
+      { nom: "Le parc de la mairie", texte: "Saules pleureurs, bassin et pelouses : le **parc de la mairie** fait partie des zones humides de la ville. Les canards y attirent le pain des promeneurs, et le pain attire les rats. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/livry-gargan/parc-mairie.jpg', alt: "Le bassin et les saules du parc de la mairie de Livry-Gargan", legende: "Le **parc de la mairie** : bassin et pain jeté, rats à la tombée du jour.", credit: "Marianna", licence: "CC BY-SA 2.5", page: W + "Livry-Gargan_Parc_de_la_mairie.jpg" } },
+      { nom: "La gare de Gargan", texte: "Sur l’ancienne ligne des Coquetiers, le **tram-train T4** dessert la **gare de Gargan**, au cœur du quartier né à la fin du XIXe siècle. Talus ferroviaires et immeubles voisins : nous protégeons caves et locaux à poubelles, et conseillons des bacs à couvercle.", photo: { src: '/villes/livry-gargan/gare-gargan.jpg', alt: "Le tram-train T4 en gare de Gargan à Livry-Gargan", legende: "La **gare de Gargan** : talus et immeubles voisins.", credit: "Oxam Hartog", licence: "CC BY-SA 2.5", page: W + "U_25500_Gargan_station_01.jpg" } },
+      { nom: "Le vieux Livry et l’abbaye", texte: "Sur cette gravure ancienne, la **maison seigneuriale** de l’abbaye Notre-Dame de Livry. Le vieux Livry garde quelques maisons anciennes aux caves de pierre : la souris y entre par les joints dégradés, que nous rebouchons après la pose de pièges. Voir [rat dans le compost](/blog/rat-compost) pour les jardins.", photo: { src: '/villes/livry-gargan/abbaye.jpg', alt: "Gravure ancienne de la maison seigneuriale de l’abbaye de Livry", legende: "Le **vieux Livry** : maisons anciennes, joints de pierre à reboucher.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "La_maison_seigneuriale_de_Livry.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Livry-Gargan (93190) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Livry-Gargan (93190) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats sous un pavillon près du lac de Sévigné", x: "Traitement des terriers, vérification des regards, grilles sur les soupiraux." },
+      { t: "Des souris dans une maison du vieux Livry", x: "Pièges, rebouchage des joints de pierre et des passages de tuyaux." },
+      { t: "Un rat dans le compost d’un jardin des coteaux", x: "Bac fermé, traitement des galeries, pas de restes cuits au compost." },
+      { t: "Des rongeurs dans un immeuble près de la gare de Gargan", x: "Traitement de la cave et du local à poubelles avec le syndic." },
+      { t: "Un commerce de bouche du centre", x: "Plan de postes, registre et attestation pour les contrôles d’hygiène." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Livry-Gargan",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Aulnay-sous-Bois](/deratisation/aulnay-sous-bois), [Bobigny](/deratisation/bobigny), [Montreuil](/deratisation/montreuil). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Livry-Gargan ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les anciennes carrières de gypse attirent-elles les rats ?", a: "Les rats ne vivent pas dans les carrières, mais dans les jardins, vides sanitaires et réseaux d’eaux pluviales des maisons. Ce sont ces accès qu’il faut fermer." },
+    { q: "Pourquoi des rats près des parcs et du lac ?", a: "L’eau et le pain laissé aux oiseaux les attirent ; les jardins voisins leur offrent des abris. Ne rien laisser au sol et fermer les composts." },
+    { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Livry-Gargan ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93046', "Livry-Gargan"), insee93('93046', "Livry-Gargan"),  wiki93("Livry-Gargan", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Épinay-sur-Seine (30/11/2026) ──
+REFONTE_DERATISATION['epinay-sur-seine'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Saint-Médard et le bourg ancien, l’hôtel de ville dans l’ancien hôtel seigneurial, Notre-Dame-des-Missions, les tours d’Orgemont sur la ligne du T8 et les berges de Seine : à Épinay-sur-Seine, ville de fleuve et de grands ensembles, le rat longe l’eau et les réseaux. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Épinay-sur-Seine (93800) : centre-ville, Orgemont, La Source-Les Presles, Écondeaux, La Briche et Cygne d’Enghien",
+    paras: [
+      "Sur un méandre de la Seine, Épinay-sur-Seine compte **52 833 habitants** (Insee, 2023), **21 816 logements** et **20 368 ménages** ; un ménage sur trois (**33,9 %**) possède son logement. Avec plus de **11 500 habitants au km²**, la ville vit en immeubles, autour de caves, de parkings et de locaux à poubelles partagés.",
+      "Wikipédia y décrit sept quartiers, du **centre-ville** dense, en profonde rénovation, aux cités d’**Orgemont**, de **La Source** et des **Presles**, avec des zones pavillonnaires et la cité-jardin **Blumenthal**. La ville est bordée par la **Seine** et traversée par le **ru d’Enghien**, canalisé pour l’essentiel. Pour une société de dératisation : berges, réseaux et sous-sols des grands ensembles.",
+      "Nos techniciens rejoignent Épinay-sur-Seine depuis Saint-Maurice par l’A86. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Épinay-sur-Seine](/punaises-de-lit/epinay-sur-seine). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "52 833", texte: "habitants (Insee, 2023), code postal 93800.", source: insee93('93031', "Épinay-sur-Seine") },
+    { valeur: "21 816", texte: "logements (Insee, 2023) : caves, parkings et locaux à déchets à protéger.", source: insee93('93031', "Épinay-sur-Seine") },
+    { valeur: "33,9 %", texte: "des ménages sont propriétaires (Insee, 2023) : en location, le bailleur fait dératiser.", source: insee93('93031', "Épinay-sur-Seine") },
+    { valeur: "14,2 km", texte: "de long pour le ru d’Enghien, canalisé pour l’essentiel jusqu’à la Seine (Wikipédia) : un réseau souterrain où circule le surmulot.", source: wiki93("Épinay-sur-Seine", "géographie, hydrographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Épinay-sur-Seine : la ville quartier par quartier",
+    intro: "De quartier en quartier, Épinay-sur-Seine change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Médard et le bourg ancien", texte: "Élevée en **1743**, l’**église Saint-Médard** garde le souvenir du bourg ancien. Les maisons et petits immeubles qui l’entourent ont des caves anciennes : la souris y entre par les joints et les passages de tuyaux, que nous colmatons après la pose de pièges.", photo: { src: '/villes/epinay-sur-seine/saint-medard.jpg', alt: "La façade et le clocher de l’église Saint-Médard d’Épinay-sur-Seine", legende: "**Saint-Médard** : caves anciennes du bourg, passages à colmater.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_M%C3%A9dard_-_%C3%89pinay-sur-Seine_(FR93)_-_2020-05-29_-_1.jpg" } },
+      { nom: "L’hôtel de ville et le centre rénové", texte: "Depuis **1908**, la mairie occupe l’ancien hôtel seigneurial du fief d’Ormesson. Le centre qui l’entoure, urbanisé dans les années 1960 à 1980, est en profonde rénovation : les chantiers dérangent les colonies, qui cherchent de nouveaux abris dans les sous-sols voisins. Nous protégeons caves et parkings pendant les travaux.", photo: { src: '/villes/epinay-sur-seine/hotel-ville.jpg', alt: "L’hôtel de ville d’Épinay-sur-Seine, ancien hôtel seigneurial", legende: "L’**hôtel de ville** : centre en chantier, sous-sols voisins à protéger.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "H%C3%B4tel_ville_%C3%89pinay_Seine_3.jpg" } },
+      { nom: "Notre-Dame-des-Missions et l’avenue Joffre", texte: "Sur cette carte postale ancienne, la façade de **Notre-Dame-des-Missions**, entre style annamite et Art déco selon Wikipédia. Autour, maisons et jardins : abris de bois, composts et vides sanitaires sont les points à surveiller. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/epinay-sur-seine/missions.jpg', alt: "Carte postale ancienne de l’église Notre-Dame-des-Missions à Épinay-sur-Seine", legende: "**Notre-Dame-des-Missions** : maisons et jardins, composts à fermer.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "%C3%89pinay-sur-Seine.Notre-Dame-des-Missions.jpg" } },
+      { nom: "Orgemont et les grands ensembles", texte: "Desservies par le **tramway T8** depuis 2014, les tours d’**Orgemont** forment l’un des grands ensembles de la ville. Caves, vide-ordures et locaux à poubelles se traitent avec le bailleur, sur tout le sous-sol, sans quoi les rats passent d’une cage d’escalier à l’autre.", photo: { src: '/villes/epinay-sur-seine/orgemont.jpg', alt: "Les tours d’Orgemont le long du tramway à Épinay-sur-Seine", legende: "**Orgemont** : caves et vide-ordures à traiter avec le bailleur.", credit: "AirScott", licence: "CC BY-SA 4.0", page: W + "Epinay-sur-Seine_-_Orgemont_-_2.jpg" } },
+      { nom: "Les berges de Seine", texte: "Sans voie routière sur ses rives, Épinay a l’un des plus longs linéaires de **berges préservées**, d’après Wikipédia. Le surmulot vit au bord de l’eau ; il remonte vers les résidences riveraines par les réseaux d’eaux pluviales. Pain et restes de pique-nique au sol l’attirent : poubelles fermées et grilles sur les regards.", photo: { src: '/villes/epinay-sur-seine/berges.jpg', alt: "La promenade des berges de Seine à Épinay-sur-Seine", legende: "Les **berges de Seine** : territoire du surmulot, réseaux à surveiller.", credit: "VVVCFFrance", licence: "CC BY-SA 4.0", page: W + "Promenade_d%27Epinay_en_amont_du_pont_d%27Epinay.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Épinay-sur-Seine (93800) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Épinay-sur-Seine (93800) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une résidence au bord de la Seine", x: "Traitement des terriers des espaces verts, grilles sur les regards d’eaux pluviales." },
+      { t: "Des rongeurs à Orgemont", x: "Intervention sur tout le sous-sol avec le bailleur, vide-ordures compris." },
+      { t: "Des souris dans une maison près de Saint-Médard", x: "Pièges, recherche des passages de tuyaux, colmatage à la laine d’acier." },
+      { t: "Des rats dans le parking d’un immeuble du centre en travaux", x: "Postes verrouillés, contrôle des portes et des gaines pendant le chantier." },
+      { t: "Un rat dans le jardin d’une maison de la cité-jardin", x: "Traitement des galeries, compost en bac fermé, abri de bois surélevé." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Épinay-sur-Seine",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Gennevilliers](/deratisation/gennevilliers), [Bobigny](/deratisation/bobigny), [Pantin](/deratisation/pantin). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Épinay-sur-Seine ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine amène-t-elle des rats à Épinay ?", a: "Le surmulot vit près de l’eau et circule par les réseaux d’eaux pluviales : les résidences riveraines des berges et du ru d’Enghien sont les plus exposées." },
+    { q: "Les travaux du centre-ville font-ils sortir les rats ?", a: "Les chantiers dérangent les colonies, qui cherchent d’autres abris : caves et parkings voisins doivent être bien fermés pendant les travaux." },
+    { q: "Je suis locataire à Orgemont : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Signalez les rats par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Épinay-sur-Seine ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93031', "Épinay-sur-Seine"), insee93('93031', "Épinay-sur-Seine"),  wiki93("Épinay-sur-Seine", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
