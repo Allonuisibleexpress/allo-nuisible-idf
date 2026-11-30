@@ -3115,6 +3115,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "bobigny",
+      "nom": "Bobigny",
+      "a": "à Bobigny",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Bobigny (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Bobigny : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Bobigny, préfecture de la Seine-Saint-Denis au bord du canal de l’Ourcq, réunit les tours sur dalle du centre-ville, les grands ensembles de l’Abreuvoir et du Pont-de-Pierre, et des quartiers pavillonnaires : trois logements sur quatre sont des appartements.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Drancy",
+          "Pantin",
+          "Bondy",
+          "Noisy-le-Sec"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Bobigny, intervenez-vous dans les tours du centre-ville ?", "a": "Oui : nous traitons le logement touché et vérifions ceux qui l’entourent, avec l’accord du bailleur ou du syndic."},
+        ...FAQ_COMMUNE("à Bobigny"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
