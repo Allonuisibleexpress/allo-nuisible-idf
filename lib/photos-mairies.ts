@@ -229,4 +229,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'osny': { src: '/mairies/osny.jpg', credit: 'P.poschadel', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Osny_(95),_ch%C3%A2teau_de_Grouchy,_fa%C3%A7ade_m%C3%A9ridionale.jpg' },
   'jouy-le-moutier': { src: '/mairies/jouy-le-moutier.jpg', credit: 'P.poschadel', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Jouy-le-Moutier_(95),_mairie,_Grande_rue.jpg' },
   'saint-leu-la-foret': { src: '/mairies/saint-leu-la-foret.jpg', credit: 'Clicsouris', licence: 'CC BY-SA 2.5', page: 'https://commons.wikimedia.org/wiki/File:Saint-Leu-la-Foret_-_Mairie_02.jpg' },
+  'vaureal': { src: '/mairies/vaureal.jpg', credit: 'P.poschadel', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Vaur%C3%A9al_(95),_h%C3%B4tel_de_ville,_fa%C3%A7ades_sud_et_ouest_sur_l%27avenue_Gandhi.jpg' },
 }

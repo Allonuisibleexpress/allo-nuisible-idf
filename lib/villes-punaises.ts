@@ -4768,6 +4768,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "vaureal",
+      "nom": "Vauréal",
+      "a": "à Vauréal",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Vauréal (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Vauréal : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Vauréal, sur la rive droite de l’Oise, relie un Village de maisons de pierre au bord de la rivière à neuf quartiers bâtis sur le plateau depuis les années 1980 (Toupets, Boulingrin, Moissons…), séparés par des coteaux boisés.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec un an de garantie."
+      ],
+      "proches": [
+          "Cergy",
+          "Jouy-le-Moutier",
+          "Éragny-sur-Oise",
+          "Osny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Vauréal, intervenez-vous au Village comme dans les quartiers du plateau ?", "a": "Oui : maisons de pierre du Village comme pavillons des Toupets, des Groues ou des Moissons, toutes les chambres sont inspectées."},
+        ...FAQ_COMMUNE("à Vauréal"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
