@@ -5096,6 +5096,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Les pavillons du Blanc-Mesnil sont-ils exposés aux rats ?", "a": "Jardins, composts et vides sanitaires attirent rats et souris : bacs fermés, grilles sur les soupiraux et traitement des terriers."},
         ...FAQ_COMMUNE("au Blanc-Mesnil"),
       ]
+    },
+  {
+      "slug": "saint-ouen-sur-seine",
+      "nom": "Saint-Ouen-sur-Seine",
+      "a": "à Saint-Ouen-sur-Seine",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Saint-Ouen-sur-Seine (93), rats et souris",
+      "description": "Rats et souris à Saint-Ouen-sur-Seine : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Saint-Ouen-sur-Seine, entre la Seine et le périphérique, est une ville d’immeubles : Vieux Saint-Ouen près du château, marché aux puces autour de la rue des Rosiers, écoquartier des Docks bâti sur d’anciennes friches. Le surmulot suit le fleuve et les réseaux, la souris les immeubles anciens.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Seine",
+          "Allées et réserves des Puces",
+          "Caves des immeubles anciens",
+          "Parkings de l’écoquartier des Docks"
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Clichy",
+          "Paris 17e",
+          "Paris 18e"
+      ],
+      "guides": [
+          "restaurant-plan-lutte-nuisibles",
+          "rat-dans-les-murs-cloisons",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Les Puces de Saint-Ouen attirent-elles les rats ?", "a": "Les déchets et les réserves des stands les nourrissent et les abritent : les immeubles voisins ferment leurs locaux à poubelles et leurs caves."},
+        ...FAQ_COMMUNE("à Saint-Ouen-sur-Seine"),
+      ]
+    },
+  {
+      "slug": "sevran",
+      "nom": "Sevran",
+      "a": "à Sevran",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Sevran (93), rats et souris",
+      "description": "Rats et souris à Sevran : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Sevran, bâtie sur les rives de la Morée aujourd’hui canalisée, loge un habitant sur trois en maison : centre autour de Saint-Martin, Beaudottes et Rougemont, Freinville, quartier Perrin au bord du canal de l’Ourcq, parc forestier de la Poudrerie. Le rat suit le canal et les réseaux, la souris les jardins.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges du canal de l’Ourcq",
+          "Jardins des quartiers pavillonnaires",
+          "Lisière du parc de la Poudrerie",
+          "Sous-sols des grands ensembles"
+      ],
+      "proches": [
+          "Aulnay-sous-Bois",
+          "Livry-Gargan",
+          "Villepinte",
+          "Tremblay-en-France"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "Le parc de la Poudrerie amène-t-il des rongeurs ?", "a": "À l’automne, mulots et souris cherchent un abri dans les maisons de lisière : fermer garages, combles et passages de tuyaux avant l’hiver."},
+        ...FAQ_COMMUNE("à Sevran"),
+      ]
+    },
+  {
+      "slug": "bondy",
+      "nom": "Bondy",
+      "a": "à Bondy",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Bondy (93), rats et souris",
+      "description": "Rats et souris à Bondy : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Bondy est coupée d’est en ouest par le canal de l’Ourcq et l’ancienne nationale 3 : au nord, les grands ensembles ; au sud, les lotissements de brique et de meulière, la gare et le centre-bourg. Le surmulot suit le canal, la souris les pavillons et les caves.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges du canal de l’Ourcq",
+          "Sous-sols des grands ensembles du nord",
+          "Jardins des pavillons du sud",
+          "Talus de la voie ferrée"
+      ],
+      "proches": [
+          "Bobigny",
+          "Drancy",
+          "Rosny-sous-Bois",
+          "Les Pavillons-sous-Bois"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "rat-mode-de-vie",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Le canal de l’Ourcq amène-t-il des rats à Bondy ?", "a": "Le surmulot vit près de l’eau et circule par les réseaux : les immeubles et maisons proches du canal surveillent caves, regards et locaux à poubelles."},
+        ...FAQ_COMMUNE("à Bondy"),
+      ]
+    },
+  {
+      "slug": "rosny-sous-bois",
+      "nom": "Rosny-sous-Bois",
+      "a": "à Rosny-sous-Bois",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Rosny-sous-Bois (93), rats et souris",
+      "description": "Rats et souris à Rosny-sous-Bois : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Rosny-sous-Bois occupe un creux entre les plateaux d’Avron et de Romainville : centre ancien autour de Sainte-Geneviève, grands ensembles des Marnaudes et de Bois-Perrier, pavillons sur les pentes. Rats et souris passent des jardins et des talus aux sous-sols.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons des pentes",
+          "Caves et parkings des grands ensembles",
+          "Abords des gares du RER E",
+          "Lisière du plateau d’Avron"
+      ],
+      "proches": [
+          "Montreuil",
+          "Fontenay-sous-Bois",
+          "Bondy",
+          "Villemomble"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-dans-les-murs-cloisons",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Les pavillons des pentes de Rosny sont-ils exposés ?", "a": "Jardins, talus et vides sanitaires attirent rats et souris : bacs fermés, grilles sur les soupiraux et traitement des terriers."},
+        ...FAQ_COMMUNE("à Rosny-sous-Bois"),
+      ]
+    },
+  {
+      "slug": "la-courneuve",
+      "nom": "La Courneuve",
+      "a": "à La Courneuve",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à La Courneuve (93), rats et souris",
+      "description": "Rats et souris à La Courneuve : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "La Courneuve, ancien village de maraîchers aux portes nord de Paris, est découpée par l’A1, l’A86 et les voies ferrées : centre-ville, Quatre-Routes, cité des 4000, Six-Routes, quartier de la Gare, et au nord le parc Georges-Valbon. Le rat suit les talus et les réseaux, la souris les immeubles.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Sous-sols des grands ensembles",
+          "Talus des voies ferrées et des autoroutes",
+          "Commerces des Quatre-Routes",
+          "Lisière du parc Georges-Valbon"
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Aubervilliers",
+          "Drancy",
+          "Le Bourget"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "restaurant-plan-lutte-nuisibles",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Le parc Georges-Valbon amène-t-il des rats ?", "a": "Les étangs et les pique-niques attirent les rongeurs en lisière : les immeubles voisins gardent leurs caves et locaux à poubelles fermés."},
+        ...FAQ_COMMUNE("à La Courneuve"),
+      ]
     }
 ]
 
