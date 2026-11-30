@@ -689,6 +689,101 @@ REFONTE_DERAT_DEP['seine-et-marne'] = {
   sources: [SEM_INSEE, LOI_1989, SPF_LEPTO, SEM_WIKI],
 }
 
+// ── Val-d'Oise (95) ──
+const VDO_WIKI: Source = { label: 'Wikipédia, Val-d’Oise (Oise et Seine, vallée de Montmorency, plaine de France, Vexin français, 21 300 hectares de bois et forêts)', url: 'https://fr.wikipedia.org/wiki/Val-d%27Oise' }
+const VDO_INSEE: Source = { label: 'Découpage administratif (Insee), geo.api.gouv.fr : département 95, communes, populations légales et surfaces', url: 'https://geo.api.gouv.fr/departements/95/communes?fields=nom,population,surface' }
+
+REFONTE_DERAT_DEP['val-d-oise'] = {
+  maj: '2026-12-01',
+  reglement: 'loi du 6 juillet 1989 et règlement sanitaire départemental du Val-d’Oise',
+  quiPaie: '**Qui paie** : dans un logement loué, le bailleur doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989, **article 6**) ; en copropriété, les parties communes relèvent du **syndic**, dans une résidence sociale du **bailleur**, et une maison de son propriétaire.',
+  accroche: 'L’Oise qui traverse le département, la Seine au sud, la forêt de Montmorency, la plaine de France et les villes nouvelles de Cergy-Pontoise : dans le Val-d’Oise, les rats suivent l’eau et les réseaux, les souris descendent des bois et des champs. Nous intervenons dans tout le département, avec une page détaillée pour 30 villes.',
+  societe: {
+    titre: 'Société de dératisation dans le Val-d’Oise (95) : de la vallée de la Seine au Vexin',
+    paras: [
+      'Le Val-d’Oise compte **1 281 653 habitants** répartis dans **183 communes**, sur environ **1 250 km²**, d’après le découpage administratif de l’Insee. Il tire son nom de l’**Oise**, qui le traverse du nord-est au sud-ouest jusqu’à sa confluence avec la Seine ; la **Seine** borde le sud du département à Argenteuil, Bezons, La Frette-sur-Seine et Herblay-sur-Seine. Berges, quais et réseaux d’assainissement : le **surmulot**, le rat d’égout, y trouve de l’eau et des passages.',
+      'Le département a deux visages, rappelle Wikipédia : au sud et au sud-est, une frange **très urbanisée**, de la vallée de Montmorency à Sarcelles, Garges et Gonesse ; à l’ouest et au nord, le **Vexin français**, qui couvre près de la moitié du territoire, et les grandes cultures de la **plaine de France**. Les bois et forêts occupent **21 300 hectares**, soit 21 % du département, avec les forêts de **Montmorency**, de **L’Isle-Adam** et de **Carnelle**. Caves, vide-ordures, jardins, granges et lisières : chaque terrain demande sa méthode.',
+      'Notre **société de dératisation** part de **Saint-Maurice (94)** et intervient en **urgence** **7 jours sur 7** dans tout le 95, **sans majoration** la nuit, le week-end ni les jours fériés. Chaque **traitement** commence par la recherche des accès et se termine par leur rebouchage.',
+      'Nos autres pages pour le département : [punaises de lit dans le Val-d’Oise](/punaises-de-lit/val-d-oise), [souris dans le Val-d’Oise](/souris/val-d-oise), [cafards dans le Val-d’Oise](/cafards/val-d-oise), [puces dans le Val-d’Oise](/puces/val-d-oise), [nids de frelons dans le Val-d’Oise](/destruction-nid-frelon/val-d-oise) et [tous nos services dans le Val-d’Oise](/zones/val-d-oise).',
+    ],
+  },
+  chiffres: [
+    { valeur: '1 281 653', texte: 'habitants dans les 183 communes du Val-d’Oise (populations légales, Insee), soit environ 1 000 au km².', source: VDO_INSEE },
+    { valeur: '21 300 ha', texte: 'de bois et forêts, 21 % du département : Montmorency, L’Isle-Adam, Carnelle. À l’automne, mulots et souris en sortent vers les maisons de lisière.', source: VDO_WIKI },
+    { valeur: '50 %', texte: 'du territoire environ dans le Vexin français, parc naturel régional resté largement rural : fermes, granges et stockages de grains.', source: VDO_WIKI },
+    { valeur: '886', texte: 'cas de leptospirose signalés en France en 2024, une maladie transmise surtout par l’urine des rats ; 74 % des malades ont été hospitalisés.', source: SPF_LEPTO },
+  ],
+  quartiers: {
+    titre: 'Où se cachent les rats dans le Val-d’Oise (95) : le département secteur par secteur',
+    intro: 'Nous avons regroupé nos 30 villes du département en cinq secteurs. Pour chacune, une page complète détaille ses quartiers, ses risques et notre méthode : cliquez sur le nom de votre commune.',
+    zones: [
+      {
+        nom: 'La Seine et les buttes du Parisis',
+        texte: `Au sud, la Seine borde Argenteuil et Bezons ; au-dessus, les buttes de Cormeilles et d’Orgemont dominent des quartiers de pavillons et de grands ensembles. Le surmulot remonte des berges vers les caves après les crues, la souris descend des talus vers les jardins. Nos pages : ${l('argenteuil', 'Argenteuil')}, ${l('bezons', 'Bezons')}, ${l('cormeilles-en-parisis', 'Cormeilles-en-Parisis')}, ${l('sannois', 'Sannois')}, ${l('herblay-sur-seine', 'Herblay-sur-Seine')} et ${l('montigny-les-cormeilles', 'Montigny-lès-Cormeilles')}.`,
+        photo: photo('argenteuil', 'pont.jpg'),
+      },
+      {
+        nom: 'La vallée de Montmorency et sa forêt',
+        texte: `De Franconville à Montmorency, la vallée aligne des villes résidentielles au pied de la forêt : maisons anciennes, résidences et lisières. Lérots, mulots et souris gagnent les combles et les garages à l’automne, le rat suit les ruisseaux souterrains et les talus ferroviaires. Nos pages : ${l('franconville', 'Franconville')}, ${l('ermont', 'Ermont')}, ${l('eaubonne', 'Eaubonne')}, ${l('saint-gratien', 'Saint-Gratien')}, ${l('soisy-sous-montmorency', 'Soisy-sous-Montmorency')}, ${l('montmorency', 'Montmorency')}, ${l('deuil-la-barre', 'Deuil-la-Barre')}, ${l('montmagny', 'Montmagny')}, ${l('taverny', 'Taverny')}, ${l('saint-leu-la-foret', 'Saint-Leu-la-Forêt')}, ${l('domont', 'Domont')} et ${l('saint-brice-sous-foret', 'Saint-Brice-sous-Forêt')}.`,
+        photo: photo('saint-leu-la-foret', 'foret.jpg'),
+      },
+      {
+        nom: 'La plaine de France et ses grands ensembles',
+        texte: `À l’est, Sarcelles, Garges-lès-Gonesse et Villiers-le-Bel réunissent de grands ensembles construits à partir des années 1950, au bord du Petit Rosne et du Croult ; au-delà commencent les champs de la plaine de France. Vide-ordures et caves d’un côté, mulots de lisière de l’autre. Nos pages : ${l('sarcelles', 'Sarcelles')}, ${l('garges-les-gonesse', 'Garges-lès-Gonesse')}, ${l('villiers-le-bel', 'Villiers-le-Bel')}, ${l('gonesse', 'Gonesse')} et ${l('goussainville', 'Goussainville')}.`,
+        photo: photo('sarcelles', 'petit-rosne.jpg'),
+      },
+      {
+        nom: 'Cergy-Pontoise et la vallée de l’Oise',
+        texte: `Autour de la boucle de l’Oise, la ville nouvelle réunit le centre ancien de Pontoise, les dalles du Grand Centre de Cergy, les étangs de l’île de loisirs et des quartiers de pavillons sur les plateaux. Berges, parkings souterrains et vides sanitaires sont nos points de contrôle. Nos pages : ${l('cergy', 'Cergy')}, ${l('pontoise', 'Pontoise')}, ${l('saint-ouen-l-aumone', 'Saint-Ouen-l’Aumône')}, ${l('eragny-sur-oise', 'Éragny-sur-Oise')}, ${l('osny', 'Osny')}, ${l('jouy-le-moutier', 'Jouy-le-Moutier')} et ${l('vaureal', 'Vauréal')}.`,
+        photo: photo('cergy', 'etangs.jpg'),
+      },
+      {
+        nom: 'Le Vexin et les campagnes du nord',
+        texte: 'Au-delà des villes, le Vexin français et le nord du département restent ruraux : fermes, granges, silos et maisons de village. Grains, fourrage et matériel attirent rats et souris ; nous posons des postes sécurisés et proposons un suivi régulier, sur devis. Les villages de la plaine de France, comme ceux autour d’Osny et d’Immarmont, connaissent les mêmes arrivées de mulots après les moissons.',
+        photo: photo('osny', 'immarmont.jpg'),
+      },
+    ],
+  },
+  intervention: {
+    titre: 'Intervention contre les rats dans le Val-d’Oise (95) : notre dératisation, pas à pas',
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes ou des dégâts : nous identifions rat, souris ou lérot et donnons le prix avant de venir. Dès 120 € pour un appartement, partout dans le 95.' },
+      { t: 'Le diagnostic', x: 'Grand ensemble : vide-ordures, caves, local à poubelles. Pavillon : jardin, abri, vide sanitaire, garage. Ferme : granges, stockages, silos.' },
+      { t: 'Le dispositif adapté', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Passages rebouchés, grilles posées, postes contrôlés jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: 'Dératiseur dans le Val-d’Oise (95) : les cas que nous rencontrons le plus',
+    cas: [
+      { t: 'Des rats dans les caves d’un grand ensemble', x: 'Le signe d’une colonie dans les parties communes : le bailleur organise le traitement de tout le sous-sol, vide-ordures compris, puis nous rebouchons les passages vers les logements.' },
+      { t: 'Des lérots ou des souris dans les combles près de la forêt', x: 'Dans la vallée de Montmorency, ils quittent les bois à l’automne : capture, puis rebouchage des passages de toiture. Voir [lérot dans les combles](/blog/lerot-grenier-combles).' },
+      { t: 'Des rats remontés des berges de l’Oise ou de la Seine', x: 'Après une crue, le surmulot quitte les berges pour les caves : nous contrôlons regards et soupiraux et conseillons un clapet anti-retour ([rat dans les toilettes](/blog/rat-dans-les-toilettes)).' },
+      { t: 'Des terriers dans le jardin d’un pavillon', x: 'Sous l’abri, au pied de la haie ou près du compost : nous traitons la colonie et fermons l’accès au vide sanitaire. Voir [rat dans le compost](/blog/rat-compost).' },
+      { t: 'Des rongeurs dans un entrepôt ou une zone d’activité', x: 'Logistique, commerces de bouche et zones d’activité de Saint-Ouen-l’Aumône, Bezons ou Gonesse : contrat de suivi, postes numérotés, registre et attestation. Voir [nos services aux professionnels](/professionnels).' },
+    ],
+  },
+  mairie: {
+    titre: 'Entreprise de dératisation, mairie, bailleur : qui fait quoi dans le Val-d’Oise (95)',
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** de fournir un logement décent, exempt de nuisibles. Dans les résidences sociales, caves, vide-ordures et locaux à poubelles se traitent à la demande du **bailleur** ; en copropriété, à celle du **syndic** ; une maison et son jardin, à celle de leur propriétaire.',
+      'Les **communes** agissent sur l’espace public et dans leurs bâtiments. Chez vous, dans votre cave ou votre jardin, c’est une entreprise de dératisation qui intervient. Locataire, signalez les rats **par écrit** à votre bailleur, avec photos et dates, et gardez une copie.',
+      `Nos villes du Val-d’Oise les plus peuplées : ${l('argenteuil', 'Argenteuil')}, ${l('cergy', 'Cergy')} et ${l('sarcelles', 'Sarcelles')}.`,
+    ],
+  },
+  faq: [
+    { q: 'Combien coûte une dératisation dans le Val-d’Oise (95) ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris, au même prix dans tout le département. Maison, ferme, immeuble ou commerce : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
+    { q: 'Intervenez-vous dans tout le Val-d’Oise ?', a: 'Oui, depuis notre base de Saint-Maurice, 7 jours sur 7. Nous avons une page détaillée pour 30 villes, dont [Argenteuil](/deratisation/argenteuil), [Cergy](/deratisation/cergy) et [Sarcelles](/deratisation/sarcelles).' },
+    { q: 'Pourquoi des rats près de l’Oise et de la Seine ?', a: 'Le surmulot vit près de l’eau et circule par les égouts et les réseaux d’eaux pluviales. Après une crue, il quitte les berges pour les caves et les regards ([mode de vie du rat](/blog/rat-mode-de-vie)).' },
+    { q: 'J’habite près de la forêt de Montmorency : pourquoi des rongeurs chez moi ?', a: 'À l’automne, lérots, mulots et souris quittent les bois pour la chaleur des maisons. Fermez composts et abris, rangez les graines et faites boucher les entrées : garage, combles, vide sanitaire.' },
+    { q: 'Traitez-vous les fermes et granges du Vexin ?', a: 'Oui : stockages, granges et silos attirent les rongeurs. Postes sécurisés, pièges, rebouchage des accès et suivi régulier, sur devis.' },
+    { q: 'J’habite un grand ensemble : qui paie la dératisation ?', a: 'Les parties communes (caves, vide-ordures, locaux à poubelles) relèvent du bailleur. Dans votre logement, il doit vous fournir un logement exempt de nuisibles (loi du 6 juillet 1989, article 6). Signalez-le par écrit.' },
+    { q: 'La mairie peut-elle dératiser chez moi ?', a: 'En général non : les communes traitent l’espace public et leurs bâtiments. Chez vous, dans votre cave ou votre jardin, il faut faire appel à une entreprise de dératisation.' },
+    { q: 'Proposez-vous une dératisation sans poison dans le Val-d’Oise ?', a: 'Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès, pour les foyers avec enfants ou animaux, les écoles et les crèches.' },
+  ],
+  sources: [VDO_INSEE, LOI_1989, SPF_LEPTO, VDO_WIKI],
+}
+
 export const refonteDeratDep = (d: string) => REFONTE_DERAT_DEP[d as DepSlug]
 
 // Phrase d'accroche d'une ville refondue (partie après « : » du titre « Société de dératisation à X (CP) : … »),
