@@ -1984,6 +1984,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "acheres",
+      "nom": "Achères",
+      "a": "à Achères",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Achères (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Achères : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Achères, au confluent de la Seine et de l'Oise, mêle grands ensembles des Champs-de-Villars et des Plantes d'Hennemont, quartiers pavillonnaires de Montsouris, Rocourt ou du Chêne-Feuillu, et centre-ville autour de l'église Saint-Martin.",
+          "Six foyers sur dix y sont locataires : c'est alors au bailleur de faire traiter, et en immeuble les logements voisins touchés doivent l'être sur les mêmes jours."
+      ],
+      "proches": [
+          "Poissy",
+          "Conflans-Sainte-Honorine",
+          "Saint-Germain-en-Laye",
+          "Maisons-Laffitte"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "insecticide-punaises-de-lit",
+          "cryogenie-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "J'habite un HLM des Champs-de-Villars ou des Plantes d'Hennemont : qui paie ?", "a": "Votre bailleur. Signalez-lui l'infestation par écrit, photos à l'appui ; nous remettons un constat daté."},
+        ...FAQ_COMMUNE("à Achères"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
