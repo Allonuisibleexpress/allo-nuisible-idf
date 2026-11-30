@@ -224,4 +224,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'deuil-la-barre': { src: '/mairies/deuil-la-barre.jpg', credit: "Clicsouris", licence: "CC BY-SA 2.5", page: "https://commons.wikimedia.org/wiki/File:Deuil-la-Barre_-_Hotel_de_Ville_01.jpg" },
   'montmorency': { src: '/mairies/montmorency.jpg', credit: "Pierre Poschadel", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Montmorency_(95),_mairie,_fa%C3%A7ade_ouest_2.JPG" },
   'saint-gratien': { src: '/mairies/saint-gratien.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_-_Saint-Gratien_(FR95)_-_2024-10-26_-_10.jpg" },
+  'eragny-sur-oise': { src: '/mairies/eragny-sur-oise.jpg', credit: 'Chatsam', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:%C3%89ragny-sur-Oise_mairie.JPG' },
 }

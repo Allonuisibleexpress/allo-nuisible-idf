@@ -4623,6 +4623,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "eragny-sur-oise",
+      "nom": "Éragny-sur-Oise",
+      "a": "à Éragny-sur-Oise",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Éragny-sur-Oise (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Éragny-sur-Oise : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Éragny-sur-Oise, commune de la ville nouvelle de Cergy-Pontoise sur la rive gauche de l’Oise, réunit un vieux village de fermes au pied du coteau et un plateau couvert de quartiers depuis les années 1970, entre pavillons et petits immeubles.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec un an de garantie."
+      ],
+      "proches": [
+          "Saint-Ouen-l'Aumône",
+          "Cergy",
+          "Pontoise",
+          "Herblay-sur-Seine"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Éragny-sur-Oise, traitez-vous les maisons anciennes du Village ?", "a": "Oui : parquets, poutres et escaliers de bois passent à la vapeur sèche, pièce par pièce, et la literie au froid."},
+        ...FAQ_COMMUNE("à Éragny-sur-Oise"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
