@@ -3753,6 +3753,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "le-pre-saint-gervais",
+      "nom": "Le Pré-Saint-Gervais",
+      "a": "au Pré-Saint-Gervais",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit au Pré-Saint-Gervais (93) : cryogénie, vapeur",
+      "description": "Punaises de lit au Pré-Saint-Gervais : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Le Pré-Saint-Gervais, 70 hectares sur le flanc nord de la colline de Belleville, compte plus de 24 000 habitants au km² : neuf logements sur dix en appartement, centre ancien autour de la mairie, Villa du Pré aux ruelles arborées, quelques tours des années 1980, au contact direct de Paris.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Les Lilas",
+          "Pantin",
+          "Romainville",
+          "Bagnolet"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "nuisibles-location-copropriete-qui-paie",
+          "punaises-de-lit-transports-en-commun"
+      ],
+      "faq": [
+        {"q": "Au Pré-Saint-Gervais, contrôlez-vous les logements voisins ?", "a": "Oui : dans une ville aussi dense, les appartements qui partagent un mur ou un plancher avec le vôtre sont vérifiés le jour même, avec l’accord du syndic ou du bailleur."},
+        ...FAQ_COMMUNE("au Pré-Saint-Gervais"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
