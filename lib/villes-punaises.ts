@@ -1926,6 +1926,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "velizy-villacoublay",
+      "nom": "Vélizy-Villacoublay",
+      "a": "à Vélizy-Villacoublay",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Vélizy-Villacoublay (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Vélizy-Villacoublay : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Vélizy-Villacoublay est une ville d'appartements, entre la forêt de Meudon et l'une des plus grandes zones d'emploi de l'ouest francilien : quartiers Mozart, le Clos, le Mail, le Village, Louvois, Europe et Vélizy-Bas.",
+          "Près de six foyers sur dix y sont locataires, dont des étudiants et de jeunes actifs : c'est alors au bailleur de faire traiter le logement, et en immeuble les voisins atteints."
+      ],
+      "proches": [
+          "Viroflay",
+          "Versailles",
+          "Chaville",
+          "Meudon"
+      ],
+      "guides": [
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "insecticide-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Je loue un studio près du pôle universitaire de Vélizy : qui paie le traitement ?", "a": "Votre propriétaire. Prévenez-le par écrit avec des photos ; nous remettons un constat daté pour appuyer votre demande."},
+        ...FAQ_COMMUNE("à Vélizy-Villacoublay"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
