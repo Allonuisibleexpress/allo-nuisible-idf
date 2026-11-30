@@ -10161,3 +10161,435 @@ REFONTE_DERATISATION['savigny-le-temple'] = {
   ],
   sources: [geo77('77445', "Savigny-le-Temple"), insee77('77445', "Savigny-le-Temple"), wiki77("Savigny-le-Temple", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Bussy-Saint-Georges (30/11/2026) ──
+REFONTE_DERATISATION['bussy-saint-georges'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Georges et la tour-pigeonnier du vieux village, la verrière de la gare du RER A, l’avenue du Golf bordée d’arbres, le moulin Russon sur le ru de la Brosse et les lacs du Génitoy : à Bussy-Saint-Georges, ville nouvelle bâtie depuis 1985, les rongeurs passent des champs et des rus aux jardins et aux parkings récents.",
+  societe: {
+    titre: "Société de dératisation à Bussy-Saint-Georges (77600) : vieux village, gare RER A, quartiers résidentiels et Génitoy",
+    paras: [
+      "Bussy-Saint-Georges compte **27 498 habitants** (Insee, 2023) et **12 394 logements** ; **51,5 %** des ménages sont propriétaires. D’après Wikipédia, un décret de 1985 a fait de l’ancien bourg une agglomération nouvelle : résidences, maisons et parcs d’activités ont poussé le long de l’A4.",
+      "Autour, des champs, des bois, le **ru de la Brosse** et les lacs artificiels du **parc du Génitoy**. Pour une société de dératisation : souris et mulots en bordure de champs, surmulots le long des rus et des lacs, parkings souterrains et locaux à déchets dans les résidences.",
+      "Nos techniciens rejoignent Bussy depuis Saint-Maurice par l’A4, chaque jour. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Bussy-Saint-Georges](/punaises-de-lit/bussy-saint-georges), [souris à Bussy-Saint-Georges](/souris/bussy-saint-georges) et [cafards à Bussy-Saint-Georges](/cafards/bussy-saint-georges).",
+    ],
+  },
+  chiffres: [
+    { valeur: "27 498", texte: "habitants (Insee, 2023), code postal 77600.", source: insee77('77058', "Bussy-Saint-Georges") },
+    { valeur: "12 394", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77058', "Bussy-Saint-Georges") },
+    { valeur: "1985", texte: "année du décret qui a fait de Bussy une agglomération nouvelle (Wikipédia) : des bâtiments récents, mais des champs tout autour.", source: wiki77("Bussy-Saint-Georges", "histoire, urbanisme") },
+    { valeur: "51,5 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77058', "Bussy-Saint-Georges") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Bussy-Saint-Georges : la ville quartier par quartier",
+    intro: "De quartier en quartier, Bussy-Saint-Georges change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux village", texte: "L’**église Saint-Georges** et la **tour-pigeonnier** signalent le noyau ancien : maisons de pierre, dépendances et murs. Le rat s’abrite dans les granges et les caves ; traitement et rebouchage des passages.", photo: { src: '/villes/bussy-saint-georges/eglise.jpg', alt: "L’église Saint-Georges dans le vieux village de Bussy-Saint-Georges", legende: "L’**église Saint-Georges** : dépendances et caves du vieux village.", credit: "Litlok", licence: "CC BY-SA 4.0", page: W + "Bussy-Saint-Georges_-_%C3%89glise_Saint-Georges_2.jpg" } },
+      { nom: "La gare et le centre", texte: "Sous la verrière du **RER A**, le centre aligne résidences et commerces en rez-de-chaussée : restaurants, réserves, locaux à poubelles. Plan de postes numérotés chez les commerçants, bacs fermés. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/bussy-saint-georges/gare.jpg', alt: "Le hall vitré de la gare RER A de Bussy-Saint-Georges", legende: "La **gare du RER A** : commerces et résidences du centre.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Bussy_Saint_Georges_-_Bussy-Saint-Georges_(FR77)_-_2024-07-20_-_3.jpg" } },
+      { nom: "L’avenue du Golf", texte: "Le long de l’**avenue du Golf**, maisons et petites résidences sous les arbres : jardins, haies, composts. Les rats creusent sous les terrasses ; traitement des terriers et compost fermé. Voir [rat et compost](/blog/rat-compost).", photo: { src: '/villes/bussy-saint-georges/avenue-golf.jpg', alt: "L’avenue du Golf bordée d’arbres à Bussy-Saint-Georges", legende: "L’**avenue du Golf** : jardins et terrasses des maisons.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Avenue_Golf_-_Bussy-Saint-Georges_(FR77)_-_2025-07-31_-_1.jpg" } },
+      { nom: "La ville nouvelle et ses champs", texte: "Vue d’avion en 2009, la ville nouvelle s’étend entre **champs** et parcs d’activités. À l’automne, souris et mulots quittent les cultures pour les garages et les sous-sols des maisons de bordure. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/bussy-saint-georges/vue-2009.jpg', alt: "Vue aérienne de Bussy-Saint-Georges en mars 2009", legende: "La **ville nouvelle** en 2009 : champs en bordure des quartiers.", credit: "Vertounoir", licence: "CC BY-SA 4.0", page: W + "Bussy_Saint_Georges_mars_2009.jpg" } },
+      { nom: "Le moulin Russon et le Génitoy", texte: "Le **moulin Russon** sur le **ru de la Brosse** et les lacs du **Génitoy** : eau, berges, promeneurs. Le surmulot y vit et rejoint les résidences par les réseaux ; ne pas nourrir les canards. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/bussy-saint-georges/moulin-russon.jpg', alt: "Le moulin Russon sur le ru de la Brosse", legende: "Le **moulin Russon** : ru et berges, territoire du surmulot.", credit: "Tangopaso", licence: "Domaine public", page: W + "Moulin_Russon.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Bussy-Saint-Georges (77600) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Bussy-Saint-Georges (77600) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans le garage à l’automne", x: "Seuil, passages de câbles et aérations à boucher." },
+      { t: "Des rats dans le parking d’une résidence", x: "Traitement du sous-sol avec le syndic." },
+      { t: "Un restaurant du centre", x: "Postes numérotés et registre des passages." },
+      { t: "Des terriers sous la terrasse", x: "Voir [trou dans le jardin](/blog/trou-dans-le-jardin)." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Bussy-Saint-Georges",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Champs-sur-Marne](/deratisation/champs-sur-marne), [Chelles](/deratisation/chelles), [Pontault-Combault](/deratisation/pontault-combault). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Bussy-Saint-Georges ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des souris dans une maison récente ?", a: "Les champs voisins abritent souris et mulots qui cherchent un abri chaud à l’automne : un passage de câble ou un seuil mal jointé leur suffit." },
+    { q: "Les lacs du Génitoy amènent-ils des rats ?", a: "Le surmulot vit près de l’eau ; le pain donné aux canards le nourrit. Les résidences proches ferment leurs locaux à déchets." },
+    { q: "En copropriété neuve, qui paie ?", a: "Le syndic pour les parties communes (parkings, locaux à déchets), chaque propriétaire pour son lot." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Bussy-Saint-Georges ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77058', "Bussy-Saint-Georges"), insee77('77058', "Bussy-Saint-Georges"), wiki77("Bussy-Saint-Georges", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Champs-sur-Marne (30/11/2026) ──
+REFONTE_DERATISATION['champs-sur-marne'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "Le château et le Vieux Champs, le rond-point des Pyramides, les bâtiments de la Cité Descartes, la passerelle sur la Marne et les étangs du bois de Grâce : Champs-sur-Marne, éclatée entre bois, rivière et autoroute, loge deux habitants sur trois en appartement. Rats et souris s’y partagent berges, étangs et sous-sols.",
+  societe: {
+    titre: "Société de dératisation à Champs-sur-Marne (77420) : Vieux Champs, Pyramides, Cité Descartes, bois de Grâce et bords de Marne",
+    paras: [
+      "Champs-sur-Marne compte **27 451 habitants** (Insee, 2023) et **12 291 logements** ; **41,7 %** des ménages sont propriétaires. D’après Wikipédia, les appartements formaient **67,8 %** du parc en 2016, et le **bois de Grâce**, le RER A et l’A199 découpent la ville en quartiers.",
+      "Au nord, la **Marne** ; au centre, le bois et ses étangs ; au sud, la **Cité Descartes** et ses écoles. Pour une société de dératisation : caves et parkings des immeubles du Luzard, jardins des Pyramides, berges et étangs.",
+      "Nos techniciens rejoignent Champs depuis Saint-Maurice par l’A4, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Champs-sur-Marne](/punaises-de-lit/champs-sur-marne), [souris à Champs-sur-Marne](/souris/champs-sur-marne) et [cafards à Champs-sur-Marne](/cafards/champs-sur-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "27 451", texte: "habitants (Insee, 2023), code postal 77420.", source: insee77('77083', "Champs-sur-Marne") },
+    { valeur: "12 291", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77083', "Champs-sur-Marne") },
+    { valeur: "67,8 %", texte: "des logements étaient des appartements en 2016 (Wikipédia) : sous-sols et locaux à déchets à traiter avec le bailleur.", source: wiki77("Champs-sur-Marne", "logement") },
+    { valeur: "41,7 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77083', "Champs-sur-Marne") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Champs-sur-Marne : la ville quartier par quartier",
+    intro: "De quartier en quartier, Champs-sur-Marne change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux Champs", texte: "Le **château de Champs**, l’église et la mairie forment le **Vieux Champs** : maisons anciennes, murs et caves. Le parc du château offre abri aux rongeurs qui gagnent les jardins voisins ; postes extérieurs verrouillés.", photo: { src: '/villes/champs-sur-marne/chateau.jpg', alt: "La façade du château de Champs-sur-Marne et sa cour d’honneur", legende: "Le **château de Champs** : parc et maisons anciennes voisines.", credit: "Benh LIEU SONG", licence: "CC BY 2.5", page: W + "Chateau_Champs_sur_Marne.jpg" } },
+      { nom: "Les Pyramides", texte: "Le quartier des **Pyramides**, entre la Marne et le parc : pavillons, jardins et vides sanitaires. Les rats creusent sous les dalles ; grilles sur les aérations. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/champs-sur-marne/pyramides.jpg', alt: "Le rond-point des Pyramides à Champs-sur-Marne", legende: "Les **Pyramides** : pavillons et jardins.", credit: "Thibault.taillandier", licence: "CC BY-SA 3.0", page: W + "Quartier_des_Pyramides,_Champs-sur-Marne,_France.jpg" } },
+      { nom: "La Cité Descartes", texte: "Universités, écoles et résidences étudiantes : restaurants universitaires, cafétérias, locaux à déchets. Les établissements tiennent un registre ; nous posons des postes numérotés et sécurisés.", photo: { src: '/villes/champs-sur-marne/cite-descartes.jpg', alt: "Les bâtiments universitaires de la Cité Descartes à Champs-sur-Marne", legende: "La **Cité Descartes** : restauration collective et résidences.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Cit%C3%A9_Descartes_-_Champs-sur-Marne_(FR77)_-_2025-01-15_-_1.jpg" } },
+      { nom: "La Marne", texte: "La **passerelle** franchit la Marne vers Gournay. Sur les berges, le surmulot creuse ses terriers et remonte vers les caves par les réseaux, surtout après une crue. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/champs-sur-marne/passerelle.jpg', alt: "La passerelle de Champs au-dessus de la Marne", legende: "La **passerelle sur la Marne** : berges et caves riveraines.", credit: "Thibault.taillandier", licence: "CC BY-SA 4.0", page: W + "Passerelle_de_Champs,_Champs-sur-Marne,_France.jpg" } },
+      { nom: "Le bois de Grâce et le Luzard", texte: "Le **bois de Grâce** et ses étangs encadrent le **Luzard** et **Pablo-Picasso**, où dominent les immeubles. Parkings, vide-ordures, pelouses : le bailleur doit traiter l’ensemble des sous-sols reliés.", photo: { src: '/villes/champs-sur-marne/etang.jpg', alt: "L’étang de la base de loisirs de Champs-sur-Marne", legende: "Les **étangs du bois de Grâce** : immeubles et parkings voisins.", credit: "Chris93", licence: "CC BY 4.0", page: W + "%C3%89tang_de_la_base_de_loisirs_de_Champs-sur-Marne.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Champs-sur-Marne (77420) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Champs-sur-Marne (77420) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un parking du Luzard", x: "Traitement du sous-sol entier avec le bailleur." },
+      { t: "Un restaurant universitaire", x: "Plan de postes, registre et suivi." },
+      { t: "Des rats près de la Marne", x: "Contrôle des réseaux et clapets anti-retour." },
+      { t: "Un terrier sous un pavillon des Pyramides", x: "Traitement et fermeture du vide sanitaire." },
+      { t: "Des souris dans une chambre étudiante", x: "Passages autour des tuyaux à boucher. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Champs-sur-Marne",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Chelles](/deratisation/chelles), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges), [Pontault-Combault](/deratisation/pontault-combault). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Champs-sur-Marne ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Locataire au Luzard, qui doit agir ?", a: "Le bailleur : caves, parkings et locaux à poubelles sont des parties communes. Écrivez-lui avec photos." },
+    { q: "Les étangs du bois de Grâce attirent-ils les rats ?", a: "Le surmulot vit près de l’eau : les immeubles proches doivent fermer leurs locaux à déchets et leurs soupiraux." },
+    { q: "Une résidence étudiante peut-elle être traitée sans fermer ?", a: "Oui : postes sécurisés hors de portée, passages en journée, chambres occupées." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Champs-sur-Marne ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77083', "Champs-sur-Marne"), insee77('77083', "Champs-sur-Marne"), wiki77("Champs-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Villeparisis (30/11/2026) ──
+REFONTE_DERATISATION['villeparisis'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Martin du Vieux Pays, les pavillons de l’avenue du Général-de-Gaulle, la gare du RER B, le canal de l’Ourcq au sud et les champs autour de la ville : Villeparisis mêle maisons, cités et terres agricoles. Rats et souris y passent des champs et du canal aux jardins et aux caves.",
+  societe: {
+    titre: "Société de dératisation à Villeparisis (77270) : Vieux Pays, Boisparisis, place du Marché et canal de l’Ourcq",
+    paras: [
+      "Villeparisis compte **26 946 habitants** (Insee, 2023) et **11 674 logements** ; **54,9 %** des ménages sont propriétaires. Selon Wikipédia, le parc comptait en 2016 **45,7 %** de maisons et **53,8 %** d’appartements, et les terres arables couvraient encore **20,8 %** du territoire en 2018.",
+      "Le **Vieux Pays**, en rénovation, les pavillons du **Boisparisis** et du **Bois Fleuri**, les cités de la place du Marché et Normandie-Niémen, et le **canal de l’Ourcq** au sud. Pour une société de dératisation : jardins et vides sanitaires, parkings des cités, berges du canal, bordures de champs.",
+      "Nos techniciens rejoignent Villeparisis depuis Saint-Maurice par l’A104, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Villeparisis](/punaises-de-lit/villeparisis), [souris à Villeparisis](/souris/villeparisis) et [cafards à Villeparisis](/cafards/villeparisis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "26 946", texte: "habitants (Insee, 2023), code postal 77270.", source: insee77('77514', "Villeparisis") },
+    { valeur: "11 674", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77514', "Villeparisis") },
+    { valeur: "20,8 %", texte: "du territoire en terres arables en 2018 (Wikipédia) : souris et mulots gagnent les maisons voisines à l’automne.", source: wiki77("Villeparisis", "occupation des sols") },
+    { valeur: "54,9 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77514', "Villeparisis") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Villeparisis : la ville quartier par quartier",
+    intro: "De quartier en quartier, Villeparisis change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux Pays", texte: "Autour de l’**église Saint-Martin**, le **Vieux Pays** se rénove : chantiers, maisons anciennes et immeubles neufs. Les travaux délogent les rats des vieux réseaux ; nous traitons et bouchons les accès des bâtiments voisins.", photo: { src: '/villes/villeparisis/saint-martin.jpg', alt: "L’église Saint-Martin et son clocher dans le Vieux Pays de Villeparisis", legende: "L’**église Saint-Martin** : chantiers et maisons anciennes du Vieux Pays.", credit: "Benjamin Smith", licence: "CC BY-SA 3.0", page: W + "Villeparisis_-_%C3%89glise_Saint-Martin_-_1.jpg" } },
+      { nom: "Les quartiers pavillonnaires", texte: "Le long de l’**avenue du Général-de-Gaulle**, dans le Boisparisis et le Bois Fleuri : jardins, abris, composts et vides sanitaires. Traitement des terriers et grilles d’aération. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/villeparisis/avenue-de-gaulle.jpg', alt: "Une avenue bordée d’arbres et de pavillons à Villeparisis", legende: "Les **rues pavillonnaires** : jardins et vides sanitaires.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Avenue_G%C3%A9n%C3%A9ral_Gaulle_-_Villeparisis_(FR77)_-_2023-10-29_-_3.jpg" } },
+      { nom: "La gare du RER B", texte: "Au nord, la **gare de Villeparisis-Mitry-le-Neuf** et ses talus ferroviaires : les voies servent de couloir aux rongeurs. Postes extérieurs verrouillés autour des résidences voisines.", photo: { src: '/villes/villeparisis/gare.jpg', alt: "Le bâtiment de la gare de Villeparisis-Mitry-le-Neuf", legende: "La **gare du RER B** : talus et résidences voisines.", credit: "Geralix", licence: "CC BY-SA 3.0", page: W + "Gare_de_Villeparisis_-_Mitry-le-Neuf_01.jpg" } },
+      { nom: "Le canal de l’Ourcq", texte: "Le **canal de l’Ourcq** longe le sud de la ville, près de la place du Marché. Le surmulot vit sur les berges et gagne les caves des immeubles proches ; ne pas nourrir les oiseaux au sol. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/villeparisis/canal-ourcq.jpg', alt: "Le canal de l’Ourcq bordé d’arbres à Villeparisis", legende: "Le **canal de l’Ourcq** : berges et immeubles proches.", credit: "Huurenkamp", licence: "CC BY 3.0", page: W + "Canal_de_Ourcq_-_panoramio.jpg" } },
+      { nom: "Les champs autour de la ville", texte: "Vue d’avion, quartiers, zones d’activités et **champs** se touchent. À l’automne, souris et mulots quittent les cultures pour les garages et les sous-sols. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/villeparisis/vue-2022.jpg', alt: "Vue aérienne de Villeparisis et des environs en 2022", legende: "**Villeparisis vue du ciel** : champs en bordure des quartiers.", credit: "GinoOnassis", licence: "CC BY-SA 4.0", page: W + "A_Villeparisis_april_2022.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Villeparisis (77270) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Villeparisis (77270) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris à l’automne en bordure de champs", x: "Seuils, aérations et passages de câbles à boucher." },
+      { t: "Des rats dans les caves d’une cité", x: "Traitement des parties communes avec le bailleur." },
+      { t: "Un rat sous l’abri de jardin", x: "Traitement et dégagement de l’abri." },
+      { t: "Des rats près du canal", x: "Postes extérieurs et caves contrôlées." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Villeparisis",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Meaux](/deratisation/meaux), [Chelles](/deratisation/chelles), [Champs-sur-Marne](/deratisation/champs-sur-marne). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Villeparisis ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les chantiers du Vieux Pays font-ils sortir les rats ?", a: "Les travaux sur les réseaux délogent les rongeurs : les maisons voisines bouchent leurs accès et signalent toute présence." },
+    { q: "Pourquoi des souris dans la maison en octobre ?", a: "Les champs voisins se vident après les récoltes : souris et mulots cherchent un abri chaud." },
+    { q: "Locataire en cité, qui paie ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles et traiter les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Villeparisis ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77514', "Villeparisis"), insee77('77514', "Villeparisis"), wiki77("Villeparisis", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Dammarie-les-Lys (30/11/2026) ──
+REFONTE_DERATISATION['dammarie-les-lys'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Notre-Dame-de-la-Visitation au centre, les ruines de l’abbaye du Lys et leurs jardins, les châteaux des Bouillants et de Soubiran, la gare de Vosves sur le RER D et la forêt de Fontainebleau à l’ouest : Dammarie-les-Lys, accolée à Melun, réunit grands ensembles et maisons. Rats et souris y passent de la Seine aux sous-sols, de la forêt aux jardins.",
+  societe: {
+    titre: "Société de dératisation à Dammarie-les-Lys (77190) : centre, Plaine du Lys, abbaye, Vosves et bords de Seine",
+    paras: [
+      "Dammarie-les-Lys compte **23 559 habitants** (Insee, 2023) et **10 320 logements** ; **43,3 %** des ménages sont propriétaires. Wikipédia indique qu’en 2016 la commune comptait **59,8 %** d’appartements et **35,8 %** de logements HLM ; la **Plaine du Lys** a vu sortir **2 359 logements** entre 1965 et 1973.",
+      "À l’est, la **Seine** et Melun ; au centre, les immeubles de la Plaine du Lys ; à l’ouest, le hameau de **Vosves** et la **forêt de Fontainebleau**. Pour une société de dératisation : sous-sols des grands ensembles, jardins des quartiers de maisons, berges et lisière.",
+      "Nos techniciens rejoignent Dammarie depuis Saint-Maurice par l’A6 puis la N105, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Dammarie-les-Lys](/punaises-de-lit/dammarie-les-lys), [souris à Dammarie-les-Lys](/souris/dammarie-les-lys) et [cafards à Dammarie-les-Lys](/cafards/dammarie-les-lys).",
+    ],
+  },
+  chiffres: [
+    { valeur: "23 559", texte: "habitants (Insee, 2023), code postal 77190.", source: insee77('77152', "Dammarie-les-Lys") },
+    { valeur: "10 320", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77152', "Dammarie-les-Lys") },
+    { valeur: "2 359", texte: "logements construits entre 1965 et 1973 à la Plaine du Lys (Wikipédia) : des sous-sols reliés à traiter ensemble.", source: wiki77("Dammarie-les-Lys", "urbanisme") },
+    { valeur: "43,3 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77152', "Dammarie-les-Lys") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Dammarie-les-Lys : la ville quartier par quartier",
+    intro: "De quartier en quartier, Dammarie-les-Lys change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre", texte: "Place centrale, l’**église Notre-Dame-de-la-Visitation**, reconstruite en 1859, marque le centre ancien : maisons de bourg, caves et commerces. Traitement des caves et postes chez les commerçants.", photo: { src: '/villes/dammarie-les-lys/visitation.jpg', alt: "L’église Notre-Dame-de-la-Visitation de Dammarie-les-Lys et son clocher", legende: "L’**église Notre-Dame-de-la-Visitation** : caves et commerces du centre.", credit: "mairie de Dammarie-lès-Lys", licence: "CC BY-SA 4.0", page: W + "Eglise_Notre_Dame_de_la_Visitation.jpg" } },
+      { nom: "L’abbaye et la Plaine du Lys", texte: "Les ruines de l’**abbaye du Lys** et leurs jardins voisinent avec les immeubles de la **Plaine du Lys** : parkings, vide-ordures, locaux à déchets. Un rat dans un sous-sol passe d’un bâtiment à l’autre : le bailleur traite l’ensemble.", photo: { src: '/villes/dammarie-les-lys/abbaye-du-lys.jpg', alt: "Les ruines de l’abbaye royale du Lys et ses jardins à Dammarie-les-Lys", legende: "L’**abbaye du Lys** et la Plaine : sous-sols des immeubles voisins.", credit: "Remi Mathis", licence: "CC BY-SA 3.0", page: W + "Abbaye_Notre-Dame_du_Lys_jardins2.jpg" } },
+      { nom: "Les Bouillants", texte: "Le **château des Bouillants** est entouré de pavillons et de petites copropriétés : jardins, abris, vides sanitaires. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/dammarie-les-lys/bouillants.jpg', alt: "La façade du château des Bouillants à Dammarie-les-Lys", legende: "Le **château des Bouillants** : pavillons et copropriétés autour.", credit: "Lys77190", licence: "CC BY-SA 3.0", page: W + "2007_CHATEAU_DES_BOUILLANTS_(6).jpg" } },
+      { nom: "Soubiran et son plan d’eau", texte: "Le **château de Soubiran**, au bord de son plan d’eau, et les grandes propriétés voisines : eau, pelouses et bosquets attirent le surmulot. Postes extérieurs verrouillés autour des maisons proches. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/dammarie-les-lys/soubiran.jpg', alt: "Le château de Soubiran et son plan d’eau à Dammarie-les-Lys", legende: "Le **château de Soubiran** : plan d’eau et maisons voisines.", credit: "Lys77190", licence: "CC BY-SA 3.0", page: W + "Ch%C3%A2teau_de_Soubiran_-_Dammarie-l%C3%A8s-Lys.jpg" } },
+      { nom: "Vosves et la lisière", texte: "À l’ouest, la **gare de Vosves** sur le RER D, puis la **forêt de Fontainebleau** : mulots, souris et lérots gagnent les maisons de lisière à l’automne. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/dammarie-les-lys/gare-vosves.jpg', alt: "Les quais de la gare de Vosves à Dammarie-les-Lys", legende: "La **gare de Vosves** : maisons de lisière près de la forêt.", credit: "poudou99", licence: "CC BY-SA 3.0", page: W + "Gare_Vosves_IMG_1442.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Dammarie-les-Lys (77190) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Dammarie-les-Lys (77190) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un parking de la Plaine du Lys", x: "Traitement du sous-sol entier avec le bailleur." },
+      { t: "Des bruits dans les combles près de la forêt", x: "Souris, rat ou lérot : identification avant traitement." },
+      { t: "Un rat sous la terrasse d’un pavillon", x: "Traitement des galeries et fermeture du vide sanitaire." },
+      { t: "Un commerce du centre", x: "Postes numérotés et registre." },
+      { t: "Des crottes dans un placard", x: "Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Dammarie-les-Lys",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Melun](/deratisation/melun), [Fontainebleau](/deratisation/fontainebleau), [Savigny-le-Temple](/deratisation/savigny-le-temple). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Dammarie-les-Lys ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Locataire à la Plaine du Lys, qui doit agir ?", a: "Le bailleur : il traite les parties communes et doit louer un logement exempt de nuisibles. Signalez par écrit." },
+    { q: "La forêt amène-t-elle des rongeurs à Vosves ?", a: "À l’automne, souris, mulots et lérots cherchent un abri : fermer combles, garages et sous-sols avant l’hiver." },
+    { q: "Un traitement d’immeuble suffit-il si le voisin ne fait rien ?", a: "Pas quand les sous-sols communiquent : le bailleur ou le syndic doit coordonner l’ensemble." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Dammarie-les-Lys ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77152', "Dammarie-les-Lys"), insee77('77152', "Dammarie-les-Lys"), wiki77("Dammarie-les-Lys", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Combs-la-Ville (30/11/2026) ──
+REFONTE_DERATISATION['combs-la-ville'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Vincent et son clocher carré, le château des Marronniers, le château de la Fresnaye dans ses lotissements, la gare du RER D partagée avec Quincy et l’ancien moulin au bord de l’Yerres : à Combs-la-Ville, entre forêt de Sénart et vallée, plus d’un logement sur deux est une maison. Rats et souris y suivent la rivière, les jardins et les lisières.",
+  societe: {
+    titre: "Société de dératisation à Combs-la-Ville (77380) : vieux bourg, quartiers pavillonnaires, gare et vallée de l’Yerres",
+    paras: [
+      "Combs-la-Ville compte **23 350 habitants** (Insee, 2023) et **10 062 logements** ; **62 %** des ménages sont propriétaires. Wikipédia recense pour 2016 **54,4 %** de maisons et **44,6 %** d’appartements, entre la **forêt de Sénart** à l’ouest et la vallée de l’**Yerres** au nord.",
+      "Le vieux bourg, les lotissements nés avec la ville nouvelle de Sénart, les résidences autour de la gare : pour une société de dératisation, cela signifie jardins, vides sanitaires et abris, berges de l’Yerres et maisons de lisière.",
+      "Nos techniciens rejoignent Combs depuis Saint-Maurice par la Francilienne, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Combs-la-Ville](/punaises-de-lit/combs-la-ville), [souris à Combs-la-Ville](/souris/combs-la-ville) et [cafards à Combs-la-Ville](/cafards/combs-la-ville).",
+    ],
+  },
+  chiffres: [
+    { valeur: "23 350", texte: "habitants (Insee, 2023), code postal 77380.", source: insee77('77122', "Combs-la-Ville") },
+    { valeur: "10 062", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77122', "Combs-la-Ville") },
+    { valeur: "54,4 %", texte: "des logements étaient des maisons en 2016 (Wikipédia) : jardins, abris et vides sanitaires à surveiller.", source: wiki77("Combs-la-Ville", "logement") },
+    { valeur: "62 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77122', "Combs-la-Ville") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Combs-la-Ville : la ville quartier par quartier",
+    intro: "De quartier en quartier, Combs-la-Ville change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux bourg", texte: "L’**église Saint-Vincent**, reconstruite au début du XXe siècle avec son clocher carré, domine le **vieux bourg** : maisons de village, murs et caves. Traitement des caves et grilles sur les soupiraux.", photo: { src: '/villes/combs-la-ville/saint-vincent.jpg', alt: "L’église Saint-Vincent de Combs-la-Ville et son clocher carré", legende: "L’**église Saint-Vincent** : caves et maisons du vieux bourg.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Vincent_-_Combs-la-Ville_(FR77)_-_2024-10-20_-_8.jpg" } },
+      { nom: "Le château des Marronniers", texte: "Le **château des Marronniers**, de brique et de pierre, a longtemps abrité l’hôtel de ville. Autour, rues anciennes, maisons à étage et cours : le rat passe d’une cour aux sous-sols voisins.", photo: { src: '/villes/combs-la-ville/ancienne-mairie.jpg', alt: "Le château des Marronniers, ancien hôtel de ville de Combs-la-Ville", legende: "Le **château des Marronniers** : rues anciennes et cours.", credit: "Yulyan", licence: "CC BY-SA 3.0", page: W + "Ancienne_mairie_de_Combs-la-Ville.JPG" } },
+      { nom: "La Fresnaye et les lotissements", texte: "Le **château de la Fresnaye** et son parc, entourés de lotissements : jardins, composts, abris. Les rats creusent sous les terrasses. Voir [rat et compost](/blog/rat-compost).", photo: { src: '/villes/combs-la-ville/fresnaye.jpg', alt: "Le château de la Fresnaye et sa pelouse à Combs-la-Ville", legende: "Le **château de la Fresnaye** : lotissements et jardins autour.", credit: "Yulyan", licence: "CC BY-SA 3.0", page: W + "Ch%C3%A2teau_de_la_Fresnaye_%C3%A0_Combs-la-Ville.JPG" } },
+      { nom: "La gare du RER D", texte: "La **gare de Combs-la-Ville-Quincy** et ses talus : les voies servent de couloir aux rongeurs. Résidences et commerces voisins : postes verrouillés et locaux à déchets fermés.", photo: { src: '/villes/combs-la-ville/gare.jpg', alt: "Le bâtiment de la gare de Combs-la-Ville-Quincy", legende: "La **gare du RER D** : talus et résidences voisines.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Combs_Ville_Quincy_-_Combs-la-Ville_(FR77)_-_2024-10-20_-_1.jpg" } },
+      { nom: "L’Yerres et la forêt de Sénart", texte: "L’**Yerres** coule au pied d’un ancien moulin ; à l’ouest, la **forêt de Sénart**. Surmulot sur les berges, mulots et lérots en lisière : les maisons voisines ferment combles et garages avant l’hiver. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/combs-la-ville/moulin.jpg', alt: "Un ancien moulin au bord de l’Yerres à Combs-la-Ville", legende: "L’**Yerres** et son ancien moulin : berges et lisières.", credit: "Yulyan", licence: "CC BY-SA 3.0", page: W + "Moulin_Lalique_%C3%A0_Combs-la-Ville.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Combs-la-Ville (77380) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Combs-la-Ville (77380) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat sous la terrasse", x: "Traitement des galeries et fermeture du vide sanitaire." },
+      { t: "Des bruits dans les combles en lisière", x: "Identification puis fermeture des accès sous toiture." },
+      { t: "Des rats au bord de l’Yerres", x: "Postes extérieurs et clapets anti-retour." },
+      { t: "Un compost envahi", x: "Bac fermé, pas de restes cuits." },
+      { t: "Des souris dans le garage", x: "Seuil et passages de câbles à boucher." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Combs-la-Ville",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Savigny-le-Temple](/deratisation/savigny-le-temple), [Pontault-Combault](/deratisation/pontault-combault), [Melun](/deratisation/melun). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Combs-la-Ville ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Yerres amène-t-elle des rats à Combs ?", a: "Le surmulot vit près de l’eau : les maisons du bord de rivière surveillent leurs caves et leurs regards, surtout après une crue." },
+    { q: "La forêt de Sénart amène-t-elle des lérots ?", a: "Les maisons de lisière peuvent en accueillir dans les combles à l’automne. Identification d’abord, puis fermeture des accès sous toiture." },
+    { q: "Propriétaire d’un pavillon, que faire en premier ?", a: "Ranger l’abri, fermer le compost, ne rien laisser au sol, puis nous envoyer une photo des traces." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Combs-la-Ville ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77122', "Combs-la-Ville"), insee77('77122', "Combs-la-Ville"), wiki77("Combs-la-Ville", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Fontainebleau (30/11/2026) ──
+REFONTE_DERATISATION['fontainebleau'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "La cour des Adieux du château, l’église Saint-Louis et la rue Grande, l’obélisque du rond-point à l’entrée de la forêt, la mare aux Évées dans les bois : Fontainebleau est une ville entourée par sa forêt. Rats, souris et lérots y passent des bois aux jardins, des réseaux aux caves des immeubles anciens.",
+  societe: {
+    titre: "Société de dératisation à Fontainebleau (77300) : centre historique, rue Grande, quartiers résidentiels et forêt",
+    paras: [
+      "Sous-préfecture, Fontainebleau compte **15 583 habitants** (Insee, 2023) et **9 680 logements** ; **42,9 %** des ménages sont propriétaires. D’après Wikipédia, la commune est entourée par la forêt qui porte son nom, au point de ne compter qu’environ **90 habitants au km²**.",
+      "Le centre réunit immeubles anciens, hôtels particuliers, commerces, restaurants et hôtels de tourisme ; au sud, des quartiers de maisons et de villas en lisière. Pour une société de dératisation : caves voûtées et cours du centre, cuisines professionnelles, jardins et combles en bordure de forêt.",
+      "Nos techniciens rejoignent Fontainebleau depuis Saint-Maurice par l’A6, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Fontainebleau](/punaises-de-lit/fontainebleau). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "15 583", texte: "habitants (Insee, 2023), code postal 77300.", source: insee77('77186', "Fontainebleau") },
+    { valeur: "9 680", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77186', "Fontainebleau") },
+    { valeur: "90", texte: "habitants au km² environ (Wikipédia) : la forêt occupe la plus grande partie du territoire, et touche chaque quartier.", source: wiki77("Fontainebleau", "géographie") },
+    { valeur: "42,9 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77186', "Fontainebleau") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Fontainebleau : la ville quartier par quartier",
+    intro: "De quartier en quartier, Fontainebleau change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le château et ses abords", texte: "La **cour des Adieux** du château, sur une lithographie ancienne. Autour du palais, hôtels, restaurants et commerces : réserves, cuisines et locaux à déchets. Plan de lutte avec postes numérotés. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/fontainebleau/chateau.jpg', alt: "Lithographie ancienne de la cour des Adieux du château de Fontainebleau", legende: "La **cour des Adieux** autrefois : hôtels et restaurants autour du château.", credit: "Philippe Benoist, d’après Guérard", licence: "Domaine public", page: W + "Ch%C3%A2teau_de_Fontainebleau_Cour_principale_ou_Cour_des_Adieux_-_estampe_-_btv1b53024565t.jpg" } },
+      { nom: "Saint-Louis et la rue Grande", texte: "L’**église Saint-Louis** ouvre sur le centre ancien et la rue Grande : immeubles anciens, caves voûtées, cours intérieures. Le rat monte des égouts par les regards ; traitement des caves et grilles.", photo: { src: '/villes/fontainebleau/saint-louis.jpg', alt: "La façade de l’église Saint-Louis de Fontainebleau", legende: "L’**église Saint-Louis** : caves voûtées et cours du centre.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_Louis_Fontainebleau_14.jpg" } },
+      { nom: "Le rond-point et les quartiers sud", texte: "L’**obélisque** du rond-point marque l’entrée des quartiers résidentiels du sud : maisons, villas et jardins en bordure de forêt. Terriers, abris, vides sanitaires. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/fontainebleau/obelisque.jpg', alt: "L’obélisque du rond-point de Fontainebleau", legende: "L’**obélisque** du rond-point : villas et jardins du sud.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Ob%C3%A9lisque_de_Marie-Antoinette_%C3%A0_Fontainebleau_le_12_septembre_2014.jpg" } },
+      { nom: "La mare aux Évées", texte: "Au nord, la **mare aux Évées** et son ru, dans les bois : mulots, campagnols et lérots vivent en forêt et gagnent les combles des maisons voisines à l’automne. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/fontainebleau/mare-aux-evees.jpg', alt: "La mare aux Évées en forêt de Fontainebleau", legende: "La **mare aux Évées** : rongeurs forestiers près des maisons.", credit: "Bruegel", licence: "CC BY-SA 3.0", page: W + "Mare_aux_Ev%C3%A9es.jpg" } },
+      { nom: "La forêt et les maisons de lisière", texte: "La **forêt de Fontainebleau**, peinte vers 1830 : elle borde encore chaque quartier. Les maisons de lisière ferment combles, garages et sous-sols avant l’hiver. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/fontainebleau/corot.jpg', alt: "Tableau ancien représentant la forêt de Fontainebleau vers 1830", legende: "La **forêt de Fontainebleau** vers 1830 : lisière de toutes les maisons.", credit: "Jean-Baptiste Camille Corot", licence: "Domaine public", page: W + "Forest_of_Fontainebleau-1830-Jean-Baptiste-Camille_Corot.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Fontainebleau (77300) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Fontainebleau (77300) : les situations que nous traitons",
+    cas: [
+      { t: "Un restaurant du centre", x: "Plan de lutte, postes numérotés, registre des passages." },
+      { t: "Un rat dans une cave voûtée", x: "Postes verrouillés et rebouchage des passages." },
+      { t: "Des bruits dans les combles en lisière", x: "Souris, rat ou lérot : identification avant traitement." },
+      { t: "Un hôtel près du château", x: "Postes sécurisés dans les réserves, sans gêner les clients." },
+      { t: "Des terriers dans le jardin", x: "Voir [trou dans le jardin](/blog/trou-dans-le-jardin)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Fontainebleau",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Melun](/deratisation/melun), [Savigny-le-Temple](/deratisation/savigny-le-temple). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Fontainebleau ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt amène-t-elle des rongeurs à Fontainebleau ?", a: "Les maisons de lisière accueillent souris, mulots et lérots à l’automne : boucher combles et garages avant l’hiver." },
+    { q: "J’ai un hôtel ou un restaurant : quelles obligations ?", a: "Un plan de lutte avec postes numérotés, plan de localisation et registre, présenté lors des contrôles d’hygiène." },
+    { q: "Le lérot est-il un rat ?", a: "Non : c’est un petit rongeur des bois, au masque noir, qui s’installe dans les combles. Il s’identifie avant tout traitement." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Fontainebleau ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77186', "Fontainebleau"), insee77('77186', "Fontainebleau"), wiki77("Fontainebleau", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
