@@ -4217,6 +4217,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "bezons",
+      "nom": "Bezons",
+      "a": "à Bezons",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Bezons (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Bezons : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Bezons, commune la plus au sud du Val-d’Oise, longe la Seine face à Colombes et Nanterre : vieux Bezons autour de l’église Saint-Martin, pavillons de l’Agriculture, résidences du Nouveau Bezons, plateau des Chênes-Val-Notre-Dame et tramway T2 vers La Défense.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Argenteuil",
+          "Houilles",
+          "Colombes",
+          "Nanterre"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Bezons, traitez-vous les résidences au bord de la Seine ?", "a": "Oui : nous traitons le logement concerné et vérifions les appartements mitoyens avec le syndic ou le bailleur, lors du même passage."},
+        ...FAQ_COMMUNE("à Bezons"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
