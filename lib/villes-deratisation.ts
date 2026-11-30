@@ -4781,6 +4781,146 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Les canaux de Carré Sénart attirent-ils les rats ?", "a": "Le surmulot vit près de l’eau : les immeubles et commerces voisins ferment leurs locaux à déchets et ne laissent rien au sol."},
         ...FAQ_COMMUNE("à Lieusaint"),
       ]
+    },
+  {
+      "slug": "vaires-sur-marne",
+      "nom": "Vaires-sur-Marne",
+      "a": "à Vaires-sur-Marne",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Vaires-sur-Marne (77), rats et souris",
+      "description": "Rats et souris à Vaires-sur-Marne : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Vaires-sur-Marne, entre la Marne et la départementale 934, partage ses logements entre pavillons et immeubles, du centre-ville au parc de l’Aulnay, avec le canal de Chelles, l’île de loisirs et le site ferroviaire. Le surmulot suit l’eau et les voies, la souris les maisons.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Marne et du canal de Chelles",
+          "Caves et parkings des immeubles",
+          "Jardins des pavillons",
+          "Talus ferroviaires"
+      ],
+      "proches": [
+          "Chelles",
+          "Torcy",
+          "Noisiel",
+          "Brou-sur-Chantereine"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La Marne amène-t-elle des rats à Vaires ?", "a": "Le surmulot vit sur les berges et circule par les égouts : caves et regards des maisons proches de l’eau sont à surveiller après une crue."},
+        ...FAQ_COMMUNE("à Vaires-sur-Marne"),
+      ]
+    },
+  {
+      "slug": "avon",
+      "nom": "Avon",
+      "a": "à Avon",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Avon (77), rats et souris",
+      "description": "Rats et souris à Avon : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Avon, qui forme une seule agglomération avec Fontainebleau, loge trois habitants sur quatre en appartement, entre la forêt et la Seine : vieux centre autour de l’église Saint-Pierre, quartiers d’immeubles, Valvins au bord du fleuve. Rats et souris y passent des bois et des berges aux sous-sols.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et parkings des immeubles",
+          "Lisière de la forêt de Fontainebleau",
+          "Berges de la Seine à Valvins",
+          "Jardins du vieux centre"
+      ],
+      "proches": [
+          "Fontainebleau",
+          "Samoreau",
+          "Thomery",
+          "Samois-sur-Seine"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons"
+      ],
+      "faq": [
+        {"q": "La forêt amène-t-elle des rongeurs à Avon ?", "a": "Les maisons et résidences de lisière accueillent souris, mulots et lérots à l’automne : boucher combles et garages avant l’hiver."},
+        ...FAQ_COMMUNE("à Avon"),
+      ]
+    },
+  {
+      "slug": "claye-souilly",
+      "nom": "Claye-Souilly",
+      "a": "à Claye-Souilly",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Claye-Souilly (77), rats et souris",
+      "description": "Rats et souris à Claye-Souilly : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Claye-Souilly, traversée par la RN 3, le canal de l’Ourcq et la Beuvronne, est une ville de maisons : Claye, Souilly, Mauperthuis, Voisins, Bois-Fleuri. Bois et champs occupent les deux tiers du territoire ; rats et souris y passent des berges et des champs aux jardins.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons",
+          "Berges du canal de l’Ourcq et de la Beuvronne",
+          "Bordure des bois et des champs",
+          "Commerces de la zone commerciale"
+      ],
+      "proches": [
+          "Mitry-Mory",
+          "Villeparisis",
+          "Annet-sur-Marne",
+          "Villevaudé"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Le canal de l’Ourcq amène-t-il des rats ?", "a": "Le surmulot vit sur les berges : les maisons proches du canal et de la Beuvronne surveillent caves, regards et composts."},
+        ...FAQ_COMMUNE("à Claye-Souilly"),
+      ]
+    },
+  {
+      "slug": "nemours",
+      "nom": "Nemours",
+      "a": "à Nemours",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Nemours (77), rats et souris",
+      "description": "Rats et souris à Nemours : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Nemours, ville-centre de la vallée du Loing, mêle le centre historique autour du château et de l’église, les quais du Loing et du canal, et le grand ensemble du Mont Saint-Martin. Le surmulot suit la rivière, la souris les immeubles et les maisons anciennes.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges du Loing et du canal",
+          "Caves du centre historique",
+          "Sous-sols du Mont Saint-Martin",
+          "Lisière des bois et des platières"
+      ],
+      "proches": [
+          "Saint-Pierre-lès-Nemours",
+          "Bagneaux-sur-Loing",
+          "Darvault",
+          "Poligny"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "Le Loing amène-t-il des rats à Nemours ?", "a": "Le surmulot vit sur les berges et circule par les égouts : les caves du centre, proches de la rivière, sont les plus exposées après une crue."},
+        ...FAQ_COMMUNE("à Nemours"),
+      ]
     }
 ]
 
