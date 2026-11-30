@@ -11313,3 +11313,363 @@ REFONTE_DERATISATION['coulommiers'] = {
   ],
   sources: [geo77('77131', "Coulommiers"), insee77('77131', "Coulommiers"), wiki77("Coulommiers", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Noisiel (30/11/2026) ──
+REFONTE_DERATISATION['noisiel'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’ancienne chocolaterie et son moulin reflétés dans la Marne, les maisons de brique de la cité ouvrière, l’église Saint-Médard, la cour de la Ferme du Buisson et le parc de Noisiel au lever du jour : Noisiel descend du plateau vers la rivière. Le surmulot vit sur les berges, la souris dans les immeubles de la ville nouvelle.",
+  societe: {
+    titre: "Société de dératisation à Noisiel (77186) : ancienne chocolaterie, cité ouvrière, Luzard, Ferme-du-Buisson et bords de Marne",
+    paras: [
+      "Noisiel compte **16 053 habitants** (Insee, 2023) et **7 056 logements** ; **44,3 %** des ménages sont propriétaires. D’après Wikipédia, l’ancien village s’est construit sur les flancs du plateau au bord de la **Marne**, et la ville nouvelle au sommet : **Luzard**, **Ferme-du-Buisson**, **Bois-de-la-Grange**, **Deux-Parcs**.",
+      "En bas, l’ancienne chocolaterie et la **cité ouvrière** ; en haut, résidences et équipements autour de la gare du RER A ; entre les deux, le **parc**. Pour une société de dératisation : berges et caves au bord de l’eau, jardins de la cité, parkings et locaux à déchets du plateau.",
+      "Nos techniciens rejoignent Noisiel depuis Saint-Maurice par l’A4, chaque jour. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Noisiel](/punaises-de-lit/noisiel). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "16 053", texte: "habitants (Insee, 2023), code postal 77186.", source: insee77('77337', "Noisiel") },
+    { valeur: "7 056", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77337', "Noisiel") },
+    { valeur: "2", texte: "niveaux de ville selon Wikipédia : le village au bord de la Marne, la ville nouvelle sur le plateau.", source: wiki77("Noisiel", "géographie, urbanisme") },
+    { valeur: "44,3 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77337', "Noisiel") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Noisiel : la ville quartier par quartier",
+    intro: "De quartier en quartier, Noisiel change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’ancienne chocolaterie", texte: "L’**ancienne chocolaterie** et son moulin se reflètent dans la **Marne**. Au bord de l’eau, le surmulot creuse ses terriers et remonte vers les caves par les réseaux. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/noisiel/chocolaterie.jpg', alt: "L’ancienne chocolaterie et son moulin se reflétant dans la Marne à Noisiel", legende: "L’**ancienne chocolaterie** au bord de la Marne : berges du surmulot.", credit: "Myrabella", licence: "CC BY-SA 3.0", page: W + "Chocolaterie_Menier_moulin_Saulnier_reflet_Marne.jpg" } },
+      { nom: "La cité ouvrière", texte: "Les **maisons de brique** de la cité ouvrière, avec leurs jardins : composts, abris, vides sanitaires. Les rats creusent sous les dalles ; traitement des terriers et grilles d’aération. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/noisiel/cite-ouvriere.jpg', alt: "Une maison de brique de la cité ouvrière de Noisiel", legende: "La **cité ouvrière** : jardins et vides sanitaires.", credit: "Myrabella", licence: "CC BY-SA 3.0", page: W + "Cite_ouvriere_Menier_Noisiel.jpg" } },
+      { nom: "Saint-Médard et le village", texte: "L’**église Saint-Médard** et le village ancien sur les flancs du plateau : maisons, murs et caves. Traitement des caves et rebouchage des soupiraux.", photo: { src: '/villes/noisiel/saint-medard.jpg', alt: "L’église Saint-Médard de Noisiel et son clocher", legende: "L’**église Saint-Médard** : caves du village.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_M%C3%A9dard_Noisiel_8.jpg" } },
+      { nom: "La Ferme du Buisson et le plateau", texte: "La **Ferme du Buisson**, devenue centre culturel, au milieu des résidences du plateau : restaurants, parkings, locaux à déchets. Plan de postes et bacs fermés.", photo: { src: '/villes/noisiel/ferme-buisson.jpg', alt: "La cour de la Ferme du Buisson à Noisiel", legende: "La **Ferme du Buisson** : équipements et résidences du plateau.", credit: "Davric", licence: "CC BY-SA 4.0", page: W + "Ferme_du_Buisson_cour.jpg" } },
+      { nom: "Le parc de Noisiel", texte: "Le **parc de Noisiel**, entre plateau et rivière : grands arbres, pelouses, lisière. Mulots et souris gagnent les maisons voisines à l’automne. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/noisiel/parc.jpg', alt: "Le parc de Noisiel dans la brume au lever du soleil", legende: "Le **parc de Noisiel** : lisière des maisons voisines.", credit: "Benh LIEU SONG", licence: "CC BY-SA 4.0", page: W + "Crepuscular_rays_over_parc_de_Noisiel_at_sunrise,_26_May_2019.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Noisiel (77186) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Noisiel (77186) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une cave au bord de la Marne", x: "Clapets et grilles, postes verrouillés." },
+      { t: "Un rat sous une maison de la cité", x: "Traitement et fermeture du vide sanitaire." },
+      { t: "Des rats dans le parking d’une résidence", x: "Traitement avec le bailleur ou le syndic." },
+      { t: "Des souris en lisière du parc", x: "Seuils et passages de câbles à boucher." },
+      { t: "Des crottes dans la cuisine", x: "Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Noisiel",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Torcy](/deratisation/torcy), [Champs-sur-Marne](/deratisation/champs-sur-marne), [Chelles](/deratisation/chelles). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Noisiel ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Marne amène-t-elle des rats au bas de Noisiel ?", a: "Le surmulot vit sur les berges et circule par les égouts : caves et regards des maisons proches de l’eau sont à surveiller." },
+    { q: "Locataire au Luzard, qui doit agir ?", a: "Le bailleur : il traite les parties communes et doit louer un logement exempt de nuisibles." },
+    { q: "Une maison de la cité ouvrière peut-elle être traitée sans abîmer la brique ?", a: "Oui : postes et pièges en surface, rebouchage au mortier adapté, aucun perçage inutile." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Noisiel ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77337', "Noisiel"), insee77('77337', "Noisiel"), wiki77("Noisiel", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Saint-Fargeau-Ponthierry (30/11/2026) ──
+REFONTE_DERATISATION['saint-fargeau-ponthierry'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Ferréol du vieux Saint-Fargeau, l’ancienne usine de papiers peints de Ponthierry, les maisons de ville en meulière, la gare de Ponthierry-Pringy et la Seine vue du pont : Saint-Fargeau-Ponthierry est une commune double, faite surtout de maisons. Rats et souris y passent du fleuve et des champs aux jardins.",
+  societe: {
+    titre: "Société de dératisation à Saint-Fargeau-Ponthierry (77310) : Saint-Fargeau, Ponthierry, hameaux et bords de Seine",
+    paras: [
+      "Saint-Fargeau-Ponthierry compte **15 724 habitants** (Insee, 2023) et **7 260 logements** ; **57,6 %** des ménages sont propriétaires. Selon Wikipédia, le parc se composait en 2016 de **56,9 %** de maisons et de **41 %** d’appartements.",
+      "À côté du village de **Saint-Fargeau** et du bourg industriel de **Ponthierry**, la commune englobe les hameaux d’**Auxonnettes**, de **Moulignon**, de **Tilly** et de **Jonville**. Pour une société de dératisation : jardins et caves des maisons de ville, berges de la Seine, granges et bordure des champs.",
+      "Nos techniciens rejoignent la commune depuis Saint-Maurice par l’A6, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Saint-Fargeau-Ponthierry](/punaises-de-lit/saint-fargeau-ponthierry). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "15 724", texte: "habitants (Insee, 2023), code postal 77310.", source: insee77('77407', "Saint-Fargeau-Ponthierry") },
+    { valeur: "7 260", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77407', "Saint-Fargeau-Ponthierry") },
+    { valeur: "56,9 %", texte: "des logements étaient des maisons en 2016 (Wikipédia) : jardins, caves et vides sanitaires à protéger.", source: wiki77("Saint-Fargeau-Ponthierry", "logement") },
+    { valeur: "57,6 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77407', "Saint-Fargeau-Ponthierry") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Saint-Fargeau-Ponthierry : la ville quartier par quartier",
+    intro: "De quartier en quartier, Saint-Fargeau-Ponthierry change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux Saint-Fargeau", texte: "L’**église Saint-Ferréol** au cœur du vieux village : maisons anciennes, murs et caves. Traitement des caves et grilles sur les soupiraux.", photo: { src: '/villes/saint-fargeau-ponthierry/saint-ferreol.jpg', alt: "L’église Saint-Ferréol du vieux Saint-Fargeau", legende: "L’**église Saint-Ferréol** : caves du vieux village.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "Saint-Fargeau-Ponthierry-Eglise_de_Saint-Fargeau-IMG_4272.jpg" } },
+      { nom: "L’ancienne usine de Ponthierry", texte: "L’**ancienne usine de papiers peints**, reconvertie, rappelle le passé industriel du bourg. Grands bâtiments et terrains voisins : les rongeurs s’y abritent et gagnent les maisons proches.", photo: { src: '/villes/saint-fargeau-ponthierry/26-couleurs.jpg', alt: "L’ancienne usine de papiers peints de Ponthierry", legende: "L’**ancienne usine** de Ponthierry : bâtiments et maisons voisines.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "Saint-Fargeau-Ponthierry-Usine_Leroy-IMG_4283.jpg" } },
+      { nom: "Les maisons de ville", texte: "Les **maisons de ville en meulière** : jardins, caves et soupiraux. Les rats creusent sous les terrasses ; traitement des terriers. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/saint-fargeau-ponthierry/meulieres.jpg', alt: "Une maison de ville en pierre de meulière à Saint-Fargeau-Ponthierry", legende: "Une **maison en meulière** : jardin et cave à protéger.", credit: "GFreihalter", licence: "CC BY-SA 3.0", page: W + "Saint-Fargeau-Ponthierry_Maison_234.jpg" } },
+      { nom: "La gare de Ponthierry-Pringy", texte: "La **gare de Ponthierry-Pringy**, sur le RER D, et ses talus : couloir des rongeurs. Pavillons voisins : postes extérieurs verrouillés.", photo: { src: '/villes/saint-fargeau-ponthierry/gare.jpg', alt: "Les quais de la gare de Ponthierry-Pringy", legende: "La **gare de Ponthierry-Pringy** : talus et pavillons voisins.", credit: "poudou99", licence: "CC BY-SA 3.0", page: W + "Gare_Ponthierry-Pringy_IMG_1417.JPG" } },
+      { nom: "La Seine", texte: "La **Seine** vue du pont : sur les berges, le surmulot creuse ses terriers et remonte vers les caves par les réseaux. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/saint-fargeau-ponthierry/seine-pont.jpg', alt: "La Seine vue depuis le pont de Saint-Fargeau-Ponthierry", legende: "La **Seine** : berges et caves riveraines.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "Saint-Fargeau-Ponthierry-IMG_4288.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Saint-Fargeau-Ponthierry (77310) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Saint-Fargeau-Ponthierry (77310) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat dans la cave d’une maison en meulière", x: "Rebouchage des soupiraux et postes verrouillés." },
+      { t: "Des souris dans une maison de hameau", x: "Seuils et passages de câbles à boucher." },
+      { t: "Des rats près de la Seine", x: "Clapets et grilles." },
+      { t: "Un compost envahi", x: "Voir [rat et compost](/blog/rat-compost)." },
+      { t: "Un rat dans une grange", x: "Traitement et fermeture des accès." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Saint-Fargeau-Ponthierry",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Le Mée-sur-Seine](/deratisation/le-mee-sur-seine), [Melun](/deratisation/melun). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Saint-Fargeau-Ponthierry ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les hameaux sont-ils plus exposés aux souris ?", a: "Les maisons en bordure de champs accueillent souris et mulots à l’automne : boucher seuils et aérations avant l’hiver." },
+    { q: "Propriétaire d’une maison, qui paie ?", a: "Vous : maison, jardin et cave sont à votre charge ; en location, c’est le bailleur." },
+    { q: "La Seine amène-t-elle des rats ?", a: "Le surmulot vit sur les berges : caves et regards des maisons proches du fleuve sont à surveiller." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Saint-Fargeau-Ponthierry ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77407', "Saint-Fargeau-Ponthierry"), insee77('77407', "Saint-Fargeau-Ponthierry"), wiki77("Saint-Fargeau-Ponthierry", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Montévrain (30/11/2026) ──
+REFONTE_DERATISATION['montevrain'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Rémy et son clocher roman, la rue des Binaches bordée de haies, les jardins en terrasses de l’écoquartier, la passerelle vitrée de la gare du Val d’Europe et l’étang bordé de roseaux : Montévrain a grandi très vite autour de son vieux village. Rats et souris y passent des chantiers et des berges aux parkings neufs.",
+  societe: {
+    titre: "Société de dératisation à Montévrain (77144) : vieux village, écoquartier des Roseaux, Val d’Europe et étang",
+    paras: [
+      "Montévrain compte **15 687 habitants** (Insee, 2023) et **7 836 logements** ; **51 %** des ménages sont propriétaires. D’après Wikipédia, la commune comptait **5 292 logements en 2016**, dont **68,4 %** d’appartements, et a gagné près de 2 500 logements avec l’**écoquartier des Roseaux**.",
+      "Le **vieux village** garde son église et ses rues bordées de haies ; autour, les résidences récentes, les jardins partagés et l’**étang**. Pour une société de dératisation : parkings et locaux à déchets des résidences neuves, composts des jardins, berges, chantiers.",
+      "Nos techniciens rejoignent Montévrain depuis Saint-Maurice par l’A4, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Montévrain](/punaises-de-lit/montevrain). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "15 687", texte: "habitants (Insee, 2023), code postal 77144.", source: insee77('77307', "Montévrain") },
+    { valeur: "7 836", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77307', "Montévrain") },
+    { valeur: "68,4 %", texte: "des logements étaient des appartements en 2016 (Wikipédia) : parkings et locaux à déchets à protéger.", source: wiki77("Montévrain", "logement") },
+    { valeur: "51 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77307', "Montévrain") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Montévrain : la ville quartier par quartier",
+    intro: "De quartier en quartier, Montévrain change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux village", texte: "L’**église Saint-Rémy** et son clocher roman : maisons anciennes, murs, caves. Traitement des caves et rebouchage.", photo: { src: '/villes/montevrain/saint-remy.jpg', alt: "L’église Saint-Rémy de Montévrain et son clocher roman", legende: "L’**église Saint-Rémy** : caves du vieux village.", credit: "Thor19", licence: "CC BY-SA 4.0", page: W + "Mont%C3%A9vrain_%C3%A9glise_2.jpg" } },
+      { nom: "La rue des Binaches", texte: "La **rue des Binaches**, bordée de haies : jardins, abris et composts. Les rats s’abritent dans les haies et les tas de bois. Voir [rat et compost](/blog/rat-compost).", photo: { src: '/villes/montevrain/rue-binaches.jpg', alt: "La rue des Binaches bordée de haies à Montévrain", legende: "La **rue des Binaches** : haies et jardins.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Rue_Binaches_-_Mont%C3%A9vrain_(FR77)_-_2025-08-03_-_2.jpg" } },
+      { nom: "Les jardins en terrasses", texte: "Les **jardins en terrasses** de l’écoquartier, entre les résidences : potagers, composts collectifs, pelouses. Composteurs fermés, pas de restes cuits.", photo: { src: '/villes/montevrain/jardins-terrasses.jpg', alt: "Un chemin des jardins en terrasses entre les résidences de Montévrain", legende: "Les **jardins en terrasses** : composts collectifs à fermer.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Chemin_Jardins_Terrasses_Mont%C3%A9vrain_-_Mont%C3%A9vrain_(FR77)_-_2025-08-09_-_2.jpg" } },
+      { nom: "La gare du Val d’Europe", texte: "La **passerelle** de la gare du Val d’Europe, côté Montévrain : résidences, commerces et parkings. Postes verrouillés dans les parties communes et les réserves.", photo: { src: '/villes/montevrain/gare-val-europe.jpg', alt: "La passerelle vitrée de la gare du Val d’Europe côté Montévrain", legende: "La **gare du Val d’Europe** : résidences et commerces.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Val_Europe_-_Mont%C3%A9vrain_(FR77)_-_2024-07-20_-_4.jpg" } },
+      { nom: "L’étang", texte: "L’**étang de Montévrain**, bordé de roseaux : le surmulot vit sur les berges et gagne les résidences par les réseaux. Ne pas nourrir les canards. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/montevrain/etang.jpg', alt: "L’étang de Montévrain bordé de roseaux", legende: "L’**étang** : berges du surmulot.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89tang_Mont%C3%A9vrain_-_Mont%C3%A9vrain_(FR77)_-_2025-08-03_-_2.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Montévrain (77144) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Montévrain (77144) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un parking neuf", x: "Traitement avec le syndic, accès bouchés." },
+      { t: "Un compost collectif envahi", x: "Composteurs fermés, postes verrouillés." },
+      { t: "Des rats près de l’étang", x: "Postes extérieurs autour des résidences." },
+      { t: "Des souris dans un appartement neuf", x: "Passages de gaines à boucher." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montévrain",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Lagny-sur-Marne](/deratisation/lagny-sur-marne), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges), [Torcy](/deratisation/torcy). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Montévrain ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rats dans une résidence neuve ?", a: "Les chantiers voisins délogent les rongeurs des champs et des réseaux : ils cherchent un abri dans les parkings et locaux à déchets." },
+    { q: "Un compost collectif attire-t-il les rats ?", a: "Oui s’il reçoit des restes cuits ou reste ouvert : composteur fermé, grille au fond, apports végétaux seulement." },
+    { q: "En copropriété neuve, qui paie ?", a: "Le syndic pour les parties communes ; chaque propriétaire pour son lot." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Montévrain ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77307', "Montévrain"), insee77('77307', "Montévrain"), wiki77("Montévrain", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Lognes (30/11/2026) ──
+REFONTE_DERATISATION['lognes'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Martin du village, la promenade et le lac du centre, la gare du RER A au bord de son plan d’eau, la médiathèque du Segrais et l’entrée de la forêt en pleine ville : Lognes est une ville d’immeubles et d’étangs. Le surmulot vit au bord de l’eau, la souris dans les résidences.",
+  societe: {
+    titre: "Société de dératisation à Lognes (77185) : Mandinet, Segrais, Maillière, étangs et forêt du Val Maubuée",
+    paras: [
+      "Lognes compte **15 074 habitants** (Insee, 2023) et **6 413 logements** ; **50,3 %** des ménages sont propriétaires. D’après Wikipédia, **76,7 %** des logements étaient des appartements en 2016, répartis en six quartiers, du **Mandinet** au **Segrais**.",
+      "Cinq **étangs artificiels**, des Pêcheurs aux Ibis, couvrent plus de **18 hectares**, et la forêt du **Val Maubuée** entre jusqu’au centre. Pour une société de dératisation : parkings et locaux à déchets des résidences, berges des étangs, lisière.",
+      "Nos techniciens rejoignent Lognes depuis Saint-Maurice par l’A4, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Lognes](/punaises-de-lit/lognes). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "15 074", texte: "habitants (Insee, 2023), code postal 77185.", source: insee77('77258', "Lognes") },
+    { valeur: "6 413", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77258', "Lognes") },
+    { valeur: "18 ha", texte: "d’étangs artificiels (Wikipédia) : des berges où le surmulot s’installe près des résidences.", source: wiki77("Lognes", "hydrographie") },
+    { valeur: "50,3 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77258', "Lognes") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Lognes : la ville quartier par quartier",
+    intro: "De quartier en quartier, Lognes change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le village", texte: "L’**église Saint-Martin** du village réhabilité : maisons anciennes, murs et caves. Traitement des caves et rebouchage des soupiraux.", photo: { src: '/villes/lognes/saint-martin.jpg', alt: "L’église Saint-Martin du village de Lognes", legende: "L’**église Saint-Martin** : caves du village.", credit: "AntonyB", licence: "CC BY-SA 3.0", page: W + "Lognes_(l%27%C3%A9glise)_3.jpg" } },
+      { nom: "Le lac du Mandinet", texte: "La **promenade** et le **lac** du centre : bancs, pelouses, canards. Le pain jeté aux oiseaux nourrit le surmulot. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/lognes/lac-centre.jpg', alt: "La promenade et le lac du centre-ville de Lognes", legende: "Le **lac du centre** : pas de pain au sol.", credit: "AntonyB", licence: "CC BY-SA 3.0", page: W + "Lognes_(promenade_et_lac_en_centre-ville).JPG" } },
+      { nom: "La gare du RER A", texte: "La **gare de Lognes**, au bord de son plan d’eau : résidences, commerces et parkings. Postes verrouillés et locaux à déchets fermés.", photo: { src: '/villes/lognes/gare.jpg', alt: "La gare RER A de Lognes au bord de son plan d’eau", legende: "La **gare du RER A** : résidences et commerces.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Lognes_-_Lognes_(FR77)_-_2024-07-20_-_1.jpg" } },
+      { nom: "Le Segrais", texte: "Le quartier du **Segrais** et sa médiathèque, au bord de l’étang : maisons de ville et résidences. Un rat dans un parking passe d’un bâtiment à l’autre : le syndic traite l’ensemble.", photo: { src: '/villes/lognes/mediatheque-segrais.jpg', alt: "La médiathèque du Segrais à Lognes", legende: "Le **Segrais** : résidences au bord de l’étang.", credit: "Davric", licence: "CC BY-SA 4.0", page: W + "M%C3%A9diath%C3%A8que_du_Segrais.jpg" } },
+      { nom: "La forêt en ville", texte: "Le chemin d’entrée de la **forêt du Val Maubuée**, en plein centre : mulots, souris et lérots gagnent les résidences voisines à l’automne. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/lognes/foret.jpg', alt: "Le chemin d’entrée de la forêt du Val Maubuée en centre-ville de Lognes", legende: "La **forêt du Val Maubuée** : rongeurs des bois près des résidences.", credit: "AntonyB", licence: "CC BY-SA 3.0", page: W + "Lognes_(entr%C3%A9e_de_la_for%C3%AAt_en_centre-ville).JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Lognes (77185) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Lognes (77185) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans le parking d’une résidence", x: "Traitement du sous-sol avec le syndic." },
+      { t: "Des rats au bord d’un étang", x: "Postes extérieurs verrouillés." },
+      { t: "Des souris dans un appartement", x: "Passages autour des canalisations à boucher." },
+      { t: "Un commerce près de la gare", x: "Postes numérotés et registre." },
+      { t: "Des grattements dans une cloison", x: "Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Lognes",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Torcy](/deratisation/torcy), [Noisiel](/deratisation/noisiel), [Champs-sur-Marne](/deratisation/champs-sur-marne). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Lognes ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les étangs de Lognes attirent-ils les rats ?", a: "Le surmulot vit près de l’eau ; le pain des canards le nourrit. Les résidences proches ferment leurs locaux à déchets." },
+    { q: "Locataire au Mandinet, qui doit agir ?", a: "Le bailleur : il traite les parties communes et doit louer un logement exempt de nuisibles." },
+    { q: "Un traitement d’appartement suffit-il ?", a: "Pas si les sous-sols restent infestés : le syndic ou le bailleur traite les parties communes en même temps." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Lognes ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77258', "Lognes"), insee77('77258', "Lognes"), wiki77("Lognes", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Lieusaint (30/11/2026) ──
+REFONTE_DERATISATION['lieusaint'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Quintien au cœur du vieux bourg, la gare de Lieusaint-Moissy sur le RER D, les canaux et les bureaux de Carré Sénart, la borne de 1798 qui servit à mesurer le méridien : Lieusaint, ville de Sénart, se partage entre maisons et appartements. Rats et souris y passent des champs et des canaux aux sous-sols.",
+  societe: {
+    titre: "Société de dératisation à Lieusaint (77127) : vieux bourg, gare de Lieusaint-Moissy, Carré Sénart et plaine",
+    paras: [
+      "Lieusaint compte **14 017 habitants** (Insee, 2023) et **5 952 logements** ; **45,5 %** des ménages sont propriétaires. D’après Wikipédia, **57,4 %** des logements étaient des appartements en 2023 et **39,2 %** des maisons, autour du centre historique et de quartiers comme **Villepècle**, **Servigny** ou **la Pépinière**.",
+      "À l’ouest de l’A5a, le pôle de **Carré Sénart** et ses canaux ; autour, la plaine agricole. Pour une société de dératisation : jardins et vides sanitaires, parkings des résidences et des commerces, berges des canaux, bordure des champs.",
+      "Nos techniciens rejoignent Lieusaint depuis Saint-Maurice par la Francilienne puis l’A5a, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Lieusaint](/punaises-de-lit/lieusaint). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "14 017", texte: "habitants (Insee, 2023), code postal 77127.", source: insee77('77251', "Lieusaint") },
+    { valeur: "5 952", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77251', "Lieusaint") },
+    { valeur: "57,4 %", texte: "des logements étaient des appartements en 2023 (Wikipédia) : parkings et locaux à déchets à protéger.", source: wiki77("Lieusaint", "habitat et logement") },
+    { valeur: "45,5 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77251', "Lieusaint") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Lieusaint : la ville quartier par quartier",
+    intro: "De quartier en quartier, Lieusaint change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux bourg", texte: "Autour de l’**église Saint-Quintien**, le centre ancien : maisons de pierre, murs et caves le long de la rue de Paris. Traitement des caves et grilles.", photo: { src: '/villes/lieusaint/eglise.jpg', alt: "L’église Saint-Quintien dans le centre ancien de Lieusaint", legende: "L’**église Saint-Quintien** : caves du vieux bourg.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Quintien_-_Lieusaint_(FR77)_-_2025-11-02_-_1.jpg" } },
+      { nom: "La gare de Lieusaint-Moissy", texte: "La **gare de Lieusaint-Moissy**, sur le RER D, et ses talus : couloir des rongeurs. Résidences voisines : postes verrouillés dans les parties communes.", photo: { src: '/villes/lieusaint/gare.jpg', alt: "Le bâtiment voyageurs de la gare de Lieusaint-Moissy, côté Lieusaint", legende: "La **gare de Lieusaint-Moissy** : talus et résidences.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "TZEN-L1-Gare-Lieusaint-Moissy_IMG_8816.JPG" } },
+      { nom: "Les canaux de Carré Sénart", texte: "Les **canaux de Carré Sénart** longent des immeubles récents : le surmulot vit sur les berges et gagne les parkings par les réseaux. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/lieusaint/canal.jpg', alt: "Le canal central de Carré Sénart bordé d’immeubles à Lieusaint", legende: "Les **canaux de Carré Sénart** : berges et parkings voisins.", credit: "Poudou99", licence: "CC BY 4.0", page: W + "Canaux_de_Carr%C3%A9_S%C3%A9nart_-_Canal_Sud_et_canal_central_Sud_-_IMG_0102.jpg" } },
+      { nom: "Le pôle de Carré Sénart", texte: "Bureaux, école d’ingénieurs, théâtre et centre commercial : restaurants, réserves, locaux à déchets. Plan de postes numérotés. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/lieusaint/carre-senart.jpg', alt: "Un immeuble de bureaux du pôle de Carré Sénart à Lieusaint", legende: "Le **pôle de Carré Sénart** : restauration et réserves.", credit: "Poudou99", licence: "CC BY 4.0", page: W + "Carr%C3%A9-S%C3%A9nart_-_2019-04-30_-_IMG_0209.jpg" } },
+      { nom: "La borne du méridien", texte: "Le **terme boréal** de 1798, petite pyramide de pierre, marque une extrémité de la base mesurée entre Melun et Lieusaint. Autour, la plaine : souris et mulots gagnent les maisons à l’automne. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/lieusaint/borne.jpg', alt: "La borne terme boréal de Lieusaint", legende: "Le **terme boréal** de 1798 : la plaine aux portes des maisons.", credit: "Parisette", licence: "CC BY-SA 4.0", page: W + "Base_lieusaint.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Lieusaint (77127) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Lieusaint (77127) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris après les moissons", x: "Seuils et passages de câbles à boucher." },
+      { t: "Des rats dans le parking d’une résidence", x: "Traitement avec le syndic." },
+      { t: "Un restaurant de Carré Sénart", x: "Postes numérotés et registre." },
+      { t: "Un rat sous la terrasse", x: "Traitement et fermeture du vide sanitaire." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Lieusaint",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Moissy-Cramayel](/deratisation/moissy-cramayel), [Savigny-le-Temple](/deratisation/savigny-le-temple), [Combs-la-Ville](/deratisation/combs-la-ville). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Lieusaint ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les canaux de Carré Sénart attirent-ils les rats ?", a: "Le surmulot vit près de l’eau : immeubles et commerces voisins ferment leurs locaux à déchets et ne laissent rien au sol." },
+    { q: "Pourquoi des souris dans un pavillon récent ?", a: "La plaine voisine abrite souris et mulots qui cherchent un abri chaud à l’automne." },
+    { q: "Locataire, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles. Signalez par écrit, photos jointes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Lieusaint ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77251', "Lieusaint"), insee77('77251', "Lieusaint"), wiki77("Lieusaint", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}

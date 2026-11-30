@@ -4606,6 +4606,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Le Grand Morin amène-t-il des rats à Coulommiers ?", "a": "Le surmulot vit près de l’eau et circule par les égouts : les caves proches de la rivière sont les plus exposées, surtout après une crue."},
         ...FAQ_COMMUNE("à Coulommiers"),
       ]
+    },
+  {
+      "slug": "noisiel",
+      "nom": "Noisiel",
+      "a": "à Noisiel",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Noisiel (77), rats et souris",
+      "description": "Rats et souris à Noisiel : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Noisiel, sur la rive gauche de la Marne, réunit l’ancien village et la cité ouvrière de brique au bord de la rivière, et la ville nouvelle sur le plateau : Luzard, Ferme-du-Buisson, Bois-de-la-Grange, Deux-Parcs. Le surmulot suit la Marne, la souris les immeubles.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Marne",
+          "Caves et parkings des résidences du plateau",
+          "Jardins de la cité ouvrière",
+          "Lisière du parc et des bois"
+      ],
+      "proches": [
+          "Torcy",
+          "Champs-sur-Marne",
+          "Lognes",
+          "Émerainville"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "La Marne amène-t-elle des rats à Noisiel ?", "a": "Le surmulot vit sur les berges et circule par les égouts : les maisons du bord de rivière surveillent caves et regards, surtout après une crue."},
+        ...FAQ_COMMUNE("à Noisiel"),
+      ]
+    },
+  {
+      "slug": "saint-fargeau-ponthierry",
+      "nom": "Saint-Fargeau-Ponthierry",
+      "a": "à Saint-Fargeau-Ponthierry",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Saint-Fargeau-Ponthierry (77), rats et souris",
+      "description": "Rats et souris à Saint-Fargeau-Ponthierry : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Saint-Fargeau-Ponthierry, commune double au bord de la Seine, réunit le village de Saint-Fargeau, le bourg industriel de Ponthierry et les hameaux d’Auxonnettes, de Moulignon, de Tilly et de Jonville. Plus d’un logement sur deux est une maison : jardins, berges et champs.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des maisons de ville",
+          "Berges de la Seine",
+          "Hameaux et bordure des champs",
+          "Abords de la gare de Ponthierry-Pringy"
+      ],
+      "proches": [
+          "Pringy",
+          "Boissise-le-Roi",
+          "Nandy",
+          "Seine-Port"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-mode-de-vie",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "La Seine amène-t-elle des rats à Ponthierry ?", "a": "Le surmulot vit sur les berges et remonte par les réseaux : les maisons proches du fleuve surveillent caves et regards."},
+        ...FAQ_COMMUNE("à Saint-Fargeau-Ponthierry"),
+      ]
+    },
+  {
+      "slug": "montevrain",
+      "nom": "Montévrain",
+      "a": "à Montévrain",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Montévrain (77), rats et souris",
+      "description": "Rats et souris à Montévrain : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Montévrain, aux portes du Val d’Europe, a gagné près de 2 500 logements avec l’écoquartier des Roseaux, autour du vieux village et de son étang. Deux logements sur trois sont des appartements : parkings neufs, jardins partagés et berges.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Parkings et locaux à déchets des résidences neuves",
+          "Bords de l’étang",
+          "Jardins du vieux village",
+          "Chantiers de l’écoquartier"
+      ],
+      "proches": [
+          "Lagny-sur-Marne",
+          "Chessy",
+          "Serris",
+          "Chanteloup-en-Brie"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-compost",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "Les chantiers de l’écoquartier font-ils sortir les rats ?", "a": "Les terrassements délogent les rongeurs des champs et des réseaux : les résidences voisines ferment leurs locaux à déchets et leurs accès."},
+        ...FAQ_COMMUNE("à Montévrain"),
+      ]
+    },
+  {
+      "slug": "lognes",
+      "nom": "Lognes",
+      "a": "à Lognes",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Lognes (77), rats et souris",
+      "description": "Rats et souris à Lognes : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Lognes, ville nouvelle du Val Maubuée, compte plus de trois logements sur quatre en appartement, autour de cinq étangs artificiels et de la forêt qui entre en ville. Le surmulot vit au bord de l’eau, la souris dans les immeubles.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et parkings des résidences",
+          "Bords des étangs",
+          "Lisière de la forêt du Val Maubuée",
+          "Jardins du village"
+      ],
+      "proches": [
+          "Torcy",
+          "Noisiel",
+          "Émerainville",
+          "Croissy-Beaubourg"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "Les étangs de Lognes attirent-ils les rats ?", "a": "Le surmulot vit près de l’eau ; le pain jeté aux canards le nourrit. Les résidences proches ferment leurs locaux à déchets."},
+        ...FAQ_COMMUNE("à Lognes"),
+      ]
+    },
+  {
+      "slug": "lieusaint",
+      "nom": "Lieusaint",
+      "a": "à Lieusaint",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Lieusaint (77), rats et souris",
+      "description": "Rats et souris à Lieusaint : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Lieusaint, commune de la ville nouvelle de Sénart, mêle le vieux bourg autour de l’église Saint-Quintien, des quartiers récents et le pôle de Carré Sénart avec ses canaux, entre plaine agricole et autoroute. Rats et souris y passent des champs et de l’eau aux sous-sols.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons",
+          "Bords des canaux de Carré Sénart",
+          "Parkings des résidences et commerces",
+          "Bordure de la plaine"
+      ],
+      "proches": [
+          "Moissy-Cramayel",
+          "Savigny-le-Temple",
+          "Combs-la-Ville",
+          "Tigery"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "Les canaux de Carré Sénart attirent-ils les rats ?", "a": "Le surmulot vit près de l’eau : les immeubles et commerces voisins ferment leurs locaux à déchets et ne laissent rien au sol."},
+        ...FAQ_COMMUNE("à Lieusaint"),
+      ]
     }
 ]
 
