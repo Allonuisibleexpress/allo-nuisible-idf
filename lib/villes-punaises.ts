@@ -2622,6 +2622,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "saint-fargeau-ponthierry",
+      "nom": "Saint-Fargeau-Ponthierry",
+      "a": "à Saint-Fargeau-Ponthierry",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Saint-Fargeau-Ponthierry (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Fargeau-Ponthierry : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Saint-Fargeau-Ponthierry s’étire au bord de la Seine, entre le village de Saint-Fargeau autour de l’église Saint-Ferréol, Ponthierry et son ancienne usine de papiers peints, et les hameaux de Tilly, Jonville, Moulignon et Auxonnettes.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Pringy",
+          "Boissise-le-Roi",
+          "Nandy",
+          "Seine-Port"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "cryogenie-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Les maisons en meulière de Saint-Fargeau-Ponthierry se traitent-elles autrement ?", "a": "Leurs planchers et escaliers en bois sont traités à la vapeur sèche, et la literie à la neige carbonique."},
+        ...FAQ_COMMUNE("à Saint-Fargeau-Ponthierry"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
