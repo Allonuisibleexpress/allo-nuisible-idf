@@ -3289,6 +3289,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "rosny-sous-bois",
+      "nom": "Rosny-sous-Bois",
+      "a": "à Rosny-sous-Bois",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Rosny-sous-Bois (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Rosny-sous-Bois : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Rosny-sous-Bois, entre le plateau d’Avron et le plateau de Romainville, mêle un centre ancien autour de l’église Sainte-Geneviève, des résidences des années 1960 et 1970, des quartiers pavillonnaires sur les pentes et deux gares du RER E, avec la ligne 11 depuis 2024.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Montreuil",
+          "Noisy-le-Sec",
+          "Villemomble",
+          "Neuilly-Plaisance"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit-foyer-enfants",
+          "punaises-de-lit-transports-en-commun"
+      ],
+      "faq": [
+        {"q": "À Rosny-sous-Bois, traitez-vous les appartements des grandes résidences ?", "a": "Oui : l’appartement signalé est traité au froid ou à la vapeur, et les logements qui le touchent sont vérifiés avec le bailleur ou le syndic."},
+        ...FAQ_COMMUNE("à Rosny-sous-Bois"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

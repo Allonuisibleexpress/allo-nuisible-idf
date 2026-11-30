@@ -186,4 +186,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'saint-ouen-sur-seine': { src: '/mairies/saint-ouen-sur-seine.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Saint-Ouen-sur-Seine_(FR93)_-_2026-05-22_-_2.jpg" },
   'sevran': { src: '/mairies/sevran.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Sevran_3.jpg" },
   'bondy': { src: '/mairies/bondy.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Bondy_4.jpg" },
+  'rosny-sous-bois': { src: '/mairies/rosny-sous-bois.jpg', credit: "Maryanna", licence: "CC BY 2.5", page: "https://commons.wikimedia.org/wiki/File:Rosny_sous_Bois_Mairie.jpg" },
 }
