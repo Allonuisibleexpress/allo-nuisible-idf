@@ -10532,7 +10532,7 @@ REFONTE_DERATISATION['fontainebleau'] = {
     titre: "Société de dératisation à Fontainebleau (77300) : centre historique, rue Grande, quartiers résidentiels et forêt",
     paras: [
       "Sous-préfecture, Fontainebleau compte **15 583 habitants** (Insee, 2023) et **9 680 logements** ; **42,9 %** des ménages sont propriétaires. D’après Wikipédia, la commune est entourée par la forêt qui porte son nom, au point de ne compter qu’environ **90 habitants au km²**.",
-      "Le centre réunit immeubles anciens, hôtels particuliers, commerces, restaurants et hôtels de tourisme ; au sud, des quartiers de maisons et de villas en lisière. Pour une société de dératisation : caves voûtées et cours du centre, cuisines professionnelles, jardins et combles en bordure de forêt.",
+      "Le centre réunit immeubles anciens, hôtels particuliers, commerces, restaurants et hôtels de tourisme ; au sud, des quartiers de maisons et de villas en lisière. Pour une société de dératisation : caves et cours du centre, cuisines professionnelles, jardins et combles en bordure de forêt.",
       "Nos techniciens rejoignent Fontainebleau depuis Saint-Maurice par l’A6, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
       "Dans la même ville : [punaises de lit à Fontainebleau](/punaises-de-lit/fontainebleau). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
     ],
@@ -10548,7 +10548,7 @@ REFONTE_DERATISATION['fontainebleau'] = {
     intro: "De quartier en quartier, Fontainebleau change de bâti : chaque secteur a ses points d’entrée et ses abris.",
     zones: [
       { nom: "Le château et ses abords", texte: "La **cour des Adieux** du château, sur une lithographie ancienne. Autour du palais, hôtels, restaurants et commerces : réserves, cuisines et locaux à déchets. Plan de lutte avec postes numérotés. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/fontainebleau/chateau.jpg', alt: "Lithographie ancienne de la cour des Adieux du château de Fontainebleau", legende: "La **cour des Adieux** autrefois : hôtels et restaurants autour du château.", credit: "Philippe Benoist, d’après Guérard", licence: "Domaine public", page: W + "Ch%C3%A2teau_de_Fontainebleau_Cour_principale_ou_Cour_des_Adieux_-_estampe_-_btv1b53024565t.jpg" } },
-      { nom: "Saint-Louis et la rue Grande", texte: "L’**église Saint-Louis** ouvre sur le centre ancien et la rue Grande : immeubles anciens, caves voûtées, cours intérieures. Le rat monte des égouts par les regards ; traitement des caves et grilles.", photo: { src: '/villes/fontainebleau/saint-louis.jpg', alt: "La façade de l’église Saint-Louis de Fontainebleau", legende: "L’**église Saint-Louis** : caves voûtées et cours du centre.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_Louis_Fontainebleau_14.jpg" } },
+      { nom: "Saint-Louis et la rue Grande", texte: "L’**église Saint-Louis** ouvre sur le centre ancien et la rue Grande : immeubles anciens, caves et cours intérieures. Le rat monte des égouts par les regards ; traitement des caves et grilles.", photo: { src: '/villes/fontainebleau/saint-louis.jpg', alt: "La façade de l’église Saint-Louis de Fontainebleau", legende: "L’**église Saint-Louis** : caves voûtées et cours du centre.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_Louis_Fontainebleau_14.jpg" } },
       { nom: "Le rond-point et les quartiers sud", texte: "L’**obélisque** du rond-point marque l’entrée des quartiers résidentiels du sud : maisons, villas et jardins en bordure de forêt. Terriers, abris, vides sanitaires. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/fontainebleau/obelisque.jpg', alt: "L’obélisque du rond-point de Fontainebleau", legende: "L’**obélisque** du rond-point : villas et jardins du sud.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Ob%C3%A9lisque_de_Marie-Antoinette_%C3%A0_Fontainebleau_le_12_septembre_2014.jpg" } },
       { nom: "La mare aux Évées", texte: "Au nord, la **mare aux Évées** et son ru, dans les bois : mulots, campagnols et lérots vivent en forêt et gagnent les combles des maisons voisines à l’automne. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/fontainebleau/mare-aux-evees.jpg', alt: "La mare aux Évées en forêt de Fontainebleau", legende: "La **mare aux Évées** : rongeurs forestiers près des maisons.", credit: "Bruegel", licence: "CC BY-SA 3.0", page: W + "Mare_aux_Ev%C3%A9es.jpg" } },
       { nom: "La forêt et les maisons de lisière", texte: "La **forêt de Fontainebleau**, peinte vers 1830 : elle borde encore chaque quartier. Les maisons de lisière ferment combles, garages et sous-sols avant l’hiver. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/fontainebleau/corot.jpg', alt: "Tableau ancien représentant la forêt de Fontainebleau vers 1830", legende: "La **forêt de Fontainebleau** vers 1830 : lisière de toutes les maisons.", credit: "Jean-Baptiste Camille Corot", licence: "Domaine public", page: W + "Forest_of_Fontainebleau-1830-Jean-Baptiste-Camille_Corot.jpg" } },
@@ -10592,4 +10592,364 @@ REFONTE_DERATISATION['fontainebleau'] = {
     { q: "Intervenez-vous vite à Fontainebleau ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
   ],
   sources: [geo77('77186', "Fontainebleau"), insee77('77186', "Fontainebleau"), wiki77("Fontainebleau", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Roissy-en-Brie (30/11/2026) ──
+REFONTE_DERATISATION['roissy-en-brie'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Germain au cœur du bourg, la gare du RER E, le parc des Sources de l’ancien château et, tout autour, les forêts domaniales de Notre-Dame et d’Armainvilliers : Roissy-en-Brie est une clairière bâtie, faite surtout de pavillons. Rats, souris et mulots y passent des lisières aux jardins, des jardins aux sous-sols.",
+  societe: {
+    titre: "Société de dératisation à Roissy-en-Brie (77680) : bourg, gare du RER E, quartiers pavillonnaires et forêts",
+    paras: [
+      "Roissy-en-Brie compte **23 229 habitants** (Insee, 2023) et **8 940 logements** ; **63,8 %** des ménages sont propriétaires. D’après Wikipédia, le parc se partageait en 2016 entre **56,4 %** de maisons et **42,4 %** d’appartements.",
+      "Vue du ciel, la ville apparaît comme une **clairière** entourée par les forêts domaniales de **Notre-Dame** et d’**Armainvilliers**. Pour une société de dératisation : jardins, abris et vides sanitaires des pavillons, parkings des résidences, et maisons de lisière qui voient arriver les rongeurs des bois à l’automne.",
+      "Nos techniciens rejoignent Roissy depuis Saint-Maurice par la N4, chaque jour. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Roissy-en-Brie](/punaises-de-lit/roissy-en-brie). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "23 229", texte: "habitants (Insee, 2023), code postal 77680.", source: insee77('77390', "Roissy-en-Brie") },
+    { valeur: "8 940", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77390', "Roissy-en-Brie") },
+    { valeur: "56,4 %", texte: "des logements étaient des maisons en 2016 (Wikipédia) : jardins, abris et vides sanitaires à protéger.", source: wiki77("Roissy-en-Brie", "logement") },
+    { valeur: "63,8 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77390', "Roissy-en-Brie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Roissy-en-Brie : la ville quartier par quartier",
+    intro: "De quartier en quartier, Roissy-en-Brie change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le bourg", texte: "L’**église Saint-Germain** et son clocher marquent le bourg ancien : maisons de village, murs et caves. Le rat entre par les soupiraux et les passages de canalisations ; traitement et rebouchage.", photo: { src: '/villes/roissy-en-brie/eglise.jpg', alt: "L’église Saint-Germain de Roissy-en-Brie et son clocher", legende: "L’**église Saint-Germain** : maisons et caves du bourg.", credit: "Thor19", licence: "CC BY-SA 4.0", page: W + "Roissy-en-Brie_%C3%A9glise.jpg" } },
+      { nom: "La gare du RER E", texte: "La **gare de Roissy-en-Brie** et ses talus : les voies servent de couloir aux rongeurs. Petits collectifs et commerces voisins : postes verrouillés, locaux à déchets fermés.", photo: { src: '/villes/roissy-en-brie/gare.jpg', alt: "L’accès à la gare RER E de Roissy-en-Brie", legende: "La **gare du RER E** : talus et collectifs voisins.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Roissy_Brie_1.jpg" } },
+      { nom: "Le parc des Sources", texte: "Le **parc des Sources** de l’ancien château : pelouses et bosquets au cœur de la ville. Ne laisser aucun reste et ne pas nourrir les oiseaux au sol. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/roissy-en-brie/parc-des-sources.jpg', alt: "Une allée du parc des Sources à Roissy-en-Brie", legende: "Le **parc des Sources** : pelouses et bosquets.", credit: "Frangi Alain", licence: "CC BY-SA 4.0", page: W + "Roissy-en-Brie_-_parc_des_sources_de_l%27ancien_chateau_-_bo%C3%AEte_%C3%A0_livres.jpg" } },
+      { nom: "Les quartiers de pavillons", texte: "Vue d’avion en 2024, des rues de **pavillons** et quelques **résidences** : jardins, composts, abris de jardin. Les rats creusent sous les terrasses ; traitement des terriers. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/roissy-en-brie/vue-2024.jpg', alt: "Vue aérienne de Roissy-en-Brie en 2024", legende: "Les **quartiers résidentiels** vus du ciel : jardins et terrasses.", credit: "Matgrt", licence: "CC BY 4.0", page: W + "Roissy-en-Brie_Vue_a%C3%A9rienne_(2024).jpg" } },
+      { nom: "Les forêts autour de la ville", texte: "Sur cette vue de 2006, la ville en clairière, cernée par les **forêts de Notre-Dame et d’Armainvilliers**. À l’automne, souris, mulots et lérots gagnent les maisons de lisière. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/roissy-en-brie/vue-2006.jpg', alt: "Vue aérienne de Roissy-en-Brie entourée de forêts en 2006", legende: "Les **forêts** autour de Roissy : rongeurs des bois à l’automne.", credit: "Vertounoir", licence: "CC BY-SA 4.0", page: W + "Roissy_en_Brie_2006.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Roissy-en-Brie (77680) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Roissy-en-Brie (77680) : les situations que nous traitons",
+    cas: [
+      { t: "Des bruits dans les combles en lisière", x: "Souris, rat ou lérot : identification puis fermeture des accès." },
+      { t: "Un rat sous la terrasse", x: "Traitement des galeries et fermeture du vide sanitaire." },
+      { t: "Des souris dans le garage", x: "Seuil, aérations et passages de câbles à boucher." },
+      { t: "Des rats dans le parking d’une résidence", x: "Traitement avec le syndic, locaux à déchets compris." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Roissy-en-Brie",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Pontault-Combault](/deratisation/pontault-combault), [Ozoir-la-Ferrière](/deratisation/ozoir-la-ferriere), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Roissy-en-Brie ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des souris dans la maison à l’automne ?", a: "Les forêts voisines abritent souris et mulots qui cherchent un abri chaud : un seuil mal jointé ou un passage de câble leur suffit." },
+    { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge ; en location, c’est le bailleur." },
+    { q: "Peut-on traiter sans poison avec des enfants dans le jardin ?", a: "Oui : pièges mécaniques dans des boîtes verrouillées ou piège Ekomille sans raticide." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Roissy-en-Brie ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77390', "Roissy-en-Brie"), insee77('77390', "Roissy-en-Brie"), wiki77("Roissy-en-Brie", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Torcy (30/11/2026) ──
+REFONTE_DERATISATION['torcy'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Barthélemy du Vieux Torcy, le château des Charmettes, la gare du RER A et la ville nouvelle, les résidences du Carré Fleuri et l’étang du Segrais : Torcy mêle vieux bourg, grands ensembles et plans d’eau, au bord de la Marne. Le surmulot y suit l’eau et les réseaux, la souris les immeubles.",
+  societe: {
+    titre: "Société de dératisation à Torcy (77200) : Vieux Torcy, Arche-Guédon, ville nouvelle, étangs et Marne",
+    paras: [
+      "Chef-lieu d’arrondissement, Torcy compte **22 810 habitants** (Insee, 2023) et **10 044 logements** ; **48,8 %** des ménages sont propriétaires. D’après Wikipédia, la ville se divise en trois secteurs : le **Vieux Torcy**, l’**Arche-Guédon** et la **ville nouvelle** au sud, avec la gare et le centre commercial.",
+      "Au nord, la **Marne** et l’île de loisirs ; au sud-ouest, l’**étang du Segrais**. Pour une société de dératisation : parkings et vide-ordures des résidences, commerces de la ville nouvelle, berges des étangs, jardins du vieux bourg.",
+      "Nos techniciens rejoignent Torcy depuis Saint-Maurice par l’A4, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Torcy](/punaises-de-lit/torcy). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "22 810", texte: "habitants (Insee, 2023), code postal 77200.", source: insee77('77468', "Torcy") },
+    { valeur: "10 044", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77468', "Torcy") },
+    { valeur: "3", texte: "secteurs selon Wikipédia : vieux bourg, grands ensembles de l’Arche-Guédon et ville nouvelle, chacun avec ses abris.", source: wiki77("Torcy", "quartiers") },
+    { valeur: "48,8 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77468', "Torcy") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Torcy : la ville quartier par quartier",
+    intro: "De quartier en quartier, Torcy change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux Torcy", texte: "L’**église Saint-Barthélemy**, bâtie en 1863, veille sur le **Vieux Torcy** et le quartier du Mail : maisons de village, caves, jardins. Traitement des caves et grilles sur les soupiraux.", photo: { src: '/villes/torcy/saint-barthelemy.jpg', alt: "La façade de l’église Saint-Barthélemy de Torcy", legende: "L’**église Saint-Barthélemy** : caves et jardins du Vieux Torcy.", credit: "Griolin", licence: "CC BY-SA 3.0", page: W + "L%27%C3%A9glise_Saint-Barth%C3%A9l%C3%A9my_de_Torcy_b%C3%A2tie_en_1863.JPG" } },
+      { nom: "Les Charmettes", texte: "Le **château des Charmettes** et son parc, avec la résidence voisine bâtie à la fin des années 1960 : pelouses, parkings et sous-sols. Un rat dans un parking circule d’un bâtiment à l’autre : traitement de l’ensemble.", photo: { src: '/villes/torcy/charmettes.jpg', alt: "La façade du château des Charmettes à Torcy", legende: "Le **château des Charmettes** : parc et résidence voisine.", credit: "Griolin", licence: "CC BY-SA 3.0", page: W + "Ch%C3%A2teau_des_Charmettes.JPG" } },
+      { nom: "La gare et la ville nouvelle", texte: "Autour de la **gare du RER A** : centre commercial, restaurants, bureaux et résidences. Plan de postes numérotés chez les commerçants, locaux à déchets fermés. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/torcy/gare.jpg', alt: "Le bâtiment vitré de la gare RER A de Torcy", legende: "La **gare du RER A** : commerces et résidences de la ville nouvelle.", credit: "Eole99", licence: "CC BY-SA 3.0", page: W + "Gare_torcy.jpg" } },
+      { nom: "Le Carré Fleuri et l’Arche-Guédon", texte: "Résidences du **Carré Fleuri** et immeubles de l’**Arche-Guédon** : parkings souterrains, vide-ordures, caves. Le bailleur ou le syndic doit traiter les sous-sols reliés en même temps.", photo: { src: '/villes/torcy/carre-fleuri.jpg', alt: "La résidence du Carré Fleuri dans la ville nouvelle de Torcy", legende: "Le **Carré Fleuri** : sous-sols des résidences à traiter ensemble.", credit: "Griolin", licence: "CC BY-SA 3.0", page: W + "La_r%C3%A9sidence_le_Carr%C3%A9_Fleuri.JPG" } },
+      { nom: "L’étang du Segrais", texte: "L’**étang du Segrais**, entre Torcy et Lognes : eau, roseaux, promeneurs. Le surmulot vit sur les berges et rejoint les résidences par les réseaux. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/torcy/etang-segrais.jpg', alt: "L’étang du Segrais au coucher du soleil, entre Torcy et Lognes", legende: "L’**étang du Segrais** : berges, territoire du surmulot.", credit: "Benh LIEU SONG", licence: "CC BY 2.0", page: W + "%C3%89tang_du_Segrais_au_coucher_du_soleil.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Torcy (77200) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Torcy (77200) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans le parking de l’Arche-Guédon", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Un restaurant de la ville nouvelle", x: "Postes numérotés et registre." },
+      { t: "Des rats près de l’étang", x: "Postes extérieurs verrouillés autour des résidences." },
+      { t: "Un rat dans une cave du Vieux Torcy", x: "Rebouchage des soupiraux et des passages de canalisations." },
+      { t: "Des souris dans un appartement", x: "Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Torcy",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Champs-sur-Marne](/deratisation/champs-sur-marne), [Chelles](/deratisation/chelles), [Lagny-sur-Marne](/deratisation/lagny-sur-marne). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Torcy ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Locataire à l’Arche-Guédon, qui doit agir ?", a: "Le bailleur : caves, parkings et vide-ordures sont des parties communes. Signalez par écrit, photos à l’appui." },
+    { q: "L’étang du Segrais attire-t-il les rats ?", a: "Le surmulot vit près de l’eau ; les résidences proches ferment leurs locaux à déchets et ne nourrissent pas les oiseaux." },
+    { q: "Un commerce de la ville nouvelle doit-il tenir un registre ?", a: "Oui pour la restauration : postes numérotés, plan et registre présentés lors des contrôles d’hygiène." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Torcy ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77468', "Torcy"), insee77('77468', "Torcy"), wiki77("Torcy", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Montereau-Fault-Yonne (30/11/2026) ──
+REFONTE_DERATISATION['montereau-fault-yonne'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "La statue équestre au-dessus du confluent de la Seine et de l’Yonne, la gare et le centre de la ville basse, la cour du musée de la faïence, les tours de Surville sur le plateau et le prieuré Saint-Martin au pied de la colline : Montereau-Fault-Yonne est une ville de deux rivières. Le surmulot y suit les berges, la souris les immeubles.",
+  societe: {
+    titre: "Société de dératisation à Montereau-Fault-Yonne (77130) : confluent, ville basse, gare, Surville et colline Saint-Martin",
+    paras: [
+      "Montereau-Fault-Yonne compte **22 279 habitants** (Insee, 2023) et **8 868 logements** ; seuls **27 %** des ménages sont propriétaires. D’après Wikipédia, les appartements formaient **74,6 %** du parc en 2016 et les logements HLM **41,2 %** des résidences principales.",
+      "La ville se partage entre la **ville basse**, au **confluent** de la Seine et de l’Yonne, avec le centre et la gare, et la **ville haute**, où la cité de **Surville** compte environ 8 000 habitants. Pour une société de dératisation : caves et quais de la ville basse, sous-sols des tours, jardins des lotissements.",
+      "Nos techniciens rejoignent Montereau depuis Saint-Maurice par l’A5, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Montereau-Fault-Yonne](/punaises-de-lit/montereau-fault-yonne). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "22 279", texte: "habitants (Insee, 2023), code postal 77130.", source: insee77('77305', "Montereau-Fault-Yonne") },
+    { valeur: "8 868", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77305', "Montereau-Fault-Yonne") },
+    { valeur: "41,2 %", texte: "de logements HLM parmi les résidences principales (Wikipédia) : le bailleur traite caves et parkings.", source: wiki77("Montereau-Fault-Yonne", "logement") },
+    { valeur: "27 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77305', "Montereau-Fault-Yonne") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Montereau-Fault-Yonne : la ville quartier par quartier",
+    intro: "De quartier en quartier, Montereau-Fault-Yonne change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le confluent", texte: "Au-dessus du **confluent**, la statue équestre domine la rencontre de la Seine et de l’Yonne. Le surmulot vit dans les berges et remonte vers les caves de la ville basse par les réseaux, surtout après une crue. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/montereau-fault-yonne/napoleon.jpg', alt: "La statue équestre au-dessus du confluent à Montereau-Fault-Yonne", legende: "Le **confluent** de la Seine et de l’Yonne : berges et caves de la ville basse.", credit: "Benjism89", licence: "CC BY-SA 3.0", page: W + "Montereau-Fault-Yonne_-_Statue_of_Napoleon_-_1.jpg" } },
+      { nom: "La gare et le centre", texte: "La **gare** et le **centre-ville** : commerces, restaurants, immeubles anciens et caves. Postes verrouillés chez les commerçants et traitement des sous-sols.", photo: { src: '/villes/montereau-fault-yonne/gare.jpg', alt: "Le bâtiment voyageurs de la gare de Montereau", legende: "La **gare de Montereau** : commerces et immeubles du centre.", credit: "Benjism89", licence: "CC BY-SA 3.0", page: W + "Gare_de_Montereau_-_1.jpg" } },
+      { nom: "Le musée de la faïence", texte: "La cour du **musée de la faïence** rappelle le passé industriel de la ville. Bâtiments anciens et cours : le rat s’abrite dans les recoins et passe aux caves voisines ; rebouchage des passages.", photo: { src: '/villes/montereau-fault-yonne/musee-faience.jpg', alt: "La cour du musée de la faïence de Montereau", legende: "Le **musée de la faïence** : bâtiments anciens et cours.", credit: "Philippe48", licence: "CC BY-SA 3.0", page: W + "Montereau_mus%C3%A9e.jpg" } },
+      { nom: "Le plateau de Surville", texte: "Les tours de **Surville** : parkings, vide-ordures, locaux à déchets. Un rat dans un sous-sol passe d’une tour à l’autre : le bailleur doit traiter l’ensemble, en même temps.", photo: { src: '/villes/montereau-fault-yonne/surville.jpg', alt: "Les tours d’une place du quartier de Surville", legende: "Les **tours de Surville** : sous-sols reliés à traiter ensemble.", credit: "Benjism89", licence: "CC BY-SA 3.0", page: W + "Montereau-Fault-Yonne_-_Surville_-_Place_Jean_XXIII_-_2.jpg" } },
+      { nom: "La colline Saint-Martin", texte: "Le **prieuré Saint-Martin**, au pied de la colline boisée : végétation, murs anciens et jardins. Mulots et souris gagnent les maisons voisines à l’automne. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/montereau-fault-yonne/prieure.jpg', alt: "Le prieuré Saint-Martin au pied de la colline boisée de Montereau", legende: "Le **prieuré Saint-Martin** : colline boisée et maisons voisines.", credit: "Thor19", licence: "CC BY-SA 3.0", page: W + "Montereau-Fault-Yonne_Prieur%C3%A9-St-Martin_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Montereau-Fault-Yonne (77130) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Montereau-Fault-Yonne (77130) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves après une crue", x: "Contrôle des réseaux, clapets et postes verrouillés." },
+      { t: "Des rats dans un parking de Surville", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Un commerce du centre", x: "Postes numérotés et registre." },
+      { t: "Des souris dans une maison de la ville haute", x: "Seuils et passages de câbles à boucher." },
+      { t: "Des grattements dans une cloison", x: "Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montereau-Fault-Yonne",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Fontainebleau](/deratisation/fontainebleau), [Melun](/deratisation/melun), [Dammarie-les-Lys](/deratisation/dammarie-les-lys). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Montereau-Fault-Yonne ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le confluent amène-t-il des rats dans la ville basse ?", a: "Le surmulot vit près de l’eau et circule par les égouts : les caves proches des quais sont les premières exposées, surtout après une crue." },
+    { q: "Locataire à Surville, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles et traiter les parties communes. Signalez par écrit." },
+    { q: "Un clapet anti-retour est-il utile ?", a: "Oui dans une cave basse reliée à l’égout : il empêche le rat de remonter par la canalisation." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Montereau-Fault-Yonne ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77305', "Montereau-Fault-Yonne"), insee77('77305', "Montereau-Fault-Yonne"), wiki77("Montereau-Fault-Yonne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Lagny-sur-Marne (30/11/2026) ──
+REFONTE_DERATISATION['lagny-sur-marne'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’abbatiale Notre-Dame-des-Ardents, les vestiges de l’église Saint-Fursy au milieu des rues commerçantes, le quai Saint-Père au bord de la Marne et les coteaux couverts de maisons : Lagny-sur-Marne, ancienne ville de foire, garde un centre de rues étroites. Le surmulot vit sur les quais, la souris dans les immeubles anciens.",
+  societe: {
+    titre: "Société de dératisation à Lagny-sur-Marne (77400) : centre médiéval, quais de Marne et coteaux",
+    paras: [
+      "Lagny-sur-Marne compte **21 461 habitants** (Insee, 2023) et **11 086 logements** ; **51,9 %** des ménages sont propriétaires. D’après Wikipédia, l’abbaye créa dès le XIe siècle la **foire des Saints-Innocents**, l’une des grandes foires de Champagne ; le centre en garde des rues étroites et des maisons hautes.",
+      "La **Marne** sépare Lagny de Thorigny et de Pomponne ; sur les coteaux, au sud, des quartiers de maisons. Pour une société de dératisation : caves et cours du centre ancien, commerces de bouche, quais, jardins des coteaux.",
+      "Nos techniciens rejoignent Lagny depuis Saint-Maurice par l’A4, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Lagny-sur-Marne](/punaises-de-lit/lagny-sur-marne). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "21 461", texte: "habitants (Insee, 2023), code postal 77400.", source: insee77('77243', "Lagny-sur-Marne") },
+    { valeur: "11 086", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77243', "Lagny-sur-Marne") },
+    { valeur: "XIe", texte: "siècle de la création de la foire des Saints-Innocents (Wikipédia) : un centre ancien de caves et de rues étroites.", source: wiki77("Lagny-sur-Marne", "histoire") },
+    { valeur: "51,9 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77243', "Lagny-sur-Marne") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Lagny-sur-Marne : la ville quartier par quartier",
+    intro: "De quartier en quartier, Lagny-sur-Marne change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’abbatiale et le centre", texte: "L’**abbatiale Notre-Dame-des-Ardents** domine le centre ; l’hôtel de ville occupe l’ancienne abbaye. Immeubles anciens, caves et cours : le rat monte des égouts par les regards. Traitement des caves et grilles.", photo: { src: '/villes/lagny-sur-marne/abbatiale.jpg', alt: "La façade de l’abbatiale Notre-Dame-des-Ardents-et-Saint-Pierre de Lagny-sur-Marne", legende: "L’**abbatiale** : caves et cours du centre.", credit: "Benjism89", licence: "CC BY-SA 3.0", page: W + "Lagny-sur-Marne_-_Church.jpg" } },
+      { nom: "Saint-Fursy et les rues commerçantes", texte: "Les vestiges de l’**église Saint-Fursy** au milieu des rues commerçantes : commerces de bouche et réserves. Plan de postes numérotés chez les commerçants. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/lagny-sur-marne/saint-fursy.jpg', alt: "La façade des vestiges de l’église Saint-Fursy à Lagny-sur-Marne", legende: "Les **vestiges de Saint-Fursy** : commerces de bouche du centre.", credit: "Lomita", licence: "CC BY-SA 3.0", page: W + "L208_-_Ancienne_%C3%A9glise_Saint-Fursy_-_Lagny_sur_Marne.JPG" } },
+      { nom: "Le quai Saint-Père", texte: "Le long du **quai Saint-Père**, la Marne : le surmulot y creuse ses terriers et rejoint les caves des maisons de bord d’eau par les réseaux. Clapets et soupiraux grillagés. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/lagny-sur-marne/quai-saint-pere.jpg', alt: "Le quai Saint-Père au bord de la Marne à Lagny-sur-Marne", legende: "Le **quai Saint-Père** : berges et caves riveraines.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Quai_Saint_P%C3%A8re_-_Lagny-sur-Marne_(FR77)_-_2025-07-22_-_1.jpg" } },
+      { nom: "Les berges et les promenades", texte: "Sur les berges, bancs, pelouses et promeneurs : restes de pique-nique et pain pour les canards nourrissent le rat. Poubelles fermées, pas de nourriture au sol. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/lagny-sur-marne/boite-livres.jpg', alt: "Une promenade sur les berges de la Marne à Lagny-sur-Marne", legende: "Les **berges de la Marne** : pas de nourriture au sol.", credit: "Davric", licence: "CC BY-SA 4.0", page: W + "D%C3%A9pose_de_livres_%C3%A0_Lagny.jpg" } },
+      { nom: "Les coteaux", texte: "Sur cette vue ancienne, la ville monte déjà vers les **coteaux** ; aujourd’hui, pavillons et jardins y occupent les quartiers sud. Composts, abris et vides sanitaires à surveiller. Voir [rat et compost](/blog/rat-compost).", photo: { src: '/villes/lagny-sur-marne/vue-generale.jpg', alt: "Vue générale ancienne de Lagny-sur-Marne et de ses toits", legende: "Les **coteaux** de Lagny : pavillons et jardins.", credit: "Lomita", licence: "CC BY-SA 4.0", page: W + "L1650_-_Lagny-sur-Marne_-_Vue_g%C3%A9n%C3%A9rale.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Lagny-sur-Marne (77400) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Lagny-sur-Marne (77400) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat dans une cave du centre ancien", x: "Postes verrouillés et rebouchage des passages." },
+      { t: "Un commerce de bouche du centre", x: "Plan de postes et registre." },
+      { t: "Des rats près du quai", x: "Clapets anti-retour et soupiraux grillagés." },
+      { t: "Un rat sous la terrasse sur les coteaux", x: "Traitement des galeries et fermeture du vide sanitaire." },
+      { t: "Des grattements dans un mur ancien", x: "Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Lagny-sur-Marne",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Torcy](/deratisation/torcy), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges), [Chelles](/deratisation/chelles). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Lagny-sur-Marne ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les caves du centre ancien sont-elles plus exposées ?", a: "Oui : caves anciennes, soupiraux et cours offrent abri et passages vers les réseaux. Grilles et rebouchage sont la base." },
+    { q: "J’habite sur le quai : que faire après une crue ?", a: "Contrôler la cave, les regards et les soupiraux, et nous appeler au moindre signe : le surmulot remonte avec l’eau." },
+    { q: "Propriétaire bailleur, que dois-je faire ?", a: "Traiter si votre locataire signale des rats : vous devez louer un logement exempt de nuisibles." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Lagny-sur-Marne ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77243', "Lagny-sur-Marne"), insee77('77243', "Lagny-sur-Marne"), wiki77("Lagny-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Ozoir-la-Ferrière (30/11/2026) ──
+REFONTE_DERATISATION['ozoir-la-ferriere'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saints-Pierre-et-Paul du Vieux Village, la gare du RER E, le parc de la Doutre et son cèdre, la ferme à tour d’horloge d’Armainvilliers et les rues de la Brèche-aux-Loups : Ozoir-la-Ferrière, aux portes de la forêt d’Armainvilliers, est une ville de maisons. Rats, souris et lérots y passent des bois aux jardins.",
+  societe: {
+    titre: "Société de dératisation à Ozoir-la-Ferrière (77330) : Vieux Village, gare, Doutre, Armainvilliers et Brèche-aux-Loups",
+    paras: [
+      "Ozoir-la-Ferrière compte **21 238 habitants** (Insee, 2023) et **9 409 logements** ; **66 %** des ménages sont propriétaires. D’après Wikipédia, le parc comptait en 2016 **65,9 %** de maisons et **32,6 %** d’appartements, réparti en une douzaine de quartiers.",
+      "Le **Vieux Village**, la **Gare**, **Belle-Croix**, l’**Archevêché**, **Armainvilliers**, la **Brèche-aux-Loups**, la **Doutre** : autant de quartiers de pavillons, entre la RN 4 et la **forêt d’Armainvilliers**. Pour une société de dératisation : jardins, vides sanitaires, combles en lisière et quelques résidences.",
+      "Nos techniciens rejoignent Ozoir depuis Saint-Maurice par la N4, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Ozoir-la-Ferrière](/punaises-de-lit/ozoir-la-ferriere). Pour le reste du département : [souris en Seine-et-Marne](/souris/seine-et-marne) et [cafards en Seine-et-Marne](/cafards/seine-et-marne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "21 238", texte: "habitants (Insee, 2023), code postal 77330.", source: insee77('77350', "Ozoir-la-Ferrière") },
+    { valeur: "9 409", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77350', "Ozoir-la-Ferrière") },
+    { valeur: "65,9 %", texte: "des logements étaient des maisons en 2016 (Wikipédia) : jardins, abris et vides sanitaires, territoire du rat.", source: wiki77("Ozoir-la-Ferrière", "logement") },
+    { valeur: "66 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77350', "Ozoir-la-Ferrière") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Ozoir-la-Ferrière : la ville quartier par quartier",
+    intro: "De quartier en quartier, Ozoir-la-Ferrière change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux Village", texte: "L’**église Saints-Pierre-et-Paul** veille sur le **Vieux Village** : maisons anciennes, murs et caves. Traitement des caves et grilles sur les soupiraux.", photo: { src: '/villes/ozoir-la-ferriere/eglise.jpg', alt: "L’église Saints-Pierre-et-Paul d’Ozoir-la-Ferrière et son clocher", legende: "L’**église Saints-Pierre-et-Paul** : caves du Vieux Village.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_Pierre_Ozoir_Ferri%C3%A8re_4.jpg" } },
+      { nom: "La gare du RER E", texte: "La **gare d’Ozoir-la-Ferrière**, sur la branche vers Tournan : talus, résidences et commerces voisins. Postes verrouillés et locaux à déchets fermés.", photo: { src: '/villes/ozoir-la-ferriere/gare.jpg', alt: "Le bâtiment de la gare d’Ozoir-la-Ferrière", legende: "La **gare du RER E** : talus et résidences voisines.", credit: "Geralix", licence: "CC BY-SA 3.0", page: W + "Gare_d%27Ozoir-la-F_01.jpg" } },
+      { nom: "Le parc de la Doutre", texte: "Le **parc de la Doutre**, autour du château et de son cèdre : pelouses, massifs et promeneurs. Ne pas laisser de nourriture au sol ; les jardins voisins ferment leurs composts. Voir [rat et compost](/blog/rat-compost).", photo: { src: '/villes/ozoir-la-ferriere/parc-doutre.jpg', alt: "L’allée du parc de la Doutre à Ozoir-la-Ferrière", legende: "Le **parc de la Doutre** : pelouses et jardins voisins.", credit: "Xw", licence: "CC BY-SA 4.0", page: W + "Ozoir-la-Ferri%C3%A8re_-_Parc_de_la_Doutre_-_bo%C3%AEte_%C3%A0_livres.jpg" } },
+      { nom: "Armainvilliers", texte: "La **ferme** à tour d’horloge rappelle les grands domaines d’**Armainvilliers**, en bordure de forêt. Granges, maisons de caractère et lisière : lérots et mulots gagnent les combles à l’automne. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/ozoir-la-ferriere/ferme-pereire.jpg', alt: "Une ferme ancienne à tour d’horloge à Ozoir-la-Ferrière", legende: "La **ferme d’Armainvilliers** : granges et lisière de forêt.", credit: "Grefeuille", licence: "CC BY-SA 4.0", page: W + "Ozoirfermepereire.jpg" } },
+      { nom: "La Brèche-aux-Loups", texte: "Autour du **gymnase de la Brèche-aux-Loups**, des rues de pavillons et quelques résidences : jardins, terrasses, vides sanitaires. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/ozoir-la-ferriere/breche-aux-loups.jpg', alt: "Le gymnase de la Brèche-aux-Loups à Ozoir-la-Ferrière", legende: "La **Brèche-aux-Loups** : pavillons et jardins.", credit: "Romain D C", licence: "CC BY-SA 3.0", page: W + "Ozoir-la-Ferri%C3%A8re_Gymnase_de_la_Br%C3%A8che_aux_Loups_(1).jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Ozoir-la-Ferrière (77330) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Ozoir-la-Ferrière (77330) : les situations que nous traitons",
+    cas: [
+      { t: "Des bruits dans les combles en lisière", x: "Souris, rat ou lérot : identification avant traitement." },
+      { t: "Un rat sous la terrasse", x: "Traitement des galeries et fermeture du vide sanitaire." },
+      { t: "Des souris dans le garage", x: "Seuils et passages de câbles à boucher." },
+      { t: "Un compost envahi", x: "Bac fermé, pas de restes cuits." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Ozoir-la-Ferrière",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Roissy-en-Brie](/deratisation/roissy-en-brie), [Pontault-Combault](/deratisation/pontault-combault), [Combs-la-Ville](/deratisation/combs-la-ville). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Ozoir-la-Ferrière ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt d’Armainvilliers amène-t-elle des rongeurs ?", a: "Les maisons de lisière accueillent souris, mulots et lérots à l’automne : boucher combles et garages avant l’hiver." },
+    { q: "Propriétaire d’une maison, qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge." },
+    { q: "Peut-on dératiser un jardin sans poison ?", a: "Oui : pièges mécaniques sécurisés ou piège Ekomille, et fermeture des terriers." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Ozoir-la-Ferrière ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77350', "Ozoir-la-Ferrière"), insee77('77350', "Ozoir-la-Ferrière"), wiki77("Ozoir-la-Ferrière", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }

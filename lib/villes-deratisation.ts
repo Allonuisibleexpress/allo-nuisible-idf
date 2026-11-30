@@ -4256,6 +4256,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Les étangs de Verneuil amènent-ils des rats ?", "a": "Le surmulot vit près de l’eau et circule par les réseaux : les maisons proches des étangs et du fleuve sont à surveiller."},
         ...FAQ_COMMUNE("à Verneuil-sur-Seine"),
       ]
+    },
+  {
+      "slug": "roissy-en-brie",
+      "nom": "Roissy-en-Brie",
+      "a": "à Roissy-en-Brie",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Roissy-en-Brie (77), rats et souris",
+      "description": "Rats et souris à Roissy-en-Brie : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Roissy-en-Brie, clairière bâtie entre les forêts domaniales de Notre-Dame et d’Armainvilliers, compte un peu plus de maisons que d’appartements, autour du bourg ancien et de la gare du RER E. Rats, souris et mulots y passent des lisières aux jardins et aux sous-sols.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons",
+          "Lisières des forêts de Notre-Dame et d’Armainvilliers",
+          "Parkings et caves des résidences",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Pontault-Combault",
+          "Ozoir-la-Ferrière",
+          "Émerainville",
+          "Pontcarré"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "Les forêts autour de Roissy amènent-elles des rongeurs ?", "a": "Les maisons de lisière voient arriver souris, mulots et lérots à l’automne : boucher combles, garages et sous-sols avant l’hiver."},
+        ...FAQ_COMMUNE("à Roissy-en-Brie"),
+      ]
+    },
+  {
+      "slug": "torcy",
+      "nom": "Torcy",
+      "a": "à Torcy",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Torcy (77), rats et souris",
+      "description": "Rats et souris à Torcy : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Torcy, chef-lieu d’arrondissement de Marne-la-Vallée, réunit le Vieux Torcy, les immeubles de l’Arche-Guédon et la ville nouvelle autour de la gare du RER A, au bord des étangs et de la Marne. Le surmulot y suit l’eau et les réseaux, la souris les immeubles.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et parkings des résidences",
+          "Bords des étangs et de la Marne",
+          "Commerces de la ville nouvelle",
+          "Jardins du Vieux Torcy"
+      ],
+      "proches": [
+          "Lognes",
+          "Noisiel",
+          "Vaires-sur-Marne",
+          "Champs-sur-Marne"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "Les étangs de Torcy attirent-ils les rats ?", "a": "Le surmulot vit près de l’eau ; le pain jeté aux oiseaux le nourrit. Les résidences proches des étangs ferment leurs locaux à déchets."},
+        ...FAQ_COMMUNE("à Torcy"),
+      ]
+    },
+  {
+      "slug": "montereau-fault-yonne",
+      "nom": "Montereau-Fault-Yonne",
+      "a": "à Montereau-Fault-Yonne",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Montereau-Fault-Yonne (77), rats et souris",
+      "description": "Rats et souris à Montereau-Fault-Yonne : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Montereau-Fault-Yonne, au confluent de la Seine et de l’Yonne, se partage entre la ville basse, autour de la gare et du centre, et la ville haute, avec la cité de Surville. Trois logements sur quatre sont des appartements ; le surmulot suit les deux rivières.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Seine et de l’Yonne",
+          "Caves et sous-sols des immeubles de Surville",
+          "Commerces du centre",
+          "Jardins de la ville haute"
+      ],
+      "proches": [
+          "Varennes-sur-Seine",
+          "Marolles-sur-Seine",
+          "Saint-Germain-Laval",
+          "Cannes-Écluse"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "Le confluent amène-t-il des rats à Montereau ?", "a": "Le surmulot vit près de l’eau et circule par les égouts : les caves de la ville basse sont les premières exposées, surtout après une crue."},
+        ...FAQ_COMMUNE("à Montereau-Fault-Yonne"),
+      ]
+    },
+  {
+      "slug": "lagny-sur-marne",
+      "nom": "Lagny-sur-Marne",
+      "a": "à Lagny-sur-Marne",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Lagny-sur-Marne (77), rats et souris",
+      "description": "Rats et souris à Lagny-sur-Marne : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Lagny-sur-Marne, sur la rive gauche de la Marne face à Thorigny, garde un centre médiéval de rues étroites et de maisons hautes autour de l’abbatiale, avec des quartiers résidentiels sur les coteaux. Le surmulot vit sur les quais, la souris dans les immeubles anciens.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves du centre médiéval",
+          "Quais de la Marne",
+          "Commerces et marché",
+          "Jardins des coteaux"
+      ],
+      "proches": [
+          "Thorigny-sur-Marne",
+          "Pomponne",
+          "Saint-Thibault-des-Vignes",
+          "Montévrain"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "La Marne amène-t-elle des rats à Lagny ?", "a": "Le surmulot vit sur les berges et circule par les égouts : les caves des quais et du centre sont à surveiller après une crue."},
+        ...FAQ_COMMUNE("à Lagny-sur-Marne"),
+      ]
+    },
+  {
+      "slug": "ozoir-la-ferriere",
+      "nom": "Ozoir-la-Ferrière",
+      "a": "à Ozoir-la-Ferrière",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Dératisation à Ozoir-la-Ferrière (77), rats et souris",
+      "description": "Rats et souris à Ozoir-la-Ferrière : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Ozoir-la-Ferrière, entre la RN 4 et la forêt d’Armainvilliers, est une ville de maisons : deux logements sur trois, autour du Vieux Village, de la gare, de Belle-Croix ou de la Brèche-aux-Loups. Rats, souris et lérots y passent de la forêt aux jardins.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons",
+          "Lisière de la forêt d’Armainvilliers",
+          "Vieux Village et caves",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Roissy-en-Brie",
+          "Pontault-Combault",
+          "Lésigny",
+          "Gretz-Armainvilliers"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "La forêt d’Armainvilliers amène-t-elle des lérots ?", "a": "Les maisons de lisière peuvent en accueillir dans les combles à l’automne : identification, puis fermeture des accès sous toiture."},
+        ...FAQ_COMMUNE("à Ozoir-la-Ferrière"),
+      ]
     }
 ]
 
