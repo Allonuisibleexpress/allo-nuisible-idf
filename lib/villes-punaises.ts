@@ -4826,6 +4826,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "montmagny",
+      "nom": "Montmagny",
+      "a": "à Montmagny",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Montmagny (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Montmagny : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Montmagny, au pied de la Butte-Pinson dans la vallée de Montmorency, réunit un vieux village autour de la rue Carnot, des pavillons du début du XXe siècle, des lotissements des années 1980 et les grands ensembles des Lévriers, des Pintars et des Carrières.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec un an de garantie."
+      ],
+      "proches": [
+          "Deuil-la-Barre",
+          "Sarcelles",
+          "Épinay-sur-Seine",
+          "Villetaneuse"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Montmagny, contrôlez-vous les appartements voisins dans les grands ensembles ?", "a": "Oui : nous traitons le logement signalé et contrôlons ceux du dessus, du dessous et du palier, avec le bailleur."},
+        ...FAQ_COMMUNE("à Montmagny"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

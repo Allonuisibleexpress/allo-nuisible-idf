@@ -231,4 +231,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'saint-leu-la-foret': { src: '/mairies/saint-leu-la-foret.jpg', credit: 'Clicsouris', licence: 'CC BY-SA 2.5', page: 'https://commons.wikimedia.org/wiki/File:Saint-Leu-la-Foret_-_Mairie_02.jpg' },
   'vaureal': { src: '/mairies/vaureal.jpg', credit: 'P.poschadel', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Vaur%C3%A9al_(95),_h%C3%B4tel_de_ville,_fa%C3%A7ades_sud_et_ouest_sur_l%27avenue_Gandhi.jpg' },
   'domont': { src: '/mairies/domont.jpg', credit: 'BastienM', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Domont_-_mairie.jpg' },
+  'montmagny': { src: '/mairies/montmagny.jpg', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Montmagny_(FR95)_-_2024-10-13_-_3.jpg' },
 }
