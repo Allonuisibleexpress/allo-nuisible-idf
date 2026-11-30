@@ -4014,6 +4014,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "argenteuil",
+      "nom": "Argenteuil",
+      "a": "à Argenteuil",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Argenteuil (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Argenteuil : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Argenteuil, première ville du Val-d’Oise, s’étend sur cinq kilomètres de berges de Seine : centre-ville autour de la basilique Saint-Denys, tours du Val d’Argent, maisons ouvrières et cités d’Orgemont-Volembert, pavillons du Val Notre-Dame et résidences des Coteaux.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Bezons",
+          "Sannois",
+          "Cormeilles-en-Parisis",
+          "Épinay-sur-Seine"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Argenteuil, intervenez-vous dans les tours du Val d’Argent ?", "a": "Oui : nous traitons le logement signalé et vérifions, avec le bailleur, les appartements du dessus, du dessous et du palier."},
+        ...FAQ_COMMUNE("à Argenteuil"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

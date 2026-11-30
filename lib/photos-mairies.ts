@@ -209,4 +209,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'vaujours': { src: '/mairies/vaujours.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Vaujours_4.jpg" },
   'gournay-sur-marne': { src: '/mairies/gournay-sur-marne.jpg', credit: "Paul Fleury", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:PFL_9747_02.JPG" },
   'coubron': { src: '/mairies/coubron.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Coubron_1.jpg" },
+  'argenteuil': { src: '/mairies/argenteuil.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Argenteuil_(FR95)_-_2023-11-11_-_1.jpg" },
 }
