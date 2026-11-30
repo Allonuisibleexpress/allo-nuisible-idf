@@ -2651,6 +2651,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "montevrain",
+      "nom": "Montévrain",
+      "a": "à Montévrain",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Montévrain (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Montévrain : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Montévrain, entre Lagny-sur-Marne et le Val d’Europe, associe un vieux village autour de l’église Saint-Rémy et l’écoquartier des Roseaux, où les résidences récentes se sont multipliées près de la gare du RER A.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Lagny-sur-Marne",
+          "Chessy",
+          "Serris",
+          "Chanteloup-en-Brie"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-airbnb-location-courte-duree"
+      ],
+      "faq": [
+        {"q": "Dans les résidences neuves de Montévrain, les voisins sont-ils inspectés ?", "a": "Oui, quand l’insecte peut passer par les gaines : nous contrôlons les logements contigus avec l’accord du syndic ou du bailleur."},
+        ...FAQ_COMMUNE("à Montévrain"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

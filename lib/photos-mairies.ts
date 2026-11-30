@@ -171,4 +171,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'brie-comte-robert': { src: '/mairies/brie-comte-robert.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Brie-Comte-Robert_(FR77)_-_2023-09-30_-_1.jpg" },
   'coulommiers': { src: '/mairies/coulommiers.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Coulommiers_9.jpg" },
   'saint-fargeau-ponthierry': { src: '/mairies/saint-fargeau-ponthierry.jpg', credit: "Poudou99", licence: "CC BY 3.0", page: "https://commons.wikimedia.org/wiki/File:Saint-Fargeau-Ponthierry-Mairie-IMG_4445.jpg" },
+  'montevrain': { src: '/mairies/montevrain.jpg', credit: "Thor19", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mont%C3%A9vrain_mairie.jpg" },
 }
