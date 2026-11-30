@@ -8137,3 +8137,363 @@ REFONTE_DERATISATION['trappes'] = {
   ],
   sources: [geo78('78621', "Trappes"), insee78('78621', "Trappes"), wiki78("Trappes", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Les Mureaux (30/11/2026) ──
+REFONTE_DERATISATION['les-mureaux'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "Le centre autour de l’église Saint-Pierre-Saint-Paul, les immeubles de la Vigne Blanche et des Musiciens, le parc du château de Bècheville, le chemin de halage et le pont vers Meulan : Les Mureaux vivent face à la Seine. Les rats y suivent l’eau, les réseaux et les sous-sols des immeubles ; nous traitons chaque secteur à sa manière.",
+  societe: {
+    titre: "Société de dératisation à Les Mureaux (78130) : centre, Vigne Blanche, Bècheville et bords de Seine",
+    paras: [
+      "Les Mureaux comptent **34 632 habitants** (Insee, 2023) et **12 371 logements** ; **40,7 %** des ménages sont propriétaires. Selon Wikipédia, la ville borde la **Seine**, face à Meulan-en-Yvelines et Hardricourt, à 34 km à l’ouest de Paris.",
+      "Les quartiers de la **Vigne Blanche** et des **Musiciens** concentrent l’habitat collectif ; autour, maisons et petits immeubles du centre, le domaine de **Bècheville** et les berges. Une société de dératisation y travaille sur trois terrains : sous-sols et vide-ordures des immeubles, jardins et garages des maisons, rives et réseaux d’eaux pluviales.",
+      "Depuis Saint-Maurice, nos équipes gagnent Les Mureaux par l’A86 puis l’A13, chaque jour de la semaine. Pour une **urgence** (rat dans la cuisine, cave envahie), nous venons aussi le soir et le week-end, sans supplément.",
+      "Sur la même ville : [punaises de lit aux Mureaux](/punaises-de-lit/les-mureaux), [souris aux Mureaux](/souris/les-mureaux) et [cafards aux Mureaux](/cafards/les-mureaux).",
+    ],
+  },
+  chiffres: [
+    { valeur: "34 632", texte: "habitants (Insee, 2023), code postal 78130.", source: insee78('78440', "Les Mureaux") },
+    { valeur: "12 371", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78440', "Les Mureaux") },
+    { valeur: "34 km", texte: "de Paris, en bord de Seine face à Meulan (Wikipédia) : une ville de berges et de quais.", source: wiki78("Les Mureaux", "géographie, quartiers") },
+    { valeur: "40,7 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78440', "Les Mureaux") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Les Mureaux : la ville quartier par quartier",
+    intro: "De quartier en quartier, Les Mureaux change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre et l’église", texte: "Autour de l’**église Saint-Pierre-Saint-Paul**, rues commerçantes, petits immeubles et maisons de ville : caves, cours et locaux à poubelles partagés. Les commerces alimentaires reçoivent un plan de postes et un registre. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/les-mureaux/eglise.jpg', alt: "L’église Saint-Pierre-Saint-Paul des Mureaux", legende: "L’**église Saint-Pierre-Saint-Paul** : le centre et ses commerces.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Les_Mureaux_-_%C3%89glise01.jpg" } },
+      { nom: "La Vigne Blanche et les Musiciens", texte: "Habitat collectif : caves en enfilade, gaines techniques, vide-ordures et locaux à déchets. Le rat entre par le sous-sol, la souris monte par les gaines. C’est au **bailleur** d’organiser un traitement de tout le bâtiment ; nous rebouchons ensuite les passages.", photo: { src: '/villes/les-mureaux/mairie-centre.jpg', alt: "L’hôtel de ville des Mureaux", legende: "L’**hôtel de ville** : à quelques rues, les grands ensembles de la Vigne Blanche et des Musiciens.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Les_Mureaux_-_Mairie01.jpg" } },
+      { nom: "Bècheville", texte: "Le parc du **château de Bècheville** et les maisons voisines : arbres, pelouses, haies et abris de jardin. Les rongeurs creusent sous les haies et rejoignent les garages : postes extérieurs verrouillés, traitement des galeries. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/les-mureaux/becheville.jpg', alt: "Le château de Bècheville aux Mureaux", legende: "Le **château de Bècheville** et son parc : haies et jardins voisins.", credit: "PHILDIC", licence: "Domaine public", page: W + "Ch%C3%A2teau_de_Becheville_-_1_(Les_Mureaux).JPG" } },
+      { nom: "Le chemin de halage", texte: "En aval de l’ancienne écluse, le **chemin de bord de Seine** longe jardins et maisons : le **surmulot** y circule et remonte vers les caves par les réseaux. Après une crue, les sous-sols les plus proches du fleuve sont à contrôler en priorité.", photo: { src: '/villes/les-mureaux/seine.jpg', alt: "Un chemin en bord de Seine aux Mureaux", legende: "Le **bord de Seine** en aval de l’ancienne écluse : couloir du surmulot.", credit: "VVVCFFrance", licence: "CC0", page: W + "Chemin_en_bord_de_Seine_en_aval_de_l%27ancienne_%C3%A9cluse_des_Mureaux._Vue_vers_l%27amont.jpg" } },
+      { nom: "Le pont vers Meulan", texte: "Le **pont** qui relie Meulan aux Mureaux : quais, culées et réseaux d’eaux pluviales qui débouchent sur la rive. Les immeubles riverains reçoivent des postes en périphérie et des grilles sur les regards. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/les-mureaux/pont.jpg', alt: "Le pont entre Les Mureaux et Meulan au-dessus de la Seine", legende: "Le **pont vers Meulan** : quais et regards, à surveiller.", credit: "Spedona", licence: "CC BY-SA 4.0", page: W + "Pont_Rhin_et_Danube_Meulan_les_Mureaux_oct_2018a.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Les Mureaux (78130) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Les Mureaux (78130) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat dans le local à poubelles", x: "Postes verrouillés, nettoyage conseillé, porte et bas de porte vérifiés : le local ne doit plus offrir ni abri ni nourriture." },
+      { t: "Des rats sous une maison près du fleuve", x: "Vide sanitaire traité, aérations grillagées, regards contrôlés." },
+      { t: "Des crottes dans une cave d’immeuble", x: "Diagnostic de tout le sous-sol avec le bailleur ou le syndic, puis traitement." },
+      { t: "Des trous sous la haie", x: "Rat, campagnol ou taupe : nous identifions avant de traiter. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
+      { t: "Des souris dans un appartement", x: "Voir [souris aux Mureaux](/souris/les-mureaux) : pourtour des tuyaux et gaines à boucher." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Les Mureaux",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Mantes-la-Jolie](/deratisation/mantes-la-jolie), [Verneuil-sur-Seine](/punaises-de-lit/verneuil-sur-seine), [Poissy](/deratisation/poissy). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Les Mureaux ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rats près des immeubles de la Vigne Blanche ?", a: "Caves communicantes, vide-ordures et locaux à déchets : abri et nourriture au même endroit. Le bailleur doit faire traiter le bâtiment entier." },
+    { q: "La Seine fait-elle venir les rats ?", a: "Le surmulot aime l’eau et circule par les réseaux : les caves les plus proches des berges sont les premières visitées, surtout après une crue." },
+    { q: "Je suis locataire : à qui m’adresser ?", a: "Au bailleur, par écrit et photos à l’appui : la loi de 1989 l’oblige à fournir un logement exempt de nuisibles." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Les Mureaux ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78440', "Les Mureaux"), insee78('78440', "Les Mureaux"), wiki78("Les Mureaux", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Houilles (30/11/2026) ──
+REFONTE_DERATISATION['houilles'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "L’église Saint-Nicolas et le vieux centre, les rues pavillonnaires, les immeubles Pharaon et Genêts des années 1980, le parc Charles-de-Gaulle et la gare : Houilles est une ville de maisons, de jardins et de petits collectifs. Les rats y vivent sous les dalles et dans les caves, les souris dans les murs ; nous adaptons le traitement à chaque bâti.",
+  societe: {
+    titre: "Société de dératisation à Houilles (78800) : vieux centre, pavillons, immeubles des années 1980 et gare",
+    paras: [
+      "Houilles compte **33 983 habitants** (Insee, 2023) et **15 703 logements** ; **62,3 %** des ménages sont propriétaires de leur résidence. D’après Wikipédia, des immeubles de quatre à huit étages se sont construits au XXe siècle **au sein d’un tissu pavillonnaire**, puis la première ZAC a livré les immeubles **Pharaon** et **Genêts** en 1982.",
+      "Le centre ancien se prolonge par la rue Gambetta et l’avenue Charles-de-Gaulle vers la **gare**, avec le vaste **parc Charles-de-Gaulle**. Pour une entreprise de dératisation, c’est une ville où le propriétaire de la maison décide seul : jardins, vides sanitaires, garages et caves sont à sa charge.",
+      "Houilles est à une vingtaine de minutes de notre base de Saint-Maurice par l’A86 : passage possible le jour même, et en **urgence** le soir ou le week-end, au même tarif.",
+      "Toujours à Houilles : [punaises de lit à Houilles](/punaises-de-lit/houilles), [souris à Houilles](/souris/houilles) et [cafards à Houilles](/cafards/houilles).",
+    ],
+  },
+  chiffres: [
+    { valeur: "33 983", texte: "habitants (Insee, 2023), code postal 78800.", source: insee78('78311', "Houilles") },
+    { valeur: "15 703", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78311', "Houilles") },
+    { valeur: "1982", texte: "livraison des immeubles Pharaon et Genêts, première ZAC de la ville (Wikipédia) : des collectifs au milieu des pavillons.", source: wiki78("Houilles", "urbanisme, ZAC") },
+    { valeur: "62,3 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78311', "Houilles") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Houilles : la ville quartier par quartier",
+    intro: "De quartier en quartier, Houilles change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux centre et Saint-Nicolas", texte: "Autour de l’**église Saint-Nicolas**, bâti ancien, caves voûtées et commerces : les rats suivent les égouts et remontent par les branchements anciens. Nous traitons les caves et posons des clapets ou grilles sur les regards. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/houilles/eglise.jpg', alt: "L’église Saint-Nicolas de Houilles illuminée la nuit", legende: "L’**église Saint-Nicolas** : caves anciennes du vieux centre.", credit: "Jérôme Nègre", licence: "CC BY-SA 4.0", page: W + "Houilles,_%C3%89glise_Saint-Nicolas,_fa%C3%A7ade_de_nuit.jpg" } },
+      { nom: "Le village d’origine", texte: "Sur la **carte de Cassini** de 1736, Houilles n’est encore qu’un village entre champs et Seine. De ce passé restent murs de clôture, puits comblés et anciennes caves sous les maisons : autant de cavités où les rongeurs s’installent.", photo: { src: '/villes/houilles/cassini.jpg', alt: "Houilles et Chatou sur la carte de Cassini en 1736", legende: "Houilles sur la **carte de Cassini** (1736) : le noyau ancien et ses caves.", credit: "Cassini", licence: "Domaine public", page: W + "Cassini_Chatou_Houilles_1736.png" } },
+      { nom: "Les immeubles Pharaon et Genêts", texte: "Les **immeubles de la ZAC**, livrés en 1982 : parkings souterrains, locaux à déchets et gaines. Le traitement se fait avec le **syndic** ou le bailleur, sur tout le sous-sol, avec rebouchage des passages de réseaux.", photo: { src: '/villes/houilles/genets-pharaon.jpg', alt: "Les immeubles des Genêts et du Pharaon à Houilles lors de leur construction", legende: "Les **Genêts et le Pharaon** en construction : parkings et locaux techniques à surveiller.", credit: "PharaonHouilles", licence: "CC BY-SA 4.0", page: W + "Cit%C3%A9_Des_G%C3%AAnets-Pharaon.jpg" } },
+      { nom: "Le parc Charles-de-Gaulle", texte: "Le **parc Charles-de-Gaulle** et son kiosque : pelouses, massifs et pique-niques. Pain jeté aux oiseaux et poubelles débordantes nourrissent les rats, qui gagnent ensuite les jardins voisins. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/houilles/parc.jpg', alt: "Le kiosque du parc Charles-de-Gaulle à Houilles", legende: "Le **parc Charles-de-Gaulle** : pelouses et jardins voisins.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Kiosque_Parc_Charles_Gaulle_-_Houilles_(FR78)_-_2025-07-14_-_1.jpg" } },
+      { nom: "La gare et les pavillons", texte: "Autour de la **gare de Houilles - Carrières-sur-Seine**, rues de **pavillons** avec jardin : compost, abris, tas de bois, vides sanitaires. Les rats creusent sous les terrasses ; nous traitons les terriers et grillageons les aérations. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/houilles/gare.jpg', alt: "Le bâtiment de la gare de Houilles - Carrières-sur-Seine", legende: "La **gare** et les rues pavillonnaires qui l’entourent.", credit: "Spedona", licence: "CC BY-SA 3.0", page: W + "Houilles_-_Gare04.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Houilles (78800) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Houilles (78800) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat sous la terrasse", x: "Traitement des galeries, postes verrouillés, puis fermeture du passage vers le vide sanitaire." },
+      { t: "Des bruits dans les cloisons", x: "Souris ou rat ? Nous identifions par les traces et les crottes, puis bouchons les passages." },
+      { t: "Un rat qui remonte par les toilettes", x: "Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes) : clapet anti-retour et traitement du réseau privé." },
+      { t: "Des rats dans le parking d’une résidence", x: "Traitement du sous-sol avec le syndic, local à poubelles compris." },
+      { t: "Des souris dans le garage", x: "Voir [souris à Houilles](/souris/houilles)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Houilles",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Sartrouville](/deratisation/sartrouville), [Chatou](/punaises-de-lit/chatou), [Maisons-Laffitte](/deratisation/maisons-laffitte). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Houilles ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous : la maison, le jardin et le vide sanitaire sont à la charge de leur propriétaire." },
+    { q: "Pourquoi des rats dans un quartier de maisons ?", a: "Composteurs, abris de jardin, tas de bois et vides sanitaires : abri et nourriture réunis. Ranger et fermer limite leur installation." },
+    { q: "Un rat peut-il remonter par les toilettes ?", a: "Oui, par le réseau d’égout : un clapet anti-retour sur le branchement règle le problème." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Houilles ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78311', "Houilles"), insee78('78311', "Houilles"), wiki78("Houilles", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Montigny-le-Bretonneux (30/11/2026) ──
+REFONTE_DERATISATION['montigny-le-bretonneux'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "La gare de Saint-Quentin-en-Yvelines et ses bureaux, le cœur historique avec le château de la Couldre, l’église Saint-Martin et la ferme du Manet, les quartiers de la ville nouvelle et le ru de Gironde : Montigny-le-Bretonneux mêle tours de bureaux, résidences et maisons. Chaque bâti appelle sa dératisation.",
+  societe: {
+    titre: "Société de dératisation à Montigny-le-Bretonneux (78180) : cœur historique, ville nouvelle, Pas du Lac et ru de Gironde",
+    paras: [
+      "Montigny-le-Bretonneux compte **32 465 habitants** (Insee, 2023) et **15 677 logements** ; **55,6 %** des ménages sont propriétaires. Commune de la **ville nouvelle de Saint-Quentin-en-Yvelines**, elle accueille autour de la gare le quartier d’affaires du **Pas du Lac**.",
+      "Wikipédia situe le **cœur historique** autour du château de la Couldre, de l’église Saint-Martin et de la ferme du Manet ; au sud, le **ruisseau de Gironde** marque la limite avec Magny-les-Hameaux. Pour une société de dératisation : parkings et locaux techniques des immeubles, jardins des maisons, berges et canaux de la ville nouvelle.",
+      "Nos techniciens partent de Saint-Maurice par l’A86 et la N 12 pour rejoindre Montigny, tous les jours. En **urgence**, intervention le soir et le week-end, sans majoration.",
+      "Autres nuisibles à Montigny : [punaises de lit à Montigny-le-Bretonneux](/punaises-de-lit/montigny-le-bretonneux), [souris à Montigny-le-Bretonneux](/souris/montigny-le-bretonneux) et [cafards à Montigny-le-Bretonneux](/cafards/montigny-le-bretonneux).",
+    ],
+  },
+  chiffres: [
+    { valeur: "32 465", texte: "habitants (Insee, 2023), code postal 78180.", source: insee78('78423', "Montigny-le-Bretonneux") },
+    { valeur: "15 677", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78423', "Montigny-le-Bretonneux") },
+    { valeur: "1991", texte: "la ferme du Manet devient salle de spectacle et centre de congrès (Wikipédia) : le cœur historique a gardé ses bâtiments anciens.", source: wiki78("Montigny-le-Bretonneux", "patrimoine, quartiers") },
+    { valeur: "55,6 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78423', "Montigny-le-Bretonneux") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Montigny-le-Bretonneux : la ville quartier par quartier",
+    intro: "De quartier en quartier, Montigny-le-Bretonneux change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La gare et le Pas du Lac", texte: "Autour de la **gare de Saint-Quentin-en-Yvelines**, immeubles de bureaux, restaurants d’entreprise et parkings souterrains : les rongeurs trouvent nourriture dans les locaux à déchets et abri dans les gaines. Contrat avec plan de postes et registre. Voir [nos contrats professionnels](/professionnels).", photo: { src: '/villes/montigny-le-bretonneux/gare.jpg', alt: "Les voies et les immeubles de bureaux de la gare de Saint-Quentin-en-Yvelines", legende: "La **gare de Saint-Quentin-en-Yvelines** : bureaux et parkings du Pas du Lac.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Gare_de_Saint-Quentin-en-Yvelines_2013_-_08.jpg" } },
+      { nom: "L’église Saint-Martin", texte: "Le **cœur historique** autour de l’église Saint-Martin : maisons anciennes, murs de pierre, caves. Les rats logent au pied des murs et dans les anciennes caves ; nous traitons et rebouchons les passages vers les habitations.", photo: { src: '/villes/montigny-le-bretonneux/eglise.jpg', alt: "L’église Saint-Martin de Montigny-le-Bretonneux", legende: "L’**église Saint-Martin**, au cœur historique : murs anciens et caves.", credit: "Egbpl", licence: "CC BY-SA 3.0", page: W + "Montigny_le_Bx_Eglise_St_Martin.jpg" } },
+      { nom: "Le château de la Couldre", texte: "Autour du **château de la Couldre**, parc, arbres et résidences : les rongeurs passent du parc aux jardins et aux sous-sols. Postes extérieurs verrouillés et contrôle des aérations. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/montigny-le-bretonneux/chateau.jpg', alt: "Le château de la Couldre à Montigny-le-Bretonneux", legende: "Le **château de la Couldre** : parc et résidences voisines.", credit: "Egbpl", licence: "CC BY-SA 3.0", page: W + "Montigny_le_Bx_Chateau.jpg" } },
+      { nom: "La ferme du Manet", texte: "La **ferme du Manet**, devenue salle de spectacle et centre de congrès : cuisines de traiteur, réserves et poubelles d’événements. Un plan de postes discret et des passages hors des heures d’accueil. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/montigny-le-bretonneux/manet.jpg', alt: "Les bâtiments de la ferme du Manet à Montigny-le-Bretonneux", legende: "La **ferme du Manet** : réserves et cuisines d’événements.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Montigny-le-Bretonneux_Ferme_du_Manet_14.jpg" } },
+      { nom: "Le ru de Gironde", texte: "Au sud, le **ru de Gironde** et la lisière des champs : mulots et campagnols en bordure, surmulot près de l’eau. À l’automne, les maisons riveraines voient arriver les rongeurs au garage. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/montigny-le-bretonneux/gironde.jpg', alt: "Le ru de Gironde en lisière de Montigny-le-Bretonneux", legende: "Le **ru de Gironde** : lisière, eau et champs au sud de la ville.", credit: "Bluebird43", licence: "CC BY-SA 4.0", page: W + "R%C3%BB_de_Gironde.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Montigny-le-Bretonneux (78180) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Montigny-le-Bretonneux (78180) : les situations que nous traitons",
+    cas: [
+      { t: "Des rongeurs dans des bureaux", x: "Contrat annuel, postes numérotés, passages réguliers, registre pour l’employeur." },
+      { t: "Des rats dans un parking souterrain", x: "Traitement du niveau entier avec le syndic, locaux à déchets compris." },
+      { t: "Des souris au garage à l’automne", x: "Fermeture des bas de porte et des passages de câbles. Voir [souris à Montigny-le-Bretonneux](/souris/montigny-le-bretonneux)." },
+      { t: "Des terriers au jardin près du ru", x: "Identification (rat, campagnol, taupe), puis traitement adapté." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables) : rat, souris ou fouine." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montigny-le-Bretonneux",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Trappes](/deratisation/trappes), [Guyancourt](/punaises-de-lit/guyancourt), [Versailles](/deratisation/versailles). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Montigny-le-Bretonneux ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Traitez-vous les immeubles de bureaux ?", a: "Oui, sous contrat : plan de postes, passages réguliers, registre et attestation pour les contrôles." },
+    { q: "Le ru de Gironde amène-t-il des rongeurs ?", a: "La lisière et l’eau attirent mulots, campagnols et surmulots : les maisons riveraines sont à fermer avant l’hiver." },
+    { q: "Je suis locataire dans une résidence : que faire ?", a: "Écrire au bailleur avec photos : il doit un logement exempt de nuisibles (loi de 1989) ; le syndic traite les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Montigny-le-Bretonneux ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78423', "Montigny-le-Bretonneux"), insee78('78423', "Montigny-le-Bretonneux"), wiki78("Montigny-le-Bretonneux", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Élancourt (30/11/2026) ──
+REFONTE_DERATISATION['elancourt'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "Le vieux village et ses lavoirs, la commanderie des Templiers, la colline d’Élancourt et ses sentiers boisés, le bassin de la Muette et les quartiers de la ville nouvelle : à Élancourt, maisons avec jardin et espaces verts dominent. Rats et souris profitent des bois et des haies ; nous traitons maison par maison, résidence par résidence.",
+  societe: {
+    titre: "Société de dératisation à Élancourt (78990) : vieux village, commanderie, colline et quartiers",
+    paras: [
+      "Élancourt compte **26 365 habitants** (Insee, 2023) et **12 100 logements** ; **64,0 %** des ménages sont propriétaires. Commune de Saint-Quentin-en-Yvelines, elle détient avec la **colline d’Élancourt** (231 m) le point culminant artificiel de l’Île-de-France, édifié avec les déblais de la ville nouvelle (Wikipédia).",
+      "Le **vieux village** occupe le début d’une petite vallée ; autour, les quartiers récents (la Villedieu, les Coudrays, la Muette, le Berceau, les Mousseaux). Pour une société de dératisation, ici, c’est surtout du jardin, du vide sanitaire et du garage, plus quelques résidences avec caves et parkings.",
+      "Depuis Saint-Maurice, Élancourt est à portée par l’A86 et la N 12 ; nous y passons chaque jour. **Urgence** le soir ou le week-end : même prix qu’en semaine.",
+      "Nos autres pages pour Élancourt : [punaises de lit à Élancourt](/punaises-de-lit/elancourt), [souris dans les Yvelines](/souris/yvelines) et [cafards dans les Yvelines](/cafards/yvelines).",
+    ],
+  },
+  chiffres: [
+    { valeur: "26 365", texte: "habitants (Insee, 2023), code postal 78990.", source: insee78('78208', "Élancourt") },
+    { valeur: "12 100", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78208', "Élancourt") },
+    { valeur: "231 m", texte: "d’altitude pour la colline d’Élancourt, point culminant artificiel d’Île-de-France (Wikipédia) : bois et sentiers aux portes des quartiers.", source: wiki78("Élancourt", "géographie, relief") },
+    { valeur: "64,0 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78208', "Élancourt") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Élancourt : la ville quartier par quartier",
+    intro: "De quartier en quartier, Élancourt change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux village et ses lavoirs", texte: "Dans le **vieux village**, maisons anciennes, murs de pierre, lavoirs et petits ruisseaux : les rats creusent au pied des murs humides et gagnent les caves. Traitement, puis rebouchage des fissures et des passages de canalisations.", photo: { src: '/villes/elancourt/lavoir.jpg', alt: "Un ancien lavoir à Élancourt", legende: "Un **lavoir** du vieux village : murs humides et eau, abris du rat.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Elancourt_Lavoir_Hermanderie2.JPG" } },
+      { nom: "La commanderie des Templiers", texte: "La **commanderie** et sa chapelle, bâtiments anciens ouverts au public : greniers, caves et dépendances. Les rongeurs y trouvent des cavités ; une lutte discrète, avec postes sécurisés, s’impose dans les lieux recevant du public.", photo: { src: '/villes/elancourt/chapelle.jpg', alt: "La chapelle de la commanderie des Templiers à Élancourt", legende: "La **chapelle de la commanderie** : bâtiments anciens et dépendances.", credit: "ℍenry Salomé", licence: "CC BY-SA 3.0", page: W + "Elancourt_Commanderie_chapelle.JPG" } },
+      { nom: "La Villedieu", texte: "Les abords de la **commanderie de la Villedieu**, aujourd’hui intégrée aux quartiers : pavillons, haies, potagers. Composteurs et abris de jardin attirent les rats. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/elancourt/commanderie.jpg', alt: "Les abords de la commanderie de la Villedieu à Élancourt", legende: "La **Villedieu** : pavillons, haies et potagers.", credit: "Chris06", licence: "CC BY-SA 4.0", page: W + "Commanderie_de_la_Villedieu_(15).JPG" } },
+      { nom: "Le bassin de la Muette", texte: "Le **bassin de la Muette** et ses berges, entre résidences et allées : eau, végétation, canards nourris au pain. Le surmulot s’y installe et visite les locaux à poubelles voisins. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/elancourt/muette.jpg', alt: "Le bassin de la Muette à Élancourt", legende: "Le **bassin de la Muette** : berges et résidences voisines.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Bassin_de_la_Muette_%C3%A0_%C3%89lancourt_le_5_juillet_2017_-_08.jpg" } },
+      { nom: "La colline d’Élancourt", texte: "Sur la **colline**, bois et sentiers : mulots, campagnols et lérots vivent en lisière et entrent dans les maisons voisines à l’automne, par les combles et les garages. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/elancourt/colline.jpg', alt: "Un sentier boisé sur la colline d’Élancourt", legende: "La **colline d’Élancourt** : lisière boisée au bord des quartiers.", credit: "Rémih", licence: "CC BY-SA 4.0", page: W + "Colline_d%27%C3%89lancourt_07.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Élancourt (78990) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Élancourt (78990) : les situations que nous traitons",
+    cas: [
+      { t: "Des bruits dans les combles à l’automne", x: "Souris, rat ou lérot : identification par les traces avant tout traitement." },
+      { t: "Des rats sous l’abri de jardin", x: "Traitement des galeries, postes verrouillés, conseils de rangement." },
+      { t: "Des rats dans le local à poubelles d’une résidence", x: "Postes, rebouchage, porte étanche : avec le syndic ou le bailleur." },
+      { t: "Un rat dans le vide sanitaire", x: "Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire) : traitement et grilles d’aération." },
+      { t: "Des souris dans la cuisine", x: "Voir [nos interventions contre les souris dans les Yvelines](/souris/yvelines)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Élancourt",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Trappes](/deratisation/trappes), [Maurepas](/punaises-de-lit/maurepas), [Plaisir](/punaises-de-lit/plaisir). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Élancourt ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rongeurs en lisière de la colline ?", a: "Bois et friches abritent mulots, campagnols et lérots, qui cherchent un abri chaud à l’automne : les maisons voisines sont à fermer." },
+    { q: "Je suis propriétaire d’une maison : qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à la charge du propriétaire ; en location, c’est au bailleur." },
+    { q: "Le lérot se traite-t-il comme un rat ?", a: "Non : c’est une espèce à part, qui demande une identification et une méthode adaptée. Une photo des crottes ou des dégâts nous aide." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Élancourt ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78208', "Élancourt"), insee78('78208', "Élancourt"), wiki78("Élancourt", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Maisons-Laffitte (30/11/2026) ──
+REFONTE_DERATISATION['maisons-laffitte'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "Le château et le parc tracé au XIXe siècle, les écuries et l’hippodrome de la « cité du cheval », l’église Saint-Nicolas, le vieux moulin sur le petit bras de Seine : à Maisons-Laffitte, la paille, le grain et l’eau attirent les rats. Nous protégeons écuries, maisons et immeubles avec une méthode pour chacun.",
+  societe: {
+    titre: "Société de dératisation à Maisons-Laffitte (78600) : château, parc, hippodrome et bords de Seine",
+    paras: [
+      "Maisons-Laffitte compte **23 093 habitants** (Insee, 2023) et **11 974 logements** ; **57,7 %** des ménages sont propriétaires. Surnommée « **cité du cheval** », la ville possède un hippodrome avec **la plus grande ligne droite d’Europe (2 200 m)** et un parc relié à la forêt de Saint-Germain-en-Laye (Wikipédia).",
+      "Le **parc** est né de l’urbanisation du domaine du château au XIXe siècle : grandes villas, jardins, allées plantées. Pour une entreprise de dératisation, Maisons-Laffitte cumule trois situations : **écuries** (grain, foin, paille), villas avec jardin et vide sanitaire, immeubles du centre avec caves.",
+      "Nos techniciens rejoignent Maisons-Laffitte depuis Saint-Maurice par l’A86, tous les jours. Nous intervenons aussi en **urgence**, soirs et week-ends compris, sans majoration.",
+      "Également à Maisons-Laffitte : [punaises de lit à Maisons-Laffitte](/punaises-de-lit/maisons-laffitte), [souris dans les Yvelines](/souris/yvelines) et [cafards dans les Yvelines](/cafards/yvelines).",
+    ],
+  },
+  chiffres: [
+    { valeur: "23 093", texte: "habitants (Insee, 2023), code postal 78600.", source: insee78('78358', "Maisons-Laffitte") },
+    { valeur: "11 974", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee78('78358', "Maisons-Laffitte") },
+    { valeur: "2 200 m", texte: "de ligne droite à l’hippodrome, la plus grande d’Europe (Wikipédia) : une ville d’écuries, de grain et de paille.", source: wiki78("Maisons-Laffitte", "équitation, hippodrome") },
+    { valeur: "57,7 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee78('78358', "Maisons-Laffitte") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Maisons-Laffitte : la ville quartier par quartier",
+    intro: "De quartier en quartier, Maisons-Laffitte change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le château", texte: "Autour du **château de Maisons**, pelouses, douves et bâtiments anciens : les rongeurs se logent dans les talus et les murs. Les immeubles et villas voisines reçoivent des postes extérieurs et un contrôle des soupiraux.", photo: { src: '/villes/maisons-laffitte/chateau.jpg', alt: "La façade du château de Maisons-Laffitte", legende: "Le **château de Maisons** et ses abords.", credit: "DiscoA340", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_de_Maisons-Laffitte_in_July_2022.jpg" } },
+      { nom: "Le parc et ses villas", texte: "Le **parc**, avec ses grandes villas, ses haies et ses allées : jardins étendus, abris, composteurs, vides sanitaires. Les rats creusent sous les haies ; traitement des galeries et fermeture des aérations. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/maisons-laffitte/portes-parc.jpg', alt: "Les portes monumentales du Parc de Maisons-Laffitte", legende: "Les **portes du parc** : villas, haies et grands jardins.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Maisons-Laffitte_Park_Doors_2011_05.jpg" } },
+      { nom: "L’hippodrome et les écuries", texte: "Les **écuries** stockent grain, foin et paille : nourriture et nid à la fois. Le rat y ronge les sacs et contamine l’alimentation ; nous posons des postes sécurisés hors de portée des chevaux et conseillons des bacs fermés pour le grain. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/maisons-laffitte/hippodrome.jpg', alt: "La piste de l’hippodrome de Maisons-Laffitte", legende: "L’**hippodrome** : écuries, grain et paille à protéger.", credit: "Moonik", licence: "CC BY-SA 3.0", page: W + "Hippodrome_de_Maisons-Laffitte_004.JPG" } },
+      { nom: "Le centre et Saint-Nicolas", texte: "Autour de l’**église Saint-Nicolas**, rues commerçantes, restaurants et immeubles à caves : réserves et locaux à déchets sont les points sensibles. Plan de postes et registre. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/maisons-laffitte/saint-nicolas.jpg', alt: "L’église Saint-Nicolas de Maisons-Laffitte", legende: "L’**église Saint-Nicolas** : commerces et caves du centre.", credit: "Zantastik", licence: "CC BY-SA 3.0", page: W + "%C3%89glise_Saint-Nicolas_de_la_ville_de_Maisons-Laffitte_vue_d%27en_face_01.jpg" } },
+      { nom: "Le petit bras de Seine", texte: "Les piles du **vieux moulin** sur le petit bras de Seine, près de l’île de la Commune : berges et réseaux, territoire du **surmulot**. Les maisons riveraines sont à contrôler après les crues.", photo: { src: '/villes/maisons-laffitte/moulin.jpg', alt: "Les vestiges du vieux moulin sur le petit bras de la Seine à Maisons-Laffitte", legende: "Le **vieux moulin** sur le petit bras de Seine : berges du surmulot.", credit: "Moonik", licence: "CC BY-SA 3.0", page: W + "Old_watermill_in_Maisons-Laffitte_002.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Maisons-Laffitte (78600) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Maisons-Laffitte (78600) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une écurie", x: "Postes sécurisés hors de portée des chevaux, bacs à grain fermés, rebouchage des passages. Contrat possible." },
+      { t: "Des rats sous une villa du parc", x: "Vide sanitaire traité, aérations grillagées, terriers du jardin traités." },
+      { t: "Des rongeurs dans un restaurant du centre", x: "Plan de postes, passages hors service, registre et attestation." },
+      { t: "Des rats près des berges", x: "Contrôle des caves et regards, postes extérieurs verrouillés." },
+      { t: "Des souris dans la maison", x: "Voir [nos interventions contre les souris dans les Yvelines](/souris/yvelines)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Maisons-Laffitte",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Sartrouville](/deratisation/sartrouville), [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye), [Houilles](/deratisation/houilles). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Maisons-Laffitte ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Traitez-vous les écuries et centres d’entraînement ?", a: "Oui : postes sécurisés hors de portée des chevaux, méthodes sans raticide possibles, passages réguliers sous contrat." },
+    { q: "Les villas du parc sont-elles exposées ?", a: "Grands jardins, haies et vides sanitaires offrent des abris : un contrôle à l’automne évite l’installation pour l’hiver." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, qui doit fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, avec photos." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Maisons-Laffitte ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78358', "Maisons-Laffitte"), insee78('78358', "Maisons-Laffitte"), wiki78("Maisons-Laffitte", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
