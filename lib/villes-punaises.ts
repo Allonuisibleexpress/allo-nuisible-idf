@@ -4652,6 +4652,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "soisy-sous-montmorency",
+      "nom": "Soisy-sous-Montmorency",
+      "a": "à Soisy-sous-Montmorency",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Soisy-sous-Montmorency (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Soisy-sous-Montmorency : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Soisy-sous-Montmorency, dans la vallée de Montmorency, s’étire du lac d’Enghien à la lisière de la forêt : immeubles près de la gare et de l’hippodrome, rues anciennes autour de l’église Saint-Germain, pavillons sur les coteaux.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec douze mois de garantie."
+      ],
+      "proches": [
+          "Montmorency",
+          "Eaubonne",
+          "Saint-Gratien",
+          "Deuil-la-Barre"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Soisy-sous-Montmorency, intervenez-vous près de l’hippodrome comme sur les coteaux ?", "a": "Oui : immeubles proches de la gare et de l’hippodrome comme pavillons des coteaux, avec contrôle des voisins en collectif."},
+        ...FAQ_COMMUNE("à Soisy-sous-Montmorency"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
