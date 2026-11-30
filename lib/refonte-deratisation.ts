@@ -13264,3 +13264,363 @@ REFONTE_DERATISATION['la-courneuve'] = {
   ],
   sources: [geo93('93027', "La Courneuve"), insee93('93027', "La Courneuve"),  wiki93("La Courneuve", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Noisy-le-Sec (30/11/2026) ──
+REFONTE_DERATISATION['noisy-le-sec'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Étienne et ses cloches posées sur le gazon, les maisons prototypes de Merlan, le canal de l’Ourcq, l’ancienne plâtrière du Goulet et les toits du bourg peints en 1907 : à Noisy-le-Sec, entre plateau, voies ferrées et canal, les rongeurs trouvent talus, caves et jardins. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Noisy-le-Sec (93130) : centre-gare, mairie, Merlan, Londeau, Boissière et Haut-Goulet",
+    paras: [
+      "À 5 km de Paris par la route, Noisy-le-Sec compte **45 510 habitants** (Insee, 2023), **19 543 logements** et **18 599 ménages** ; un peu plus d’un ménage sur trois (**34,8 %**) possède son logement. La ville se divise en **neuf quartiers**, de Léo-Lagrange à la Boissière.",
+      "Le relief explique son visage : au sud et à l’ouest, les rues grimpent sur le versant du **plateau de Romainville**, creusé d’anciennes carrières devenues **champignonnières** selon Wikipédia ; au nord, le terrain s’aplatit jusqu’au **canal de l’Ourcq**, qui traverse la commune sur 1 226 mètres. Entre les deux, les voies de la ligne de l’Est, depuis 1849. Pour une société de dératisation : berges, talus et jardins des pentes.",
+      "Nos techniciens rejoignent Noisy-le-Sec depuis Saint-Maurice par l’A86 et l’A3. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit à Noisy-le-Sec](/punaises-de-lit/noisy-le-sec). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "45 510", texte: "habitants (Insee, 2023), code postal 93130.", source: insee93('93053', "Noisy-le-Sec") },
+    { valeur: "19 543", texte: "logements (Insee, 2023) : caves, jardins et locaux à déchets à protéger.", source: insee93('93053', "Noisy-le-Sec") },
+    { valeur: "34,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, le bailleur fait dératiser.", source: insee93('93053', "Noisy-le-Sec") },
+    { valeur: "1 226 m", texte: "de canal de l’Ourcq sur le territoire communal (Wikipédia) : des berges où vit le surmulot.", source: wiki93("Noisy-le-Sec", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Noisy-le-Sec : la ville quartier par quartier",
+    intro: "De quartier en quartier, Noisy-le-Sec change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le canal de l’Ourcq", texte: "Ouvert à la navigation en 1813, le **canal de l’Ourcq** borde le nord de la ville, où des résidences récentes ont pris place sur ses rives. Le **surmulot** y vit et remonte vers les parkings par les réseaux d’eaux pluviales : postes verrouillés et grilles sur les regards.", photo: { src: '/villes/noisy-le-sec/canal.jpg', alt: "Le canal de l’Ourcq vu depuis une passerelle à Noisy-le-Sec", legende: "Le **canal de l’Ourcq** : berges, territoire du surmulot.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Canal_Ourcq_vu_depuis_Passerelle_Romy_Schneider_-_Noisy-le-Sec_(FR93)_-_2022-01-07_-_1.jpg" } },
+      { nom: "L’église Saint-Étienne et le centre", texte: "Construite en **1823**, l’**église Saint-Étienne** a ses quatre cloches posées sur un tertre de gazon à côté de l’édifice. Autour, immeubles récents et petites maisons anciennes partagent caves et arrière-cours : traitement du sous-sol et rebouchage des passages.", photo: { src: '/villes/noisy-le-sec/saint-etienne.jpg', alt: "L’église Saint-Étienne de Noisy-le-Sec", legende: "**Saint-Étienne** : caves et arrière-cours du centre.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_St_%C3%89tienne_Noisy_Sec_11.jpg" } },
+      { nom: "La cité expérimentale de Merlan", texte: "Après 1945, une cinquantaine de **maisons prototypes**, en bois, en métal ou en béton, ont été bâties à **Merlan** ; elles sont inscrites aux monuments historiques. Dans ces petites maisons légères, la souris passe par les jonctions des panneaux : pièges, puis rebouchage avec des matériaux qu’elle ne peut pas ronger.", photo: { src: '/villes/noisy-le-sec/merlan.jpg', alt: "Une maison prototype de la cité expérimentale de Merlan à Noisy-le-Sec", legende: "**Merlan** : maisons légères, jonctions à reboucher.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Maison_TC_King_-_Noisy-le-Sec_(FR93)_-_2021-04-21_-_1.jpg" } },
+      { nom: "Le Haut-Goulet et l’ancienne plâtrière", texte: "Au début du XXe siècle, une **plâtrière** de la rue du Goulet produisait une cinquantaine de mètres cubes de plâtre par jour, selon Wikipédia. Le **Haut-Goulet** est aujourd’hui résidentiel : jardins en pente, talus et murets abritent des terriers. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/noisy-le-sec/platriere.jpg', alt: "Carte postale ancienne de la plâtrière de Noisy-le-Sec", legende: "Le **Haut-Goulet** : jardins en pente, terriers à traiter.", credit: "Scan Claude Shoshany", licence: "Domaine public", page: W + "CLC_14_-_NLS_-_La_platri%C3%A8re.jpg" } },
+      { nom: "Les toits du bourg en 1907", texte: "Cette **esquisse peinte en 1907** pour la mairie montre les toits du bourg depuis les pentes. Les maisons anciennes qui subsistent ont caves et murs de pierre : la souris y entre par les joints, que nous rebouchons au mortier.", photo: { src: '/villes/noisy-le-sec/vue-1907.jpg', alt: "Esquisse peinte de Noisy-le-Sec en 1907, vue des toits depuis les pentes", legende: "Le **bourg en 1907** : maisons anciennes, joints à reboucher.", credit: "Jean-Constant Pape", licence: "Domaine public", page: W + "Jean_Constant_Pape_-_Esquisse_pour_la_mairie_de_Noisy-le-Sec_,_Vue_de_Noisy-le-Sec_-_PPP4203_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Noisy-le-Sec (93130) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Noisy-le-Sec (93130) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au parking d’une résidence au bord du canal", x: "Postes verrouillés, grilles sur les regards d’eaux pluviales." },
+      { t: "Des souris dans une maison de Merlan", x: "Pièges, rebouchage des jonctions et des passages de tuyaux." },
+      { t: "Des rats dans un jardin du Haut-Goulet", x: "Traitement des terriers, compost fermé, murets vérifiés." },
+      { t: "Des rongeurs dans un immeuble près des voies", x: "Traitement de la cave et du local à poubelles avec le syndic." },
+      { t: "Un commerce du centre-gare", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Noisy-le-Sec",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Bobigny](/deratisation/bobigny), [Bondy](/deratisation/bondy), [Rosny-sous-Bois](/deratisation/rosny-sous-bois), [Montreuil](/deratisation/montreuil). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Noisy-le-Sec ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les voies ferrées amènent-elles des rats ?", a: "Les talus servent de couloirs aux rongeurs : immeubles et maisons riverains gardent soupiraux, caves et locaux à poubelles fermés." },
+    { q: "Les anciennes carrières attirent-elles les rats ?", a: "Les rats ne vivent pas dans les carrières, mais dans les jardins, talus et vides sanitaires des maisons : ce sont ces accès qu’il faut fermer." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Noisy-le-Sec ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93053', "Noisy-le-Sec"), insee93('93053', "Noisy-le-Sec"),  wiki93("Noisy-le-Sec", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Gagny (30/11/2026) ──
+REFONTE_DERATISATION['gagny'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Germain sur la place Foch, le château de Maison-Blanche, le grand cèdre du Liban, la maison normande du parc Courbet et la gare du Chénay : à Gagny, ville de pavillons sur coteaux, rats et souris vivent au jardin et sous les maisons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Gagny (93220) : centre et place Foch, Maison-Blanche, le Chénay, coteaux et canal de Chelles",
+    paras: [
+      "À 10 km à l’est de Paris, Gagny compte **42 313 habitants** (Insee, 2023), **17 590 logements** et **16 589 ménages** ; plus d’un ménage sur deux (**56,6 %**) possède son logement. D’après Wikipédia, près d’un logement sur deux (**45,7 %**) est une maison individuelle.",
+      "Le relief va de 37 mètres au bord de la Marne à 120 mètres sur les hauteurs, au nord. L’**aqueduc de la Dhuis** traverse le haut de la commune, le **canal de Chelles** et la Marne en frôlent la limite sud, et plus de 3 500 arbres bordent les rues selon Wikipédia. Pour une société de dératisation : jardins, vides sanitaires et talus.",
+      "Nos techniciens rejoignent Gagny depuis Saint-Maurice par l’A86 et l’ex-nationale 34. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Gagny](/punaises-de-lit/gagny). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "42 313", texte: "habitants (Insee, 2023), code postal 93220.", source: insee93('93032', "Gagny") },
+    { valeur: "56,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93032', "Gagny") },
+    { valeur: "45,7 %", texte: "des logements sont des maisons individuelles (Wikipédia) : vides sanitaires, abris et composts à surveiller.", source: wiki93("Gagny", "logement") },
+    { valeur: "120 m", texte: "sur les hauteurs, contre 37 m au bord de la Marne (Wikipédia) : des jardins en pente où les rongeurs creusent.", source: wiki93("Gagny", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Gagny : la ville quartier par quartier",
+    intro: "De quartier en quartier, Gagny change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Saint-Germain et la place Foch", texte: "Construite en **1839**, l’**église Saint-Germain** donne sur la place Foch, face à l’hôtel de ville. Autour, maisons de ville, petits immeubles et commerces partagent caves et arrière-cours : pièges, rebouchage et plan de postes. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/gagny/saint-germain.jpg', alt: "L’église Saint-Germain de Gagny et son clocher", legende: "La **place Foch** : commerces et caves du centre.", credit: "Gil-Ray.B", licence: "CC BY-SA 4.0", page: W + "Eglise_Saint-Germain_Gagny_1.jpg" } },
+      { nom: "Le château de Maison-Blanche", texte: "De style Louis XVI, le **château de Maison-Blanche** a été racheté par la commune en 1987. Le quartier sud comptait au XIXe siècle des villas avec parc ; leurs grands jardins et leurs sous-sols anciens abritent rats et souris : traitement des terriers et grilles sur les soupiraux.", photo: { src: '/villes/gagny/maison-blanche.jpg', alt: "La façade jaune du château de Maison-Blanche à Gagny", legende: "**Maison-Blanche** : grands jardins et sous-sols anciens.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_Maison_Blanche_-_Gagny_(FR93)_-_2021-04-06_-_2.jpg" } },
+      { nom: "Le cèdre du Liban et les rues plantées", texte: "Haut de **30 mètres**, ce **cèdre du Liban** aurait été planté vers 1760 ; il est classé arbre remarquable depuis 2019. Sous les arbres des rues et des jardins, feuilles, fruits tombés et graines d’oiseaux nourrissent les rongeurs. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/gagny/cedre.jpg', alt: "Le grand cèdre du Liban de Gagny", legende: "Le **cèdre du Liban** : jardins arborés, graines au sol.", credit: "Gil-Ray.B", licence: "CC BY-SA 4.0", page: W + "C%C3%A8dre_du_Liban_Gagny_1.jpg" } },
+      { nom: "La maison normande du parc Courbet", texte: "Dans le **parc Gustave-Courbet**, une **propriété de style normand** a été construite en 1887. Les maisons de cette époque ont vides sanitaires et caves aérées par des soupiraux : nous les fermons par des grilles. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/gagny/courbet.jpg', alt: "La maison à colombages de style normand du parc Courbet à Gagny", legende: "Le **parc Courbet** : maisons anciennes, soupiraux à griller.", credit: "Gil-Ray.B", licence: "CC BY-SA 4.0", page: W + "Maison_Baschet_-_Parc_Courbet_Gagny_1.jpg" } },
+      { nom: "La gare du Chénay-Gagny", texte: "Sur la ligne de l’Est, le **RER E** dessert la gare de Gagny et celle du **Chénay-Gagny**. Talus ferroviaires et immeubles voisins : nous protégeons caves et locaux à poubelles, et conseillons des bacs à couvercle.", photo: { src: '/villes/gagny/chenay.jpg', alt: "Les quais et la passerelle de la gare du Chénay-Gagny", legende: "Le **Chénay** : talus et immeubles voisins.", credit: "Freddyz", licence: "CC BY-SA 3.0", page: W + "Gare-Gagny-Ch%C3%A9nay.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Gagny (93220) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Gagny (93220) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats sous un pavillon des coteaux", x: "Traitement des galeries, grilles sur les soupiraux, vérification du vide sanitaire." },
+      { t: "Un rat dans le compost d’un jardin de Maison-Blanche", x: "Bac fermé, traitement des terriers, pas de restes cuits au compost." },
+      { t: "Des souris dans une maison ancienne du centre", x: "Pièges, rebouchage des passages de tuyaux." },
+      { t: "Des rongeurs dans un immeuble près de la gare", x: "Traitement de la cave et du local à poubelles avec le syndic." },
+      { t: "Un commerce de la place Foch", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Gagny",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Neuilly-sur-Marne](/deratisation/neuilly-sur-marne), [Chelles](/deratisation/chelles), [Rosny-sous-Bois](/deratisation/rosny-sous-bois), [Noisy-le-Grand](/deratisation/noisy-le-grand). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Gagny ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rats dans les jardins de Gagny ?", a: "Composts, tas de bois et vides sanitaires leur offrent abri et nourriture : bacs fermés, grilles sur les soupiraux et traitement des terriers." },
+    { q: "Les jardins en pente sont-ils plus exposés ?", a: "Les talus et murets de soutènement offrent des abris faciles à creuser : nous traitons les terriers et vérifions les murs." },
+    { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Gagny ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93032', "Gagny"), insee93('93032', "Gagny"),  wiki93("Gagny", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Villepinte (30/11/2026) ──
+REFONTE_DERATISATION['villepinte'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Le Château rouge, le lavoir couvert du Vieux Pays, le pont de l’ancienne ligne d’Aulnay, la gare Art déco du Vert-Galant et les étangs du parc du Sausset : à Villepinte, ancienne commune agricole entre bois et zones d’activité, rats et souris passent des vallons aux pavillons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Villepinte (93420) : Vieux Pays, Vert-Galant, Fontaine Mallet, parc du Sausset et Paris-Nord 2",
+    paras: [
+      "Dans la plaine de France, Villepinte compte **41 470 habitants** (Insee, 2023), **14 363 logements** et **13 697 ménages** ; un sur deux (**50,4 %**) possède son logement. Sur **10,4 km²**, la densité reste sous les **4 000 habitants au km²** : une ville de pavillons, d’immeubles et d’espaces ouverts.",
+      "D’après Wikipédia, la commune est née agricole, sur un plateau où l’on cultivait céréales et betteraves jusqu’aux années 1960. Au sud, des restes de l’ancienne **forêt de Bondy** subsistent avec le bois de la Tussion ; au nord, le **ru du Sausset** a creusé un vallon devenu parc départemental, voisin du parc d’activités **Paris-Nord 2** et du parc des expositions. Pour une société de dératisation : lisières, zones d’activité et jardins.",
+      "Nos techniciens rejoignent Villepinte depuis Saint-Maurice par l’A86 et l’A3. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, au tarif habituel.",
+      "Pour la même ville : [punaises de lit à Villepinte](/punaises-de-lit/villepinte). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "41 470", texte: "habitants (Insee, 2023), code postal 93420.", source: insee93('93078', "Villepinte") },
+    { valeur: "50,4 %", texte: "des ménages sont propriétaires (Insee, 2023) : maison et jardin sont à leur charge.", source: insee93('93078', "Villepinte") },
+    { valeur: "14 363", texte: "logements (Insee, 2023) : pavillons et immeubles, chacun avec ses points d’entrée.", source: insee93('93078', "Villepinte") },
+    { valeur: "10,4 km²", texte: "de territoire (Wikipédia), avec un parc départemental, un bois et un grand parc d’activités.", source: wiki93("Villepinte (Seine-Saint-Denis)", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Villepinte : la ville quartier par quartier",
+    intro: "De quartier en quartier, Villepinte change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le parc du Sausset", texte: "Au nord, le **parc départemental du Sausset** suit le vallon du ru du même nom, entre l’A104, le parc d’activités Paris-Nord 2 et la voie du RER B. Étangs et bosquets abritent des terriers : les entrepôts et maisons voisins gardent bas de portes et soupiraux fermés.", photo: { src: '/villes/villepinte/sausset.jpg', alt: "Vue panoramique du parc du Sausset à Villepinte", legende: "Le **parc du Sausset** : vallon et lisières, terriers voisins.", credit: "Suaudeau", licence: "CC BY-SA 3.0", page: W + "Villepinte,_Parc_du_Sausset.jpg" } },
+      { nom: "Le lavoir du Vieux Pays", texte: "Le **Vieux Pays** rassemble les plus anciennes maisons de la ville, des corps de ferme, la mairie et l’église ; son **lavoir couvert** rappelle le village d’avant 1920. Granges et murs de pierre laissent passer la souris : pièges et rebouchage au mortier.", photo: { src: '/villes/villepinte/lavoir.jpg', alt: "Le lavoir couvert du Vieux Pays de Villepinte", legende: "Le **Vieux Pays** : granges et murs de pierre.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Villepinte_-_le_lavoir.jpg" } },
+      { nom: "Le Château rouge", texte: "Bâti vers 1640, le **Château rouge** doit son nom à l’enduit peint en fausse brique de ses façades ; il accueille un établissement de soins. Cuisines et réserves des établissements collectifs demandent un plan de postes suivi, avec registre. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/villepinte/chateau-rouge.jpg', alt: "La façade du Château rouge de Villepinte, aujourd’hui établissement hospitalier", legende: "Le **Château rouge** : cuisines et réserves à suivre.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "H%C3%B4pital_Ste_Marie_Villepinte_Seine_St_Denis_5.jpg" } },
+      { nom: "Le pont de la ligne d’Aulnay", texte: "Ce **pont de pierre** enjambe la rue Henri-Barbusse sur l’ancienne ligne d’Aulnay à Rivecourt. Autour, rues plantées et pavillons : jardins, composts et vides sanitaires sont les points d’entrée. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/villepinte/pont.jpg', alt: "Le pont de l’ancienne ligne ferroviaire au-dessus d’une rue de Villepinte", legende: "Le **pont de pierre** : pavillons et jardins voisins.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Villepinte_-_Pont_ligne_Aulnay_-_Rivecourt_-_rue_Henri-Barbusse_01.jpg" } },
+      { nom: "La gare du Vert-Galant", texte: "Inaugurée en **1929**, la **gare Art déco du Vert-Galant** est née avec les premiers lotissements. Le quartier se densifie avec de petits immeubles à la place de pavillons : les chantiers dérangent les colonies, et les maisons voisines doivent fermer leurs accès.", photo: { src: '/villes/villepinte/vert-galant.jpg', alt: "La gare du Vert-Galant à Villepinte", legende: "Le **Vert-Galant** : lotissements et chantiers voisins.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Vert_Galant_Villepinte_Seine_St_Denis_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Villepinte (93420) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Villepinte (93420) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un entrepôt de Paris-Nord 2", x: "Plan de postes autour du bâtiment, bas de portes et quais fermés, registre." },
+      { t: "Des souris dans une maison du Vieux Pays", x: "Pièges, rebouchage des murs de pierre." },
+      { t: "Des rats sous un pavillon du Vert-Galant", x: "Traitement des galeries, grilles sur les soupiraux." },
+      { t: "Des mulots dans un garage en lisière du bois de la Tussion", x: "Pièges, garage et combles fermés avant l’hiver." },
+      { t: "Des rongeurs dans un immeuble de la Fontaine Mallet", x: "Traitement de la cave et du local à poubelles avec le bailleur." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Villepinte",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Sevran](/deratisation/sevran), [Aulnay-sous-Bois](/deratisation/aulnay-sous-bois), [Le Blanc-Mesnil](/deratisation/le-blanc-mesnil). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Villepinte ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les zones d’activité de Villepinte attirent-elles les rats ?", a: "Entrepôts, quais et restauration leur offrent nourriture et abri : un plan de postes suivi, avec registre, et des bas de portes fermés." },
+    { q: "Le bois de la Tussion amène-t-il des rongeurs ?", a: "À l’automne, mulots et souris gagnent les maisons de lisière : fermer garages, combles et passages de tuyaux avant l’hiver." },
+    { q: "Je suis propriétaire : qui paie ?", a: "Vous, pour la maison et le jardin. En copropriété, le syndic pour les parties communes." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Villepinte ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93078', "Villepinte"), insee93('93078', "Villepinte"),  wiki93("Villepinte (Seine-Saint-Denis)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Stains (30/11/2026) ──
+REFONTE_DERATISATION['stains'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "Notre-Dame-de-l’Assomption au cœur de Stains-Village, la place Marcel-Pointet et ses immeubles de brique, le porche du château de la Motte, les immeubles du Moulin-Neuf et la mairie dans les écuries de l’ancien château : à Stains, ville de logement social et de cité-jardin, les rongeurs circulent entre sous-sols et jardins. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Stains (93240) : Stains-Village, cité-jardin, Clos Saint-Lazare, Allende et Moulin-Neuf",
+    paras: [
+      "À 14 km du centre de Paris, Stains compte **41 388 habitants** (Insee, 2023), **15 260 logements** et **14 355 ménages** ; à peine **26,7 %** des ménages sont propriétaires. Près de trois foyers sur quatre louent : la dératisation se décide surtout avec le bailleur.",
+      "D’après Wikipédia, **47,1 %** des résidences principales étaient des HLM en 2016, réparties entre huit bailleurs, et **70,4 %** des logements des appartements. Du **Moulin-Neuf** au **Clos Saint-Lazare** et à **Allende**, chaque période se lit dans les ensembles ; la **cité-jardin** et **Stains-Village** gardent pavillons et maisons anciennes. Pour une société de dératisation : sous-sols, vide-ordures et jardins.",
+      "Nos techniciens rejoignent Stains depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** répond en **urgence**, le soir et le week-end, sans majoration.",
+      "Pour la même ville : [punaises de lit à Stains](/punaises-de-lit/stains). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "41 388", texte: "habitants (Insee, 2023), code postal 93240.", source: insee93('93072', "Stains") },
+    { valeur: "26,7 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, c’est au bailleur de faire dératiser.", source: insee93('93072', "Stains") },
+    { valeur: "47,1 %", texte: "des résidences principales étaient des HLM en 2016 (Wikipédia) : caves et vide-ordures se traitent avec le bailleur.", source: wiki93("Stains", "logement") },
+    { valeur: "456", texte: "pavillons avec jardin dans la cité-jardin bâtie de 1921 à 1933 (Wikipédia) : des jardins mitoyens à traiter ensemble.", source: wiki93("Stains", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Stains : la ville quartier par quartier",
+    intro: "De quartier en quartier, Stains change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La cité-jardin et la place Marcel-Pointet", texte: "Au centre de la **cité-jardin**, la **place Marcel-Pointet** est bordée d’immeubles de brique à loggias. Bâtie entre 1921 et 1933 sur le parc de l’ancien château, la cité réunit 456 pavillons avec jardin et 19 immeubles. Jardins mitoyens et composts : quand un voisin a des rats, nous contrôlons les parcelles qui l’entourent. Voir [rat dans le compost](/blog/rat-compost).", photo: { src: '/villes/stains/marcel-pointet.jpg', alt: "L’immeuble de brique de la place Marcel-Pointet, dans la cité-jardin de Stains", legende: "La **cité-jardin** : jardins mitoyens, traitement d’ensemble.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Immeuble_2_Place_Marcel_Pointet_-_Stains_(FR93)_-_2022-08-15_-_1.jpg" } },
+      { nom: "Stains-Village et Notre-Dame-de-l’Assomption", texte: "Consacrée en **1560**, l’**église Notre-Dame-de-l’Assomption** marque **Stains-Village**, le centre historique. Maisons anciennes et petits immeubles y ont caves et murs de pierre : la souris passe par les joints, que nous rebouchons après la pose de pièges.", photo: { src: '/villes/stains/notre-dame.jpg', alt: "La façade blanche de l’église Notre-Dame-de-l’Assomption de Stains", legende: "**Stains-Village** : maisons anciennes, joints à reboucher.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Notre-Dame_Assomption_Stains_3.jpg" } },
+      { nom: "Le Moulin-Neuf", texte: "Sur ce cliché de 1959, les **trois immeubles neufs du Moulin-Neuf**, qui ont ouvert l’ère des grands ensembles stanois. Dans ces barres, caves, vide-ordures et locaux à poubelles se traitent avec le bailleur, sur tout le sous-sol, sans quoi les rats passent d’une entrée à l’autre.", photo: { src: '/villes/stains/moulin-neuf.jpg', alt: "Trois immeubles neufs du Moulin-Neuf à Stains en 1959", legende: "Le **Moulin-Neuf** : sous-sols à traiter avec le bailleur.", credit: "Ministère de la Reconstruction", licence: "CC0", page: W + "Stains_immeubles_chemin_du_Moulin_Neuf.jpg" } },
+      { nom: "Le château de la Motte", texte: "Attesté dès 1361, le **château de la Motte** a été détruit en 1819 ; seul subsiste son **porche** sculpté vers 1740, intégré depuis 2018 dans la nouvelle médiathèque. Les équipements publics se protègent comme les immeubles : locaux techniques fermés, poubelles sur socle.", photo: { src: '/villes/stains/la-motte.jpg', alt: "Le fronton sculpté du porche du château de la Motte à Stains", legende: "Le **porche de la Motte** : locaux techniques à garder fermés.", credit: "Claude Villetaneuse", licence: "CC BY-SA 3.0", page: W + "Stains_Chateau_de_la_Motte_Fronton.JPG" } },
+      { nom: "La mairie dans les anciennes écuries", texte: "Cette **carte postale des années 1920** montre la mairie installée en 1883 dans les **écuries de l’ancien château**. Le parc du château a ensuite été loti pour bâtir la cité-jardin : dans ses pavillons, le bailleur fait traiter les vides sanitaires et les jardins concernés. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/stains/mairie-1920.jpg', alt: "Carte postale ancienne de la mairie de Stains dans les années 1920", legende: "La **mairie** des années 1920 : pavillons voisins, vides sanitaires.", credit: "Scan Claude Shoshany", licence: "Domaine public", page: W + "STAINS_La_mairie.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Stains (93240) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Stains (93240) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au Clos Saint-Lazare", x: "Intervention sur tout le sous-sol avec le bailleur, vide-ordures compris." },
+      { t: "Des rats dans un jardin de la cité-jardin", x: "Traitement des terriers chez les voisins concernés, compost fermé." },
+      { t: "Des souris dans une maison de Stains-Village", x: "Pièges, rebouchage des joints de pierre." },
+      { t: "Des rongeurs dans un local à poubelles à Allende", x: "Traitement, porte et grilles d’aération vérifiées, bacs à couvercle." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Stains",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Saint-Denis](/deratisation/saint-denis), [La Courneuve](/deratisation/la-courneuve), [Épinay-sur-Seine](/deratisation/epinay-sur-seine). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Stains ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Je suis locataire HLM : qui paie la dératisation ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Pourquoi traiter plusieurs jardins de la cité-jardin à la fois ?", a: "Les jardins sont mitoyens : les rats passent d’une parcelle à l’autre. Traiter une seule maison ne suffit pas." },
+    { q: "Les vide-ordures attirent-ils les rats ?", a: "Oui, quand les sacs fuient ou que la trappe reste ouverte : le bailleur fait nettoyer et traiter le local et la colonne." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Stains ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93072', "Stains"), insee93('93072', "Stains"),  wiki93("Stains", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Neuilly-sur-Marne (30/11/2026) ──
+REFONTE_DERATISATION['neuilly-sur-marne'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_93,
+  reglement: REGLEMENT_93,
+  accroche: "L’église Saint-Baudile et son sarcophage mérovingien, l’écluse du canal de Chelles, le château Guérin devenu conservatoire, le parc de la Haute-Île et les pompes à vapeur de 1903 : à Neuilly-sur-Marne, entre la rivière et le plateau d’Avron, le surmulot suit l’eau et la souris les maisons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Neuilly-sur-Marne (93330) : bourg et Saint-Baudile, canal de Chelles, l’Avenir, Fauvettes et Haute-Île",
+    paras: [
+      "À 13 km à l’est de Paris, Neuilly-sur-Marne compte **39 800 habitants** (Insee, 2023), **16 654 logements** et **15 904 ménages** ; **40,3 %** des ménages possèdent leur logement. D’après Wikipédia, un logement sur cinq est une maison.",
+      "Le territoire est plat, sauf au nord, où il remonte vers le **plateau d’Avron**. Au sud, la **Marne** et le **canal de Chelles** bordent la commune ; le bourg ancien a été inondé par la crue de 1910, selon Wikipédia. Deux anciennes nationales se croisent au centre. Pour une société de dératisation : berges, bourg inondable, immeubles et jardins.",
+      "Nos techniciens rejoignent Neuilly-sur-Marne depuis Saint-Maurice par l’A4 et l’ex-nationale 34. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif.",
+      "Pour la même ville : [punaises de lit à Neuilly-sur-Marne](/punaises-de-lit/neuilly-sur-marne). Dans le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis) et [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis).",
+    ],
+  },
+  chiffres: [
+    { valeur: "39 800", texte: "habitants (Insee, 2023), code postal 93330.", source: insee93('93050', "Neuilly-sur-Marne") },
+    { valeur: "16 654", texte: "logements (Insee, 2023) : immeubles et pavillons, chacun avec ses points d’entrée.", source: insee93('93050', "Neuilly-sur-Marne") },
+    { valeur: "40,3 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, le bailleur fait dératiser.", source: insee93('93050', "Neuilly-sur-Marne") },
+    { valeur: "1910", texte: "crue de la Marne qui a inondé le bourg ancien (Wikipédia) : quand l’eau monte, le surmulot quitte berges et égouts.", source: wiki93("Neuilly-sur-Marne", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Neuilly-sur-Marne : la ville quartier par quartier",
+    intro: "De quartier en quartier, Neuilly-sur-Marne change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’écluse du canal de Chelles", texte: "À l’entrée du **canal de Chelles**, la **maison de l’éclusier** date du percement de la voie d’eau ; une ancienne **guinguette** de 1880 rappelle les dimanches au bord de l’eau. Le **surmulot** vit sur ces berges et remonte vers les maisons par les réseaux : regards et clapets en bon état.", photo: { src: '/villes/neuilly-sur-marne/canal-chelles.jpg', alt: "L’écluse du canal de Chelles à Neuilly-sur-Marne", legende: "Le **canal de Chelles** : berges, territoire du surmulot.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Canal_Chelles_Neuilly_Marne_3.jpg" } },
+      { nom: "Saint-Baudile et le bourg", texte: "Lors de sa restauration en 2006, l’**église Saint-Baudile** a livré un **sarcophage mérovingien**. Autour de la place, le bourg ancien, inondé en 1910, garde maisons et caves anciennes : après une crue, les rats cherchent de nouveaux abris dans les sous-sols. Rebouchage et pièges.", photo: { src: '/villes/neuilly-sur-marne/saint-baudile.jpg', alt: "L’église Saint-Baudile de Neuilly-sur-Marne", legende: "Le **bourg** : caves anciennes, exposées après une crue.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Ste_Baudile_Neuilly_Marne_23.jpg" } },
+      { nom: "Le château Guérin et le centre", texte: "Façade de brique et lucarnes : le **château Guérin** abrite le **conservatoire de musique**. Quelques maisons bourgeoises du XIXe siècle subsistent dans le centre, avec jardins et soupiraux : nous les fermons par des grilles. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/neuilly-sur-marne/chateau-guerin.jpg', alt: "Le château Guérin, conservatoire de musique de Neuilly-sur-Marne", legende: "Le **château Guérin** : maisons bourgeoises, soupiraux à griller.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Conservatoire_musique_Neuilly_Marne_2.jpg" } },
+      { nom: "Le parc de la Haute-Île", texte: "Au sud-est, le **parc départemental de la Haute-Île** longe le canal, entre étangs et prairies ; selon Wikipédia, des sites de baignade dans la Marne ont rouvert à partir de l’été 2026. Pique-niques et pain jeté aux oiseaux attirent les rats en lisière. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/neuilly-sur-marne/haute-ile.jpg', alt: "Une péniche sur le canal le long du parc de la Haute-Île à Neuilly-sur-Marne", legende: "La **Haute-Île** : étangs et pique-niques, rats en lisière.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Parc_d%C3%A9partemental_de_la_Haute-%C3%8Ele_%C3%A0_Neuilly-sur-Marne_le_25_mai_2017_-_57.jpg" } },
+      { nom: "Le square de l’Eau", texte: "Datées de **1903**, ces **pompes à vapeur** sont exposées dans le jardin de l’eau, avenue Marx-Dormoy ; elles servaient à pomper l’eau de la Marne. Autour, immeubles et résidences : caves, parkings et locaux à poubelles se traitent avec le syndic, sur tout le sous-sol.", photo: { src: '/villes/neuilly-sur-marne/pompes-farcot.jpg', alt: "Les pompes à vapeur de 1903 exposées au square de l’Eau de Neuilly-sur-Marne", legende: "Le **square de l’Eau** : immeubles voisins, sous-sols à traiter.", credit: "Poudou99", licence: "CC BY-SA 4.0", page: W + "Neuilly-sur-Marne_-_Square_de_l%27Eau_-_IMG_4734.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Neuilly-sur-Marne (93330) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Neuilly-sur-Marne (93330) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une maison du bourg après une crue", x: "Traitement, rebouchage des passages, clapet anti-retour vérifié." },
+      { t: "Des rats sous un pavillon au bord du canal", x: "Traitement des galeries, grilles sur les soupiraux, regards vérifiés." },
+      { t: "Des souris dans une maison bourgeoise du centre", x: "Pièges, colmatage des passages de tuyaux." },
+      { t: "Des rongeurs dans un immeuble de l’Avenir", x: "Traitement de la cave et du local à poubelles avec le bailleur." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Neuilly-sur-Marne",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de la Seine-Saint-Denis** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Noisy-le-Grand](/deratisation/noisy-le-grand), [Gagny](/deratisation/gagny), [Chelles](/deratisation/chelles), [Bry-sur-Marne](/deratisation/bry-sur-marne). Toutes nos villes du département : [dératisation en Seine-Saint-Denis](/deratisation/seine-saint-denis).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Neuilly-sur-Marne ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les crues de la Marne font-elles remonter les rats ?", a: "Quand l’eau monte, le surmulot quitte berges et égouts : clapets anti-retour et regards en bon état protègent les maisons du bourg." },
+    { q: "Le canal de Chelles amène-t-il des rats ?", a: "Le surmulot vit sur les berges : maisons et résidences riveraines surveillent caves, regards et composts." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Neuilly-sur-Marne ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo93('93050', "Neuilly-sur-Marne"), insee93('93050', "Neuilly-sur-Marne"),  wiki93("Neuilly-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}

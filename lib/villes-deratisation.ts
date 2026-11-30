@@ -5271,6 +5271,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Le parc Georges-Valbon amène-t-il des rats ?", "a": "Les étangs et les pique-niques attirent les rongeurs en lisière : les immeubles voisins gardent leurs caves et locaux à poubelles fermés."},
         ...FAQ_COMMUNE("à La Courneuve"),
       ]
+    },
+  {
+      "slug": "noisy-le-sec",
+      "nom": "Noisy-le-Sec",
+      "a": "à Noisy-le-Sec",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Noisy-le-Sec (93), rats et souris",
+      "description": "Rats et souris à Noisy-le-Sec : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Noisy-le-Sec descend du plateau de Romainville jusqu’au canal de l’Ourcq, coupée par les voies de la ligne de l’Est : centre-gare et mairie, cité expérimentale de Merlan, Londeau, Boissière, Haut-Goulet sur d’anciennes carrières. Le surmulot suit le canal et les talus, la souris les maisons.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges du canal de l’Ourcq",
+          "Talus des voies ferrées",
+          "Jardins des pentes du plateau",
+          "Caves des immeubles du centre"
+      ],
+      "proches": [
+          "Bobigny",
+          "Bondy",
+          "Romainville",
+          "Rosny-sous-Bois"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "trou-dans-le-jardin",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Les voies ferrées amènent-elles des rats à Noisy-le-Sec ?", "a": "Les talus servent de couloirs aux rongeurs : immeubles et maisons riverains gardent soupiraux, caves et locaux à poubelles fermés."},
+        ...FAQ_COMMUNE("à Noisy-le-Sec"),
+      ]
+    },
+  {
+      "slug": "gagny",
+      "nom": "Gagny",
+      "a": "à Gagny",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Gagny (93), rats et souris",
+      "description": "Rats et souris à Gagny : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Gagny est une ville de maisons sur coteaux : près d’un logement sur deux est un pavillon, des hauteurs traversées par l’aqueduc de la Dhuis jusqu’au canal de Chelles et à la Marne. Centre autour de la place Foch, Maison-Blanche, le Chénay : rats et souris vivent au jardin et sous les maisons.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins et vides sanitaires des pavillons",
+          "Abords des gares du RER E",
+          "Bords du canal de Chelles",
+          "Caves des immeubles du centre"
+      ],
+      "proches": [
+          "Villemomble",
+          "Montfermeil",
+          "Neuilly-sur-Marne",
+          "Chelles"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Pourquoi des rats dans les jardins de Gagny ?", "a": "Composts, tas de bois et vides sanitaires leur offrent abri et nourriture : bacs fermés, grilles sur les soupiraux et traitement des terriers."},
+        ...FAQ_COMMUNE("à Gagny"),
+      ]
+    },
+  {
+      "slug": "villepinte",
+      "nom": "Villepinte",
+      "a": "à Villepinte",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Villepinte (93), rats et souris",
+      "description": "Rats et souris à Villepinte : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Villepinte, ancienne commune agricole de la plaine de France, mêle Vieux Pays, lotissements du Vert-Galant, quartiers d’immeubles et, au nord, le parc d’activités Paris-Nord 2, le parc des expositions et le parc du Sausset. Le rat suit les vallons et les zones d’activité, la souris les pavillons.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons du Vert-Galant",
+          "Entrepôts et parc d’activités Paris-Nord 2",
+          "Lisière du parc du Sausset et du bois de la Tussion",
+          "Sous-sols des quartiers d’immeubles"
+      ],
+      "proches": [
+          "Tremblay-en-France",
+          "Sevran",
+          "Aulnay-sous-Bois",
+          "Le Blanc-Mesnil"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "restaurant-plan-lutte-nuisibles",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "Les zones d’activité de Villepinte attirent-elles les rats ?", "a": "Entrepôts, quais de chargement et restauration leur offrent nourriture et abri : plan de postes suivi et bas de portes fermés."},
+        ...FAQ_COMMUNE("à Villepinte"),
+      ]
+    },
+  {
+      "slug": "stains",
+      "nom": "Stains",
+      "a": "à Stains",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Stains (93), rats et souris",
+      "description": "Rats et souris à Stains : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Stains, où près d’une résidence principale sur deux est un logement social, mêle Stains-Village, la cité-jardin bâtie de 1921 à 1933, le Clos Saint-Lazare, Allende et le Moulin-Neuf. Les rongeurs circulent par les sous-sols des ensembles et les jardins des pavillons.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Sous-sols des grands ensembles",
+          "Jardins de la cité-jardin",
+          "Caves de Stains-Village",
+          "Locaux à poubelles des résidences"
+      ],
+      "proches": [
+          "Saint-Denis",
+          "La Courneuve",
+          "Pierrefitte-sur-Seine",
+          "Garges-lès-Gonesse"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-compost",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Je suis locataire HLM à Stains : qui paie la dératisation ?", "a": "Le bailleur, tenu de fournir un logement exempt de nuisibles : prévenez-le par écrit, photos à l’appui."},
+        ...FAQ_COMMUNE("à Stains"),
+      ]
+    },
+  {
+      "slug": "neuilly-sur-marne",
+      "nom": "Neuilly-sur-Marne",
+      "a": "à Neuilly-sur-Marne",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Neuilly-sur-Marne (93), rats et souris",
+      "description": "Rats et souris à Neuilly-sur-Marne : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Neuilly-sur-Marne, bordée au sud par la Marne et le canal de Chelles, remonte au nord vers le plateau d’Avron : bourg ancien autour de Saint-Baudile, l’Avenir, les Fauvettes, parc de la Haute-Île. Le surmulot suit la rivière, la souris les maisons et les immeubles.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Marne et du canal de Chelles",
+          "Bourg ancien inondable",
+          "Caves et parkings des immeubles",
+          "Jardins des pavillons"
+      ],
+      "proches": [
+          "Noisy-le-Grand",
+          "Gagny",
+          "Neuilly-Plaisance",
+          "Chelles"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "Les crues de la Marne font-elles remonter les rats ?", "a": "Quand le niveau monte, le surmulot quitte berges et égouts : clapets anti-retour et regards en bon état protègent les maisons du bourg."},
+        ...FAQ_COMMUNE("à Neuilly-sur-Marne"),
+      ]
     }
 ]
 
