@@ -3434,6 +3434,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "villepinte",
+      "nom": "Villepinte",
+      "a": "à Villepinte",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Villepinte (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Villepinte : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Villepinte, au cœur de la plaine de France, est pour moitié pavillonnaire : lotissements des années 1920 au Vert-Galant et à Bellevue, Vieux Pays autour du Château rouge, résidences HLM au sud, parc du Sausset et parc des expositions au nord, trois gares du RER B.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Tremblay-en-France",
+          "Aulnay-sous-Bois",
+          "Sevran",
+          "Vaujours"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Villepinte, traitez-vous les pavillons du Vert-Galant ?", "a": "Oui : chaque chambre est inspectée, et seules celles où l’insecte est présent sont traitées, au froid ou à la vapeur."},
+        ...FAQ_COMMUNE("à Villepinte"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

@@ -190,4 +190,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'la-courneuve': { src: '/mairies/la-courneuve.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_La_Courneuve_(FR93)_-_2021-12-18_-_1.jpg" },
   'noisy-le-sec': { src: '/mairies/noisy-le-sec.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Noisy_Sec_14.jpg" },
   'gagny': { src: '/mairies/gagny.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Gagny_4.jpg" },
+  'villepinte': { src: '/mairies/villepinte.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Villepinte_Seine_St_Denis_2.jpg" },
 }
