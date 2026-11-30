@@ -4275,6 +4275,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "villiers-le-bel",
+      "nom": "Villiers-le-Bel",
+      "a": "à Villiers-le-Bel",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Villiers-le-Bel (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Villiers-le-Bel : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Villiers-le-Bel, ancien village du Pays de France autour de l’église Saint-Didier, s’est couvert de lotissements dans les années 1920 puis de grands ensembles comme les Carreaux à la fin des années 1950, avec des champs qui commencent au nord de la commune.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Sarcelles",
+          "Gonesse",
+          "Arnouville",
+          "Écouen"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-reviennent-apres-traitement",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Villiers-le-Bel, traitez-vous les immeubles des Carreaux ?", "a": "Oui : le logement signalé est traité, et les appartements voisins sont contrôlés le même jour avec le bailleur."},
+        ...FAQ_COMMUNE("à Villiers-le-Bel"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
