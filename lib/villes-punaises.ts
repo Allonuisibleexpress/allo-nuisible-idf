@@ -4710,6 +4710,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "jouy-le-moutier",
+      "nom": "Jouy-le-Moutier",
+      "a": "à Jouy-le-Moutier",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Jouy-le-Moutier (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Jouy-le-Moutier : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Jouy-le-Moutier, sur la rive droite de l’Oise au pied de l’Hautil, réunit un vieux village, quatre hameaux (Vincourt, Glatigny, Jouy-la-Fontaine, Écancourt) et les quartiers pavillonnaires de la ville nouvelle de Cergy-Pontoise.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec douze mois de garantie."
+      ],
+      "proches": [
+          "Cergy",
+          "Éragny-sur-Oise",
+          "Conflans-Sainte-Honorine",
+          "Osny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Jouy-le-Moutier, intervenez-vous dans les hameaux comme dans la ville nouvelle ?", "a": "Oui : maisons anciennes de Vincourt, Glatigny, Jouy-la-Fontaine ou Écancourt comme pavillons récents, toutes les chambres sont visitées."},
+        ...FAQ_COMMUNE("à Jouy-le-Moutier"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

@@ -227,4 +227,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'eragny-sur-oise': { src: '/mairies/eragny-sur-oise.jpg', credit: 'Chatsam', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:%C3%89ragny-sur-Oise_mairie.JPG' },
   'soisy-sous-montmorency': { src: '/mairies/soisy-sous-montmorency.jpg', credit: 'Clicsouris', licence: 'CC BY-SA 2.5', page: 'https://commons.wikimedia.org/wiki/File:Soisy-sous-Montmorency_-_Hotel-de-Ville.jpg' },
   'osny': { src: '/mairies/osny.jpg', credit: 'P.poschadel', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Osny_(95),_ch%C3%A2teau_de_Grouchy,_fa%C3%A7ade_m%C3%A9ridionale.jpg' },
+  'jouy-le-moutier': { src: '/mairies/jouy-le-moutier.jpg', credit: 'P.poschadel', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Jouy-le-Moutier_(95),_mairie,_Grande_rue.jpg' },
 }
