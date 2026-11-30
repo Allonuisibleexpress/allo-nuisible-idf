@@ -4797,6 +4797,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "domont",
+      "nom": "Domont",
+      "a": "à Domont",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Domont (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Domont : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Domont, sur le versant nord-est du plateau de la forêt de Montmorency, descend du fort vers la gare et la plaine de France : vieux village autour de l’église du XIIe siècle, petits immeubles des années 1960 et 1970, « nouveaux villages » et lotissements.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec douze mois de garantie."
+      ],
+      "proches": [
+          "Montmorency",
+          "Sarcelles",
+          "Saint-Gratien",
+          "Deuil-la-Barre"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Domont, intervenez-vous dans le Haut Domont comme près de la gare ?", "a": "Oui : pavillons adossés à la forêt, maisons du vieux village et immeubles du Bas Domont, avec contrôle des voisins en collectif."},
+        ...FAQ_COMMUNE("à Domont"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
