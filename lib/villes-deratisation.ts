@@ -4921,6 +4921,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Le Loing amène-t-il des rats à Nemours ?", "a": "Le surmulot vit sur les berges et circule par les égouts : les caves du centre, proches de la rivière, sont les plus exposées après une crue."},
         ...FAQ_COMMUNE("à Nemours"),
       ]
+    },
+  {
+      "slug": "saint-denis",
+      "nom": "Saint-Denis",
+      "a": "à Saint-Denis",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Saint-Denis (93), rats et souris",
+      "description": "Rats et souris à Saint-Denis : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Saint-Denis, réunie avec Pierrefitte-sur-Seine depuis 2025, est la commune la plus peuplée du département : centre historique autour de la basilique, grand marché, canal Saint-Denis et Plaine rebâtie autour du Stade de France. Le surmulot suit le canal et les réseaux, la souris les immeubles anciens.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Halle du marché et commerces de bouche",
+          "Berges du canal Saint-Denis",
+          "Caves des immeubles anciens du centre",
+          "Sous-sols des grands ensembles"
+      ],
+      "proches": [
+          "Aubervilliers",
+          "Épinay-sur-Seine",
+          "Saint-Ouen-sur-Seine",
+          "La Courneuve"
+      ],
+      "guides": [
+          "restaurant-plan-lutte-nuisibles",
+          "rat-mode-de-vie",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Le marché de Saint-Denis attire-t-il les rats ?", "a": "Les déchets alimentaires laissés après le marché les nourrissent : les immeubles voisins gardent leurs locaux à poubelles fermés et leurs caves bien bouchées."},
+        ...FAQ_COMMUNE("à Saint-Denis"),
+      ]
+    },
+  {
+      "slug": "aubervilliers",
+      "nom": "Aubervilliers",
+      "a": "à Aubervilliers",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Aubervilliers (93), rats et souris",
+      "description": "Rats et souris à Aubervilliers : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Aubervilliers, dans la Plaine Saint-Denis, est l’une des villes les plus denses du département : centre ancien autour de Notre-Dame-des-Vertus, cités des Quatre-Chemins et de la Maladrerie, canal Saint-Denis et nouveaux quartiers du campus Condorcet. Le rat suit le canal et les égouts, la souris les immeubles anciens.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges du canal Saint-Denis",
+          "Caves des immeubles anciens du centre",
+          "Sous-sols des grands ensembles",
+          "Entrepôts et commerces de gros"
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Pantin",
+          "La Courneuve",
+          "Paris 19e"
+      ],
+      "guides": [
+          "rat-dans-les-murs-cloisons",
+          "restaurant-plan-lutte-nuisibles",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Le canal Saint-Denis amène-t-il des rats à Aubervilliers ?", "a": "Le surmulot vit près de l’eau et circule par les égouts : les immeubles et entrepôts riverains du canal surveillent caves, regards et quais."},
+        ...FAQ_COMMUNE("à Aubervilliers"),
+      ]
+    },
+  {
+      "slug": "noisy-le-grand",
+      "nom": "Noisy-le-Grand",
+      "a": "à Noisy-le-Grand",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Noisy-le-Grand (93), rats et souris",
+      "description": "Rats et souris à Noisy-le-Grand : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Noisy-le-Grand, sur la rive gauche de la Marne, mêle un centre ancien pavillonnaire, les quartiers de la ville nouvelle autour du Mont d’Est et du Pavé-Neuf, et au sud le bois Saint-Martin. Le surmulot suit la Marne et les réseaux, la souris et le mulot passent des bois et des jardins aux maisons.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Marne",
+          "Jardins des quartiers pavillonnaires",
+          "Parkings et dalle du Mont d’Est",
+          "Lisière du bois Saint-Martin"
+      ],
+      "proches": [
+          "Bry-sur-Marne",
+          "Champigny-sur-Marne",
+          "Villiers-sur-Marne",
+          "Gournay-sur-Marne"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles"
+      ],
+      "faq": [
+        {"q": "La Marne amène-t-elle des rats à Noisy-le-Grand ?", "a": "Le surmulot vit sur les berges et circule par les égouts : maisons et résidences proches de la rivière surveillent caves, regards et composts."},
+        ...FAQ_COMMUNE("à Noisy-le-Grand"),
+      ]
+    },
+  {
+      "slug": "drancy",
+      "nom": "Drancy",
+      "a": "à Drancy",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation à Drancy (93), rats et souris",
+      "description": "Rats et souris à Drancy : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Drancy partage ses logements entre immeubles et maisons, pavillons en meulière et premières cités-jardins des années 1920, du Vieux Drancy aux quartiers de l’Économie et du Village Parisien. La Molette, ruisseau busé, coule désormais sous la ville ; le rat suit les réseaux, la souris les maisons.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins et vides sanitaires des pavillons",
+          "Caves et parkings des immeubles",
+          "Abords du parc de Ladoucette",
+          "Talus de la voie ferrée"
+      ],
+      "proches": [
+          "Bobigny",
+          "Le Blanc-Mesnil",
+          "Le Bourget",
+          "La Courneuve"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Pourquoi des rats sous les pavillons de Drancy ?", "a": "Vides sanitaires, abris de jardin et composts leur offrent abri et nourriture : le traitement des galeries va avec la pose de grilles sur les soupiraux."},
+        ...FAQ_COMMUNE("à Drancy"),
+      ]
+    },
+  {
+      "slug": "le-blanc-mesnil",
+      "nom": "Le Blanc-Mesnil",
+      "a": "au Blanc-Mesnil",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Dératisation au Blanc-Mesnil (93), rats et souris",
+      "description": "Rats et souris au Blanc-Mesnil : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Le Blanc-Mesnil, entre le Stade de France et Roissy, loge près de quatre habitants sur dix en maison : Vieux Pays autour de son étang, grands ensembles du nord, pavillons du centre et du sud, ancien secteur industriel de la Molette. Le rat suit les vallées de la Morée et de la Molette, la souris les maisons.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des quartiers pavillonnaires",
+          "Caves des grands ensembles du nord",
+          "Secteur de la Molette",
+          "Talus de la voie ferrée"
+      ],
+      "proches": [
+          "Drancy",
+          "Aulnay-sous-Bois",
+          "Le Bourget",
+          "Dugny"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Les pavillons du Blanc-Mesnil sont-ils exposés aux rats ?", "a": "Jardins, composts et vides sanitaires attirent rats et souris : bacs fermés, grilles sur les soupiraux et traitement des terriers."},
+        ...FAQ_COMMUNE("au Blanc-Mesnil"),
+      ]
     }
 ]
 
