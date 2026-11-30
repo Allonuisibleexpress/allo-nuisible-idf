@@ -2854,6 +2854,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "nemours",
+      "nom": "Nemours",
+      "a": "à Nemours",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Nemours (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Nemours : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nemours, ville-centre de la vallée du Loing au sud de la Seine-et-Marne, mêle le centre historique autour du château et de l’église Saint-Jean-Baptiste, les quais du Loing et le grand ensemble du Mont Saint-Martin.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Pierre-lès-Nemours",
+          "Bagneaux-sur-Loing",
+          "Darvault",
+          "Poligny"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "cryogenie-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Nemours, après la crue de 2016, l’humidité attire-t-elle les punaises de lit ?", "a": "Non : la punaise de lit dépend du sang humain, pas de l’humidité. Elle arrive par les bagages, les meubles ou les visiteurs."},
+        ...FAQ_COMMUNE("à Nemours"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

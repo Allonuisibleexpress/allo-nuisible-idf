@@ -177,4 +177,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'vaires-sur-marne': { src: '/mairies/vaires-sur-marne.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Vaires-sur-Marne_(FR77)_-_2022-10-16_-_1.jpg" },
   'avon': { src: '/mairies/avon.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Avon_Seine_Marne_1.jpg" },
   'claye-souilly': { src: '/mairies/claye-souilly.jpg', credit: "Pline", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Town_Hall_of_Claye-Souilly_P1050530.JPG" },
+  'nemours': { src: '/mairies/nemours.jpg', credit: "Thor19", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Nemours_Mairie.JPG" },
 }
