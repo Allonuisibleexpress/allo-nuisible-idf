@@ -2535,6 +2535,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "moissy-cramayel",
+      "nom": "Moissy-Cramayel",
+      "a": "à Moissy-Cramayel",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Moissy-Cramayel (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Moissy-Cramayel : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Moissy-Cramayel, commune de la ville nouvelle de Sénart, associe un vieux bourg autour de son église, des quartiers pavillonnaires et des résidences comme Lugny et les Marronniers, à deux pas de la gare de Lieusaint-Moissy.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Lieusaint",
+          "Savigny-le-Temple",
+          "Combs-la-Ville",
+          "Réau"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Lugny ou aux Marronniers, faut-il traiter les voisins ?", "a": "Si l’insecte est présent chez eux, oui : nous les inspectons et le bailleur organise un traitement commun."},
+        ...FAQ_COMMUNE("à Moissy-Cramayel"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
