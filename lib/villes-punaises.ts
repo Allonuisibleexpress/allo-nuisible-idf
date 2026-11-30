@@ -3695,6 +3695,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "les-lilas",
+      "nom": "Les Lilas",
+      "a": "aux Lilas",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit aux Lilas (93) : cryogénie, vapeur",
+      "description": "Punaises de lit aux Lilas : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Les Lilas, sur la colline de Belleville aux portes de Paris, loge près de 19 000 habitants au km² : lotissement en étoile autour de la place du Général-de-Gaulle, petits immeubles, passages et maisons de ville, théâtre du Garde-Chasse et ligne 11 du métro.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Le Pré-Saint-Gervais",
+          "Romainville",
+          "Bagnolet",
+          "Pantin"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun"
+      ],
+      "faq": [
+        {"q": "Aux Lilas, intervenez-vous dans les petits immeubles anciens ?", "a": "Oui : l’appartement signalé est traité au froid ou à la vapeur, et les logements qui partagent ses murs sont contrôlés avec l’accord du syndic."},
+        ...FAQ_COMMUNE("aux Lilas"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
