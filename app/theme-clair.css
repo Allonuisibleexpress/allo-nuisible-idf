@@ -23,6 +23,7 @@
 .theme-clair nav[style*="position:fixed"],
 .theme-clair .nav-scrolled { background: rgba(255,255,255,0.94) !important; border-bottom-color: rgba(0,0,0,0.08) !important; box-shadow: 0 2px 14px rgba(0,0,0,0.05); }
 .theme-clair img[src*="logo-transparent"] { content: url(/logo-clair.png); }
+.theme-clair img[src*="logo-transparent-nav"] { content: url(/logo-clair-nav.png); }
 
 /* Cartes et bordures translucides blanches → gris très léger */
 .theme-clair [style*="background:rgba(255,255,255,0.0"],

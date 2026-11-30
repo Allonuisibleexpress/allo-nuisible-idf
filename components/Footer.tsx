@@ -59,7 +59,7 @@ export default function Footer() {
           {/* Brand column */}
           <div className="sm:col-span-2 lg:col-span-1 space-y-5">
             <Image
-              src="/logo-transparent.png"
+              src="/logo-transparent-nav.png"
               alt="Allo Nuisible IDF"
               width={180}
               height={64}

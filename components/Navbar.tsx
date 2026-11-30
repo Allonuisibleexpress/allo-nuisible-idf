@@ -151,7 +151,7 @@ export default function Navbar() {
             aria-label="Allo Nuisible - Accueil"
           >
             <Image
-              src="/logo-transparent.png"
+              src="/logo-transparent-nav.png"
               alt="Allo Nuisible IDF"
               width={130}
               height={44}
@@ -291,7 +291,7 @@ export default function Navbar() {
             borderBottom: '1px solid rgba(255,255,255,0.07)',
             flexShrink: 0,
           }}>
-            <Image src="/logo-transparent.png" alt="Allo Nuisible IDF" width={110} height={36} className="object-contain" priority />
+            <Image src="/logo-transparent-nav.png" alt="Allo Nuisible IDF" width={110} height={36} className="object-contain" priority />
             <button onClick={() => setMenuOpen(false)} style={{
               width: 36, height: 36, borderRadius: 8,
               background: 'rgba(255,255,255,0.06)',
