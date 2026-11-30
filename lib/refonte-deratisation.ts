@@ -16583,3 +16583,363 @@ REFONTE_DERATISATION['jouy-le-moutier'] = {
   ],
   sources: [geo95('95323', "Jouy-le-Moutier"), insee95('95323', "Jouy-le-Moutier"),  wiki95("Jouy-le-Moutier", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Saint-Leu-la-Forêt (30/11/2026) ──
+REFONTE_DERATISATION['saint-leu-la-foret'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher-tour et le tympan en mosaïque de Saint-Leu-Saint-Gilles, la grille de la Chaumette, la gare à colombages des années 1920 et la route forestière du Val Soutoureux : à Saint-Leu-la-Forêt, lérots, mulots et souris descendent de la forêt vers les maisons, le rat suit les réseaux de la plaine. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Saint-Leu-la-Forêt (95320) : centre, gare, la Chaumette, la Châtaigneraie et lisière de la forêt",
+    paras: [
+      "Sur 526 hectares, dont **146 de forêt**, Saint-Leu-la-Forêt compte **16 138 habitants** (Insee, 2023), **6 881 ménages** et **7 390 logements** ; **71,4 %** des ménages sont propriétaires.",
+      "La commune grimpe de **65 mètres** dans la plaine à **170 mètres** à la Châtaigneraie et **190 mètres** en forêt, précise Wikipédia. Des **sentes** parcourent la ville entre les jardins, souvenir d’un passé viticole et maraîcher. Pour une société de dératisation : lisière, jardins, combles.",
+      "Nos techniciens rejoignent Saint-Leu-la-Forêt depuis Saint-Maurice par l’A86 et l’A115. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Saint-Leu-la-Forêt](/punaises-de-lit/saint-leu-la-foret). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "16 138", texte: "habitants (Insee, 2023), code postal 95320.", source: insee95('95563', "Saint-Leu-la-Forêt") },
+    { valeur: "71,4 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95563', "Saint-Leu-la-Forêt") },
+    { valeur: "146 ha", texte: "de forêt sur les 526 de la commune (Wikipédia) : les maisons des hauteurs touchent les bois.", source: wiki95("Saint-Leu-la-Forêt", "géologie et relief") },
+    { valeur: "59,8 %", texte: "des logements sont des maisons (Wikipédia) : jardins, garages et combles.", source: wiki95("Saint-Leu-la-Forêt", "habitat et logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Saint-Leu-la-Forêt : la ville quartier par quartier",
+    intro: "De quartier en quartier, Saint-Leu-la-Forêt change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le clocher de Saint-Leu-Saint-Gilles", texte: "Édifiée en **1851**, l’église inspirée des basiliques italiennes a un **clocher-tour** détaché. Autour, maisons anciennes du centre aux caves et greniers : souris et lérots y circulent, que nous piégeons avant de reboucher.", photo: { src: '/villes/saint-leu-la-foret/clocher.jpg', alt: "Le clocher-tour à horloge de l’église Saint-Leu-Saint-Gilles", legende: "Le **centre** : caves et greniers.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Saint-Leu-la-Foret_-_Clocher_de_l_eglise_Saint-Leu-Saint-Gilles.jpg" } },
+      { nom: "Le tympan en mosaïque", texte: "Le **tympan** garni de mosaïque marque le début de l’avenue de la Gare. Commerces et restaurants de l’avenue ont réserves et cours : plan de postes, registre et attestation pour chaque établissement.", photo: { src: '/villes/saint-leu-la-foret/tympan.jpg', alt: "Le tympan en mosaïque du portail de l’église de Saint-Leu-la-Forêt", legende: "L’**avenue de la Gare** : réserves et cours.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Saint-Leu-la-Foret_-_Tympan_central_de_l_eglise_Saint-Leu-Saint-Gilles.jpg" } },
+      { nom: "La grille de la Chaumette", texte: "Derrière sa grille, le **château de la Chaumette**, de 1869, occupe l’ancien hameau. Les grandes propriétés du quartier ont parcs, dépendances et tas de bois : abris recherchés par mulots et rats.", photo: { src: '/villes/saint-leu-la-foret/chaumette.jpg', alt: "La grille de fer forgé du château de la Chaumette", legende: "La **Chaumette** : parcs et dépendances.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Saint-Leu-la-Foret_-_Grille_du_chateau_de_la_Chaumette.jpg" } },
+      { nom: "La gare des années 1920", texte: "Le **bâtiment-voyageurs** de 1923, à pignon et horloge. Talus ferroviaires et friches voisines servent de couloirs aux rongeurs : les maisons riveraines ferment composts et soupiraux.", photo: { src: '/villes/saint-leu-la-foret/gare.jpg', alt: "Carte postale de la gare de Saint-Leu-la-Forêt", legende: "La **gare** : talus et friches.", credit: "Scanné par Claude_villetaneuse", licence: "Domaine public", page: W + "Photo-Editions_14_-_ST-LEU-LA-FORET_-_La_Gare.JPG" } },
+      { nom: "La forêt de Montmorency", texte: "La route du **Val Soutoureux** s’enfonce dans la forêt. Châtaignes et glands nourrissent lérots et mulots, qui gagnent à l’automne les combles et garages des maisons des hauteurs. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/saint-leu-la-foret/foret.jpg', alt: "La route du Val Soutoureux dans la forêt de Montmorency", legende: "La **forêt** : lérots et mulots à l’automne.", credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: W + "Saint-Leu-la-For%C3%AAt_(95),_route_du_Val_Soutoureux,_for%C3%AAt_de_Montmorency.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Saint-Leu-la-Forêt (95320) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Saint-Leu-la-Forêt (95320) : les situations que nous traitons",
+    cas: [
+      { t: "Des lérots dans les combles d’une maison de la Châtaigneraie", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des mulots dans un garage en lisière", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Des souris dans une maison le long d’une sente", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Des rats dans les caves d’un immeuble près de la gare", x: "Traitement du sous-sol avec le syndic." },
+      { t: "Un restaurant de l’avenue de la Gare", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Saint-Leu-la-Forêt",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Taverny](/deratisation/taverny), [Ermont](/deratisation/ermont). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Saint-Leu-la-Forêt ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt amène-t-elle des rongeurs à Saint-Leu-la-Forêt ?", a: "À l’automne, lérots, mulots et souris quittent les bois : les maisons des hauteurs ferment combles, garages et soupiraux." },
+    { q: "J’entends courir dans mes combles la nuit : souris ou lérot ?", a: "Le lérot est nocturne et bruyant, surtout à l’automne ; une photo des crottes nous permet de trancher avant de venir." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Saint-Leu-la-Forêt ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95563', "Saint-Leu-la-Forêt"), insee95('95563', "Saint-Leu-la-Forêt"),  wiki95("Saint-Leu-la-Forêt", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Vauréal (30/11/2026) ──
+REFONTE_DERATISATION['vaureal'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Notre-Dame-de-l’Assomption dans la verdure, l’allée couverte néolithique, la rue de l’Église, la rue des Marais au pied du coteau et les péniches sur l’Oise : à Vauréal, le surmulot suit la rivière vers les caves du Village, mulots et souris descendent des coteaux boisés vers les pavillons du plateau. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Vauréal (95490) : Village, Toupets, Boulingrin, Moissons, Cœur de ville et bords de l’Oise",
+    paras: [
+      "Sur 3,46 km², Vauréal compte **16 079 habitants** (Insee, 2023), **6 137 ménages** et **6 493 logements** ; **66,2 %** des ménages sont propriétaires.",
+      "Wikipédia décrit deux parties : le **Village**, au bord de l’**Oise**, séparé par des coteaux boisés de l’urbanisation du **plateau**, où se succèdent les Toupets, les Longues-Terres, la Siaule, les Groues, le Boulingrin, l’Allée Couverte, les Moissons et les Sablons. En 2019, **65,2 %** des logements étaient des maisons.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Vauréal par la route. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Vauréal](/punaises-de-lit/vaureal). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "16 079", texte: "habitants (Insee, 2023), code postal 95490.", source: insee95('95637', "Vauréal") },
+    { valeur: "66,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95637', "Vauréal") },
+    { valeur: "65,2 %", texte: "des logements sont des maisons (Wikipédia) : jardins et vides sanitaires.", source: wiki95("Vauréal", "habitat et logement") },
+    { valeur: "1984", texte: "aménagement du premier quartier du plateau, les Toupets (Wikipédia).", source: wiki95("Vauréal", "la ville nouvelle") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Vauréal : la ville quartier par quartier",
+    intro: "De quartier en quartier, Vauréal change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Notre-Dame-de-l’Assomption", texte: "De style gothique flamboyant, l’**église** a été dédicacée en **1561**. Les maisons de pierre du Village, autour, ont caves et greniers : souris et lérots y trouvent abri, que nous piégeons avant de reboucher.", photo: { src: '/villes/vaureal/eglise.jpg', alt: "L’église Notre-Dame-de-l’Assomption de Vauréal dans la verdure", legende: "Le **Village** : caves et greniers.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Vaur%C3%A9al_(95),_%C3%A9glise_Notre-Dame-de-l%27Assomption,_rue_Nationale_-_rue_de_l%27%C3%89glise.jpg" } },
+      { nom: "L’allée couverte", texte: "Au rebord du plateau, à l’orée d’un bois, l’**allée couverte** néolithique est classée depuis 1969. Le bois voisin abrite mulots et campagnols : les pavillons du quartier de l’Allée Couverte ferment garages et soupiraux à l’automne.", photo: { src: '/villes/vaureal/allee-couverte.jpg', alt: "Les dalles de l’allée couverte néolithique de Vauréal", legende: "L’**Allée Couverte** : lisière de bois.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Vaur%C3%A9al_(95),_all%C3%A9e_couverte_du_cimeti%C3%A8re_aux_Anglais_2.jpg" } },
+      { nom: "La rue de l’Église", texte: "Une **maison de pierre** coiffée de tuiles rappelle le passé viticole. Murs épais, granges et dépendances : la souris passe par les joints, le rat par les jardins. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/vaureal/rue-eglise.jpg', alt: "Maison ancienne en pierre, rue de l’Église à Vauréal", legende: "La **rue de l’Église** : granges et dépendances.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Vaur%C3%A9al_(95),_rue_de_l%27%C3%89glise.jpg" } },
+      { nom: "La rue des Marais", texte: "Au pied du coteau boisé, la **rue des Marais** et ses maisons mitoyennes. Le nom rappelle des terrains humides : caves et vides sanitaires y sont à surveiller, et les voisins se traitent ensemble.", photo: { src: '/villes/vaureal/rue-marais.jpg', alt: "La rue des Marais au pied du coteau de Vauréal", legende: "La **rue des Marais** : caves humides, maisons mitoyennes.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Vaur%C3%A9al_(95),_rue_des_Marais.jpg" } },
+      { nom: "Les péniches sur l’Oise", texte: "Un **méandre de l’Oise** limite la commune à l’est. Le surmulot vit sur les berges boisées et remonte vers les caves du Village après une crue. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/vaureal/peniches.jpg', alt: "Un convoi de péniches sur l’Oise à Vauréal", legende: "L’**Oise** : berges et crues.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Vaur%C3%A9al_(95),_train_de_p%C3%A9niches_sur_l%27Oise.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Vauréal (95490) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Vauréal (95490) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat dans la cave d’une maison du Village", x: "Postes verrouillés, regards contrôlés." },
+      { t: "Des mulots dans un pavillon de l’Allée Couverte", x: "Pièges, garage et soupiraux refermés." },
+      { t: "Des souris dans un pavillon des Toupets", x: "Pièges, vide sanitaire refermé." },
+      { t: "Des rats au parking d’une résidence du Cœur de ville", x: "Postes verrouillés, contrôle des portes." },
+      { t: "Un commerce du Cœur de ville", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Vauréal",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Cergy](/deratisation/cergy), [Jouy-le-Moutier](/deratisation/jouy-le-moutier), [Osny](/deratisation/osny). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Vauréal ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Oise amène-t-elle des rats à Vauréal ?", a: "Le surmulot vit sur les berges et remonte après les crues : les maisons du Village surveillent caves et regards." },
+    { q: "Les coteaux boisés amènent-ils des rongeurs ?", a: "À l’automne, mulots et souris quittent les bois : les maisons voisines ferment garages, soupiraux et passages de tuyaux." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Vauréal ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95637', "Vauréal"), insee95('95637', "Vauréal"),  wiki95("Vauréal", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Domont (30/11/2026) ──
+REFONTE_DERATISATION['domont'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Sainte-Marie-Madeleine, l’ancienne mairie à fronton, la chapelle de brique des briquetiers, le parc des Coquelicots et l’étang d’Ombreval : à Domont, du fort à la plaine de France, lérots et mulots descendent de la forêt vers le Haut Domont, le rat suit étangs et rus. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Domont (95330) : Haut Domont, Bas Domont, gare, vieux village et lisière de forêt",
+    paras: [
+      "Sur 8,33 km², Domont compte **16 065 habitants** (Insee, 2023), **6 489 ménages** et **7 043 logements** ; **61,4 %** des ménages sont propriétaires.",
+      "Sur le versant nord-est du plateau de la **forêt de Montmorency**, la commune descend de **194 mètres**, au fort, à **96 mètres**, à la gare, selon Wikipédia. Trois petits rus et plusieurs étangs privés, dont celui d’Ombreval, ponctuent la ville. Pour une société de dératisation : lisière, étangs, caves des immeubles.",
+      "Nos techniciens rejoignent Domont depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Domont](/punaises-de-lit/domont). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "16 065", texte: "habitants (Insee, 2023), code postal 95330.", source: insee95('95199', "Domont") },
+    { valeur: "61,4 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95199', "Domont") },
+    { valeur: "98 m", texte: "de dénivelé entre la gare et le fort (Wikipédia) : la forêt en haut, la plaine en bas.", source: wiki95("Domont", "géologie et relief") },
+    { valeur: "1877", texte: "ouverture de la gare, qui fait grandir le village agricole (Wikipédia).", source: wiki95("Domont", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Domont : la ville quartier par quartier",
+    intro: "De quartier en quartier, Domont change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Sainte-Marie-Madeleine", texte: "Bâtie dans les **années 1150**, l’**église Sainte-Marie-Madeleine** domine le vieux village. Maisons anciennes, caves et greniers : souris et lérots y circulent, que nous piégeons avant de reboucher.", photo: { src: '/villes/domont/eglise.jpg', alt: "La façade et la rosace de l’église Sainte-Marie-Madeleine de Domont", legende: "Le **vieux village** : caves et greniers.", credit: "Clicsouris", licence: "CC BY-SA 3.0", page: W + "Domont_-_Fa%C3%A7ade_de_l%27%C3%A9glise_01.jpg" } },
+      { nom: "L’ancienne mairie", texte: "L’**ancienne mairie** de la Troisième République accueille la maison des associations. Bâtiment recevant du public : postes sécurisés, inaccessibles aux enfants, et registre des passages.", photo: { src: '/villes/domont/ancienne-mairie.jpg', alt: "L’ancienne mairie de Domont, brique et pierre", legende: "L’**ancienne mairie** : postes sécurisés.", credit: "Vuillemet François", licence: "CC BY-SA 3.0", page: W + "Ancienne_Mairie_de_Domont.jpg" } },
+      { nom: "La chapelle Saint-Pie-X", texte: "Tout en brique, la **chapelle** a été bâtie par les ouvriers des briqueteries, achevée en 1954. Autour, anciens terrains de briqueteries devenus quartiers : talus et friches servent de refuges aux rongeurs.", photo: { src: '/villes/domont/chapelle.jpg', alt: "La chapelle Saint-Pie-X de Domont en brique", legende: "Les **anciennes briqueteries** : talus et friches.", credit: "Mairie de Domont", licence: "CC BY-SA 4.0", page: W + "Chapelle_Saint-Pie_X.jpg" } },
+      { nom: "Le parc des Coquelicots", texte: "Sur huit hectares, le **parc des Coquelicots** relie le Haut et le Bas Domont. Pelouses et bosquets abritent des terriers ; les restes de pique-nique nourrissent les rats. Les immeubles voisins gardent leurs poubelles fermées.", photo: { src: '/villes/domont/parc.jpg', alt: "Allées du parc des Coquelicots à Domont", legende: "Le **parc** : terriers et restes de repas.", credit: "Mairie de Domont", licence: "CC BY-SA 4.0", page: W + "Parc_des_coquelicots.jpg" } },
+      { nom: "L’étang d’Ombreval", texte: "Privé, l’**étang d’Ombreval** est l’un des plans d’eau de la commune. Le surmulot vit au bord de l’eau : les maisons voisines surveillent regards, composts et abris de jardin. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/domont/ombreval.jpg', alt: "L’étang d’Ombreval à Domont", legende: "**Ombreval** : berges et jardins voisins.", credit: "Flowikirian", licence: "CC BY-SA 4.0", page: W + "Vu-sur-le-lac-d-ombreval.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Domont (95330) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Domont (95330) : les situations que nous traitons",
+    cas: [
+      { t: "Des lérots dans les combles d’une maison du Haut Domont", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des rats dans les caves d’un immeuble des années 1970", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Des souris dans un pavillon d’un « nouveau village »", x: "Pièges, vide sanitaire refermé." },
+      { t: "Un rat près d’un étang", x: "Terriers traités, compost fermé." },
+      { t: "Un commerce près de la gare", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Domont",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Montmorency](/deratisation/montmorency), [Sarcelles](/deratisation/sarcelles). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Domont ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt de Montmorency amène-t-elle des rongeurs à Domont ?", a: "À l’automne, lérots, mulots et souris quittent les bois pour le Haut Domont : fermer combles, garages et soupiraux." },
+    { q: "Les étangs attirent-ils les rats ?", a: "Le surmulot vit au bord de l’eau : les maisons voisines surveillent regards, composts et abris de jardin." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Domont ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95199', "Domont"), insee95('95199', "Domont"),  wiki95("Domont", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Montmagny (30/11/2026) ──
+REFONTE_DERATISATION['montmagny'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Saint-Thomas, la chapelle Sainte-Thérèse en béton, les carrières de gypse d’autrefois, le kiosque du parc de la Mairie et l’ancien séminaire : à Montmagny, au pied de la Butte-Pinson, le rat suit les rus canalisés et les sous-sols des grands ensembles, la souris les pavillons. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Montmagny (95360) : vieux village, Lévriers, Pintars, Carrières et Butte-Pinson",
+    paras: [
+      "Sur 2,91 km², Montmagny compte **15 105 habitants** (Insee, 2023), **5 521 ménages** et **5 935 logements** ; **58,5 %** des ménages sont propriétaires.",
+      "Selon Wikipédia, la commune s’incline de la **Butte-Pinson**, au nord-est, vers une plaine centrale ; l’ancien village s’est formé autour de la rue Carnot, et les grands ensembles des années 1970 occupent les **Lévriers**, les **Pintars** et les **Carrières**. Trois rus, en grande partie canalisés, la traversent.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Montmagny par l’A86 et l’A1. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Montmagny](/punaises-de-lit/montmagny). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "15 105", texte: "habitants (Insee, 2023), code postal 95360.", source: insee95('95427', "Montmagny") },
+    { valeur: "58,5 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les locataires, le bailleur fait dératiser.", source: insee95('95427', "Montmagny") },
+    { valeur: "70,5 ha", texte: "du domaine de la Butte-Pinson sur la commune, le quart de son territoire (Wikipédia).", source: wiki95("Montmagny (Val-d'Oise)", "morphologie urbaine") },
+    { valeur: "56,2 %", texte: "des logements sont des appartements (Wikipédia) : caves et locaux à poubelles.", source: wiki95("Montmagny (Val-d'Oise)", "logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Montmagny : la ville quartier par quartier",
+    intro: "De quartier en quartier, Montmagny change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Saint-Thomas", texte: "Mentionnée dès **1173**, l’**église Saint-Thomas** domine le vieux village. Maisons anciennes, caves et cours : la souris passe par les joints, le rat par les canalisations anciennes.", photo: { src: '/villes/montmagny/eglise.jpg', alt: "L’église Saint-Thomas de Montmagny", legende: "Le **vieux village** : caves et canalisations.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Thomas_-_Montmagny_(FR95)_-_2024-10-13_-_1.jpg" } },
+      { nom: "La chapelle Sainte-Thérèse", texte: "Bâtie en **béton armé** en 1926 et 1927, la **chapelle** est classée depuis 1997. Derrière, une cité pavillonnaire d’après-guerre : jardins, garages et vides sanitaires sont les entrées que nous fermons.", photo: { src: '/villes/montmagny/chapelle.jpg', alt: "La chapelle Sainte-Thérèse de Montmagny", legende: "La **cité pavillonnaire** : jardins et vides sanitaires.", credit: "Ville de Montmagny", licence: "CC BY-SA 4.0", page: W + "Chapelle_Sainte-Th%C3%A9r%C3%A8se_de_Montmagny.jpg" } },
+      { nom: "Les carrières de gypse", texte: "Au XIXe siècle, des carriers exploitaient la **pierre à plâtre** ; la Butte-Pinson est aménagée sur d’anciennes carrières remblayées. Talus et bosquets abritent des terriers : les immeubles voisins ferment soupiraux et caves. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/montmagny/carriere.jpg', alt: "Carte postale ancienne des carrières de Montmagny", legende: "Les **carrières** : talus et terriers.", credit: "Scanné par Claude Shoshany", licence: "Domaine public", page: W + "MONTMAGNY_CARRIERES.JPG" } },
+      { nom: "Le parc de la Mairie", texte: "Le **kiosque** du parc de la Mairie, sous les grands arbres. Pelouses et massifs attirent rongeurs et pigeons ; nourrir les oiseaux attire aussi les rats. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/montmagny/kiosque.jpg', alt: "Le kiosque du parc de la Mairie de Montmagny", legende: "Le **parc** : pigeons et restes de pain.", credit: "Claude Villetaneuse", licence: "CC BY-SA 3.0", page: W + "Montmagny_-_Parc_de_la_Mairie.JPG" } },
+      { nom: "L’ancien séminaire", texte: "Derrière la mairie, un **ancien rendez-vous de chasse** devenu séminaire. Les grands bâtiments anciens ont caves et combles étendus : nous y posons des postes verrouillés et contrôlons les passages de canalisations.", photo: { src: '/villes/montmagny/seminaire.jpg', alt: "La cour de l’ancien séminaire de Montmagny", legende: "L’**ancien séminaire** : caves et combles étendus.", credit: "Claude Villetaneuse", licence: "CC BY-SA 3.0", page: W + "Montmagny_-_Ancien_s%C3%A9minaire.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Montmagny (95360) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Montmagny (95360) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’un immeuble des Lévriers", x: "Traitement de tout le sous-sol avec le bailleur." },
+      { t: "Des terriers près de la Butte-Pinson", x: "Traitement des galeries, soupiraux grillagés." },
+      { t: "Des souris dans un pavillon de la rue d’Épinay", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un rat remonté par un regard près d’un ru", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montmagny",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Deuil-la-Barre](/deratisation/deuil-la-barre), [Sarcelles](/deratisation/sarcelles), [Épinay-sur-Seine](/deratisation/epinay-sur-seine), [Villetaneuse](/deratisation/villetaneuse). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Montmagny ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Butte-Pinson amène-t-elle des rongeurs à Montmagny ?", a: "Talus et bosquets abritent des terriers : immeubles et maisons voisins gardent soupiraux, caves et composts fermés." },
+    { q: "Des rats dans ma cité : qui appeler ?", a: "Le bailleur ou le syndic : caves et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Montmagny ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95427', "Montmagny"), insee95('95427', "Montmagny"),  wiki95("Montmagny (Val-d'Oise)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Saint-Brice-sous-Forêt (30/11/2026) ──
+REFONTE_DERATISATION['saint-brice-sous-foret'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher gothique de Saint-Brice, sa façade de 1778, le Pavillon Colombe, la fontaine Saint-Martin et le parterre d’un château disparu : à Saint-Brice-sous-Forêt, entre plaine de France et forêt, lérots et mulots s’installent dans les grandes demeures et leurs jardins, le rat suit les réseaux des résidences. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Saint-Brice-sous-Forêt (95350) : centre ancien, Vergers, Rougemonts, Clos du Château et lisière de forêt",
+    paras: [
+      "Sur 6 km², Saint-Brice-sous-Forêt compte **15 063 habitants** (Insee, 2023), **5 695 ménages** et **6 080 logements** ; **59,8 %** des ménages sont propriétaires.",
+      "À 13 kilomètres au nord de Paris, à l’orée de la **forêt de Montmorency**, la commune compte, selon Wikipédia, un **centre-ville** historique, les **Vergers** nés vers 1975, les **Rougemonts**, le **Clos du Château** et d’autres résidences. Au XIXe siècle, on y comptait vingt-sept belles propriétés de villégiature.",
+      "Nos techniciens rejoignent Saint-Brice-sous-Forêt depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Saint-Brice-sous-Forêt](/punaises-de-lit/saint-brice-sous-foret). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "15 063", texte: "habitants (Insee, 2023), code postal 95350.", source: insee95('95539', "Saint-Brice-sous-Forêt") },
+    { valeur: "59,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee95('95539', "Saint-Brice-sous-Forêt") },
+    { valeur: "27", texte: "belles propriétés de villégiature à la fin du XIXe siècle (Wikipédia) : grands jardins et dépendances.", source: wiki95("Saint-Brice-sous-Forêt", "histoire") },
+    { valeur: "80 %", texte: "des terres plantées en poiriers vers 1935 (Wikipédia) : les vergers ont laissé place aux résidences.", source: wiki95("Saint-Brice-sous-Forêt", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Saint-Brice-sous-Forêt : la ville quartier par quartier",
+    intro: "De quartier en quartier, Saint-Brice-sous-Forêt change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le clocher de Saint-Brice", texte: "Le **clocher** central, de style gothique primitif, est la partie la plus ancienne de l’église. Les maisons anciennes de la rue de Paris ont caves et greniers : souris et lérots y circulent, que nous piégeons avant de reboucher.", photo: { src: '/villes/saint-brice-sous-foret/clocher.jpg', alt: "Le clocher gothique de l’église Saint-Brice", legende: "La **rue de Paris** : caves et greniers.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Saint-Brice-sous-For%C3%AAt_(95),_%C3%A9glise_Saint-Brice,_clocher_et_transept_nord,_XIIIe_si%C3%A8cle,_rue_de_Paris.jpg" } },
+      { nom: "La façade de 1778", texte: "Reconstruite de 1778 à 1780, l’église a gardé une façade néoclassique soignée. Commerces de la rue et restaurants ont réserves et cours : plan de postes, registre et attestation.", photo: { src: '/villes/saint-brice-sous-foret/facade.jpg', alt: "La façade néoclassique de 1778 de l’église Saint-Brice", legende: "Les **commerces** : réserves et cours.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Saint-Brice-sous-For%C3%AAt_(95),_%C3%A9glise_Saint-Brice,_fa%C3%A7ade_n%C3%A9oclassique_de_1778,_rue_de_Paris.jpg" } },
+      { nom: "Le Pavillon Colombe", texte: "Cette **folie** de la fin du XVIIIe siècle, classée en 1993, illustre les grandes demeures du centre. Parcs, dépendances et caves étendues : lérots et mulots s’y installent à l’automne. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/saint-brice-sous-foret/pavillon.jpg', alt: "La longue façade du Pavillon Colombe", legende: "Les **demeures** : parcs, dépendances, lérots.", credit: "Clicsouris", licence: "CC BY-SA 3.0", page: W + "Saint-Brice-sous-For%C3%AAt_-_Pavillon_Colombe_02.jpg" } },
+      { nom: "La fontaine Saint-Martin", texte: "Construite vers **1686**, la **fontaine Saint-Martin** amenait l’eau de la source en lisière de forêt. Canalisations anciennes et regards servent de passage au rat : les maisons voisines les font contrôler.", photo: { src: '/villes/saint-brice-sous-foret/fontaine.jpg', alt: "La fontaine Saint-Martin à Saint-Brice-sous-Forêt", legende: "La **fontaine** : canalisations anciennes.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Saint-Brice-sous-For%C3%AAt_(95),_fontaine_St-Martin,_rue_Edith-Wharton.jpg" } },
+      { nom: "Le parterre du château", texte: "Cette **restitution** montre le parterre du château au XVIIIe siècle. Le domaine, morcelé après 1918, est devenu le **Clos du Château** : pavillons avec jardins et vides sanitaires, que nous protégeons après le traitement des terriers.", photo: { src: '/villes/saint-brice-sous-foret/parterre.jpg', alt: "Restitution du parterre du château de Saint-Brice-sous-Forêt", legende: "Le **Clos du Château** : jardins et vides sanitaires.", credit: "Franck devedjian", licence: "CC BY-SA 4.0", page: W + "Saint_brice_sous_foret_chateau_parterre_XVIIIe.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Saint-Brice-sous-Forêt (95350) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Saint-Brice-sous-Forêt (95350) : les situations que nous traitons",
+    cas: [
+      { t: "Des lérots dans les combles d’une demeure ancienne", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des rats dans les caves d’une résidence des Vergers", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Des souris dans un pavillon du Clos du Château", x: "Pièges, vide sanitaire refermé." },
+      { t: "Des mulots dans un garage en lisière", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Un restaurant de la rue de Paris", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Saint-Brice-sous-Forêt",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Sarcelles](/deratisation/sarcelles), [Montmorency](/deratisation/montmorency), [Domont](/deratisation/domont). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Saint-Brice-sous-Forêt ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt amène-t-elle des rongeurs à Saint-Brice-sous-Forêt ?", a: "À l’automne, lérots, mulots et souris quittent les bois : les maisons de lisière ferment combles, garages et soupiraux." },
+    { q: "Ma maison ancienne a de grandes caves : faut-il les traiter ?", a: "Oui s’il y a des traces : postes verrouillés, puis rebouchage des passages de canalisations et des soupiraux." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Saint-Brice-sous-Forêt ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95539', "Saint-Brice-sous-Forêt"), insee95('95539', "Saint-Brice-sous-Forêt"),  wiki95("Saint-Brice-sous-Forêt", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}

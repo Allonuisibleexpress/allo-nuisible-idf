@@ -6776,6 +6776,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "L’Oise amène-t-elle des rats à Jouy-le-Moutier ?", "a": "Le surmulot vit sur les berges et remonte par les réseaux après les crues : les maisons du bas du village surveillent caves et regards."},
         ...FAQ_COMMUNE("à Jouy-le-Moutier"),
       ]
+    },
+  {
+      "slug": "saint-leu-la-foret",
+      "nom": "Saint-Leu-la-Forêt",
+      "a": "à Saint-Leu-la-Forêt",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Saint-Leu-la-Forêt (95), rats et souris",
+      "description": "Rats et souris à Saint-Leu-la-Forêt : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Saint-Leu-la-Forêt monte de la plaine jusqu’à la forêt de Montmorency, qui couvre 146 de ses 526 hectares : centre ancien autour de l’église Saint-Leu-Saint-Gilles et de la gare, sentes entre les jardins, pavillons vers la Châtaigneraie. Lérots et mulots descendent des bois.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière de la forêt de Montmorency",
+          "Sentes et jardins",
+          "Combles des maisons anciennes",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Taverny",
+          "Ermont",
+          "Saint-Prix",
+          "Le Plessis-Bouchard"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "souris-par-ou-entrent-elles",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La forêt amène-t-elle des rongeurs à Saint-Leu-la-Forêt ?", "a": "À l’automne, lérots, mulots et souris quittent les bois : les maisons des hauteurs ferment combles, garages et soupiraux."},
+        ...FAQ_COMMUNE("à Saint-Leu-la-Forêt"),
+      ]
+    },
+  {
+      "slug": "vaureal",
+      "nom": "Vauréal",
+      "a": "à Vauréal",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Vauréal (95), rats et souris",
+      "description": "Rats et souris à Vauréal : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Vauréal relie un Village de maisons de pierre au bord de l’Oise à neuf quartiers bâtis sur le plateau depuis les années 1980, séparés par des coteaux boisés. Deux logements sur trois sont des maisons ; le rat suit la rivière, mulots et souris les bois.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de l’Oise",
+          "Coteaux boisés",
+          "Jardins et vides sanitaires du plateau",
+          "Caves du Village"
+      ],
+      "proches": [
+          "Cergy",
+          "Jouy-le-Moutier",
+          "Courdimanche",
+          "Neuville-sur-Oise"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire",
+          "rat-mode-de-vie"
+      ],
+      "faq": [
+        {"q": "Les coteaux boisés amènent-ils des rongeurs à Vauréal ?", "a": "À l’automne, mulots et souris quittent les bois : les maisons voisines ferment garages, soupiraux et passages de tuyaux."},
+        ...FAQ_COMMUNE("à Vauréal"),
+      ]
+    },
+  {
+      "slug": "domont",
+      "nom": "Domont",
+      "a": "à Domont",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Domont (95), rats et souris",
+      "description": "Rats et souris à Domont : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Domont descend du fort et de la forêt de Montmorency vers la gare et la plaine de France : vieux village autour de l’église du XIIe siècle, petits immeubles des années 1960 et 1970, « nouveaux villages » et lotissements, étangs et parcs. Lérots et mulots descendent des bois.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisière de la forêt de Montmorency",
+          "Abords des étangs et rus",
+          "Caves des immeubles",
+          "Jardins des lotissements"
+      ],
+      "proches": [
+          "Montmorency",
+          "Saint-Brice-sous-Forêt",
+          "Piscop",
+          "Ézanville"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "trou-dans-le-jardin",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "La forêt de Montmorency amène-t-elle des rongeurs à Domont ?", "a": "À l’automne, lérots, mulots et souris quittent les bois pour le Haut Domont : fermer combles, garages et soupiraux."},
+        ...FAQ_COMMUNE("à Domont"),
+      ]
+    },
+  {
+      "slug": "montmagny",
+      "nom": "Montmagny",
+      "a": "à Montmagny",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Montmagny (95), rats et souris",
+      "description": "Rats et souris à Montmagny : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Montmagny, au pied de la Butte-Pinson creusée autrefois par les carrières de gypse, réunit le vieux village de la rue Carnot, des pavillons, des lotissements et les grands ensembles des Lévriers, des Pintars et des Carrières. Le rat suit les rus et les sous-sols.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Talus de la Butte-Pinson",
+          "Caves des grands ensembles",
+          "Abords des rus canalisés",
+          "Jardins des pavillons"
+      ],
+      "proches": [
+          "Deuil-la-Barre",
+          "Sarcelles",
+          "Épinay-sur-Seine",
+          "Villetaneuse"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La Butte-Pinson amène-t-elle des rongeurs à Montmagny ?", "a": "Talus et bosquets abritent des terriers : immeubles et maisons voisins gardent soupiraux, caves et composts fermés."},
+        ...FAQ_COMMUNE("à Montmagny"),
+      ]
+    },
+  {
+      "slug": "saint-brice-sous-foret",
+      "nom": "Saint-Brice-sous-Forêt",
+      "a": "à Saint-Brice-sous-Forêt",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Saint-Brice-sous-Forêt (95), rats et souris",
+      "description": "Rats et souris à Saint-Brice-sous-Forêt : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Saint-Brice-sous-Forêt, entre la plaine de France et la forêt de Montmorency, garde un centre ancien de demeures de villégiature, des lotissements nés des grands domaines après 1918 et les résidences des Vergers. Mulots et lérots descendent des bois, le rat suit les réseaux.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des demeures anciennes",
+          "Caves des résidences des Vergers",
+          "Lisière de la forêt",
+          "Pavillons du Clos du Château"
+      ],
+      "proches": [
+          "Sarcelles",
+          "Montmorency",
+          "Groslay",
+          "Piscop"
+      ],
+      "guides": [
+          "lerot-grenier-combles",
+          "trou-dans-le-jardin",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "La forêt amène-t-elle des rongeurs à Saint-Brice-sous-Forêt ?", "a": "À l’automne, lérots, mulots et souris quittent les bois : les maisons de lisière ferment combles, garages et soupiraux."},
+        ...FAQ_COMMUNE("à Saint-Brice-sous-Forêt"),
+      ]
     }
 ]
 
