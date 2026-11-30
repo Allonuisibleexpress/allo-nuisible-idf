@@ -90,6 +90,9 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
   // 30/11/2026 : 2 villes du 93 en rotation (les villes du 93 étaient les moins liées de leurs familles)
   const du93 = code === '93' ? [] : tourner(avecKm.filter((v) => v.code === '93' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), '93' + slug + basePath, 2)
   du93.forEach((v) => pris.add(v.slug))
-  const autres = tourner(avecKm.filter((v) => v.code !== '92' && v.code !== '93' && v.code !== '94' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 3)
-  return [...proches, ...du92, ...du93, ...autres]
+  // 30/11/2026 (« fais ça pour toutes les pages ») : 3 autres arrondissements de Paris en rotation sur chaque page hors Paris
+  const du75 = code === '75' ? [] : tourner(avecKm.filter((v) => v.code === '75' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), '75' + basePath + slug, 3)
+  du75.forEach((v) => pris.add(v.slug))
+  const autres = tourner(avecKm.filter((v) => !['75', '92', '93', '94'].includes(v.code) && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 3)
+  return [...proches, ...du92, ...du93, ...du75, ...autres]
 }
