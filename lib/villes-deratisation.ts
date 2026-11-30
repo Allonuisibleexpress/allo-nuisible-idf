@@ -6006,6 +6006,181 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "La forêt de Bondy amène-t-elle des rongeurs à Coubron ?", "a": "À l’automne, mulots, souris et lérots quittent les bois pour les maisons de lisière : fermer garages, combles et passages de tuyaux."},
         ...FAQ_COMMUNE("à Coubron"),
       ]
+    },
+  {
+      "slug": "argenteuil",
+      "nom": "Argenteuil",
+      "a": "à Argenteuil",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Argenteuil (95), rats et souris",
+      "description": "Rats et souris à Argenteuil : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Argenteuil, la ville la plus peuplée du Val-d’Oise, longe la Seine sur cinq kilomètres : centre ancien, grand ensemble du Val d’Argent, butte d’Orgemont, pavillons du Val Notre-Dame et des Coteaux. Le surmulot remonte des berges et des réseaux vers les caves.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Seine",
+          "Caves et vide-ordures du Val d’Argent",
+          "Jardins des pavillons",
+          "Commerces du centre"
+      ],
+      "proches": [
+          "Bezons",
+          "Sannois",
+          "Épinay-sur-Seine",
+          "Gennevilliers"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-toilettes",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La Seine amène-t-elle des rats à Argenteuil ?", "a": "Le surmulot vit sur les berges et circule par les égouts : immeubles et maisons proches du fleuve gardent caves, regards et soupiraux fermés."},
+        ...FAQ_COMMUNE("à Argenteuil"),
+      ]
+    },
+  {
+      "slug": "cergy",
+      "nom": "Cergy",
+      "a": "à Cergy",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Cergy (95), rats et souris",
+      "description": "Rats et souris à Cergy : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Cergy, préfecture du Val-d’Oise, s’étend dans une boucle de l’Oise : Cergy-Village et ses fermes de pierre, Grand Centre sur dalles, Saint-Christophe, Cergy-le-Haut, Port-Cergy et l’île de loisirs. Le rat suit la rivière, les étangs et les parkings souterrains.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de l’Oise et étangs",
+          "Parkings et locaux des dalles du Grand Centre",
+          "Caves de Cergy-Village",
+          "Résidences étudiantes"
+      ],
+      "proches": [
+          "Pontoise",
+          "Osny",
+          "Vauréal",
+          "Éragny-sur-Oise"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Les étangs de Cergy attirent-ils les rats ?", "a": "Le surmulot vit au bord de l’eau : les résidences proches des étangs et de Port-Cergy gardent caves, locaux à poubelles et regards fermés."},
+        ...FAQ_COMMUNE("à Cergy"),
+      ]
+    },
+  {
+      "slug": "sarcelles",
+      "nom": "Sarcelles",
+      "a": "à Sarcelles",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Sarcelles (95), rats et souris",
+      "description": "Rats et souris à Sarcelles : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Sarcelles réunit le village au bord du Petit Rosne et le grand ensemble de Lochères, plus de douze mille logements bâtis de 1955 à 1976, ainsi que les pavillons des Chardonnerettes. Vide-ordures, caves et berges du ru : le rat suit les réseaux.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et vide-ordures de Lochères",
+          "Berges du Petit Rosne",
+          "Jardins des Chardonnerettes",
+          "Maisons du village"
+      ],
+      "proches": [
+          "Garges-lès-Gonesse",
+          "Villiers-le-Bel",
+          "Saint-Brice-sous-Forêt",
+          "Stains"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-murs-cloisons",
+          "souris-par-ou-entrent-elles"
+      ],
+      "faq": [
+        {"q": "Le Petit Rosne amène-t-il des rats à Sarcelles ?", "a": "Le surmulot longe les berges et circule par les réseaux : les maisons du village proches du ru gardent caves et composts fermés."},
+        ...FAQ_COMMUNE("à Sarcelles"),
+      ]
+    },
+  {
+      "slug": "garges-les-gonesse",
+      "nom": "Garges-lès-Gonesse",
+      "a": "à Garges-lès-Gonesse",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Garges-lès-Gonesse (95), rats et souris",
+      "description": "Rats et souris à Garges-lès-Gonesse : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Garges-lès-Gonesse, très dense, mêle le grand ensemble de la Dame Blanche, la Muette, le Vieux-Pays et les lotissements de 1910 de la Lutèce, de la Croix Buard et de Carnot, traversés par le Croult. Le rat passe des berges et des réseaux aux sous-sols.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Sous-sols de la Dame Blanche",
+          "Berges du Croult",
+          "Jardins des lotissements anciens",
+          "Parc du Fort"
+      ],
+      "proches": [
+          "Sarcelles",
+          "Gonesse",
+          "Stains",
+          "Bonneuil-en-France"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-dans-les-toilettes",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "Le Croult attire-t-il les rats à Garges ?", "a": "Le surmulot vit au bord de l’eau et dans les réseaux : les immeubles et pavillons proches du Croult surveillent caves et regards."},
+        ...FAQ_COMMUNE("à Garges-lès-Gonesse"),
+      ]
+    },
+  {
+      "slug": "franconville",
+      "nom": "Franconville",
+      "a": "à Franconville",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Franconville (95), rats et souris",
+      "description": "Rats et souris à Franconville : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Franconville, au fond de la vallée de Montmorency, s’est urbanisée à partir de 1962 : résidences, centre ancien autour de Sainte-Madeleine, parc du château Cadet-de-Vaux et, au sud, les bois des Rinvals et de Saint-Marc. Souris et mulots passent des bois aux jardins.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et parkings des résidences",
+          "Lisière des bois des Rinvals",
+          "Jardins des maisons anciennes",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Ermont",
+          "Sannois",
+          "Montigny-lès-Cormeilles",
+          "Taverny"
+      ],
+      "guides": [
+          "souris-par-ou-entrent-elles",
+          "rat-mode-de-vie",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "Les bois des Rinvals amènent-ils des rongeurs à Franconville ?", "a": "À l’automne, mulots et souris quittent les bois pour les maisons de lisière : fermer garages, soupiraux et passages de tuyaux."},
+        ...FAQ_COMMUNE("à Franconville"),
+      ]
     }
 ]
 

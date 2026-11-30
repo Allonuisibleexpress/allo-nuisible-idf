@@ -14776,3 +14776,370 @@ REFONTE_DERATISATION['coubron'] = {
   ],
   sources: [geo93('93015', "Coubron"), insee93('93015', "Coubron"),  wiki93("Coubron", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Val-d'Oise (95) : blocs communs (30/11/2026) ──
+const QUI_PAIE_95 = '**Qui paie** : dans un logement loué, le bailleur doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989, **article 6**) ; en copropriété, caves et locaux à poubelles relèvent du **syndic** ; dans une résidence sociale, de l’**organisme bailleur** ; une maison et son jardin, de leur propriétaire.'
+const REGLEMENT_95 = 'loi du 6 juillet 1989 et règlement sanitaire départemental du Val-d’Oise'
+const geo95 = geo78
+const insee95 = insee78
+const wiki95 = wiki78
+
+// ── Argenteuil (30/11/2026) ──
+REFONTE_DERATISATION['argenteuil'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "La basilique Saint-Denys, la butte d’Orgemont et son vieux moulin, le pont sur la Seine et les maisons que peignaient les impressionnistes : Argenteuil, première ville du Val-d’Oise, voit le surmulot remonter des berges et des égouts vers les caves, et la souris s’installer dans les pavillons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Argenteuil (95100) : centre, Val d’Argent, Orgemont, Val Notre-Dame et berges de Seine",
+    paras: [
+      "Sur la rive droite de la Seine, qu’elle longe sur **cinq kilomètres**, Argenteuil compte **106 130 habitants** (Insee, 2023), **46 978 logements** et **44 679 ménages** ; **43,1 %** des ménages sont propriétaires. C’est la ville la plus peuplée du département.",
+      "Wikipédia y distingue six quartiers : le **centre-ville**, le **Val d’Argent** nord et sud, ancienne zone à urbaniser tracée en 1961, **Orgemont-Volembert**, le **Val Notre-Dame** et les **Coteaux**. Les pavillons couvraient encore **40,5 %** de la surface communale en 1999. Pour une société de dératisation : berges, vide-ordures, caves et jardins.",
+      "Nos techniciens rejoignent Argenteuil depuis Saint-Maurice par l’A86. Notre **société de dératisation** intervient en **urgence**, le soir, la nuit et le week-end, au même tarif ; chaque **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Argenteuil](/punaises-de-lit/argenteuil). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "106 130", texte: "habitants (Insee, 2023), code postal 95100 : la première ville du Val-d’Oise.", source: insee95('95018', "Argenteuil") },
+    { valeur: "43,1 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, c’est le bailleur qui fait dératiser.", source: insee95('95018', "Argenteuil") },
+    { valeur: "5 km", texte: "de berges de Seine le long de la commune (Wikipédia) : le surmulot y vit et remonte par les réseaux.", source: wiki95("Argenteuil (Val-d'Oise)", "géographie") },
+    { valeur: "40,5 %", texte: "de la surface communale couverte de pavillons en 1999 (Wikipédia) : jardins, abris et vides sanitaires.", source: wiki95("Argenteuil (Val-d'Oise)", "urbanisme") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Argenteuil : la ville quartier par quartier",
+    intro: "De quartier en quartier, Argenteuil change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La basilique et le centre", texte: "Autour de la **basilique Saint-Denys** et de l’avenue Gabriel-Péri, immeubles anciens et commerces partagent cours et caves. Le rat y suit les réseaux d’eaux usées, la souris les vieux murs : nous posons des postes verrouillés et rebouchons les passages de canalisations.", photo: { src: '/villes/argenteuil/basilique.jpg', alt: "Le clocher néogothique de la basilique Saint-Denys d’Argenteuil", legende: "La **basilique** : caves et cours du centre à protéger.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Basilique_Saint_Denys_-_Argenteuil_(FR95)_-_2023-11-11_-_1.jpg" } },
+      { nom: "La butte d’Orgemont", texte: "La **tour du moulin d’Orgemont**, à 148 mètres, domine pavillons et cités. Sur les pentes, talus et jardins abritent des terriers ; dans les cités du haut, nous traitons caves et locaux à poubelles avec le bailleur.", photo: { src: '/villes/argenteuil/moulin.jpg', alt: "Carte postale ancienne de la tour du moulin d’Orgemont à Argenteuil", legende: "La **butte d’Orgemont** : talus, jardins et cités.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "Argenteuil.Le_moulin_d%27Orgemont.Tour_et_donjon.jpg" } },
+      { nom: "Le pont et les berges", texte: "Le **pont d’Argenteuil** franchit la Seine vers Gennevilliers et Colombes. Le surmulot vit sur les berges et circule par les égouts : après une crue, il remonte vers les caves et les regards des immeubles riverains. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/argenteuil/pont.jpg', alt: "Les arches du pont d’Argenteuil au-dessus de la Seine", legende: "Le **pont** : berges de Seine et réseaux.", credit: "Remi Jouan", licence: "CC BY-SA 3.0", page: W + "Argenteuil_-_Pont_(4).jpg" } },
+      { nom: "Les coteaux de vigne", texte: "Au XIXe siècle, les coteaux étaient couverts de vignes, peintes sous la neige par un impressionniste. Ils sont aujourd’hui bâtis : dans les maisons des **Coteaux**, souris et mulots arrivent par les jardins, les garages et les vides sanitaires.", photo: { src: '/villes/argenteuil/vignes-monet.jpg', alt: "Tableau impressionniste des vignes d’Argenteuil sous la neige, 1873", legende: "Les **coteaux** : jardins et garages à fermer.", credit: "Claude Monet", licence: "Domaine public", page: W + "Monet_-_Vineyards_in_the_Snow,_Looking_Towards_the_Mill_at_Orgemont,_1873.jpg" } },
+      { nom: "Les pavillons du Val Notre-Dame", texte: "Ces **maisons d’Argenteuil** peintes vers 1870 ressemblent encore aux pavillons du Val Notre-Dame : un étage, un grenier, un jardin. Compost, abri de jardin et soupirail sont les trois entrées que nous vérifions d’abord.", photo: { src: '/villes/argenteuil/maisons-monet.jpg', alt: "Tableau impressionniste de maisons d’Argenteuil au XIXe siècle", legende: "Le **Val Notre-Dame** : compost, abri, soupirail.", credit: "Claude Monet", licence: "Domaine public", page: W + "Monet,_Claude_-_H%C3%A4user_in_Argenteuil_-_Alte_Nationalgalerie.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Argenteuil (95100) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Argenteuil (95100) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’une tour du Val d’Argent", x: "Traitement de tout le sous-sol avec le bailleur, vide-ordures compris." },
+      { t: "Un rat remonté par les toilettes près de la Seine", x: "Clapet anti-retour conseillé, réseau contrôlé." },
+      { t: "Des souris dans un pavillon du Val Notre-Dame", x: "Pièges, rebouchage des passages de tuyaux." },
+      { t: "Des terriers dans un jardin d’Orgemont", x: "Traitement des galeries, compost fermé." },
+      { t: "Un commerce de l’avenue Gabriel-Péri", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Argenteuil",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Bezons](/deratisation/bezons), [Épinay-sur-Seine](/deratisation/epinay-sur-seine). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Argenteuil ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine amène-t-elle des rats à Argenteuil ?", a: "Oui : le surmulot vit sur les berges et circule par les égouts. Les immeubles riverains gardent caves, regards et soupiraux fermés." },
+    { q: "Des rats au Val d’Argent : qui appeler ?", a: "Le bailleur ou le syndic : caves, vide-ordures et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Argenteuil ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95018', "Argenteuil"), insee95('95018', "Argenteuil"),  wiki95("Argenteuil (Val-d'Oise)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Cergy (30/11/2026) ──
+REFONTE_DERATISATION['cergy'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher de pierre de Cergy-Village, l’Axe majeur qui descend vers les étangs, l’horloge géante de Saint-Christophe, Port-Cergy et les plans d’eau de l’île de loisirs : à Cergy, préfecture du Val-d’Oise, le rat suit l’Oise et les parkings souterrains, la souris les résidences. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Cergy (95000) : Cergy-Village, Grand Centre, Saint-Christophe, Cergy-le-Haut et bords de l’Oise",
+    paras: [
+      "Dans une boucle de l’**Oise**, à une trentaine de kilomètres de Paris, Cergy compte **70 906 habitants** (Insee, 2023), **33 100 logements** et **29 096 ménages** ; **30,9 %** seulement des ménages sont propriétaires.",
+      "Wikipédia décrit **Cergy-Village** et ses fermes de pierre au bord de l’eau, puis trois quartiers nés avec les gares du RER A : **Cergy-Préfecture** et le Grand Centre sur dalles, **Saint-Christophe** (1985) et **Cergy-le-Haut** (1994). L’île de loisirs couvre **250 hectares**, dont 150 de plans d’eau.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Cergy par l’A86 et l’A15. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; le **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Cergy](/punaises-de-lit/cergy). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "70 906", texte: "habitants (Insee, 2023), code postal 95000 : la préfecture du Val-d’Oise.", source: insee95('95127', "Cergy") },
+    { valeur: "30,9 %", texte: "des ménages sont propriétaires (Insee, 2023) : sept foyers sur dix louent, et le bailleur fait dératiser.", source: insee95('95127', "Cergy") },
+    { valeur: "150 ha", texte: "de plans d’eau sur l’île de loisirs (Wikipédia) : des berges où vit le surmulot.", source: wiki95("Cergy", "géographie") },
+    { valeur: "3", texte: "gares du RER A et autant de quartiers bâtis autour (Wikipédia) : parkings et locaux techniques à protéger.", source: wiki95("Cergy", "transports") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Cergy : la ville quartier par quartier",
+    intro: "De quartier en quartier, Cergy change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Cergy-Village", texte: "Autour de l’**église Saint-Christophe**, les fermes en pierre de taille ont été restaurées. Murs épais, caves et granges : la souris passe par les joints, le rat par les jardins qui descendent vers l’Oise. Nous rebouchons les passages après la pose de pièges.", photo: { src: '/villes/cergy/saint-christophe.jpg', alt: "L’église Saint-Christophe de Cergy-Village", legende: "**Cergy-Village** : murs de pierre, caves et granges.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Cergy_(95),_%C3%A9glise_Saint-Christophe_01.jpg" } },
+      { nom: "L’Axe majeur", texte: "La perspective de l’**Axe majeur** descend de Saint-Christophe vers les étangs. Les résidences voisines ont parkings souterrains et locaux à poubelles : postes verrouillés, portes et grilles contrôlées.", photo: { src: '/villes/cergy/axe-majeur.jpg', alt: "L’Axe majeur de Cergy descendant vers les étangs", legende: "L’**Axe majeur** : parkings et locaux à poubelles.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Axe_Majeur_Cergy_1.jpg" } },
+      { nom: "La gare de Saint-Christophe", texte: "L’**horloge** de la gare de Saint-Christophe est présentée par Wikipédia comme la plus grande d’Europe. Talus et emprises ferroviaires servent de couloirs aux rongeurs : les maisons de ville en bande du quartier ferment soupiraux et garages.", photo: { src: '/villes/cergy/horloge.jpg', alt: "L’horloge géante de la gare de Cergy-Saint-Christophe", legende: "**Saint-Christophe** : talus ferroviaires et maisons de ville.", credit: "Henri280598", licence: "CC0", page: W + "Horloge_de_la_Gare_de_Cergy_Saint-Christophe.jpg" } },
+      { nom: "Port-Cergy", texte: "Autour du port de plaisance, les résidences aux façades colorées ont caves et parkings au ras de l’eau. Le surmulot vit sur les quais : regards, grilles de ventilation et locaux à poubelles sont nos premiers points de contrôle.", photo: { src: '/villes/cergy/port.jpg', alt: "Les bateaux de plaisance de Port-Cergy devant les résidences", legende: "**Port-Cergy** : quais, caves et parkings.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Port_Plaisance_Cergy_2.jpg" } },
+      { nom: "Les étangs", texte: "Creusés dans d’anciennes gravières, les **étangs** de l’île de loisirs occupent le centre de la boucle de l’Oise. Leurs berges abritent des rats : les pique-niques laissés sur place les nourrissent. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/cergy/etangs.jpg', alt: "Un étang de Cergy-Neuville et ses reflets d’arbres", legende: "Les **étangs** : berges et restes de pique-niques.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Cergy_(95),_%C3%A9tangs_de_Cergy-Neuville_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Cergy (95000) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Cergy (95000) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au parking d’une résidence du Grand Centre", x: "Postes verrouillés, contrôle des portes et des grilles." },
+      { t: "Des souris dans une résidence étudiante", x: "Pièges dans les chambres et les cuisines, rebouchage des gaines." },
+      { t: "Des rats près de Port-Cergy", x: "Traitement des locaux à poubelles, regards contrôlés." },
+      { t: "Des rongeurs dans une ferme de Cergy-Village", x: "Pièges, joints et passages de tuyaux rebouchés." },
+      { t: "Un restaurant du centre commercial", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Cergy",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Pontoise](/deratisation/pontoise). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Cergy ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les étangs de Cergy attirent-ils les rats ?", a: "Oui : le surmulot vit au bord de l’eau. Les résidences proches gardent caves, regards et locaux à poubelles fermés." },
+    { q: "Des souris dans une résidence étudiante : qui appeler ?", a: "Le gestionnaire de la résidence : il commande le traitement des chambres et des parties communes." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Cergy ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95127', "Cergy"), insee95('95127', "Cergy"),  wiki95("Cergy", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Sarcelles (30/11/2026) ──
+REFONTE_DERATISATION['sarcelles'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Saint-Pierre-et-Saint-Paul du village, le Petit Rosne entre ses talus, la place de France au cœur de Lochères, un vieux pont de pierre et les jardins d’une maison bourgeoise : à Sarcelles, le rat suit le ru et les vide-ordures du grand ensemble, la souris les maisons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Sarcelles (95200) : village, Lochères, Chantepie-Rosiers, Chardonnerettes et Petit Rosne",
+    paras: [
+      "Sur 8,45 km² au nord de Saint-Denis, Sarcelles compte **59 173 habitants** (Insee, 2023), **21 565 logements** et **20 598 ménages** ; **28 %** des ménages sont propriétaires.",
+      "Wikipédia décrit deux villes en une : **Sarcelles-Village**, habitat bas du XIXe siècle autour de l’église, au bord du **Petit Rosne**, et le **grand ensemble de Lochères**, bâti de 1955 à 1976, avec **12 368 logements**. Au nord, les pavillons des **Chardonnerettes** ; à l’ouest, **Chantepie-Les Rosiers**.",
+      "Nos techniciens rejoignent Sarcelles depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** d’un immeuble se fait cage par cage.",
+      "Pour la même ville : [punaises de lit à Sarcelles](/punaises-de-lit/sarcelles). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "59 173", texte: "habitants (Insee, 2023), code postal 95200.", source: insee95('95585', "Sarcelles") },
+    { valeur: "28 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, le bailleur fait dératiser.", source: insee95('95585', "Sarcelles") },
+    { valeur: "12 368", texte: "logements dans le grand ensemble de Lochères (Wikipédia) : caves et vide-ordures à traiter ensemble.", source: wiki95("Sarcelles", "urbanisme") },
+    { valeur: "1955", texte: "début de la construction de Lochères, achevée en 1976 (Wikipédia) : des réseaux de plus d’un demi-siècle.", source: wiki95("Sarcelles", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Sarcelles : la ville quartier par quartier",
+    intro: "De quartier en quartier, Sarcelles change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le village", texte: "Autour de l’**église Saint-Pierre-et-Saint-Paul**, l’habitat bas du XIXe siècle garde caves, cours et vieux murs. La souris passe par les joints, le rat par les cours : pièges, puis rebouchage.", photo: { src: '/villes/sarcelles/saint-pierre.jpg', alt: "La façade de l’église Saint-Pierre-et-Saint-Paul de Sarcelles", legende: "Le **village** : caves, cours et vieux murs.", credit: "Reinhardhauke", licence: "CC BY-SA 3.0", page: W + "Sarcelles_Saint-Pierre-et-Saint-Paul_404.JPG" } },
+      { nom: "Le Petit Rosne", texte: "Affluent du Croult, le **Petit Rosne** traverse la commune entre talus herbeux. Le surmulot vit sur ses berges : les maisons du village qui le bordent gardent composts fermés et soupiraux grillagés.", photo: { src: '/villes/sarcelles/petit-rosne.jpg', alt: "Le lit du Petit Rosne entre deux talus boisés à Sarcelles", legende: "Le **Petit Rosne** : berges et terriers.", credit: "Clicsouris", licence: "CC BY-SA 3.0", page: W + "Sarcelles_-_Le_Petit-Rosne.jpg" } },
+      { nom: "Lochères et la place de France", texte: "Au cœur du grand ensemble, la **place de France** est entourée d’immeubles à galeries commerciales. Vide-ordures, caves et locaux techniques communiquent : nous traitons tout le sous-sol d’un bâtiment avec le bailleur, pas une seule cave.", photo: { src: '/villes/sarcelles/place-france.jpg', alt: "La place de France entourée d’immeubles à Sarcelles", legende: "**Lochères** : vide-ordures, caves et locaux techniques.", credit: "Luc Bentz", licence: "CC BY-SA 3.0", page: W + "Place_de_France_%C3%A0_Sarcelles_en_f%C3%A9vrier_2009.JPG" } },
+      { nom: "Le vieux pont de la nationale 16", texte: "Sur ce cliché ancien, un **pont de pierre** enjambe le Petit Rosne au bord de l’ancienne nationale 16. Le ru y est en partie canalisé : le rat circule dans ces ouvrages et remonte par les regards.", photo: { src: '/villes/sarcelles/petit-pont.jpg', alt: "Photographie ancienne d’un petit pont de pierre sur le Petit Rosne à Sarcelles", legende: "Le **vieux pont** : ru canalisé, regards à surveiller.", credit: "Auteur inconnu", licence: "CC0", page: W + "Sarcelles_-_Petit_pont_(avec_commerces)_(route_nationale_n%C2%B016).jpg" } },
+      { nom: "Les grandes maisons", texte: "Sur cette carte postale, l’**institution Minel** et ses jardins. Les demeures anciennes du village ont caves voûtées, greniers et dépendances : lérots et souris s’y installent à l’automne. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/sarcelles/minel.jpg', alt: "Carte postale ancienne de l’institution Minel et de ses jardins à Sarcelles", legende: "Les **grandes maisons** : caves, greniers, dépendances.", credit: "Auteur inconnu", licence: "Domaine public", page: W + "Sarcelles.Institution_Minel.Les_jardins.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Sarcelles (95200) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Sarcelles (95200) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’un bâtiment de Lochères", x: "Traitement de tout le sous-sol avec le bailleur, vide-ordures compris." },
+      { t: "Des souris dans une maison du village", x: "Pièges, joints rebouchés." },
+      { t: "Des terriers près du Petit Rosne", x: "Traitement des galeries, compost fermé, grilles sur les soupiraux." },
+      { t: "Des rongeurs dans un pavillon des Chardonnerettes", x: "Garage et vide sanitaire contrôlés." },
+      { t: "Un commerce des galeries de Lochères", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Sarcelles",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Garges-lès-Gonesse](/deratisation/garges-les-gonesse), [Stains](/deratisation/stains), [Saint-Denis](/deratisation/saint-denis). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Sarcelles ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Des rats dans les vide-ordures de Lochères : qui appeler ?", a: "Le bailleur ou le syndic : vide-ordures, caves et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Le Petit Rosne amène-t-il des rats ?", a: "Le surmulot vit sur ses berges : les maisons qui le bordent ferment composts, soupiraux et regards." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Sarcelles ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95585', "Sarcelles"), insee95('95585', "Sarcelles"),  wiki95("Sarcelles", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Garges-lès-Gonesse (30/11/2026) ──
+REFONTE_DERATISATION['garges-les-gonesse'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le clocher blanc de Saint-Martin, la tour de brique de Sainte-Geneviève, les pelouses du parc du Fort, le Croult entre ses berges et la Lutèce sur une carte postale de 1910 : à Garges-lès-Gonesse, ville très dense, le rat suit la rivière et les sous-sols des grands ensembles, la souris les pavillons. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Garges-lès-Gonesse (95140) : Vieux-Pays, Dame Blanche, Muette, Lutèce et bords du Croult",
+    paras: [
+      "Sur 5,47 km² au sud-est du Val-d’Oise, Garges-lès-Gonesse compte **41 791 habitants** (Insee, 2023), **14 644 logements** et **14 128 ménages** ; **30,6 %** des ménages sont propriétaires.",
+      "D’après Wikipédia, les lotissements de la **Lutèce**, de la **Croix Buard** et de **Carnot** sont nés entre 1910 et 1913 ; après-guerre sont venus les grands ensembles de la **Dame Blanche** (7 732 logements) et de la **Muette**. Le **Croult**, né à Goussainville, traverse l’est de la ville.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Garges par l’A86 et l’A1. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Garges-lès-Gonesse](/punaises-de-lit/garges-les-gonesse). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "41 791", texte: "habitants (Insee, 2023), code postal 95140.", source: insee95('95268', "Garges-lès-Gonesse") },
+    { valeur: "30,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les locataires, c’est le bailleur qui fait dératiser.", source: insee95('95268', "Garges-lès-Gonesse") },
+    { valeur: "7 732", texte: "logements à la Dame Blanche, bâtie de 1958 à 1978 (Wikipédia) : des sous-sols communs à traiter ensemble.", source: wiki95("Garges-lès-Gonesse", "urbanisme") },
+    { valeur: "1910", texte: "début des lotissements de la Lutèce, de la Croix Buard et de Carnot (Wikipédia) : des pavillons à vide sanitaire.", source: wiki95("Garges-lès-Gonesse", "urbanisme") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Garges-lès-Gonesse : la ville quartier par quartier",
+    intro: "De quartier en quartier, Garges-lès-Gonesse change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux-Pays", texte: "Autour de l’**église Saint-Martin**, le Vieux-Pays a été en grande partie reconstruit. Maisons de ville et petits immeubles y partagent cours et caves : la souris passe par les joints, que nous rebouchons après les pièges.", photo: { src: '/villes/garges-les-gonesse/saint-martin.jpg', alt: "Le clocher blanc de l’église Saint-Martin de Garges-lès-Gonesse", legende: "Le **Vieux-Pays** : cours et caves partagées.", credit: "GFreihalter", licence: "CC BY-SA 3.0", page: W + "Garges-l%C3%A8s-Gonesse_Saint-Martin_482.jpg" } },
+      { nom: "L’ouest de la ville", texte: "La tour de brique de **Sainte-Geneviève** se dresse entre résidences et immeubles. Dans ces bâtiments, parkings et locaux à poubelles attirent le rat : postes verrouillés et portes contrôlées.", photo: { src: '/villes/garges-les-gonesse/sainte-genevieve.jpg', alt: "La tour de brique de l’église Sainte-Geneviève de Garges-lès-Gonesse", legende: "L’**ouest** : parkings et locaux à poubelles.", credit: "Ndoduc", licence: "CC BY-SA 4.0", page: W + "Eglise_Sainte-Genevi%C3%A8ve_-_Garges-l%C3%A8s-Gonesse_-_95_-_FR_(1).jpg" } },
+      { nom: "Le parc du Fort", texte: "Sur les hauteurs, l’ancien **fort de Stains** est devenu un parc de loisirs. Pelouses et bosquets abritent des terriers ; les familles qui pique-niquent nourrissent sans le vouloir les rongeurs. Les immeubles voisins gardent leurs locaux à poubelles fermés.", photo: { src: '/villes/garges-les-gonesse/parc-fort.jpg', alt: "Les pelouses du parc de loisirs du Fort à Garges-lès-Gonesse", legende: "Le **parc du Fort** : terriers et restes de pique-niques.", credit: "Legargeois83", licence: "CC BY-SA 4.0", page: W + "Image_Parc_de_loisirs_du_Fort_%C3%A0_Garges-l%C3%A8s-Gonesse.png" } },
+      { nom: "Le Croult", texte: "Le **Croult** traverse l’est de la ville, en partie couvert. Le surmulot vit sur ses berges et dans les ouvrages : les pavillons et immeubles proches surveillent regards, soupiraux et composts. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/garges-les-gonesse/croult.jpg', alt: "Le Croult entre ses berges végétales à Garges-lès-Gonesse", legende: "Le **Croult** : berges et ouvrages couverts.", credit: "Legargeois83", licence: "CC BY-SA 4.0", page: W + "ImageGarges_rivi%C3%A8re_le_Croult.png" } },
+      { nom: "La Lutèce", texte: "Tracée entre 1910 et 1913, la **Lutèce** aligne des pavillons de plus d’un siècle. Vides sanitaires, garages et abris de jardin sont les accès que nous fermons après le traitement des terriers.", photo: { src: '/villes/garges-les-gonesse/lutece.jpg', alt: "Carte postale ancienne du lotissement de la Lutèce", legende: "La **Lutèce** : vides sanitaires et abris de jardin.", credit: "Scanné par Claude Shoshany", licence: "Domaine public", page: W + "Stains_-_Garges_-_Vue_g%C3%A9n%C3%A9rale_de_la_Lut%C3%A8ce.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Garges-lès-Gonesse (95140) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Garges-lès-Gonesse (95140) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’un bâtiment de la Dame Blanche", x: "Traitement de tout le sous-sol avec le bailleur." },
+      { t: "Un rat près du Croult", x: "Regards et soupiraux contrôlés, terriers traités." },
+      { t: "Des souris dans un pavillon de la Lutèce", x: "Pièges, vide sanitaire refermé." },
+      { t: "Des rongeurs à la Muette", x: "Locaux à poubelles traités, portes contrôlées." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Garges-lès-Gonesse",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Sarcelles](/deratisation/sarcelles), [Stains](/deratisation/stains). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Garges-lès-Gonesse ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Le Croult attire-t-il les rats ?", a: "Oui : le surmulot vit sur ses berges et dans les ouvrages couverts. Les maisons proches surveillent regards et soupiraux." },
+    { q: "Des rats à la Dame Blanche : qui appeler ?", a: "Le bailleur ou le syndic : caves et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Garges-lès-Gonesse ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95268', "Garges-lès-Gonesse"), insee95('95268', "Garges-lès-Gonesse"),  wiki95("Garges-lès-Gonesse", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Franconville (30/11/2026) ──
+REFONTE_DERATISATION['franconville'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "Le château Cadet-de-Vaux dans son parc fleuri, l’église Sainte-Madeleine, la flèche de Notre-Dame-des-Noues, la maison Suger et les chemins du bois des Rinvals : à Franconville, au fond de la vallée de Montmorency, souris et mulots passent des bois aux jardins, le rat suit les réseaux des résidences. Nous traitons chaque secteur selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Franconville (95130) : centre ancien, résidences, gare et lisière des bois des Rinvals",
+    paras: [
+      "À une vingtaine de kilomètres au nord-ouest de Paris, Franconville compte **37 754 habitants** (Insee, 2023), **17 461 logements** et **16 393 ménages** ; **57,3 %** des ménages sont propriétaires.",
+      "Commune rurale jusqu’en 1962, Franconville s’est urbanisée avec des résidences construites jusque dans les années 1970, selon Wikipédia ; les maisons représentaient **23,2 %** des logements en 2022. Au sud de l’A15, les **bois des Rinvals** et de Saint-Marc couvrent la colline.",
+      "Nos techniciens rejoignent Franconville depuis Saint-Maurice par l’A86 et l’A15. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Franconville](/punaises-de-lit/franconville). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "37 754", texte: "habitants (Insee, 2023), code postal 95130.", source: insee95('95252', "Franconville") },
+    { valeur: "57,3 %", texte: "des ménages sont propriétaires (Insee, 2023) : en copropriété, le syndic s’occupe des caves.", source: insee95('95252', "Franconville") },
+    { valeur: "23,2 %", texte: "des logements sont des maisons (Wikipédia) : trois sur quatre sont des appartements, avec caves et parkings.", source: wiki95("Franconville (Val-d'Oise)", "logement") },
+    { valeur: "1962", texte: "début de l’urbanisation de la commune (Wikipédia) : des réseaux et des sous-sols d’un demi-siècle.", source: wiki95("Franconville (Val-d'Oise)", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Franconville : la ville quartier par quartier",
+    intro: "De quartier en quartier, Franconville change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le château Cadet-de-Vaux", texte: "Bâti en **1758**, le château se dresse dans un parc fleuri. Les grandes maisons anciennes du centre ont caves, greniers et dépendances : lérots et souris s’y installent à l’automne, que nous piégeons avant de reboucher les accès.", photo: { src: '/villes/franconville/cadet-de-vaux.jpg', alt: "La façade blanche du château Cadet-de-Vaux à Franconville", legende: "Le **château Cadet-de-Vaux** : caves, greniers, dépendances.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Franconville_-_Chateau_Cadet-de-Vaux_01.jpg" } },
+      { nom: "Sainte-Madeleine et le vieux bourg", texte: "Élevée à partir de **1903**, l’**église Sainte-Madeleine** marque le cœur ancien du village. Maisons de bourg et petits immeubles partagent murs et cours : la souris passe par les joints, le rat par les canalisations anciennes.", photo: { src: '/villes/franconville/sainte-madeleine.jpg', alt: "L’église Sainte-Madeleine de Franconville et son clocher-porche", legende: "Le **vieux bourg** : joints et canalisations anciennes.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Franconville_-_Eglise_Sainte-Madeleine_01.jpg" } },
+      { nom: "Les résidences de Notre-Dame-des-Noues", texte: "La flèche de **Notre-Dame-des-Noues** accompagne les quartiers bâtis à partir de 1962. Parkings souterrains, locaux à poubelles et gaines : nous traitons ces parties communes avec le syndic, postes verrouillés à l’appui.", photo: { src: '/villes/franconville/notre-dame-noues.jpg', alt: "La flèche d’ardoise de l’église Notre-Dame-des-Noues à Franconville", legende: "Les **résidences** : parkings, locaux et gaines.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Franconville_-_Notre-Dame-des-Noues.jpg" } },
+      { nom: "La maison Suger", texte: "Grande demeure blanche, la **maison Suger** abrite l’école de musique, de danse et de théâtre. Dans un bâtiment recevant du public, nous posons des postes sécurisés, inaccessibles aux enfants, et tenons un registre des passages.", photo: { src: '/villes/franconville/maison-suger.jpg', alt: "La maison Suger, grande demeure blanche de Franconville", legende: "La **maison Suger** : postes sécurisés et registre.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Franconville_-_Maison_Suger_02.jpg" } },
+      { nom: "Le bois des Rinvals", texte: "Au sud, au-delà de l’A15, le **bois des Rinvals** couvre la colline. À l’automne, mulots et souris quittent les bois pour les maisons de lisière : garages, soupiraux et passages de tuyaux sont à fermer. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/franconville/rinvals.jpg', alt: "Un chemin forestier dans le bois des Rinvals à Franconville", legende: "Le **bois des Rinvals** : mulots et souris à l’automne.", credit: "Patrice78500", licence: "CC BY-SA 4.0", page: W + "Bois_des_Rinvals.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Franconville (95130) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Franconville (95130) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au parking d’une résidence", x: "Postes verrouillés, contrôle des portes et des grilles." },
+      { t: "Des souris dans une maison de lisière", x: "Pièges, garage et soupiraux refermés." },
+      { t: "Des lérots dans les combles du vieux bourg", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des rongeurs dans les caves d’une copropriété", x: "Traitement de tout le sous-sol avec le syndic." },
+      { t: "Un commerce près de la gare", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Franconville",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Franconville ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les bois des Rinvals amènent-ils des rongeurs ?", a: "À l’automne, mulots et souris quittent les bois : les maisons de lisière ferment garages, soupiraux et passages de tuyaux." },
+    { q: "Des rats dans le parking de ma résidence : qui appeler ?", a: "Le syndic : parkings et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Franconville ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95252', "Franconville"), insee95('95252', "Franconville"),  wiki95("Franconville (Val-d'Oise)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
