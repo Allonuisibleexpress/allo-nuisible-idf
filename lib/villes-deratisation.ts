@@ -3801,6 +3801,216 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "La forêt de Rambouillet amène-t-elle des rongeurs ?", "a": "Mulots, souris et lérots vivent en lisière et cherchent un abri dans les combles et garages à l’automne : fermer les accès avant l’hiver évite leur installation."},
         ...FAQ_COMMUNE("à Rambouillet"),
       ]
+    },
+  {
+      "slug": "velizy-villacoublay",
+      "nom": "Vélizy-Villacoublay",
+      "a": "à Vélizy-Villacoublay",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Vélizy-Villacoublay (78), rats et souris",
+      "description": "Rats et souris à Vélizy-Villacoublay : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Vélizy-Villacoublay, sur le plateau au-dessus de Chaville et Meudon, réunit résidences collectives, un grand pôle de bureaux et de commerces, la base aérienne et la forêt domaniale de Meudon sur plus d’un tiers de la commune. Rats et souris y vivent dans les sous-sols comme en lisière.",
+          "Nous traitons copropriétés, entreprises, commerces et maisons, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Parkings et caves des résidences",
+          "Bureaux et centres commerciaux",
+          "Lisière de la forêt de Meudon",
+          "Pavillons de Vélizy-Bas"
+      ],
+      "proches": [
+          "Viroflay",
+          "Chaville",
+          "Meudon",
+          "Versailles"
+      ],
+      "guides": [
+          "restaurant-plan-lutte-nuisibles",
+          "lerot-grenier-combles",
+          "rongeur-moteur-voiture-cables"
+      ],
+      "faq": [
+        {"q": "La forêt de Meudon amène-t-elle des rongeurs à Vélizy ?", "a": "Les maisons et résidences de lisière voient arriver souris et mulots à l’automne : boucher les accès des sous-sols et des combles avant l’hiver."},
+        ...FAQ_COMMUNE("à Vélizy-Villacoublay"),
+      ]
+    },
+  {
+      "slug": "mantes-la-ville",
+      "nom": "Mantes-la-Ville",
+      "a": "à Mantes-la-Ville",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Mantes-la-Ville (78), rats et souris",
+      "description": "Rats et souris à Mantes-la-Ville : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Mantes-la-Ville, au confluent de la Seine et de la Vaucouleurs, s’est construite en quelques décennies sur d’anciennes terres agricoles : cités des années 1950, quartiers des années 1960, Village et Domaine de la Vallée ensuite. Rats et souris y suivent la rivière, les réseaux et les sous-sols.",
+          "Nous traitons immeubles, pavillons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Bords de la Vaucouleurs",
+          "Caves des quartiers collectifs",
+          "Jardins des lotissements",
+          "Abords de la gare de Mantes-Station"
+      ],
+      "proches": [
+          "Mantes-la-Jolie",
+          "Limay",
+          "Buchelay",
+          "Magnanville"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "La Vaucouleurs amène-t-elle des rats ?", "a": "Le surmulot vit près de l’eau et circule par les réseaux : les caves et jardins proches de la rivière sont plus exposés, surtout après de fortes pluies."},
+        ...FAQ_COMMUNE("à Mantes-la-Ville"),
+      ]
+    },
+  {
+      "slug": "acheres",
+      "nom": "Achères",
+      "a": "à Achères",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Achères (78), rats et souris",
+      "description": "Rats et souris à Achères : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Achères, entre la forêt de Saint-Germain et la confluence de la Seine et de l’Oise, reste rurale à 56 % : grandes cultures au nord, vieux village, grands ensembles, quartiers pavillonnaires et zone d’activités au sud. Rongeurs des champs et rats des réseaux s’y croisent.",
+          "Nous traitons logements, résidences et entreprises, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Lisières des champs et de la forêt",
+          "Caves des grands ensembles",
+          "Jardins des pavillons",
+          "Zone d’activités"
+      ],
+      "proches": [
+          "Poissy",
+          "Conflans-Sainte-Honorine",
+          "Saint-Germain-en-Laye",
+          "Maisons-Laffitte"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "rat-compost",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "Les champs d’Achères amènent-ils des souris dans les maisons ?", "a": "À l’automne, mulots et souris des champs cherchent un abri : garages, sous-sols et combles sont les premiers visités. Boucher les accès est la meilleure prévention."},
+        ...FAQ_COMMUNE("à Achères"),
+      ]
+    },
+  {
+      "slug": "saint-cyr-l-ecole",
+      "nom": "Saint-Cyr-l’École",
+      "a": "à Saint-Cyr-l’École",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Saint-Cyr-l’École (78), rats et souris",
+      "description": "Rats et souris à Saint-Cyr-l’École : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Saint-Cyr-l’École, entre la plaine de Versailles et le plateau, s’organise autour de sa gare, de son lycée militaire et de quartiers résidentiels où les locataires sont majoritaires. Rats et souris y passent des champs et du ru de Gally aux sous-sols des immeubles.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et parkings des résidences",
+          "Jardins des maisons",
+          "Bordure de la plaine de Versailles",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Versailles",
+          "Bois-d’Arcy",
+          "Fontenay-le-Fleury",
+          "Guyancourt"
+      ],
+      "guides": [
+          "rat-vide-sanitaire",
+          "trou-dans-le-jardin",
+          "rat-ou-souris-comment-reconnaitre"
+      ],
+      "faq": [
+        {"q": "La plaine de Versailles amène-t-elle des rongeurs à Saint-Cyr ?", "a": "Les champs abritent mulots et souris qui cherchent un abri à l’automne : les maisons et immeubles du nord de la ville sont à fermer avant l’hiver."},
+        ...FAQ_COMMUNE("à Saint-Cyr-l’École"),
+      ]
+    },
+  {
+      "slug": "carrieres-sous-poissy",
+      "nom": "Carrières-sous-Poissy",
+      "a": "à Carrières-sous-Poissy",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Carrières-sous-Poissy (78), rats et souris",
+      "description": "Rats et souris à Carrières-sous-Poissy : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Carrières-sous-Poissy s’étire sur trois kilomètres dans une boucle de la Seine, face à Poissy : quartiers d’habitat au nord et au centre, étangs, berges et parc du Peuple de l’herbe au sud, île de la Dérivation habitée. Le surmulot y est chez lui.",
+          "Nous traitons immeubles, maisons et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de Seine et étangs",
+          "Maisons de l’île de la Dérivation",
+          "Caves des résidences",
+          "Jardins des pavillons"
+      ],
+      "proches": [
+          "Poissy",
+          "Triel-sur-Seine",
+          "Chanteloup-les-Vignes",
+          "Andrésy"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "rat-vide-sanitaire",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Les étangs et la Seine amènent-ils des rats ?", "a": "Le surmulot vit près de l’eau : les maisons des bords de Seine et de l’île de la Dérivation sont les plus exposées, surtout après une crue."},
+        ...FAQ_COMMUNE("à Carrières-sous-Poissy"),
+      ]
+    },
+  {
+      "slug": "maurepas",
+      "nom": "Maurepas",
+      "a": "à Maurepas",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Dératisation à Maurepas (78), rats et souris",
+      "description": "Rats et souris à Maurepas : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Maurepas, petit village agricole devenu ville à partir de la fin des années 1960, aligne pavillons mitoyens reliés par des sentes, petits immeubles, le quartier des Friches et des lotissements jusqu’au hameau de la Villeneuve, entre bois et champs. Rats et souris y vivent dans les jardins et les sous-sols.",
+          "Nous traitons maisons, résidences et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Jardins des pavillons mitoyens",
+          "Caves et locaux à poubelles des Friches",
+          "Lisières des bois et champs",
+          "Centre commercial et piétonnier"
+      ],
+      "proches": [
+          "Élancourt",
+          "Coignières",
+          "Le Mesnil-Saint-Denis",
+          "Plaisir"
+      ],
+      "guides": [
+          "trou-dans-le-jardin",
+          "lerot-grenier-combles",
+          "rat-compost"
+      ],
+      "faq": [
+        {"q": "Dans des maisons mitoyennes, faut-il traiter le voisin ?", "a": "Les rongeurs passent d’un vide sanitaire ou d’un jardin à l’autre : prévenir le voisin et traiter en même temps évite les retours."},
+        ...FAQ_COMMUNE("à Maurepas"),
+      ]
     }
 ]
 
