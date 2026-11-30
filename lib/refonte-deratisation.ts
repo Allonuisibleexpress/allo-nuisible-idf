@@ -7565,3 +7565,103 @@ REFONTE_DERATISATION['paris-9'] = {
 }
 
 export const refonteDerat = (slug: string) => REFONTE_DERATISATION[slug]
+
+// ── Yvelines (78) : sources communes (30/11/2026). Aucun texte officiel lisible ne donne le numéro de l'article
+// « rongeurs » du règlement sanitaire départemental des Yvelines (arrêté préfectoral du 16 juillet 1979) : on ne cite pas de numéro.
+const QUI_PAIE_78 = '**Qui paie** : dans un logement loué, le bailleur doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989, **article 6**) ; en copropriété, les parties communes relèvent du **syndic** ; une maison, de son propriétaire.'
+const REGLEMENT_78 = 'loi du 6 juillet 1989 et règlement sanitaire départemental des Yvelines'
+const geo78 = (code: string, nom: string): Source => ({ label: `Découpage administratif (Insee), geo.api.gouv.fr : commune ${code}, ${nom}`, url: `https://geo.api.gouv.fr/communes?code=${code}&fields=nom,code,codesPostaux,population,surface` })
+const insee78 = (code: string, nom: string): Source => ({ label: `Insee, comparateur de territoires, ${nom} (RP 2023)`, url: `https://www.insee.fr/fr/statistiques/1405599?geo=COM-${code}` })
+const wiki78 = (titre: string, detail: string): Source => ({ label: `Wikipédia, ${titre} (${detail})`, url: `https://fr.wikipedia.org/wiki/${encodeURIComponent(titre.replace(/ /g, '_'))}` })
+
+// ── Versailles (30/11/2026) ──
+REFONTE_DERATISATION['versailles'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: 'Les halles du marché Notre-Dame, les cours et caves du quartier Saint-Louis, la gare des Chantiers, les pavillons de Porchefontaine et de Montreuil, et à l’ouest le parc du château : à Versailles, préfecture des Yvelines, les rats suivent les commerces de bouche, les caves anciennes et les lisières boisées. Nous les traitons quartier par quartier.',
+  societe: {
+    titre: 'Société de dératisation à Versailles (78000) : Notre-Dame, Saint-Louis, Chantiers et Porchefontaine',
+    paras: [
+      'Préfecture des Yvelines, Versailles compte **84 095 habitants** (Insee, 2023) et **43 246 logements**, avec environ **3 210 habitants au km²**. La ville s’ordonne autour de la place d’Armes et de trois grandes avenues ; à l’ouest, le **parc du château** occupe une large part du territoire, et la forêt de Fausses-Reposes borde l’est.',
+      'Les quartiers historiques **Notre-Dame** et **Saint-Louis**, tracés en damier autour d’un carré central, gardent des immeubles anciens à caves voûtées, des cours intérieures et des commerces de bouche autour des halles du marché Notre-Dame. Plus loin, **Montreuil**, **Porchefontaine**, **Clagny-Glatigny** et les **Chantiers** mêlent pavillons, jardins et résidences : rats dans les caves au centre, rats et souris dans les jardins et les sous-sols ailleurs.',
+      'Nos techniciens rejoignent Versailles depuis Saint-Maurice par l’A86 et la N118, tous les jours. Notre **société de dératisation** se déplace aussi en **urgence** le soir et le week-end, sans majoration.',
+      'Nos autres pages pour la ville : [punaises de lit à Versailles](/punaises-de-lit/versailles), [souris à Versailles](/souris/versailles), [cafards à Versailles](/cafards/versailles) et [fourmis à Versailles](/fourmis/versailles).',
+    ],
+  },
+  chiffres: [
+    { valeur: '84 095', texte: 'habitants (Insee, 2023) : la plus grande ville des Yvelines, code postal 78000.', source: insee78('78646', 'Versailles') },
+    { valeur: '≈ 3 210', texte: 'habitants au km² (Insee, 2023), alors que le parc du château couvre une grande part de l’ouest de la commune.', source: insee78('78646', 'Versailles') },
+    { valeur: '43 246', texte: 'logements (Insee, 2023) : immeubles anciens à caves dans les quartiers historiques, pavillons et résidences ailleurs.', source: insee78('78646', 'Versailles') },
+    { valeur: '2', texte: 'quartiers historiques tracés en damier, Notre-Dame et Saint-Louis, chacun autour d’un carré central, d’après Wikipédia.', source: wiki78('Versailles', 'urbanisme') },
+  ],
+  quartiers: {
+    titre: 'Où se cachent les rats à Versailles : la ville quartier par quartier',
+    intro: 'Entre le parc du château à l’ouest et la forêt à l’est, Versailles réunit des quartiers historiques serrés, des quartiers de gare et des secteurs pavillonnaires. Voici ce que chacun implique pour une dératisation.',
+    zones: [
+      {
+        nom: 'Notre-Dame et le marché',
+        texte: 'Autour de la place du **Marché-Notre-Dame**, ceinturée par ses halles, les commerces de bouche, les restaurants et les poubelles de fin de marché nourrissent les rongeurs. Caves voûtées et cours intérieures leur offrent des abris : nous traitons les réserves, les caves et les locaux à poubelles avec les syndics. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).',
+        photo: { src: '/villes/versailles/passage-notre-dame.jpg', alt: 'Un passage entre deux portes dans le quartier Notre-Dame à Versailles', legende: 'Un **passage du quartier Notre-Dame** : cours et caves anciennes, premiers points à contrôler.', credit: 'Henry Salomé', licence: 'CC BY-SA 3.0', page: W + 'Versailles_Passage_2_portes1.jpg' },
+      },
+      {
+        nom: 'Saint-Louis et ses carrés',
+        texte: 'Le quartier **Saint-Louis**, au sud de l’axe du château, garde ses maisons basses et ses carrés. Les caves anciennes, aux murs de pierre fissurés et aux passages de canalisations, laissent circuler les rats d’une maison à l’autre : la dératisation se coordonne entre voisins, avec rebouchage. Voir [rat dans les murs ou les cloisons](/blog/rat-dans-les-murs-cloisons).',
+        photo: { src: '/villes/versailles/carre-saint-louis.jpg', alt: 'Les maisons basses d’un carré du quartier Saint-Louis à Versailles', legende: 'Un **carré Saint-Louis** : caves en pierre, passages traités entre voisins.', credit: 'Henry Salomé', licence: 'CC BY-SA 3.0', page: W + 'Versailles_Vue_du_carr%C3%A9_Saint-Louis.JPG' },
+      },
+      {
+        nom: 'Le centre et les grandes avenues',
+        texte: 'Rue Royale, avenues de Paris, de Saint-Cloud et de Sceaux : immeubles anciens, commerces en rez-de-chaussée et copropriétés. Les rats empruntent les réseaux et les gaines jusqu’aux caves ; nous posons des postes verrouillés au sous-sol et contrôlons les locaux techniques.',
+        photo: { src: '/villes/versailles/rue-royale.jpg', alt: 'La rue Royale et ses immeubles anciens à Versailles', legende: 'La **rue Royale** : immeubles anciens et commerces, caves traitées avec le syndic.', credit: 'Celette', licence: 'CC BY-SA 4.0', page: W + 'Rue_Royale,_Versailles.jpg' },
+      },
+      {
+        nom: 'Les Chantiers et l’avenue de Paris',
+        texte: 'Autour de la **gare des Chantiers** et de l’avenue de Paris, bureaux, université, restaurants et résidences récentes : parkings souterrains et locaux à déchets sont les zones sensibles. Pour les professionnels, nous tenons un registre et un plan de postes. Voir [dératisation pour les professionnels](/professionnels).',
+        photo: { src: '/villes/versailles/universite.jpg', alt: 'Le bâtiment de la présidence de l’université, avenue de Paris à Versailles', legende: 'L’**avenue de Paris** : bureaux, université et résidences, parkings et locaux à déchets à surveiller.', credit: 'Hobbycheck', licence: 'CC0', page: W + 'B%C3%A2timent_de_la_pr%C3%A9sidence_de_l%27Universit%C3%A9_de_Versailles-Saint-Quentin-en-Yvelines.jpg' },
+      },
+      {
+        nom: 'Porchefontaine, Montreuil et les lisières',
+        texte: 'Les quartiers pavillonnaires de **Porchefontaine**, **Montreuil** et **Clagny-Glatigny** touchent la forêt et les grands espaces verts. Jardins, composteurs, abris et vides sanitaires attirent rats et souris, surtout à l’automne : nous traitons les terriers et fermons les accès au bâti. Voir [rat dans le compost](/blog/rat-compost).',
+        photo: { src: '/villes/versailles/cote-champs.jpg', alt: 'Les quartiers résidentiels de Versailles vus depuis la plaine', legende: 'Les **quartiers résidentiels** vus de la plaine : jardins et lisières, terriers et accès à surveiller.', credit: 'Remi Jouan', licence: 'CC BY-SA 3.0', page: W + 'Versailles_cote_champs.jpg' },
+      },
+    ],
+  },
+  intervention: {
+    titre: 'Intervention contre les rats à Versailles (78000) : notre dératisation, pas à pas',
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des traces ou des dégâts : nous identifions rat ou souris et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble ancien : caves voûtées, cours, local à poubelles. Maison : jardin, abri, vide sanitaire, combles. Commerce : réserves, cuisine et arrière-cour.' },
+      { t: 'Le dispositif adapté', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Passages rebouchés, grilles posées, postes contrôlés jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: 'Dératiseur à Versailles (78000) : les situations que nous traitons',
+    cas: [
+      { t: 'Des rats dans les caves d’un immeuble ancien', x: 'Caves voûtées et passages de canalisations relient les immeubles : nous traitons tout le sous-sol avec le syndic, puis rebouchons les passages.' },
+      { t: 'Des rongeurs dans un commerce du marché', x: 'Postes numérotés, plan de localisation, passages hors des heures d’ouverture, registre et attestation pour vos contrôles d’hygiène.' },
+      { t: 'Des rats dans un jardin de Porchefontaine', x: 'Terriers au pied des haies, composteur, abri de jardin : traitement des galeries et fermeture des accès à la maison. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).' },
+      { t: 'Des bruits dans les combles', x: 'Rat, souris ou lérot : voir [lérot dans le grenier](/blog/lerot-grenier-combles). Nous identifions l’animal avant de traiter.' },
+      { t: 'Des souris dans un appartement', x: 'Elles passent par les gaines et le pourtour des tuyaux : voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et [souris à Versailles](/souris/versailles).' },
+    ],
+  },
+  mairie: {
+    titre: 'Entreprise de dératisation, syndic, bailleur : qui fait quoi à Versailles',
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves, cours et locaux à poubelles relèvent du **syndic** ; une maison, de son propriétaire. Locataire, signalez les rats **par écrit**, avec photos et dates.',
+      'Le **règlement sanitaire départemental des Yvelines** encadre l’hygiène des immeubles et des abords. La commune agit sur l’espace public ; à l’intérieur des propriétés, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      'Nous intervenons aussi tout autour, en dératisation à [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye), [Montigny-le-Bretonneux](/deratisation/montigny-le-bretonneux) et [Trappes](/deratisation/trappes). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).',
+    ],
+  },
+  faq: [
+    { q: 'Combien coûte une dératisation à Versailles ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris. Immeuble, maison ou commerce : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
+    { q: 'Pourquoi des rats dans les quartiers Notre-Dame et Saint-Louis ?', a: 'Caves voûtées, cours intérieures, réseaux anciens et commerces de bouche : le rat trouve à la fois abri et nourriture ([mode de vie du rat](/blog/rat-mode-de-vie)).' },
+    { q: 'J’habite en copropriété : qui paie la dératisation de la cave ?', a: 'Caves, cours et locaux à poubelles sont des parties communes : c’est au syndic d’organiser et de financer le traitement. Prévenez-le par écrit, avec photos.' },
+    { q: 'Je suis locataire à Versailles : que faire ?', a: 'Le bailleur doit fournir un logement décent, exempt de nuisibles (loi du 6 juillet 1989, article 6). Signalez le problème par écrit, photos et dates à l’appui.' },
+    { q: 'Le parc du château et les bois amènent-ils des rongeurs ?', a: 'Les lisières abritent mulots, souris et rats : à l’automne, ils se rapprochent des jardins et des sous-sols. Boucher les accès des maisons est la meilleure prévention.' },
+    { q: 'Peut-on dératiser sans poison ?', a: 'Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès, quand il y a des enfants ou des animaux.' },
+    { q: 'Rat ou souris : comment savoir ?', a: 'Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Envoyez-nous une photo, nous identifions le rongeur gratuitement.' },
+    { q: 'Intervenez-vous vite à Versailles ?', a: 'Oui, 7j/7 depuis notre base de Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés.' },
+  ],
+  sources: [geo78('78646', 'Versailles'), insee78('78646', 'Versailles'), wiki78('Versailles', 'urbanisme, quartiers, hydrographie, espaces verts'), LOI_89, SPF_LEPTO],
+}
