@@ -3405,6 +3405,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "gagny",
+      "nom": "Gagny",
+      "a": "à Gagny",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Gagny (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Gagny : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Gagny, ville fleurie à 10 km à l’est de Paris, partage ses logements presque à parts égales entre maisons et appartements : pavillons sur les pentes, quartier de Maison-Blanche autour de son château et de son lac, centre autour de la place Foch et deux gares du RER E.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Villemomble",
+          "Le Raincy",
+          "Neuilly-sur-Marne",
+          "Montfermeil"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "comment-attrape-t-on-des-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Gagny, traitez-vous les pavillons sur plusieurs étages ?", "a": "Oui : chaque chambre est inspectée, puis seules celles où se cache l’insecte sont traitées, au froid ou à la vapeur."},
+        ...FAQ_COMMUNE("à Gagny"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
