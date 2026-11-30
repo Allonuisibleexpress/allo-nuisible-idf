@@ -1,4 +1,5 @@
 import { CHANTIER_DIOGENE, type PhotoKey } from '@/lib/photos-chantiers'
+import { ARTICLES_INSECTES_ARAIGNEES } from './articles-insectes-araignees'
 // Articles du blog Allo Nuisible IDF.
 // Sujets choisis par l'utilisateur (il a levé le 31/10/2026 la contrainte liée au blog d'allonuisibleexpress.fr).
 // Texte riche : **gras** et [ancre](/lien) sont interprétés au rendu.
@@ -39,6 +40,8 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+  // Articles du 30/11/2026 (araignées, mouches, moucherons, insectes noirs et marron) : app/blog/articles-insectes-araignees.ts
+  ...ARTICLES_INSECTES_ARAIGNEES,
   // ── Blog quotidien (tâche planifiée) du 30/11/2026 : 2 sujets de maquettes/outils/blog-a-faire.md.
   // Faits vérifiés : université du Kentucky (ENTFACT-636), EPA (how-find-bed-bugs, do-it-yourself), stop-punaises.gouv.fr, service-public.fr, SignalConso.
   {
