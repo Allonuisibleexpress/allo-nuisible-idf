@@ -4449,6 +4449,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "eaubonne",
+      "nom": "Eaubonne",
+      "a": "à Eaubonne",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Eaubonne (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Eaubonne : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Eaubonne, au pied de la forêt de Montmorency, s’est construite sur ses anciens domaines lotis au XXe siècle : église Sainte-Marie, château des Cèdres, pavillons de garde du XVIIIe siècle, parc du Val-Joli, pavillons et résidences des années 1960, près de la gare d’Ermont-Eaubonne.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Ermont",
+          "Soisy-sous-Montmorency",
+          "Saint-Gratien",
+          "Montlignon"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Eaubonne, traitez-vous les pavillons et les demeures anciennes ?", "a": "Oui : chaque pièce de nuit est examinée, combles compris, et les parquets et boiseries sont traités à la vapeur sèche sans les abîmer."},
+        ...FAQ_COMMUNE("à Eaubonne"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

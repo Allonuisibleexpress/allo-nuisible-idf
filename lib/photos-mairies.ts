@@ -219,4 +219,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'gonesse': { src: '/mairies/gonesse.jpg', credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: "https://commons.wikimedia.org/wiki/File:Gonesse_(95),_H%C3%B4tel_de_ville,_rue_de_Paris,_fa%C3%A7ade_sud.jpg" },
   'cormeilles-en-parisis': { src: '/mairies/cormeilles-en-parisis.jpg', credit: "Auteur inconnu (carte postale de 1907)", licence: "Domaine public", page: "https://commons.wikimedia.org/wiki/File:Cormeilles-en-Parisis.La_mairie,_fa%C3%A7ade.1907.jpg" },
   'sannois': { src: '/mairies/sannois.jpg', credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_de_Sannois_en_octobre_2012_-_1.jpg" },
+  'eaubonne': { src: '/mairies/eaubonne.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Eaubonne_(FR95)_-_2024-10-26_-_1.jpg" },
 }
