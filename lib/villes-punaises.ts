@@ -3144,6 +3144,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "saint-ouen-sur-seine",
+      "nom": "Saint-Ouen-sur-Seine",
+      "a": "à Saint-Ouen-sur-Seine",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Saint-Ouen-sur-Seine (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Ouen-sur-Seine : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Saint-Ouen-sur-Seine, aux portes du 18e arrondissement et au bord de la Seine, est une ville d’immeubles : centre et mairie, Garibaldi, Rosiers et marché aux puces, Vieux Saint-Ouen, quartier des Docks ; plus de neuf logements sur dix sont des appartements.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Denis",
+          "Clichy",
+          "L’Île-Saint-Denis",
+          "Paris 18e"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-airbnb-location-courte-duree"
+      ],
+      "faq": [
+        {"q": "À Saint-Ouen, un meuble acheté aux puces peut-il apporter des punaises de lit ?", "a": "C’est possible pour un fauteuil, un canapé ou un lit rembourré : inspectez coutures et recoins avant de le faire entrer, et envoyez-nous une photo au moindre doute."},
+        ...FAQ_COMMUNE("à Saint-Ouen-sur-Seine"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

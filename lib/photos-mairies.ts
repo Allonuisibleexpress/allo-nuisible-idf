@@ -183,4 +183,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'noisy-le-grand': { src: '/mairies/noisy-le-grand.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Noisy_Grand_12.jpg" },
   'drancy': { src: '/mairies/drancy.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Drancy_5.jpg" },
   'le-blanc-mesnil': { src: '/mairies/le-blanc-mesnil.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Blanc_Mesnil_7.jpg" },
+  'saint-ouen-sur-seine': { src: '/mairies/saint-ouen-sur-seine.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Saint-Ouen-sur-Seine_(FR93)_-_2026-05-22_-_2.jpg" },
 }
