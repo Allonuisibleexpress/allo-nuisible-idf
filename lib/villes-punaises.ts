@@ -2564,6 +2564,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "coulommiers",
+      "nom": "Coulommiers",
+      "a": "à Coulommiers",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Coulommiers (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Coulommiers : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Coulommiers, ville du brie au bord du Grand Morin, mêle un centre ancien autour de l’église Saint-Denys-Sainte-Foy et du théâtre, la commanderie des Templiers, le parc des Capucins et des quartiers comme le Theil ou Vaux.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Mouroux",
+          "Boissy-le-Châtel",
+          "Chailly-en-Brie",
+          "Aulnoy"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "Intervenez-vous jusqu’à Coulommiers ?", "a": "Oui, sur rendez-vous ou en urgence, au même tarif que dans le reste de la Seine-et-Marne."},
+        ...FAQ_COMMUNE("à Coulommiers"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
