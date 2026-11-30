@@ -168,4 +168,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'ozoir-la-ferriere': { src: '/mairies/ozoir-la-ferriere.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Mairie_Ozoir_Ferri%C3%A8re_1.jpg" },
   'mitry-mory': { src: '/mairies/mitry-mory.jpg', credit: "Thor19", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Mitry-Mory_mairie.jpg" },
   'le-mee-sur-seine': { src: '/mairies/le-mee-sur-seine.jpg', credit: "Thor19", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Le_M%C3%A9e-sur-Seine_mairie.jpg" },
+  'brie-comte-robert': { src: '/mairies/brie-comte-robert.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Brie-Comte-Robert_(FR77)_-_2023-09-30_-_1.jpg" },
 }

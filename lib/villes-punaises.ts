@@ -2506,6 +2506,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "brie-comte-robert",
+      "nom": "Brie-Comte-Robert",
+      "a": "à Brie-Comte-Robert",
+      "code": "77",
+      "departement": "Seine-et-Marne",
+      "zoneHref": "/zones/seine-et-marne",
+      "title": "Punaises de lit à Brie-Comte-Robert (77) : cryogénie, vapeur",
+      "description": "Punaises de lit à Brie-Comte-Robert : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Brie-Comte-Robert, capitale historique de la Brie, garde son château, son Hôtel-Dieu et l’église Saint-Étienne au cœur d’un centre ancien, entouré de quartiers récents où les appartements sont devenus majoritaires.",
+          "Nous y traitons les punaises de lit en deux passages, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Combs-la-Ville",
+          "Servon",
+          "Chevry-Cossigny",
+          "Grisy-Suisnes"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "cryogenie-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Sans gare à Brie-Comte-Robert, comment les punaises arrivent-elles ?", "a": "Par les bagages, les meubles d’occasion et les invités : la voiture ou le bus les transportent aussi bien que le train."},
+        ...FAQ_COMMUNE("à Brie-Comte-Robert"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
