@@ -3521,6 +3521,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "tremblay-en-france",
+      "nom": "Tremblay-en-France",
+      "a": "à Tremblay-en-France",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Tremblay-en-France (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Tremblay-en-France : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Tremblay-en-France, au nord de la Seine-Saint-Denis, réunit trois mondes : l’aéroport Charles-de-Gaulle au nord, le Vieux-Pays agricole avec son église Saint-Médard et sa grange aux dîmes, et au sud une ville moitié pavillonnaire, moitié en résidences, autour du centre et du Vert-Galant.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Villepinte",
+          "Vaujours",
+          "Sevran",
+          "Aulnay-sous-Bois"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-transports-en-commun",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Tremblay-en-France, intervenez-vous dans les hôtels proches de l’aéroport ?", "a": "Oui : les chambres se traitent au froid, une par une, sans fermer l’établissement, avec une attestation par chambre."},
+        ...FAQ_COMMUNE("à Tremblay-en-France"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",

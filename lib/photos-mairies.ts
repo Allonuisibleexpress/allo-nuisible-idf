@@ -193,4 +193,5 @@ export const PHOTOS_MAIRIES: Record<string, { src: string; credit: string; licen
   'villepinte': { src: '/mairies/villepinte.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Villepinte_Seine_St_Denis_2.jpg" },
   'stains': { src: '/mairies/stains.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Stains_4.jpg" },
   'neuilly-sur-marne': { src: '/mairies/neuilly-sur-marne.jpg', credit: "Akiry", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Neuilly-sur-marne_-_mars_2015_-_hotel_de_ville.jpg" },
+  'tremblay-en-france': { src: '/mairies/tremblay-en-france.jpg', credit: "Chabe01", licence: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_Tremblay_France_1.jpg" },
 }
