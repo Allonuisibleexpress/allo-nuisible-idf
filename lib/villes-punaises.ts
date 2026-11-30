@@ -2071,6 +2071,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "maurepas",
+      "nom": "Maurepas",
+      "a": "à Maurepas",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Maurepas (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Maurepas : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Maurepas, petit village agricole jusqu'à la fin des années 1960, est devenue une ville de pavillons mitoyens et de petits immeubles reliés par des sentes, autour d'un centre piétonnier, avec le vieux village, son donjon et l'église Saint-Sauveur au nord.",
+          "Six foyers sur dix y sont propriétaires : dans une maison mitoyenne, l'insecte peut passer d'un logement à l'autre, d'où l'intérêt d'inspecter la voisine quand l'infestation est ancienne."
+      ],
+      "proches": [
+          "Élancourt",
+          "La Verrière",
+          "Coignières",
+          "Plaisir"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "cryogenie-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Notre maison de Maurepas est mitoyenne : faut-il prévenir les voisins ?", "a": "C'est conseillé si l'infestation dure depuis plusieurs semaines : les murs partagés laissent passer l'insecte."},
+        ...FAQ_COMMUNE("à Maurepas"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
