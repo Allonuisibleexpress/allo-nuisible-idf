@@ -4246,6 +4246,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "herblay-sur-seine",
+      "nom": "Herblay-sur-Seine",
+      "a": "à Herblay-sur-Seine",
+      "code": "95",
+      "departement": "Val-d’Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Punaises de lit à Herblay-sur-Seine (95) : cryogénie, vapeur",
+      "description": "Punaises de lit à Herblay-sur-Seine : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Herblay-sur-Seine domine la Seine depuis son plateau : Village autour de l’église Saint-Martin du XIIe siècle, maisons étagées sur le coteau, centre commerçant, quartiers des Quais de Seine, des Chênes ou des Bayonnes, et près de deux propriétaires pour trois ménages.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "La Frette-sur-Seine",
+          "Montigny-lès-Cormeilles",
+          "Conflans-Sainte-Honorine",
+          "Pierrelaye"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "comment-attrape-t-on-des-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Herblay-sur-Seine, traitez-vous les maisons à étage ?", "a": "Oui : chaque pièce où quelqu’un dort est examinée, combles compris, puis seules les chambres où l’insecte est trouvé sont traitées."},
+        ...FAQ_COMMUNE("à Herblay-sur-Seine"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
