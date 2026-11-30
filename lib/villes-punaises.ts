@@ -1868,6 +1868,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "elancourt",
+      "nom": "Élancourt",
+      "a": "à Élancourt",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Élancourt (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Élancourt : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Élancourt réunit un vieux village de meulière dans la vallée et, sur le plateau, les quartiers de la ville nouvelle bâtis à partir de 1970 : la Villedieu, les Nouveaux Horizons, les Sept-Mares, le Pré-Yvelines, la Clef de Saint-Pierre.",
+          "Près de deux ménages sur trois y sont propriétaires : en maison comme en copropriété, chaque logement atteint se traite sur devis écrit, et les voisins touchés sur les mêmes jours."
+      ],
+      "proches": [
+          "Maurepas",
+          "Plaisir",
+          "Trappes",
+          "La Verrière"
+      ],
+      "guides": [
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Intervenez-vous au village comme sur le plateau d'Élancourt ?", "a": "Oui, dans tous les quartiers, du vieux village à la Clef de Saint-Pierre, avec la même méthode et le même tarif."},
+        ...FAQ_COMMUNE("à Élancourt"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
