@@ -2187,6 +2187,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "les-clayes-sous-bois",
+      "nom": "Les Clayes-sous-Bois",
+      "a": "aux Clayes-sous-Bois",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit aux Clayes-sous-Bois (78) : cryogénie, vapeur",
+      "description": "Punaises de lit aux Clayes-sous-Bois : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Les Clayes-sous-Bois, village rural devenu ville pavillonnaire, garde sa rue Henri-Prou, son église Saint-Martin et le parc de Diane, avec quelques ensembles d'immeubles comme le quartier de l'Avre, au pied de la forêt de Bois-d'Arcy.",
+          "Deux foyers sur trois y sont propriétaires d'une maison ou d'un appartement : le traitement se chiffre sur devis écrit, pièce par pièce."
+      ],
+      "proches": [
+          "Plaisir",
+          "Bois-d'Arcy",
+          "Villepreux",
+          "Trappes"
+      ],
+      "guides": [
+          "vapeur-seche-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "Notre pavillon des Clayes a un étage et des combles : que traitez-vous ?", "a": "Nous inspectons tous les niveaux et ne traitons, et ne facturons, que les pièces où l'insecte est présent."},
+        ...FAQ_COMMUNE("aux Clayes-sous-Bois"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
