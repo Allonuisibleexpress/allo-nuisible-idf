@@ -3985,6 +3985,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "coubron",
+      "nom": "Coubron",
+      "a": "à Coubron",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Coubron (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Coubron : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Coubron, village au fond d’un vallon entouré par la forêt régionale de Bondy, compte deux maisons pour un appartement : bourg autour de l’église Saint-Christophe et de la mairie, lieux-dits des Coudreaux, de la Renardière et des Hautes Bruyères, étangs et aqueduc de la Dhuis.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Montfermeil",
+          "Clichy-sous-Bois",
+          "Livry-Gargan",
+          "Vaujours"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit",
+          "comment-attrape-t-on-des-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Coubron, traitez-vous les maisons du bourg et des lieux-dits ?", "a": "Oui : chaque chambre est inspectée, la literie traitée au froid et les boiseries à la vapeur sèche, du bourg aux Hautes Bruyères."},
+        ...FAQ_COMMUNE("à Coubron"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
