@@ -6181,6 +6181,76 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         {"q": "Les bois des Rinvals amènent-ils des rongeurs à Franconville ?", "a": "À l’automne, mulots et souris quittent les bois pour les maisons de lisière : fermer garages, soupiraux et passages de tuyaux."},
         ...FAQ_COMMUNE("à Franconville"),
       ]
+    },
+  {
+      "slug": "herblay-sur-seine",
+      "nom": "Herblay-sur-Seine",
+      "a": "à Herblay-sur-Seine",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Herblay-sur-Seine (95), rats et souris",
+      "description": "Rats et souris à Herblay-sur-Seine : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Herblay-sur-Seine s’étage du bord de la Seine au plateau : Village autour de l’église Saint-Martin, Quais de Seine, Val de Seine, Chênes, Fontaines et Bayonnes. Deux ménages sur trois sont propriétaires ; le surmulot remonte des berges, la souris gagne les jardins.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Berges de la Seine",
+          "Jardins et vides sanitaires des pavillons",
+          "Caves du Village",
+          "Abords de la gare"
+      ],
+      "proches": [
+          "Conflans-Sainte-Honorine",
+          "Montigny-lès-Cormeilles",
+          "Pierrelaye",
+          "La Frette-sur-Seine"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "trou-dans-le-jardin",
+          "rat-vide-sanitaire"
+      ],
+      "faq": [
+        {"q": "La Seine amène-t-elle des rats à Herblay ?", "a": "Le surmulot vit sur les berges : les maisons des quais et du coteau surveillent caves, regards et composts."},
+        ...FAQ_COMMUNE("à Herblay-sur-Seine"),
+      ]
+    },
+  {
+      "slug": "villiers-le-bel",
+      "nom": "Villiers-le-Bel",
+      "a": "à Villiers-le-Bel",
+      "code": "95",
+      "departement": "Val-d'Oise",
+      "zoneHref": "/zones/val-d-oise",
+      "title": "Dératisation à Villiers-le-Bel (95), rats et souris",
+      "description": "Rats et souris à Villiers-le-Bel : postes sécurisés, pièges, recherche et colmatage des accès. Techniciens Certibiocide, devis gratuit, garantie 1 an.",
+      "contexte": [
+          "Villiers-le-Bel, ancien village du Pays de France, réunit le Vieux Villiers autour de Saint-Didier, des lotissements des années 1920 et des grands ensembles comme les Carreaux, au contact des champs du nord. Le rat suit les sous-sols, mulots et souris les jardins.",
+          "Nous traitons maisons, immeubles et commerces, avec des postes sécurisés ou un piège sans raticide."
+      ],
+      "lieux": [
+          "Caves et vide-ordures des Carreaux",
+          "Jardins des lotissements",
+          "Maisons du Vieux Villiers",
+          "Lisière des champs"
+      ],
+      "proches": [
+          "Sarcelles",
+          "Garges-lès-Gonesse",
+          "Arnouville",
+          "Écouen"
+      ],
+      "guides": [
+          "rat-mode-de-vie",
+          "souris-par-ou-entrent-elles",
+          "trou-dans-le-jardin"
+      ],
+      "faq": [
+        {"q": "Les champs du nord amènent-ils des rongeurs à Villiers-le-Bel ?", "a": "Après les moissons, mulots et souris cherchent un abri : les maisons de lisière ferment garages, soupiraux et passages de tuyaux."},
+        ...FAQ_COMMUNE("à Villiers-le-Bel"),
+      ]
     }
 ]
 

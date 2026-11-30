@@ -15143,3 +15143,363 @@ REFONTE_DERATISATION['franconville'] = {
   ],
   sources: [geo95('95252', "Franconville"), insee95('95252', "Franconville"),  wiki95("Franconville (Val-d'Oise)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Goussainville (30/11/2026) ──
+REFONTE_DERATISATION['goussainville'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Saint-Pierre-et-Saint-Paul du Vieux Pays, les écuries voûtées et les ruines du château, la grange des Noues et les toits du vieux village au bord des champs : à Goussainville, aux portes de Roissy, la souris et le mulot passent des terres agricoles aux pavillons, le rat suit les réseaux des quartiers d’immeubles. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Goussainville (95190) : centre, Noues, gares, lotissements et Vieux Pays",
+    paras: [
+      "Sur 11,52 km² aux portes de l’aéroport de Roissy, Goussainville compte **31 301 habitants** (Insee, 2023), **11 429 logements** et **10 351 ménages** ; **53,6 %** des ménages sont propriétaires.",
+      "Selon Wikipédia, la ville a déplacé son centre au début du XXe siècle avec le chemin de fer : en 1923, les terres de la **Grange des Noues** ont été découpées en **5 000 lots** de 400 m². Le **Vieux Pays**, ancien centre, se retrouve depuis 1974 dans l’axe d’une piste de Roissy. Pour une société de dératisation : jardins, vides sanitaires et lisière des champs.",
+      "Nos techniciens rejoignent Goussainville depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Goussainville](/punaises-de-lit/goussainville). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "31 301", texte: "habitants (Insee, 2023), code postal 95190.", source: insee95('95280', "Goussainville") },
+    { valeur: "53,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : en pavillon, c’est le propriétaire qui fait dératiser.", source: insee95('95280', "Goussainville") },
+    { valeur: "5 000", texte: "lots de 400 m² vendus en 1923 sur les terres des Noues (Wikipédia) : des pavillons avec jardin et vide sanitaire.", source: wiki95("Goussainville (Val-d'Oise)", "histoire") },
+    { valeur: "2", texte: "gares du RER D, Goussainville et Les Noues (Wikipédia) : talus ferroviaires à proximité des maisons.", source: wiki95("Goussainville (Val-d'Oise)", "transports") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Goussainville : la ville quartier par quartier",
+    intro: "De quartier en quartier, Goussainville change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux Pays", texte: "Classée dès **1914**, l’**église Saint-Pierre-et-Saint-Paul** domine le Vieux Pays, dont une partie des maisons a été murée après 1974. Les bâtiments inoccupés attirent rats et souris : les rares foyers voisins ferment caves, granges et soupiraux.", photo: { src: '/villes/goussainville/saint-pierre.jpg', alt: "Le clocher illuminé de l’église Saint-Pierre-et-Saint-Paul de Goussainville la nuit", legende: "Le **Vieux Pays** : maisons vides et granges.", credit: "Fredurb1", licence: "CC BY-SA 3.0", page: W + "L%27%C3%A9glise_Saint-Pierre-Saint-Paul_de_Goussainville_(95).JPG" } },
+      { nom: "Les écuries du château", texte: "Voûtes d’arêtes et stalles de bois : les **écuries du château**, rue du Pont, sont un vestige du domaine seigneurial. Les vieux bâtiments en pierre offrent des cavités aux rongeurs ; dans les maisons anciennes voisines, nous rebouchons les joints après les pièges.", photo: { src: '/villes/goussainville/ecuries.jpg', alt: "Les voûtes et les stalles des anciennes écuries du château de Goussainville", legende: "Les **écuries** : vieux murs et cavités.", credit: "Pierre Poschadel", licence: "CC BY-SA 4.0", page: W + "Goussainville_(95),_%C3%A9curies_du_ch%C3%A2teau,_vue_diagonale_vers_le_nord-est_2.jpg" } },
+      { nom: "Les ruines du château", texte: "Derrière sa grille, le **château** n’est plus qu’une façade envahie de végétation, à l’entrée du parc du Vieux Pays. Ronces et gravats servent d’abri aux terriers : les jardins voisins gardent composts fermés et grillages enterrés.", photo: { src: '/villes/goussainville/chateau.jpg', alt: "Les ruines du château de Goussainville derrière une grille", legende: "Les **ruines** : végétation et terriers.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_Goussainville_-_Goussainville_(FR95)_-_2025-09-21_-_1.jpg" } },
+      { nom: "La grange des Noues", texte: "La **grange des Noues**, maison du XVIIIe siècle, rappelle l’ancien prieuré. Autour, le quartier loti en 1923 aligne des pavillons d’un siècle : vides sanitaires, abris de jardin et garages sont les entrées que nous fermons. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/goussainville/grange-noues.jpg', alt: "La grange des Noues, maison du XVIIIe siècle à Goussainville", legende: "Les **Noues** : pavillons, vides sanitaires, abris.", credit: "P.poschadel", licence: "CC BY-SA 2.0 fr", page: W + "Goussainville_(95),_grange_des_Noues_XVIIIe_s.,_ancien_prieur%C3%A9,_rue_Victor-Basch.jpg" } },
+      { nom: "Les champs du Vieux Pays", texte: "Vu depuis les champs, le **Vieux Pays** n’est plus qu’une ligne de toits sous les arbres. Après les moissons, mulots et souris quittent les cultures pour les maisons de lisière : garages, soupiraux et passages de tuyaux sont à fermer avant l’automne.", photo: { src: '/villes/goussainville/vieux-pays.jpg', alt: "Les toits du Vieux Pays de Goussainville au bord d’un champ", legende: "Les **champs** : mulots et souris après les moissons.", credit: "Rémih", licence: "CC BY-SA 4.0", page: W + "Vieux-Pays_Goussainville_01.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Goussainville (95190) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Goussainville (95190) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans un pavillon des Noues", x: "Pièges, vide sanitaire et passages de tuyaux refermés." },
+      { t: "Des rats dans les caves d’une résidence du centre", x: "Traitement de tout le sous-sol avec le syndic ou le bailleur." },
+      { t: "Des mulots dans un garage en lisière des champs", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Des terriers dans un jardin près du Vieux Pays", x: "Traitement des galeries, compost fermé." },
+      { t: "Un commerce près de la gare", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Goussainville",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Garges-lès-Gonesse](/deratisation/garges-les-gonesse), [Sarcelles](/deratisation/sarcelles). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Goussainville ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les champs autour de Goussainville amènent-ils des rongeurs ?", a: "Après les moissons, mulots et souris cherchent un abri : les maisons de lisière ferment garages, soupiraux et passages de tuyaux." },
+    { q: "Mon pavillon des Noues a un vide sanitaire : faut-il le traiter ?", a: "Oui s’il y a des traces : nous y posons des pièges ou des postes, puis fermons les grilles de ventilation abîmées." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Goussainville ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95280', "Goussainville"), insee95('95280', "Goussainville"),  wiki95("Goussainville (Val-d'Oise)", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Pontoise (30/11/2026) ──
+REFONTE_DERATISATION['pontoise'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "La cathédrale Saint-Maclou, la tour carrée de Notre-Dame, l’ancien hôtel de ville, les péniches sur l’Oise et la côte du Jalais peintes par un impressionniste : à Pontoise, le rat suit la rivière et les caves voûtées du centre ancien, la souris les maisons de faubourg. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Pontoise (95000) : centre ancien, Hermitage, Chou, Louvrais, Marcouville et bords de l’Oise",
+    paras: [
+      "Sur 7,15 km² au-dessus de l’**Oise**, Pontoise compte **31 970 habitants** (Insee, 2023), **15 680 logements** et **13 967 ménages** ; **36,1 %** des ménages sont propriétaires.",
+      "Wikipédia décrit une ville coupée par la voie ferrée : au nord le **Mont Bélien**, au sud **Saint-Martin**. Autour du **centre ancien**, dont certains immeubles remontent au XVe siècle, s’étendent les maisons des XIXe et XXe siècles ; à l’ouest, les grands ensembles de **Marcouville** et des **Louvrais**. Le **Chou** longe la rivière vers Auvers.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Pontoise par l’A86 et l’A15. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Pontoise](/punaises-de-lit/pontoise). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "31 970", texte: "habitants (Insee, 2023), code postal 95000.", source: insee95('95500', "Pontoise") },
+    { valeur: "36,1 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les locataires, le bailleur fait dératiser.", source: insee95('95500', "Pontoise") },
+    { valeur: "XVe s.", texte: "âge de certains immeubles du centre ancien (Wikipédia) : caves voûtées et vieux murs.", source: wiki95("Pontoise", "urbanisme") },
+    { valeur: "27,1 %", texte: "du bâti formé de maisons individuelles autour du centre (Wikipédia) : jardins et vides sanitaires.", source: wiki95("Pontoise", "urbanisme") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Pontoise : la ville quartier par quartier",
+    intro: "De quartier en quartier, Pontoise change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La cathédrale et le centre ancien", texte: "Autour de la **cathédrale Saint-Maclou**, les immeubles anciens ont des **caves voûtées**, parfois sur plusieurs niveaux. Le rat y circule par les réseaux d’eaux usées, la souris par les joints : postes verrouillés en cave, rebouchage des passages.", photo: { src: '/villes/pontoise/saint-maclou.jpg', alt: "La façade gothique de la cathédrale Saint-Maclou de Pontoise", legende: "Le **centre ancien** : caves voûtées et vieux réseaux.", credit: "Caimhghin", licence: "CC BY-SA 4.0", page: W + "Cath%C3%A9drale_Saint-Maclou_-_fa%C3%A7ade_occidentale.jpg" } },
+      { nom: "Notre-Dame et les faubourgs", texte: "À l’est, l’**église Notre-Dame** fait face aux maisons de faubourg qui descendent vers l’Oise. Jardins en pente, murets et abris : le rat y creuse ses terriers, que nous traitons avant de fermer composts et soupiraux.", photo: { src: '/villes/pontoise/notre-dame.jpg', alt: "La tour carrée de l’église Notre-Dame de Pontoise", legende: "Les **faubourgs** : jardins en pente et murets.", credit: "Caimhghin", licence: "CC BY-SA 4.0", page: W + "Notre-Dame_Pontoise_1.jpg" } },
+      { nom: "L’ancien hôtel de ville", texte: "L’**ancien hôtel de ville** rappelle la ville administrative. Les petits immeubles de la vieille ville, serrés les uns contre les autres, partagent murs et caves : une infestation se traite à l’échelle de l’îlot, avec les syndics concernés.", photo: { src: '/villes/pontoise/ancien-hotel-ville.jpg', alt: "La façade à fronton de l’ancien hôtel de ville de Pontoise", legende: "La **vieille ville** : murs et caves partagés.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ancien_H%C3%B4tel_Ville_Pontoise_1.jpg" } },
+      { nom: "Les bords de l’Oise", texte: "En **1876**, un impressionniste a peint ces **péniches** au pied de la ville. Le quartier du **Chou** longe toujours la rivière : le surmulot vit sur les berges et remonte par les réseaux, surtout après une crue. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/pontoise/peniches.jpg', alt: "Tableau impressionniste de péniches amarrées sur l’Oise à Pontoise, 1876", legende: "L’**Oise** : berges et réseaux après les crues.", credit: "Camille Pissarro", licence: "CC0", page: W + "Barges_at_Pontoise_MET_DT1865.jpg" } },
+      { nom: "L’Hermitage", texte: "La **côte du Jalais** domine l’**Hermitage**, resté semi-rural avec ses maisons anciennes et leurs jardins. Lérots et souris s’installent dans les combles à l’automne : nous piégeons puis rebouchons les passages de toiture. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/pontoise/jalais.jpg', alt: "Tableau impressionniste de la côte du Jalais à Pontoise", legende: "L’**Hermitage** : combles, jardins, lérots.", credit: "Camille Pissarro", licence: "Domaine public", page: W + "Jalais_Hill,_Pontoise.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Pontoise (95000) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Pontoise (95000) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans une cave voûtée du centre", x: "Postes verrouillés, regards et passages de canalisations rebouchés." },
+      { t: "Un rat remonté par les toilettes près de l’Oise", x: "Clapet anti-retour conseillé, réseau contrôlé." },
+      { t: "Des souris dans une maison de l’Hermitage", x: "Pièges, combles et passages de toiture refermés." },
+      { t: "Des rongeurs dans les caves d’un immeuble des Louvrais", x: "Traitement de tout le sous-sol avec le bailleur." },
+      { t: "Un restaurant de la vieille ville", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Pontoise",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Cergy](/deratisation/cergy). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Pontoise ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les caves voûtées du centre de Pontoise attirent-elles les rats ?", a: "Oui : anciennes, humides et reliées aux réseaux, elles servent de passage. Postes verrouillés et rebouchage des accès les protègent." },
+    { q: "L’Oise amène-t-elle des rats à Pontoise ?", a: "Le surmulot vit sur les berges et remonte par les réseaux après les crues : regards et clapets en bon état protègent les maisons du Chou." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Pontoise ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95500', "Pontoise"), insee95('95500', "Pontoise"),  wiki95("Pontoise", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Bezons (30/11/2026) ──
+REFONTE_DERATISATION['bezons'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Saint-Martin du vieux Bezons, les toits qui filent vers la butte de Cormeilles, l’ancien dépôt des tramways et les berges de Seine au pied du pont : à Bezons, le surmulot remonte du fleuve vers les caves des résidences, la souris gagne les pavillons. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Bezons (95870) : vieux Bezons, Agriculture, Nouveau Bezons, Chênes et bords de Seine",
+    paras: [
+      "Sur 4,16 km² seulement, Bezons compte **36 434 habitants** (Insee, 2023), **16 137 logements** et **14 841 ménages** ; **41,6 %** des ménages sont propriétaires.",
+      "Wikipédia y distingue le **vieux Bezons**, l’**Agriculture** à l’est, le **Nouveau Bezons** au sud, au bord de la **Seine**, et les **Chênes-Val-Notre-Dame** à l’ouest, avec deux zones industrielles. En 2021, **68,9 %** des logements étaient des appartements. Pour une société de dératisation : berges, caves, parkings et entrepôts.",
+      "Nos techniciens rejoignent Bezons depuis Saint-Maurice par l’A86. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Bezons](/punaises-de-lit/bezons). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "36 434", texte: "habitants (Insee, 2023), code postal 95870.", source: insee95('95063', "Bezons") },
+    { valeur: "41,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les locataires, c’est le bailleur qui fait dératiser.", source: insee95('95063', "Bezons") },
+    { valeur: "68,9 %", texte: "des logements sont des appartements (Wikipédia) : caves et locaux à poubelles se traitent ensemble.", source: wiki95("Bezons", "logement") },
+    { valeur: "3", texte: "départements se rejoignent à Bezons, Val-d’Oise, Hauts-de-Seine et Yvelines (Wikipédia) : des rives de Seine partagées.", source: wiki95("Bezons", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Bezons : la ville quartier par quartier",
+    intro: "De quartier en quartier, Bezons change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux Bezons", texte: "Autour de l’**église Saint-Martin**, petits immeubles et résidences récentes se mêlent. Caves anciennes et parkings neufs ne posent pas les mêmes problèmes : joints à reboucher dans les premières, portes et grilles à contrôler dans les seconds.", photo: { src: '/villes/bezons/saint-martin.jpg', alt: "L’église Saint-Martin de Bezons en brique sombre", legende: "Le **vieux Bezons** : caves anciennes, parkings neufs.", credit: "Thomon", licence: "CC BY-SA 4.0", page: W + "Saint-Martin_de_Bezons_c%C3%B4t%C3%A9.JPG" } },
+      { nom: "Les pavillons vers Cormeilles", texte: "Les **toits de tuiles** de Bezons filent jusqu’à la butte de Cormeilles. Plus d’un logement sur quatre est une maison : jardins, abris et vides sanitaires sont les entrées que nous fermons après le traitement des terriers.", photo: { src: '/villes/bezons/panorama.jpg', alt: "Vue des toits de Bezons vers la butte de Cormeilles", legende: "Les **pavillons** : jardins et vides sanitaires.", credit: "Sara Lachiheb", licence: "CC BY-SA 3.0", page: W + "BezonsPanorama2.jpg" } },
+      { nom: "L’ancien dépôt des tramways", texte: "Sur cette carte postale, le **dépôt des tramways** du Grand Cerf. Le tramway est revenu en 2012 avec le **T2**. Talus et locaux techniques des transports servent de couloirs aux rongeurs : les résidences riveraines protègent caves et locaux à poubelles.", photo: { src: '/villes/bezons/depot-tramways.jpg', alt: "Carte postale ancienne du dépôt des tramways du Grand Cerf à Bezons", legende: "Le **Grand Cerf** : talus et locaux techniques.", credit: "Scanné par Claude Shoshany", licence: "Domaine public", page: W + "Huet_-_Bezons_-_D%C3%A9pot_des_Tramways_(Grand_Cerf).JPG" } },
+      { nom: "Les berges et le pont", texte: "Les **berges de Seine** et le **pont de Bezons** relient la ville aux Hauts-de-Seine. Le surmulot vit au bord du fleuve et circule par les égouts : après une crue, il remonte vers les caves du **Nouveau Bezons**. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/bezons/berges-pont.jpg', alt: "Carte postale ancienne des berges de la Seine et du pont de Bezons", legende: "Les **berges** : le surmulot remonte après les crues.", credit: "Auteur inconnu", licence: "Licence Ouverte", page: W + "Carte_postale_-_Nanterre_-_Berges_de_Seine_et_pont_de_Bezons.jpg" } },
+      { nom: "Les zones d’activité", texte: "Au début du XXe siècle, les cheminées d’usines bordaient la Seine. Les deux **zones d’activité** actuelles abritent entrepôts et bureaux : quais de chargement, palettes et déchets attirent le rat. Plan de postes, registre et attestation pour chaque site.", photo: { src: '/villes/bezons/panorama-seine.jpg', alt: "Carte postale ancienne du panorama de la Seine à Bezons", legende: "Les **zones d’activité** : quais, palettes et déchets.", credit: "Bissorte", licence: "CC BY-SA 4.0", page: W + "Bezons,_panorama_de_la_Seine,_cpa.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Bezons (95870) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Bezons (95870) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’une résidence du Nouveau Bezons", x: "Traitement du sous-sol avec le syndic, regards contrôlés." },
+      { t: "Un rat remonté par les toilettes près de la Seine", x: "Clapet anti-retour conseillé, réseau contrôlé." },
+      { t: "Des souris dans un pavillon des Chênes", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Des rongeurs dans un entrepôt", x: "Plan de postes, registre et attestation." },
+      { t: "Des terriers dans un jardin de l’Agriculture", x: "Traitement des galeries, compost fermé." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Bezons",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Argenteuil](/deratisation/argenteuil), [Houilles](/deratisation/houilles), [Colombes](/deratisation/colombes), [Nanterre](/deratisation/nanterre). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Bezons ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine amène-t-elle des rats à Bezons ?", a: "Oui : le surmulot vit sur les berges et remonte par les égouts après les crues. Les résidences riveraines gardent caves et regards fermés." },
+    { q: "Mon entrepôt est en zone d’activité : que proposez-vous ?", a: "Un contrat avec plan de postes, passages réguliers, registre et attestation pour vos contrôles." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Bezons ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95063', "Bezons"), insee95('95063', "Bezons"),  wiki95("Bezons", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Herblay-sur-Seine (30/11/2026) ──
+REFONTE_DERATISATION['herblay-sur-seine'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Saint-Martin sur son coteau, le clocher vu depuis l’autre rive, la Seine peinte par petites touches en 1889, la place du Montcel et la gare de brique : à Herblay-sur-Seine, le surmulot remonte des berges vers les maisons du coteau, la souris gagne les jardins du plateau. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Herblay-sur-Seine (95220) : Village, centre-ville, Quais de Seine, Val de Seine, Chênes et Bayonnes",
+    paras: [
+      "Sur 12,74 km² au bord de la **Seine**, Herblay-sur-Seine compte **31 779 habitants** (Insee, 2023), **13 379 logements** et **12 035 ménages** ; **64,7 %** des ménages sont propriétaires.",
+      "Selon Wikipédia, un bourg s’est formé en surplomb du fleuve, autour de l’**église Saint-Martin** ; les terres agricoles ont ensuite façonné plus d’une quinzaine de quartiers, du **Village** aux **Quais de Seine**, du **Val de Seine** aux **Chênes**, aux **Fontaines** et aux **Bayonnes**. Pour une société de dératisation : berges, coteau, jardins.",
+      "Depuis Saint-Maurice, nos techniciens gagnent Herblay-sur-Seine par l’A86 et l’A15. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Herblay-sur-Seine](/punaises-de-lit/herblay-sur-seine). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "31 779", texte: "habitants (Insee, 2023), code postal 95220.", source: insee95('95306', "Herblay-sur-Seine") },
+    { valeur: "64,7 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, c’est l’occupant qui fait dératiser.", source: insee95('95306', "Herblay-sur-Seine") },
+    { valeur: "12,74 km²", texte: "de la Seine à la plaine de Pierrelaye (Wikipédia) : berges au sud, champs au nord.", source: wiki95("Herblay-sur-Seine", "géographie") },
+    { valeur: "XIIe s.", texte: "âge de l’église Saint-Martin, sur le coteau qui domine le fleuve (Wikipédia).", source: wiki95("Herblay-sur-Seine", "patrimoine") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Herblay-sur-Seine : la ville quartier par quartier",
+    intro: "De quartier en quartier, Herblay-sur-Seine change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Village", texte: "Bâtie au **XIIe siècle**, l’**église Saint-Martin** domine le Village. Maisons anciennes à murs épais, caves et dépendances : la souris passe par les joints et les passages de tuyaux, que nous rebouchons après la pose de pièges.", photo: { src: '/villes/herblay-sur-seine/saint-martin.jpg', alt: "L’église Saint-Martin d’Herblay vue depuis le sud-ouest", legende: "Le **Village** : murs épais, caves et dépendances.", credit: "Pierre Poschadel", licence: "CC BY-SA 3.0", page: W + "Herblay_(95),_%C3%A9glise_Saint-Martin,_vue_depuis_le_sud-ouest_2.jpg" } },
+      { nom: "Le coteau au-dessus de la Seine", texte: "Vu de l’autre rive, le clocher émerge des arbres au sommet du **coteau**. Les maisons étagées sur la pente ont jardins en terrasses et murets : le rat y creuse ses terriers, au plus près des composts.", photo: { src: '/villes/herblay-sur-seine/seine-eglise.jpg', alt: "Le clocher d’Herblay au-dessus des arbres, vu de l’autre rive de la Seine", legende: "Le **coteau** : terrasses, murets, terriers.", credit: "Benchaum", licence: "CC BY-SA 3.0", page: W + "HerblaySeineEglise.JPG" } },
+      { nom: "Les bords de Seine", texte: "Cette **vue de la Seine** peinte en 1889 montre le coteau et son clocher. Les **Quais de Seine** accueillent aujourd’hui promeneurs et pêcheurs : le surmulot vit sur les berges et remonte vers les caves après une crue. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/herblay-sur-seine/seine-1889.jpg', alt: "Tableau néo-impressionniste de la Seine à Herblay en 1889", legende: "Les **quais** : berges et crues.", credit: "Paul Signac", licence: "Domaine public", page: W + "Signac_-_View_of_the_Seine_at_Herblay,_1889,_1980.367.jpg" } },
+      { nom: "La place du Montcel", texte: "Volets peints et porte cochère : les maisons de la **place du Montcel** sont mitoyennes. Caves et murs communs relient les logements ; quand deux voisins entendent des grattements, nous traitons les deux maisons le même jour.", photo: { src: '/villes/herblay-sur-seine/place-montcel.jpg', alt: "Les maisons à volets de la place du Montcel à Herblay", legende: "La **place du Montcel** : murs et caves communs.", credit: "Pierre Poschadel", licence: "CC BY-SA 3.0", page: W + "Herblay_(95),_place_du_Montcel_1.JPG" } },
+      { nom: "La gare", texte: "La **gare d’Herblay**, en brique et pierre, est entourée d’activités et de résidences. Talus ferroviaires et locaux à poubelles attirent les rongeurs : postes verrouillés et portes contrôlées dans les immeubles voisins.", photo: { src: '/villes/herblay-sur-seine/gare.jpg', alt: "Le bâtiment de brique et de pierre de la gare d’Herblay", legende: "La **gare** : talus et locaux à poubelles.", credit: "Geralix", licence: "CC BY-SA 3.0", page: W + "Gare_d%27Herblay_01.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Herblay-sur-Seine (95220) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Herblay-sur-Seine (95220) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans un jardin du coteau", x: "Traitement des terriers, compost fermé, grilles sur les soupiraux." },
+      { t: "Des souris dans une maison du Village", x: "Pièges, joints et passages de tuyaux rebouchés." },
+      { t: "Un rat près des quais après une crue", x: "Regards contrôlés, clapet anti-retour conseillé." },
+      { t: "Des rongeurs au parking d’une résidence près de la gare", x: "Postes verrouillés, contrôle des portes." },
+      { t: "Un commerce du centre-ville", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Herblay-sur-Seine",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Conflans-Sainte-Honorine](/deratisation/conflans-sainte-honorine), [Sartrouville](/deratisation/sartrouville). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Herblay-sur-Seine ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine amène-t-elle des rats à Herblay ?", a: "Le surmulot vit sur les berges et remonte vers les caves après les crues : les maisons des quais surveillent regards et soupiraux." },
+    { q: "Ma maison est sur le coteau : pourquoi des terriers ?", a: "Jardins en terrasses, murets et composts offrent abri et nourriture : nous traitons les galeries, puis fermons les accès." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Herblay-sur-Seine ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95306', "Herblay-sur-Seine"), insee95('95306', "Herblay-sur-Seine"),  wiki95("Herblay-sur-Seine", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Villiers-le-Bel (30/11/2026) ──
+REFONTE_DERATISATION['villiers-le-bel'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_95,
+  reglement: REGLEMENT_95,
+  accroche: "L’église Saint-Didier et ses chapelles gothiques, l’allée des Quinconces sur une carte postale, le village peint au milieu des champs, les meules de 1876 et la ville vue du ciel : à Villiers-le-Bel, le rat suit les sous-sols des grands ensembles, mulots et souris passent des champs aux pavillons. Nous adaptons la dératisation à chaque quartier.",
+  societe: {
+    titre: "Société de dératisation à Villiers-le-Bel (95400) : Vieux Villiers, Carreaux, Puits la Marlière, Cerisaie et lisière des champs",
+    paras: [
+      "Sur 7,3 km² au nord de Sarcelles, Villiers-le-Bel compte **30 053 habitants** (Insee, 2023), **10 898 logements** et **10 203 ménages** ; **28,2 %** des ménages sont propriétaires.",
+      "Selon Wikipédia, cet ancien village du **Pays de France** s’est loti dès les années 1920, avant l’arrivée d’un grand ensemble à la fin des années 1950. En 2021, **77,8 %** des logements étaient des appartements. Au nord, les **terres agricoles** s’étendent vers Le Plessis-Gassot et Bouqueval.",
+      "Nos techniciens rejoignent Villiers-le-Bel depuis Saint-Maurice par l’A86 et l’A1. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** d’un immeuble se fait cage par cage.",
+      "Pour la même ville : [punaises de lit à Villiers-le-Bel](/punaises-de-lit/villiers-le-bel). Dans le département : [souris dans le Val-d’Oise](/souris/val-d-oise) et [cafards dans le Val-d’Oise](/cafards/val-d-oise).",
+    ],
+  },
+  chiffres: [
+    { valeur: "30 053", texte: "habitants (Insee, 2023), code postal 95400.", source: insee95('95680', "Villiers-le-Bel") },
+    { valeur: "28,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : pour les autres, le bailleur fait dératiser.", source: insee95('95680', "Villiers-le-Bel") },
+    { valeur: "1 675", texte: "logements aux Carreaux, bâtis de 1956 à 1963 (Wikipédia) : caves et vide-ordures à traiter ensemble.", source: wiki95("Villiers-le-Bel", "urbanisme") },
+    { valeur: "77,8 %", texte: "des logements sont des appartements (Wikipédia) : les parties communes concentrent les interventions.", source: wiki95("Villiers-le-Bel", "logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Villiers-le-Bel : la ville quartier par quartier",
+    intro: "De quartier en quartier, Villiers-le-Bel change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Vieux Villiers", texte: "Autour de l’**église Saint-Didier**, le Vieux Villiers garde ses maisons anciennes, avec caves et greniers. Lérots et souris s’y installent à l’automne : pièges, puis rebouchage des passages de toiture et des joints.", photo: { src: '/villes/villiers-le-bel/saint-didier.jpg', alt: "L’église Saint-Didier de Villiers-le-Bel et ses chapelles gothiques", legende: "Le **Vieux Villiers** : caves, greniers, lérots.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Villiers-le-Bel_(95),_%C3%A9glise_Saint-Didier,_%C3%A9l%C3%A9vation_sud.jpg" } },
+      { nom: "L’allée des Quinconces", texte: "Sur cette carte postale, l’**allée des Quinconces** et ses grands arbres, où passait un tramway vers 1905. Les maisons qui la bordent ont des jardins arborés : feuilles, compost et nourriture pour oiseaux attirent les rongeurs. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/villiers-le-bel/quinconces.jpg', alt: "Carte postale ancienne de l’allée des Quinconces à Villiers-le-Bel", legende: "Les **Quinconces** : jardins arborés et mangeoires.", credit: "Scanné par Claude_villetaneuse", licence: "Domaine public", page: W + "Marlot_-_VILLIERS-LE-BEL_-_Quinconces.JPG" } },
+      { nom: "Le village dans les champs", texte: "Sur cette toile, le clocher émerge au milieu des champs du **Pays de France**. Les lotissements des années 1920 ont gardé leurs jardins et leurs vides sanitaires : les entrées que nous fermons après le traitement des terriers.", photo: { src: '/villes/villiers-le-bel/bogoliubov.jpg', alt: "Tableau du XIXe siècle montrant le village de Villiers-le-Bel au milieu des champs", legende: "Les **lotissements** : jardins et vides sanitaires.", credit: "Alexey Bogolyubov", licence: "Domaine public", page: W + "Alexei_Bogoliubov_-_Villiers-le-Bel.jpg" } },
+      { nom: "Les champs du nord", texte: "Meules de foin et chemin de terre : en **1876**, la campagne entourait le village. Les terres agricoles qui subsistent au nord abritent mulots et souris, qui gagnent les maisons de lisière après les moissons.", photo: { src: '/villes/villiers-le-bel/paysage-1876.jpg', alt: "Tableau de 1876 représentant des meules de foin à Villiers-le-Bel", legende: "Les **champs** : mulots après les moissons.", credit: "Frank Ruggles", licence: "Domaine public", page: W + "Villiers-le-Bel,_France,_by_Ernest_Wadsworth_Longfellow,_1876_(39e28d8d-d5cd-4def-a518-cde323fd9840).jpg" } },
+      { nom: "Les grands ensembles", texte: "Vue d’avion, la ville montre ses **grands ensembles** au sud et ses champs au nord. Dans les immeubles, caves, vide-ordures et locaux techniques communiquent : nous traitons tout le sous-sol d’un bâtiment avec le bailleur.", photo: { src: '/villes/villiers-le-bel/vue-aerienne.jpg', alt: "Vue aérienne de Villiers-le-Bel, immeubles au sud et champs au nord", legende: "Les **grands ensembles** : sous-sols communs.", credit: "Pymouss", licence: "CC BY-SA 4.0", page: W + "Villiers-le-Bel_-_vue_a%C3%A9rienne_20180504.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Villiers-le-Bel (95400) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Villiers-le-Bel (95400) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’un bâtiment des Carreaux", x: "Traitement de tout le sous-sol avec le bailleur, vide-ordures compris." },
+      { t: "Des mulots dans un garage en lisière des champs", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Des lérots dans les combles du Vieux Villiers", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des souris dans un pavillon des années 1920", x: "Pièges, vide sanitaire refermé." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Villiers-le-Bel",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Sarcelles](/deratisation/sarcelles), [Garges-lès-Gonesse](/deratisation/garges-les-gonesse). Toutes nos villes du département : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Villiers-le-Bel ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les champs du nord amènent-ils des rongeurs ?", a: "Après les moissons, mulots et souris cherchent un abri : les maisons de lisière ferment garages, soupiraux et passages de tuyaux." },
+    { q: "Des rats dans ma cité : qui appeler ?", a: "Le bailleur ou le syndic : caves, vide-ordures et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Villiers-le-Bel ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo95('95680', "Villiers-le-Bel"), insee95('95680', "Villiers-le-Bel"),  wiki95("Villiers-le-Bel", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
