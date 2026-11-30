@@ -1723,6 +1723,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "plaisir",
+      "nom": "Plaisir",
+      "a": "à Plaisir",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Plaisir (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Plaisir : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Plaisir est passée en quelques décennies d'un bourg agricole à sept hameaux à une ville de plus de 30 000 habitants : lotissements de pavillons des années 1970, petits immeubles du Valibout, résidences du centre.",
+          "Dans un pavillon, l'insecte se déplace d'une chambre à l'autre par le couloir et l'escalier ; dans un immeuble, il passe par les gaines et les plinthes. Le traitement suit ce chemin."
+      ],
+      "proches": [
+          "Les Clayes-sous-Bois",
+          "Élancourt",
+          "Bois-d'Arcy",
+          "Trappes"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "cryogenie-punaises-de-lit",
+          "vapeur-seche-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Notre pavillon de Plaisir a deux étages : faut-il tout traiter ?", "a": "Toutes les pièces sont inspectées ; seules celles où l'insecte est trouvé sont traitées et facturées."},
+        ...FAQ_COMMUNE("à Plaisir"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
