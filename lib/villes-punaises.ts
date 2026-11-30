@@ -3463,6 +3463,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "stains",
+      "nom": "Stains",
+      "a": "à Stains",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Stains (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Stains : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Stains, dans la plaine de France au nord de Saint-Denis, est une ville où chaque époque du logement social a laissé sa trace : la cité-jardin de l’entre-deux-guerres, le Moulin-Neuf de 1959, le Clos Saint-Lazare et Allende, autour d’un centre installé dans les écuries de l’ancien château, avec le tram-train T11.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Saint-Denis",
+          "La Courneuve",
+          "Dugny",
+          "Pierrefitte-sur-Seine"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "nuisibles-location-copropriete-qui-paie",
+          "punaises-de-lit-sans-insecticide"
+      ],
+      "faq": [
+        {"q": "À Stains, intervenez-vous dans les pavillons de la cité-jardin ?", "a": "Oui : ces maisons se traitent pièce par pièce, au froid pour la literie et à la vapeur pour les boiseries, et le bailleur reçoit une attestation par logement."},
+        ...FAQ_COMMUNE("à Stains"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
