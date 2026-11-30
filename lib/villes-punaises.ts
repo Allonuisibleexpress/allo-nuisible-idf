@@ -3724,6 +3724,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "neuilly-plaisance",
+      "nom": "Neuilly-Plaisance",
+      "a": "à Neuilly-Plaisance",
+      "code": "93",
+      "departement": "Seine-Saint-Denis",
+      "zoneHref": "/zones/seine-saint-denis",
+      "title": "Punaises de lit à Neuilly-Plaisance (93) : cryogénie, vapeur",
+      "description": "Punaises de lit à Neuilly-Plaisance : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Neuilly-Plaisance, entre la Marne et le plateau d’Avron, est une ville pavillonnaire née en 1892 : centre autour de l’église Saint-Henri et de l’avenue Victor-Hugo, plateau d’Avron et son église de béton, cité des Renouillères, parc des Coteaux d’Avron et gare du RER A.",
+          "Nous y traitons les punaises de lit en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": [
+          "Neuilly-sur-Marne",
+          "Rosny-sous-Bois",
+          "Villemomble",
+          "Noisy-le-Grand"
+      ],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "punaises-de-lit-sans-insecticide",
+          "comment-attrape-t-on-des-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "À Neuilly-Plaisance, traitez-vous les pavillons du plateau d’Avron ?", "a": "Oui : chaque chambre est inspectée, puis seules celles où l’insecte est présent sont traitées, au froid ou à la vapeur."},
+        ...FAQ_COMMUNE("à Neuilly-Plaisance"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
