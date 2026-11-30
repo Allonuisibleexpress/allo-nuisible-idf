@@ -2042,6 +2042,35 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   {
+      "slug": "carrieres-sous-poissy",
+      "nom": "Carrières-sous-Poissy",
+      "a": "à Carrières-sous-Poissy",
+      "code": "78",
+      "departement": "Yvelines",
+      "zoneHref": "/zones/yvelines",
+      "title": "Punaises de lit à Carrières-sous-Poissy (78) : cryogénie, vapeur",
+      "description": "Punaises de lit à Carrières-sous-Poissy : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Carrières-sous-Poissy, sur la rive droite de la Seine face à Poissy, réunit les quartiers de Saint-Blaise et des Arpents, du Parc et de Champfleury, de Saint-Louis, des Fleurs et des Étangs, et l'île habitée de la Dérivation.",
+          "Six foyers sur dix y sont locataires : c'est au bailleur de faire traiter le logement, et en immeuble les voisins atteints dans la même série de visites."
+      ],
+      "proches": [
+          "Poissy",
+          "Achères",
+          "Andrésy",
+          "Triel-sur-Seine"
+      ],
+      "guides": [
+          "punaises-de-lit-sans-insecticide",
+          "cryogenie-punaises-de-lit",
+          "insecticide-punaises-de-lit"
+      ],
+      "faq": [
+        {"q": "Nous habitons l'île de la Dérivation : la Seine peut-elle amener des punaises de lit ?", "a": "Non : la punaise de lit ne vit qu'à l'intérieur des logements et arrive avec des bagages, des vêtements ou des meubles."},
+        ...FAQ_COMMUNE("à Carrières-sous-Poissy"),
+      ]
+    },
+  {
       "slug": "evry-courcouronnes",
       "nom": "Évry-Courcouronnes",
       "a": "à Évry-Courcouronnes",
