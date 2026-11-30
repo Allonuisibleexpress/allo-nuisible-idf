@@ -9793,3 +9793,371 @@ REFONTE_DERATISATION['verneuil-sur-seine'] = {
   ],
   sources: [geo78('78642', "Verneuil-sur-Seine"), insee78('78642', "Verneuil-sur-Seine"), wiki78("Verneuil-sur-Seine", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }
+
+// ── Seine-et-Marne (77) : sources communes (30/11/2026). Le règlement sanitaire départemental de Seine-et-Marne
+// n'est pas cité par numéro d'article (aucun texte officiel lisible consulté) : on cite le texte sans numéro.
+const QUI_PAIE_77 = '**Qui paie** : dans un logement loué, le bailleur doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989, **article 6**) ; en copropriété, les parties communes relèvent du **syndic** ; une maison, de son propriétaire.'
+const REGLEMENT_77 = 'loi du 6 juillet 1989 et règlement sanitaire départemental de Seine-et-Marne'
+const geo77 = geo78
+const insee77 = insee78
+const wiki77 = wiki78
+
+// ── Meaux (30/11/2026) ──
+REFONTE_DERATISATION['meaux'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "La cathédrale Saint-Étienne et ses rues piétonnes, le jardin Bossuet, la gare de 1890, les immeubles de Beauval le long du canal de l’Ourcq et la Grande-Île entre deux bras de la Marne : à Meaux, ville d’eau et d’immeubles, le rat suit la rivière et les réseaux, la souris les caves. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Meaux (77100) : centre historique, Beauval, Dunant, Grande-Île et bords de Marne",
+    paras: [
+      "Ville-centre du nord de la Seine-et-Marne, Meaux compte **56 905 habitants** (Insee, 2023) et **26 235 logements** ; seuls **37 %** des ménages sont propriétaires. D’après Wikipédia, près de **huit logements sur dix** sont des appartements : caves, locaux à poubelles et parkings sont les premiers terrains de chasse du dératiseur.",
+      "La ville s’organise autour de la **Marne**, qui la traverse en boucle, et du **canal de l’Ourcq** au sud. Le centre historique garde ses caves anciennes autour de la cathédrale ; **Beauval** et **Dunant** réunissent les grands ensembles ; la **Grande-Île** et les quais longent l’eau. Pour une société de dératisation, cela signifie berges, réseaux d’égout et sous-sols collectifs.",
+      "Nos techniciens rejoignent Meaux depuis Saint-Maurice par l’A4 puis la N330, chaque jour. Notre **société de dératisation** intervient aussi en **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Meaux](/punaises-de-lit/meaux), [souris à Meaux](/souris/meaux) et [cafards à Meaux](/cafards/meaux).",
+    ],
+  },
+  chiffres: [
+    { valeur: "56 905", texte: "habitants (Insee, 2023), code postal 77100.", source: insee77('77284', "Meaux") },
+    { valeur: "26 235", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77284', "Meaux") },
+    { valeur: "78,9 %", texte: "des logements sont des appartements (Wikipédia) : caves et locaux à déchets communs, à traiter avec le syndic ou le bailleur.", source: wiki77("Meaux", "logement") },
+    { valeur: "37 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77284', "Meaux") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Meaux : la ville quartier par quartier",
+    intro: "De quartier en quartier, Meaux change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le centre historique", texte: "Autour de la **cathédrale Saint-Étienne**, immeubles anciens, caves voûtées et rues piétonnes commerçantes : le rat monte des égouts par les regards et les soupiraux. Traitement des caves, grilles sur les ouvertures, et plan de postes pour les commerces. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/meaux/cathedrale.jpg', alt: "La façade gothique de la cathédrale Saint-Étienne de Meaux", legende: "La **cathédrale Saint-Étienne** : caves anciennes et commerces du centre.", credit: "Toine77", licence: "CC BY-SA 3.0", page: W + "Cath%C3%A9drale_Saint-Etienne_de_Meaux..JPG" } },
+      { nom: "Le jardin Bossuet", texte: "Le **jardin à la française** du palais épiscopal et les remparts qui l’entourent : buis, massifs et vieux murs offrent abri aux rongeurs. Les maisons voisines ferment leurs soupiraux et ne laissent pas de nourriture dehors. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/meaux/jardin-bossuet.jpg', alt: "Le palais épiscopal de Meaux et le jardin Bossuet vus d’en haut", legende: "Le **jardin Bossuet** : massifs et vieux murs au pied des maisons.", credit: "Toine77", licence: "CC BY-SA 3.0", page: W + "Le_palais_%C3%A9piscopal_et_le_jardin_Bossuet.jpg" } },
+      { nom: "La gare et le Marché", texte: "Autour de la **gare** et du **marché couvert**, commerces de bouche et immeubles serrés : déchets alimentaires et réseaux anciens. Postes d’appâtage verrouillés dans les réserves, bacs fermés, caves contrôlées.", photo: { src: '/villes/meaux/gare.jpg', alt: "La façade de la gare de Meaux et son horloge", legende: "La **gare de Meaux**, construite en 1890 : commerces et immeubles du quartier.", credit: "P.poschadel", licence: "CC BY-SA 3.0", page: W + "Meaux_(77),_gare_SNCF_de_1890_03.jpg" } },
+      { nom: "Beauval, Dunant et le canal", texte: "**Beauval**, quartier le plus peuplé, et **Dunant** longent le **canal de l’Ourcq** : tours, parkings souterrains, vide-ordures. Un rat dans un sous-sol circule d’un bâtiment à l’autre : le bailleur ou le syndic doit traiter l’ensemble.", photo: { src: '/villes/meaux/canal-beauval.jpg', alt: "Le chemin de halage du canal de l’Ourcq au sud du quartier de Beauval à Meaux", legende: "Le **canal de l’Ourcq** à Beauval : sous-sols des tours à traiter ensemble.", credit: "VVVCFFrance", licence: "CC0", page: W + "Canal_de_l%27Ourcq_%C3%A0_Meaux_au_sud_du_quartier_de_Beauval.jpg" } },
+      { nom: "La Grande-Île et les quais", texte: "Sur la **Grande-Île**, entre deux bras de la Marne, le **surmulot** vit dans les berges et remonte vers les caves par les réseaux, surtout après une crue. Maisons et résidences des quais : clapets anti-retour et soupiraux grillagés. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/meaux/grande-ile.jpg', alt: "La Marne vue depuis le quai de la Grande Île à Meaux", legende: "La **Marne** à la Grande-Île : berges et caves des quais.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Marne_vue_depuis_quai_Grande_%C3%8Ele_Meaux_2.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Meaux (77100) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Meaux (77100) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans le parking d’une tour", x: "Traitement du sous-sol entier avec le bailleur, locaux à déchets compris." },
+      { t: "Un rat dans une cave du centre", x: "Postes verrouillés et rebouchage des soupiraux et des passages de canalisations." },
+      { t: "Un commerce du marché", x: "Plan de postes numérotés et registre des passages." },
+      { t: "Des rats après une crue près des quais", x: "Contrôle des réseaux et pose de clapets." },
+      { t: "Des souris dans l’appartement", x: "Passages autour des tuyaux à boucher. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Meaux",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Villeparisis](/deratisation/villeparisis), [Chelles](/deratisation/chelles), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Meaux ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Marne amène-t-elle des rats à Meaux ?", a: "Le surmulot vit près de l’eau et circule par les égouts : les caves des quais et de la Grande-Île sont à surveiller, surtout après une montée des eaux." },
+    { q: "J’habite à Beauval : qui doit agir ?", a: "Le bailleur ou le syndic : caves, parkings et locaux à poubelles sont des parties communes. Signalez par écrit, photos jointes." },
+    { q: "J’ai un commerce au centre : que dois-je prévoir ?", a: "Un plan de lutte avec postes numérotés et registre, présenté en cas de contrôle d’hygiène." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Meaux ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77284', "Meaux"), insee77('77284', "Meaux"), wiki77("Meaux", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Chelles (30/11/2026) ──
+REFONTE_DERATISATION['chelles'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-André et le vieux bourg, l’ancienne mairie-école, la gare de Chelles-Gournay, les villas et les pavillons des Coudreaux ou des Abbesses, la Grande Prairie et les îles de la Marne : à Chelles, deuxième ville du département, maisons et immeubles se partagent la ville presque à parts égales. Rats et souris y trouvent jardins, caves et berges.",
+  societe: {
+    titre: "Société de dératisation à Chelles (77500) : centre, Grande Prairie, quartiers pavillonnaires et bords de Marne",
+    paras: [
+      "Chelles compte **54 620 habitants** (Insee, 2023) et **24 563 logements** ; **55,7 %** des ménages sont propriétaires. Selon Wikipédia, le parc se partageait en 2016 entre **44,9 %** de maisons et **53,6 %** d’appartements, avec une quinzaine de quartiers, du centre aux hameaux de **Chantereine**.",
+      "Au sud, la **Marne**, le canal de Chelles et la réserve naturelle des îles ; au centre, la gare et l’avenue de la Résistance ; tout autour, des quartiers de pavillons. Pour une société de dératisation : jardins, vides sanitaires et abris dans les quartiers de maisons, caves et parkings dans les ensembles, berges au sud.",
+      "Nos techniciens rejoignent Chelles depuis Saint-Maurice par l’A4 et la N34, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Chelles](/punaises-de-lit/chelles), [souris à Chelles](/souris/chelles) et [cafards à Chelles](/cafards/chelles).",
+    ],
+  },
+  chiffres: [
+    { valeur: "54 620", texte: "habitants (Insee, 2023), code postal 77500.", source: insee77('77108', "Chelles") },
+    { valeur: "24 563", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77108', "Chelles") },
+    { valeur: "44,9 %", texte: "des logements étaient des maisons en 2016 (Wikipédia) : jardins, abris et vides sanitaires à surveiller.", source: wiki77("Chelles", "logement") },
+    { valeur: "55,7 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77108', "Chelles") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Chelles : la ville quartier par quartier",
+    intro: "De quartier en quartier, Chelles change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le vieux bourg", texte: "Autour de l’**église Saint-André** et de son cimetière ancien, maisons de bourg et murs de pierre : caves et soupiraux sont les entrées du rat. Traitement des caves et pose de grilles.", photo: { src: '/villes/chelles/saint-andre.jpg', alt: "L’église Saint-André de Chelles au milieu de son cimetière ancien", legende: "L’**église Saint-André** : maisons anciennes et caves du bourg.", credit: "Reinhardhauke", licence: "CC BY-SA 3.0", page: W + "Chelles_(Seine-et-Marne)_Saint-Andr%C3%A9_12011.JPG" } },
+      { nom: "Le quartier Gambetta", texte: "L’**ancienne mairie-école**, devenue musée, marque le quartier Gambetta, le plus ancien de la ville selon Wikipédia. Maisons de ville et cours : un rat installé dans une cour gagne les sous-sols voisins, nous traitons et rebouchons.", photo: { src: '/villes/chelles/ancienne-mairie.jpg', alt: "L’ancienne mairie-école de Chelles, aujourd’hui musée", legende: "L’**ancienne mairie** et le quartier Gambetta : cours et maisons de ville.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ancienne_mairie_Chelles_Seine_Marne_7.jpg" } },
+      { nom: "La gare et la Résistance", texte: "La **gare de Chelles-Gournay**, le marché et les commerces de l’avenue de la Résistance : déchets alimentaires, réserves et réseaux. Postes verrouillés chez les commerçants, bacs fermés dans les immeubles.", photo: { src: '/villes/chelles/gare.jpg', alt: "Le bâtiment de la gare de Chelles-Gournay", legende: "La **gare de Chelles-Gournay** : commerces et marché du quartier.", credit: "Eole99", licence: "CC BY-SA 3.0", page: W + "GareChelles.jpg" } },
+      { nom: "Les quartiers de pavillons", texte: "Villas anciennes et pavillons des **Coudreaux**, des **Abbesses** ou des **Monts-Chalats** : jardins, compost, abris de jardin et vides sanitaires. Les rats creusent sous les dalles et les terrasses : traitement des terriers, grilles sur les aérations. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/chelles/villa-max.jpg', alt: "Une villa ancienne de brique et de pierre à Chelles", legende: "Une **villa ancienne** : jardins et vides sanitaires des quartiers de maisons.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Villa_Max_Chelles_Seine_Marne_4.jpg" } },
+      { nom: "Les îles et la Marne", texte: "La **réserve naturelle des îles de Chelles** et les bords de Marne : eau, végétation, promeneurs. Le surmulot y vit et rejoint les maisons et la **Grande Prairie** par les réseaux. Ne pas nourrir les canards au bord de l’eau. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/chelles/ile-refuge.jpg', alt: "L’île Refuge, dans la réserve naturelle régionale des îles de Chelles", legende: "L’**île Refuge** : berges de Marne, territoire du surmulot.", credit: "Myrabella", licence: "CC BY-SA 3.0", page: W + "Chelles_ile_Refuge.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Chelles (77500) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Chelles (77500) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat sous la terrasse du pavillon", x: "Traitement des galeries et fermeture du vide sanitaire." },
+      { t: "Des rats dans les caves d’une résidence", x: "Traitement des parties communes avec le syndic." },
+      { t: "Des terriers dans la pelouse", x: "Voir [trou dans le jardin](/blog/trou-dans-le-jardin) : rat, taupe ou campagnol." },
+      { t: "Un compost qui attire les rongeurs", x: "Bac fermé, pas de restes cuits. Voir [rat et compost](/blog/rat-compost)." },
+      { t: "Des souris dans le garage", x: "Seuil de porte et passages de câbles à boucher." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Chelles",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Villeparisis](/deratisation/villeparisis), [Champs-sur-Marne](/deratisation/champs-sur-marne), [Meaux](/deratisation/meaux). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Chelles ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Pourquoi des rats dans mon jardin à Chelles ?", a: "Compost ouvert, nourriture d’animaux, abri de jardin encombré : le rat trouve abri et repas. Ranger, fermer et traiter les terriers le prive des deux." },
+    { q: "Les bords de Marne sont-ils plus exposés ?", a: "Le surmulot vit près de l’eau : les maisons proches des berges et du canal sont à surveiller après les crues." },
+    { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge ; en location, c’est le bailleur." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Chelles ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77108', "Chelles"), insee77('77108', "Chelles"), wiki77("Chelles", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Melun (30/11/2026) ──
+REFONTE_DERATISATION['melun'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "La collégiale Notre-Dame sur l’île Saint-Étienne, la préfecture dans l’ancienne abbaye Saint-Père, les tours de Montaigu sur le plateau nord, le lavoir de Saint-Liesne au bord de l’Almont : à Melun, préfecture traversée par la Seine, plus de huit logements sur dix sont des appartements. Le rat suit le fleuve et les réseaux, la souris les immeubles.",
+  societe: {
+    titre: "Société de dératisation à Melun (77000) : île Saint-Étienne, centre, Montaigu, Almont et Saint-Liesne",
+    paras: [
+      "Préfecture de la Seine-et-Marne, Melun compte **45 995 habitants** (Insee, 2023) et **21 849 logements** ; seulement **27,7 %** des ménages sont propriétaires. D’après Wikipédia, **85,2 %** des logements sont des appartements, et les quartiers nord du plateau réunissent près de **60 %** des habitants.",
+      "La **Seine** traverse la ville et enserre l’**île Saint-Étienne** ; l’**Almont** la rejoint à l’est. Au nord, les grands ensembles de **Montaigu** et de l’Almont ; au centre, immeubles anciens et commerces. Pour une société de dératisation : sous-sols des tours, caves anciennes du centre et quais.",
+      "Nos techniciens rejoignent Melun depuis Saint-Maurice par la N104 puis l’A5a, chaque jour. Notre **société de dératisation** intervient en **urgence** le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Melun](/punaises-de-lit/melun), [souris à Melun](/souris/melun) et [cafards à Melun](/cafards/melun).",
+    ],
+  },
+  chiffres: [
+    { valeur: "45 995", texte: "habitants (Insee, 2023), code postal 77000.", source: insee77('77288', "Melun") },
+    { valeur: "21 849", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77288', "Melun") },
+    { valeur: "85,2 %", texte: "des logements sont des appartements (Wikipédia) : caves, parkings et locaux à déchets communs à traiter.", source: wiki77("Melun", "logement") },
+    { valeur: "27,7 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77288', "Melun") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Melun : la ville quartier par quartier",
+    intro: "De quartier en quartier, Melun change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’île Saint-Étienne", texte: "Sur l’**île Saint-Étienne**, la **collégiale Notre-Dame** domine les quais. Immeubles anciens et caves au ras de l’eau : le surmulot y remonte des berges et des réseaux. Traitement des caves, clapets et grilles.", photo: { src: '/villes/melun/collegiale.jpg', alt: "La collégiale Notre-Dame de Melun sur l’île Saint-Étienne, vue depuis la Seine", legende: "La **collégiale Notre-Dame** sur l’île : caves au ras de la Seine.", credit: "Velvet", licence: "CC BY-SA 3.0", page: W + "Melun_collegiale_ND_de_melun.JPG" } },
+      { nom: "Le centre et la préfecture", texte: "Autour de la **préfecture**, installée dans l’ancienne abbaye Saint-Père, rues commerçantes et immeubles de rapport : restaurants, réserves, cours intérieures. Plan de postes chez les commerçants et traitement des caves. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).", photo: { src: '/villes/melun/prefecture.jpg', alt: "L’hôtel de la préfecture de Seine-et-Marne, ancienne abbaye Saint-Père, à Melun", legende: "La **préfecture** dans l’ancienne abbaye : commerces et cours du centre.", credit: "Maxime Folschette", licence: "CC BY-SA 3.0", page: W + "H%C3%B4tel_pr%C3%A9fecture_Seine-et-Marne_abbaye_Saint-P%C3%A8re_Melun.JPG" } },
+      { nom: "Montaigu et le plateau nord", texte: "**Montaigu**, grand ensemble bâti à partir de 1957, et l’Almont : tours, parkings, vide-ordures. Un rat dans un sous-sol passe d’une tour à l’autre : le bailleur doit traiter l’ensemble, locaux à déchets compris.", photo: { src: '/villes/melun/montaigu.jpg', alt: "Les immeubles du quartier Montaigu à Melun", legende: "Les **tours de Montaigu** : sous-sols à traiter avec le bailleur.", credit: "Tej", licence: "CC BY-SA 3.0", page: W + "Immeubles_montaigu_melun.jpg" } },
+      { nom: "Saint-Liesne et l’Almont", texte: "À l’est, **Saint-Liesne** descend vers la Seine le long de l’**Almont**, avec son ancien lavoir. Maisons et jardins au bord de l’eau : terriers, abris et vides sanitaires à surveiller. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/melun/lavoir-saint-liesne.jpg', alt: "Le lavoir de la fontaine Saint-Liesne à Melun", legende: "Le **lavoir de Saint-Liesne** : maisons et jardins au bord de l’Almont.", credit: "Tej", licence: "CC BY-SA 3.0", page: W + "Lavoir_Saint_Liesne.jpg" } },
+      { nom: "Les lycées et la vie étudiante", texte: "Lycées, antennes universitaires et résidences étudiantes : cantines, cafétérias et locaux à déchets. Les établissements tiennent un registre des passages ; nous posons des postes numérotés et sécurisés.", photo: { src: '/villes/melun/lycee-amyot.jpg', alt: "La façade d’un lycée du centre de Melun", legende: "Un **lycée** du centre : cantines et locaux à déchets à protéger.", credit: "-Nmd", licence: "CC BY-SA 3.0", page: W + "Lyc%C3%A9e_Jacques_Amyot.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Melun (77000) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Melun (77000) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans le parking d’une tour de Montaigu", x: "Traitement du sous-sol entier avec le bailleur." },
+      { t: "Un rat dans une cave de l’île", x: "Clapet, grilles et postes verrouillés." },
+      { t: "Un restaurant du centre", x: "Plan de lutte, postes numérotés, registre." },
+      { t: "Des souris dans un appartement", x: "Passages autour des canalisations à boucher. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles)." },
+      { t: "Des grattements dans une cloison", x: "Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons)." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Melun",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Fontainebleau](/deratisation/fontainebleau), [Savigny-le-Temple](/deratisation/savigny-le-temple). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Melun ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Locataire à Montaigu, qui doit agir ?", a: "Le bailleur : caves, parkings et vide-ordures sont des parties communes. Signalez par écrit, photos à l’appui, et gardez une copie." },
+    { q: "La Seine amène-t-elle des rats sur l’île Saint-Étienne ?", a: "Le surmulot vit près de l’eau et circule par les égouts : les caves des quais sont les premières exposées." },
+    { q: "Un seul immeuble traité suffit-il ?", a: "Pas quand les sous-sols communiquent : mieux vaut traiter tout l’ensemble en même temps." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Melun ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77288', "Melun"), insee77('77288', "Melun"), wiki77("Melun", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Pontault-Combault (30/11/2026) ──
+REFONTE_DERATISATION['pontault-combault'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Denis au cœur du bourg, le carrefour du Bouquet et le Pavé de Pontault sur l’ancienne route de Paris, la gare du RER E au nord, le lac du Coq et la forêt Notre-Dame au sud : Pontault-Combault est une ville presque entièrement bâtie, de pavillons et de résidences. Rats et souris y passent des lisières aux jardins, des réseaux aux caves.",
+  societe: {
+    titre: "Société de dératisation à Pontault-Combault (77340) : vieux bourg, Pavé, quartiers résidentiels et forêt Notre-Dame",
+    paras: [
+      "Pontault-Combault compte **39 096 habitants** (Insee, 2023) et **16 425 logements** ; **57,3 %** des ménages sont propriétaires. Wikipédia décrit un territoire presque entièrement urbanisé, découpé en une quinzaine de quartiers, du **bourg de Pontault** à **Combault**, du **Pavé** au **Village Anglais**.",
+      "Au sud, une partie de la **forêt Notre-Dame** et le **lac du Coq** ; partout ailleurs, pavillons et résidences. Pour une société de dératisation : jardins, abris et vides sanitaires dans les quartiers de maisons, parkings et caves dans les résidences, souris et mulots en lisière à l’automne.",
+      "Nos techniciens rejoignent Pontault-Combault depuis Saint-Maurice par la N4, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Pontault-Combault](/punaises-de-lit/pontault-combault), [souris à Pontault-Combault](/souris/pontault-combault) et [cafards à Pontault-Combault](/cafards/pontault-combault).",
+    ],
+  },
+  chiffres: [
+    { valeur: "39 096", texte: "habitants (Insee, 2023), code postal 77340.", source: insee77('77373', "Pontault-Combault") },
+    { valeur: "16 425", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77373', "Pontault-Combault") },
+    { valeur: "15", texte: "quartiers environ, selon Wikipédia, sur un territoire presque entièrement bâti : jardins et résidences se touchent.", source: wiki77("Pontault-Combault", "quartiers") },
+    { valeur: "57,3 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77373', "Pontault-Combault") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Pontault-Combault : la ville quartier par quartier",
+    intro: "De quartier en quartier, Pontault-Combault change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le bourg de Pontault", texte: "L’**église Saint-Denis** signale le noyau ancien : maisons de bourg, murs de pierre et caves. Le rat y entre par les soupiraux et les passages de canalisations ; traitement et rebouchage.", photo: { src: '/villes/pontault-combault/saint-denis.jpg', alt: "L’église Saint-Denis de Pontault-Combault et son clocher", legende: "L’**église Saint-Denis** : maisons anciennes du bourg.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Denis_-_Pontault-Combault_(FR77)_-_2023-09-30_-_9.jpg" } },
+      { nom: "Le Bouquet et le Pavé", texte: "Le carrefour du **Bouquet** et le **Pavé de Pontault**, le long de l’ancienne grande route de Paris, alignent pavillons, commerces et résidences. Jardins et arrière-cours : composts et poubelles à fermer. Voir [rat et compost](/blog/rat-compost).", photo: { src: '/villes/pontault-combault/bouquet.jpg', alt: "Le carrefour du Bouquet de Pontault sur une photographie ancienne", legende: "Le **Bouquet de Pontault** autrefois : aujourd’hui pavillons et commerces.", credit: "Auteur inconnu", licence: "CC0", page: W + "Pontault-Combault_-_Bouquet_de_Pontault.jpg" } },
+      { nom: "La gare et le nord", texte: "Autour de la **gare d’Émerainville-Pontault-Combault**, sur le RER E : résidences, parkings et talus ferroviaires. Les voies servent de couloir aux rongeurs ; postes extérieurs verrouillés et caves contrôlées.", photo: { src: '/villes/pontault-combault/gare.jpg', alt: "Le bâtiment voyageurs de la gare d’Émerainville-Pontault-Combault", legende: "La **gare du RER E** : talus ferroviaires et résidences voisines.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_%C3%89merainville_Pontault_Combault_-_Pontault-Combault_(FR77)_-_2025-04-10_-_1.jpg" } },
+      { nom: "Les quartiers résidentiels", texte: "Vue du ciel, une mosaïque de **pavillons** et de **résidences** : Village Anglais, Berchères, Hantes, Tourelles. Les rats creusent sous les dalles des maisons ; en résidence, ils gagnent les parkings. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/pontault-combault/vue-aerienne.jpg', alt: "Vue aérienne de Pontault-Combault en 2024", legende: "Les **quartiers résidentiels** vus du ciel : pavillons et résidences.", credit: "Matgrt", licence: "CC BY 4.0", page: W + "Vue_a%C3%A9rienne_Pontault-Combault_(2024).jpg" } },
+      { nom: "Le lac du Coq et la forêt", texte: "Au sud, le **lac du Coq**, ses prairies et la lisière de la **forêt Notre-Dame** : mulots, souris et lérots gagnent les maisons voisines à l’automne. Fermer garages et combles avant l’hiver. Voir [lérot dans le grenier](/blog/lerot-grenier-combles).", photo: { src: '/villes/pontault-combault/lac-du-coq.jpg', alt: "Le lac du Coq et ses prairies à Pontault-Combault", legende: "Le **lac du Coq** et la lisière : rongeurs des champs à l’automne.", credit: "Romain.D.C", licence: "CC BY 3.0", page: W + "Lac_du_coq_-_panoramio.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Pontault-Combault (77340) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Pontault-Combault (77340) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat sous l’abri de jardin", x: "Traitement des galeries et dégagement des abris." },
+      { t: "Des souris dans les combles en lisière", x: "Identification puis fermeture des accès sous toiture." },
+      { t: "Des rats dans le parking d’une résidence", x: "Traitement avec le syndic, locaux à déchets compris." },
+      { t: "Des câbles de voiture rongés", x: "Voir [câbles rongés](/blog/rongeur-moteur-voiture-cables)." },
+      { t: "Des crottes dans la cuisine", x: "Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre) : une photo suffit." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Pontault-Combault",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Champs-sur-Marne](/deratisation/champs-sur-marne), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges), [Combs-la-Ville](/deratisation/combs-la-ville). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Pontault-Combault ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La forêt Notre-Dame amène-t-elle des rongeurs ?", a: "Les maisons de lisière voient arriver souris, mulots et lérots à l’automne : boucher combles, garages et sous-sols avant l’hiver." },
+    { q: "Je suis en copropriété : qui paie ?", a: "Le syndic pour les parties communes (caves, parkings, locaux à poubelles) ; chaque propriétaire pour son lot." },
+    { q: "Peut-on traiter un jardin sans poison à cause du chien ?", a: "Oui : pièges mécaniques dans des boîtes fermées ou piège sans raticide, hors de portée des animaux." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Pontault-Combault ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77373', "Pontault-Combault"), insee77('77373', "Pontault-Combault"), wiki77("Pontault-Combault", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Savigny-le-Temple (30/11/2026) ──
+REFONTE_DERATISATION['savigny-le-temple'] = {
+  maj: '2026-11-30',
+  quiPaie: QUI_PAIE_77,
+  reglement: REGLEMENT_77,
+  accroche: "L’église Saint-Germain et la ferme du Couleuvrain au Bourg, la vieille distillerie, le château de la Grange dans son parc, les immeubles arrondis au bord de l’étang de la Justice et la gare du RER D : à Savigny-le-Temple, ville nouvelle de Sénart, maisons et appartements sont presque à égalité. Rats et souris vivent entre étangs, jardins et sous-sols.",
+  societe: {
+    titre: "Société de dératisation à Savigny-le-Temple (77176) : Bourg, centre-ville, Plessis, Grange du Bois et étangs",
+    paras: [
+      "Savigny-le-Temple compte **31 148 habitants** (Insee, 2023) et **11 209 logements** ; **59,8 %** des ménages sont propriétaires. D’après Wikipédia, le parc se partageait en 2017 entre **50,2 %** de maisons et **48,5 %** d’appartements, presque tous bâtis après 1968 avec la **ville nouvelle de Sénart**.",
+      "La commune compte sept quartiers, du **Bourg** au **Centre-Ville**, de **Plessis-le-Roi** à la **Grange du Bois**, avec des étangs, des parcs et des bois. Pour une société de dératisation : jardins et vides sanitaires des pavillons, parkings des résidences, bords d’étangs.",
+      "Nos techniciens rejoignent Savigny depuis Saint-Maurice par la Francilienne puis l’A5a, chaque jour. En **urgence**, le soir et le week-end, sans majoration.",
+      "Dans la même ville : [punaises de lit à Savigny-le-Temple](/punaises-de-lit/savigny-le-temple), [souris à Savigny-le-Temple](/souris/savigny-le-temple) et [cafards à Savigny-le-Temple](/cafards/savigny-le-temple).",
+    ],
+  },
+  chiffres: [
+    { valeur: "31 148", texte: "habitants (Insee, 2023), code postal 77176.", source: insee77('77445', "Savigny-le-Temple") },
+    { valeur: "11 209", texte: 'logements (Insee, 2023) : caves, sous-sols et jardins à protéger.', source: insee77('77445', "Savigny-le-Temple") },
+    { valeur: "50,2 %", texte: "des logements étaient des maisons en 2017 (Wikipédia) : jardins et vides sanitaires, territoire du rat.", source: wiki77("Savigny-le-Temple", "logement") },
+    { valeur: "59,8 %", texte: 'des ménages sont propriétaires (Insee, 2023) ; les autres louent, et le bailleur doit agir.', source: insee77('77445', "Savigny-le-Temple") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Savigny-le-Temple : la ville quartier par quartier",
+    intro: "De quartier en quartier, Savigny-le-Temple change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Bourg", texte: "Le **Bourg**, avec l’**église Saint-Germain** et la ferme du Couleuvrain : bâtiments anciens, granges, murs de pierre. Le rat y trouve abri ; traitement des dépendances et rebouchage des passages.", photo: { src: '/villes/savigny-le-temple/eglise.jpg', alt: "L’église Saint-Germain du Bourg de Savigny-le-Temple", legende: "L’**église Saint-Germain** : granges et murs anciens du Bourg.", credit: "Tej", licence: "CC BY-SA 3.0", page: W + "Photo_063.jpg" } },
+      { nom: "La distillerie", texte: "La **distillerie** et ses bâtiments agricoles rappellent la Savigny rurale. Anciens bâtiments, maisons rénovées et jardins : les rongeurs passent des dépendances aux sous-sols. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/savigny-le-temple/distillerie.jpg', alt: "La distillerie et sa cheminée de brique à Savigny-le-Temple", legende: "La **distillerie** : bâtiments anciens et maisons voisines.", credit: "Tej", licence: "CC BY-SA 3.0", page: W + "SLT_9_NOVEMBRE_2005.jpg" } },
+      { nom: "Le château de la Grange", texte: "Le **château de la Grange** et son parc boisé au sud : pelouses, bosquets, lisière. Souris et mulots gagnent les pavillons voisins à l’automne ; fermer garages et combles avant l’hiver.", photo: { src: '/villes/savigny-le-temple/chateau-grange.jpg', alt: "La façade du château de la Grange à Savigny-le-Temple", legende: "Le **château de la Grange** et son parc : lisière des pavillons.", credit: "Tej", licence: "CC BY-SA 3.0", page: W + "Chateaugrange.jpg" } },
+      { nom: "L’étang de la Justice", texte: "Au bord de l’**étang de la Justice**, immeubles de la ville nouvelle : eau, pelouses, pain jeté aux canards. Le surmulot s’installe sur les berges et gagne les parkings. Ne pas nourrir les oiseaux au sol. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/savigny-le-temple/etang-justice.jpg', alt: "Un immeuble au bord de l’étang de la Justice à Savigny-le-Temple", legende: "L’**étang de la Justice** : berges et parkings des résidences.", credit: "Tej", licence: "CC BY-SA 3.0", page: W + "Slt3.jpg" } },
+      { nom: "La gare et le centre", texte: "La **gare de Savigny-le-Temple-Nandy**, sur le RER D, au cœur du **centre-ville** : commerces, restaurants et résidences. Postes verrouillés chez les commerçants et caves contrôlées dans les immeubles.", photo: { src: '/villes/savigny-le-temple/gare.jpg', alt: "Le bâtiment voyageurs de la gare de Savigny-le-Temple-Nandy", legende: "La **gare du RER D** : commerces et résidences du centre.", credit: "Poudou99", licence: "CC BY-SA 3.0", page: W + "Gare_de_Savigny_Le_Tempe_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Savigny-le-Temple (77176) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Savigny-le-Temple (77176) : les situations que nous traitons",
+    cas: [
+      { t: "Un rat sous la terrasse d’un pavillon", x: "Traitement des galeries et fermeture du vide sanitaire." },
+      { t: "Des rats près de l’étang", x: "Postes extérieurs verrouillés, berges et parkings contrôlés." },
+      { t: "Des souris dans le garage", x: "Seuil et passages de câbles à boucher." },
+      { t: "Des terriers dans la pelouse", x: "Voir [trou dans le jardin](/blog/trou-dans-le-jardin)." },
+      { t: "Un commerce du centre", x: "Plan de postes et registre des passages." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Savigny-le-Temple",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Combs-la-Ville](/deratisation/combs-la-ville), [Melun](/deratisation/melun), [Dammarie-les-Lys](/deratisation/dammarie-les-lys). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Savigny-le-Temple ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les étangs de Savigny attirent-ils les rats ?", a: "Le surmulot vit près de l’eau ; le pain jeté aux canards le nourrit. Les résidences proches des étangs doivent fermer leurs locaux à déchets." },
+    { q: "Je suis locataire d’un pavillon : qui paie ?", a: "Le bailleur, tenu de louer un logement exempt de nuisibles. Signalez par écrit avec photos." },
+    { q: "Peut-on dératiser sans raticide ?", a: "Oui : pièges mécaniques sécurisés ou piège Ekomille, et rebouchage des accès." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Savigny-le-Temple ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo77('77445', "Savigny-le-Temple"), insee77('77445', "Savigny-le-Temple"), wiki77("Savigny-le-Temple", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
