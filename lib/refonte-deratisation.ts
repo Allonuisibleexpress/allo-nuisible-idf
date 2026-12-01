@@ -9956,6 +9956,8 @@ const REGLEMENT_77 = 'loi du 6 juillet 1989 et règlement sanitaire département
 const geo77 = geo78
 const insee77 = insee78
 const wiki77 = wiki78
+const SISPEA77 = SISPEA78
+const AO_GPS77: Source = { label: 'BOAMP, avis n° 24-39695 du 4 avril 2024 : dératisation des réseaux d’assainissement et des bâtiments de la communauté d’agglomération Grand Paris Sud', url: 'https://www.boamp.fr/pages/avis/?q=idweb:24-39695' }
 
 // ── Meaux (30/11/2026) ──
 REFONTE_DERATISATION['meaux'] = {
@@ -10011,6 +10013,8 @@ REFONTE_DERATISATION['meaux'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Meaux",
     paras: [
+      "À Meaux, la **collecte**, le transport et la dépollution des eaux usées sont assurés en **régie** par la communauté d’agglomération du **Pays de Meaux**, d’après l’observatoire public Sispea (données 2024).",
+      "La Marne entoure le centre ancien et le canal de l’Ourcq traverse la ville : berges et quais servent de couloir au surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
       "Nous intervenons aussi tout autour : [Villeparisis](/deratisation/villeparisis), [Chelles](/deratisation/chelles), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10021,12 +10025,15 @@ REFONTE_DERATISATION['meaux'] = {
     { q: "La Marne amène-t-elle des rats à Meaux ?", a: "Le surmulot vit près de l’eau et circule par les égouts : les caves des quais et de la Grande-Île sont à surveiller, surtout après une montée des eaux." },
     { q: "J’habite à Beauval : qui doit agir ?", a: "Le bailleur ou le syndic : caves, parkings et locaux à poubelles sont des parties communes. Signalez par écrit, photos jointes." },
     { q: "J’ai un commerce au centre : que dois-je prévoir ?", a: "Un plan de lutte avec postes numérotés et registre, présenté en cas de contrôle d’hygiène." },
+    { q: "Qui gère les égouts à Meaux ?", a: "La collecte, le transport et la dépollution des eaux usées sont assurés en régie par la communauté d’agglomération du Pays de Meaux (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Meaux : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les berges de la Marne amènent-elles des rats dans le centre ?", a: "Le surmulot suit les berges et les réseaux : caves et regards proches de l’eau sont à contrôler." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, c’est notre [dératisation écologique](/services/deratisation-ecologique) : pièges mécaniques ou connectés, Ekomille, rebouchage. Pratique avec enfants, chiens ou potager." },
     { q: "Rat ou souris : comment savoir ?", a: "Crottes en fuseau de 1 à 2 cm : rat. Petits grains de quelques millimètres : souris. Détails dans [notre guide](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic organise et règle l’intervention dans les parties communes. Gardez une copie de votre signalement." },
     { q: "Intervenez-vous vite à Meaux ?", a: "Oui, 7j/7. Appelez ou envoyez une photo : nous donnons un créneau, sans majoration en dehors des heures de bureau." },
   ],
-  sources: [geo77('77284', "Meaux"), insee77('77284', "Meaux"), wiki77("Meaux", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77284', "Meaux"), insee77('77284', "Meaux"), wiki77("Meaux", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77284', "Meaux")],
 }
 
 // ── Chelles (30/11/2026) ──
@@ -10083,6 +10090,8 @@ REFONTE_DERATISATION['chelles'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Chelles",
     paras: [
+      "À Chelles, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Paris Vallée de la Marne**, le **SIAAP** assurant le transport et la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Entre la Marne, le canal de Chelles et la montagne de Chelles, la ville mêle berges, pavillons et résidences. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Locataire à Chelles ? Votre **bailleur** doit vous louer un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6) : écrivez-lui, photos à l’appui. Les caves et locaux à poubelles d’une copropriété relèvent du **syndic** ; une maison, de son propriétaire.",
       "Le **règlement sanitaire départemental de Seine-et-Marne** encadre l’hygiène des bâtiments ; la commune s’occupe des parcs, des rues et des réseaux publics. Chez vous, c’est à vous, au syndic ou au bailleur de commander le traitement.",
       "Nous intervenons aussi tout autour : [Villeparisis](/deratisation/villeparisis), [Champs-sur-Marne](/deratisation/champs-sur-marne), [Meaux](/deratisation/meaux). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10093,12 +10102,15 @@ REFONTE_DERATISATION['chelles'] = {
     { q: "Pourquoi des rats dans mon jardin à Chelles ?", a: "Compost ouvert, nourriture d’animaux, abri de jardin encombré : le rat trouve abri et repas. Ranger, fermer et traiter les terriers le prive des deux." },
     { q: "Les bords de Marne sont-ils plus exposés ?", a: "Le surmulot vit près de l’eau : les maisons proches des berges et du canal sont à surveiller après les crues." },
     { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge ; en location, c’est le bailleur." },
+    { q: "Qui gère les égouts à Chelles ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Paris Vallée de la Marne, le SIAAP assurant le transport et la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Chelles : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Le canal et la Marne amènent-ils des rats ?", a: "Le surmulot vit au bord de l’eau : maisons et immeubles proches surveillent caves et regards." },
     { q: "Peut-on dératiser sans poison ?", a: "Tout à fait : sans aucun biocide, avec des pièges et l’[Ekomille](/services/deratisation-ecologique). La fermeture des accès fait le reste." },
     { q: "Rat ou souris : comment savoir ?", a: "Une photo des traces nous suffit. Repère simple : les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) font 1 à 2 cm, celles de souris quelques millimètres." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Les caves étant des parties communes, c’est au syndic d’agir. Prévenez-le par écrit, photos jointes." },
     { q: "Intervenez-vous vite à Chelles ?", a: "Oui, tous les jours, au départ de Saint-Maurice. Soir, week-end, jour férié : même tarif." },
   ],
-  sources: [geo77('77108', "Chelles"), insee77('77108', "Chelles"), wiki77("Chelles", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77108', "Chelles"), insee77('77108', "Chelles"), wiki77("Chelles", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77108', "Chelles")],
 }
 
 // ── Melun (30/11/2026) ──
@@ -10155,6 +10167,8 @@ REFONTE_DERATISATION['melun'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Melun",
     paras: [
+      "À Melun, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération **Melun Val de Seine**, d’après l’observatoire public Sispea (données 2025).",
+      "La Seine se partage autour de l’île Saint-Étienne, au cœur de la ville : quais, caves anciennes et réseaux sont les points d’entrée du surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Qui appelle le dératiseur à Melun ? Pour une maison, son **propriétaire** ; pour les parties communes d’un immeuble, le **syndic** ; pour un logement loué, le **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement sans nuisibles.",
       "Un rat sur un trottoir ou dans un square relève de la commune ; un rat dans votre cave, de la propriété. Les règles d’hygiène des immeubles sont posées par le **règlement sanitaire départemental de Seine-et-Marne**.",
       "Nous intervenons aussi tout autour : [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Fontainebleau](/deratisation/fontainebleau), [Savigny-le-Temple](/deratisation/savigny-le-temple). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10165,12 +10179,15 @@ REFONTE_DERATISATION['melun'] = {
     { q: "Locataire à Montaigu, qui doit agir ?", a: "Le bailleur : caves, parkings et vide-ordures sont des parties communes. Signalez par écrit, photos à l’appui, et gardez une copie." },
     { q: "La Seine amène-t-elle des rats sur l’île Saint-Étienne ?", a: "Le surmulot vit près de l’eau et circule par les égouts : les caves des quais sont les premières exposées." },
     { q: "Un seul immeuble traité suffit-il ?", a: "Pas quand les sous-sols communiquent : mieux vaut traiter tout l’ensemble en même temps." },
+    { q: "Qui gère les égouts à Melun ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération Melun Val de Seine (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Melun : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les quais de Seine et l’île sont-ils exposés ?", a: "Oui : le surmulot suit le fleuve. Caves et regards proches sont à contrôler, surtout après une crue." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, sur demande : pièges seuls, [Ekomille multicapture](/services/deratisation-ecologique) et rebouchage. La durée dépend de l’ampleur." },
     { q: "Rat ou souris : comment savoir ?", a: "Par les crottes (1 à 2 cm pour un rat, quelques millimètres pour une souris) et les trous. Voir [comment les distinguer](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic, au titre des parties communes. Un courriel avec photos et dates suffit à lancer la démarche." },
     { q: "Intervenez-vous vite à Melun ?", a: "Oui : nos équipes partent de Saint-Maurice 7 jours sur 7, sans supplément de nuit ni de week-end." },
   ],
-  sources: [geo77('77288', "Melun"), insee77('77288', "Melun"), wiki77("Melun", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77288', "Melun"), insee77('77288', "Melun"), wiki77("Melun", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77288', "Melun")],
 }
 
 // ── Pontault-Combault (30/11/2026) ──
@@ -10227,6 +10244,8 @@ REFONTE_DERATISATION['pontault-combault'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Pontault-Combault",
     paras: [
+      "À Pontault-Combault, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Paris Vallée de la Marne**, le **SIAAP** assurant le transport et la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Ville de pavillons et de résidences au bord du plateau briard, Pontault-Combault voit souris et mulots gagner les maisons à l’automne. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental de Seine-et-Marne**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
       "Nous intervenons aussi tout autour : [Champs-sur-Marne](/deratisation/champs-sur-marne), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges), [Combs-la-Ville](/deratisation/combs-la-ville). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10237,12 +10256,15 @@ REFONTE_DERATISATION['pontault-combault'] = {
     { q: "La forêt Notre-Dame amène-t-elle des rongeurs ?", a: "Les maisons de lisière voient arriver souris, mulots et lérots à l’automne : boucher combles, garages et sous-sols avant l’hiver." },
     { q: "Je suis en copropriété : qui paie ?", a: "Le syndic pour les parties communes (caves, parkings, locaux à poubelles) ; chaque propriétaire pour son lot." },
     { q: "Peut-on traiter un jardin sans poison à cause du chien ?", a: "Oui : pièges mécaniques dans des boîtes fermées ou piège sans raticide, hors de portée des animaux." },
+    { q: "Qui gère les égouts à Pontault-Combault ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Paris Vallée de la Marne, le SIAAP assurant le transport et la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Pontault-Combault : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Des souris dans mon pavillon à l’automne : est-ce normal ?", a: "Elles cherchent un abri : nous piégeons et rebouchons passages de tuyaux et bas de portes." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. La [méthode sans raticide](/services/deratisation-ecologique) associe pièges, Ekomille et travaux de rebouchage." },
     { q: "Rat ou souris : comment savoir ?", a: "Regardez les crottes : 1 à 2 cm pour le rat, quelques millimètres pour la souris ([guide](/blog/rat-ou-souris-comment-reconnaitre)). Envoyez-nous une photo en cas de doute." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "C’est une dépense de la copropriété : le syndic commande le traitement. Signalez-lui la cave par écrit." },
     { q: "Intervenez-vous vite à Pontault-Combault ?", a: "Oui, du lundi au dimanche, jours fériés compris, au même prix qu’en semaine." },
   ],
-  sources: [geo77('77373', "Pontault-Combault"), insee77('77373', "Pontault-Combault"), wiki77("Pontault-Combault", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77373', "Pontault-Combault"), insee77('77373', "Pontault-Combault"), wiki77("Pontault-Combault", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77373', "Pontault-Combault")],
 }
 
 // ── Savigny-le-Temple (30/11/2026) ──
@@ -10299,6 +10321,8 @@ REFONTE_DERATISATION['savigny-le-temple'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Savigny-le-Temple",
     paras: [
+      "À Savigny-le-Temple, la **collecte**, le transport et la dépollution des eaux usées sont assurés en **régie** par la communauté d’agglomération **Grand Paris Sud**, d’après l’observatoire public Sispea (données 2025).",
+      "Ville nouvelle de Sénart, Savigny-le-Temple aligne résidences, pavillons et espaces verts. En 2024, la communauté d’agglomération **Grand Paris Sud** a conclu un **accord-cadre de dératisation de ses réseaux d’assainissement et de ses bâtiments**, en deux lots, électromécanique et phytosanitaire (BOAMP, avis du 4 avril 2024). Les propriétés privées restent à la charge de leurs propriétaires et syndics.",
       "Un rat dans la cave commune ? C’est au **syndic** d’agir. Dans un appartement loué, au **bailleur** (**loi du 6 juillet 1989**, article 6). Dans une maison, à son propriétaire. Gardez une trace **écrite** de vos signalements.",
       "Les espaces publics sont du ressort de la ville ; les bâtiments privés, de leurs propriétaires et gestionnaires, selon le **règlement sanitaire départemental de Seine-et-Marne**. Nous intervenons à la demande de l’un ou de l’autre.",
       "Nous intervenons aussi tout autour : [Combs-la-Ville](/deratisation/combs-la-ville), [Melun](/deratisation/melun), [Dammarie-les-Lys](/deratisation/dammarie-les-lys). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10309,12 +10333,15 @@ REFONTE_DERATISATION['savigny-le-temple'] = {
     { q: "Les étangs de Savigny attirent-ils les rats ?", a: "Le surmulot vit près de l’eau ; le pain jeté aux canards le nourrit. Les résidences proches des étangs doivent fermer leurs locaux à déchets." },
     { q: "Je suis locataire d’un pavillon : qui paie ?", a: "Le bailleur, tenu de louer un logement exempt de nuisibles. Signalez par écrit avec photos." },
     { q: "Peut-on dératiser sans raticide ?", a: "Oui : pièges mécaniques sécurisés ou piège Ekomille, et rebouchage des accès." },
+    { q: "Qui gère les égouts à Savigny-le-Temple ?", a: "La collecte, le transport et la dépollution des eaux usées sont assurés en régie par la communauté d’agglomération Grand Paris Sud (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Savigny-le-Temple : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les campagnes de l’agglomération traitent-elles ma résidence ?", a: "Non : elles visent ses réseaux et ses bâtiments. Les caves et locaux de la résidence se traitent avec le syndic ou le bailleur." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. Nous travaillons alors avec des pièges et le [piège Ekomille, sans raticide](/services/deratisation-ecologique), puis bouchons les passages." },
     { q: "Rat ou souris : comment savoir ?", a: "La taille des crottes tranche : un à deux centimètres chez le rat, à peine quelques millimètres chez la souris. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "La copropriété, via le syndic : caves, parkings et locaux à déchets sont communs. Écrivez-lui en joignant vos photos." },
     { q: "Intervenez-vous vite à Savigny-le-Temple ?", a: "Oui. Nous venons depuis Saint-Maurice chaque jour, et le tarif ne change pas le soir ni le week-end." },
   ],
-  sources: [geo77('77445', "Savigny-le-Temple"), insee77('77445', "Savigny-le-Temple"), wiki77("Savigny-le-Temple", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77445', "Savigny-le-Temple"), insee77('77445', "Savigny-le-Temple"), wiki77("Savigny-le-Temple", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77445', "Savigny-le-Temple"), AO_GPS77],
 }
 
 // ── Bussy-Saint-Georges (30/11/2026) ──
@@ -10371,6 +10398,8 @@ REFONTE_DERATISATION['bussy-saint-georges'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Bussy-Saint-Georges",
     paras: [
+      "À Bussy-Saint-Georges, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Marne et Gondoire**, le syndicat d’assainissement de **Marne-la-Vallée** assurant le transport, d’après l’observatoire public Sispea (données 2025).",
+      "Quartiers récents, résidences et pavillons composent cette ville nouvelle. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
       "Nous intervenons aussi tout autour : [Champs-sur-Marne](/deratisation/champs-sur-marne), [Chelles](/deratisation/chelles), [Pontault-Combault](/deratisation/pontault-combault). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10381,12 +10410,15 @@ REFONTE_DERATISATION['bussy-saint-georges'] = {
     { q: "Pourquoi des souris dans une maison récente ?", a: "Les champs voisins abritent souris et mulots qui cherchent un abri chaud à l’automne : un passage de câble ou un seuil mal jointé leur suffit." },
     { q: "Les lacs du Génitoy amènent-ils des rats ?", a: "Le surmulot vit près de l’eau ; le pain donné aux canards le nourrit. Les résidences proches ferment leurs locaux à déchets." },
     { q: "En copropriété neuve, qui paie ?", a: "Le syndic pour les parties communes (parkings, locaux à déchets), chaque propriétaire pour son lot." },
+    { q: "Qui gère les égouts à Bussy-Saint-Georges ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Marne et Gondoire, le syndicat d’assainissement de Marne-la-Vallée assurant le transport (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Bussy-Saint-Georges : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Un immeuble neuf peut-il avoir des rats ?", a: "Oui : locaux à poubelles et parkings les attirent dès les premières années. Le syndic fait traiter les parties communes." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, c’est notre [dératisation écologique](/services/deratisation-ecologique) : pièges mécaniques ou connectés, Ekomille, rebouchage. Pratique avec enfants, chiens ou potager." },
     { q: "Rat ou souris : comment savoir ?", a: "Crottes en fuseau de 1 à 2 cm : rat. Petits grains de quelques millimètres : souris. Détails dans [notre guide](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic organise et règle l’intervention dans les parties communes. Gardez une copie de votre signalement." },
     { q: "Intervenez-vous vite à Bussy-Saint-Georges ?", a: "Oui, 7j/7. Appelez ou envoyez une photo : nous donnons un créneau, sans majoration en dehors des heures de bureau." },
   ],
-  sources: [geo77('77058', "Bussy-Saint-Georges"), insee77('77058', "Bussy-Saint-Georges"), wiki77("Bussy-Saint-Georges", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77058', "Bussy-Saint-Georges"), insee77('77058', "Bussy-Saint-Georges"), wiki77("Bussy-Saint-Georges", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77058', "Bussy-Saint-Georges")],
 }
 
 // ── Champs-sur-Marne (30/11/2026) ──
@@ -10443,6 +10475,8 @@ REFONTE_DERATISATION['champs-sur-marne'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Champs-sur-Marne",
     paras: [
+      "À Champs-sur-Marne, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Paris Vallée de la Marne**, le **SIAAP** et le syndicat de **Marne-la-Vallée** prenant le relais, d’après l’observatoire public Sispea (données 2025).",
+      "Entre la Marne, le parc du château et les résidences du campus, la commune mêle berges, grands parcs et immeubles. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Locataire à Champs-sur-Marne ? Votre **bailleur** doit vous louer un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6) : écrivez-lui, photos à l’appui. Les caves et locaux à poubelles d’une copropriété relèvent du **syndic** ; une maison, de son propriétaire.",
       "Le **règlement sanitaire départemental de Seine-et-Marne** encadre l’hygiène des bâtiments ; la commune s’occupe des parcs, des rues et des réseaux publics. Chez vous, c’est à vous, au syndic ou au bailleur de commander le traitement.",
       "Nous intervenons aussi tout autour : [Chelles](/deratisation/chelles), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges), [Pontault-Combault](/deratisation/pontault-combault). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10453,12 +10487,15 @@ REFONTE_DERATISATION['champs-sur-marne'] = {
     { q: "Locataire au Luzard, qui doit agir ?", a: "Le bailleur : caves, parkings et locaux à poubelles sont des parties communes. Écrivez-lui avec photos." },
     { q: "Les étangs du bois de Grâce attirent-ils les rats ?", a: "Le surmulot vit près de l’eau : les immeubles proches doivent fermer leurs locaux à déchets et leurs soupiraux." },
     { q: "Une résidence étudiante peut-elle être traitée sans fermer ?", a: "Oui : postes sécurisés hors de portée, passages en journée, chambres occupées." },
+    { q: "Qui gère les égouts à Champs-sur-Marne ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Paris Vallée de la Marne, le SIAAP et le syndicat de Marne-la-Vallée prenant le relais (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Champs-sur-Marne : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les grands parcs attirent-ils les rongeurs ?", a: "Pelouses et restes de pique-nique attirent rats et pigeons : les immeubles proches gardent leurs bacs fermés." },
     { q: "Peut-on dératiser sans poison ?", a: "Tout à fait : sans aucun biocide, avec des pièges et l’[Ekomille](/services/deratisation-ecologique). La fermeture des accès fait le reste." },
     { q: "Rat ou souris : comment savoir ?", a: "Une photo des traces nous suffit. Repère simple : les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) font 1 à 2 cm, celles de souris quelques millimètres." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Les caves étant des parties communes, c’est au syndic d’agir. Prévenez-le par écrit, photos jointes." },
     { q: "Intervenez-vous vite à Champs-sur-Marne ?", a: "Oui, tous les jours, au départ de Saint-Maurice. Soir, week-end, jour férié : même tarif." },
   ],
-  sources: [geo77('77083', "Champs-sur-Marne"), insee77('77083', "Champs-sur-Marne"), wiki77("Champs-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77083', "Champs-sur-Marne"), insee77('77083', "Champs-sur-Marne"), wiki77("Champs-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77083', "Champs-sur-Marne")],
 }
 
 // ── Villeparisis (30/11/2026) ──
@@ -10515,6 +10552,8 @@ REFONTE_DERATISATION['villeparisis'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Villeparisis",
     paras: [
+      "À Villeparisis, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération **Roissy Pays de France**, d’après l’observatoire public Sispea (données 2024).",
+      "Pavillons, résidences et zones d’activités se partagent la ville. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Qui appelle le dératiseur à Villeparisis ? Pour une maison, son **propriétaire** ; pour les parties communes d’un immeuble, le **syndic** ; pour un logement loué, le **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement sans nuisibles.",
       "Un rat sur un trottoir ou dans un square relève de la commune ; un rat dans votre cave, de la propriété. Les règles d’hygiène des immeubles sont posées par le **règlement sanitaire départemental de Seine-et-Marne**.",
       "Nous intervenons aussi tout autour : [Meaux](/deratisation/meaux), [Chelles](/deratisation/chelles), [Champs-sur-Marne](/deratisation/champs-sur-marne). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10525,12 +10564,15 @@ REFONTE_DERATISATION['villeparisis'] = {
     { q: "Les chantiers du Vieux Pays font-ils sortir les rats ?", a: "Les travaux sur les réseaux délogent les rongeurs : les maisons voisines bouchent leurs accès et signalent toute présence." },
     { q: "Pourquoi des souris dans la maison en octobre ?", a: "Les champs voisins se vident après les récoltes : souris et mulots cherchent un abri chaud." },
     { q: "Locataire en cité, qui paie ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles et traiter les parties communes." },
+    { q: "Qui gère les égouts à Villeparisis ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération Roissy Pays de France (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Villeparisis : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Mon entreprise a des rats : quelle démarche ?", a: "Plan de postes, registre et attestation : c’est à l’entreprise de faire traiter ses locaux." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, sur demande : pièges seuls, [Ekomille multicapture](/services/deratisation-ecologique) et rebouchage. La durée dépend de l’ampleur." },
     { q: "Rat ou souris : comment savoir ?", a: "Par les crottes (1 à 2 cm pour un rat, quelques millimètres pour une souris) et les trous. Voir [comment les distinguer](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic, au titre des parties communes. Un courriel avec photos et dates suffit à lancer la démarche." },
     { q: "Intervenez-vous vite à Villeparisis ?", a: "Oui : nos équipes partent de Saint-Maurice 7 jours sur 7, sans supplément de nuit ni de week-end." },
   ],
-  sources: [geo77('77514', "Villeparisis"), insee77('77514', "Villeparisis"), wiki77("Villeparisis", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77514', "Villeparisis"), insee77('77514', "Villeparisis"), wiki77("Villeparisis", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77514', "Villeparisis")],
 }
 
 // ── Dammarie-les-Lys (30/11/2026) ──
@@ -10587,6 +10629,8 @@ REFONTE_DERATISATION['dammarie-les-lys'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Dammarie-les-Lys",
     paras: [
+      "À Dammarie-lès-Lys, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération **Melun Val de Seine**, d’après l’observatoire public Sispea (données 2025).",
+      "La commune borde la Seine : berges et réseaux servent de couloir au surmulot, jusqu’aux caves des maisons proches. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental de Seine-et-Marne**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
       "Nous intervenons aussi tout autour : [Melun](/deratisation/melun), [Fontainebleau](/deratisation/fontainebleau), [Savigny-le-Temple](/deratisation/savigny-le-temple). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10597,12 +10641,15 @@ REFONTE_DERATISATION['dammarie-les-lys'] = {
     { q: "Locataire à la Plaine du Lys, qui doit agir ?", a: "Le bailleur : il traite les parties communes et doit louer un logement exempt de nuisibles. Signalez par écrit." },
     { q: "La forêt amène-t-elle des rongeurs à Vosves ?", a: "À l’automne, souris, mulots et lérots cherchent un abri : fermer combles, garages et sous-sols avant l’hiver." },
     { q: "Un traitement d’immeuble suffit-il si le voisin ne fait rien ?", a: "Pas quand les sous-sols communiquent : le bailleur ou le syndic doit coordonner l’ensemble." },
+    { q: "Qui gère les égouts à Dammarie-lès-Lys ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération Melun Val de Seine (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Dammarie-lès-Lys : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les bords de Seine amènent-ils des rats ?", a: "Le surmulot vit sur les berges : caves, regards et composts proches sont à surveiller." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. La [méthode sans raticide](/services/deratisation-ecologique) associe pièges, Ekomille et travaux de rebouchage." },
     { q: "Rat ou souris : comment savoir ?", a: "Regardez les crottes : 1 à 2 cm pour le rat, quelques millimètres pour la souris ([guide](/blog/rat-ou-souris-comment-reconnaitre)). Envoyez-nous une photo en cas de doute." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "C’est une dépense de la copropriété : le syndic commande le traitement. Signalez-lui la cave par écrit." },
     { q: "Intervenez-vous vite à Dammarie-les-Lys ?", a: "Oui, du lundi au dimanche, jours fériés compris, au même prix qu’en semaine." },
   ],
-  sources: [geo77('77152', "Dammarie-les-Lys"), insee77('77152', "Dammarie-les-Lys"), wiki77("Dammarie-les-Lys", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77152', "Dammarie-les-Lys"), insee77('77152', "Dammarie-les-Lys"), wiki77("Dammarie-les-Lys", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77152', "Dammarie-les-Lys")],
 }
 
 // ── Combs-la-Ville (30/11/2026) ──
@@ -10659,6 +10706,8 @@ REFONTE_DERATISATION['combs-la-ville'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Combs-la-Ville",
     paras: [
+      "À Combs-la-Ville, la **collecte**, le transport et la dépollution des eaux usées sont assurés en **régie** par la communauté d’agglomération **Grand Paris Sud**, avec le **SIAAP**, d’après l’observatoire public Sispea (données 2025).",
+      "L’Yerres traverse la commune : ses berges boisées abritent terriers et surmulots. En 2024, la communauté d’agglomération **Grand Paris Sud** a conclu un **accord-cadre de dératisation de ses réseaux d’assainissement et de ses bâtiments**, en deux lots, électromécanique et phytosanitaire (BOAMP, avis du 4 avril 2024). Les propriétés privées restent à la charge de leurs propriétaires et syndics.",
       "Un rat dans la cave commune ? C’est au **syndic** d’agir. Dans un appartement loué, au **bailleur** (**loi du 6 juillet 1989**, article 6). Dans une maison, à son propriétaire. Gardez une trace **écrite** de vos signalements.",
       "Les espaces publics sont du ressort de la ville ; les bâtiments privés, de leurs propriétaires et gestionnaires, selon le **règlement sanitaire départemental de Seine-et-Marne**. Nous intervenons à la demande de l’un ou de l’autre.",
       "Nous intervenons aussi tout autour : [Savigny-le-Temple](/deratisation/savigny-le-temple), [Pontault-Combault](/deratisation/pontault-combault), [Melun](/deratisation/melun). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10669,12 +10718,15 @@ REFONTE_DERATISATION['combs-la-ville'] = {
     { q: "L’Yerres amène-t-elle des rats à Combs ?", a: "Le surmulot vit près de l’eau : les maisons du bord de rivière surveillent leurs caves et leurs regards, surtout après une crue." },
     { q: "La forêt de Sénart amène-t-elle des lérots ?", a: "Les maisons de lisière peuvent en accueillir dans les combles à l’automne. Identification d’abord, puis fermeture des accès sous toiture." },
     { q: "Propriétaire d’un pavillon, que faire en premier ?", a: "Ranger l’abri, fermer le compost, ne rien laisser au sol, puis nous envoyer une photo des traces." },
+    { q: "Qui gère les égouts à Combs-la-Ville ?", a: "La collecte, le transport et la dépollution des eaux usées sont assurés en régie par la communauté d’agglomération Grand Paris Sud, avec le SIAAP (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Combs-la-Ville : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "L’Yerres amène-t-elle des rats dans les jardins ?", a: "Le surmulot suit la rivière : jardins et composts proches de l’eau sont les plus exposés." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. Nous travaillons alors avec des pièges et le [piège Ekomille, sans raticide](/services/deratisation-ecologique), puis bouchons les passages." },
     { q: "Rat ou souris : comment savoir ?", a: "La taille des crottes tranche : un à deux centimètres chez le rat, à peine quelques millimètres chez la souris. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "La copropriété, via le syndic : caves, parkings et locaux à déchets sont communs. Écrivez-lui en joignant vos photos." },
     { q: "Intervenez-vous vite à Combs-la-Ville ?", a: "Oui. Nous venons depuis Saint-Maurice chaque jour, et le tarif ne change pas le soir ni le week-end." },
   ],
-  sources: [geo77('77122', "Combs-la-Ville"), insee77('77122', "Combs-la-Ville"), wiki77("Combs-la-Ville", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77122', "Combs-la-Ville"), insee77('77122', "Combs-la-Ville"), wiki77("Combs-la-Ville", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77122', "Combs-la-Ville"), AO_GPS77],
 }
 
 // ── Fontainebleau (30/11/2026) ──
@@ -10731,6 +10783,8 @@ REFONTE_DERATISATION['fontainebleau'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Fontainebleau",
     paras: [
+      "À Fontainebleau, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération du **Pays de Fontainebleau**, d’après l’observatoire public Sispea (données 2025).",
+      "Entourée de sa forêt, la ville voit mulots, lérots et souris gagner les maisons à l’automne ; ses immeubles anciens ont des caves voûtées. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
       "Nous intervenons aussi tout autour : [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Melun](/deratisation/melun), [Savigny-le-Temple](/deratisation/savigny-le-temple). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10741,12 +10795,15 @@ REFONTE_DERATISATION['fontainebleau'] = {
     { q: "La forêt amène-t-elle des rongeurs à Fontainebleau ?", a: "Les maisons de lisière accueillent souris, mulots et lérots à l’automne : boucher combles et garages avant l’hiver." },
     { q: "J’ai un hôtel ou un restaurant : quelles obligations ?", a: "Un plan de lutte avec postes numérotés, plan de localisation et registre, présenté lors des contrôles d’hygiène." },
     { q: "Le lérot est-il un rat ?", a: "Non : c’est un petit rongeur des bois, au masque noir, qui s’installe dans les combles. Il s’identifie avant tout traitement." },
+    { q: "Qui gère les égouts à Fontainebleau ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération du Pays de Fontainebleau (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Fontainebleau : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "La forêt amène-t-elle des lérots dans les combles ?", a: "À l’automne, oui : capture puis rebouchage des passages de toiture." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, c’est notre [dératisation écologique](/services/deratisation-ecologique) : pièges mécaniques ou connectés, Ekomille, rebouchage. Pratique avec enfants, chiens ou potager." },
     { q: "Rat ou souris : comment savoir ?", a: "Crottes en fuseau de 1 à 2 cm : rat. Petits grains de quelques millimètres : souris. Détails dans [notre guide](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic organise et règle l’intervention dans les parties communes. Gardez une copie de votre signalement." },
     { q: "Intervenez-vous vite à Fontainebleau ?", a: "Oui, 7j/7. Appelez ou envoyez une photo : nous donnons un créneau, sans majoration en dehors des heures de bureau." },
   ],
-  sources: [geo77('77186', "Fontainebleau"), insee77('77186', "Fontainebleau"), wiki77("Fontainebleau", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77186', "Fontainebleau"), insee77('77186', "Fontainebleau"), wiki77("Fontainebleau", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77186', "Fontainebleau")],
 }
 
 // ── Roissy-en-Brie (30/11/2026) ──
@@ -10803,6 +10860,8 @@ REFONTE_DERATISATION['roissy-en-brie'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Roissy-en-Brie",
     paras: [
+      "À Roissy-en-Brie, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Paris Vallée de la Marne**, le **SIAAP** assurant le transport et la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Pavillons, résidences et lisières boisées composent la ville. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Locataire à Roissy-en-Brie ? Votre **bailleur** doit vous louer un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6) : écrivez-lui, photos à l’appui. Les caves et locaux à poubelles d’une copropriété relèvent du **syndic** ; une maison, de son propriétaire.",
       "Le **règlement sanitaire départemental de Seine-et-Marne** encadre l’hygiène des bâtiments ; la commune s’occupe des parcs, des rues et des réseaux publics. Chez vous, c’est à vous, au syndic ou au bailleur de commander le traitement.",
       "Nous intervenons aussi tout autour : [Pontault-Combault](/deratisation/pontault-combault), [Ozoir-la-Ferrière](/deratisation/ozoir-la-ferriere), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10813,12 +10872,15 @@ REFONTE_DERATISATION['roissy-en-brie'] = {
     { q: "Pourquoi des souris dans la maison à l’automne ?", a: "Les forêts voisines abritent souris et mulots qui cherchent un abri chaud : un seuil mal jointé ou un passage de câble leur suffit." },
     { q: "Je suis propriétaire d’un pavillon : qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge ; en location, c’est le bailleur." },
     { q: "Peut-on traiter sans poison avec des enfants dans le jardin ?", a: "Oui : pièges mécaniques dans des boîtes verrouillées ou piège Ekomille sans raticide." },
+    { q: "Qui gère les égouts à Roissy-en-Brie ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Paris Vallée de la Marne, le SIAAP assurant le transport et la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Roissy-en-Brie : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les bois voisins amènent-ils des mulots ?", a: "À l’automne, oui : garages, soupiraux et vides sanitaires se ferment." },
     { q: "Peut-on dératiser sans poison ?", a: "Tout à fait : sans aucun biocide, avec des pièges et l’[Ekomille](/services/deratisation-ecologique). La fermeture des accès fait le reste." },
     { q: "Rat ou souris : comment savoir ?", a: "Une photo des traces nous suffit. Repère simple : les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) font 1 à 2 cm, celles de souris quelques millimètres." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Les caves étant des parties communes, c’est au syndic d’agir. Prévenez-le par écrit, photos jointes." },
     { q: "Intervenez-vous vite à Roissy-en-Brie ?", a: "Oui, tous les jours, au départ de Saint-Maurice. Soir, week-end, jour férié : même tarif." },
   ],
-  sources: [geo77('77390', "Roissy-en-Brie"), insee77('77390', "Roissy-en-Brie"), wiki77("Roissy-en-Brie", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77390', "Roissy-en-Brie"), insee77('77390', "Roissy-en-Brie"), wiki77("Roissy-en-Brie", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77390', "Roissy-en-Brie")],
 }
 
 // ── Torcy (30/11/2026) ──
@@ -10875,6 +10937,8 @@ REFONTE_DERATISATION['torcy'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Torcy",
     paras: [
+      "À Torcy, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Paris Vallée de la Marne**, dont la ville est le siège, avec le syndicat de **Marne-la-Vallée** pour la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Au bord de la Marne, la base de loisirs, les berges et les résidences voisines attirent le surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Qui appelle le dératiseur à Torcy ? Pour une maison, son **propriétaire** ; pour les parties communes d’un immeuble, le **syndic** ; pour un logement loué, le **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement sans nuisibles.",
       "Un rat sur un trottoir ou dans un square relève de la commune ; un rat dans votre cave, de la propriété. Les règles d’hygiène des immeubles sont posées par le **règlement sanitaire départemental de Seine-et-Marne**.",
       "Nous intervenons aussi tout autour : [Champs-sur-Marne](/deratisation/champs-sur-marne), [Chelles](/deratisation/chelles), [Lagny-sur-Marne](/deratisation/lagny-sur-marne). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10885,12 +10949,15 @@ REFONTE_DERATISATION['torcy'] = {
     { q: "Locataire à l’Arche-Guédon, qui doit agir ?", a: "Le bailleur : caves, parkings et vide-ordures sont des parties communes. Signalez par écrit, photos à l’appui." },
     { q: "L’étang du Segrais attire-t-il les rats ?", a: "Le surmulot vit près de l’eau ; les résidences proches ferment leurs locaux à déchets et ne nourrissent pas les oiseaux." },
     { q: "Un commerce de la ville nouvelle doit-il tenir un registre ?", a: "Oui pour la restauration : postes numérotés, plan et registre présentés lors des contrôles d’hygiène." },
+    { q: "Qui gère les égouts à Torcy ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Paris Vallée de la Marne, dont la ville est le siège, avec le syndicat de Marne-la-Vallée pour la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Torcy : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "La base de loisirs et la Marne attirent-elles les rats ?", a: "Berges et pique-niques les attirent : les résidences proches gardent bacs et soupiraux fermés." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, sur demande : pièges seuls, [Ekomille multicapture](/services/deratisation-ecologique) et rebouchage. La durée dépend de l’ampleur." },
     { q: "Rat ou souris : comment savoir ?", a: "Par les crottes (1 à 2 cm pour un rat, quelques millimètres pour une souris) et les trous. Voir [comment les distinguer](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic, au titre des parties communes. Un courriel avec photos et dates suffit à lancer la démarche." },
     { q: "Intervenez-vous vite à Torcy ?", a: "Oui : nos équipes partent de Saint-Maurice 7 jours sur 7, sans supplément de nuit ni de week-end." },
   ],
-  sources: [geo77('77468', "Torcy"), insee77('77468', "Torcy"), wiki77("Torcy", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77468', "Torcy"), insee77('77468', "Torcy"), wiki77("Torcy", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77468', "Torcy")],
 }
 
 // ── Montereau-Fault-Yonne (30/11/2026) ──
@@ -10947,6 +11014,8 @@ REFONTE_DERATISATION['montereau-fault-yonne'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montereau-Fault-Yonne",
     paras: [
+      "À Montereau-Fault-Yonne, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté de communes du **Pays de Montereau**, d’après l’observatoire public Sispea (données 2025).",
+      "La Seine et l’Yonne se rejoignent au pied de la ville : berges, quais et réseaux sont les couloirs du surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental de Seine-et-Marne**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
       "Nous intervenons aussi tout autour : [Fontainebleau](/deratisation/fontainebleau), [Melun](/deratisation/melun), [Dammarie-les-Lys](/deratisation/dammarie-les-lys). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -10957,12 +11026,15 @@ REFONTE_DERATISATION['montereau-fault-yonne'] = {
     { q: "Le confluent amène-t-il des rats dans la ville basse ?", a: "Le surmulot vit près de l’eau et circule par les égouts : les caves proches des quais sont les premières exposées, surtout après une crue." },
     { q: "Locataire à Surville, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles et traiter les parties communes. Signalez par écrit." },
     { q: "Un clapet anti-retour est-il utile ?", a: "Oui dans une cave basse reliée à l’égout : il empêche le rat de remonter par la canalisation." },
+    { q: "Qui gère les égouts à Montereau-Fault-Yonne ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté de communes du Pays de Montereau (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Montereau-Fault-Yonne : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "La confluence de la Seine et de l’Yonne amène-t-elle des rats ?", a: "Le surmulot vit au bord de l’eau et remonte après les crues : caves et regards sont à contrôler." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. La [méthode sans raticide](/services/deratisation-ecologique) associe pièges, Ekomille et travaux de rebouchage." },
     { q: "Rat ou souris : comment savoir ?", a: "Regardez les crottes : 1 à 2 cm pour le rat, quelques millimètres pour la souris ([guide](/blog/rat-ou-souris-comment-reconnaitre)). Envoyez-nous une photo en cas de doute." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "C’est une dépense de la copropriété : le syndic commande le traitement. Signalez-lui la cave par écrit." },
     { q: "Intervenez-vous vite à Montereau-Fault-Yonne ?", a: "Oui, du lundi au dimanche, jours fériés compris, au même prix qu’en semaine." },
   ],
-  sources: [geo77('77305', "Montereau-Fault-Yonne"), insee77('77305', "Montereau-Fault-Yonne"), wiki77("Montereau-Fault-Yonne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77305', "Montereau-Fault-Yonne"), insee77('77305', "Montereau-Fault-Yonne"), wiki77("Montereau-Fault-Yonne", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77305', "Montereau-Fault-Yonne")],
 }
 
 // ── Lagny-sur-Marne (30/11/2026) ──
@@ -11019,6 +11091,8 @@ REFONTE_DERATISATION['lagny-sur-marne'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Lagny-sur-Marne",
     paras: [
+      "À Lagny-sur-Marne, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Marne et Gondoire**, le syndicat de **Marne-la-Vallée** assurant le transport, d’après l’observatoire public Sispea (données 2025).",
+      "La Marne longe le centre ancien : quais, caves et réseaux attirent le surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Un rat dans la cave commune ? C’est au **syndic** d’agir. Dans un appartement loué, au **bailleur** (**loi du 6 juillet 1989**, article 6). Dans une maison, à son propriétaire. Gardez une trace **écrite** de vos signalements.",
       "Les espaces publics sont du ressort de la ville ; les bâtiments privés, de leurs propriétaires et gestionnaires, selon le **règlement sanitaire départemental de Seine-et-Marne**. Nous intervenons à la demande de l’un ou de l’autre.",
       "Nous intervenons aussi tout autour : [Torcy](/deratisation/torcy), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges), [Chelles](/deratisation/chelles). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11029,12 +11103,15 @@ REFONTE_DERATISATION['lagny-sur-marne'] = {
     { q: "Les caves du centre ancien sont-elles plus exposées ?", a: "Oui : caves anciennes, soupiraux et cours offrent abri et passages vers les réseaux. Grilles et rebouchage sont la base." },
     { q: "J’habite sur le quai : que faire après une crue ?", a: "Contrôler la cave, les regards et les soupiraux, et nous appeler au moindre signe : le surmulot remonte avec l’eau." },
     { q: "Propriétaire bailleur, que dois-je faire ?", a: "Traiter si votre locataire signale des rats : vous devez louer un logement exempt de nuisibles." },
+    { q: "Qui gère les égouts à Lagny-sur-Marne ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Marne et Gondoire, le syndicat de Marne-la-Vallée assurant le transport (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Lagny-sur-Marne : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les quais de la Marne sont-ils exposés ?", a: "Oui : caves et regards proches du fleuve sont à contrôler, surtout après une crue." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. Nous travaillons alors avec des pièges et le [piège Ekomille, sans raticide](/services/deratisation-ecologique), puis bouchons les passages." },
     { q: "Rat ou souris : comment savoir ?", a: "La taille des crottes tranche : un à deux centimètres chez le rat, à peine quelques millimètres chez la souris. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "La copropriété, via le syndic : caves, parkings et locaux à déchets sont communs. Écrivez-lui en joignant vos photos." },
     { q: "Intervenez-vous vite à Lagny-sur-Marne ?", a: "Oui. Nous venons depuis Saint-Maurice chaque jour, et le tarif ne change pas le soir ni le week-end." },
   ],
-  sources: [geo77('77243', "Lagny-sur-Marne"), insee77('77243', "Lagny-sur-Marne"), wiki77("Lagny-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77243', "Lagny-sur-Marne"), insee77('77243', "Lagny-sur-Marne"), wiki77("Lagny-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77243', "Lagny-sur-Marne")],
 }
 
 // ── Ozoir-la-Ferrière (30/11/2026) ──
@@ -11091,6 +11168,8 @@ REFONTE_DERATISATION['ozoir-la-ferriere'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Ozoir-la-Ferrière",
     paras: [
+      "À Ozoir-la-Ferrière, la **collecte des eaux usées** est assurée par la commune, en **délégation**, puis un syndicat de la Brie et le **SIAAP** assurent le transport et la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "En lisière de forêt, les pavillons d’Ozoir voient mulots et souris arriver à l’automne. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
       "Nous intervenons aussi tout autour : [Roissy-en-Brie](/deratisation/roissy-en-brie), [Pontault-Combault](/deratisation/pontault-combault), [Combs-la-Ville](/deratisation/combs-la-ville). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11101,12 +11180,15 @@ REFONTE_DERATISATION['ozoir-la-ferriere'] = {
     { q: "La forêt d’Armainvilliers amène-t-elle des rongeurs ?", a: "Les maisons de lisière accueillent souris, mulots et lérots à l’automne : boucher combles et garages avant l’hiver." },
     { q: "Propriétaire d’une maison, qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge." },
     { q: "Peut-on dératiser un jardin sans poison ?", a: "Oui : pièges mécaniques sécurisés ou piège Ekomille, et fermeture des terriers." },
+    { q: "Qui gère les égouts à Ozoir-la-Ferrière ?", a: "La collecte des eaux usées est assurée par la commune, en délégation, puis un syndicat de la Brie et le SIAAP assurent le transport et la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Ozoir-la-Ferrière : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "La forêt amène-t-elle des rongeurs dans les pavillons ?", a: "À l’automne, oui : garages, soupiraux et vides sanitaires se ferment." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, c’est notre [dératisation écologique](/services/deratisation-ecologique) : pièges mécaniques ou connectés, Ekomille, rebouchage. Pratique avec enfants, chiens ou potager." },
     { q: "Rat ou souris : comment savoir ?", a: "Crottes en fuseau de 1 à 2 cm : rat. Petits grains de quelques millimètres : souris. Détails dans [notre guide](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic organise et règle l’intervention dans les parties communes. Gardez une copie de votre signalement." },
     { q: "Intervenez-vous vite à Ozoir-la-Ferrière ?", a: "Oui, 7j/7. Appelez ou envoyez une photo : nous donnons un créneau, sans majoration en dehors des heures de bureau." },
   ],
-  sources: [geo77('77350', "Ozoir-la-Ferrière"), insee77('77350', "Ozoir-la-Ferrière"), wiki77("Ozoir-la-Ferrière", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77350', "Ozoir-la-Ferrière"), insee77('77350', "Ozoir-la-Ferrière"), wiki77("Ozoir-la-Ferrière", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77350', "Ozoir-la-Ferrière")],
 }
 
 // ── Mitry-Mory (30/11/2026) ──
@@ -11163,6 +11245,8 @@ REFONTE_DERATISATION['mitry-mory'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Mitry-Mory",
     paras: [
+      "À Mitry-Mory, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération **Roissy Pays de France**, d’après l’observatoire public Sispea (données 2025).",
+      "Entre champs, zones d’activités et quartiers d’habitation, la commune voit mulots et rats circuler à l’automne. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Locataire à Mitry-Mory ? Votre **bailleur** doit vous louer un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6) : écrivez-lui, photos à l’appui. Les caves et locaux à poubelles d’une copropriété relèvent du **syndic** ; une maison, de son propriétaire.",
       "Le **règlement sanitaire départemental de Seine-et-Marne** encadre l’hygiène des bâtiments ; la commune s’occupe des parcs, des rues et des réseaux publics. Chez vous, c’est à vous, au syndic ou au bailleur de commander le traitement.",
       "Nous intervenons aussi tout autour : [Villeparisis](/deratisation/villeparisis), [Meaux](/deratisation/meaux), [Chelles](/deratisation/chelles). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11173,12 +11257,15 @@ REFONTE_DERATISATION['mitry-mory'] = {
     { q: "Pourquoi des souris chez moi en septembre ?", a: "Les champs se vident après les récoltes : souris et mulots cherchent un abri, et un seuil mal jointé leur suffit." },
     { q: "Propriétaire d’un pavillon, qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge ; en location, c’est le bailleur." },
     { q: "Un mulot est-il un rat ?", a: "Non : c’est un petit rongeur des champs, aux grands yeux et grandes oreilles. Il se traite comme la souris : accès bouchés, pièges." },
+    { q: "Qui gère les égouts à Mitry-Mory ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération Roissy Pays de France (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Mitry-Mory : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les champs voisins amènent-ils des souris ?", a: "Après la moisson, mulots et souris cherchent un abri : vides sanitaires et garages se ferment." },
     { q: "Peut-on dératiser sans poison ?", a: "Tout à fait : sans aucun biocide, avec des pièges et l’[Ekomille](/services/deratisation-ecologique). La fermeture des accès fait le reste." },
     { q: "Rat ou souris : comment savoir ?", a: "Une photo des traces nous suffit. Repère simple : les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) font 1 à 2 cm, celles de souris quelques millimètres." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Les caves étant des parties communes, c’est au syndic d’agir. Prévenez-le par écrit, photos jointes." },
     { q: "Intervenez-vous vite à Mitry-Mory ?", a: "Oui, tous les jours, au départ de Saint-Maurice. Soir, week-end, jour férié : même tarif." },
   ],
-  sources: [geo77('77294', "Mitry-Mory"), insee77('77294', "Mitry-Mory"), wiki77("Mitry-Mory", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77294', "Mitry-Mory"), insee77('77294', "Mitry-Mory"), wiki77("Mitry-Mory", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77294', "Mitry-Mory")],
 }
 
 // ── Le Mée-sur-Seine (30/11/2026) ──
@@ -11235,6 +11322,8 @@ REFONTE_DERATISATION['le-mee-sur-seine'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Le Mée-sur-Seine",
     paras: [
+      "À Le Mée-sur-Seine, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération **Melun Val de Seine**, d’après l’observatoire public Sispea (données 2025).",
+      "La ville descend vers la Seine : berges et réseaux attirent le surmulot ; les résidences ont caves et locaux partagés. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Qui appelle le dératiseur à Le Mée-sur-Seine ? Pour une maison, son **propriétaire** ; pour les parties communes d’un immeuble, le **syndic** ; pour un logement loué, le **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement sans nuisibles.",
       "Un rat sur un trottoir ou dans un square relève de la commune ; un rat dans votre cave, de la propriété. Les règles d’hygiène des immeubles sont posées par le **règlement sanitaire départemental de Seine-et-Marne**.",
       "Nous intervenons aussi tout autour : [Melun](/deratisation/melun), [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Savigny-le-Temple](/deratisation/savigny-le-temple). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11245,12 +11334,15 @@ REFONTE_DERATISATION['le-mee-sur-seine'] = {
     { q: "Locataire aux Courtilleraies, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles et traiter caves, parkings et vide-ordures." },
     { q: "Un appartement traité suffit-il ?", a: "Pas si les sous-sols de l’immeuble restent infestés : le bailleur doit traiter les parties communes en même temps." },
     { q: "Peut-on traiter sans raticide près d’une aire de jeux ?", a: "Oui : pièges mécaniques en boîtes verrouillées ou piège Ekomille." },
+    { q: "Qui gère les égouts à Le Mée-sur-Seine ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération Melun Val de Seine (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Le Mée-sur-Seine : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Des rats dans ma résidence : qui appeler ?", a: "Le syndic ou le bailleur, pour les caves et locaux à poubelles." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, sur demande : pièges seuls, [Ekomille multicapture](/services/deratisation-ecologique) et rebouchage. La durée dépend de l’ampleur." },
     { q: "Rat ou souris : comment savoir ?", a: "Par les crottes (1 à 2 cm pour un rat, quelques millimètres pour une souris) et les trous. Voir [comment les distinguer](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic, au titre des parties communes. Un courriel avec photos et dates suffit à lancer la démarche." },
     { q: "Intervenez-vous vite à Le Mée-sur-Seine ?", a: "Oui : nos équipes partent de Saint-Maurice 7 jours sur 7, sans supplément de nuit ni de week-end." },
   ],
-  sources: [geo77('77285', "Le Mée-sur-Seine"), insee77('77285', "Le Mée-sur-Seine"), wiki77("Le Mée-sur-Seine", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77285', "Le Mée-sur-Seine"), insee77('77285', "Le Mée-sur-Seine"), wiki77("Le Mée-sur-Seine", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77285', "Le Mée-sur-Seine")],
 }
 
 // ── Brie-Comte-Robert (30/11/2026) ──
@@ -11307,6 +11399,8 @@ REFONTE_DERATISATION['brie-comte-robert'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Brie-Comte-Robert",
     paras: [
+      "À Brie-Comte-Robert, la **collecte des eaux usées** est confiée par la commune en **délégation**, le **SIAAP** assurant le transport et la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Au cœur de la Brie, la ville ancienne et ses pavillons voient souris et mulots descendre des champs à l’automne. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental de Seine-et-Marne**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
       "Nous intervenons aussi tout autour : [Combs-la-Ville](/deratisation/combs-la-ville), [Ozoir-la-Ferrière](/deratisation/ozoir-la-ferriere), [Pontault-Combault](/deratisation/pontault-combault). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11317,12 +11411,15 @@ REFONTE_DERATISATION['brie-comte-robert'] = {
     { q: "Les chantiers font-ils sortir les rats ?", a: "Les terrassements et travaux sur les réseaux délogent les rongeurs : les maisons voisines bouchent leurs accès." },
     { q: "J’ai un commerce au centre : que prévoir ?", a: "Un plan de lutte avec postes numérotés, plan de localisation et registre des passages." },
     { q: "En résidence neuve, qui paie ?", a: "Le syndic pour les parties communes ; chaque propriétaire pour son lot." },
+    { q: "Qui gère les égouts à Brie-Comte-Robert ?", a: "La collecte des eaux usées est confiée par la commune en délégation, le SIAAP assurant le transport et la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Brie-Comte-Robert : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Ma maison ancienne du centre a une cave : que contrôler ?", a: "Soupiraux, joints et passages de canalisations anciennes." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. La [méthode sans raticide](/services/deratisation-ecologique) associe pièges, Ekomille et travaux de rebouchage." },
     { q: "Rat ou souris : comment savoir ?", a: "Regardez les crottes : 1 à 2 cm pour le rat, quelques millimètres pour la souris ([guide](/blog/rat-ou-souris-comment-reconnaitre)). Envoyez-nous une photo en cas de doute." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "C’est une dépense de la copropriété : le syndic commande le traitement. Signalez-lui la cave par écrit." },
     { q: "Intervenez-vous vite à Brie-Comte-Robert ?", a: "Oui, du lundi au dimanche, jours fériés compris, au même prix qu’en semaine." },
   ],
-  sources: [geo77('77053', "Brie-Comte-Robert"), insee77('77053', "Brie-Comte-Robert"), wiki77("Brie-Comte-Robert", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77053', "Brie-Comte-Robert"), insee77('77053', "Brie-Comte-Robert"), wiki77("Brie-Comte-Robert", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77053', "Brie-Comte-Robert")],
 }
 
 // ── Moissy-Cramayel (30/11/2026) ──
@@ -11379,6 +11476,8 @@ REFONTE_DERATISATION['moissy-cramayel'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Moissy-Cramayel",
     paras: [
+      "À Moissy-Cramayel, la **collecte**, le transport et la dépollution des eaux usées sont assurés en **régie** par la communauté d’agglomération **Grand Paris Sud**, d’après l’observatoire public Sispea (données 2025).",
+      "Pavillons, résidences et zones d’activités de Sénart composent la commune. En 2024, la communauté d’agglomération **Grand Paris Sud** a conclu un **accord-cadre de dératisation de ses réseaux d’assainissement et de ses bâtiments**, en deux lots, électromécanique et phytosanitaire (BOAMP, avis du 4 avril 2024). Les propriétés privées restent à la charge de leurs propriétaires et syndics.",
       "Un rat dans la cave commune ? C’est au **syndic** d’agir. Dans un appartement loué, au **bailleur** (**loi du 6 juillet 1989**, article 6). Dans une maison, à son propriétaire. Gardez une trace **écrite** de vos signalements.",
       "Les espaces publics sont du ressort de la ville ; les bâtiments privés, de leurs propriétaires et gestionnaires, selon le **règlement sanitaire départemental de Seine-et-Marne**. Nous intervenons à la demande de l’un ou de l’autre.",
       "Nous intervenons aussi tout autour : [Savigny-le-Temple](/deratisation/savigny-le-temple), [Combs-la-Ville](/deratisation/combs-la-ville), [Melun](/deratisation/melun). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11388,13 +11487,16 @@ REFONTE_DERATISATION['moissy-cramayel'] = {
     { q: "Combien coûte une dératisation à Moissy-Cramayel ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
     { q: "Pourquoi des souris dans une maison récente ?", a: "La plaine voisine abrite souris et mulots qui cherchent un abri chaud : un passage de câble suffit à les laisser entrer." },
     { q: "Locataire en résidence, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles et traiter les parties communes." },
+    { q: "Qui gère les égouts à Moissy-Cramayel ?", a: "La collecte, le transport et la dépollution des eaux usées sont assurés en régie par la communauté d’agglomération Grand Paris Sud (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Moissy-Cramayel : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Mon entrepôt a des rats : quelle démarche ?", a: "Plan de postes, registre et attestation : l’entreprise fait traiter ses locaux." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques sécurisés, piège Ekomille sans raticide et fermeture des accès." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. Nous travaillons alors avec des pièges et le [piège Ekomille, sans raticide](/services/deratisation-ecologique), puis bouchons les passages." },
     { q: "Rat ou souris : comment savoir ?", a: "La taille des crottes tranche : un à deux centimètres chez le rat, à peine quelques millimètres chez la souris. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "La copropriété, via le syndic : caves, parkings et locaux à déchets sont communs. Écrivez-lui en joignant vos photos." },
     { q: "Intervenez-vous vite à Moissy-Cramayel ?", a: "Oui. Nous venons depuis Saint-Maurice chaque jour, et le tarif ne change pas le soir ni le week-end." },
   ],
-  sources: [geo77('77296', "Moissy-Cramayel"), insee77('77296', "Moissy-Cramayel"), wiki77("Moissy-Cramayel", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77296', "Moissy-Cramayel"), insee77('77296', "Moissy-Cramayel"), wiki77("Moissy-Cramayel", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77296', "Moissy-Cramayel"), AO_GPS77],
 }
 
 // ── Coulommiers (30/11/2026) ──
@@ -11451,6 +11553,8 @@ REFONTE_DERATISATION['coulommiers'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Coulommiers",
     paras: [
+      "À Coulommiers, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération **Coulommiers Pays de Brie**, d’après l’observatoire public Sispea (données 2025).",
+      "Le Grand Morin traverse la ville : berges, moulins et caves anciennes attirent le surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
       "Nous intervenons aussi tout autour : [Meaux](/deratisation/meaux), [Lagny-sur-Marne](/deratisation/lagny-sur-marne), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11461,12 +11565,15 @@ REFONTE_DERATISATION['coulommiers'] = {
     { q: "Le Grand Morin amène-t-il des rats ?", a: "Le surmulot vit près de l’eau et circule par les égouts : les caves proches de la rivière sont les plus exposées après une crue." },
     { q: "Locataire, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles. Signalez par écrit, photos jointes." },
     { q: "Une ferme ou une grange peut-elle être traitée ?", a: "Oui : postes verrouillés le long des murs, pièges mécaniques et rebouchage des accès." },
+    { q: "Qui gère les égouts à Coulommiers ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération Coulommiers Pays de Brie (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Coulommiers : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Le Grand Morin amène-t-il des rats ?", a: "Le surmulot suit la rivière : caves et regards proches sont à contrôler." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, c’est notre [dératisation écologique](/services/deratisation-ecologique) : pièges mécaniques ou connectés, Ekomille, rebouchage. Pratique avec enfants, chiens ou potager." },
     { q: "Rat ou souris : comment savoir ?", a: "Crottes en fuseau de 1 à 2 cm : rat. Petits grains de quelques millimètres : souris. Détails dans [notre guide](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic organise et règle l’intervention dans les parties communes. Gardez une copie de votre signalement." },
     { q: "Intervenez-vous vite à Coulommiers ?", a: "Oui, 7j/7. Appelez ou envoyez une photo : nous donnons un créneau, sans majoration en dehors des heures de bureau." },
   ],
-  sources: [geo77('77131', "Coulommiers"), insee77('77131', "Coulommiers"), wiki77("Coulommiers", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77131', "Coulommiers"), insee77('77131', "Coulommiers"), wiki77("Coulommiers", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77131', "Coulommiers")],
 }
 
 // ── Noisiel (30/11/2026) ──
@@ -11523,6 +11630,8 @@ REFONTE_DERATISATION['noisiel'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Noisiel",
     paras: [
+      "À Noisiel, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Paris Vallée de la Marne**, avec le syndicat de **Marne-la-Vallée** pour la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Au bord de la Marne, la cité ouvrière et les résidences ont caves, jardins et locaux partagés. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Locataire à Noisiel ? Votre **bailleur** doit vous louer un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6) : écrivez-lui, photos à l’appui. Les caves et locaux à poubelles d’une copropriété relèvent du **syndic** ; une maison, de son propriétaire.",
       "Le **règlement sanitaire départemental de Seine-et-Marne** encadre l’hygiène des bâtiments ; la commune s’occupe des parcs, des rues et des réseaux publics. Chez vous, c’est à vous, au syndic ou au bailleur de commander le traitement.",
       "Nous intervenons aussi tout autour : [Torcy](/deratisation/torcy), [Champs-sur-Marne](/deratisation/champs-sur-marne), [Chelles](/deratisation/chelles). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11533,12 +11642,15 @@ REFONTE_DERATISATION['noisiel'] = {
     { q: "La Marne amène-t-elle des rats au bas de Noisiel ?", a: "Le surmulot vit sur les berges et circule par les égouts : caves et regards des maisons proches de l’eau sont à surveiller." },
     { q: "Locataire au Luzard, qui doit agir ?", a: "Le bailleur : il traite les parties communes et doit louer un logement exempt de nuisibles." },
     { q: "Une maison de la cité ouvrière peut-elle être traitée sans abîmer la brique ?", a: "Oui : postes et pièges en surface, rebouchage au mortier adapté, aucun perçage inutile." },
+    { q: "Qui gère les égouts à Noisiel ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Paris Vallée de la Marne, avec le syndicat de Marne-la-Vallée pour la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Noisiel : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les maisons de la cité ancienne sont-elles exposées ?", a: "Caves et jardins mitoyens se traitent ensemble, entre voisins." },
     { q: "Peut-on dératiser sans poison ?", a: "Tout à fait : sans aucun biocide, avec des pièges et l’[Ekomille](/services/deratisation-ecologique). La fermeture des accès fait le reste." },
     { q: "Rat ou souris : comment savoir ?", a: "Une photo des traces nous suffit. Repère simple : les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) font 1 à 2 cm, celles de souris quelques millimètres." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Les caves étant des parties communes, c’est au syndic d’agir. Prévenez-le par écrit, photos jointes." },
     { q: "Intervenez-vous vite à Noisiel ?", a: "Oui, tous les jours, au départ de Saint-Maurice. Soir, week-end, jour férié : même tarif." },
   ],
-  sources: [geo77('77337', "Noisiel"), insee77('77337', "Noisiel"), wiki77("Noisiel", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77337', "Noisiel"), insee77('77337', "Noisiel"), wiki77("Noisiel", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77337', "Noisiel")],
 }
 
 // ── Saint-Fargeau-Ponthierry (30/11/2026) ──
@@ -11595,6 +11707,8 @@ REFONTE_DERATISATION['saint-fargeau-ponthierry'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Saint-Fargeau-Ponthierry",
     paras: [
+      "À Saint-Fargeau-Ponthierry, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération **Melun Val de Seine**, d’après l’observatoire public Sispea (données 2025).",
+      "La commune borde la Seine : berges et jardins attirent le surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Qui appelle le dératiseur à Saint-Fargeau-Ponthierry ? Pour une maison, son **propriétaire** ; pour les parties communes d’un immeuble, le **syndic** ; pour un logement loué, le **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement sans nuisibles.",
       "Un rat sur un trottoir ou dans un square relève de la commune ; un rat dans votre cave, de la propriété. Les règles d’hygiène des immeubles sont posées par le **règlement sanitaire départemental de Seine-et-Marne**.",
       "Nous intervenons aussi tout autour : [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Le Mée-sur-Seine](/deratisation/le-mee-sur-seine), [Melun](/deratisation/melun). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11605,12 +11719,15 @@ REFONTE_DERATISATION['saint-fargeau-ponthierry'] = {
     { q: "Les hameaux sont-ils plus exposés aux souris ?", a: "Les maisons en bordure de champs accueillent souris et mulots à l’automne : boucher seuils et aérations avant l’hiver." },
     { q: "Propriétaire d’une maison, qui paie ?", a: "Vous : maison, jardin et cave sont à votre charge ; en location, c’est le bailleur." },
     { q: "La Seine amène-t-elle des rats ?", a: "Le surmulot vit sur les berges : caves et regards des maisons proches du fleuve sont à surveiller." },
+    { q: "Qui gère les égouts à Saint-Fargeau-Ponthierry ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération Melun Val de Seine (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Saint-Fargeau-Ponthierry : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les jardins proches de la Seine ont-ils des terriers ?", a: "Oui : nous traitons les galeries et conseillons des composts fermés." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, sur demande : pièges seuls, [Ekomille multicapture](/services/deratisation-ecologique) et rebouchage. La durée dépend de l’ampleur." },
     { q: "Rat ou souris : comment savoir ?", a: "Par les crottes (1 à 2 cm pour un rat, quelques millimètres pour une souris) et les trous. Voir [comment les distinguer](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic, au titre des parties communes. Un courriel avec photos et dates suffit à lancer la démarche." },
     { q: "Intervenez-vous vite à Saint-Fargeau-Ponthierry ?", a: "Oui : nos équipes partent de Saint-Maurice 7 jours sur 7, sans supplément de nuit ni de week-end." },
   ],
-  sources: [geo77('77407', "Saint-Fargeau-Ponthierry"), insee77('77407', "Saint-Fargeau-Ponthierry"), wiki77("Saint-Fargeau-Ponthierry", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77407', "Saint-Fargeau-Ponthierry"), insee77('77407', "Saint-Fargeau-Ponthierry"), wiki77("Saint-Fargeau-Ponthierry", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77407', "Saint-Fargeau-Ponthierry")],
 }
 
 // ── Montévrain (30/11/2026) ──
@@ -11667,6 +11784,8 @@ REFONTE_DERATISATION['montevrain'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Montévrain",
     paras: [
+      "À Montévrain, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Marne et Gondoire**, le syndicat de **Marne-la-Vallée** assurant la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Quartiers neufs et berges de la Marne composent la ville. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental de Seine-et-Marne**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
       "Nous intervenons aussi tout autour : [Lagny-sur-Marne](/deratisation/lagny-sur-marne), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges), [Torcy](/deratisation/torcy). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11677,12 +11796,15 @@ REFONTE_DERATISATION['montevrain'] = {
     { q: "Pourquoi des rats dans une résidence neuve ?", a: "Les chantiers voisins délogent les rongeurs des champs et des réseaux : ils cherchent un abri dans les parkings et locaux à déchets." },
     { q: "Un compost collectif attire-t-il les rats ?", a: "Oui s’il reçoit des restes cuits ou reste ouvert : composteur fermé, grille au fond, apports végétaux seulement." },
     { q: "En copropriété neuve, qui paie ?", a: "Le syndic pour les parties communes ; chaque propriétaire pour son lot." },
+    { q: "Qui gère les égouts à Montévrain ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Marne et Gondoire, le syndicat de Marne-la-Vallée assurant la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Montévrain : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Un logement neuf peut-il avoir des souris ?", a: "Oui : elles entrent par les passages de gaines. Nous les trouvons et les rebouchons." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. La [méthode sans raticide](/services/deratisation-ecologique) associe pièges, Ekomille et travaux de rebouchage." },
     { q: "Rat ou souris : comment savoir ?", a: "Regardez les crottes : 1 à 2 cm pour le rat, quelques millimètres pour la souris ([guide](/blog/rat-ou-souris-comment-reconnaitre)). Envoyez-nous une photo en cas de doute." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "C’est une dépense de la copropriété : le syndic commande le traitement. Signalez-lui la cave par écrit." },
     { q: "Intervenez-vous vite à Montévrain ?", a: "Oui, du lundi au dimanche, jours fériés compris, au même prix qu’en semaine." },
   ],
-  sources: [geo77('77307', "Montévrain"), insee77('77307', "Montévrain"), wiki77("Montévrain", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77307', "Montévrain"), insee77('77307', "Montévrain"), wiki77("Montévrain", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77307', "Montévrain")],
 }
 
 // ── Lognes (30/11/2026) ──
@@ -11739,6 +11861,8 @@ REFONTE_DERATISATION['lognes'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Lognes",
     paras: [
+      "À Lognes, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Paris Vallée de la Marne**, avec le syndicat de **Marne-la-Vallée** pour la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Lacs, résidences et quartiers de ville nouvelle se partagent la commune. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Un rat dans la cave commune ? C’est au **syndic** d’agir. Dans un appartement loué, au **bailleur** (**loi du 6 juillet 1989**, article 6). Dans une maison, à son propriétaire. Gardez une trace **écrite** de vos signalements.",
       "Les espaces publics sont du ressort de la ville ; les bâtiments privés, de leurs propriétaires et gestionnaires, selon le **règlement sanitaire départemental de Seine-et-Marne**. Nous intervenons à la demande de l’un ou de l’autre.",
       "Nous intervenons aussi tout autour : [Torcy](/deratisation/torcy), [Noisiel](/deratisation/noisiel), [Champs-sur-Marne](/deratisation/champs-sur-marne). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11749,12 +11873,15 @@ REFONTE_DERATISATION['lognes'] = {
     { q: "Les étangs de Lognes attirent-ils les rats ?", a: "Le surmulot vit près de l’eau ; le pain des canards le nourrit. Les résidences proches ferment leurs locaux à déchets." },
     { q: "Locataire au Mandinet, qui doit agir ?", a: "Le bailleur : il traite les parties communes et doit louer un logement exempt de nuisibles." },
     { q: "Un traitement d’appartement suffit-il ?", a: "Pas si les sous-sols restent infestés : le syndic ou le bailleur traite les parties communes en même temps." },
+    { q: "Qui gère les égouts à Lognes ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Paris Vallée de la Marne, avec le syndicat de Marne-la-Vallée pour la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Lognes : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Les plans d’eau attirent-ils les rats ?", a: "Berges et pain donné aux oiseaux les attirent : les résidences proches gardent bacs et composts fermés." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. Nous travaillons alors avec des pièges et le [piège Ekomille, sans raticide](/services/deratisation-ecologique), puis bouchons les passages." },
     { q: "Rat ou souris : comment savoir ?", a: "La taille des crottes tranche : un à deux centimètres chez le rat, à peine quelques millimètres chez la souris. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "La copropriété, via le syndic : caves, parkings et locaux à déchets sont communs. Écrivez-lui en joignant vos photos." },
     { q: "Intervenez-vous vite à Lognes ?", a: "Oui. Nous venons depuis Saint-Maurice chaque jour, et le tarif ne change pas le soir ni le week-end." },
   ],
-  sources: [geo77('77258', "Lognes"), insee77('77258', "Lognes"), wiki77("Lognes", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77258', "Lognes"), insee77('77258', "Lognes"), wiki77("Lognes", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77258', "Lognes")],
 }
 
 // ── Lieusaint (30/11/2026) ──
@@ -11811,6 +11938,8 @@ REFONTE_DERATISATION['lieusaint'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Lieusaint",
     paras: [
+      "À Lieusaint, la **collecte**, le transport et la dépollution des eaux usées sont assurés en **régie** par la communauté d’agglomération **Grand Paris Sud**, d’après l’observatoire public Sispea (données 2025).",
+      "Zones commerciales, pavillons et résidences de Sénart composent la commune. En 2024, la communauté d’agglomération **Grand Paris Sud** a conclu un **accord-cadre de dératisation de ses réseaux d’assainissement et de ses bâtiments**, en deux lots, électromécanique et phytosanitaire (BOAMP, avis du 4 avril 2024). Les propriétés privées restent à la charge de leurs propriétaires et syndics.",
       "Le partage est simple : parties communes pour le **syndic**, logement loué pour le **bailleur** (**loi du 6 juillet 1989**, article 6), maison et jardin pour leur propriétaire. Prévenez **par écrit**, en joignant des photos.",
       "Sur la voirie et dans les espaces publics, c’est la mairie qui agit. Dans les immeubles, le **règlement sanitaire départemental de Seine-et-Marne** fixe les règles d’hygiène ; à l’intérieur d’une propriété, l’entreprise de dératisation est mandatée par l’occupant, le syndic ou le bailleur.",
       "Nous intervenons aussi tout autour : [Moissy-Cramayel](/deratisation/moissy-cramayel), [Savigny-le-Temple](/deratisation/savigny-le-temple), [Combs-la-Ville](/deratisation/combs-la-ville). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11821,12 +11950,15 @@ REFONTE_DERATISATION['lieusaint'] = {
     { q: "Les canaux de Carré Sénart attirent-ils les rats ?", a: "Le surmulot vit près de l’eau : immeubles et commerces voisins ferment leurs locaux à déchets et ne laissent rien au sol." },
     { q: "Pourquoi des souris dans un pavillon récent ?", a: "La plaine voisine abrite souris et mulots qui cherchent un abri chaud à l’automne." },
     { q: "Locataire, qui doit agir ?", a: "Le bailleur : il doit louer un logement exempt de nuisibles. Signalez par écrit, photos jointes." },
+    { q: "Qui gère les égouts à Lieusaint ?", a: "La collecte, le transport et la dépollution des eaux usées sont assurés en régie par la communauté d’agglomération Grand Paris Sud (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Lieusaint : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Un commerce de la zone a des rats : que faire ?", a: "Plan de postes, registre et attestation pour vos contrôles d’hygiène." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, c’est notre [dératisation écologique](/services/deratisation-ecologique) : pièges mécaniques ou connectés, Ekomille, rebouchage. Pratique avec enfants, chiens ou potager." },
     { q: "Rat ou souris : comment savoir ?", a: "Crottes en fuseau de 1 à 2 cm : rat. Petits grains de quelques millimètres : souris. Détails dans [notre guide](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic organise et règle l’intervention dans les parties communes. Gardez une copie de votre signalement." },
     { q: "Intervenez-vous vite à Lieusaint ?", a: "Oui, 7j/7. Appelez ou envoyez une photo : nous donnons un créneau, sans majoration en dehors des heures de bureau." },
   ],
-  sources: [geo77('77251', "Lieusaint"), insee77('77251', "Lieusaint"), wiki77("Lieusaint", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77251', "Lieusaint"), insee77('77251', "Lieusaint"), wiki77("Lieusaint", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77251', "Lieusaint"), AO_GPS77],
 }
 
 // ── Vaires-sur-Marne (30/11/2026) ──
@@ -11883,6 +12015,8 @@ REFONTE_DERATISATION['vaires-sur-marne'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Vaires-sur-Marne",
     paras: [
+      "À Vaires-sur-Marne, la **collecte des eaux usées** est confiée en **délégation** par la communauté d’agglomération **Paris Vallée de la Marne**, le **SIAAP** assurant le transport et la dépollution, d’après l’observatoire public Sispea (données 2025).",
+      "Au bord de la Marne et de la base nautique, la ville voit le surmulot suivre les berges. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Locataire à Vaires-sur-Marne ? Votre **bailleur** doit vous louer un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6) : écrivez-lui, photos à l’appui. Les caves et locaux à poubelles d’une copropriété relèvent du **syndic** ; une maison, de son propriétaire.",
       "Le **règlement sanitaire départemental de Seine-et-Marne** encadre l’hygiène des bâtiments ; la commune s’occupe des parcs, des rues et des réseaux publics. Chez vous, c’est à vous, au syndic ou au bailleur de commander le traitement.",
       "Nous intervenons aussi tout autour : [Chelles](/deratisation/chelles), [Torcy](/deratisation/torcy), [Noisiel](/deratisation/noisiel). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11893,12 +12027,15 @@ REFONTE_DERATISATION['vaires-sur-marne'] = {
     { q: "Le canal de Chelles amène-t-il des rats ?", a: "Le surmulot vit sur les berges et circule par les égouts : caves et regards des maisons proches de l’eau sont à surveiller." },
     { q: "Les voies ferrées attirent-elles les rongeurs ?", a: "Les talus servent de couloir : les maisons voisines bouchent leurs accès et posent des postes verrouillés." },
     { q: "Propriétaire d’un pavillon, qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge ; en location, c’est le bailleur." },
+    { q: "Qui gère les égouts à Vaires-sur-Marne ?", a: "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Paris Vallée de la Marne, le SIAAP assurant le transport et la dépollution (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Vaires-sur-Marne : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "La Marne amène-t-elle des rats dans les pavillons ?", a: "Le surmulot suit les berges : caves, regards et composts proches sont à surveiller." },
     { q: "Peut-on dératiser sans poison ?", a: "Tout à fait : sans aucun biocide, avec des pièges et l’[Ekomille](/services/deratisation-ecologique). La fermeture des accès fait le reste." },
     { q: "Rat ou souris : comment savoir ?", a: "Une photo des traces nous suffit. Repère simple : les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) font 1 à 2 cm, celles de souris quelques millimètres." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Les caves étant des parties communes, c’est au syndic d’agir. Prévenez-le par écrit, photos jointes." },
     { q: "Intervenez-vous vite à Vaires-sur-Marne ?", a: "Oui, tous les jours, au départ de Saint-Maurice. Soir, week-end, jour férié : même tarif." },
   ],
-  sources: [geo77('77479', "Vaires-sur-Marne"), insee77('77479', "Vaires-sur-Marne"), wiki77("Vaires-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77479', "Vaires-sur-Marne"), insee77('77479', "Vaires-sur-Marne"), wiki77("Vaires-sur-Marne", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77479', "Vaires-sur-Marne")],
 }
 
 // ── Avon (30/11/2026) ──
@@ -11955,6 +12092,8 @@ REFONTE_DERATISATION['avon'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Avon",
     paras: [
+      "À Avon, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération du **Pays de Fontainebleau**, d’après l’observatoire public Sispea (données 2025).",
+      "Entre la forêt et la Seine, Avon voit mulots et lérots gagner les maisons à l’automne. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Qui appelle le dératiseur à Avon ? Pour une maison, son **propriétaire** ; pour les parties communes d’un immeuble, le **syndic** ; pour un logement loué, le **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement sans nuisibles.",
       "Un rat sur un trottoir ou dans un square relève de la commune ; un rat dans votre cave, de la propriété. Les règles d’hygiène des immeubles sont posées par le **règlement sanitaire départemental de Seine-et-Marne**.",
       "Nous intervenons aussi tout autour : [Fontainebleau](/deratisation/fontainebleau), [Dammarie-les-Lys](/deratisation/dammarie-les-lys), [Montereau-Fault-Yonne](/deratisation/montereau-fault-yonne). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -11965,12 +12104,15 @@ REFONTE_DERATISATION['avon'] = {
     { q: "La forêt amène-t-elle des rongeurs à Avon ?", a: "Les maisons et résidences de lisière accueillent souris, mulots et lérots à l’automne : boucher combles et garages avant l’hiver." },
     { q: "Locataire en résidence, qui doit agir ?", a: "Le bailleur : il traite les parties communes et doit louer un logement exempt de nuisibles." },
     { q: "Le lérot est-il dangereux ?", a: "Il ronge isolants et câbles dans les combles et fait du bruit la nuit : identification, puis fermeture des accès." },
+    { q: "Qui gère les égouts à Avon ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération du Pays de Fontainebleau (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Avon : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "La forêt amène-t-elle des rongeurs ?", a: "À l’automne, oui : combles, garages et soupiraux se ferment." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui, sur demande : pièges seuls, [Ekomille multicapture](/services/deratisation-ecologique) et rebouchage. La durée dépend de l’ampleur." },
     { q: "Rat ou souris : comment savoir ?", a: "Par les crottes (1 à 2 cm pour un rat, quelques millimètres pour une souris) et les trous. Voir [comment les distinguer](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic, au titre des parties communes. Un courriel avec photos et dates suffit à lancer la démarche." },
     { q: "Intervenez-vous vite à Avon ?", a: "Oui : nos équipes partent de Saint-Maurice 7 jours sur 7, sans supplément de nuit ni de week-end." },
   ],
-  sources: [geo77('77014', "Avon"), insee77('77014', "Avon"), wiki77("Avon", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77014', "Avon"), insee77('77014', "Avon"), wiki77("Avon", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77014', "Avon")],
 }
 
 // ── Claye-Souilly (30/11/2026) ──
@@ -12027,6 +12169,8 @@ REFONTE_DERATISATION['claye-souilly'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Claye-Souilly",
     paras: [
+      "À Claye-Souilly, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par la communauté d’agglomération **Roissy Pays de France**, d’après l’observatoire public Sispea (données 2025).",
+      "Le canal de l’Ourcq et la Beuvronne traversent la commune : berges et jardins attirent le surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "La **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, sans rongeurs. En copropriété, le **syndic** fait traiter caves, parkings et locaux à déchets. Un signalement **écrit**, avec photos et dates, accélère les choses.",
       "La collectivité traite l’espace public. Les obligations d’hygiène des immeubles figurent au **règlement sanitaire départemental de Seine-et-Marne**. Pour un terrain ou un bâtiment privé, l’intervention est à la charge de son propriétaire ou de son gestionnaire.",
       "Nous intervenons aussi tout autour : [Mitry-Mory](/deratisation/mitry-mory), [Villeparisis](/deratisation/villeparisis), [Meaux](/deratisation/meaux). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -12037,12 +12181,15 @@ REFONTE_DERATISATION['claye-souilly'] = {
     { q: "Le canal de l’Ourcq amène-t-il des rats ?", a: "Le surmulot vit sur les berges : les maisons proches du canal et de la Beuvronne surveillent caves, regards et composts." },
     { q: "Pourquoi des souris chez moi à l’automne ?", a: "Bois et champs couvrent la plus grande partie de la commune : souris et mulots cherchent un abri chaud." },
     { q: "Propriétaire d’une maison, qui paie ?", a: "Vous : maison, jardin et vide sanitaire sont à votre charge." },
+    { q: "Qui gère les égouts à Claye-Souilly ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par la communauté d’agglomération Roissy Pays de France (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Claye-Souilly : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Le canal de l’Ourcq amène-t-il des rats ?", a: "Le surmulot suit les berges : maisons et jardins proches surveillent caves et composts." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. La [méthode sans raticide](/services/deratisation-ecologique) associe pièges, Ekomille et travaux de rebouchage." },
     { q: "Rat ou souris : comment savoir ?", a: "Regardez les crottes : 1 à 2 cm pour le rat, quelques millimètres pour la souris ([guide](/blog/rat-ou-souris-comment-reconnaitre)). Envoyez-nous une photo en cas de doute." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "C’est une dépense de la copropriété : le syndic commande le traitement. Signalez-lui la cave par écrit." },
     { q: "Intervenez-vous vite à Claye-Souilly ?", a: "Oui, du lundi au dimanche, jours fériés compris, au même prix qu’en semaine." },
   ],
-  sources: [geo77('77118', "Claye-Souilly"), insee77('77118', "Claye-Souilly"), wiki77("Claye-Souilly", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77118', "Claye-Souilly"), insee77('77118', "Claye-Souilly"), wiki77("Claye-Souilly", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77118', "Claye-Souilly")],
 }
 
 // ── Nemours (30/11/2026) ──
@@ -12099,6 +12246,8 @@ REFONTE_DERATISATION['nemours'] = {
   mairie: {
     titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Nemours",
     paras: [
+      "À Nemours, la **collecte**, le transport et la dépollution des eaux usées sont confiés en **délégation** par le syndicat mixte d’eau et d’assainissement du **Pays de Nemours**, d’après l’observatoire public Sispea (données 2025).",
+      "Le Loing et son canal traversent la ville : berges, quais et caves anciennes attirent le surmulot. Caves, jardins, garages et locaux à poubelles privés restent à la charge des propriétaires, bailleurs et syndics.",
       "Un rat dans la cave commune ? C’est au **syndic** d’agir. Dans un appartement loué, au **bailleur** (**loi du 6 juillet 1989**, article 6). Dans une maison, à son propriétaire. Gardez une trace **écrite** de vos signalements.",
       "Les espaces publics sont du ressort de la ville ; les bâtiments privés, de leurs propriétaires et gestionnaires, selon le **règlement sanitaire départemental de Seine-et-Marne**. Nous intervenons à la demande de l’un ou de l’autre.",
       "Nous intervenons aussi tout autour : [Fontainebleau](/deratisation/fontainebleau), [Avon](/deratisation/avon), [Montereau-Fault-Yonne](/deratisation/montereau-fault-yonne). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne).",
@@ -12109,12 +12258,15 @@ REFONTE_DERATISATION['nemours'] = {
     { q: "Après une crue, voit-on davantage de rats ?", a: "Une montée des eaux déloge les rats des égouts : ils cherchent refuge dans les caves. Contrôlez la vôtre et posez un clapet si elle est reliée au réseau." },
     { q: "Locataire au Mont Saint-Martin, qui doit agir ?", a: "Le bailleur : il traite les parties communes et doit louer un logement exempt de nuisibles." },
     { q: "Un clapet anti-retour est-il utile près du Loing ?", a: "Oui dans une cave basse reliée à l’égout : il empêche le rat de remonter par la canalisation." },
+    { q: "Qui gère les égouts à Nemours ?", a: "La collecte, le transport et la dépollution des eaux usées sont confiés en délégation par le syndicat mixte d’eau et d’assainissement du Pays de Nemours (Sispea)." },
+    { q: "Un rat sort d’un regard dans ma rue à Nemours : qui prévenir ?", a: "La mairie et le service d’assainissement de l’intercommunalité pour le réseau public ; dans votre propriété, c’est à vous, au syndic ou au bailleur d’agir." },
+    { q: "Le Loing amène-t-il des rats dans le centre ?", a: "Le surmulot suit la rivière et remonte après les crues : caves et regards sont à contrôler." },
     { q: "Peut-on dératiser sans poison ?", a: "Oui. Nous travaillons alors avec des pièges et le [piège Ekomille, sans raticide](/services/deratisation-ecologique), puis bouchons les passages." },
     { q: "Rat ou souris : comment savoir ?", a: "La taille des crottes tranche : un à deux centimètres chez le rat, à peine quelques millimètres chez la souris. Voir [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)." },
     { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "La copropriété, via le syndic : caves, parkings et locaux à déchets sont communs. Écrivez-lui en joignant vos photos." },
     { q: "Intervenez-vous vite à Nemours ?", a: "Oui. Nous venons depuis Saint-Maurice chaque jour, et le tarif ne change pas le soir ni le week-end." },
   ],
-  sources: [geo77('77333', "Nemours"), insee77('77333', "Nemours"), wiki77("Nemours", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+  sources: [geo77('77333', "Nemours"), insee77('77333', "Nemours"), wiki77("Nemours", 'géographie, quartiers'), LOI_89, SPF_LEPTO, SISPEA77('77333', "Nemours")],
 }
 
 // ── Seine-Saint-Denis (93) : blocs communs (30/11/2026) ──
