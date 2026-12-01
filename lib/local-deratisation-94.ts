@@ -81,7 +81,7 @@ export const LOCAL_DERATISATION_94: Record<string, string[]> = {
   ],
   'choisy-le-roi': [
     'Choisy-le-Roi, au bord de la **Seine**, compte des résidences, des pavillons et un parc en bord de fleuve. Les rongeurs des berges gagnent les jardins et les caves.',
-    'Nous traitons les abords et les points d’entrée, et posons des postes sécurisés dans les jardins fréquentés par les enfants et les animaux.',
+    'Nous traitons les abords et les points d’entrée, et posons des postes sécurisés dans les jardins où jouent les enfants et les animaux.',
   ],
   'le-kremlin-bicetre': [
     'Le Kremlin-Bicêtre, ville dense aux portes de Paris, compte beaucoup de **commerces de bouche et de restaurants**. Leurs réserves et leurs poubelles attirent les rongeurs.',

@@ -714,7 +714,7 @@ REFONTE_DERATISATION['vincennes'] = {
   dératiseur: {
     titre: 'Dératiseur à Vincennes (94300) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des souris dans la cuisine d’un appartement', x: 'Le cas le plus fréquent à Vincennes. Elles passent derrière l’électroménager et le long des tuyaux : voir [rat piégé derrière l’électroménager](/blog/rat-piege-cuisine-electromenager), [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et notre page [souris à Vincennes](/souris/vincennes).' },
+      { t: 'Des souris dans la cuisine d’un appartement', x: 'Le cas le plus courant à Vincennes. Elles passent derrière l’électroménager et le long des tuyaux : voir [rat piégé derrière l’électroménager](/blog/rat-piege-cuisine-electromenager), [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et notre page [souris à Vincennes](/souris/vincennes).' },
       { t: 'Des rats dans la cave ou le local à poubelles', x: 'Le signe d’une colonie dans les sous-sols, souvent reliés à ceux des immeubles voisins. Le traitement doit couvrir les parties communes : prévenez le syndic par écrit.' },
       { t: 'Des bruits dans les murs ou le plafond', x: 'Dans le bâti ancien, les rongeurs circulent dans les cloisons et les planchers : voir [rat dans les murs et cloisons](/blog/rat-dans-les-murs-cloisons).' },
       { t: 'Un rongeur dans un restaurant ou un commerce', x: 'Postes numérotés, registre, attestation : voir [le plan de lutte contre les nuisibles d’un restaurant](/blog/restaurant-plan-lutte-nuisibles), et [cafards à Vincennes](/cafards/vincennes), qui suivent les mêmes gaines.' },
@@ -1428,7 +1428,7 @@ REFONTE_DERATISATION['charenton-le-pont'] = {
   dératiseur: {
     titre: 'Dératiseur à Charenton-le-Pont (94220) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des souris dans la cuisine d’un appartement', x: 'Le cas le plus fréquent dans une ville d’immeubles : voir [souris à Charenton-le-Pont](/souris/charenton-le-pont), [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et [rat derrière l’électroménager](/blog/rat-piege-cuisine-electromenager).' },
+      { t: 'Des souris dans la cuisine d’un appartement', x: 'Le cas le plus courant dans une ville d’immeubles : voir [souris à Charenton-le-Pont](/souris/charenton-le-pont), [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et [rat derrière l’électroménager](/blog/rat-piege-cuisine-electromenager).' },
       { t: 'Des rats dans la cave ou le parking', x: 'Le signe d’une colonie dans les sous-sols, souvent reliés entre immeubles. Prévenez le syndic par écrit : le traitement doit couvrir les parties communes.' },
       { t: 'Un rat qui sort des toilettes', x: 'Au bord de la Seine et de la Marne, le réseau d’assainissement est un chemin direct : voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).' },
       { t: 'Un rongeur dans un restaurant ou un commerce', x: 'Postes numérotés, registre, attestation : voir [le plan de lutte contre les nuisibles d’un restaurant](/blog/restaurant-plan-lutte-nuisibles), et [cafards à Charenton-le-Pont](/cafards/charenton-le-pont).' },
@@ -2218,7 +2218,7 @@ REFONTE_DERATISATION['le-kremlin-bicetre'] = {
   dératiseur: {
     titre: 'Dératiseur au Kremlin-Bicêtre (94270) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des souris dans la cuisine d’un appartement', x: 'Le cas le plus fréquent dans une ville d’immeubles : voir [souris au Kremlin-Bicêtre](/souris/le-kremlin-bicetre), [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et [rat derrière l’électroménager](/blog/rat-piege-cuisine-electromenager).' },
+      { t: 'Des souris dans la cuisine d’un appartement', x: 'Le cas le plus courant dans une ville d’immeubles : voir [souris au Kremlin-Bicêtre](/souris/le-kremlin-bicetre), [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et [rat derrière l’électroménager](/blog/rat-piege-cuisine-electromenager).' },
       { t: 'Des rats dans la cave ou le parking', x: 'Le signe d’une colonie dans les sous-sols, souvent reliés entre immeubles. Prévenez le syndic ou le bailleur par écrit : le traitement doit couvrir les parties communes.' },
       { t: 'Des rats apparus après un chantier voisin', x: 'Quand un terrain est terrassé, la colonie cherche un nouvel abri. Agissez dès les premières traces pour éviter l’installation.' },
       { t: 'Un rongeur dans un restaurant ou un commerce', x: 'Postes numérotés, registre, attestation : voir [le plan de lutte contre les nuisibles d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).' },
@@ -2843,7 +2843,7 @@ REFONTE_DERATISATION['saint-mande'] = {
   dératiseur: {
     titre: 'Dératiseur à Saint-Mandé (94160) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des souris dans la cuisine d’un appartement', x: 'Le cas le plus fréquent : voir [souris à Saint-Mandé](/souris/saint-mande), [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et [rat derrière l’électroménager](/blog/rat-piege-cuisine-electromenager).' },
+      { t: 'Des souris dans la cuisine d’un appartement', x: 'Le cas le plus courant : voir [souris à Saint-Mandé](/souris/saint-mande), [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et [rat derrière l’électroménager](/blog/rat-piege-cuisine-electromenager).' },
       { t: 'Des rats dans la cave d’un immeuble proche du bois', x: 'Les rongeurs du bois rejoignent les sous-sols par les soupiraux. Prévenez le syndic par écrit : le traitement doit couvrir toutes les caves.' },
       { t: 'Des bruits dans les murs ou le plafond', x: 'Dans les immeubles anciens, les rongeurs circulent dans les cloisons et les planchers : voir [rat dans les murs et cloisons](/blog/rat-dans-les-murs-cloisons).' },
       { t: 'Un rongeur dans un restaurant ou un commerce', x: 'Postes numérotés, registre, attestation : voir [le plan de lutte contre les nuisibles d’un restaurant](/blog/restaurant-plan-lutte-nuisibles) et [cafards à Saint-Mandé](/cafards/saint-mande).' },
@@ -3022,7 +3022,7 @@ REFONTE_DERATISATION['santeny'] = {
   dératiseur: {
     titre: 'Dératiseur à Santeny (94440) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des souris dans la maison à l’automne', x: 'Le cas le plus fréquent dans un village entouré de champs et de bois : voir [souris à Santeny](/souris/santeny) et [par où entrent les souris](/blog/souris-par-ou-entrent-elles).' },
+      { t: 'Des souris dans la maison à l’automne', x: 'Le cas le plus courant dans un village entouré de champs et de bois : voir [souris à Santeny](/souris/santeny) et [par où entrent les souris](/blog/souris-par-ou-entrent-elles).' },
       { t: 'Des bruits dans les combles', x: 'Grattements la nuit sous le toit : voir [rats dans les combles](/blog/rats-dans-les-combles). Nous trouvons l’entrée avant de traiter.' },
       { t: 'Des rongeurs dans une grange, un garage ou un abri', x: 'Grain, croquettes, foin et objets stockés attirent les rongeurs : rangement en bacs fermés, pièges et postes sécurisés.' },
       { t: 'Des terriers dans le jardin', x: 'Voir [le mode de vie du rat](/blog/rat-mode-de-vie) et [la reproduction des rats](/blog/reproduction-des-rats).' },
@@ -3674,7 +3674,7 @@ REFONTE_DERATISATION['boulogne-billancourt'] = {
   dératiseur: {
     titre: 'Dératiseur à Boulogne-Billancourt (92100) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des rats dans les caves ou le parking d’un immeuble', x: 'Le cas le plus fréquent dans une ville d’appartements : nous traitons tout le sous-sol avec le syndic, puis rebouchons les passages vers les logements.' },
+      { t: 'Des rats dans les caves ou le parking d’un immeuble', x: 'Le cas le plus courant dans une ville d’appartements : nous traitons tout le sous-sol avec le syndic, puis rebouchons les passages vers les logements.' },
       { t: 'Des rats après une montée de la Seine', x: 'Dans une plaine basse entourée par le fleuve, les crues et les fortes pluies chassent les rats des berges et des réseaux vers les caves. Faites contrôler votre sous-sol après ces épisodes.' },
       { t: 'Des rongeurs dans un restaurant ou des bureaux', x: 'Postes numérotés, plan de localisation, passages hors service, registre et attestation pour vos contrôles d’hygiène.' },
       { t: 'Un rat qui sort des toilettes', x: 'Le réseau d’assainissement est leur chemin : voir [rat dans les toilettes](/blog/rat-dans-les-toilettes). Nous traitons la colonie et conseillons la pose d’un clapet par un plombier.' },
@@ -3960,7 +3960,7 @@ REFONTE_DERATISATION['colombes'] = {
   dératiseur: {
     titre: 'Dératiseur à Colombes (92700) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des rats dans le jardin d’un pavillon', x: 'Le cas le plus fréquent à Colombes : terriers sous l’abri, au pied de la haie ou près du compost. Nous traitons la colonie et fermons l’accès au vide sanitaire.' },
+      { t: 'Des rats dans le jardin d’un pavillon', x: 'Le cas le plus courant à Colombes : terriers sous l’abri, au pied de la haie ou près du compost. Nous traitons la colonie et fermons l’accès au vide sanitaire.' },
       { t: 'Des rats au vide-ordures d’un grand ensemble', x: 'Le signe d’une colonie dans les parties communes : le bailleur organise le traitement de tout l’immeuble, nous rebouchons ensuite les passages vers les logements.' },
       { t: 'Des rats dans une cave après une crue', x: 'Au nord de la ville, la montée de la Seine chasse les rats des berges vers les sous-sols : nous traitons la cave entière puis rebouchons les passages.' },
       { t: 'Un rat qui sort des toilettes', x: 'Le réseau d’assainissement est leur chemin : voir [rat dans les toilettes](/blog/rat-dans-les-toilettes). Nous traitons la colonie et conseillons la pose d’un clapet par un plombier.' },
@@ -4250,7 +4250,7 @@ REFONTE_DERATISATION['la-defense'] = {
       { t: 'Des souris dans un restaurant d’entreprise', x: 'Crottes dans une réserve, emballages percés : nous intervenons hors service, posons le dispositif et rebouchons les passages autour des tuyaux et des gaines.' },
       { t: 'Des rats dans un parking ou un quai de livraison', x: 'Sous la dalle, les rats circulent entre les locaux à déchets et les réseaux. Postes numérotés sur tout le niveau, en lien avec le gestionnaire du parking ou de l’immeuble.' },
       { t: 'Des rongeurs dans un commerce de bouche', x: 'Boulangerie, restauration rapide, épicerie : plan des postes, passages planifiés, attestation. Voir [nos services aux professionnels](/professionnels).' },
-      { t: 'Des câbles rongés dans un local technique', x: 'Les incisives du rat poussent en continu : un local électrique ou informatique fréquenté par des rongeurs présente un vrai risque. Nous traitons et bouchons les accès.' },
+      { t: 'Des câbles rongés dans un local technique', x: 'Les incisives du rat poussent en continu : un local électrique ou informatique visité par des rongeurs présente un vrai risque. Nous traitons et bouchons les accès.' },
       { t: 'Des rats dans la cave d’une résidence', x: 'Pour les 50 000 habitants du quartier : traitement des caves et locaux à poubelles avec le syndic, puis rebouchage des passages vers les logements.' },
     ],
   },
@@ -4343,7 +4343,7 @@ REFONTE_DERATISATION['levallois-perret'] = {
   dératiseur: {
     titre: 'Dératiseur à Levallois-Perret (92300) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des rats dans la cave d’un immeuble', x: 'Le cas le plus fréquent dans la ville la plus dense de France : nous traitons tout le sous-sol avec le syndic, puis rebouchons les passages vers les logements et les caves voisines.' },
+      { t: 'Des rats dans la cave d’un immeuble', x: 'Le cas le plus courant dans la ville la plus dense de France : nous traitons tout le sous-sol avec le syndic, puis rebouchons les passages vers les logements et les caves voisines.' },
       { t: 'Des rats après une montée de la Seine', x: 'Près du fleuve, la nappe presque affleurante et les crues poussent les rats vers les caves. Faites contrôler votre sous-sol après de fortes pluies.' },
       { t: 'Des rongeurs dans un restaurant ou un commerce', x: 'Postes numérotés, plan de localisation, passages hors service, registre et attestation pour vos contrôles d’hygiène. Voir [le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles).' },
       { t: 'Un rat qui sort des toilettes', x: 'Le réseau d’assainissement est leur chemin : voir [rat dans les toilettes](/blog/rat-dans-les-toilettes). Nous traitons la colonie et conseillons la pose d’un clapet par un plombier.' },
@@ -4631,7 +4631,7 @@ REFONTE_DERATISATION['antony'] = {
   dératiseur: {
     titre: 'Dératiseur à Antony (92160) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des rats dans le jardin d’un pavillon', x: 'Le cas le plus fréquent à Antony : terriers sous l’abri, au pied de la haie ou près du compost. Nous traitons la colonie et fermons l’accès au vide sanitaire.' },
+      { t: 'Des rats dans le jardin d’un pavillon', x: 'Le cas le plus courant à Antony : terriers sous l’abri, au pied de la haie ou près du compost. Nous traitons la colonie et fermons l’accès au vide sanitaire.' },
       { t: 'Des rongeurs dans un vide sanitaire', x: 'Bruits sous le plancher, odeur, isolant arraché : nous traitons le vide sanitaire et posons des grilles sur les aérations.' },
       { t: 'Des rats au vide-ordures d’une résidence', x: 'Le signe d’une colonie dans les parties communes : le bailleur ou le syndic organise le traitement de tout l’immeuble, nous rebouchons ensuite les passages.' },
       { t: 'Un rat qui sort des toilettes', x: 'Le réseau d’assainissement est leur chemin : voir [rat dans les toilettes](/blog/rat-dans-les-toilettes). Nous traitons la colonie et conseillons la pose d’un clapet par un plombier.' },
@@ -5207,7 +5207,7 @@ REFONTE_DERATISATION['montrouge'] = {
   dératiseur: {
     titre: 'Dératiseur à Montrouge (92120) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des rats dans la cave d’un immeuble ancien', x: 'Le cas le plus fréquent : nous traitons tout le sous-sol avec le syndic, puis rebouchons les passages vers les logements et les caves voisines.' },
+      { t: 'Des rats dans la cave d’un immeuble ancien', x: 'Le cas le plus courant : nous traitons tout le sous-sol avec le syndic, puis rebouchons les passages vers les logements et les caves voisines.' },
       { t: 'Des rongeurs dans un restaurant ou un commerce', x: 'Postes numérotés, plan de localisation, passages hors service, registre et attestation pour vos contrôles d’hygiène.' },
       { t: 'Les rats de l’immeuble voisin', x: 'Dans une ville aussi dense, les caves communiquent : un traitement coordonné entre syndics évite que les rats passent d’un immeuble à l’autre.' },
       { t: 'Un rat qui sort des toilettes', x: 'Le réseau d’assainissement est leur chemin : voir [rat dans les toilettes](/blog/rat-dans-les-toilettes). Nous traitons la colonie et conseillons la pose d’un clapet par un plombier.' },
@@ -5687,7 +5687,7 @@ REFONTE_DERATISATION['malakoff'] = {
   dératiseur: {
     titre: 'Dératiseur à Malakoff (92240) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des rats dans la cave d’un petit immeuble', x: 'Le cas le plus fréquent au nord de la ville : nous traitons le sous-sol avec le syndic, puis rebouchons les passages vers les logements et les caves voisines.' },
+      { t: 'Des rats dans la cave d’un petit immeuble', x: 'Le cas le plus courant au nord de la ville : nous traitons le sous-sol avec le syndic, puis rebouchons les passages vers les logements et les caves voisines.' },
       { t: 'Des rats dans un jardin près de la coulée verte', x: 'Talus et haies servent de couloir : nous traitons les terriers et fermons l’accès au vide sanitaire et au garage.' },
       { t: 'Des rongeurs dans une cour ou un ancien atelier', x: 'Murs anciens, appentis et stockages : nous traitons les cachettes et bouchons les passages vers les logements.' },
       { t: 'Un rat qui sort des toilettes', x: 'Le réseau d’assainissement est leur chemin : voir [rat dans les toilettes](/blog/rat-dans-les-toilettes). Nous traitons la colonie et conseillons la pose d’un clapet par un plombier.' },
@@ -6130,7 +6130,7 @@ REFONTE_DERATISATION['sceaux'] = {
     zones: [
       {
         nom: 'Le parc de Sceaux et le château',
-        texte: 'Le château actuel a été construit de **1856 à 1858** à l’emplacement de celui de Colbert. Le parc est géré par le Département : nous n’y intervenons pas, mais ses pelouses, bassins et bosquets nourrissent une faune qui fréquente aussi les rues voisines. Les maisons et immeubles en bordure du parc doivent surveiller caves, jardins et locaux à poubelles.',
+        texte: 'Le château actuel a été construit de **1856 à 1858** à l’emplacement de celui de Colbert. Le parc est géré par le Département : nous n’y intervenons pas, mais ses pelouses, bassins et bosquets nourrissent une faune qui visite aussi les rues voisines. Les maisons et immeubles en bordure du parc doivent surveiller caves, jardins et locaux à poubelles.',
         photo: wsc('chateau-de-sceaux.jpg', 'Le château de Sceaux au bout de son allée, entre les ifs taillés', 'Le château de Sceaux, reconstruit de 1856 à 1858.', 'Chabe01', 'CC BY-SA 4.0', 'Ch%C3%A2teau_Sceaux_-_Sceaux_(FR92)_-_2026-09-06_-_5.jpg'),
       },
       {
@@ -6985,11 +6985,11 @@ REFONTE_DERATISATION['paris-10'] = {
     ],
   },
   intervention: P_INTERVENTION('à Paris 10e', '75010'),
-  dératiseur: P_DERATISEUR('à Paris 10e', '75010', { t: 'Des rats dans un immeuble au bord du canal', x: 'Les quais fréquentés nourrissent les rats du secteur : nous traitons caves et locaux à poubelles, posons des grilles sur les soupiraux et coordonnons avec les immeubles voisins.' }),
+  dératiseur: P_DERATISEUR('à Paris 10e', '75010', { t: 'Des rats dans un immeuble au bord du canal', x: 'Les quais animés nourrissent les rats du secteur : nous traitons caves et locaux à poubelles, posons des grilles sur les soupiraux et coordonnons avec les immeubles voisins.' }),
   mairie: P_MAIRIE('à Paris 10e', 'sur les quais du canal, dans la rue ou un square', [['paris-11', 'Paris 11e'], ['paris-19', 'Paris 19e'], ['paris-18', 'Paris 18e'], ['paris-9', 'Paris 9e'], ['paris-3', 'Paris 3e'], ['paris-2', 'Paris 2e']]),
   faq: P_FAQ('à Paris 10e', [
     { q: 'Qu’est-ce que l’opération « Rats 360° » au canal Saint-Martin ?', a: 'Une expérimentation de la Ville de Paris menée de juillet à septembre 2025 sur quatre sites, dont la place Madeleine-Braun et le canal Saint-Martin : actions sur le milieu (rebouchage des terriers, réduction des zones de nichage), sensibilisation et verbalisation. Elle concerne l’espace public ; votre immeuble reste à la charge du propriétaire.' },
-    { q: 'J’habite au bord du canal Saint-Martin : ai-je plus de risques ?', a: 'L’eau, les quais très fréquentés et les poubelles de rue attirent le surmulot. Les immeubles riverains doivent surtout protéger caves, cours et locaux à poubelles, et réagir dès les premiers signes.' },
+    { q: 'J’habite au bord du canal Saint-Martin : ai-je plus de risques ?', a: 'L’eau, les quais très animés et les poubelles de rue attirent le surmulot. Les immeubles riverains doivent surtout protéger caves, cours et locaux à poubelles, et réagir dès les premiers signes.' },
   ]),
   sources: P_SOURCES(P_INSEE(10, 'Paris 10e'), P_WIKI(10, 'quartiers, faubourgs, hôpital Saint-Louis, gares')),
 }
@@ -7432,7 +7432,7 @@ REFONTE_DERATISATION['paris-7'] = {
   dératiseur: P_DERATISEUR('à Paris 7e', '75007', { t: 'Des rats dans le jardin d’un hôtel particulier', x: 'Terriers au pied des massifs, passages vers les caves et les dépendances : nous traitons la colonie et fermons les accès, avec une intervention discrète planifiée avec le gardien ou l’intendance.' }),
   mairie: P_MAIRIE('à Paris 7e', 'dans la rue, au Champ-de-Mars ou sur les berges', [['paris-15', 'Paris 15e'], ['paris-6', 'Paris 6e'], ['paris-16', 'Paris 16e'], ['paris-8', 'Paris 8e'], ['paris-1', 'Paris 1er']]),
   faq: P_FAQ('à Paris 7e', [
-    { q: 'J’habite près du Champ-de-Mars : ai-je plus de risques ?', a: 'Les grandes pelouses très fréquentées et les pique-niques nourrissent les rongeurs. Les immeubles riverains doivent surtout protéger caves, soupiraux et locaux à poubelles, et réagir dès les premiers signes.' },
+    { q: 'J’habite près du Champ-de-Mars : ai-je plus de risques ?', a: 'Les grandes pelouses très animées et les pique-niques nourrissent les rongeurs. Les immeubles riverains doivent surtout protéger caves, soupiraux et locaux à poubelles, et réagir dès les premiers signes.' },
     { q: 'Pouvez-vous intervenir discrètement ?', a: 'Oui : rendez-vous planifié avec vous, le gardien ou l’intendance, postes discrets et sécurisés, attestation d’intervention remise par e-mail.' },
   ]),
   sources: P_SOURCES(P_INSEE(7, 'Paris 7e'), P_WIKI(7, 'quartiers, Palais-Bourbon, Invalides, Champ-de-Mars')),
@@ -16942,4 +16942,874 @@ REFONTE_DERATISATION['saint-brice-sous-foret'] = {
     { q: "Intervenez-vous vite à Saint-Brice-sous-Forêt ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
   ],
   sources: [geo95('95539', "Saint-Brice-sous-Forêt"), insee95('95539', "Saint-Brice-sous-Forêt"),  wiki95("Saint-Brice-sous-Forêt", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Essonne (91) : constantes (01/12/2026) ──
+const QUI_PAIE_91 = QUI_PAIE_95
+const REGLEMENT_91 = 'loi du 6 juillet 1989 et règlement sanitaire départemental de l’Essonne'
+const geo91 = geo78
+const insee91 = insee78
+const wiki91 = wiki78
+
+// ── Évry-Courcouronnes (01/12/2026) ──
+REFONTE_DERATISATION['evry-courcouronnes'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "Le port et le parc des bords de Seine, l’église et les maisons du vieux village, les tours du Parc-aux-Lièvres et les gradins des Pyramides : à Évry-Courcouronnes, préfecture de l’Essonne, le surmulot suit le fleuve et les réseaux de la ville nouvelle, la souris s’installe dans les pavillons de Courcouronnes. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Évry-Courcouronnes (91000) : Évry-Village, Pyramides, Parc-aux-Lièvres, Aunettes, Champtier-du-Coq et bords de Seine",
+    paras: [
+      "Sur 12,70 km², Évry-Courcouronnes compte **66 919 habitants** (Insee, 2023), **27 465 ménages** et **29 377 logements** ; **37,8 %** des ménages sont propriétaires.",
+      "Née en 2019 de la fusion d’Évry et de Courcouronnes, la commune s’est construite autour d’un village de bord de Seine qui comptait **1 274 habitants** en 1946, selon Wikipédia. De 1969 à 2001 sont sortis de terre quatorze quartiers de **ville nouvelle**, dalles, parkings souterrains et galeries techniques compris : autant de passages pour le rat.",
+      "Nos techniciens rejoignent Évry-Courcouronnes depuis Saint-Maurice par l’A6. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence toujours par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Évry-Courcouronnes](/punaises-de-lit/evry-courcouronnes). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "66 919", texte: "habitants (Insee, 2023), code postal 91000.", source: insee91('91228', "Évry-Courcouronnes") },
+    { valeur: "37,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : en immeuble, bailleur ou syndic font dératiser.", source: insee91('91228', "Évry-Courcouronnes") },
+    { valeur: "1969-2001", texte: "construction des quartiers de la ville nouvelle (Wikipédia) : dalles, sous-sols et parkings.", source: wiki91("Évry-Courcouronnes", "urbanisme") },
+    { valeur: "1 274", texte: "habitants en 1946 dans le village d’Évry (Wikipédia), avant la ville nouvelle.", source: wiki91("Évry-Courcouronnes", "démographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Évry-Courcouronnes : la ville quartier par quartier",
+    intro: "De quartier en quartier, Évry-Courcouronnes change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le parc des bords de Seine", texte: "Pelouses et grands arbres longent la **Seine** entre l’écluse et le port. Le surmulot vit sur les berges et remonte par les collecteurs d’eaux pluviales vers les rues voisines, surtout après une crue. Voir [le mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/evry-courcouronnes/bords-seine.jpg', alt: "Le parc des bords de Seine à Évry-Courcouronnes", legende: "Les **berges** : terriers et collecteurs.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "EvryParcBordSeine.JPG" } },
+      { nom: "Le port d’Évry", texte: "Quais, bateaux et entrepôts : au **port**, déchets de pique-nique et réserves attirent les rongeurs. Les commerces et logements proches ferment leurs locaux à poubelles et soupiraux.", photo: { src: '/villes/evry-courcouronnes/port.jpg', alt: "Vue du port d’Évry au bord de la Seine", legende: "Le **port** : quais et réserves.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "EvryPort.JPG" } },
+      { nom: "L’église du vieux village", texte: "L’église Saint-Pierre-Saint-Paul domine le **vieil Évry**. Les maisons anciennes alentour ont caves voûtées et murs de pierre : la souris passe par les joints, le rat par les canalisations anciennes.", photo: { src: '/villes/evry-courcouronnes/eglise-village.jpg', alt: "L’église Saint-Pierre-Saint-Paul d’Évry et son clocher", legende: "Le **vieux village** : caves et canalisations anciennes.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "EvryEgliseStPierreStPaul.JPG" } },
+      { nom: "Le Parc-aux-Lièvres", texte: "Premier quartier de la ville nouvelle, habité dès 1972, le **Parc-aux-Lièvres** aligne ses immeubles autour de pelouses. Caves, locaux à poubelles et gaines : nous traitons tout le sous-sol avec le bailleur, puis contrôlons jusqu’à l’arrêt des consommations.", photo: { src: '/villes/evry-courcouronnes/parc-aux-lievres.jpg', alt: "Les immeubles du Parc-aux-Lièvres à Évry-Courcouronnes", legende: "Le **Parc-aux-Lièvres** : sous-sols traités avec le bailleur.", credit: "Guillaume70", licence: "CC BY-SA 4.0", page: W + "Parc_aux_Li%C3%A8vres_%C3%A9glise_%C3%89vry.jpg" } },
+      { nom: "Les Pyramides", texte: "Terrasses en gradins, parkings et coursives : aux **Pyramides**, le rat suit les réseaux sous la dalle. Nous posons des postes verrouillés dans les parties techniques et faisons reboucher les passages de canalisations. Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons).", photo: { src: '/villes/evry-courcouronnes/pyramides.jpg', alt: "Les immeubles en gradins du quartier des Pyramides", legende: "Les **Pyramides** : réseaux sous la dalle.", credit: "Mecduhood", licence: "CC0", page: W + "La_tour_embl%C3%A9matique_du_quartier_des_Pyramides_%C3%A0_%C3%89vry-Courcouronnes.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Évry-Courcouronnes (91000) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Évry-Courcouronnes (91000) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’une tour du Parc-aux-Lièvres", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Un parking souterrain des Pyramides", x: "Postes verrouillés, contrôle des réseaux." },
+      { t: "Des souris dans un pavillon de Courcouronnes", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un rat remonté par un regard près de la Seine", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Un restaurant du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Évry-Courcouronnes",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Corbeil-Essonnes](/deratisation/corbeil-essonnes), [Ris-Orangis](/deratisation/ris-orangis). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Évry-Courcouronnes ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine amène-t-elle des rats à Évry-Courcouronnes ?", a: "Le surmulot vit sur les berges et remonte par les collecteurs : les immeubles proches surveillent caves et regards." },
+    { q: "Des rats dans le parking de ma résidence : qui appeler ?", a: "Le syndic ou le bailleur : parkings et caves sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Évry-Courcouronnes ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91228', "Évry-Courcouronnes"), insee91('91228', "Évry-Courcouronnes"),  wiki91("Évry-Courcouronnes", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Corbeil-Essonnes (01/12/2026) ──
+REFONTE_DERATISATION['corbeil-essonnes'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "La Seine au pied du centre, l’Essonne entre ses îles, les anciens moulins à poudre, les tours des Tarterêts et la gare de Moulin-Galant : à Corbeil-Essonnes, le surmulot suit deux cours d’eau et les réseaux d’une ville ancienne, la souris gagne maisons ouvrières et pavillons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Corbeil-Essonnes (91100) : centre, Essonnes, Tarterêts, Montconseil, Moulin-Galant et rive droite",
+    paras: [
+      "Sur 11,01 km², Corbeil-Essonnes compte **54 471 habitants** (Insee, 2023), **22 189 ménages** et **24 905 logements** ; **37,5 %** des ménages sont propriétaires.",
+      "La ville réunit **Corbeil**, sur la Seine, et **Essonnes**, dans la plaine où la rivière Essonne forme six îles, rappelle Wikipédia. Le fleuve traverse la commune sur **6,8 km**, avec deux ponts seulement. Pour une société de dératisation : berges, moulins, caves du centre ancien et sous-sols des grands ensembles.",
+      "Nos techniciens rejoignent Corbeil-Essonnes depuis Saint-Maurice par la N7 ou l’A6. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Corbeil-Essonnes](/punaises-de-lit/corbeil-essonnes). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "54 471", texte: "habitants (Insee, 2023), code postal 91100.", source: insee91('91174', "Corbeil-Essonnes") },
+    { valeur: "37,5 %", texte: "des ménages sont propriétaires (Insee, 2023) : les autres louent, et le bailleur doit agir.", source: insee91('91174', "Corbeil-Essonnes") },
+    { valeur: "6,8 km", texte: "de Seine sur la commune (Wikipédia) : berges et collecteurs à surveiller.", source: wiki91("Corbeil-Essonnes", "hydrographie") },
+    { valeur: "6", texte: "îles formées par l’Essonne dans la plaine d’Essonnes (Wikipédia) : rives et jardins humides.", source: wiki91("Corbeil-Essonnes", "hydrographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Corbeil-Essonnes : la ville quartier par quartier",
+    intro: "De quartier en quartier, Corbeil-Essonnes change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La Seine au pied du centre", texte: "Le fleuve décrit une boucle devant le **centre-ville**, au point le plus bas de la commune. Les quais et les maisons anciennes du bord de l’eau ont caves et réseaux où le surmulot remonte après les crues. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/corbeil-essonnes/seine.jpg', alt: "La Seine et ses quais à Corbeil-Essonnes", legende: "La **Seine** : crues et réseaux.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "Corbeil-Essonnes_Seine.JPG" } },
+      { nom: "L’Essonne et ses îles", texte: "La rivière **Essonne** serpente entre berges arborées et jardins. Terriers sur les rives, composts et poulaillers dans les jardins voisins : nous traitons les galeries et conseillons des bacs fermés. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/corbeil-essonnes/essonne.jpg', alt: "L’Essonne entre ses berges arborées à Corbeil-Essonnes", legende: "L’**Essonne** : terriers et jardins.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "Corbeil-Essonnes_Essonne.JPG" } },
+      { nom: "Les anciens moulins à poudre", texte: "Brique, pierre et hautes fenêtres : les **anciens moulins** rappellent le passé industriel de la ville. Les grands bâtiments anciens ont caves et vides techniques étendus, où nous plaçons des postes verrouillés et contrôlons les passages de canalisations.", photo: { src: '/villes/corbeil-essonnes/moulins-poudre.jpg', alt: "Les anciens moulins à poudre de Corbeil-Essonnes", legende: "Les **moulins** : caves et vides techniques.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "Corbeil-Essonnes_Moulin_%C3%A0_Poudre.JPG" } },
+      { nom: "Les Tarterêts", texte: "Au nord de la voie ferrée, les tours des **Tarterêts** datent de l’après-guerre. Caves, locaux à poubelles et vide sanitaire se traitent ensemble, avec le bailleur, sinon le rat passe d’un bâtiment à l’autre.", photo: { src: '/villes/corbeil-essonnes/tarterets.jpg', alt: "Les tours du quartier des Tarterêts à Corbeil-Essonnes", legende: "Les **Tarterêts** : sous-sols traités avec le bailleur.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "Corbeil-Essonnes_Les_Tarter%C3%AAts.JPG" } },
+      { nom: "La gare de Moulin-Galant", texte: "Autour de la petite **gare de Moulin-Galant**, pavillons et jardins près de Villabé. Talus ferroviaires et friches servent de couloirs aux rongeurs : garages, soupiraux et vides sanitaires se ferment avant l’hiver.", photo: { src: '/villes/corbeil-essonnes/gare-moulin-galant.jpg', alt: "Le bâtiment de la gare de Moulin-Galant", legende: "**Moulin-Galant** : talus et vides sanitaires.", credit: "Poudou99", licence: "CC BY-SA 3.0", page: W + "Gare_de_Moulin-Galant_-_20131111_134705.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Corbeil-Essonnes (91100) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Corbeil-Essonnes (91100) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’une tour des Tarterêts", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Un rat remonté par les toilettes près des quais", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Des terriers dans un jardin au bord de l’Essonne", x: "Galeries traitées, compost fermé." },
+      { t: "Des souris dans une maison ouvrière d’Essonnes", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un commerce du centre-ville", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Corbeil-Essonnes",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Évry-Courcouronnes](/deratisation/evry-courcouronnes), [Ris-Orangis](/deratisation/ris-orangis). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Corbeil-Essonnes ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine et l’Essonne amènent-elles des rats à Corbeil-Essonnes ?", a: "Le surmulot vit sur les berges et remonte par les réseaux après les crues : caves et regards proches sont à surveiller." },
+    { q: "Des rats dans ma cité : qui appeler ?", a: "Le bailleur ou le syndic : caves et locaux à poubelles sont des parties communes, à traiter ensemble." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Corbeil-Essonnes ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91174', "Corbeil-Essonnes"), insee91('91174', "Corbeil-Essonnes"),  wiki91("Corbeil-Essonnes", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Massy (01/12/2026) ──
+REFONTE_DERATISATION['massy'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "La gare de Massy-Verrières, les tours de Massy-Opéra, le bassin du parc Georges-Brassens, le château de Vilgénis dans son parc et le vieux clocher du centre : à Massy, le rat suit la Bièvre, le ru des Gains et les réseaux d’un grand nœud ferroviaire, la souris gagne les pavillons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Massy (91300) : centre-ville, Villaine, Vilgénis, Massy-Opéra, Atlantis et le Pileu",
+    paras: [
+      "Sur 9,43 km², Massy compte **51 729 habitants** (Insee, 2023), **23 736 ménages** et **25 297 logements** ; **39,2 %** des ménages sont propriétaires.",
+      "Troisième ville de l’Essonne, Massy est bordée au nord par la **Bièvre**, en partie couverte, et traversée par le **ru des Gains**, dont les sources alimentent le bassin du parc Georges-Brassens, selon Wikipédia. Talus ferroviaires de quatre gares, bassins et cours d’eau souterrains : pour une société de dératisation, autant de couloirs à surveiller.",
+      "Nos techniciens rejoignent Massy depuis Saint-Maurice par l’A86 et l’A6. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Massy](/punaises-de-lit/massy). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "51 729", texte: "habitants (Insee, 2023), code postal 91300.", source: insee91('91377', "Massy") },
+    { valeur: "39,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : en immeuble, bailleur ou syndic font dératiser.", source: insee91('91377', "Massy") },
+    { valeur: "27,7 %", texte: "des résidences principales sont des HLM (Wikipédia) : caves et locaux à poubelles partagés.", source: wiki91("Massy", "parc de logements") },
+    { valeur: "1,52 km", texte: "de Bièvre en limite nord de la commune (Wikipédia), en partie couverte.", source: wiki91("Massy", "hydrographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Massy : la ville quartier par quartier",
+    intro: "De quartier en quartier, Massy change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La gare de Massy-Verrières", texte: "Ouverte en 1854 sur l’ancienne ligne de Sceaux, la **gare de Massy-Verrières** dessert le RER C. Talus et emprises ferroviaires servent de couloirs aux rongeurs : les maisons riveraines ferment soupiraux et composts.", photo: { src: '/villes/massy/gare-massy-verrieres.jpg', alt: "Quai de la gare de Massy-Verrières", legende: "La **gare** : talus et emprises ferroviaires.", credit: "Geralix", licence: "CC BY-SA 3.0", page: W + "Gare_de_Massy_-_Verri%C3%A8res_Ligne_C-02.jpg" } },
+      { nom: "Massy-Opéra", texte: "Grand ensemble du début des années 1960, **Massy-Opéra** compte barres et tours. Caves, locaux à poubelles et gaines techniques : nous traitons tout le sous-sol avec le bailleur, cage par cage.", photo: { src: '/villes/massy/massy-opera.jpg', alt: "Immeubles de grande hauteur à Massy-Opéra", legende: "**Massy-Opéra** : sous-sols traités avec le bailleur.", credit: "VVVCFFrance", licence: "CC BY-SA 4.0", page: W + "Rue_des_Etats-Unis_Massy.jpg" } },
+      { nom: "Le bassin du parc Georges-Brassens", texte: "Le **bassin de retenue** reçoit les sources du ru des Gains. Pique-niques et pain donné aux canards attirent rats et pigeons sur les berges. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/massy/parc-georges-brassens.jpg', alt: "Le bassin de retenue du parc Georges-Brassens", legende: "Le **parc** : pain jeté et berges.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Parc_Georges_Brassens_%C3%A0_Massy_en_Essonne_le_12_ao%C3%BBt_2015_-_50.jpg" } },
+      { nom: "Le château de Vilgénis", texte: "Le **château de Vilgénis** domine un grand parc traversé par la Bièvre. Lisière boisée et cours d’eau : mulots et rats gagnent à l’automne les garages et sous-sols des résidences voisines.", photo: { src: '/villes/massy/chateau-vilgenis.jpg', alt: "Le château de Vilgénis dans son parc", legende: "**Vilgénis** : lisière et rivière.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "ChateauVilgenis_(2).JPG" } },
+      { nom: "Le vieux clocher du centre", texte: "Le clocher de l’ancienne église **Sainte-Marie-Madeleine** veille sur le centre villageois. Maisons de bourg, caves anciennes et cours : la souris passe par les joints, le rat par les vieilles canalisations. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/massy/clocher-sainte-marie-madeleine.jpg', alt: "Le clocher de pierre de l’ancienne église Sainte-Marie-Madeleine", legende: "Le **centre** : caves et joints.", credit: "X-Javier", licence: "CC BY-SA 3.0", page: W + "Clocher_de_l%27%C3%A9glise_Sainte_Marie_Madeleine,_Massy_(Essonne),_France_-_021.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Massy (91300) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Massy (91300) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’une tour de Massy-Opéra", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Des souris dans un pavillon de la Paix", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Des rats près du bassin du parc", x: "Postes verrouillés, conseils aux riverains." },
+      { t: "Un parking de résidence à Atlantis", x: "Postes verrouillés, contrôle des portes." },
+      { t: "Un restaurant près des gares", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Massy",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Palaiseau](/deratisation/palaiseau), [Wissous](/deratisation/wissous), [Antony](/deratisation/antony). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Massy ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Bièvre et le ru des Gains amènent-ils des rats à Massy ?", a: "Le rat suit les cours d’eau et leurs canalisations : caves et regards voisins sont à surveiller." },
+    { q: "Des rats dans la cave de mon immeuble : qui appeler ?", a: "Le syndic ou le bailleur : caves et locaux à poubelles sont des parties communes." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Massy ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91377', "Massy"), insee91('91377', "Massy"),  wiki91("Massy", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Savigny-sur-Orge (01/12/2026) ──
+REFONTE_DERATISATION['savigny-sur-orge'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "Le château devenu lycée et ses douves, la gare du RER C, la halle du marché, les immeubles de Grand-Vaux et l’église Sainte-Thérèse : à Savigny-sur-Orge, ville de maisons sur un coteau, la souris gagne les pavillons et le rat suit l’Orge, l’Yvette et les réseaux. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Savigny-sur-Orge (91600) : centre-ville, Plateau, Cherchefeuilles, Grand-Vaux, Gâtines et Prés-Saint-Martin",
+    paras: [
+      "Sur 6,97 km², Savigny-sur-Orge compte **37 601 habitants** (Insee, 2023), **15 741 ménages** et **17 656 logements** ; **62,4 %** des ménages sont propriétaires.",
+      "Plus de la moitié des logements (**52,5 %** en 2018) sont des maisons, selon Wikipédia. L’**Orge** borde la commune sur 3,3 km et l’**Yvette** forme une boucle à Grand-Vaux ; le parc du lycée garde deux canaux et des douves. Jardins, sous-sols et berges : pour une société de dératisation, le terrain des souris et des surmulots.",
+      "Nos techniciens rejoignent Savigny-sur-Orge depuis Saint-Maurice par l’A86 et l’A6. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Savigny-sur-Orge](/punaises-de-lit/savigny-sur-orge). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "37 601", texte: "habitants (Insee, 2023), code postal 91600.", source: insee91('91589', "Savigny-sur-Orge") },
+    { valeur: "62,4 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee91('91589', "Savigny-sur-Orge") },
+    { valeur: "52,5 %", texte: "des logements sont des maisons (Wikipédia) : jardins, garages et sous-sols.", source: wiki91("Savigny-sur-Orge", "habitat et logement") },
+    { valeur: "3,3 km", texte: "d’Orge en limite sud de la commune (Wikipédia) : berges et jardins humides.", source: wiki91("Savigny-sur-Orge", "hydrographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Savigny-sur-Orge : la ville quartier par quartier",
+    intro: "De quartier en quartier, Savigny-sur-Orge change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le château et ses douves", texte: "Bâti au XVe siècle, l’**ancien château** abrite un lycée ; son parc, au point bas de la ville, garde deux canaux et des **douves**. L’eau dormante et les berges attirent le surmulot : les maisons voisines surveillent soupiraux et regards.", photo: { src: '/villes/savigny-sur-orge/chateau-lycee-corot.jpg', alt: "L’ancien château de Savigny-sur-Orge devenu lycée", legende: "Le **château** : douves et canaux.", credit: "RT59RC", licence: "CC BY 4.0", page: W + "Ch%C3%A2teau_du_Lyc%C3%A9e_Corot_de_Savigny_(91).jpg" } },
+      { nom: "La gare du RER C", texte: "La **gare** a lancé le lotissement des coteaux à la fin du XIXe siècle. Talus ferroviaires et friches voisines servent de couloirs aux rongeurs ; les pavillons riverains ferment garages et vides sanitaires.", photo: { src: '/villes/savigny-sur-orge/gare.jpg', alt: "La gare de Savigny-sur-Orge", legende: "La **gare** : talus et friches.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Savigny-sur-Orge_096.jpg" } },
+      { nom: "La halle du marché", texte: "Sous la **halle**, le marché se tient trois fois par semaine. Déchets alimentaires et cartons attirent les rats après la fermeture : les commerces voisins tiennent leurs réserves fermées et leurs bacs couverts.", photo: { src: '/villes/savigny-sur-orge/halle-davout.jpg', alt: "La halle vitrée du marché à Savigny-sur-Orge", legende: "La **halle** : déchets du marché.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "Savigny-sur-Orge_110.jpg" } },
+      { nom: "Grand-Vaux", texte: "Bâti de 1960 à 1966 dans la boucle de l’**Yvette**, **Grand-Vaux** réunit barres et tours. Caves et locaux à poubelles se traitent avec le bailleur ; la rivière voisine impose de surveiller les regards.", photo: { src: '/villes/savigny-sur-orge/grand-vaux.jpg', alt: "Immeubles et tour du quartier de Grand-Vaux", legende: "**Grand-Vaux** : sous-sols et rivière.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Rue_Paul_Gauguin_-_Savigny-sur-Orge_(FR91)_-_2024-04-17_-_2.jpg" } },
+      { nom: "L’église Sainte-Thérèse", texte: "Son clocher signale l’**église Sainte-Thérèse** au milieu des rues résidentielles. Dans ces pavillons, la souris entre par les passages de tuyaux et les bas de porte. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/savigny-sur-orge/eglise-sainte-therese.jpg', alt: "L’église Sainte-Thérèse à Savigny-sur-Orge", legende: "Les **pavillons** : tuyaux et bas de porte.", credit: "Alexandre ORIOU", licence: "CC BY-SA 3.0", page: W + "Savigny-sur-Orge_Eglise_Sainte-Therese2.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Savigny-sur-Orge (91600) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Savigny-sur-Orge (91600) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans un pavillon des Cherchefeuilles", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Des rats dans les caves d’une barre de Grand-Vaux", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Des terriers dans un jardin au bord de l’Orge", x: "Galeries traitées, compost fermé." },
+      { t: "Des rats dans un vide sanitaire du Plateau", x: "Postes verrouillés, accès refermés." },
+      { t: "Un commerce près de la halle", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Savigny-sur-Orge",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Athis-Mons](/deratisation/athis-mons), [Viry-Châtillon](/deratisation/viry-chatillon), [Sainte-Geneviève-des-Bois](/deratisation/sainte-genevieve-des-bois). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Savigny-sur-Orge ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Orge et l’Yvette amènent-elles des rats à Savigny-sur-Orge ?", a: "Le surmulot vit sur les berges : les maisons proches surveillent regards, soupiraux et composts." },
+    { q: "J’entends gratter dans mon sous-sol : souris ou rat ?", a: "Les crottes tranchent : quelques millimètres pour la souris, 1 à 2 cm pour le rat. Une photo suffit." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Savigny-sur-Orge ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91589', "Savigny-sur-Orge"), insee91('91589', "Savigny-sur-Orge"),  wiki91("Savigny-sur-Orge", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Palaiseau (01/12/2026) ──
+REFONTE_DERATISATION['palaiseau'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "L’église Saint-Martin et sa flèche, Notre-Dame de Lozère sur le coteau, le château d’Ardenay, le lac du plateau et l’ancien radar : à Palaiseau, le rat suit l’Yvette et ses huit ponts, mulots et souris descendent des champs et des bois du plateau. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Palaiseau (91120) : rue de Paris, Lozère, Pileu, Joncherettes, Garennes et Plateau",
+    paras: [
+      "Sur 11,51 km², Palaiseau compte **37 471 habitants** (Insee, 2023), **17 575 ménages** et **20 151 logements** ; **44,7 %** des ménages sont propriétaires.",
+      "La commune s’étage de **47 mètres**, au bord de l’Yvette, à **159 mètres** sur le plateau de Saclay ; Wikipédia y comptait en 2003 **159 hectares** d’espaces verts et **411 hectares** d’espaces ruraux. Rivière, lacs, champs et bois : une société de dératisation y rencontre surmulots en vallée, mulots et souris sur le plateau.",
+      "Nos techniciens rejoignent Palaiseau depuis Saint-Maurice par l’A86, l’A6 et l’A10. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Palaiseau](/punaises-de-lit/palaiseau). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "37 471", texte: "habitants (Insee, 2023), code postal 91120.", source: insee91('91477', "Palaiseau") },
+    { valeur: "44,7 %", texte: "des ménages sont propriétaires (Insee, 2023) : les autres louent, et le bailleur doit agir.", source: insee91('91477', "Palaiseau") },
+    { valeur: "411 ha", texte: "d’espaces ruraux en 2003, surtout sur le plateau (Wikipédia) : mulots et campagnols.", source: wiki91("Palaiseau", "géographie") },
+    { valeur: "8", texte: "ponts et 8 passerelles franchissent l’Yvette (Wikipédia) : berges et réseaux à surveiller.", source: wiki91("Palaiseau", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Palaiseau : la ville quartier par quartier",
+    intro: "De quartier en quartier, Palaiseau change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Saint-Martin", texte: "Dotée en 1856 d’une flèche de vingt-six mètres, l’**église Saint-Martin** domine le vieux centre. Maisons de bourg, caves et cours de la rue de Paris : la souris passe par les joints, le rat par les canalisations anciennes.", photo: { src: '/villes/palaiseau/eglise-saint-martin.jpg', alt: "L’église Saint-Martin de Palaiseau et sa flèche", legende: "Le **vieux centre** : caves et cours.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "%C3%89glise_Saint-Martin_de_Palaiseau_le_17_d%C3%A9cembre_2017_-_1.jpg" } },
+      { nom: "Notre-Dame de Lozère", texte: "La petite église de meulière signale l’ancien quartier de villégiature de **Lozère**. Villas et grands jardins sur le coteau boisé : lérots et mulots gagnent combles et garages à l’automne. Voir [lérot dans les combles](/blog/lerot-grenier-combles).", photo: { src: '/villes/palaiseau/notre-dame-lozere.jpg', alt: "L’église Notre-Dame de Lozère à Palaiseau", legende: "**Lozère** : combles et jardins.", credit: "VVVCFFrance", licence: "CC0", page: W + "%C3%89glise_Notre-Dame_de_Loz%C3%A8re.jpg" } },
+      { nom: "Le château d’Ardenay", texte: "Les grandes demeures de brique et de pierre, comme le **château d’Ardenay**, ont parcs, dépendances et caves étendues : abris recherchés par rats et souris, que nous traitons avant de reboucher les passages.", photo: { src: '/villes/palaiseau/chateau-ardenay.jpg', alt: "Le château d’Ardenay à Palaiseau", legende: "Les **demeures** : dépendances et caves.", credit: "Cyrilb1881", licence: "CC BY-SA 3.0", page: W + "Ch%C3%A2teaud%27ArdenayPalaiseau.JPG" } },
+      { nom: "Le lac du plateau", texte: "Un **grand lac artificiel** borde un campus du plateau. Berges, pelouses et restes de repas attirent rats et pigeons ; les résidences voisines gardent leurs locaux à poubelles fermés.", photo: { src: '/villes/palaiseau/plateau-lac.jpg', alt: "Le grand lac du plateau de Saclay à Palaiseau", legende: "Le **lac** : berges et restes de repas.", credit: "David Monniaux", licence: "CC BY-SA 3.0", page: W + "Ecole_Polytechnique_France_seen_from_lake_DSC03389.JPG" } },
+      { nom: "L’ancien radar", texte: "Repère du plateau, l’**ancien radar** domine champs et quartiers neufs. À la moisson et à l’automne, mulots et souris quittent les cultures pour les constructions récentes : vides sanitaires et garages se ferment.", photo: { src: '/villes/palaiseau/ancien-radar.jpg', alt: "La coupole de l’ancien radar sur le plateau", legende: "Le **plateau** : champs et quartiers neufs.", credit: "JordanHouet", licence: "CC0", page: W + "Ancien_radar_de_Palaiseau.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Palaiseau (91120) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Palaiseau (91120) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’un immeuble des Garennes", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Des lérots dans les combles d’une villa de Lozère", x: "Capture, rebouchage des passages de toiture." },
+      { t: "Des souris dans une maison neuve du plateau", x: "Pièges, vide sanitaire refermé." },
+      { t: "Un rat remonté par un regard près de l’Yvette", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Un restaurant de la rue de Paris", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Palaiseau",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Massy](/deratisation/massy). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Palaiseau ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Yvette amène-t-elle des rats à Palaiseau ?", a: "Le surmulot vit sur les berges et suit les réseaux : caves et regards proches de la rivière sont à surveiller." },
+    { q: "Les champs du plateau amènent-ils des souris ?", a: "Après la moisson et à l’automne, mulots et souris cherchent un abri : garages et vides sanitaires se ferment." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Palaiseau ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91477', "Palaiseau"), insee91('91477', "Palaiseau"),  wiki91("Palaiseau", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Athis-Mons (01/12/2026) ──
+REFONTE_DERATISATION['athis-mons'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "Le clocher de Saint-Denis, l’Orge au pied du coteau, le lavoir de Mons, le château d’Athis et le plateau vu du ciel : à Athis-Mons, le surmulot suit la Seine, l’Orge et les voies de la gare de triage, la souris gagne maisons du coteau et pavillons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Athis-Mons (91200) : Val d’Athis, Mons, Ozonville, Plateau, Pyramide et Noyer-Renard",
+    paras: [
+      "Sur 8,56 km², Athis-Mons compte **36 613 habitants** (Insee, 2023), **14 987 ménages** et **16 024 logements** ; **44,2 %** des ménages sont propriétaires.",
+      "La Seine borde la commune sur **3,5 km**, et le bras nord de l’Orge la parcourt sur **2,5 km** jusqu’à la confluence, selon Wikipédia. Au sud, la plaine alluviale accueille les voies de la gare de triage ; au nord, l’aéroport d’Orly. Berges, emprises ferroviaires et sous-sols : le terrain d’une société de dératisation.",
+      "Nos techniciens rejoignent Athis-Mons depuis Saint-Maurice par l’A86 et la N7. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Athis-Mons](/punaises-de-lit/athis-mons). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "36 613", texte: "habitants (Insee, 2023), code postal 91200.", source: insee91('91027', "Athis-Mons") },
+    { valeur: "44,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : en immeuble, bailleur ou syndic font dératiser.", source: insee91('91027', "Athis-Mons") },
+    { valeur: "30,8 %", texte: "des résidences principales étaient des HLM en 2016 (Wikipédia) : caves et locaux partagés.", source: wiki91("Athis-Mons", "logement") },
+    { valeur: "3,5 km", texte: "de Seine en limite est (Wikipédia) : berges et crues à surveiller.", source: wiki91("Athis-Mons", "hydrographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Athis-Mons : la ville quartier par quartier",
+    intro: "De quartier en quartier, Athis-Mons change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Saint-Denis", texte: "Le clocher de pierre de l’**église Saint-Denis** domine le vieil Athis. Maisons anciennes, caves et murs de pierre : la souris passe par les joints, le rat par les canalisations anciennes.", photo: { src: '/villes/athis-mons/eglise-saint-denis.jpg', alt: "Le clocher de l’église Saint-Denis à Athis-Mons", legende: "Le **vieil Athis** : caves et joints.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Denis_-_Athis-Mons_(FR91)_-_2024-04-14_-_1.jpg" } },
+      { nom: "L’Orge avant la Seine", texte: "Berges arborées, jardins et quais : l’**Orge** traverse le Val d’Athis jusqu’au fleuve. Le surmulot y creuse ses terriers et remonte vers les caves après les crues. Voir [le mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/athis-mons/orge.jpg', alt: "L’Orge entre ses berges arborées à Athis-Mons", legende: "L’**Orge** : terriers et crues.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Rivi%C3%A8re_Orge_-_Athis-Mons_(FR91)_-_2024-04-14_-_3.jpg" } },
+      { nom: "Le lavoir de Mons", texte: "Le **lavoir** et sa rue pavée rappellent le village de Mons. Les maisons serrées du quartier ont caves et vides sanitaires : nous traitons d’abord, puis faisons reboucher les accès.", photo: { src: '/villes/athis-mons/lavoir-mons.jpg', alt: "Le lavoir couvert de Mons à Athis-Mons", legende: "**Mons** : caves et vides sanitaires.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Lavoir_Mons_-_Athis-Mons_(FR91)_-_2024-04-14_-_1.jpg" } },
+      { nom: "Le château d’Athis", texte: "Bâti au XVIIe siècle, le **château d’Athis** abrite un établissement scolaire. Les grandes propriétés du coteau ont parcs et dépendances : abris recherchés par rats et mulots.", photo: { src: '/villes/athis-mons/chateau-athis.jpg', alt: "La façade du château d’Athis", legende: "Le **château** : parc et dépendances.", credit: "Marc Pernot", licence: "CC BY-SA 3.0", page: W + "Athis-Mons_-_Ch%C3%A2teau_d%27Athis.jpg" } },
+      { nom: "Le plateau vu du ciel", texte: "Le **plateau** occupe les trois quarts ouest de la commune, le coteau plonge vers la Seine. Pavillons et grands ensembles du Noyer-Renard et d’Ozonville : vides sanitaires d’un côté, caves de l’autre.", photo: { src: '/villes/athis-mons/vue-aerienne.jpg', alt: "Vue aérienne du plateau d’Athis-Mons et de la Seine", legende: "Le **plateau** : pavillons et grands ensembles.", credit: "Clicsouris", licence: "CC BY-SA 2.5", page: W + "Athis-Mons_-_Vue_aerienne_01.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Athis-Mons (91200) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Athis-Mons (91200) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’une barre du Noyer-Renard", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Des terriers dans un jardin au bord de l’Orge", x: "Galeries traitées, compost fermé." },
+      { t: "Des souris dans une maison du coteau", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un rat remonté par un regard près des quais", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Un commerce du Plateau–Pyramide", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Athis-Mons",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Paray-Vieille-Poste](/deratisation/paray-vieille-poste), [Savigny-sur-Orge](/deratisation/savigny-sur-orge), [Vigneux-sur-Seine](/deratisation/vigneux-sur-seine), [Ablon-sur-Seine](/deratisation/ablon-sur-seine). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Athis-Mons ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine et l’Orge amènent-elles des rats à Athis-Mons ?", a: "Le surmulot vit sur les berges et remonte après les crues : caves et regards proches sont à surveiller." },
+    { q: "Des rats dans ma cité : qui appeler ?", a: "Le bailleur ou le syndic : caves et locaux à poubelles sont des parties communes." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Athis-Mons ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91027', "Athis-Mons"), insee91('91027', "Athis-Mons"),  wiki91("Athis-Mons", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Sainte-Geneviève-des-Bois (01/12/2026) ──
+REFONTE_DERATISATION['sainte-genevieve-des-bois'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "Le donjon du château, la gare du Perray, l’église en meulière, les immeubles de Saint-Hubert et le bois des Trous : à Sainte-Geneviève-des-Bois, ville de pavillons au bord du plateau, la souris gagne maisons et garages, le rat suit l’Orge et les réseaux. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Sainte-Geneviève-des-Bois (91700) : centre-ville, Perray, Saint-Hubert, Aunettes, Bois Clairs et Liers",
+    paras: [
+      "Sur 9,27 km², Sainte-Geneviève-des-Bois compte **35 438 habitants** (Insee, 2023), **14 799 ménages** et **15 707 logements** ; **59,2 %** des ménages sont propriétaires.",
+      "L’**Orge** forme la limite nord-ouest sur trois kilomètres, en deux bras sur l’essentiel du parcours, selon Wikipédia ; la commune doit son suffixe « des bois » à l’ancienne forêt de Séquigny. Berges, bois et jardins : pour une société de dératisation, surmulots en vallée, mulots et souris côté pavillons.",
+      "Nos techniciens rejoignent Sainte-Geneviève-des-Bois depuis Saint-Maurice par l’A86, l’A6 et la N104. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Sainte-Geneviève-des-Bois](/punaises-de-lit/sainte-genevieve-des-bois). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "35 438", texte: "habitants (Insee, 2023), code postal 91700.", source: insee91('91549', "Sainte-Geneviève-des-Bois") },
+    { valeur: "59,2 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee91('91549', "Sainte-Geneviève-des-Bois") },
+    { valeur: "3 428", texte: "HLM en 2009, répartis entre neuf bailleurs (Wikipédia) : caves et locaux partagés.", source: wiki91("Sainte-Geneviève-des-Bois", "logement") },
+    { valeur: "3 km", texte: "d’Orge en limite nord-ouest (Wikipédia) : berges et terriers.", source: wiki91("Sainte-Geneviève-des-Bois", "hydrographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Sainte-Geneviève-des-Bois : la ville quartier par quartier",
+    intro: "De quartier en quartier, Sainte-Geneviève-des-Bois change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le donjon du château", texte: "Avec les écuries, le **donjon** est ce qui subsista du château féodal. Les maisons de bourg du centre ont caves et cours : la souris passe par les joints, le rat par les canalisations anciennes.", photo: { src: '/villes/sainte-genevieve-des-bois/donjon.jpg', alt: "Le donjon du château de Sainte-Geneviève-des-Bois", legende: "Le **centre** : caves et cours.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Donjon_Ch%C3%A2teau_-_Sainte-Genevi%C3%A8ve-des-Bois_(FR91)_-_2026-08-07_-_3.jpg" } },
+      { nom: "La gare du Perray", texte: "Sur la ligne C du RER, la **gare du Perray** a fait naître un second centre. Talus ferroviaires et friches voisines servent de couloirs aux rongeurs ; les pavillons riverains ferment garages et soupiraux.", photo: { src: '/villes/sainte-genevieve-des-bois/gare.jpg', alt: "La passerelle de la gare de Sainte-Geneviève-des-Bois", legende: "Le **Perray** : talus et pavillons.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Sainte_Genevi%C3%A8ve_Bois_-_Sainte-Genevi%C3%A8ve-des-Bois_(FR91)_-_2026-08-07_-_2.jpg" } },
+      { nom: "L’église Saint-Jean-Marie-Vianney", texte: "Bâtie en meulière, l’**église** voisine avec des pavillons du même matériau. Jardins, abris et composts : la souris y entre par les passages de tuyaux. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/sainte-genevieve-des-bois/saint-jean-marie-vianney.jpg', alt: "L’église Saint-Jean-Marie-Vianney en meulière", legende: "Les **pavillons** : jardins et passages de tuyaux.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_Saint_Jean_Marie_Vianney_-_Sainte-Genevi%C3%A8ve-des-Bois_(FR91)_-_2026-08-07_-_3.jpg" } },
+      { nom: "Saint-Hubert", texte: "Barres et tours entourées de pelouses : à **Saint-Hubert**, caves et locaux à poubelles se traitent avec le bailleur, sinon le rat passe d’un bâtiment à l’autre.", photo: { src: '/villes/sainte-genevieve-des-bois/saint-hubert.jpg', alt: "Immeubles du quartier Saint-Hubert", legende: "**Saint-Hubert** : sous-sols traités avec le bailleur.", credit: "Mehdi OUICI", licence: "CC BY-SA 3.0", page: W + "St_Hubert_SGDB8.JPG" } },
+      { nom: "Le bois des Trous", texte: "Sous les arbres, le sol creusé du **bois des Trous**. À l’automne, mulots et souris quittent les bois pour les maisons de lisière : garages, soupiraux et vides sanitaires se ferment. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/sainte-genevieve-des-bois/bois-des-trous.jpg', alt: "Le sous-bois creusé du bois des Trous", legende: "Le **bois** : mulots à l’automne.", credit: "Tangopaso", licence: "Domaine public", page: W + "Bois_des_Trous_(Essonne)_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Sainte-Geneviève-des-Bois (91700) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Sainte-Geneviève-des-Bois (91700) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans un pavillon du Perray", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Des rats dans les caves d’une tour de Saint-Hubert", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Des mulots dans un garage en lisière de bois", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Des terriers dans un jardin près de l’Orge", x: "Galeries traitées, compost fermé." },
+      { t: "Un commerce de la zone de la Croix-Blanche", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Sainte-Geneviève-des-Bois",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Savigny-sur-Orge](/deratisation/savigny-sur-orge), [Viry-Châtillon](/deratisation/viry-chatillon). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Sainte-Geneviève-des-Bois ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Orge amène-t-elle des rats à Sainte-Geneviève-des-Bois ?", a: "Le surmulot vit sur les berges : les maisons proches surveillent regards, soupiraux et composts." },
+    { q: "Les bois amènent-ils des rongeurs ?", a: "À l’automne, mulots et souris cherchent un abri : garages et vides sanitaires se ferment." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Sainte-Geneviève-des-Bois ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91549', "Sainte-Geneviève-des-Bois"), insee91('91549', "Sainte-Geneviève-des-Bois"),  wiki91("Sainte-Geneviève-des-Bois", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Vigneux-sur-Seine (01/12/2026) ──
+REFONTE_DERATISATION['vigneux-sur-seine'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "L’église Saint-Pierre, la tour 27 de la Croix-Blanche, le lac Montalbot, le château de Courcel et la Pierre à Mousseau : à Vigneux-sur-Seine, le surmulot suit quatre kilomètres de berges, les lacs et le ru d’Oly, mulots et souris descendent de la forêt de Sénart. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Vigneux-sur-Seine (91270) : centre-ville, Croix-Blanche, Castors, Prairie de l’Oly, Port Premier et lisière de Sénart",
+    paras: [
+      "Sur 8,77 km², Vigneux-sur-Seine compte **31 466 habitants** (Insee, 2023), **11 665 ménages** et **12 746 logements** ; **47,8 %** des ménages sont propriétaires.",
+      "La commune occupe **4 km** de berges sur la rive droite de la Seine, et une partie de son territoire est en zone inondable, selon Wikipédia ; à **31 mètres**, elle compte le point le plus bas de l’Essonne. Lacs, étangs, ru d’Oly et forêt : pour une société de dératisation, un terrain varié.",
+      "Nos techniciens rejoignent Vigneux-sur-Seine depuis Saint-Maurice par la N6. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Pour la même ville : [punaises de lit à Vigneux-sur-Seine](/punaises-de-lit/vigneux-sur-seine). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "31 466", texte: "habitants (Insee, 2023), code postal 91270.", source: insee91('91657', "Vigneux-sur-Seine") },
+    { valeur: "47,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : les autres louent, et le bailleur doit agir.", source: insee91('91657', "Vigneux-sur-Seine") },
+    { valeur: "4 km", texte: "de berges de Seine (Wikipédia) : une partie du territoire en zone inondable.", source: wiki91("Vigneux-sur-Seine", "hydrographie") },
+    { valeur: "36,1 %", texte: "des résidences principales étaient des HLM en 2017 (Wikipédia) : caves et locaux partagés.", source: wiki91("Vigneux-sur-Seine", "logement") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Vigneux-sur-Seine : la ville quartier par quartier",
+    intro: "De quartier en quartier, Vigneux-sur-Seine change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Saint-Pierre", texte: "Meulière et flèche d’ardoise : l’**église Saint-Pierre** veille sur les rues pavillonnaires du centre. Jardins, abris et composts y attirent souris et rats ; nous traitons avant de faire reboucher les passages.", photo: { src: '/villes/vigneux-sur-seine/eglise-saint-pierre.jpg', alt: "L’église Saint-Pierre de Vigneux-sur-Seine", legende: "Le **centre** : jardins et composts.", credit: "Florent Pécassou", licence: "CC BY-SA 4.0", page: W + "Eglise_Saint_Pierre,_Vigneux-sur-Seine.jpg" } },
+      { nom: "La tour 27 de la Croix-Blanche", texte: "Dernière des sept tours, la **tour 27** a été remodelée. Démolitions et chantiers déplacent les rongeurs vers les immeubles voisins : caves et locaux à poubelles se traitent avec le bailleur.", photo: { src: '/villes/vigneux-sur-seine/croix-blanche.jpg', alt: "La tour 27 de la Croix-Blanche en remodelage", legende: "La **Croix-Blanche** : chantiers et sous-sols.", credit: "Florent Pécassou", licence: "CC BY-SA 4.0", page: W + "Remodelage_de_la_tour_27,_Croix_Blanche_ou_Concorde,_Vigneux-sur-Seine.jpg" } },
+      { nom: "Le lac Montalbot", texte: "Ancienne sablière inondée et reliée au fleuve, le **lac Montalbot** voisine avec les étangs du Port-aux-Cerises. Berges et pique-niques attirent le surmulot. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/vigneux-sur-seine/lac-montalbot.jpg', alt: "Le lac Montalbot à Vigneux-sur-Seine", legende: "Le **lac** : berges et pique-niques.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Lac_Montalbot_-_Vigneux-sur-Seine_(FR91)_-_2023-10-21_-_7.jpg" } },
+      { nom: "Le château de Courcel", texte: "Au bord de la Seine, derrière la gare, le **château de Courcel**. Les propriétés de ce secteur, proches du fleuve, ont caves et dépendances à surveiller après les crues. Voir [rat dans les toilettes](/blog/rat-dans-les-toilettes).", photo: { src: '/villes/vigneux-sur-seine/chateau-courcel.jpg', alt: "Le château de Courcel à Vigneux-sur-Seine", legende: "**Courcel** : crues et caves.", credit: "Florent Pécassou", licence: "CC BY-SA 4.0", page: W + "Le_ch%C3%A2teau_de_Courcel,_Vigneux-sur-Seine.jpg" } },
+      { nom: "La Pierre à Mousseau", texte: "Ce **menhir** néolithique a donné son nom aux étangs voisins. Entre plans d’eau, bois et pavillons, mulots et rats circulent : les maisons ferment garages, soupiraux et vides sanitaires à l’automne.", photo: { src: '/villes/vigneux-sur-seine/pierre-a-mousseau.jpg', alt: "Le menhir de la Pierre à Mousseau", legende: "La **Pierre à Mousseau** : étangs et bois.", credit: "Florent Pécassou", licence: "CC BY-SA 4.0", page: W + "Pierre_%C3%A0_Mousseau,_Vigneux-sur-Seine.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Vigneux-sur-Seine (91270) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Vigneux-sur-Seine (91270) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’un immeuble de la Croix-Blanche", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Un rat remonté par les toilettes près de la Seine", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Des mulots dans un pavillon en lisière de Sénart", x: "Pièges, garage et soupiraux refermés." },
+      { t: "Des souris dans une maison près du Gros-Buisson", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un commerce du boulevard Henri-Barbusse", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Vigneux-sur-Seine",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Athis-Mons](/deratisation/athis-mons), [Villeneuve-Saint-Georges](/deratisation/villeneuve-saint-georges). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Vigneux-sur-Seine ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine et les lacs amènent-ils des rats à Vigneux-sur-Seine ?", a: "Le surmulot vit sur les berges et remonte par les réseaux après les crues : caves et regards proches sont à surveiller." },
+    { q: "La forêt de Sénart amène-t-elle des rongeurs ?", a: "À l’automne, mulots et souris cherchent un abri : les maisons de lisière ferment garages et vides sanitaires." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Vigneux-sur-Seine ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91657', "Vigneux-sur-Seine"), insee91('91657', "Vigneux-sur-Seine"),  wiki91("Vigneux-sur-Seine", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Ris-Orangis (01/12/2026) ──
+REFONTE_DERATISATION['ris-orangis'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "La Seine au nord-est, la gare du RER D, l’église au-dessus des toits, le château de la vallée et le château d’Orangis sur le plateau : à Ris-Orangis, le surmulot suit le fleuve et le lac des Docks, souris et mulots gagnent les pavillons de Grand Bourg. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Ris-Orangis (91130) : Docks de Ris, Parc de Fromont, Plateau, Moulin à Vent, Aunette et Grand Bourg",
+    paras: [
+      "Sur 8,71 km², Ris-Orangis compte **31 189 habitants** (Insee, 2023), **11 586 ménages** et **12 465 logements** ; **50,1 %** des ménages sont propriétaires.",
+      "En 2017, les espaces agricoles, forestiers et boisés couvraient près de **30 %** du territoire, selon Wikipédia ; la Seine borde la commune sur **1,52 km**, près du lac des Docks de Ris, réaménagé en 2013. Bois, berges et grands ensembles : pour une société de dératisation, rats et mulots sur un même territoire.",
+      "Nos techniciens rejoignent Ris-Orangis depuis Saint-Maurice par l’A86 et l’A6. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Ris-Orangis](/punaises-de-lit/ris-orangis). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "31 189", texte: "habitants (Insee, 2023), code postal 91130.", source: insee91('91521', "Ris-Orangis") },
+    { valeur: "50,1 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee91('91521', "Ris-Orangis") },
+    { valeur: "30 %", texte: "du parc était social en 2009, réparti entre neuf bailleurs (Wikipédia) : caves partagées.", source: wiki91("Ris-Orangis", "logement") },
+    { valeur: "1,52 km", texte: "de Seine en limite nord-est (Wikipédia) : berges et réseaux.", source: wiki91("Ris-Orangis", "hydrographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Ris-Orangis : la ville quartier par quartier",
+    intro: "De quartier en quartier, Ris-Orangis change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La Seine à Ris", texte: "Berges boisées face à Draveil : le surmulot y vit et remonte par les collecteurs vers les Docks de Ris. Le **lac des Docks**, ancienne réserve incendie de la zone industrielle, attire aussi promeneurs et restes de pique-nique.", photo: { src: '/villes/ris-orangis/seine.jpg', alt: "La Seine bordée d’arbres à Ris-Orangis", legende: "La **Seine** : berges et collecteurs.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Fleuve_Seine_-_Ris-Orangis_(FR91)_-_2023-10-21_-_1.jpg" } },
+      { nom: "La gare de Ris-Orangis", texte: "Entre les Docks et le Val de Ris, la **gare** dessert le RER D. Talus ferroviaires et maisons mitoyennes : quand un voisin a des rats, nous proposons de traiter les deux maisons ensemble.", photo: { src: '/villes/ris-orangis/gare.jpg', alt: "La gare de Ris-Orangis", legende: "La **gare** : talus et maisons mitoyennes.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Gare_Ris_Orangis_-_Ris-Orangis_(FR91)_-_2023-10-21_-_1.jpg" } },
+      { nom: "L’église au-dessus des toits", texte: "Sur le coteau, les maisons s’étagent entre plateau et vallée. Caves, escaliers et murs de soutènement : la souris passe par les joints, le rat par les canalisations anciennes. Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons).", photo: { src: '/villes/ris-orangis/eglise.jpg', alt: "Le clocher de l’église de Ris-Orangis sous la neige", legende: "Le **coteau** : caves et murs.", credit: "Absinthologue", licence: "CC BY-SA 3.0", page: W + "%C3%89glise_de_Ris-Orangis_sous_la_neige_01.jpg" } },
+      { nom: "Le château de la vallée", texte: "Un premier château est attesté dès **1159** sur ce site ; l’édifice actuel accueille un établissement de soins entouré d’un parc avec pièce d’eau. Les grands parcs et leurs dépendances abritent rats et mulots.", photo: { src: '/villes/ris-orangis/chateau-dranem.jpg', alt: "Le château classique de Ris-Orangis et son parc", legende: "Le **château** : parc et pièce d’eau.", credit: "Parisette", licence: "CC BY-SA 3.0", page: W + "Ch%C3%A2teau_Dranem.JPG" } },
+      { nom: "Le château d’Orangis", texte: "Sur le plateau, le **château d’Orangis** rappelle l’ancien village. Autour, le Domaine de l’Aunette et le Plateau mêlent pavillons et grands ensembles : vides sanitaires d’un côté, caves de l’autre.", photo: { src: '/villes/ris-orangis/chateau-lot.jpg', alt: "Le château d’Orangis à Ris-Orangis", legende: "Le **plateau** : pavillons et grands ensembles.", credit: "Thor19", licence: "CC BY-SA 4.0", page: W + "Ris-Orangis_Ch%C3%A2teau_Lot.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Ris-Orangis (91130) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Ris-Orangis (91130) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’un immeuble du Moulin à Vent", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Des souris dans un pavillon de Grand Bourg", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un rat remonté par un regard aux Docks de Ris", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Des mulots dans un garage près du bois du Temple", x: "Pièges, bas de porte et soupiraux fermés." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Ris-Orangis",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Évry-Courcouronnes](/deratisation/evry-courcouronnes), [Viry-Châtillon](/deratisation/viry-chatillon). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Ris-Orangis ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine amène-t-elle des rats à Ris-Orangis ?", a: "Le surmulot vit sur les berges et remonte par les collecteurs : caves et regards proches sont à surveiller." },
+    { q: "Les bois amènent-ils des rongeurs ?", a: "À l’automne, mulots et souris cherchent un abri : garages et vides sanitaires se ferment." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Ris-Orangis ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91521', "Ris-Orangis"), insee91('91521', "Ris-Orangis"),  wiki91("Ris-Orangis", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Viry-Châtillon (01/12/2026) ──
+REFONTE_DERATISATION['viry-chatillon'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "Le grand lac au bord de la Seine, l’église Saint-Denis, le lavoir de 1633, le château des Marches et le moulin : à Viry-Châtillon, le surmulot suit la Seine, l’Orge et la Morte Rivière, la souris gagne maisons du bas-Viry et pavillons. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Viry-Châtillon (91170) : centre-ville, Châtillon, Port-Aviation, Coteaux de l’Orge et Plateau",
+    paras: [
+      "Sur 6,16 km², Viry-Châtillon compte **30 838 habitants** (Insee, 2023), **13 183 ménages** et **15 053 logements** ; **52,6 %** des ménages sont propriétaires.",
+      "L’**Orge** parcourt 2,3 km en limite nord ; un barrage donne naissance à la **Morte Rivière d’Orge**, qui traverse le centre jusqu’à la Seine, selon Wikipédia. Le quartier de **Port-Aviation**, ancien aérodrome inondé par les crues, a été loti à partir des années 1920. Pour une société de dératisation : berges, plans d’eau et caves.",
+      "Nos techniciens rejoignent Viry-Châtillon depuis Saint-Maurice par l’A86 et l’A6. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [punaises de lit à Viry-Châtillon](/punaises-de-lit/viry-chatillon). Dans le département : [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "30 838", texte: "habitants (Insee, 2023), code postal 91170.", source: insee91('91687', "Viry-Châtillon") },
+    { valeur: "52,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : les autres louent, et le bailleur doit agir.", source: insee91('91687', "Viry-Châtillon") },
+    { valeur: "69,2 %", texte: "des logements étaient des appartements en 2020 (Wikipédia) : caves et locaux à poubelles.", source: wiki91("Viry-Châtillon", "logement") },
+    { valeur: "2,3 km", texte: "d’Orge en limite nord, et la Morte Rivière jusqu’à la Seine (Wikipédia).", source: wiki91("Viry-Châtillon", "hydrographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Viry-Châtillon : la ville quartier par quartier",
+    intro: "De quartier en quartier, Viry-Châtillon change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le lac de Viry-Châtillon", texte: "Alimenté par un ruisseau venu de la Seine, le **lac** borde l’est de la ville. Berges, pique-niques et pain donné aux oiseaux attirent le surmulot. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/viry-chatillon/lac.jpg', alt: "Le lac de Viry-Châtillon vu depuis un ponton", legende: "Le **lac** : berges et pain jeté.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "Viry-Chatillon_IMG_5392.jpg" } },
+      { nom: "L’église Saint-Denis", texte: "L’**église Saint-Denis** domine le vieux Viry. Maisons anciennes, caves et murs de pierre : la souris passe par les joints, le rat par les canalisations anciennes.", photo: { src: '/villes/viry-chatillon/eglise-saint-denis.jpg', alt: "L’église Saint-Denis de Viry-Châtillon", legende: "Le **vieux Viry** : caves et joints.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "Viry-Chatillon_IMG_5500.jpg" } },
+      { nom: "Le lavoir de la source Saint-Denis", texte: "Alimenté depuis **1633** par la source Saint-Denis, le **lavoir** rappelle l’eau qui circule sous la ville. Regards, caves humides et murs mitoyens : les maisons voisines se traitent ensemble.", photo: { src: '/villes/viry-chatillon/lavoir.jpg', alt: "Le lavoir de la source Saint-Denis à Viry-Châtillon", legende: "Le **lavoir** : eau et caves humides.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "Viry-Chatillon_IMG_5526.jpg" } },
+      { nom: "Le château des Marches", texte: "Racheté par la commune en 1989, le **château des Marches** accueille l’école de musique. Les grands bâtiments anciens ont caves et combles étendus, où nous plaçons des postes verrouillés.", photo: { src: '/villes/viry-chatillon/chateau-des-marches.jpg', alt: "Le château des Marches à Viry-Châtillon", legende: "Le **château** : caves et combles.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "Viry-Chatillon_IMG_5405.jpg" } },
+      { nom: "Le moulin de Viry", texte: "Le **moulin** rappelle le passé agricole du bourg. Sur le Plateau, pavillons et tours de la Grande Borne se côtoient : vides sanitaires d’un côté, caves et locaux à poubelles de l’autre, à traiter avec le bailleur.", photo: { src: '/villes/viry-chatillon/moulin.jpg', alt: "Le moulin de Viry-Châtillon", legende: "Le **Plateau** : pavillons et grands ensembles.", credit: "Poudou99", licence: "CC BY 3.0", page: W + "Viry-Chatillon_IMG_5556.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Viry-Châtillon (91170) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Viry-Châtillon (91170) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans les caves d’une tour du Plateau", x: "Traitement du sous-sol avec le bailleur." },
+      { t: "Un rat remonté par un regard à Port-Aviation", x: "Réseau contrôlé, clapet anti-retour conseillé." },
+      { t: "Des souris dans une maison du vieux Viry", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Des terriers près de la Morte Rivière", x: "Galeries traitées, compost fermé." },
+      { t: "Un commerce du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Viry-Châtillon",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Savigny-sur-Orge](/deratisation/savigny-sur-orge), [Ris-Orangis](/deratisation/ris-orangis), [Sainte-Geneviève-des-Bois](/deratisation/sainte-genevieve-des-bois). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Viry-Châtillon ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "La Seine, l’Orge et les lacs amènent-ils des rats à Viry-Châtillon ?", a: "Le surmulot vit sur les berges et remonte par les réseaux : caves et regards proches sont à surveiller." },
+    { q: "J’habite Port-Aviation : les crues amènent-elles des rats ?", a: "Les crues chassent le surmulot des berges vers les caves et les réseaux : clapet anti-retour et soupiraux grillagés." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Viry-Châtillon ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91687', "Viry-Châtillon"), insee91('91687', "Viry-Châtillon"),  wiki91("Viry-Châtillon", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Paray-Vieille-Poste (01/12/2026) ──
+REFONTE_DERATISATION['paray-vieille-poste'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "L’église Jésus-Ouvrier installée dans une ancienne grange, ses vieux murs de pierre, l’avenue de l’Europe et le tramway T7 à Orlytech : à Paray-Vieille-Poste, dont l’aéroport d’Orly occupe les deux tiers, les pavillons du sud ont leurs jardins, leurs garages et leurs souris. Nous traitons chaque maison selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Paray-Vieille-Poste (91550) : Contin, Ferme de Contin, quartier des Fleurs, route de Fontainebleau et Orlytech",
+    paras: [
+      "Sur 6,14 km², Paray-Vieille-Poste compte **8 202 habitants** (Insee, 2023), **3 428 ménages** et **3 725 logements** ; **56,7 %** des ménages sont propriétaires.",
+      "L’**aéroport d’Orly** occupe les deux tiers nord du territoire, rappelle Wikipédia ; la partie habitée, au sud, s’est construite sur l’ancien lieu-dit du **Contin**, loti à partir de 1921. Pavillons, jardins et prairies aéroportuaires : pour une société de dératisation, surtout des souris, des mulots et quelques rats le long des réseaux.",
+      "Nos techniciens rejoignent Paray-Vieille-Poste depuis Saint-Maurice par l’A86 et la N7. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Dans le département : [punaises de lit en Essonne](/punaises-de-lit/essonne), [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "8 202", texte: "habitants (Insee, 2023), code postal 91550.", source: insee91('91479', "Paray-Vieille-Poste") },
+    { valeur: "56,7 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee91('91479', "Paray-Vieille-Poste") },
+    { valeur: "27,4 %", texte: "de l’emprise de l’aéroport d’Orly se trouve sur la commune (Wikipédia).", source: wiki91("Paray-Vieille-Poste", "transports") },
+    { valeur: "1921", texte: "lotissement des terrains de la ferme de Contin (Wikipédia) : pavillons et jardins.", source: wiki91("Paray-Vieille-Poste", "histoire") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Paray-Vieille-Poste : la ville quartier par quartier",
+    intro: "De quartier en quartier, Paray-Vieille-Poste change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Jésus-Ouvrier", texte: "En 1925, le diocèse acquiert la grange de la ferme de Contin pour y établir l’**église Jésus-Ouvrier**, selon Wikipédia. Autour, pavillons des années 1920 et 1930 : jardins, abris et composts attirent souris et rats.", photo: { src: '/villes/paray-vieille-poste/eglise-vue-2.jpg', alt: "L’église Jésus-Ouvrier de Paray-Vieille-Poste", legende: "L’**église** : pavillons et jardins.", credit: "Duch.seb", licence: "CC BY-SA 3.0", page: W + "Church_of_Paray-Vieille-Poste.JPG" } },
+      { nom: "Les vieux murs de pierre", texte: "Le long de la rue, les **murs de pierre** de l’ancienne ferme. Joints creux et pieds de murs servent d’abri : la souris y circule, puis gagne les garages et les sous-sols voisins. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/paray-vieille-poste/eglise-jesus-ouvrier.jpg', alt: "Les murs de pierre de l’ancienne ferme autour de l’église", legende: "Les **vieux murs** : joints et abris.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "%C3%89glise_J%C3%A9sus_Ouvrier_-_Paray-Vieille-Poste_(FR91)_-_2024-04-14_-_1.jpg" } },
+      { nom: "L’avenue de l’Europe", texte: "Grande voie bordée de pelouses vers Orly et l’aéroport : talus et terre-pleins abritent mulots et campagnols, qui gagnent à l’automne les jardins voisins. Voir [trou dans le jardin](/blog/trou-dans-le-jardin).", photo: { src: '/villes/paray-vieille-poste/avenue-europe.jpg', alt: "L’avenue de l’Europe à Paray-Vieille-Poste", legende: "L’**avenue de l’Europe** : talus et terre-pleins.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Avenue_Europe_-_Paray-Vieille-Poste_(FR91)_-_2022-05-29_-_1.jpg" } },
+      { nom: "Le tramway à Orlytech", texte: "Le **tramway T7** dessert la zone d’activités Orlytech, au nord, séparée des quartiers habités par les terrains de l’aéroport. Entrepôts, bureaux et restaurants d’entreprise : plan de postes, registre et attestation.", photo: { src: '/villes/paray-vieille-poste/tramway.jpg', alt: "Les voies du tramway T7 à Orlytech", legende: "**Orlytech** : entrepôts et restaurants.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ligne_7_Tramway_Orlytech_Paray_Vieille_Poste_1.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Paray-Vieille-Poste (91550) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Paray-Vieille-Poste (91550) : les situations que nous traitons",
+    cas: [
+      { t: "Des souris dans un pavillon du Contin", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Des mulots dans un jardin près de l’avenue de l’Europe", x: "Pièges, compost fermé." },
+      { t: "Des rats dans un garage du quartier des Fleurs", x: "Postes verrouillés, bas de porte posé." },
+      { t: "Un entrepôt à Orlytech", x: "Plan de postes, registre et attestation." },
+      { t: "Un commerce de la route de Fontainebleau", x: "Contrôle des réserves et de l’arrière-cour." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Paray-Vieille-Poste",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Athis-Mons](/deratisation/athis-mons), [Wissous](/deratisation/wissous), [Savigny-sur-Orge](/deratisation/savigny-sur-orge). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Paray-Vieille-Poste ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les terrains de l’aéroport amènent-ils des rongeurs à Paray-Vieille-Poste ?", a: "Prairies et talus abritent mulots et campagnols : les pavillons voisins ferment garages et vides sanitaires à l’automne." },
+    { q: "Des souris dans mon garage : faut-il traiter toute la maison ?", a: "Non : nous piégeons là où passent les souris et faisons reboucher les accès vers l’habitation." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Paray-Vieille-Poste ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91479', "Paray-Vieille-Poste"), insee91('91479', "Paray-Vieille-Poste"),  wiki91("Paray-Vieille-Poste", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
+}
+
+// ── Wissous (01/12/2026) ──
+REFONTE_DERATISATION['wissous'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "L’église Saint-Denis du XIIe siècle, la grange aux dîmes, le dernier lavoir, les étangs du parc du centre et le ru des Glaises : à Wissous, entre Orly et l’A6, le rat suit trois rus et les étangs, souris et mulots gagnent les maisons d’un vieux village agricole. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Wissous (91320) : Vieux Wissous, Montjean, Saint-Éloi, Fribouli, Bois Charlet et Coteau",
+    paras: [
+      "Sur 9,11 km², Wissous compte **7 151 habitants** (Insee, 2023), **3 151 ménages** et **3 387 logements** ; **68,5 %** des ménages sont propriétaires.",
+      "Trois rus, des **Glaises**, de **Saint-Joie** et de **Rungis**, traversent la commune vers la Bièvre ; des étangs ponctuent le domaine de Montjean et le parc du centre, selon Wikipédia. Pour une société de dératisation : berges des rus, jardins et granges du vieux village.",
+      "Nos techniciens rejoignent Wissous depuis Saint-Maurice par l’A86 et l’A6. Notre **société de dératisation** se déplace en **urgence**, le soir et le week-end, sans majoration ; chaque **traitement** est suivi jusqu’à l’arrêt des consommations.",
+      "Dans le département : [punaises de lit en Essonne](/punaises-de-lit/essonne), [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "7 151", texte: "habitants (Insee, 2023), code postal 91320.", source: insee91('91689', "Wissous") },
+    { valeur: "68,5 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant fait dératiser.", source: insee91('91689', "Wissous") },
+    { valeur: "47,5 %", texte: "des logements sont des maisons (Wikipédia) : jardins, garages et caves.", source: wiki91("Wissous", "logement") },
+    { valeur: "17 ha", texte: "pour le domaine du château de Montjean, le plus grand parc de la ville (Wikipédia).", source: wiki91("Wissous", "espaces verts") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Wissous : la ville quartier par quartier",
+    intro: "De quartier en quartier, Wissous change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "L’église Saint-Denis", texte: "Bâtie au XIIe siècle, l’**église Saint-Denis** est classée monument historique. Le **Vieux Wissous** qui l’entoure a caves, granges et murs anciens : la souris passe par les joints, le rat par les canalisations.", photo: { src: '/villes/wissous/eglise.jpg', alt: "L’église Saint-Denis de Wissous", legende: "Le **Vieux Wissous** : caves et granges.", credit: "Like tears in rain", licence: "CC BY-SA 3.0", page: W + "Eglise_Wissous.jpg" } },
+      { nom: "La grange aux dîmes", texte: "La **grange aux dîmes** rappelle le passé agricole : Wissous vivait des céréales et de la vigne. Les granges et dépendances anciennes, avec leurs stocks et leurs recoins, sont des abris recherchés par rats et souris.", photo: { src: '/villes/wissous/grange-aux-dimes.jpg', alt: "La grange aux dîmes de Wissous", legende: "La **grange** : dépendances anciennes.", credit: "Like tears in rain", licence: "CC BY-SA 4.0", page: W + "Grange_aux_d%C3%AEmes,_Wissous_(4).jpg" } },
+      { nom: "Le dernier lavoir", texte: "Plusieurs lavoirs ont existé ; il n’en reste qu’un, rappelle Wikipédia. Bassins, regards et canalisations anciennes : autant de passages pour le surmulot, que nous contrôlons avant de poser des grilles.", photo: { src: '/villes/wissous/lavoir.jpg', alt: "Le lavoir de Wissous", legende: "Le **lavoir** : regards et canalisations.", credit: "Like tears in rain", licence: "CC BY-SA 4.0", page: W + "Lavoir_2_Wissous.jpg" } },
+      { nom: "Les étangs du parc", texte: "Dans le parc du centre, acheté par la ville en 1977, le **ru des Glaises** alimente les étangs. Pain donné aux canards et berges boisées attirent le rat. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/wissous/parc-etangs.jpg', alt: "Les étangs du parc du centre de Wissous", legende: "Les **étangs** : berges et pain jeté.", credit: "Like tears in rain", licence: "CC BY-SA 4.0", page: W + "Parc_Arthur_Clark.jpg" } },
+      { nom: "Le ru des Glaises", texte: "Le **ru des Glaises** passe sous les voies dans le quartier de Montjean avant de rejoindre le ru de Rungis. Ces cours d’eau en partie canalisés servent de couloirs au surmulot. Voir [le mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/wissous/ru-des-glaises.jpg', alt: "Le ru des Glaises sous une voûte à Wissous", legende: "Le **ru** : couloir du surmulot.", credit: "Like tears in rain", licence: "CC BY-SA 4.0", page: W + "Ru_des_glaises_(10).jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Wissous (91320) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Wissous (91320) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans la grange d’une maison du Vieux Wissous", x: "Postes verrouillés, passages rebouchés." },
+      { t: "Des souris dans un pavillon de Fribouli", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un rat près du ru, quartier de Montjean", x: "Terriers traités, regards grillagés." },
+      { t: "Des mulots dans un jardin du Coteau", x: "Pièges, compost fermé." },
+      { t: "Un commerce de la zone d’activités", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Wissous",
+    paras: [
+      'Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** un logement décent, exempt de nuisibles. En copropriété, caves et locaux à poubelles relèvent du **syndic** ; une maison et son jardin, de leur propriétaire. Locataire, signalez les rats **par écrit**, avec photos.',
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Massy](/deratisation/massy), [Paray-Vieille-Poste](/deratisation/paray-vieille-poste), [Antony](/deratisation/antony), [Rungis](/deratisation/rungis). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Wissous ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les rus et les étangs amènent-ils des rats à Wissous ?", a: "Le surmulot suit les cours d’eau et les canalisations : caves, regards et composts proches sont à surveiller." },
+    { q: "Ma vieille maison a une grange : faut-il la traiter ?", a: "Oui s’il y a des traces : postes verrouillés, puis rebouchage des passages et des soupiraux." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Wissous ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91689', "Wissous"), insee91('91689', "Wissous"),  wiki91("Wissous", 'géographie, quartiers'), LOI_89, SPF_LEPTO],
 }

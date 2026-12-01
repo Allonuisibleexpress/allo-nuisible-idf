@@ -52,7 +52,7 @@ export const CONFIG_SOURIS: VilleServiceConfig = {
   alternative: {
     surtitre: 'Méthode alternative',
     titre: 'Le piège multicapture Ekomille',
-    texte: 'La méthode la plus courante reste les postes d\'appâtage sécurisés avec raticide. Si vous préférez éviter tout raticide, nous pouvons poser un piège Ekomille sur le passage le plus fréquenté, avec des appâts alimentaires. La souris tombe dans une cuve fermée et y reste, au lieu de mourir dans une cloison ou un meuble.',
+    texte: 'La méthode la plus courante reste les postes d\'appâtage sécurisés avec raticide. Si vous préférez éviter tout raticide, nous pouvons poser un piège Ekomille sur le passage le plus emprunté, avec des appâts alimentaires. La souris tombe dans une cuve fermée et y reste, au lieu de mourir dans une cloison ou un meuble.',
     href: '/blog/deratisation-sans-mort-aux-rats',
     lien: 'Comment fonctionne le piège Ekomille',
   },
@@ -280,7 +280,7 @@ export const VILLES_SOURIS: VilleSouris[] = [
   ville('Joinville-le-Pont', 'à Joinville-le-Pont', 'joinville-le-pont', [
     'À Joinville-le-Pont, entre les bords de Marne et le Bois de Vincennes, les souris passent facilement des espaces verts aux résidences et aux maisons, surtout quand le froid arrive. Caves, locaux poubelles et cuisines sont les premiers touchés.',
     'En résidence, les parties communes doivent être traitées en même temps que les appartements. Postes d\'appâtage sécurisés, la méthode la plus courante, ou pièges, avec colmatage des accès.',
-    'Les locaux à vélos et poussettes des résidences, peu fréquentés la nuit, servent souvent de refuge aux souris : gardez-les dégagés et signalez au gestionnaire toute trace de crottes.',
+    'Les locaux à vélos et poussettes des résidences, peu visités la nuit, servent en général de refuge aux souris : gardez-les dégagés et signalez au gestionnaire toute trace de crottes.',
   ], ['Saint-Maurice', 'Saint-Maur-des-Fossés', 'Nogent-sur-Marne', 'Champigny-sur-Marne'],
   { q: 'Pourquoi des souris près des bords de Marne ?', a: 'Les berges et les espaces verts leur offrent abri et nourriture. Quand il fait froid, elles se rapprochent des bâtiments les plus proches. Près de l\'eau, on rencontre aussi le rat brun : le technicien identifie le rongeur avant de traiter.' }),
 
@@ -504,7 +504,7 @@ export const VILLES_SOURIS: VilleSouris[] = [
     "Savigny-sur-Orge est une ville très pavillonnaire, bordée par l'Orge et ses espaces verts. Les souris et les mulots y vivent dans les jardins et les berges, puis entrent dans les maisons à l'automne par les garages, les sous-sols et les vides sanitaires.",
     "Dans ces maisons, elles s'installent vite dans les doublages et les combles, où l'on entend des grattements la nuit. Nous localisons les passages, posons pièges ou postes sécurisés et refermons les entrées.",
   ], ["Viry-Châtillon", "Morsang-sur-Orge", "Juvisy-sur-Orge", "Épinay-sur-Orge"],
-  { q: "J'entends gratter dans le plafond la nuit : souris ou loir ?", a: "Les souris font de petits grattements rapides et laissent des crottes de quelques millimètres. Le lérot, présent dans les jardins de l'Essonne, est plus bruyant et fréquente surtout les combles. Une photo des crottes nous permet de trancher." },
+  { q: "J'entends gratter dans le plafond la nuit : souris ou loir ?", a: "Les souris font de petits grattements rapides et laissent des crottes de quelques millimètres. Le lérot, présent dans les jardins de l'Essonne, est plus bruyant et occupe surtout les combles. Une photo des crottes nous permet de trancher." },
   D91),
   ville("Palaiseau", "à Palaiseau", 'palaiseau', [
     "À Palaiseau, les maisons de Lozère et de la vallée de l'Yvette côtoient les résidences récentes du plateau de Saclay et les logements étudiants. Les souris profitent des jardins, des coteaux boisés et des chantiers pour se rapprocher des bâtiments.",

@@ -162,7 +162,7 @@ export const LOCAL_PUCES_IDF: Record<string, string[]> = {
     '### Puces au Kremlin-Bicêtre : une ville dense collée à Paris',
     'Au Kremlin-Bicêtre, les immeubles serrés et les appartements loués favorisent l’arrivée de puces avec un animal, un tapis ou un meuble d’occasion. Les larves s’installent ensuite dans les parquets et les moquettes.',
     '### Caves et rongeurs',
-    'Dans les immeubles anciens, une cave fréquentée par des rongeurs peut aussi être à l’origine des puces. Nous vérifions cette piste quand il n’y a pas d’animal.',
+    'Dans les immeubles anciens, une cave visitée par des rongeurs peut aussi être à l’origine des puces. Nous vérifions cette piste quand il n’y a pas d’animal.',
     'Avec les métros 7 et 14, nous intervenons souvent le jour même.',
   ],
   'le-perreux-sur-marne': [

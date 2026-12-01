@@ -11,7 +11,7 @@ export const LOCAL_SOURIS_GC: Record<string, string[]> = {
     'Dans les maisons en **pierre meulière** du centre et des coteaux, les murs épais cachent des vides où les souris nichent. Nous plaçons les pièges au plus près des sorties repérées, puis nous rebouchons ces passages pour de bon.',
   ],
   'massy': [
-    'Avec ses **trois gares** (Massy-Palaiseau, Massy TGV, Massy-Verrières), Massy est un nœud de transport très fréquenté. Les commerces de restauration rapide et les sandwicheries autour des gares produisent beaucoup de déchets alimentaires, qui attirent les souris dans les immeubles voisins.',
+    'Avec ses **trois gares** (Massy-Palaiseau, Massy TGV, Massy-Verrières), Massy est un nœud de transport très animé. Les commerces de restauration rapide et les sandwicheries autour des gares produisent beaucoup de déchets alimentaires, qui attirent les souris dans les immeubles voisins.',
     'Le long de la **Bièvre** et dans les jardins de Villaine ou de Vilmorin, les souris vivent dehors une bonne partie de l’année. Quand le froid arrive, elles cherchent la chaleur des chaufferies, des sous-sols et des garages.',
   ],
   'savigny-sur-orge': [

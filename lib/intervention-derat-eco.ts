@@ -2,7 +2,7 @@
 // inspection, rebouchage des accès, dispositifs sans biocide (Ekomille, plaques de glu, pièges connectés, pièges électriques,
 // pièges mécaniques type tapette), suivi, fermeture des derniers accès à la fin de l'intervention.
 export const DISPOSITIFS_SANS_BIOCIDE = [
-  { nom: 'Piège Ekomille', texte: 'Capture multiple et continue sur le passage le plus fréquenté : le rongeur reste dans la cuve de l’appareil, il ne va pas mourir dans un mur ni à portée d’un chien.' },
+  { nom: 'Piège Ekomille', texte: 'Capture multiple et continue sur le passage le plus emprunté : le rongeur reste dans la cuve de l’appareil, il ne va pas mourir dans un mur ni à portée d’un chien.' },
   { nom: 'Pièges connectés', texte: 'Ils signalent chaque capture à distance : nous savons en temps réel où et quand les rongeurs passent, sans attendre la visite de contrôle.' },
   { nom: 'Pièges électriques', texte: 'Le rongeur entre dans une boîte fermée et est tué instantanément par une décharge : aucun produit, aucun accès pour les enfants ou les animaux.' },
   { nom: 'Pièges mécaniques type tapette', texte: 'Des tapettes professionnelles, placées dans des boîtes sécurisées le long des murs et sur les passages repérés : simples, rapides, très efficaces contre les souris.' },

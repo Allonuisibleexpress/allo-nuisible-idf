@@ -1585,7 +1585,7 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
     description: 'Dératisation à Châtenay-Malabry : jardins proches des bois, cité-jardin de la Butte-Rouge. Intervention 7j/7, postes verrouillés, garantie 1 an.',
     contexte: [
       'Châtenay-Malabry est très verte : la Vallée-aux-Loups, la proximité du parc de Sceaux et de la forêt de Verrières, la cité-jardin de la Butte-Rouge et de nombreux pavillons. Ces espaces attirent rats, souris et lérots, qui se rapprochent des habitations à l\'automne.',
-      'Nous traitons les jardins, sous-sols et parties communes des résidences avec des postes sécurisés et verrouillés. En méthode alternative, sans raticide, le piège Ekomille peut être installé sur le passage le plus fréquenté.',
+      'Nous traitons les jardins, sous-sols et parties communes des résidences avec des postes sécurisés et verrouillés. En méthode alternative, sans raticide, le piège Ekomille peut être installé sur le passage le plus emprunté.',
     ],
     lieux: ['Jardins proches des bois', 'Cité-jardin de la Butte-Rouge', 'Composts et abris de jardin', 'Sous-sols des pavillons'],
     proches: ['Sceaux', 'Le Plessis-Robinson', 'Antony', 'Fontenay-aux-Roses'],
@@ -1732,7 +1732,7 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
     description: 'Rats et souris à Paris 16e : maisons avec jardin, villas, caves, abords du bois de Boulogne. Postes verrouillés, Ekomille. Devis gratuit.',
     contexte: [
       'Le 16e, de Passy à Auteuil et du Trocadéro à la porte Dauphine, compte des immeubles anciens mais aussi des villas, des maisons avec jardin et le bois de Boulogne tout proche. Rats et souris vivent dans les espaces verts et se rapprochent des sous-sols, des garages et des cuisines à l\'automne.',
-      'Dans une maison avec jardin, nous traitons l\'extérieur et l\'intérieur : postes sécurisés et verrouillés le long des murs, contrôle des soupiraux et des grilles. En méthode alternative, sans raticide, le piège Ekomille peut être installé sur le passage le plus fréquenté.',
+      'Dans une maison avec jardin, nous traitons l\'extérieur et l\'intérieur : postes sécurisés et verrouillés le long des murs, contrôle des soupiraux et des grilles. En méthode alternative, sans raticide, le piège Ekomille peut être installé sur le passage le plus emprunté.',
     ],
     lieux: ['Jardins et villas d\'Auteuil', 'Sous-sols et garages', 'Abords du bois de Boulogne', 'Caves d\'immeubles anciens à Passy'],
     proches: ['Paris 17e', 'Paris 8e', 'Paris 15e', 'Boulogne-Billancourt', 'Neuilly-sur-Seine'],

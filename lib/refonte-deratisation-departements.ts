@@ -42,7 +42,7 @@ REFONTE_DERAT_DEP['val-de-marne'] = {
     paras: [
       'Le Val-de-Marne compte **1 426 929 habitants** dans **47 communes**, sur **245 km²**. C’est une plaine alluviale où la **Seine** et la **Marne** se rejoignent, entre **Charenton-le-Pont** et **Alfortville**. Trois autres cours d’eau le traversent : la **Bièvre**, le **Réveillon** et le **Morbras**. Berges, caves inondables et réseaux d’assainissement : c’est le domaine du **surmulot**, le rat d’égout.',
       'Le département passe d’environ **30 mètres** d’altitude au bord de Paris à **126 mètres** sur le plateau de Villejuif. Entre les deux, il réunit des **immeubles anciens** aux portes de Paris, des **grands ensembles**, des quartiers de **pavillons avec jardin**, des **forêts** au sud-est et de grands sites d’activité comme le **marché de Rungis** et l’**aéroport d’Orly**. Chaque terrain demande sa méthode de dératisation.',
-      'Notre base est à **Saint-Maurice**, au cœur du département : nos dératiseurs interviennent **7 jours sur 7** dans tout le 94, souvent le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
+      'Notre base est à **Saint-Maurice**, au cœur du département : nos dératiseurs interviennent **7 jours sur 7** dans tout le 94, en général le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
       'Nos autres pages pour le département : [souris dans le Val-de-Marne](/souris/val-de-marne), [punaises de lit dans le Val-de-Marne](/punaises-de-lit/val-de-marne), [cafards dans le Val-de-Marne](/cafards/val-de-marne) et [tous nos services dans le Val-de-Marne](/zones/val-de-marne).',
     ],
   },
@@ -117,7 +117,7 @@ REFONTE_DERAT_DEP['val-de-marne'] = {
   },
   faq: [
     { q: 'Combien coûte une dératisation dans le Val-de-Marne (94) ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris, au même prix dans les 47 communes. Maison, immeuble ou commerce : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
-    { q: 'Intervenez-vous dans toutes les communes du 94 ?', a: 'Oui, dans les 47 communes du Val-de-Marne, depuis notre base de Saint-Maurice, souvent le jour même. Nous avons une page détaillée pour 40 d’entre elles, de [Vincennes](/deratisation/vincennes) à [Villeneuve-Saint-Georges](/deratisation/villeneuve-saint-georges).' },
+    { q: 'Intervenez-vous dans toutes les communes du 94 ?', a: 'Oui, dans les 47 communes du Val-de-Marne, depuis notre base de Saint-Maurice, en général le jour même. Nous avons une page détaillée pour 40 d’entre elles, de [Vincennes](/deratisation/vincennes) à [Villeneuve-Saint-Georges](/deratisation/villeneuve-saint-georges).' },
     { q: 'Pourquoi y a-t-il autant de rats près de la Seine et de la Marne ?', a: 'Le surmulot vit près de l’eau et circule par les égouts et les réseaux d’eaux pluviales. Les caves inondables et les berges lui offrent abri et passages ([mode de vie du rat](/blog/rat-mode-de-vie)).' },
     { q: 'Qui doit payer la dératisation dans le Val-de-Marne ?', a: 'Le règlement sanitaire du Val-de-Marne (article 119) fait de la lutte contre les rongeurs une obligation des propriétaires, syndics, bailleurs et occupants. Les parties communes relèvent du syndic ou du bailleur ([nos chiffres sourcés](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026)).' },
     { q: 'La mairie peut-elle dératiser chez moi gratuitement ?', a: 'En général non : les communes traitent l’espace public, les égouts et leurs bâtiments. Chez vous, dans votre cave ou votre jardin, il faut faire appel à une entreprise de dératisation.' },
@@ -144,7 +144,7 @@ REFONTE_DERAT_DEP['hauts-de-seine'] = {
     paras: [
       'Les Hauts-de-Seine comptent **1 654 712 habitants** dans **36 communes**, sur environ **176 km²** : près de **9 400 habitants au km²**, le département le plus dense d’Île-de-France après Paris. La **Seine** y décrit deux boucles très marquées et borde **17 des 36 communes**, franchie par **36 ponts**. Quais, berges, réseaux d’assainissement et caves d’immeubles : le **surmulot** y trouve eau, abri et nourriture.',
       'Au nord s’étendent des **plaines alluviales**, avec le port de Gennevilliers ; au centre, une falaise de Sèvres à Asnières, dont le **mont Valérien** (162 m) ; au sud, un **plateau calcaire** qui culmine à 180 m vers Vaucresson et d’où l’on a extrait pendant des siècles la pierre de Paris, à Châtillon, Bagneux ou Clamart : il en reste de **nombreux souterrains**. Immeubles anciens, tours de bureaux, pavillons et parcs : chaque terrain demande sa méthode de dératisation.',
-      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** dans tout le 92, souvent le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
+      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** dans tout le 92, en général le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
       'Nos autres pages pour le département : [souris dans les Hauts-de-Seine](/souris/hauts-de-seine), [punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine), [cafards dans les Hauts-de-Seine](/cafards/hauts-de-seine) et [tous nos services dans les Hauts-de-Seine](/zones/hauts-de-seine).',
     ],
   },
@@ -197,7 +197,7 @@ REFONTE_DERAT_DEP['hauts-de-seine'] = {
   dératiseur: {
     titre: 'Dératiseur dans les Hauts-de-Seine (92) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des rats dans les caves d’un immeuble', x: 'Le cas le plus fréquent dans un département aussi dense : nous traitons tout le sous-sol, puis rebouchons les passages vers les logements. Prévenez le syndic par écrit.' },
+      { t: 'Des rats dans les caves d’un immeuble', x: 'Le cas le plus courant dans un département aussi dense : nous traitons tout le sous-sol, puis rebouchons les passages vers les logements. Prévenez le syndic par écrit.' },
       { t: 'Des rongeurs dans des bureaux ou un restaurant', x: 'Restaurants d’entreprise, commerces de bouche, galeries commerciales : contrat de suivi, postes numérotés, registre et attestation pour vos contrôles d’hygiène.' },
       { t: 'Des terriers dans le jardin d’un pavillon', x: 'Sous l’abri, au pied de la haie ou près du compost : nous traitons la colonie et fermons l’accès au vide sanitaire. Voir [rat dans le compost](/blog/rat-compost).' },
       { t: 'Des souris dans un appartement', x: 'Elles passent par les gaines et le pourtour des tuyaux : voir [souris dans les Hauts-de-Seine](/souris/hauts-de-seine) et [par où entrent les souris](/blog/souris-par-ou-entrent-elles).' },
@@ -214,7 +214,7 @@ REFONTE_DERAT_DEP['hauts-de-seine'] = {
   },
   faq: [
     { q: 'Combien coûte une dératisation dans les Hauts-de-Seine (92) ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris, au même prix dans les 36 communes. Maison, immeuble, bureaux ou commerce : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
-    { q: 'Intervenez-vous dans toutes les communes du 92 ?', a: 'Oui, dans les 36 communes des Hauts-de-Seine, souvent le jour même, depuis notre base de Saint-Maurice. Nous avons une page détaillée pour 26 d’entre elles, de [Gennevilliers](/deratisation/gennevilliers) à [Antony](/deratisation/antony).' },
+    { q: 'Intervenez-vous dans toutes les communes du 92 ?', a: 'Oui, dans les 36 communes des Hauts-de-Seine, en général le jour même, depuis notre base de Saint-Maurice. Nous avons une page détaillée pour 26 d’entre elles, de [Gennevilliers](/deratisation/gennevilliers) à [Antony](/deratisation/antony).' },
     { q: 'Pourquoi y a-t-il des rats près de la Seine dans le 92 ?', a: 'La Seine borde 17 des 36 communes du département. Le surmulot vit près de l’eau et circule par les égouts et les réseaux d’eaux pluviales jusqu’aux caves ([mode de vie du rat](/blog/rat-mode-de-vie)).' },
     { q: 'Je suis locataire dans les Hauts-de-Seine : qui paie la dératisation ?', a: 'Le bailleur doit fournir un logement décent, exempt de nuisibles (loi du 6 juillet 1989, article 6). En copropriété, les parties communes relèvent du syndic. Signalez le problème par écrit, avec photos.' },
     { q: 'Nourrir les pigeons ou les chats errants attire-t-il les rats ?', a: 'Oui : les restes de nourriture laissés dehors nourrissent aussi les rats. Le règlement sanitaire départemental des Hauts-de-Seine interdit de nourrir les animaux errants (articles 26 et 120, rappelés par la ville de Meudon).' },
@@ -241,7 +241,7 @@ REFONTE_DERAT_DEP.paris = {
     paras: [
       'Paris compte **2 103 778 habitants** sur environ **105 km²**, soit près de **20 000 habitants au km²**, la plus forte densité de France. Immeubles anciens à **caves voûtées**, cours intérieures, **locaux à poubelles**, commerces de bouche et réseau d’**égouts** : le **rat brun**, ou surmulot, y trouve tout ce qu’il lui faut. Selon la Ville de Paris, il aime les lieux humides, les égouts, les caves et les espaces verts.',
       'La **Ville de Paris** mène un plan de lutte intégrée depuis **2017** et réalise environ **4 000 interventions par an** sur le domaine public, par son Service municipal d’actions de salubrité et d’hygiène (**SMASH**). Mais dans les jardins, cours, caves et bâtiments privés, la Ville rappelle qu’il **incombe aux propriétaires** de mettre en place les mesures de lutte. C’est là qu’intervient une entreprise de dératisation.',
-      'Nos dératiseurs partent de **Saint-Maurice (94)**, aux portes du 12e, et interviennent **7 jours sur 7** dans tout Paris, souvent le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
+      'Nos dératiseurs partent de **Saint-Maurice (94)**, aux portes du 12e, et interviennent **7 jours sur 7** dans tout Paris, en général le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
       'Nos autres pages pour Paris : [souris à Paris](/souris/paris), [punaises de lit à Paris](/punaises-de-lit/paris), [cafards à Paris](/cafards/paris) et [tous nos services à Paris](/zones/paris).',
     ],
   },
@@ -315,7 +315,7 @@ REFONTE_DERAT_DEP.paris = {
   },
   faq: [
     { q: 'Combien coûte une dératisation à Paris (75) ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris, au même prix dans les 20 arrondissements. Immeuble, cave ou restaurant : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
-    { q: 'Intervenez-vous dans tous les arrondissements de Paris ?', a: 'Oui, du 1er au 20e, souvent le jour même, depuis notre base de Saint-Maurice, aux portes du 12e. Chaque arrondissement a sa page, par exemple [dératisation à Paris 12e](/deratisation/paris-12) ou [dératisation à Paris 18e](/deratisation/paris-18).' },
+    { q: 'Intervenez-vous dans tous les arrondissements de Paris ?', a: 'Oui, du 1er au 20e, en général le jour même, depuis notre base de Saint-Maurice, aux portes du 12e. Chaque arrondissement a sa page, par exemple [dératisation à Paris 12e](/deratisation/paris-12) ou [dératisation à Paris 18e](/deratisation/paris-18).' },
     { q: 'La Ville de Paris dératise-t-elle les immeubles privés ?', a: 'Non : elle traite l’espace public (environ 4 000 interventions par an) et les égouts. Dans les cours, caves, jardins et bâtiments privés, la Ville rappelle que la lutte incombe aux propriétaires.' },
     { q: 'Qui doit payer la dératisation d’un immeuble parisien ?', a: 'Les parties communes relèvent du syndic de copropriété, en application de l’article 119 du règlement sanitaire de Paris. Dans un logement loué, le bailleur doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989).' },
     { q: 'Comment signaler un rat dans la rue à Paris ?', a: 'Avec l’application DansMaRue de la Ville de Paris, qui géolocalise le signalement. Les services municipaux le prennent en charge sur l’espace public.' },
@@ -341,7 +341,7 @@ REFONTE_DERAT_DEP['seine-saint-denis'] = {
     paras: [
       'La Seine-Saint-Denis compte **1 704 316 habitants** dans **39 communes**, sur **236 km²** : environ **7 200 habitants au km²**. La **Seine** la borde au nord-ouest, la **Marne** traverse son extrémité sud-est, et trois canaux l’irriguent : le **canal de l’Ourcq**, le **canal Saint-Denis** et le **canal de Chelles**. Berges, quais, réseaux d’assainissement et bassins de rétention des eaux de pluie : le **surmulot**, le rat d’égout, y trouve de l’eau et des passages.',
       'Le département associe des **grands ensembles**, des quartiers de **pavillons avec jardin**, des zones d’activité et de grands parcs départementaux, comme le parc **Georges-Valbon** ou le parc du **Sausset**. Les espaces verts y sont passés d’environ **1 m² à 11 m² par habitant** entre 1980 et 2020. Caves, locaux à poubelles, jardins et lisières : chaque terrain demande sa méthode de dératisation.',
-      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** dans tout le 93, souvent le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
+      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** dans tout le 93, en général le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
       'Nos autres pages pour le département : [souris en Seine-Saint-Denis](/souris/seine-saint-denis), [punaises de lit en Seine-Saint-Denis](/punaises-de-lit/seine-saint-denis), [cafards en Seine-Saint-Denis](/cafards/seine-saint-denis) et [tous nos services en Seine-Saint-Denis](/zones/seine-saint-denis).',
     ],
   },
@@ -406,7 +406,7 @@ REFONTE_DERAT_DEP['seine-saint-denis'] = {
   },
   faq: [
     { q: 'Combien coûte une dératisation en Seine-Saint-Denis (93) ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris, au même prix dans les 39 communes. Maison, immeuble ou commerce : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
-    { q: 'Intervenez-vous dans toutes les communes du 93 ?', a: 'Oui, dans les 39 communes de la Seine-Saint-Denis, souvent le jour même, depuis notre base de Saint-Maurice. Nous avons une page détaillée pour 8 d’entre elles, dont [Montreuil](/deratisation/montreuil) et [Aulnay-sous-Bois](/deratisation/aulnay-sous-bois).' },
+    { q: 'Intervenez-vous dans toutes les communes du 93 ?', a: 'Oui, dans les 39 communes de la Seine-Saint-Denis, en général le jour même, depuis notre base de Saint-Maurice. Nous avons une page détaillée pour 8 d’entre elles, dont [Montreuil](/deratisation/montreuil) et [Aulnay-sous-Bois](/deratisation/aulnay-sous-bois).' },
     { q: 'Pourquoi des rats près des canaux de la Seine-Saint-Denis ?', a: 'Le surmulot vit près de l’eau et circule par les égouts et les réseaux d’eaux pluviales. Les canaux de l’Ourcq, Saint-Denis et de Chelles, la Seine et la Marne lui offrent berges et passages jusqu’aux caves.' },
     { q: 'J’habite une cité : qui paie la dératisation ?', a: 'Les parties communes (caves, vide-ordures, locaux à poubelles) relèvent du bailleur. Dans votre logement, le bailleur doit vous fournir un logement exempt de nuisibles (loi du 6 juillet 1989, article 6). Signalez-le par écrit.' },
     { q: 'La mairie peut-elle dératiser chez moi ?', a: 'En général non : les communes traitent l’espace public et leurs bâtiments. Chez vous, dans votre cave ou votre jardin, il faut faire appel à une entreprise de dératisation.' },
@@ -432,7 +432,7 @@ REFONTE_DERAT_DEP.essonne = {
     paras: [
       'L’Essonne compte **1 338 485 habitants** dans **194 communes**, sur environ **1 804 km²**. Au nord, des villes denses le long de la **Seine** et de l’**Orge** ; au nord-ouest, la vallée de l’**Yvette** et le plateau de **Saclay** ; au sud, le grand plateau de la **Beauce**. Le relief descend de 178 mètres à l’ouest jusqu’à **31 mètres** au bord de la Seine, à Vigneux-sur-Seine.',
       'La **Seine** traverse le nord-est du département sur **24 kilomètres**. L’**Orge** s’y jette à **Viry-Châtillon** et **Athis-Mons**, l’**Essonne** à **Corbeil-Essonnes**. Berges, réseaux d’eaux pluviales, caves et **jardins de pavillons** : le **surmulot** circule le long de ces cours d’eau et s’installe près des maisons. Chaque secteur demande sa méthode de dératisation.',
-      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** dans l’Essonne, souvent le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
+      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** dans l’Essonne, en général le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
       'Nos autres pages pour le département : [souris dans l’Essonne](/souris/essonne), [punaises de lit dans l’Essonne](/punaises-de-lit/essonne), [cafards dans l’Essonne](/cafards/essonne) et [tous nos services dans l’Essonne](/zones/essonne).',
     ],
   },
@@ -479,7 +479,7 @@ REFONTE_DERAT_DEP.essonne = {
   dératiseur: {
     titre: 'Dératiseur dans l’Essonne (91) : les cas que nous rencontrons le plus',
     cas: [
-      { t: 'Des rats dans le jardin d’un pavillon', x: 'Le cas le plus fréquent dans l’Essonne : terriers sous l’abri, au pied de la haie ou près du compost. Nous traitons la colonie et fermons l’accès au vide sanitaire. Voir [rat dans le compost](/blog/rat-compost).' },
+      { t: 'Des rats dans le jardin d’un pavillon', x: 'Le cas le plus courant dans l’Essonne : terriers sous l’abri, au pied de la haie ou près du compost. Nous traitons la colonie et fermons l’accès au vide sanitaire. Voir [rat dans le compost](/blog/rat-compost).' },
       { t: 'Des rats près de l’Orge ou de la Seine', x: 'Les maisons proches de l’eau sont plus exposées, surtout après de fortes pluies : nous contrôlons caves, soupiraux et regards, puis rebouchons les passages ([mode de vie du rat](/blog/rat-mode-de-vie)).' },
       { t: 'Des rongeurs dans un vide sanitaire', x: 'Bruits sous le plancher, odeur, isolant arraché : nous traitons le vide sanitaire et posons des grilles sur les aérations. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).' },
       { t: 'Des souris dans une maison ou un appartement', x: 'Elles passent par les gaines et le pourtour des tuyaux : voir [souris dans l’Essonne](/souris/essonne) et [par où entrent les souris](/blog/souris-par-ou-entrent-elles).' },
@@ -496,7 +496,7 @@ REFONTE_DERAT_DEP.essonne = {
   },
   faq: [
     { q: 'Combien coûte une dératisation dans l’Essonne (91) ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris, au même prix dans tout le département. Maison, immeuble ou commerce : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
-    { q: 'Intervenez-vous dans toute l’Essonne ?', a: 'Oui, depuis notre base de Saint-Maurice, souvent le jour même au nord du département. Nous avons une page détaillée pour 13 villes, dont [Massy](/deratisation/massy) et [Évry-Courcouronnes](/deratisation/evry-courcouronnes).' },
+    { q: 'Intervenez-vous dans toute l’Essonne ?', a: 'Oui, depuis notre base de Saint-Maurice, en général le jour même au nord du département. Nous avons une page détaillée pour 13 villes, dont [Massy](/deratisation/massy) et [Évry-Courcouronnes](/deratisation/evry-courcouronnes).' },
     { q: 'Pourquoi des rats près de l’Orge et de la Seine ?', a: 'Le surmulot vit près de l’eau et circule par les égouts et les réseaux d’eaux pluviales. Les berges de l’Orge, de la Seine et de l’Yvette lui offrent abri et passages jusqu’aux jardins et aux caves.' },
     { q: 'J’ai des rats dans mon jardin : que faire ?', a: 'Fermez le compost, rentrez les croquettes et les graines, puis faites traiter les terriers. Nous fermons aussi l’accès au vide sanitaire pour que les rats n’entrent pas dans la maison ([rat dans le compost](/blog/rat-compost)).' },
     { q: 'Je suis locataire dans l’Essonne : qui paie la dératisation ?', a: 'Le bailleur doit fournir un logement décent, exempt de nuisibles (loi du 6 juillet 1989, article 6). En copropriété, les parties communes relèvent du syndic. Signalez le problème par écrit, avec photos.' },
@@ -522,7 +522,7 @@ REFONTE_DERAT_DEP.yvelines = {
     paras: [
       'Les Yvelines comptent **1 485 086 habitants** dans **259 communes**, sur environ **2 284 km²**. La **Seine** traverse le nord du département sur environ **100 kilomètres**, en profonds méandres, comme la boucle de Saint-Germain-en-Laye ; elle reçoit l’**Oise** à **Conflans-Sainte-Honorine**. Les **forêts** couvrent près de **68 000 hectares**, environ **30 %** du territoire : c’est le département le plus boisé d’Île-de-France.',
       'Bords de Seine, quais, caves inondables, lisières de forêt, centres anciens comme celui de **Versailles**, quartiers de pavillons et ville nouvelle de **Saint-Quentin-en-Yvelines** : le **surmulot** vit au bord de l’eau, les rongeurs des bois se rapprochent des maisons à l’automne. Chaque secteur demande sa méthode de dératisation.',
-      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** dans les Yvelines, souvent le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
+      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** dans les Yvelines, en général le jour même, **sans majoration** la nuit, le week-end ni les jours fériés.',
       'Nos autres pages pour le département : [souris dans les Yvelines](/souris/yvelines), [punaises de lit dans les Yvelines](/punaises-de-lit/yvelines), [cafards dans les Yvelines](/cafards/yvelines) et [tous nos services dans les Yvelines](/zones/yvelines).',
     ],
   },
@@ -587,7 +587,7 @@ REFONTE_DERAT_DEP.yvelines = {
   },
   faq: [
     { q: 'Combien coûte une dératisation dans les Yvelines (78) ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris, au même prix dans tout le département. Maison, immeuble ou commerce : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
-    { q: 'Intervenez-vous partout dans les Yvelines ?', a: 'Oui, depuis notre base de Saint-Maurice, souvent le jour même dans les villes proches de Paris. Nous avons une page détaillée pour 13 villes, dont [Versailles](/deratisation/versailles) et [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye).' },
+    { q: 'Intervenez-vous partout dans les Yvelines ?', a: 'Oui, depuis notre base de Saint-Maurice, en général le jour même dans les villes proches de Paris. Nous avons une page détaillée pour 13 villes, dont [Versailles](/deratisation/versailles) et [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye).' },
     { q: 'Pourquoi des rats près de la Seine et de l’Oise ?', a: 'Le surmulot vit près de l’eau et circule par les égouts et les réseaux d’eaux pluviales. Les berges, les quais et les caves inondables lui offrent abri et passages ([mode de vie du rat](/blog/rat-mode-de-vie)).' },
     { q: 'J’habite en lisière de forêt : pourquoi des rongeurs chez moi ?', a: 'Les bois abritent souris et rats, qui cherchent la chaleur des maisons à l’automne. Fermez composts et abris, rangez les graines et faites boucher les entrées : garage, combles, vide sanitaire.' },
     { q: 'Je suis locataire dans les Yvelines : qui paie la dératisation ?', a: 'Le bailleur doit fournir un logement décent, exempt de nuisibles (loi du 6 juillet 1989, article 6). En copropriété, les parties communes relèvent du syndic. Signalez le problème par écrit, avec photos.' },
@@ -613,7 +613,7 @@ REFONTE_DERAT_DEP['seine-et-marne'] = {
     paras: [
       'La Seine-et-Marne compte **1 468 108 habitants** dans **507 communes**, sur environ **5 915 km²** : à lui seul, le département couvre **la moitié de la superficie de l’Île-de-France**. Il tire son nom de la **Seine** et de la **Marne**, et s’étend sur plusieurs régions naturelles, dont la **Brie** et le **Gâtinais**, avec au sud-ouest la **forêt de Fontainebleau**.',
       'Fin mai et début juin **2016**, de fortes pluies ont provoqué la crue du **Loing** et de la **Marne** : à **Nemours**, on a mesuré jusqu’à **2,30 mètres** d’eau dans les rues. Berges, caves inondables, **pavillons avec jardin**, **corps de ferme** et zones d’activité de **Marne-la-Vallée** : le **surmulot** trouve partout eau et abri. Chaque secteur demande sa méthode de dératisation.',
-      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** en Seine-et-Marne, souvent le jour même dans l’ouest du département, **sans majoration** la nuit, le week-end ni les jours fériés.',
+      'Nos dératiseurs partent de **Saint-Maurice (94)** et interviennent **7 jours sur 7** en Seine-et-Marne, en général le jour même dans l’ouest du département, **sans majoration** la nuit, le week-end ni les jours fériés.',
       'Nos autres pages pour le département : [souris en Seine-et-Marne](/souris/seine-et-marne), [punaises de lit en Seine-et-Marne](/punaises-de-lit/seine-et-marne), [cafards en Seine-et-Marne](/cafards/seine-et-marne) et [tous nos services en Seine-et-Marne](/zones/seine-et-marne).',
     ],
   },
@@ -678,7 +678,7 @@ REFONTE_DERAT_DEP['seine-et-marne'] = {
   },
   faq: [
     { q: 'Combien coûte une dératisation en Seine-et-Marne (77) ?', a: '[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement, rats ou souris, au même prix dans tout le département. Maison, ferme, immeuble ou commerce : prix sur devis gratuit, donné avant l’intervention. Garantie 1 an.' },
-    { q: 'Intervenez-vous partout en Seine-et-Marne ?', a: 'Oui, depuis notre base de Saint-Maurice, souvent le jour même dans l’ouest du département. Nous avons une page détaillée pour 11 villes, dont [Meaux](/deratisation/meaux) et [Melun](/deratisation/melun).' },
+    { q: 'Intervenez-vous partout en Seine-et-Marne ?', a: 'Oui, depuis notre base de Saint-Maurice, en général le jour même dans l’ouest du département. Nous avons une page détaillée pour 11 villes, dont [Meaux](/deratisation/meaux) et [Melun](/deratisation/melun).' },
     { q: 'Pourquoi des rats près de la Marne et de la Seine ?', a: 'Le surmulot vit près de l’eau et circule par les égouts et les réseaux d’eaux pluviales. Les berges et les caves inondables lui offrent abri et passages ([mode de vie du rat](/blog/rat-mode-de-vie)).' },
     { q: 'Traitez-vous les fermes, granges et bâtiments agricoles ?', a: 'Oui : stockages, granges et silos attirent les rongeurs. Nous posons des postes sécurisés et des pièges, rebouchons les accès et proposons un suivi régulier, sur devis.' },
     { q: 'Je suis locataire en Seine-et-Marne : qui paie la dératisation ?', a: 'Le bailleur doit fournir un logement décent, exempt de nuisibles (loi du 6 juillet 1989, article 6). En copropriété, les parties communes relèvent du syndic. Signalez le problème par écrit, avec photos.' },

@@ -142,7 +142,7 @@ export const GUIDE_DERATISATION: Record<string, GuideVille> = {
       ] },
       { h: 'Villas et maisons avec jardin à Auteuil', p: [
         'Les **villas d’Auteuil** et les maisons avec jardin demandent un traitement intérieur et extérieur : postes verrouillés le long des murs, contrôle des soupiraux, des regards et des abris de jardin, recherche des terriers sous les dalles et les massifs.',
-        'Avec des enfants ou des animaux, nous utilisons des postes fermés à clé, ou en méthode alternative le **piège Ekomille sans raticide**, posé sur le passage le plus fréquenté. Nous intervenons en véhicule banalisé, avec discrétion.',
+        'Avec des enfants ou des animaux, nous utilisons des postes fermés à clé, ou en méthode alternative le **piège Ekomille sans raticide**, posé sur le passage le plus emprunté. Nous intervenons en véhicule banalisé, avec discrétion.',
       ] },
       { h: 'Immeubles haussmanniens de Passy et Chaillot', p: [
         'À **Passy**, au **Trocadéro** et à **Chaillot**, les immeubles haussmanniens ont des caves profondes, des loges, des cours et des parkings souterrains. Les rats remontent des réseaux et des quais de Seine par les canalisations et les grilles. Les souris, elles, montent dans les étages par les gaines et les cuisines.',

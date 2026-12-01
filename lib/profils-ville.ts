@@ -58,11 +58,11 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       'Grattements la nuit, crottes dans les placards ? Nous trouvons par où elles entrent et nous bouchons chaque passage.',
       'Pièges, pièges connectés ou postes sécurisés : la méthode est choisie avec vous, enfants et animaux compris.',
       'Une souris passe par un trou de la taille d’un crayon : sans colmatage, elles reviennent. C’est notre priorité.',
-      'Appartement, maison, commerce : intervention rapide, souvent le jour même, avec une garantie d’un an.',
+      'Appartement, maison, commerce : intervention rapide, en général le jour même, avec une garantie d’un an.',
     ],
     etapesTitre: (a) => `Comment nous chassons les souris ${a}`,
     etapes: [
-      ['Appel ou photo|Une photo des crottes ou des dégâts suffit souvent : souris ou rat, nous vous le disons et vous donnons le prix.', 'Devis gratuit|Quelques questions sur le logement et vous connaissez le tarif avant notre venue.'],
+      ['Appel ou photo|Une photo des crottes ou des dégâts suffit en général : souris ou rat, nous vous le disons et vous donnons le prix.', 'Devis gratuit|Quelques questions sur le logement et vous connaissez le tarif avant notre venue.'],
       ['Recherche des entrées|Passages de tuyaux, bas de portes, gaines : le technicien repère par où les souris arrivent.', 'Diagnostic|Traces, crottes et grignotages indiquent les couloirs de passage et les nids.'],
       ['Pose des dispositifs|Pièges mécaniques ou connectés, ou postes d’appâtage verrouillés hors de portée des enfants.', 'Traitement|Les dispositifs sont placés le long des murs, là où les souris circulent vraiment.'],
       ['Colmatage et garantie|Les accès sont bouchés avec des matériaux qu’elles ne rongent pas. Garantie 1 an.', 'Suivi|Contrôle des captures, accès fermés et garantie d’un an sur le traitement.'],
@@ -83,12 +83,12 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
     accroches: [
       'Cafards dans la cuisine ou la salle de bain ? Nous traitons les cachettes, pas seulement les insectes visibles.',
       'Gel appât, insecticide ciblé ou vapeur sèche : un technicien certifié choisit le traitement adapté à votre logement.',
-      'Un cafard vu en plein jour signale souvent une colonie importante : mieux vaut agir vite, souvent le jour même.',
+      'Un cafard vu en plein jour signale en général une colonie importante : mieux vaut agir vite, en général le jour même.',
       'Logement, restaurant ou commerce : traitement en deux temps et garantie d’un an, attestation pour les pros.',
     ],
     etapesTitre: (a) => `Comment se passe le traitement des cafards ${a}`,
     etapes: [
-      ['Appel ou photo|Blatte germanique ou orientale ? Une photo suffit souvent à l’identifier et à fixer le prix.', 'Devis gratuit|Vous décrivez le logement et l’infestation, nous vous annonçons le tarif tout de suite.'],
+      ['Appel ou photo|Blatte germanique ou orientale ? Une photo suffit en général à l’identifier et à fixer le prix.', 'Devis gratuit|Vous décrivez le logement et l’infestation, nous vous annonçons le tarif tout de suite.'],
       ['Inspection|Charnières, arrière du frigo et du four, gaines, siphons : chaque cachette est repérée.', 'Repérage des foyers|Le technicien suit les traces (crottes, oothèques) jusqu’aux nids.'],
       ['Traitement ciblé|Gel appât dans les zones de passage, insecticide ou vapeur sèche selon l’infestation.', 'Élimination|Le gel est rapporté dans les cachettes et touche toute la colonie.'],
       ['Contrôle et garantie|Passage de contrôle si besoin, conseils pour éviter le retour, garantie 1 an.', 'Suivi|Nous vérifions le résultat et vous laissons des consignes simples. Garantie d’un an.'],
@@ -114,7 +114,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
     ],
     etapesTitre: (a) => `Comment nous éliminons les fourmis ${a}`,
     etapes: [
-      ['Appel ou photo|Une photo de près permet souvent de reconnaître l’espèce et de vous donner le prix.', 'Devis gratuit|Vous décrivez où passent les fourmis, nous vous annonçons le tarif.'],
+      ['Appel ou photo|Une photo de près permet en général de reconnaître l’espèce et de vous donner le prix.', 'Devis gratuit|Vous décrivez où passent les fourmis, nous vous annonçons le tarif.'],
       ['Identification|Le technicien reconnaît l’espèce et suit les pistes jusqu’au nid ou à son entrée.', 'Recherche du nid|Dalle, mur, jardinière, bois humide : nous cherchons d’où vient la colonie.'],
       ['Traitement de la colonie|Gel appât sur les pistes, ou traitement direct du nid quand il est accessible.', 'Atteindre la reine|L’appât est rapporté au nid par les ouvrières et touche la reine.'],
       ['Conseils et garantie|Joints, seuils et rangement de la nourriture : nous évitons le retour. Garantie 1 an.', 'Suivi|Passage de contrôle si besoin et garantie d’un an sur le traitement.'],
@@ -215,8 +215,8 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
     accroches: [
       'Ne vous approchez jamais d’un nid : la colonie peut attaquer en groupe. Nous intervenons en tenue intégrale.',
       'Nid en haut d’un arbre ou sous le toit ? Notre perche télescopique traite le nid à distance, sans grimper.',
-      'Frelon asiatique, frelon européen ou guêpes : un technicien certifié détruit le nid, souvent le jour même.',
-      'Va-et-vient d’insectes près d’un volet, d’une haie ou d’une toiture ? C’est souvent un nid à traiter vite.',
+      'Frelon asiatique, frelon européen ou guêpes : un technicien certifié détruit le nid, en général le jour même.',
+      'Va-et-vient d’insectes près d’un volet, d’une haie ou d’une toiture ? C’est en général un nid à traiter vite.',
     ],
     etapesTitre: (a) => `Comment nous détruisons un nid de frelons ${a}`,
     etapes: [

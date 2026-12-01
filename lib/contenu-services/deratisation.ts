@@ -24,7 +24,7 @@ export const METHODES_DERATISATION: BlocMethodes = {
       titre: 'Dératisation sans mort-aux-rats : le piège multicapture Ekomille',
       accroche: 'Notre **méthode alternative** quand vous ne voulez pas de raticide. Elle reste moins courante que les postes d’appâtage, mais elle répond à une vraie demande : ne pas retrouver de rat mort dans la rue, le jardin ou une cloison.',
       etapes: [
-        'Choix du **passage le plus fréquenté** : l’appareil doit être sur la route quotidienne des rongeurs.',
+        'Choix du **passage le plus emprunté** : l’appareil doit être sur la route quotidienne des rongeurs.',
         'Appâts **alimentaires variés** (sans raticide) placés sur la plateforme.',
         'Le rongeur bascule dans une **cuve fermée** : il reste dans l’appareil, au lieu d’aller mourir ailleurs.',
         'Version connectée possible pour **suivre les captures** à distance et ne se déplacer qu’au bon moment.',
