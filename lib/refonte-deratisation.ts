@@ -18301,3 +18301,155 @@ REFONTE_DERATISATION['wissous'] = {
   ],
   sources: [geo91('91689', "Wissous"), insee91('91689', "Wissous"),  wiki91("Wissous", 'géographie, quartiers'), SISPEA91('91689', "Wissous"), AO_SACLAY91, LOI_89, SPF_LEPTO],
 }
+
+// ── Le Vésinet (01/12/2026) ──
+REFONTE_DERATISATION['le-vesinet'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_78,
+  reglement: REGLEMENT_78,
+  accroche: "Le Grand Lac des Ibis, le lac Supérieur, le lac Inférieur, le temple et les villas posées sur leurs pelouses : au Vésinet, le rat suit les rivières artificielles et les canalisations, la souris entre par les soupiraux des maisons. Nous traitons chaque propriété selon son terrain.",
+  societe: {
+    titre: "Société de dératisation au Vésinet (78110) : lacs, rivières artificielles, villas et pelouses",
+    paras: [
+      "Sur 5 km², Le Vésinet compte **15 554 habitants** (Insee, 2023), **6 816 ménages** et **7 482 logements** ; **68,6 %** des ménages sont propriétaires.",
+      "Selon Wikipédia, la commune résidentielle s’est construite **autour de parcs, de lacs et de rivières artificiels**, dans une boucle de la Seine mais sans accès au fleuve, à 19 km à l’ouest de Paris. Pelouses, berges et eaux dormantes : une société de dératisation surveille chacun de ces points de passage.",
+      "Nos techniciens rejoignent Le Vésinet depuis Saint-Maurice par l’A86. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Pour la même ville : [chenilles processionnaires au Vésinet](/chenilles-processionnaires/le-vesinet). Dans le département : [souris dans les Yvelines](/souris/yvelines) et [cafards dans les Yvelines](/cafards/yvelines).",
+    ],
+  },
+  chiffres: [
+    { valeur: "15 554", texte: "habitants (Insee, 2023), code postal 78110.", source: insee78('78650', "Le Vésinet") },
+    { valeur: "68,6 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, c’est au propriétaire de faire dératiser.", source: insee78('78650', "Le Vésinet") },
+    { valeur: "45,4 %", texte: "des logements sont des maisons (Wikipédia) : jardins, sous-sols et vides sanitaires à protéger.", source: wiki78("Le Vésinet", "logement") },
+    { valeur: "28 à 45 m", texte: "d’altitude (Wikipédia) : un terrain plat de boucle de Seine, où l’eau des lacs circule lentement.", source: wiki78("Le Vésinet", "géographie") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats au Vésinet : la ville quartier par quartier",
+    intro: "De quartier en quartier, Le Vésinet change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "Le Grand Lac des Ibis", texte: "Le **Grand Lac des Ibis** est le plus vaste plan d’eau de la commune. Berges, pain jeté aux canards et massifs : rats et surmulots y trouvent eau et nourriture, puis gagnent les jardins voisins. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/le-vesinet/lac-des-ibis.jpg', alt: "Le Grand Lac des Ibis au Vésinet et ses berges arborées", legende: "Le **Grand Lac des Ibis** : berges et pain jeté.", credit: "Moonik", licence: "CC BY-SA 3.0", page: W + "Grand_Lac_des_Ibis_Le_V%C3%A9sinet_001.JPG" } },
+      { nom: "Le lac Supérieur", texte: "Le **lac Supérieur** alimente les rivières artificielles qui traversent les pelouses. Le rat suit ces cours d’eau et les canalisations qui les relient : les maisons riveraines surveillent regards et soupiraux.", photo: { src: '/villes/le-vesinet/lac-superieur.jpg', alt: "Le lac Supérieur du Vésinet entouré d’arbres", legende: "Le **lac Supérieur** : rivières artificielles et canalisations.", credit: "Moonik", licence: "CC BY-SA 3.0", page: W + "Lac_Sup%C3%A9rieur,_Le_V%C3%A9sinet_001.JPG" } },
+      { nom: "Le lac Inférieur", texte: "Le **lac Inférieur** borde des propriétés aux grands jardins. Composts, abris de jardin et tas de bois offrent des abris au surmulot : nous les inspectons avant de poser les postes.", photo: { src: '/villes/le-vesinet/lac-inferieur.jpg', alt: "Le lac Inférieur du Vésinet et sa végétation", legende: "Le **lac Inférieur** : jardins et abris.", credit: "Moonik", licence: "CC BY-SA 3.0", page: W + "Lac_Inf%C3%A9rieur_au_V%C3%A9sinet_002.JPG" } },
+      { nom: "Le temple", texte: "Autour du **temple**, le centre réunit commerces, restaurants et immeubles. Réserves, cours et locaux à poubelles : nous traitons avec le gérant ou le syndic, registre à l’appui.", photo: { src: '/villes/le-vesinet/temple.jpg', alt: "Le temple protestant du Vésinet", legende: "Le **centre** : commerces et immeubles.", credit: "Henry SALOMÉ", licence: "CC BY-SA 4.0", page: W + "Le_V%C3%A9sinet_Temple.jpg" } },
+      { nom: "Les villas", texte: "Les **villas** du Vésinet ont caves, sous-sols et vides sanitaires. La souris passe par un passage de tuyau, le rat par une canalisation fissurée : nous cherchons l’entrée avant de traiter. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/le-vesinet/villa.jpg', alt: "Une villa du Vésinet dans son jardin", legende: "Les **villas** : sous-sols et vides sanitaires.", credit: "Moonik", licence: "CC BY-SA 3.0", page: W + "House_in_Le_V%C3%A9sinet_012.JPG" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats au Vésinet (78110) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur au Vésinet (78110) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats dans le jardin d’une villa près des lacs", x: "Postes verrouillés, compost fermé." },
+      { t: "Des souris dans le sous-sol d’une maison", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Un restaurant du centre", x: "Plan de postes, registre et attestation." },
+      { t: "Les caves d’une résidence", x: "Traitement des parties communes avec le syndic." },
+      { t: "Un terrier sous un abri de jardin", x: "Galeries traitées, accès comblés." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi au Vésinet",
+    paras: [
+      "Au Vésinet, la **collecte des eaux usées** est assurée en **régie** par la communauté d’agglomération **Saint Germain Boucles de Seine**, qui en confie le transport à un délégataire avant que les effluents ne rejoignent les ouvrages du **SIAAP**, d’après l’observatoire public Sispea (données 2024). Les égouts où vit le surmulot relèvent donc de l’agglomération, et non de la commune.",
+      "Les lacs, les rivières artificielles et les pelouses sont des espaces publics : un rat vu sur une berge se signale à la mairie. Les jardins, sous-sols et caves des propriétés restent, eux, à la charge de leurs propriétaires et des syndics.",
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental des Yvelines** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Chatou](/deratisation/chatou), [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye), [Sartrouville](/deratisation/sartrouville). Toutes nos villes du département : [dératisation dans les Yvelines](/deratisation/yvelines).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation au Vésinet ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "Les lacs du Vésinet attirent-ils les rats ?", a: "L’eau et la nourriture laissée sur les berges les attirent : les jardins riverains ferment composts et abris, et surveillent les regards." },
+    { q: "Des rats dans mon jardin : faut-il traiter la maison ?", a: "Nous inspectons d’abord sous-sol, garage et vide sanitaire : ce sont les premières entrées." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Qui gère les égouts au Vésinet ?", a: "La communauté d’agglomération Saint Germain Boucles de Seine, en régie pour la collecte des eaux usées (Sispea, 2024)." },
+    { q: "Un rat sur la berge d’un lac : qui prévenir ?", a: "La mairie, l’espace étant public. Dans votre jardin, c’est au propriétaire d’agir." },
+    { q: "Le sous-sol de ma résidence est-il traité par l’agglomération ?", a: "Non : caves et parkings de copropriété sont des parties privées. Le syndic fait dératiser, et nous remettons un plan des postes et une attestation." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite au Vésinet ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo78('78650', "Le Vésinet"), insee78('78650', "Le Vésinet"),  wiki78("Le Vésinet", 'géographie, quartiers'), SISPEA78('78650', "Le Vésinet"), LOI_89, SPF_LEPTO],
+}
+
+// ── Gif-sur-Yvette (01/12/2026) ──
+REFONTE_DERATISATION['gif-sur-yvette'] = {
+  maj: '2026-12-01',
+  quiPaie: QUI_PAIE_91,
+  reglement: REGLEMENT_91,
+  accroche: "La rivière Yvette, le château de Button, l’église Saint-Rémi, le château du Val Fleury et les coteaux boisés de la vallée : à Gif-sur-Yvette, le rat suit le cours d’eau et les réseaux, la souris et le mulot gagnent les maisons des lisières. Nous traitons chaque quartier selon son bâti.",
+  societe: {
+    titre: "Société de dératisation à Gif-sur-Yvette (91190) : vallée de l’Yvette, coteaux boisés et plateaux",
+    paras: [
+      "Sur 11,60 km², Gif-sur-Yvette compte **22 544 habitants** (Insee, 2023), **10 668 ménages** et **11 632 logements** ; **55,8 %** des ménages sont propriétaires.",
+      "Selon Wikipédia, le centre se tient dans la **vallée de l’Yvette**, bordée de coteaux boisés, entre le plateau de Saclay au nord, agricole, et celui de Courtabœuf au sud, couvert de pavillons. L’altitude passe de 57 à 172 mètres : berges en bas, lisières sur les pentes.",
+      "Nos techniciens rejoignent Gif-sur-Yvette depuis Saint-Maurice par l’A86 et la N118. Notre **société de dératisation** intervient en **urgence**, le soir et le week-end, au même tarif ; le **traitement** commence par la recherche des accès.",
+      "Dans le département : [punaises de lit en Essonne](/punaises-de-lit/essonne), [souris dans l’Essonne](/souris/essonne) et [cafards dans l’Essonne](/cafards/essonne).",
+    ],
+  },
+  chiffres: [
+    { valeur: "22 544", texte: "habitants (Insee, 2023), code postal 91190.", source: insee91('91272', "Gif-sur-Yvette") },
+    { valeur: "55,8 %", texte: "des ménages sont propriétaires (Insee, 2023) : en maison, c’est au propriétaire de faire dératiser.", source: insee91('91272', "Gif-sur-Yvette") },
+    { valeur: "57 à 172 m", texte: "d’altitude (Wikipédia) : de la vallée de l’Yvette aux plateaux de Saclay et de Courtabœuf.", source: wiki91("Gif-sur-Yvette", "géographie") },
+    { valeur: "11 632", texte: "logements (Insee, 2023) : caves, sous-sols et jardins à protéger.", source: insee91('91272', "Gif-sur-Yvette") },
+  ],
+  quartiers: {
+    titre: "Où se cachent les rats à Gif-sur-Yvette : la ville quartier par quartier",
+    intro: "De quartier en quartier, Gif-sur-Yvette change de bâti : chaque secteur a ses points d’entrée et ses abris.",
+    zones: [
+      { nom: "La rivière Yvette", texte: "L’**Yvette** traverse la commune d’ouest en est. Le rat suit les berges et les canalisations qui s’y jettent : les maisons riveraines surveillent regards et soupiraux, surtout après une crue.", photo: { src: '/villes/gif-sur-yvette/yvette.jpg', alt: "La rivière Yvette entre ses berges arborées à Gif-sur-Yvette", legende: "L’**Yvette** : berges et canalisations.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Rivi%C3%A8re_Yvette_-_Gif-sur-Yvette_(FR91)_-_2026-01-17_-_3.jpg" } },
+      { nom: "Le château de Button", texte: "Le **château de Button** se dresse dans son parc. Les grands terrains arborés de la vallée offrent abris et nourriture aux rongeurs, qui gagnent à l’automne les garages et sous-sols voisins.", photo: { src: '/villes/gif-sur-yvette/chateau-button.jpg', alt: "Le château de Button à Gif-sur-Yvette", legende: "Le **château de Button** : parc et lisières.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_Button_-_Gif-sur-Yvette_(FR91)_-_2026-01-17_-_1.jpg" } },
+      { nom: "L’église Saint-Rémi", texte: "L’**église Saint-Rémi** marque le centre ancien. Maisons de bourg, caves voûtées et cours : la souris passe par les joints, le rat par les vieilles canalisations. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles).", photo: { src: '/villes/gif-sur-yvette/eglise-saint-remi.jpg', alt: "L’église Saint-Rémi de Gif-sur-Yvette", legende: "Le **centre ancien** : caves et joints.", credit: "Lionel Allorge", licence: "CC BY-SA 3.0", page: W + "%C3%89glise_Saint-R%C3%A9mi_de_Gif-sur-Yvette_1.jpg" } },
+      { nom: "Le château du Val Fleury", texte: "Le **château du Val Fleury** et son parc bordent l’Yvette. Pique-niques et pain jeté aux canards attirent rats et pigeons sur les pelouses. Voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats).", photo: { src: '/villes/gif-sur-yvette/val-fleury.jpg', alt: "Le château du Val Fleury à Gif-sur-Yvette", legende: "Le **Val Fleury** : parc et berges.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Ch%C3%A2teau_Val_Fleury_-_Gif-sur-Yvette_(FR91)_-_2026-01-17_-_1.jpg" } },
+      { nom: "Les coteaux de la vallée", texte: "Les **coteaux boisés** dominent la vallée. Les maisons des lisières reçoivent mulots et souris à l’automne, quand les nuits fraîchissent : vide sanitaire, garage et abri de jardin sont nos premiers contrôles.", photo: { src: '/villes/gif-sur-yvette/vallee.jpg', alt: "La vallée de l’Yvette et ses coteaux boisés à Gif-sur-Yvette", legende: "Les **coteaux** : maisons en lisière.", credit: "Christophe Jacquet", licence: "CC BY-SA 2.5", page: W + "Vall%C3%A9e_de_Chevreuse_%C3%A0_Gif-sur-Yvette.jpg" } },
+    ],
+  },
+  intervention: {
+    titre: "Intervention contre les rats à Gif-sur-Yvette (91190) : notre dératisation, pas à pas",
+    etapes: [
+      { t: 'Une photo, un prix', x: 'Envoyez une photo des crottes, des trous ou des dégâts : nous identifions le rongeur et donnons le prix avant de venir. Dès 120 € pour un appartement.' },
+      { t: 'Le diagnostic', x: 'Immeuble : caves, local à poubelles, gaines. Maison : jardin, abri, vide sanitaire, garage. Commerce : réserves et arrière-cour.' },
+      { t: 'Le dispositif', x: 'Postes d’appâtage verrouillés, pièges mécaniques ou connectés, ou [dératisation écologique](/services/deratisation-ecologique) avec le piège Ekomille, sans raticide.' },
+      { t: 'Rebouchage et suivi', x: 'Accès bouchés, grilles posées, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir les [prix d’une dératisation](/tarifs/deratisation).' },
+    ],
+  },
+  dératiseur: {
+    titre: "Dératiseur à Gif-sur-Yvette (91190) : les situations que nous traitons",
+    cas: [
+      { t: "Des rats au bord de l’Yvette", x: "Postes verrouillés, regards contrôlés." },
+      { t: "Des souris dans une maison des coteaux", x: "Pièges, passages de tuyaux rebouchés." },
+      { t: "Les caves d’une résidence de la Mérantaise", x: "Traitement des parties communes avec le bailleur." },
+      { t: "Un pavillon de Chevry", x: "Vide sanitaire et garage inspectés." },
+      { t: "Un restaurant du centre", x: "Plan de postes, registre et attestation." },
+    ],
+  },
+  mairie: {
+    titre: "Entreprise de dératisation, syndic, bailleur : qui fait quoi à Gif-sur-Yvette",
+    paras: [
+      "À Gif-sur-Yvette, la **collecte des eaux usées** est confiée par la **Communauté Paris-Saclay** à un délégataire, puis les effluents rejoignent les ouvrages du syndicat de la vallée de l’Yvette (**SIAHVY**), d’après l’observatoire public Sispea (données 2025). La Communauté exerce la compétence assainissement depuis le 1er janvier 2020.",
+      "En juin 2026, Paris-Saclay a lancé un marché de **maîtrise des populations de rongeurs** dans ses réseaux d’assainissement et ses bâtiments communautaires, en deux lots et pour quatre ans. La dératisation des caves, parkings et jardins privés reste à la charge des propriétaires, bailleurs et syndics.",
+      'La commune agit sur l’espace public ; le **règlement sanitaire départemental de l’Essonne** fixe les règles d’hygiène des immeubles. À l’intérieur d’une propriété, c’est au propriétaire, au syndic ou au bailleur de faire intervenir une entreprise de dératisation.',
+      "Nous intervenons aussi tout autour : [Palaiseau](/deratisation/palaiseau), [Massy](/deratisation/massy), [Guyancourt](/deratisation/guyancourt). Toutes nos villes du département : [dératisation dans l’Essonne](/deratisation/essonne).",
+    ],
+  },
+  faq: [
+    { q: "Combien coûte une dératisation à Gif-sur-Yvette ?", a: "[À partir de 120 € TTC](/tarifs/deratisation) pour un appartement. Maison, immeuble ou commerce : devis gratuit avant l’intervention. Garantie 1 an." },
+    { q: "L’Yvette amène-t-elle des rats à Gif-sur-Yvette ?", a: "Le rat suit les cours d’eau et les canalisations : caves et regards riverains sont à surveiller." },
+    { q: "Des mulots dans ma maison en lisière de bois : que faire ?", a: "Pièges dans le sous-sol et le garage, puis rebouchage des passages de tuyaux et des aérations." },
+    { q: "Je suis locataire : qui paie ?", a: "Le bailleur, tenu de fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, photos à l’appui." },
+    { q: "Qui dératise les égouts à Gif-sur-Yvette ?", a: "La Communauté Paris-Saclay, compétente en assainissement, qui a lancé en 2026 un marché de maîtrise des rongeurs dans ses réseaux." },
+    { q: "Un rat sort d’une bouche d’égout dans ma rue : qui appeler ?", a: "La mairie et le service assainissement de Paris-Saclay pour le réseau public ; dans votre propriété, c’est au propriétaire ou au syndic d’agir." },
+    { q: "Ma maison est sur les coteaux : pourquoi des souris à l’automne ?", a: "Quand les nuits fraîchissent, souris et mulots quittent les bois pour les sous-sols : rebouchez aérations et passages de tuyaux." },
+    { q: "Peut-on dératiser sans poison ?", a: "Oui : pièges mécaniques, [piège Ekomille sans raticide](/services/deratisation-ecologique) et rebouchage des accès." },
+    { q: "Rat ou souris : comment savoir ?", a: "Les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) mesurent 1 à 2 cm, celles de souris quelques millimètres. Une photo suffit." },
+    { q: "Qui paie la dératisation d’une cave en copropriété ?", a: "Le syndic : caves et locaux à poubelles sont des parties communes. Prévenez-le par écrit, photos à l’appui." },
+    { q: "Intervenez-vous vite à Gif-sur-Yvette ?", a: "Oui, 7j/7 depuis Saint-Maurice, sans majoration la nuit, le week-end ni les jours fériés." },
+  ],
+  sources: [geo91('91272', "Gif-sur-Yvette"), insee91('91272', "Gif-sur-Yvette"),  wiki91("Gif-sur-Yvette", 'géographie, quartiers'), SISPEA91('91272', "Gif-sur-Yvette"), AO_SACLAY91, LOI_89, SPF_LEPTO],
+}
