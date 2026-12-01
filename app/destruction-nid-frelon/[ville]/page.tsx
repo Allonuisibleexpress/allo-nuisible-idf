@@ -3,6 +3,7 @@ import DepartementServicePage, { metaDep } from '@/components/DepartementService
 import { DEP_SLUGS, estDep } from '@/lib/departements-services'
 import VilleServicePage, { metaVille } from '@/components/VilleServicePage'
 import { VILLES_FRELONS, CONFIG_FRELONS, frelonsIndexee, getVilleFrelons } from '@/lib/villes-frelons'
+import { refonteFrelons } from '@/lib/refonte-frelons'
 
 export const dynamicParams = false
 
@@ -23,5 +24,5 @@ export default function FrelonsVillePage({ params }: { params: { ville: string }
   if (estDep(params.ville)) return <DepartementServicePage s="frelons" d={params.ville} />
   const v = getVilleFrelons(params.ville)
   if (!v) notFound()
-  return <VilleServicePage v={v} villes={VILLES_FRELONS} c={CONFIG_FRELONS} />
+  return <VilleServicePage v={v} villes={VILLES_FRELONS} c={CONFIG_FRELONS} r={refonteFrelons(v.slug)} />
 }

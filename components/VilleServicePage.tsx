@@ -39,6 +39,10 @@ import { LOCAL_POLE_FAMILLES } from '@/lib/local-pole-familles'
 import PhotoNuisibleVille from '@/components/PhotoNuisibleVille'
 import type { Famille } from '@/lib/pole-saint-maurice'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
+// 01/12/2026 : contenu écrit à la main par ville (frelons d'abord), mêmes composants que la refonte punaises de lit
+import type { RefontePun } from '@/lib/refonte-punaises'
+import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal, PunBloc, PunEssentielVille, PunAttenteVille } from '@/components/RefontePunaises'
+import { enrichi } from '@/components/ArticleService'
 
 // Page « [service] à [ville] » commune aux cocons locaux (cafards, souris…).
 // Même structure que /punaises-de-lit/[ville] : En bref (GEO), contexte, méthodes, guides, FAQ, E-E-A-T, maillage.
@@ -136,7 +140,8 @@ function inline(text: string) {
   return out
 }
 
-export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: Ville[]; c: VilleServiceConfig }) {
+export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes: Ville[]; c: VilleServiceConfig; r?: RefontePun }) {
+  const brut = (t: string) => t.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
   const url = `${SITE_URL}${c.basePath}/${v.slug}`
   const filDep = filDepartement(c.basePath, v.code)
   // Maillage (12/11/2026) : les 16 villes les plus proches pour ce nuisible, 20 liens reçus minimum par page
@@ -171,10 +176,10 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
   const poolFaq = ap ? tourne(ap.faqPool, melange(hv + 17) % ap.faqPool.length).slice(0, 4) : []
   const faqBase = [v.faq[0], ...(v.faqPlus ?? []), ...[...generales.slice(d), ...generales.slice(0, d)].slice(0, 2), ...poolFaq, saisonVille(profilFaq.famille, v.slug)]
   // 18/11/2026 : au moins 8 questions, complétées par des questions locales (lib/faq-locale.ts)
-  const faq = [...faqBase, ...faqLocaleFamille(v, profilFaq.famille, profilFaq.tarifs, faqBase)]
+  const faq = r ? r.faq : [...faqBase, ...faqLocaleFamille(v, profilFaq.famille, profilFaq.tarifs, faqBase)]
   const db = rang % Math.max(1, c.enBref.length)
   const enBref = [`Intervention ${v.a} (${v.departement}, ${v.code}) et dans les communes voisines : ${v.proches.slice(0, 4).join(', ')}.`, ...[...c.enBref.slice(db), ...c.enBref.slice(0, db)].slice(0, 3)]
-  const maj = new Date(c.maj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+  const maj = new Date(r?.maj ?? c.maj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -191,7 +196,7 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
       },
       {
         '@type': 'FAQPage',
-        mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: brut(f.a) } })),
       },
       {
         '@type': 'BreadcrumbList',
@@ -213,7 +218,7 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
         <HeroVille slug={v.slug} nom={v.nom} a={v.a} titre={profil.heroTitre}
           fil={{ href: c.pilier.href, label: c.pilier.label }} dep={filDep}
           prix={profil.prix} prixNote={profil.prixNote} garantie={c.garantie}
-          accroche={`${phraseDistance(v.slug, v.nom)} ${profil.accroches[rang % profil.accroches.length]}`} />
+          accroche={r ? r.accroche : `${phraseDistance(v.slug, v.nom)} ${profil.accroches[rang % profil.accroches.length]}`} />
         {CHANTIERS_VILLE[sl]?.[v.slug] ? (
           <MiniaturesChantier a={v.a} ancre="#chantier-en-images" photos={CHANTIERS_VILLE[sl][v.slug].photos} />
         ) : (
@@ -248,6 +253,14 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
 
         <BandeauDevis slug={v.slug} mot={MOT_DEVIS[sl]} a={v.a} prix={premierPrix(c.enBref) ?? PRIX_DEPART[sl] ?? null} />
 
+        {r ? (
+          <>
+            <PunEssentielVille r={r} />
+            <PunSociete r={r} />
+            <PunQuartiers r={r} />
+            <PunLocal r={r} />
+          </>
+        ) : (<>
         {/* ── CONTEXTE LOCAL ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto text-center">
@@ -270,6 +283,7 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
         <ContexteLocal slug={v.slug} service={serviceLocal(c.pilier.href)} a={v.a} />
         <PhotoNuisibleVille basePath={c.basePath} a={v.a} />
         <LocalVille slug={v.slug} base={c.basePath} nom={v.nom} titre={c.localTitre ? c.localTitre(v.a, v.nom) : `${c.titre} ${v.a} : ce qui est propre à ${v.nom}`} paras={[...(c.local?.[v.slug] ?? []), ...(LOCAL_POLE_FAMILLES[c.basePath]?.[v.slug] ?? []), ...(c.fiche && (c.local?.[v.slug]?.length ?? 0) < 10 ? c.fiche(v, autres) : [])]} />
+        </>)}
         {sl === 'puces' && <PucesBloc1 slug={v.slug} a={v.a} nom={v.nom} />}
 
         {/* Rats aussi ? page dératisation de la même ville */}
@@ -285,19 +299,38 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
         )}
 
         {/* Avis Google d'un client de cette ville pour ce nuisible, s'il y en a un */}
-        <SituationsVille famille={profil.famille} slug={v.slug} a={v.a} />
+        {r?.blocs ? (
+          <>
+            <PunIntervention r={r} />
+            <PunBloc b={r.blocs.methodes} sur="Le bon traitement" />
+            <PunCas r={r} />
+            <PunBloc b={r.blocs.pourquoi} sur="Nos engagements" bg="#0d0d0d" />
+            <PunAttenteVille r={r} />
+          </>
+        ) : (
+          <>
+            <SituationsVille famille={profil.famille} slug={v.slug} a={v.a} />
+            <EtapesVille slug={v.slug} a={v.a} titre={profil.etapesTitre(v.a)} etapes={profil.etapes} />
+          </>
+        )}
 
-        <EtapesVille slug={v.slug} a={v.a} titre={profil.etapesTitre(v.a)} etapes={profil.etapes} />
-
-        <TarifsVille titre={`${profil.tarifsTitre(v.a)}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''}${(premierPrix(c.enBref) ?? PRIX_DEPART[sl]) ? ` : dès ${premierPrix(c.enBref) ?? PRIX_DEPART[sl]}` : ''}`} intro={profil.tarifsIntro} lignes={profil.tarifs}
+        <TarifsVille titre={`${profil.tarifsTitre(v.a)}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''}${(premierPrix(c.enBref) ?? PRIX_DEPART[sl]) ? ` : dès ${premierPrix(c.enBref) ?? PRIX_DEPART[sl]}` : ''}`} intro={r?.blocs ? r.blocs.tarifsIntro : profil.tarifsIntro} lignes={profil.tarifs}
           note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur nos traitements, devis gratuit.`} />
 
         {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés, 3 versions par paragraphe) */}
-        {familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
+        {r?.blocs ? <PunBloc b={r.blocs.urgence} sur="Urgence guêpes et frelons" bg="#0d0d0d" /> : familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
         {avisLocaux.length > 0 && <AvisGoogle ordre={avisLocaux} />}
         <AvisDefilants depart={rang + 3} />
         <GalerieChantiersVille famille={profil.famille} slug={v.slug} a={v.a} />
 
+        {r?.blocs ? (
+          <>
+            <PunBloc b={r.blocs.garantie} sur="Garantie" />
+            <PunBloc b={r.blocs.pros} sur="Professionnels" bg="#0d0d0d" />
+            <PunBloc b={r.blocs.prevention} sur="Prévention" />
+            <PunQuiPaie r={r} />
+          </>
+        ) : (<>
         {/* ── CONTENU DÉTAILLÉ ── */}
         {sections && (
           <section className="py-14 md:py-20 px-4" style={{ background: '#0a0a0a' }}>
@@ -460,6 +493,8 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
           </>
         )}
 
+        </>)}
+
         {sl === 'puces' && <PucesBloc2 slug={v.slug} a={v.a} nom={v.nom} />}
 
         {/* ── GUIDES ── */}
@@ -483,7 +518,11 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
           </div>
         </section>
 
-        <ContactMairie slug={v.slug} service={serviceLocal(c.pilier.href)} a={v.a} />
+        {r?.blocs ? (
+          <section className="py-10 px-4" style={{ background: '#080808' }}>
+            <p className="max-w-3xl mx-auto text-center text-white/75 leading-relaxed">{enrichi(r.blocs.mairieNote)}</p>
+          </section>
+        ) : <ContactMairie slug={v.slug} service={serviceLocal(c.pilier.href)} a={v.a} />}
 
         {/* ── FAQ ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#111' }}>
@@ -495,8 +534,8 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
                   <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">
                     {f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
                   </summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{f.a}</p>
-                  <FaqLien q={f.q} a={f.a} ctx={{ page: `${c.basePath}/${v.slug}`, base: c.basePath, slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
+                  <p className="text-white/65 text-sm leading-relaxed mt-3">{r ? enrichi(f.a) : f.a}</p>
+                  <FaqLien q={f.q} a={brut(f.a)} ctx={{ page: `${c.basePath}/${v.slug}`, base: c.basePath, slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
                 </details>
               ))}
             </div>
@@ -515,7 +554,7 @@ export default function VilleServicePage({ v, villes, c }: { v: Ville; villes: V
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
             <ul className="space-y-1">
-              {c.sources.map((s) => (
+              {[...(r?.sources ?? []), ...c.sources].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
                 </li>
