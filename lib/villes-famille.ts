@@ -94,6 +94,7 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
   // 30/11/2026 (« fais ça pour toutes les pages ») : 3 autres arrondissements de Paris en rotation sur chaque page hors Paris
   const du75 = code === '75' ? [] : tourner(avecKm.filter((v) => v.code === '75' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), '75' + basePath + slug, 3)
   du75.forEach((v) => pris.add(v.slug))
-  const autres = tourner(avecKm.filter((v) => !['75', '92', '93', '94'].includes(v.code) && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 3)
+  // 01/12/2026 (bilan : grande couronne à 40-49 liens entrants contre 55-80 dans le 94) : 8 villes de grande couronne en rotation au lieu de 3
+  const autres = tourner(avecKm.filter((v) => !['75', '92', '93', '94'].includes(v.code) && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 8)
   return [...proches, ...du92, ...du93, ...du75, ...autres]
 }
