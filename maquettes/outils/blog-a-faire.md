@@ -22,13 +22,14 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 28/11 fourmis-dans-la-cuisine-se-debarrasser (Fourmis dans la cuisine : s'en débarrasser)
 - [x] 28/11 fourmis-volantes-maison (Fourmis volantes dans la maison)
 - [x] 28/11 puces-maison-sans-animal (Puces dans la maison sans animal)
+- [x] 29/11 punaises-de-lit-reviennent-apres-traitement (Pourquoi les punaises de lit reviennent après un traitement)
+- [x] 29/11 taches-noires-draps-punaises-de-lit (Taches noires sur les draps : punaises de lit ?)
+- [x] 30/11 punaises-de-lit-hotel-que-faire (Punaises de lit à l'hôtel : que faire ?)
+- [x] 30/11 punaises-de-lit-canape (Punaises de lit dans le canapé)
+- [x] 30/11 moucherons-cuisine, invasion-de-mouches-maison, araignee-vampire-nosferatu-dangereuse, araignee-violoniste-france, insecte-noir-maison, insecte-marron-maison (fichier app/blog/articles-insectes-araignees.ts)
+- [x] 01/12 crottes-de-rat-ou-de-souris-reconnaitre (Crottes de rat ou de souris : les reconnaître)
+- [x] 01/12 rats-cave-immeuble (Rats dans la cave d'un immeuble)
 ## À faire (priorité haute)
-- [ ] Pourquoi les punaises de lit reviennent après un traitement
-- [ ] Taches noires sur les draps : punaises de lit ?
-- [ ] Punaises de lit à l'hôtel : que faire ?
-- [ ] Punaises de lit dans le canapé
-- [ ] Crottes de rat ou de souris : les reconnaître (lien vers le composant « crottes »)
-- [ ] Rats dans la cave d'un immeuble
 - [ ] Rats dans le local à poubelles
 - [ ] Dératisation obligatoire : ce que dit le règlement sanitaire
 - [ ] Dératisation : combien de temps pour un résultat ?
@@ -53,4 +54,3 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [ ] Déménagement : ne pas emmener les nuisibles
 - [ ] Mites alimentaires ou mites des vêtements : la différence
 - [ ] Poisson d'argent dans la maison
-- [ ] Moucherons dans la cuisine
