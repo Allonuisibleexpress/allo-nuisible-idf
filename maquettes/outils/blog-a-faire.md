@@ -29,9 +29,9 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 30/11 moucherons-cuisine, invasion-de-mouches-maison, araignee-vampire-nosferatu-dangereuse, araignee-violoniste-france, insecte-noir-maison, insecte-marron-maison (fichier app/blog/articles-insectes-araignees.ts)
 - [x] 01/12 crottes-de-rat-ou-de-souris-reconnaitre (Crottes de rat ou de souris : les reconnaître)
 - [x] 01/12 rats-cave-immeuble (Rats dans la cave d'un immeuble)
+- [x] 02/12 rats-local-poubelles (Rats dans le local à poubelles)
+- [x] 02/12 deratisation-obligatoire-reglement-sanitaire (Dératisation obligatoire : ce que dit le règlement sanitaire)
 ## À faire (priorité haute)
-- [ ] Rats dans le local à poubelles
-- [ ] Dératisation obligatoire : ce que dit le règlement sanitaire
 - [ ] Dératisation : combien de temps pour un résultat ?
 - [ ] Ultrasons anti-rongeurs : est-ce efficace ?
 - [ ] Raticide et chien ou chat : les risques
