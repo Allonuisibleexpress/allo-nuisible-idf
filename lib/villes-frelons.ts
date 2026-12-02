@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'la-queue-en-brie',
   'le-plessis-trevise',
   'chennevieres-sur-marne',
   'villiers-sur-marne',
@@ -382,6 +383,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques au Plessis-Trévise, depuis notre base de Saint-Maurice."],
     ["Villiers-sur-Marne", "Chennevières-sur-Marne", "Champigny-sur-Marne", "Pontault-Combault"],
     { q: "Intervenez-vous au Plessis-Trévise le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('la-queue-en-brie', "La Queue-en-Brie", "à La Queue-en-Brie", '/zones/val-de-marne/la-queue-en-brie',
+    "Nid de frelons ou guêpes à La Queue-en-Brie (94510)",
+    "La Queue-en-Brie : destruction de nids de guêpes et de frelons, de la forêt de Notre-Dame au Morbras. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à La Queue-en-Brie, depuis notre base de Saint-Maurice."],
+    ["Chennevières-sur-Marne", "Le Plessis-Trévise", "Sucy-en-Brie", "Pontault-Combault"],
+    { q: "Intervenez-vous à La Queue-en-Brie le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
