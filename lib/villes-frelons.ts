@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'le-plessis-trevise',
   'chennevieres-sur-marne',
   'villiers-sur-marne',
   'bry-sur-marne',
@@ -375,6 +376,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Chennevières-sur-Marne, depuis notre base de Saint-Maurice."],
     ["Champigny-sur-Marne", "Saint-Maur-des-Fossés", "Sucy-en-Brie", "Le Plessis-Trévise"],
     { q: "Intervenez-vous à Chennevières-sur-Marne le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('le-plessis-trevise', "Le Plessis-Trévise", "au Plessis-Trévise", '/zones/val-de-marne/le-plessis-trevise',
+    "Nid de frelons ou guêpes au Plessis-Trévise (94420)",
+    "Le Plessis-Trévise : destruction de nids de guêpes et de frelons, des parcs aux haies des villas. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques au Plessis-Trévise, depuis notre base de Saint-Maurice."],
+    ["Villiers-sur-Marne", "Chennevières-sur-Marne", "Champigny-sur-Marne", "Pontault-Combault"],
+    { q: "Intervenez-vous au Plessis-Trévise le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
