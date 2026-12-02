@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'chennevieres-sur-marne',
   'villiers-sur-marne',
   'bry-sur-marne',
   'sucy-en-brie',
@@ -368,6 +369,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Villiers-sur-Marne, depuis notre base de Saint-Maurice."],
     ["Bry-sur-Marne", "Champigny-sur-Marne", "Le Plessis-Trévise", "Chennevières-sur-Marne"],
     { q: "Intervenez-vous à Villiers-sur-Marne le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('chennevieres-sur-marne', "Chennevières-sur-Marne", "à Chennevières-sur-Marne", '/zones/val-de-marne/chennevieres-sur-marne',
+    "Nid de frelons ou guêpes à Chennevières-sur-Marne (94430)",
+    "Chennevières-sur-Marne : destruction de nids de guêpes et de frelons, des bords de Marne au plateau des Bordes. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Chennevières-sur-Marne, depuis notre base de Saint-Maurice."],
+    ["Champigny-sur-Marne", "Saint-Maur-des-Fossés", "Sucy-en-Brie", "Le Plessis-Trévise"],
+    { q: "Intervenez-vous à Chennevières-sur-Marne le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
