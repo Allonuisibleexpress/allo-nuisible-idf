@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'chevilly-larue',
   'rungis',
   'ablon-sur-seine',
   'villeneuve-le-roi',
@@ -487,6 +488,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Rungis, depuis notre base de Saint-Maurice."],
     ["Thiais", "Orly", "Choisy-le-Roi", "Villejuif"],
     { q: "Intervenez-vous à Rungis le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('chevilly-larue', "Chevilly-Larue", "à Chevilly-Larue", '/zones/val-de-marne/chevilly-larue',
+    "Nid de frelons ou guêpes à Chevilly-Larue (94550)",
+    "Chevilly-Larue : destruction de nids de guêpes et de frelons, du bourg au parc du Petit-le-Roy. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Chevilly-Larue, depuis notre base de Saint-Maurice."],
+    ["Thiais", "Villejuif", "Vitry-sur-Seine", "Rungis"],
+    { q: "Intervenez-vous à Chevilly-Larue le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
