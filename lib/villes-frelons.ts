@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'santeny',
   'noiseau',
   'ormesson-sur-marne',
   'la-queue-en-brie',
@@ -403,6 +404,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Noiseau, depuis notre base de Saint-Maurice."],
     ["Ormesson-sur-Marne", "La Queue-en-Brie", "Sucy-en-Brie", "Chennevières-sur-Marne"],
     { q: "Intervenez-vous à Noiseau le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('santeny', "Santeny", "à Santeny", '/zones/val-de-marne/santeny',
+    "Nid de frelons ou guêpes à Santeny (94440)",
+    "Santeny : destruction de nids de guêpes et de frelons, de la forêt Notre-Dame au Réveillon. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Santeny, depuis notre base de Saint-Maurice."],
+    ["Sucy-en-Brie", "La Queue-en-Brie", "Noiseau", "Ormesson-sur-Marne"],
+    { q: "Intervenez-vous à Santeny le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
