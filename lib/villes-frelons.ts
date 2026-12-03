@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'rungis',
   'ablon-sur-seine',
   'villeneuve-le-roi',
   'villeneuve-saint-georges',
@@ -480,6 +481,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Ablon-sur-Seine, depuis notre base de Saint-Maurice."],
     ["Villeneuve-le-Roi", "Orly", "Villeneuve-Saint-Georges", "Choisy-le-Roi"],
     { q: "Intervenez-vous à Ablon-sur-Seine le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('rungis', "Rungis", "à Rungis", '/zones/val-de-marne/rungis',
+    "Nid de frelons ou guêpes à Rungis (94150)",
+    "Rungis : destruction de nids de guêpes et de frelons, du vieux village aux entrepôts et hôtels. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Rungis, depuis notre base de Saint-Maurice."],
+    ["Thiais", "Orly", "Choisy-le-Roi", "Villejuif"],
+    { q: "Intervenez-vous à Rungis le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
