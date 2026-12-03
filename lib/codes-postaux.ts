@@ -43,7 +43,7 @@ export const CODES_POSTAUX: Record<string, string[]> = {
   'maisons-alfort': ["94700"],
   'maisons-laffitte': ["78600"],
   'mandres-les-roses': ["94520"],
-  'marolles-en-brie': ["77120"],
+  'marolles-en-brie': ["94440"],
   'meudon': ["92190", "92360"],
   'montrouge': ["92120"],
   'nanterre': ["92000"],

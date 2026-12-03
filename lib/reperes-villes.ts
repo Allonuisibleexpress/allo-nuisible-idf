@@ -43,7 +43,7 @@ export const REPERES: Record<string, { population: number; km: number }> = {
   'maisons-alfort': { population: 56799, km: 1.8 },
   'maisons-laffitte': { population: 23093, km: 25.8 },
   'mandres-les-roses': { population: 4922, km: 14.6 },
-  'marolles-en-brie': { population: 412, km: 53.1 },
+  'marolles-en-brie': { population: 4781, km: 12.0 },
   'meudon': { population: 46334, km: 15.7 },
   'montrouge': { population: 46324, km: 9.2 },
   'nanterre': { population: 97783, km: 19.7 },
