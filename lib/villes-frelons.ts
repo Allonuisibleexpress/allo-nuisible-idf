@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'valenton',
   'limeil-brevannes',
   'boissy-saint-leger',
   'marolles-en-brie',
@@ -452,6 +453,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Limeil-Brévannes, depuis notre base de Saint-Maurice."],
     ["Créteil", "Sucy-en-Brie", "Boissy-Saint-Léger", "Villecresnes"],
     { q: "Intervenez-vous à Limeil-Brévannes le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('valenton', "Valenton", "à Valenton", '/zones/val-de-marne/valenton',
+    "Nid de frelons ou guêpes à Valenton (94460)",
+    "Valenton : destruction de nids de guêpes et de frelons, des pavillons du Coteau aux résidences du Val Pompadour. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Valenton, depuis notre base de Saint-Maurice."],
+    ["Créteil", "Limeil-Brévannes", "Boissy-Saint-Léger", "Sucy-en-Brie"],
+    { q: "Intervenez-vous à Valenton le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
