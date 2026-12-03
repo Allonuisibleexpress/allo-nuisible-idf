@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'noiseau',
   'ormesson-sur-marne',
   'la-queue-en-brie',
   'le-plessis-trevise',
@@ -396,6 +397,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Ormesson-sur-Marne, depuis notre base de Saint-Maurice."],
     ["Chennevières-sur-Marne", "La Queue-en-Brie", "Sucy-en-Brie", "Noiseau"],
     { q: "Intervenez-vous à Ormesson-sur-Marne le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('noiseau', "Noiseau", "à Noiseau", '/zones/val-de-marne/noiseau',
+    "Nid de frelons ou guêpes à Noiseau (94880)",
+    "Noiseau : destruction de nids de guêpes et de frelons, des champs du plateau au bois Notre-Dame. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Noiseau, depuis notre base de Saint-Maurice."],
+    ["Ormesson-sur-Marne", "La Queue-en-Brie", "Sucy-en-Brie", "Chennevières-sur-Marne"],
+    { q: "Intervenez-vous à Noiseau le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
