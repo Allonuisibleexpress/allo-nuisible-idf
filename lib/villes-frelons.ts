@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'villeneuve-saint-georges',
   'valenton',
   'limeil-brevannes',
   'boissy-saint-leger',
@@ -459,6 +460,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Valenton, depuis notre base de Saint-Maurice."],
     ["Créteil", "Limeil-Brévannes", "Boissy-Saint-Léger", "Sucy-en-Brie"],
     { q: "Intervenez-vous à Valenton le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('villeneuve-saint-georges', "Villeneuve-Saint-Georges", "à Villeneuve-Saint-Georges", '/zones/val-de-marne/villeneuve-saint-georges',
+    "Nid de frelons ou guêpes à Villeneuve-Saint-Georges (94190)",
+    "Villeneuve-Saint-Georges : destruction de nids de guêpes et de frelons, des bords de l’Yerres aux résidences du plateau. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Villeneuve-Saint-Georges, depuis notre base de Saint-Maurice."],
+    ["Valenton", "Limeil-Brévannes", "Choisy-le-Roi", "Orly"],
+    { q: "Intervenez-vous à Villeneuve-Saint-Georges le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
