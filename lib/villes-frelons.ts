@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'villecresnes',
   'santeny',
   'noiseau',
   'ormesson-sur-marne',
@@ -410,6 +411,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Santeny, depuis notre base de Saint-Maurice."],
     ["Sucy-en-Brie", "La Queue-en-Brie", "Noiseau", "Ormesson-sur-Marne"],
     { q: "Intervenez-vous à Santeny le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('villecresnes', "Villecresnes", "à Villecresnes", '/zones/val-de-marne/villecresnes',
+    "Nid de frelons ou guêpes à Villecresnes (94440)",
+    "Villecresnes : destruction de nids de guêpes et de frelons, du Réveillon au bois Prie-Dieu. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Villecresnes, depuis notre base de Saint-Maurice."],
+    ["Santeny", "Sucy-en-Brie", "Noiseau", "La Queue-en-Brie"],
+    { q: "Intervenez-vous à Villecresnes le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
