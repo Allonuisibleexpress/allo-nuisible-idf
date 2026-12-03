@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'perigny',
   'mandres-les-roses',
   'villecresnes',
   'santeny',
@@ -424,6 +425,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Mandres-les-Roses, depuis notre base de Saint-Maurice."],
     ["Villecresnes", "Santeny", "Sucy-en-Brie", "Noiseau"],
     { q: "Intervenez-vous à Mandres-les-Roses le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('perigny', "Périgny", "à Périgny", '/zones/val-de-marne/perigny',
+    "Nid de frelons ou guêpes à Périgny (94520)",
+    "Périgny-sur-Yerres : destruction de nids de guêpes et de frelons, des vergers à la boucle de l’Yerres. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Périgny, depuis notre base de Saint-Maurice."],
+    ["Mandres-les-Roses", "Santeny", "Villecresnes", "Sucy-en-Brie"],
+    { q: "Intervenez-vous à Périgny le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
