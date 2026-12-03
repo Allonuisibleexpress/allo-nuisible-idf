@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'villeneuve-le-roi',
   'villeneuve-saint-georges',
   'valenton',
   'limeil-brevannes',
@@ -466,6 +467,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Villeneuve-Saint-Georges, depuis notre base de Saint-Maurice."],
     ["Valenton", "Limeil-Brévannes", "Choisy-le-Roi", "Orly"],
     { q: "Intervenez-vous à Villeneuve-Saint-Georges le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('villeneuve-le-roi', "Villeneuve-le-Roi", "à Villeneuve-le-Roi", '/zones/val-de-marne/villeneuve-le-roi',
+    "Nid de frelons ou guêpes à Villeneuve-le-Roi (94290)",
+    "Villeneuve-le-Roi : destruction de nids de guêpes et de frelons, des jardins du Haut-Pays aux darses de la Seine. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Villeneuve-le-Roi, depuis notre base de Saint-Maurice."],
+    ["Orly", "Choisy-le-Roi", "Villeneuve-Saint-Georges", "Valenton"],
+    { q: "Intervenez-vous à Villeneuve-le-Roi le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
