@@ -31,9 +31,9 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 01/12 rats-cave-immeuble (Rats dans la cave d'un immeuble)
 - [x] 02/12 rats-local-poubelles (Rats dans le local à poubelles)
 - [x] 02/12 deratisation-obligatoire-reglement-sanitaire (Dératisation obligatoire : ce que dit le règlement sanitaire)
+- [x] 03/12 deratisation-combien-de-temps-resultat (Dératisation : combien de temps pour un résultat ?)
+- [x] 03/12 ultrasons-anti-rongeurs-efficaces (Ultrasons anti-rongeurs : est-ce efficace ?)
 ## À faire (priorité haute)
-- [ ] Dératisation : combien de temps pour un résultat ?
-- [ ] Ultrasons anti-rongeurs : est-ce efficace ?
 - [ ] Raticide et chien ou chat : les risques
 - [ ] Souris dans les murs et les cloisons
 - [ ] Où poser un piège à souris
