@@ -21,6 +21,8 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'melun', 'pontault-combault', 'savigny-le-temple', 'bussy-saint-georges', 'champs-sur-marne', 'villeparisis',
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
+  // 04/12 : Hauts-de-Seine
+  'montrouge',
   // 02/12 : nouvelles villes du 94
   'bonneuil-sur-marne',
   'le-kremlin-bicetre',
@@ -198,6 +200,7 @@ type Dep = { code: string; departement: string; zoneHref: string }
 const D91: Dep = { code: '91', departement: 'Essonne', zoneHref: '/zones/essonne' }
 const D77: Dep = { code: '77', departement: 'Seine-et-Marne', zoneHref: '/zones/seine-et-marne' }
 const D78: Dep = { code: '78', departement: 'Yvelines', zoneHref: '/zones/yvelines' }
+const D92: Dep = { code: '92', departement: 'Hauts-de-Seine', zoneHref: '/zones/hauts-de-seine' }
 const vg = (slug: string, nom: string, a: string, dep: Dep, description: string, contexte: string[], proches: string[], faq: { q: string; a: string }): VilleFrelons => ({
   slug, nom, a, ...dep,
   title: `Nid de frelons ou guêpes ${a} (${dep.code})`,
@@ -543,6 +546,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Bonneuil-sur-Marne, depuis notre base de Saint-Maurice."],
     ["Créteil", "Saint-Maur-des-Fossés", "Sucy-en-Brie", "Valenton"],
     { q: "Intervenez-vous à Bonneuil-sur-Marne le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  { ...vg('montrouge', "Montrouge", "à Montrouge", D92,
+    "Montrouge : destruction de nids de guêpes et de frelons, des squares au beffroi. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Montrouge, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
+    ["Gentilly", "Arcueil", "Bagneux", "Malakoff"],
+    { q: "Intervenez-vous à Montrouge le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Montrouge (92120)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
