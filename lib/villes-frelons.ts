@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 02/12 : nouvelles villes du 94
+  'bonneuil-sur-marne',
   'le-kremlin-bicetre',
   'gentilly',
   'arcueil',
@@ -536,6 +537,12 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques au Kremlin-Bicêtre, depuis notre base de Saint-Maurice."],
     ["Gentilly", "Villejuif", "Ivry-sur-Seine", "Vitry-sur-Seine"],
     { q: "Intervenez-vous au Kremlin-Bicêtre le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
+  v('bonneuil-sur-marne', "Bonneuil-sur-Marne", "à Bonneuil-sur-Marne", '/zones/val-de-marne/bonneuil-sur-marne',
+    "Nid de frelons ou guêpes à Bonneuil-sur-Marne (94380)",
+    "Bonneuil-sur-Marne : destruction de nids de guêpes et de frelons, du port au parc du Rancy. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Bonneuil-sur-Marne, depuis notre base de Saint-Maurice."],
+    ["Créteil", "Saint-Maur-des-Fossés", "Sucy-en-Brie", "Valenton"],
+    { q: "Intervenez-vous à Bonneuil-sur-Marne le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }),
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
