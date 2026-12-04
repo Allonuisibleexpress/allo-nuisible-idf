@@ -24,6 +24,7 @@ import { voisinesGaranties } from '@/lib/centres-villes'
 import { premierePhrase } from '@/lib/maillage'
 import { fichePunaises } from '@/lib/fiche-nuisible'
 import CryoPunaisesLien from '@/components/CryoPunaisesLien'
+import CryoParis16Lien, { VOISINES_PARIS_16 } from '@/components/CryoParis16Lien'
 import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import { avecPrix } from '@/components/PrixGros'
@@ -221,6 +222,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
           )
         })()}
 
+        {(v.slug.startsWith('paris-') || VOISINES_PARIS_16.includes(v.slug)) && <CryoParis16Lien a={v.a} ici={v.slug === 'paris-16'} />}
         <BandeauDevis slug={v.slug} mot="punaises de lit" a={v.a} prix="290 €" />
 
         {r ? (

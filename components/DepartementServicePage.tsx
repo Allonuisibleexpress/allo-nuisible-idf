@@ -30,6 +30,7 @@ import { VILLES_FRELONS, frelonsIndexee } from '@/lib/villes-frelons'
 import { VILLES_PUCES } from '@/lib/villes-puces'
 
 import CryoPunaisesLien from '@/components/CryoPunaisesLien'
+import CryoParis16Lien from '@/components/CryoParis16Lien'
 // 26/11/2026 : pages dératisation + département refaites dans le style des pages ville refondues
 import { refonteDeratDep, accrocheVilleDerat } from '@/lib/refonte-deratisation-departements'
 import { RefonteEssentiel, RefonteSignes, RefonteSoiMeme, RefonteLieux } from '@/components/RefonteEnrichi'
@@ -314,7 +315,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {s === 'punaises' && (
           <VideosEnHaut videos={[VIDEO_CRYO_TETE_DE_LIT]}
             titre={`Punaises de lit ${dep.dans} (${dep.code}) : notre intervention en vidéo`}
-            intro={`Tête de lit en bois traitée par cryogénie chez une cliente de Paris 16e : neige carbonique dans chaque joint, sans produits chimiques ni biocide. La méthode est la même partout ${dep.dans}.`}
+            intro={`Chez une cliente de Paris 16e, tout le logement a été traité par cryogénie, sans produits chimiques ni biocide : la vidéo montre la tête de lit en bois, joint par joint. La méthode est la même partout ${dep.dans}.`}
             lien={{ href: ARTICLE_CRYO_TETE_DE_LIT, label: 'Lire le récit de l’intervention' }} />
         )}
         <BandeauDevis slug={d + s} mot={c.label.toLowerCase()} a={dep.dans} prix={c.prix} />
@@ -422,6 +423,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
 
         {s === 'punaises' && <CyclePunaises a={dep.dans} titre={`Punaises de lit ${dep.dans} : les 7 stades à reconnaître`} />}
         {s === 'punaises' && <CryoPunaisesLien a={dep.dans} />}
+        {s === 'punaises' && (d === 'paris' || d === 'hauts-de-seine') && <CryoParis16Lien a={dep.dans} />}
         {rd && ctx ? (
           <>
             <RefonteIntervention r={rd} />

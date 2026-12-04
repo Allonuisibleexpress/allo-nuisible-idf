@@ -74,7 +74,7 @@ const data: ServiceData = {
         titre="Nos chantiers de traitement écologique en vidéo : la cryogénie sur le terrain"
         intro={CRYO_VIDEOS_INTRO}
         videos={CRYO_VIDEOS}
-        photos={['cryoFoyer', 'cryoSalle', 'litCryo']}
+        photos={['cryoTete1', 'cryoTete3', 'cryoFoyer', 'cryoSalle', 'litCryo']}
       />
       <ArticleService blocs={CRYO_PARTIE_2.slice(0, COUPE)} />
       <TableauComparatif {...COMPARATIF} />

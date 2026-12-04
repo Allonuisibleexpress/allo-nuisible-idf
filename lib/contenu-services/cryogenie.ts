@@ -63,11 +63,11 @@ export const CRYO_VIDEOS: VideoDetaillee[] = [
   {
     src: '/chantiers/cryogenie-tete-de-lit-paris-16-video.mp4',
     poster: '/chantiers/posters/cryogenie-tete-de-lit-paris-16-video.jpg',
-    titre: 'Paris 16e : tête de lit en bois traitée par cryogénie, sans produits chimiques ni biocide',
+    titre: 'Paris 16e : tout le logement traité par cryogénie, sans produits chimiques ni biocide',
     lieu: 'Paris 16e (75)',
-    legende: 'Tête de lit en bois traitée par cryogénie chez une cliente de Paris 16e, joint par joint, sans insecticide',
+    legende: 'Punaises de lit à Paris 16e : tout le logement traité par cryogénie, sans insecticide ; la vidéo montre la tête de lit en bois',
     texte: [
-      'Chez une **cliente du 16e arrondissement**, les punaises de lit s’étaient glissées dans la **tête de lit en bois** : fentes, joints, assemblages et dessous du cadre, à quelques centimètres de l’oreiller. C’est l’une de leurs cachettes préférées, car elle est collée au mur et rarement déplacée.',
+      'Chez une **cliente du 16e arrondissement**, nous avons traité **tout le logement par cryogénie**, **sans aucun produit chimique, insecticide ni biocide** : lit, sommier, meubles, plinthes et fentes. La vidéo se concentre sur la **tête de lit en bois**, où les punaises s’étaient glissées : fentes, joints, assemblages et dessous du cadre, à quelques centimètres de l’oreiller. C’est l’une de leurs cachettes préférées, car elle est collée au mur et rarement déplacée.',
       'Notre technicien projette de la **neige carbonique à environ −78 °C** dans **chaque fente et chaque joint du bois**, puis le long du cadre, recoin par recoin. Le froid tue les punaises et leurs œufs au contact, **sans produits chimiques ni biocide** : c’est ce que nous appelons notre traitement **écologique**. Le CO2 retombe en gaz, il ne mouille ni le bois ni le tissu.',
     ],
     voit: [

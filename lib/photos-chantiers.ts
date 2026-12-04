@@ -257,7 +257,7 @@ export const MEDIAS_PIGEONS = { photos: ['balconEncombre', 'balcon'] as PhotoKey
 
 // 04/12/2026 : tête de lit traitée par cryogénie à Paris 16e, vidéo montrée sur TOUTES les pages punaises de lit
 // (villes, départements, service, cryogénie), à la demande de l'utilisateur.
-export const VIDEO_CRYO_TETE_DE_LIT = { src: '/chantiers/cryogenie-tete-de-lit-paris-16-video.mp4', legende: 'Tête de lit en bois traitée par cryogénie, sans insecticide ni produit chimique (Paris 16e)', banniere: true }
+export const VIDEO_CRYO_TETE_DE_LIT = { src: '/chantiers/cryogenie-tete-de-lit-paris-16-video.mp4', legende: 'Punaises de lit à Paris 16e : tout le logement traité par cryogénie, sans produit chimique ni biocide. Ici, la tête de lit en bois', banniere: true }
 export const ARTICLE_CRYO_TETE_DE_LIT = '/blog/cryogenie-tete-de-lit-punaises-de-lit-paris-16'
 
 // Vrais chantiers de punaises de lit, affichés sur la page de la ville où ils ont eu lieu (03/11/2026)

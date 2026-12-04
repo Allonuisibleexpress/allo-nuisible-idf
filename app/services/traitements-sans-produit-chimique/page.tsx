@@ -27,7 +27,7 @@ const ARTICLE = [
     '### Parce que le logement reste utilisable',
     'Pas de produit qui doit sécher, pas d’odeur, pas de pièce condamnée : vous pouvez rester chez vous pendant le traitement et réutiliser les pièces dès la fin du passage. Après une cryogénie, il suffit d’**aérer** pour évacuer le dioxyde de carbone.',
     '### Parce que certains lieux l’exigent',
-    'Crèches, écoles, foyers, établissements de santé, hôtels, restaurants : dans ces lieux, on évite autant que possible les produits. Nous avons par exemple traité en urgence un **foyer pour enfants** par cryogénie, chambre par chambre, sans aucun biocide : voir le [récit de cette intervention](/blog/cryogenie-punaises-de-lit-foyer-enfants).',
+    'Crèches, écoles, foyers, établissements de santé, hôtels, restaurants : dans ces lieux, on évite autant que possible les produits. Nous avons par exemple traité en urgence un **foyer pour enfants** par cryogénie, chambre par chambre, sans aucun biocide : voir le [récit de cette intervention](/blog/cryogenie-punaises-de-lit-foyer-enfants). Chez une cliente de **Paris 16e**, c’est **tout le logement** que nous avons traité par cryogénie, sans aucun produit chimique : voir [la vidéo de la tête de lit traitée par le froid](/blog/cryogenie-tete-de-lit-punaises-de-lit-paris-16).',
   ] },
   { h: 'Nos 6 méthodes de traitement écologique', p: [
     'Selon le nuisible et l’ampleur de l’infestation, nos techniciens combinent une ou plusieurs de ces méthodes. Aucune ne dépose de produit chez vous.',
