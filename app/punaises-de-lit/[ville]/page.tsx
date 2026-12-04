@@ -50,8 +50,8 @@ import DossierLocal from '@/components/DossierLocal'
 import { DOSSIERS_PUNAISES } from '@/lib/dossiers-punaises'
 import FaqLien from '@/components/FaqLien'
 import { existePage, depDeCode } from '@/lib/villes-famille'
-import { CHANTIERS_PUNAISES_VILLE } from '@/lib/photos-chantiers'
-import { videosProchesPunaises, mentionDistance, deVille } from '@/lib/videos-proches'
+import { CHANTIERS_PUNAISES_VILLE, VIDEO_CRYO_TETE_DE_LIT } from '@/lib/photos-chantiers'
+import { videosProchesPunaises, mentionDistance, deVille, distanceDe } from '@/lib/videos-proches'
 import {
   VILLES_PUNAISES, GUIDES_PUNAISES, METHODES_PUNAISES, SOURCES_PUNAISES, MAJ_PUNAISES, getVillePunaises,
 } from '@/lib/villes-punaises'
@@ -203,12 +203,16 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
 
         {/* Vidéo du chantier dans cette ville, juste sous « En bref » (19/11/2026) */}
         {CHANTIERS_PUNAISES_VILLE[v.slug] && (
-          <VideosEnHaut videos={[CHANTIERS_PUNAISES_VILLE[v.slug].video]} titre={`Notre chantier ${v.a} en vidéo`}
+          <VideosEnHaut videos={[CHANTIERS_PUNAISES_VILLE[v.slug].video, ...(CHANTIERS_PUNAISES_VILLE[v.slug].video.src === VIDEO_CRYO_TETE_DE_LIT.src ? [] : [VIDEO_CRYO_TETE_DE_LIT])]} titre={`Notre chantier ${v.a} en vidéo`}
+            mentions={v.slug === 'paris-16' ? undefined : (() => { const d = distanceDe(v.slug, 'paris-16'); return d ? { [VIDEO_CRYO_TETE_DE_LIT.src]: mentionDistance({ ville: 'paris-16', distance: d }, v.nom) } : undefined })()}
             lien={CHANTIERS_PUNAISES_VILLE[v.slug].article ? { href: CHANTIERS_PUNAISES_VILLE[v.slug].article!, label: 'Lire le récit de l’intervention' } : undefined} />
         )}
         {/* Pas de vidéo tournée dans la ville : les chantiers les plus proches, lieu et distance indiqués (19/11/2026) */}
         {!CHANTIERS_PUNAISES_VILLE[v.slug] && (() => {
-          const proches = videosProchesPunaises(v.slug)
+          // 04/12/2026 : la tête de lit traitée par cryogénie (Paris 16e) s'ajoute aux chantiers les plus proches, sur toutes les pages
+          const base = videosProchesPunaises(v.slug)
+          const dCryo = distanceDe(v.slug, 'paris-16')
+          const proches = [...base, ...(dCryo !== null ? [{ ...VIDEO_CRYO_TETE_DE_LIT, ville: 'paris-16', distance: dCryo }] : [])]
           if (!proches.length) return null
           return (
             <VideosEnHaut videos={proches} titre={`Punaises de lit : nos interventions en vidéo près ${deVille(v.nom)}`}
@@ -288,7 +292,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
         ) : <ProtocoleCondense p={PROTOCOLE_PUNAISES} a={v.a} />}
 
 
-        <TarifsVille titre={`Prix d’un traitement punaises de lit ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''} : dès 290 €`}
+        <TarifsVille titre={`Quel prix pour un traitement des punaises de lit ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''} ?`} prix="290 €" objet="un traitement des punaises de lit" lieu={v.a}
           intro={r?.blocs ? r.blocs.tarifsIntro : 'Deux passages toujours inclus, quelle que soit la méthode. Le devis est gratuit et le prix est fixé avant l’intervention.'}
           lignes={[
             { label: 'Studio ou T1', prix: 'dès 290 €', detail: '2 passages, inspection de toutes les pièces' },

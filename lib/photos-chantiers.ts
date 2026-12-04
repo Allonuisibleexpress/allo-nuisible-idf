@@ -10,6 +10,27 @@ export interface PhotoChantier {
 }
 
 export const PHOTOS_CHANTIERS = {
+  // 04/12/2026 : images tirées de la vidéo de la tête de lit traitée par cryogénie à Paris 16e (sans métadonnées)
+  cryoTete1: {
+    src: '/chantiers/cryogenie-tete-de-lit-paris-16-1.jpg',
+    alt: 'Lance de cryogénie projetant de la neige carbonique au pied d’une tête de lit en bois, Paris 16e',
+    legende: 'La neige carbonique au pied de la tête de lit en bois (Paris 16e)',
+  },
+  cryoTete2: {
+    src: '/chantiers/cryogenie-tete-de-lit-paris-16-2.jpg',
+    alt: 'Traitement par cryogénie d’une tête de lit en lames de bois, lance tenue au plus près du bois',
+    legende: 'La lance au plus près des lames de bois, sans produit chimique',
+  },
+  cryoTete3: {
+    src: '/chantiers/cryogenie-tete-de-lit-paris-16-3.jpg',
+    alt: 'Neige carbonique projetée dans les joints d’une tête de lit en bois contre les punaises de lit',
+    legende: 'Chaque joint entre les lames est traité par le froid',
+  },
+  cryoTete4: {
+    src: '/chantiers/cryogenie-tete-de-lit-paris-16-4.jpg',
+    alt: 'Cryogénie le long du cadre d’une tête de lit en bois, neige carbonique sur le rebord',
+    legende: 'Le cadre et le rebord de la tête de lit, recoin par recoin',
+  },
   cryoFoyer: {
     src: '/chantiers/cryogenie-punaises-foyer-enfants.jpg',
     alt: 'Technicien en combinaison traitant des punaises de lit par cryogénie dans un foyer pour enfants',
@@ -233,6 +254,11 @@ export const MEDIAS_FRELONS = {
   ],
 }
 export const MEDIAS_PIGEONS = { photos: ['balconEncombre', 'balcon'] as PhotoKey[] }
+
+// 04/12/2026 : tête de lit traitée par cryogénie à Paris 16e, vidéo montrée sur TOUTES les pages punaises de lit
+// (villes, départements, service, cryogénie), à la demande de l'utilisateur.
+export const VIDEO_CRYO_TETE_DE_LIT = { src: '/chantiers/cryogenie-tete-de-lit-paris-16-video.mp4', legende: 'Tête de lit en bois traitée par cryogénie, sans insecticide ni produit chimique (Paris 16e)', banniere: true }
+export const ARTICLE_CRYO_TETE_DE_LIT = '/blog/cryogenie-tete-de-lit-punaises-de-lit-paris-16'
 
 // Vrais chantiers de punaises de lit, affichés sur la page de la ville où ils ont eu lieu (03/11/2026)
 export const CHANTIERS_PUNAISES_VILLE: Record<string, { titre: string; photos?: PhotoKey[]; video: { src: string; legende: string; banniere: boolean; apercu?: number }; article?: string }> = {

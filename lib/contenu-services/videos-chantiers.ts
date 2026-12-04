@@ -7,6 +7,25 @@ export const PUNAISES_VIDEOS_INTRO = 'Ces vidéos ont été tournées par nos te
 
 export const PUNAISES_VIDEOS: VideoDetaillee[] = [
   {
+    src: '/chantiers/cryogenie-tete-de-lit-paris-16-video.mp4',
+    poster: '/chantiers/posters/cryogenie-tete-de-lit-paris-16-video.jpg',
+    titre: 'Paris 16e : tête de lit en bois traitée par cryogénie, sans produits chimiques ni biocide',
+    lieu: 'Paris 16e (75)',
+    legende: 'Tête de lit en bois traitée par cryogénie chez une cliente de Paris 16e, joint par joint, sans insecticide',
+    texte: [
+      'Chez une **cliente du 16e arrondissement**, les punaises de lit s’étaient glissées dans la **tête de lit en bois** : fentes, joints, assemblages et dessous du cadre, à quelques centimètres de l’oreiller. C’est l’une de leurs cachettes préférées, car elle est collée au mur et rarement déplacée.',
+      'Notre technicien projette de la **neige carbonique à environ −78 °C** dans **chaque fente et chaque joint du bois**, puis le long du cadre, recoin par recoin. Le froid tue les punaises et leurs œufs au contact, **sans produits chimiques ni biocide** : c’est ce que nous appelons notre traitement **écologique**. Le CO2 retombe en gaz, il ne mouille ni le bois ni le tissu.',
+    ],
+    voit: [
+      'La lance de cryogénie dirigée sur la **tête de lit en bois**',
+      'Le nuage de **neige carbonique** dans les fentes et les joints',
+      'Le **cadre** traité recoin par recoin, sans insecticide',
+    ],
+    lien: { href: '/blog/cryogenie-tete-de-lit-punaises-de-lit-paris-16', label: 'Lire le récit complet de l’intervention' },
+    duree: 42,
+    date: '2026-12-04T10:00:00+01:00',
+  },
+  {
     src: '/chantiers/punaises-de-lit-paris-16-gros-plan-video.mp4',
     poster: '/chantiers/posters/punaises-de-lit-paris-16-gros-plan-video.jpg',
     titre: 'Paris 16e : énorme infestation de punaises de lit, du matelas au sommier',

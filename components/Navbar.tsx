@@ -44,7 +44,8 @@ const VERT = '#3FB27F'
 const navLinks: { label: string; href: string; court?: string; deuxLignes?: string[]; dropdown?: boolean; external?: boolean; eco?: boolean }[] = [
   { label: 'Accueil', href: '#accueil' },
   { label: 'Nos Services', href: '#services', dropdown: true },
-  { label: 'Écologique', href: '/services/traitements-sans-produit-chimique', external: true, eco: true },
+  // 04/12/2026 : l'utilisateur préfère « Traitement sans produits chimiques ni biocide » et garde aussi « écologique ».
+  { label: 'Traitement sans produits chimiques ni biocide · Écologique', deuxLignes: ['Sans produits chimiques', 'ni biocide · Écologique'], href: '/services/traitements-sans-produit-chimique', external: true, eco: true },
   { label: 'Identifier un nuisible', court: 'Identifier', href: '/identifier-nuisible', external: true },
   { label: 'Nos interventions en vidéo', deuxLignes: ['Nos interventions', 'en vidéo'], href: '/nos-interventions', external: true },
   { label: 'Tarifs', href: '/tarifs', external: true },
@@ -207,8 +208,8 @@ export default function Navbar() {
                   className="onglet-eco inline-flex items-center gap-1.5 font-bold text-sm px-3 py-1.5 mx-1 whitespace-nowrap"
                   style={{ color: VERT }}
                 >
-                  <Leaf className="w-4 h-4" aria-hidden="true" />
-                  {link.label}
+                  <Leaf className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  {link.deuxLignes ? (<span className="flex flex-col items-start leading-[1.1] text-[12px] font-bold">{link.deuxLignes.map((l) => <span key={l}>{l}</span>)}</span>) : link.label}
                 </a>
                 ) : (
                 <a

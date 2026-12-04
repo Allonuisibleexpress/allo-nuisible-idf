@@ -3,6 +3,7 @@
 export const VIDEOS_DATES: Record<string, string> = {
   "/chantiers/chenilles-processionnaires-retrait-nids-video.mp4": '2026-11-02',
   "/chantiers/cryogenie-cadre-lit-lattes-video.mp4": '2026-11-02',
+  "/chantiers/cryogenie-tete-de-lit-paris-16-video.mp4": '2026-12-04',
   "/chantiers/cryogenie-punaises-etablissement-enfants-champigny-sur-marne.mp4": '2026-11-02',
   "/chantiers/cryogenie-punaises-foyer-video-1.mp4": '2026-11-02',
   "/chantiers/cryogenie-punaises-foyer-video-2.mp4": '2026-11-02',

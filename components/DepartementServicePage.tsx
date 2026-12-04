@@ -1,4 +1,5 @@
 import { ARTICLES } from '@/app/blog/articles'
+import { OBJET_PRIX } from '@/lib/prix-liens'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import UrgenceDeratisation from '@/components/UrgenceDeratisation'
 import CyclePunaises from '@/components/CyclePunaises'
@@ -37,7 +38,7 @@ import { faqLongueTraine } from '@/lib/faq-longue-traine'
 import { enrichi } from '@/components/ArticleService'
 import VideosEnHaut from '@/components/VideosEnHaut'
 import { MiniaturesChantier } from '@/components/ContenuNuisible'
-import { CHANTIER_DIOGENE } from '@/lib/photos-chantiers'
+import { CHANTIER_DIOGENE, VIDEO_CRYO_TETE_DE_LIT, ARTICLE_CRYO_TETE_DE_LIT } from '@/lib/photos-chantiers'
 const LE_DEP: Record<DepSlug, string> = { paris: 'Paris', 'val-de-marne': 'le Val-de-Marne', 'hauts-de-seine': 'les Hauts-de-Seine', 'seine-saint-denis': 'la Seine-Saint-Denis', essonne: 'l’Essonne', yvelines: 'les Yvelines', 'seine-et-marne': 'la Seine-et-Marne', 'val-d-oise': 'le Val-d’Oise' }
 const brut = (x: string) => x.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
 const ACCENT = '#E8441A'
@@ -309,6 +310,13 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             intro={`Notre chantier filmé à Maisons-Alfort (94) : ramassage des rats en tenue de protection, postes contrôlés deux jours après, trous laissés par les rats avant rebouchage. La méthode est la même partout ${dep.dans}.`}
             lien={{ href: CHANTIER_DIOGENE.article, label: 'Lire le récit complet du chantier de Maisons-Alfort' }} />
         )}
+        {/* 04/12/2026 : tête de lit traitée par cryogénie (Paris 16e), sur toutes les pages punaises de lit */}
+        {s === 'punaises' && (
+          <VideosEnHaut videos={[VIDEO_CRYO_TETE_DE_LIT]}
+            titre={`Punaises de lit ${dep.dans} (${dep.code}) : notre intervention en vidéo`}
+            intro={`Tête de lit en bois traitée par cryogénie chez une cliente de Paris 16e : neige carbonique dans chaque joint, sans produits chimiques ni biocide. La méthode est la même partout ${dep.dans}.`}
+            lien={{ href: ARTICLE_CRYO_TETE_DE_LIT, label: 'Lire le récit de l’intervention' }} />
+        )}
         <BandeauDevis slug={d + s} mot={c.label.toLowerCase()} a={dep.dans} prix={c.prix} />
         {ctx && <RefonteEssentiel {...ctx} />}
         {/* 28/11/2026 : urgence, exterminateur, société de dératisation (mots-clés demandés) */}
@@ -424,7 +432,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         ) : <EtapesVille slug={d + s} a={dep.dans} titre={`${s === 'frelons' ? 'Destruction de nid' : c.label} ${dep.dans} : comment nous intervenons`} etapes={c.etapes} />}
         {s === 'deratisation' && <DeratEco a={dep.dans} />}
 
-        <TarifsVille titre={rd ? `Prix d’une dératisation ${dep.dans} (${dep.code}) : dès ${c.prix}` : `Prix ${s === 'frelons' ? 'd’une destruction de nid de frelons' : `${c.label.toLowerCase()}`} ${dep.code} : tarifs ${dep.dans}`} intro="Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département." lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
+        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} lieu={dep.dans} intro="Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département." lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
         <AvisDefilants depart={(d.length + s.length) * 3} />
 
