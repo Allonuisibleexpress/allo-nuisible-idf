@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 04/12 : Hauts-de-Seine
+  'fontenay-aux-roses',
   'meudon',
   'clamart',
   'issy-les-moulineaux',
@@ -593,6 +594,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Meudon, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
     ["Clamart", "Issy-les-Moulineaux", "Sèvres", "Chaville"],
     { q: "Intervenez-vous à Meudon le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Meudon (92190)" },
+  { ...vg('fontenay-aux-roses', "Fontenay-aux-Roses", "à Fontenay-aux-Roses", D92,
+    "Fontenay-aux-Roses : destruction de nids de guêpes et de frelons, des Blagis au Panorama. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Fontenay-aux-Roses, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
+    ["Châtillon", "Bagneux", "Clamart", "Sceaux"],
+    { q: "Intervenez-vous à Fontenay-aux-Roses le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Fontenay-aux-Roses (92260)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
