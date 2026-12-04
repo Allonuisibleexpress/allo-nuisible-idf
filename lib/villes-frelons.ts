@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 04/12 : Hauts-de-Seine
+  'issy-les-moulineaux',
   'vanves',
   'chatillon',
   'bagneux',
@@ -575,6 +576,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Vanves, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
     ["Malakoff", "Issy-les-Moulineaux", "Châtillon", "Clamart"],
     { q: "Intervenez-vous à Vanves le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Vanves (92170)" },
+  { ...vg('issy-les-moulineaux', "Issy-les-Moulineaux", "à Issy-les-Moulineaux", D92,
+    "Issy-les-Moulineaux : destruction de nids de guêpes et de frelons, du fort aux bords de Seine. Dès 89 € TTC, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Issy-les-Moulineaux, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
+    ["Vanves", "Clamart", "Meudon", "Boulogne-Billancourt"],
+    { q: "Intervenez-vous à Issy-les-Moulineaux le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Issy-les-Moulineaux (92130)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
