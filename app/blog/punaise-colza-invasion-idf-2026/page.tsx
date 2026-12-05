@@ -406,6 +406,21 @@ export default function PunaiseCorzaArticle() {
 
         </article>
 
+        <section className="max-w-3xl mx-auto px-4" style={{ marginTop: '48px', textAlign: 'center' }}>
+          <h2 style={{ fontSize: 'clamp(20px, 3.5vw, 26px)', fontWeight: 800, color: '#fff', marginBottom: '8px' }}>À ne pas confondre : les punaises de lit</h2>
+          <p style={{ fontSize: '14px', color: 'rgba(255,255,255,0.6)', marginBottom: '16px' }}>La punaise de colza ne pique pas. Des piqûres alignées au réveil font plutôt penser aux <Link href="/services/punaises-de-lit" style={{ color: '#F0562A' }}>punaises de lit</Link> : traitement en urgence, sur devis.</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', justifyContent: 'center' }}>
+              <Link href="/punaises-de-lit/saint-maurice" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Punaises de lit Saint-Maurice</Link>
+              <Link href="/punaises-de-lit/creteil" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Punaises de lit Créteil</Link>
+              <Link href="/punaises-de-lit/vincennes" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Punaises de lit Vincennes</Link>
+              <Link href="/punaises-de-lit/paris-12" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Punaises de lit Paris 12e</Link>
+              <Link href="/punaises-de-lit/boulogne-billancourt" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Punaises de lit Boulogne-Billancourt</Link>
+              <Link href="/punaises-de-lit/montreuil" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Punaises de lit Montreuil</Link>
+              <Link href="/punaises-de-lit/versailles" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Punaises de lit Versailles</Link>
+              <Link href="/punaises-de-lit/argenteuil" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Punaises de lit Argenteuil</Link>
+          </div>
+        </section>
+
         <FaqBloc page="/blog/punaise-colza-invasion-idf-2026" titre="Punaise de colza : vos questions" items={[
           { q: 'La punaise de colza pique-t-elle ?', a: 'Non. Elle se nourrit de sève de plantes : elle ne pique pas l’homme ni les animaux.' },
           { q: 'Combien de temps dure une invasion de punaises de colza ?', a: 'La vague passe en général d’elle-même en quelques jours à deux semaines, après les moissons de l’été.' },

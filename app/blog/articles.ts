@@ -9120,7 +9120,7 @@ export const ARTICLES: Article[] = [
     slug: 'cryogenie-tete-de-lit-punaises-de-lit-paris-16',
     title: "Punaises de lit à Paris 16e : tout le logement traité par cryogénie, sans produits chimiques ni biocide",
     seoTitle: "Punaises de lit Paris 16e : cryogénie sans produit chimique",
-    description: "Paris 16e : tout un logement traité contre les punaises de lit par cryogénie à −78 °C, zéro produit chimique, zéro insecticide, zéro biocide. Vidéo de la tête de lit.",
+    description: "Paris 16e : tout un logement traité contre les punaises de lit par cryogénie à −78 °C, sans insecticide ni biocide. Vidéo de la tête de lit.",
     date: '2026-12-04',
     category: 'Punaises de lit',
     readMin: 11,

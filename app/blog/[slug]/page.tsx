@@ -50,19 +50,38 @@ function rotation<T extends { slug: string }>(liste: T[], cle: string, n: number
   const d = hacherBlog(cle) % l.length
   return [...l.slice(d), ...l.slice(0, d)].slice(0, n)
 }
-function villesTournantes<T extends { slug: string }>(villes: T[], cle: string): T[] {
+// 06/12/2026 : répartition complète. Chaque article d'un même groupe reçoit Saint-Maurice et ses voisines, puis une part
+// des autres villes (indice de la ville modulo le nombre d'articles, deux parts par article) : chaque page ville du thème
+// reçoit ainsi au moins deux liens du blog, sans que deux articles affichent la même liste.
+function villesTournantes<T extends { slug: string }>(villes: T[], cle: string, groupe?: string[]): T[] {
   const base = villes.find((v) => v.slug === 'saint-maurice')
   const proches = plusProches(villes, 'saint-maurice', base ? 5 : 6)
   const pris = new Set([...(base ? [base.slug] : []), ...proches.map((v) => v.slug)])
-  const du92 = rotation(villes.filter((v) => depDe(v.slug) === '92' && !pris.has(v.slug)), cle, 5)
-  du92.forEach((v) => pris.add(v.slug))
-  const autres = rotation(villes.filter((v) => !['92', '94'].includes(depDe(v.slug)) && !pris.has(v.slug)), cle + '-autres', 10 - du92.length)
-  return [...(base ? [base] : []), ...proches, ...du92, ...autres]
+  const reste = villes.filter((v) => !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug))
+  const g = groupe && groupe.includes(cle) ? [...groupe].sort() : null
+  if (!g || g.length < 2) {
+    const du92 = rotation(reste.filter((v) => depDe(v.slug) === '92'), cle, 5)
+    du92.forEach((v) => pris.add(v.slug))
+    const autres = rotation(reste.filter((v) => !['92', '94'].includes(depDe(v.slug)) && !pris.has(v.slug)), cle + '-autres', 10 - du92.length)
+    return [...(base ? [base] : []), ...proches, ...du92, ...autres]
+  }
+  const n = g.length
+  const i = g.indexOf(cle)
+  const j = (i + Math.floor(n / 2)) % n
+  const part = reste.filter((_, k) => k % n === i || k % n === j)
+  return [...(base ? [base] : []), ...proches, ...part]
+}
+// Groupes d'articles pour la répartition
+const estRongeurs = (x: { slug: string; service: { href: string } }) => RONGEURS.test(x.slug) || x.service.href.includes('deratisation')
+const parlePunaises = (x: { slug: string; service: { href: string } }) => /punaises?-de-lit|punaises-des-bois/.test(x.slug) || x.service.href.includes('punaises-de-lit') || x.service.href.includes('cryogenie')
+function groupeTheme(cat: string): string[] {
+  if (cat === 'Punaises de lit') return ARTICLES.filter((x) => x.category === cat || parlePunaises(x)).map((x) => x.slug)
+  return ARTICLES.filter((x) => x.category === cat).map((x) => x.slug)
 }
 function villesTheme(cat: string, article: string) {
   const t = VILLES_PAR_THEME[cat]
   if (!t) return null
-  return { ...t, liste: villesTournantes(t.villes, article) }
+  return { ...t, liste: villesTournantes(t.villes, article, groupeTheme(cat)) }
 }
 import IdentifierRongeur from '@/components/blog/IdentifierRongeur'
 import EchelleCrottes from '@/components/blog/EchelleCrottes'
@@ -72,7 +91,7 @@ import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 // Maillage blog → pages dératisation par ville (12/11/2026) : sur chaque article rongeurs,
 // les départements et les villes où nos pages sont déjà vues par Google.
 const RONGEURS = /(^|-)(rats?|souris|rongeurs?|lerot|deratisation|mulot|campagnol)(-|$)/
-const DERAT_DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']]
+const DERAT_DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['seine-saint-denis', 'Seine-Saint-Denis (93)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']]
 
 export function generateStaticParams() {
   return ARTICLES.map((a) => ({ slug: a.slug }))
@@ -380,7 +399,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 ))}
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', justifyContent: 'center' }}>
-                {villesTournantes(VILLES_DERATISATION, a.slug).map(({ slug: s, nom: n }) => (
+                {villesTournantes(VILLES_DERATISATION, a.slug, ARTICLES.filter(estRongeurs).map((x) => x.slug)).map(({ slug: s, nom: n }) => (
                   <a key={s} href={`/deratisation/${s}`} style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Dératisation {n}</a>
                 ))}
               </div>
@@ -388,13 +407,20 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           )}
 
           {/* Pages ville du même nuisible */}
-          {(() => {
-            const t = villesTheme(a.category, a.slug)
+          {[a.category, ...(a.category !== 'Punaises de lit' && parlePunaises(a) ? ['Punaises de lit'] : [])].map((cat) => {
+            const t = villesTheme(cat, a.slug)
             if (!t) return null
             return (
-              <section style={{ marginTop: '48px', textAlign: 'center' }}>
+              <section key={cat} style={{ marginTop: '48px', textAlign: 'center' }}>
                 <h2 style={{ fontSize: 'clamp(20px, 3.5vw, 26px)', fontWeight: 800, color: '#fff', marginBottom: '8px' }}>{t.mot} : nos pages près de chez vous</h2>
                 <p style={{ fontSize: '14px', color: 'rgba(255,255,255,0.6)', marginBottom: '16px' }}>Prix, méthode et délai d'intervention dans votre ville.</p>
+                {cat === 'Punaises de lit' && (
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', justifyContent: 'center', marginBottom: '12px' }}>
+                    {DERAT_DEPS.map(([d, n]) => (
+                      <a key={d} href={`/punaises-de-lit/${d}`} style={{ fontSize: '13px', fontWeight: 700, color: '#fff', padding: '7px 14px', borderRadius: '99px', background: 'rgba(232,68,26,0.15)', border: '1px solid rgba(232,68,26,0.4)', textDecoration: 'none' }}>Punaises de lit {n}</a>
+                    ))}
+                  </div>
+                )}
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', justifyContent: 'center' }}>
                   {t.liste.map((v) => (
                     <a key={v.slug} href={`${t.base}/${v.slug}`} style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>{v.nom}</a>
@@ -402,7 +428,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 </div>
               </section>
             )
-          })()}
+          })}
 
           {/* À lire aussi : articles du même thème (maillage blog, 12/11/2026) */}
           {(() => {
