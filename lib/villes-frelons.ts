@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 04/12 : Hauts-de-Seine
+  'ville-d-avray',
   'chaville',
   'sevres',
   'boulogne-billancourt',
@@ -647,6 +648,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Chaville, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
     ["Sèvres", "Meudon", "Ville-d'Avray", "Viroflay"],
     { q: "Intervenez-vous à Chaville le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Chaville (92370)" },
+  { ...vg('ville-d-avray', "Ville-d'Avray", "à Ville-d'Avray", D92,
+    "Nid de guêpes ou de frelons à Ville-d'Avray : destruction en moins d’une heure, dès 89 € TTC, garantie 3 mois, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Ville-d'Avray, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
+    ["Sèvres", "Chaville", "Saint-Cloud", "Marnes-la-Coquette"],
+    { q: "Intervenez-vous à Ville-d'Avray le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Ville-d'Avray (92410)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
