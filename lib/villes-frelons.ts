@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 05/12 : Seine-Saint-Denis
+  'les-lilas',
   'bagnolet',
   'montreuil',
   // 04/12 : Hauts-de-Seine
@@ -890,6 +891,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Bagnolet, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
     ["Montreuil", "Paris 20e", "Paris 19e", "Vincennes"],
     { q: "Intervenez-vous à Bagnolet le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Bagnolet (93170)" },
+  { ...vg('les-lilas', "Les Lilas", "aux Lilas", D93,
+    "Nid de guêpes ou de frelons aux Lilas : destruction en moins d’une heure, dès 89 € TTC, garantie 3 mois, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques aux Lilas, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
+    ["Bagnolet", "Paris 19e", "Paris 20e", "Montreuil"],
+    { q: "Intervenez-vous aux Lilas le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes aux Lilas (93260)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',

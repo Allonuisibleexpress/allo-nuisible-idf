@@ -22662,7 +22662,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         'Le 20e arrondissement compte **185 140 habitants** (Insee, 2023), **98 120 ménages** et **108 876 logements**. C’est le deuxième arrondissement de Paris par la population, indique Wikipédia.',
         'Sur la rive droite, il est bordé au nord par le 19e, au sud par le 12e, à l’ouest par le 11e, à l’est par Les Lilas, Bagnolet, Montreuil et Saint-Mandé. Le cours de Vincennes le limite au sud, la rue de Belleville au nord.',
         'Notre **société de destruction de nids** part de Saint-Maurice, longe le bois de Vincennes et entre dans le 20e par la porte de Vincennes. En **urgence** (frelons dans une véranda, nid au-dessus d’une porte de pavillon, guêpes dans une chambre d’enfant), nous arrivons en moins d’une heure en général, 7j/7. Le **traitement** se fait depuis le jardin, la cour, un balcon ou le toit, à la perche jusqu’à 23 mètres.',
-        'Dans le 20e, nous traitons aussi les [rats et souris](/deratisation/paris-20) et les [punaises de lit](/punaises-de-lit/paris-20). Secteurs voisins : [Paris 19e](/destruction-nid-frelon/paris-19), [Paris 11e](/destruction-nid-frelon/paris-11), [Paris 12e](/destruction-nid-frelon/paris-12), [Saint-Mandé](/destruction-nid-frelon/saint-mande), [Vincennes](/destruction-nid-frelon/vincennes), [Montreuil](/destruction-nid-frelon/montreuil), [Bagnolet](/destruction-nid-frelon/bagnolet), et toute la capitale : [nids de frelons à Paris](/destruction-nid-frelon/paris).',
+        'Dans le 20e, nous traitons aussi les [rats et souris](/deratisation/paris-20) et les [punaises de lit](/punaises-de-lit/paris-20). Secteurs voisins : [Paris 19e](/destruction-nid-frelon/paris-19), [Paris 11e](/destruction-nid-frelon/paris-11), [Paris 12e](/destruction-nid-frelon/paris-12), [Saint-Mandé](/destruction-nid-frelon/saint-mande), [Vincennes](/destruction-nid-frelon/vincennes), [Montreuil](/destruction-nid-frelon/montreuil), [Bagnolet](/destruction-nid-frelon/bagnolet), [Les Lilas](/destruction-nid-frelon/les-lilas), et toute la capitale : [nids de frelons à Paris](/destruction-nid-frelon/paris).',
       ],
     },
     chiffres: [
@@ -23289,7 +23289,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         'Le 19e arrondissement compte **178 691 habitants** (Insee, 2023), **87 744 ménages** et **101 541 logements**, sur 6,79 km² selon Wikipédia. Il porte aussi le nom d’arrondissement des Buttes-Chaumont.',
         'À l’extrémité nord-est de Paris, il est bordé au nord par Aubervilliers, à l’est par Pantin, Le Pré-Saint-Gervais et Les Lilas, au sud par le 20e, à l’ouest par le 10e et le 18e. Le boulevard de la Villette marque sa limite ouest.',
         'Notre **société de destruction de nids** part de Saint-Maurice, suit le boulevard périphérique et entre dans le 19e par la porte des Lilas ou la porte de Pantin. En **urgence** (frelons dans une cuisine, nid au-dessus de la porte d’une maison, guêpes dans une chambre d’enfant), nous arrivons en moins d’une heure en général, 7j/7. Le **traitement** se fait depuis le jardin, la cour, un balcon ou le toit, à la perche jusqu’à 23 mètres.',
-        'Dans le 19e, nous traitons aussi les [rats et souris](/deratisation/paris-19) et les [punaises de lit](/punaises-de-lit/paris-19). Secteurs voisins : [Paris 10e](/destruction-nid-frelon/paris-10), [Paris 20e](/destruction-nid-frelon/paris-20), [Paris 11e](/destruction-nid-frelon/paris-11), [Paris 18e](/destruction-nid-frelon/paris-18), et toute la capitale : [nids de frelons à Paris](/destruction-nid-frelon/paris).',
+        'Dans le 19e, nous traitons aussi les [rats et souris](/deratisation/paris-19) et les [punaises de lit](/punaises-de-lit/paris-19). Secteurs voisins : [Paris 10e](/destruction-nid-frelon/paris-10), [Paris 20e](/destruction-nid-frelon/paris-20), [Paris 11e](/destruction-nid-frelon/paris-11), [Paris 18e](/destruction-nid-frelon/paris-18), [Les Lilas](/destruction-nid-frelon/les-lilas), et toute la capitale : [nids de frelons à Paris](/destruction-nid-frelon/paris).',
       ],
     },
     chiffres: [
@@ -28357,7 +28357,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
       zones: [
         {
           nom: 'L’hôtel de ville, place Jean-Jaurès',
-          texte: 'Place **Jean-Jaurès**, l’**hôtel de ville** est confié à l’architecte municipal Florent Nanquette et inauguré en **février 1935**. De style rationaliste, il abrite une salle des fêtes de 1 200 places ; il est inscrit depuis 2024, retrace Wikipédia. Sur un bâtiment communal, la mairie fait traiter.',
+          texte: 'Place **Jean-Jaurès**, l’**hôtel de ville** est l’œuvre de l’architecte municipal ; il est inauguré en **février 1935**. De style rationaliste, il abrite une salle des fêtes de 1 200 places ; il est inscrit depuis 2024, retrace Wikipédia. Sur un bâtiment communal, la mairie fait traiter.',
           photo: { src: '/villes/montreuil/hotel-de-ville.jpg', alt: 'La façade symétrique en pierre de l’hôtel de ville de Montreuil et sa haute tour carrée, sous un ciel bleu', legende: 'L’**hôtel de ville** de Montreuil.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_ville_Montreuil_Seine_St_Denis_15.jpg' },
         },
         {
@@ -28367,7 +28367,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         },
         {
           nom: 'L’église Saint-Pierre-Saint-Paul',
-          texte: 'Au croisement du boulevard Henri-Barbusse et de la rue Franklin, l’**église Saint-Pierre-Saint-Paul** a un chœur de la fin du **XIIe siècle**. Charles V et Jeanne de Bourbon y sont baptisés, rappelle Wikipédia. Clocher, gâbles et rose offrent recoins et saillies.',
+          texte: 'Au croisement du boulevard Henri-Barbusse et de la rue Franklin, l’**église Saint-Pierre-Saint-Paul** a un chœur de la fin du **XIIe siècle**. Un futur roi de France y est baptisé, rappelle Wikipédia. Clocher, gâbles et rose offrent recoins et saillies.',
           photo: { src: '/villes/montreuil/eglise-saint-pierre-saint-paul.jpg', alt: 'La façade gothique de l’église Saint-Pierre-Saint-Paul de Montreuil, sa rose et son pignon', legende: 'L’**église Saint-Pierre-Saint-Paul**.', credit: 'Damien Boilley', licence: 'CC BY 2.0', page: W + 'Montreuil_%C3%A9glise_Saint-Pierre-Saint-Paul_facade.jpg' },
         },
         {
@@ -28387,7 +28387,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         },
         {
           nom: 'Le musée de l’Histoire vivante',
-          texte: 'À l’entrée ouest du **parc Montreau**, le **musée de l’Histoire vivante** ouvre le **26 mars 1939** dans la villa à l’italienne que Théophile Sueur, maire et industriel, se fait construire en **1874**, raconte Wikipédia.',
+          texte: 'À l’entrée ouest du **parc Montreau**, le **musée de l’Histoire vivante** ouvre le **26 mars 1939** dans la villa à l’italienne qu’un maire industriel de la ville se fait construire en **1874**, raconte Wikipédia.',
           photo: { src: '/villes/montreuil/musee-histoire-vivante.jpg', alt: 'La villa claire à l’italienne du musée de l’Histoire vivante, ses grands arbres et ses graminées', legende: 'Le **musée de l’Histoire vivante**, parc Montreau.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Mus%C3%A9e_Histoire_Vivante_Montreuil_Seine_St_Denis_1.jpg' },
         },
         {
@@ -28422,12 +28422,12 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         },
         {
           nom: 'L’église Saint-Charles des Ruffins',
-          texte: 'Rue des Ruffins, l’**église Saint-Charles** est construite en **1965** par Georges Auzenat, à côté de la chapelle devenue trop petite. Sa charpente est faite de tôles d’acier, décrit Wikipédia.',
+          texte: 'Rue des Ruffins, l’**église Saint-Charles** est construite en **1965**, à côté de la chapelle devenue trop petite. Sa charpente est faite de tôles d’acier, décrit Wikipédia.',
           photo: { src: '/villes/montreuil/saint-charles-des-ruffins.jpg', alt: 'Les conifères et l’entrée de l’église Saint-Charles des Ruffins, rue des Ruffins', legende: 'L’**église Saint-Charles des Ruffins**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_St_Charles_Ruffins_-_Montreuil_(FR93)_-_2020-10-23_-_1.jpg' },
         },
         {
           nom: 'La chapelle Saint-Charles des Ruffins',
-          texte: 'La **chapelle** voisine est bâtie en **1933** par Charles Venner, selon Wikipédia. Brique rouge, clocheton et statue en façade : chaque arête de toit peut porter un nid primaire au printemps.',
+          texte: 'La **chapelle** voisine est bâtie en **1933**, selon Wikipédia. Brique rouge, clocheton et statue en façade : chaque arête de toit peut porter un nid primaire au printemps.',
           photo: { src: '/villes/montreuil/chapelle-des-ruffins.jpg', alt: 'La petite chapelle de brique rouge à clocheton et statue de Saint-Charles des Ruffins, derrière une palissade', legende: 'La **chapelle des Ruffins**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Chapelle_St_Charles_Ruffins_Montreuil_Seine_St_Denis_1.jpg' },
         },
         {
@@ -28442,7 +28442,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         },
         {
           nom: 'Mozinor, la zone industrielle nord',
-          texte: '**Mozinor**, pour « Montreuil zone industrielle nord », est un bâtiment industriel réalisé par Claude Le Goas, architecte et urbaniste de la ville de 1958 à 1990, rappelle Wikipédia. Ses toitures rouges couvrent des ateliers ; leur exploitant commande.',
+          texte: '**Mozinor**, pour « Montreuil zone industrielle nord », est un bâtiment industriel conçu par l’architecte-urbaniste de la ville, en poste de 1958 à 1990, rappelle Wikipédia. Ses toitures rouges couvrent des ateliers ; leur exploitant commande.',
           photo: { src: '/villes/montreuil/mozinor.jpg', alt: 'Les toitures rouges et les étages du bâtiment industriel Mozinor', legende: 'Les toitures de **Mozinor**.', credit: 'Teknad', licence: 'CC BY-SA 4.0', page: W + 'Mozinor_-_toitures.jpg' },
         },
       ],
@@ -28452,11 +28452,11 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
       paras: [
         'Le nom de Montreuil viendrait de **Monasteriolum**, « petit monastère ». La commune s’est longtemps appelée Montreuil-sous-Bois ; ce nom a été officiellement abandonné au profit de « Montreuil », retrace Wikipédia.',
         'On divise la ville en deux : le **Bas-Montreuil** au sud-ouest, près de Paris, et le **Haut-Montreuil** au nord et à l’est, sur la butte du plateau de Romainville. Le relief s’accentue à mesure qu’on s’éloigne de la capitale.',
-        'Sous le calcaire du Haut-Montreuil, une couche de marnes riches en **gypse** a été exploitée en carrières. Ce plâtre a servi à enduire les façades parisiennes, sur ordre de Louis XIV, précise Wikipédia.',
+        'Sous le calcaire du Haut-Montreuil, une couche de marnes riches en **gypse** a été exploitée en carrières. Ce plâtre a servi, sur ordre royal, à enduire les façades parisiennes, précise Wikipédia.',
         'Le village médiéval s’est installé dans un talweg, là où se trouvent aujourd’hui le centre-ville et la mairie. Dès **1260**, les sources de Montreuil alimentent en eau le château de Vincennes.',
         'Les **murs à pêches**, inventés pour protéger les pêchers du froid, ont fait la renommée de la ville : en 1750, 600 habitants s’occupaient du pêcher, selon Wikipédia. Il en reste des parcelles et des murs anciens, au nord-est.',
         'Ces vieux **murs de plâtre** sont parfaits pour les guêpes : joints creux, fissures, chaperons de tuiles. Un va-et-vient régulier vers un même trou trahit le nid ; nous injectons l’insecticide dans la fente, sans démolir.',
-        'Au XIXe siècle, Montreuil accueille des **ateliers** du bois et des peaux, des fabriques de jouets, des briqueteries et des plâtreries. En 1897, Georges Méliès y construit le premier studio de prises de vues.',
+        'Au XIXe siècle, Montreuil accueille des **ateliers** du bois et des peaux, des fabriques de jouets, des briqueteries et des plâtreries. En 1897, la ville accueille le premier studio de prises de vues.',
         'Le **Bas-Montreuil** réunit les anciens ateliers de la ville, note Wikipédia. Verrières, sheds et toitures de tôle y forment des abris chauds pour un nid de guêpes en été.',
         'Le **tissu pavillonnaire** est d’une grande diversité, note Wikipédia : anciennes fermes et maisons maraîchères, maisons ouvrières en briquettes, pavillons standardisés, hôtels particuliers, demeures en meulière.',
         'Selon le dernier détail repris par Wikipédia, **14,3 %** des logements sont des maisons individuelles et **83,6 %** des appartements. Jardins, haies et remises de ces pavillons offrent des abris à une reine.',
@@ -28651,7 +28651,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         'Bagnolet compte **43 086 habitants** (Insee, 2023), répartis en **17 705 ménages**, pour **19 466 logements** et une densité de 16 765 habitants au kilomètre carré. La ville touche Paris, dans le sud de la Seine-Saint-Denis.',
         'Elle est officiellement découpée en **sept quartiers** : le centre-ville, le plateau, la Dhuys, les Malassis, La Noue, le centre-sud et les Coutures, détaille Wikipédia. Pavillons et grands ensembles s’y côtoient.',
         'Notre **société de destruction de nids** part de Saint-Maurice et rejoint Bagnolet par Vincennes et Montreuil. En **urgence** (frelons dans un arbre de la Dhuys, guêpes sous la toiture d’un pavillon des Coutures, nid sur un balcon des Malassis), nous sommes sur place en moins d’une heure en général, 7j/7. Le **traitement** se fait depuis le sol, une fenêtre, un balcon ou les combles, à la perche jusqu’à 23 mètres.',
-        'À Bagnolet, nous traitons aussi les [rats et souris](/deratisation/bagnolet) et les [punaises de lit](/punaises-de-lit/bagnolet). Villes proches : [Montreuil](/destruction-nid-frelon/montreuil), [Paris 20e](/destruction-nid-frelon/paris-20), [Paris 19e](/destruction-nid-frelon/paris-19), [Vincennes](/destruction-nid-frelon/vincennes), et tout le département de la [Seine-Saint-Denis](/destruction-nid-frelon/seine-saint-denis).',
+        'À Bagnolet, nous traitons aussi les [rats et souris](/deratisation/bagnolet) et les [punaises de lit](/punaises-de-lit/bagnolet). Villes proches : [Montreuil](/destruction-nid-frelon/montreuil), [Paris 20e](/destruction-nid-frelon/paris-20), [Paris 19e](/destruction-nid-frelon/paris-19), [Vincennes](/destruction-nid-frelon/vincennes), [Les Lilas](/destruction-nid-frelon/les-lilas), et tout le département de la [Seine-Saint-Denis](/destruction-nid-frelon/seine-saint-denis).',
       ],
     },
     chiffres: [
@@ -28666,7 +28666,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
       zones: [
         {
           nom: 'L’hôtel de ville, place Salvador-Allende',
-          texte: 'Face à la rue Raoul-Berton, l’**hôtel de ville** est achevé en **1881** par l’architecte C. Monière. Brique et pierre, cinq axes de fenêtres, horloge sous un pignon triangulaire, balcon au-dessus du portail : la mairie fait traiter ses façades.',
+          texte: 'Face à la rue Raoul-Berton, l’**hôtel de ville** est achevé en **1881**. Brique et pierre, cinq axes de fenêtres, horloge sous un pignon triangulaire, balcon au-dessus du portail : la mairie fait traiter ses façades.',
           photo: { src: '/villes/bagnolet/hotel-de-ville.jpg', alt: 'La façade de brique rose et de pierre de l’hôtel de ville de Bagnolet, son horloge et son balcon', legende: 'L’**hôtel de ville** de Bagnolet.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_-_Bagnolet_(FR93)_-_2021-04-30_-_2.jpg' },
         },
         {
@@ -28676,12 +28676,12 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         },
         {
           nom: 'L’église Saint-Leu-Saint-Gilles',
-          texte: 'Rue Sadi-Carnot, à l’angle de la rue Lénine, l’**église Saint-Leu-Saint-Gilles** est fondée en **1235**. Ses travées orientales datent du XVIe siècle et portent les armes d’Henri II et de Diane de Poitiers ; elle est inscrite depuis 1977, rappelle Wikipédia.',
+          texte: 'Rue Sadi-Carnot, à l’angle de la rue Lénine, l’**église Saint-Leu-Saint-Gilles** est fondée en **1235**. Ses travées orientales datent du XVIe siècle et portent des initiales et des armes royales ; elle est inscrite depuis 1977, rappelle Wikipédia.',
           photo: { src: '/villes/bagnolet/saint-leu-saint-gilles-sud.jpg', alt: 'L’église Saint-Leu-Saint-Gilles de Bagnolet, son clocher carré et sa façade claire, sous un ciel bleu', legende: 'L’**église Saint-Leu-Saint-Gilles**.', credit: 'Poulpy', licence: 'CC BY-SA 3.0', page: W + '%C3%89glise_Saint-Leu-Saint-Gilles,_Bagnolet_-_View_from_South.jpg' },
         },
         {
           nom: 'Le clocher de Saint-Leu',
-          texte: 'La façade, les trois travées occidentales et le **clocher** sont du XVIIIe siècle : les fondations sont lancées en **1722** à l’initiative de la duchesse d’Orléans. La restauration de l’église a duré près de trente ans, jusqu’en 2000, précise Wikipédia.',
+          texte: 'La façade, les trois travées occidentales et le **clocher** sont du XVIIIe siècle : les fondations sont lancées en **1722**. La restauration de l’église a duré près de trente ans, jusqu’en 2000, précise Wikipédia.',
           photo: { src: '/villes/bagnolet/saint-leu-saint-gilles-clocher.jpg', alt: 'Le clocher à toit pointu et le flanc de l’église Saint-Leu-Saint-Gilles devant des immeubles', legende: 'Le **clocher de Saint-Leu**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Sts_Leu_Gilles_Bagnolet_6.jpg' },
         },
         {
@@ -28691,7 +28691,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         },
         {
           nom: 'Notre-Dame-de-Pontmain, aux Coutures',
-          texte: 'À l’angle de la rue du Lieutenant-Thomas et de la rue Robespierre, **Notre-Dame-de-Pontmain** est bâtie de **1927 à 1931** sur les plans d’Augustin Courcoux. Style néo-roman, murs de brique alternée de pierre, selon Wikipédia.',
+          texte: 'À l’angle de la rue du Lieutenant-Thomas et de la rue Robespierre, **Notre-Dame-de-Pontmain** est bâtie de **1927 à 1931**. Style néo-roman, murs de brique alternée de pierre, selon Wikipédia.',
           photo: { src: '/villes/bagnolet/notre-dame-de-pontmain.jpg', alt: 'La façade de brique décorée et le portail en arc de Notre-Dame-de-Pontmain, à Bagnolet', legende: 'L’**église Notre-Dame-de-Pontmain**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Notre-Dame_Pontmain_Bagnolet_1.jpg' },
         },
         {
@@ -28731,7 +28731,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         },
         {
           nom: 'La promenade haute du parc',
-          texte: 'Une promenade bordée de garde-corps longe le parc, au-dessus des pelouses et des arbres. Le parc abrite aussi la sculpture monumentale d’Ipoustéguy, **À la santé de la Révolution**, érigée pour le bicentenaire, note Wikipédia.',
+          texte: 'Une promenade bordée de garde-corps longe le parc, au-dessus des pelouses et des arbres. Le parc abrite aussi une sculpture monumentale érigée pour le **bicentenaire de la Révolution**, note Wikipédia.',
           photo: { src: '/villes/bagnolet/parc-jean-moulin-vue.jpg', alt: 'Une large promenade bétonnée bordée d’un garde-corps et de pelouses, au parc Jean-Moulin', legende: 'La promenade du **parc Jean-Moulin**.', credit: 'Guilhem Vellut', licence: 'CC BY 2.0', page: W + 'Parc_d%C3%A9partemental_Jean-Moulin_les_Guilands_@_Bagnolet_@_Paris_(31330296891).jpg' },
         },
         {
@@ -28762,14 +28762,14 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         'Le nom de Bagnolet vient du latin tardif **balneoletum**, qui rappelle un ancien établissement de **bains**. La forme actuelle apparaît sur des documents dès 1273, selon Wikipédia.',
         'La ville occupe une **dépression** orientée nord-sud, entre les collines de Romainville à l’est et celles de Ménilmontant et de Belleville à l’ouest. Le terrain culmine à 119 mètres sur le plateau oriental.',
         'Le sous-sol contient des **marnes et masses de gypse** : des carrières à galeries souterraines ont miné le flanc est du « fossé ». La dernière plâtrière ferme à la fin des années 1920, les briqueteries tiennent jusqu’aux années 1950.',
-        'En **1384**, les archives citent à Bagnolet une maison appelée la **Folie Guépié**, donnée par Charles VI à son chambellan, retrace Wikipédia. Le nom fait sourire ; les guêpes, elles, sont toujours là chaque été.',
+        'En **1384**, les archives citent à Bagnolet une maison appelée la **Folie Guépié**, donnée par le roi à son chambellan, retrace Wikipédia. Le nom fait sourire ; les guêpes, elles, sont toujours là chaque été.',
         'Au Moyen Âge, le village vit de ses **vignes**, de ses cultures, de son moulin à vent et de ses plâtrières. Plus tard viennent les pêchers, puis les pommiers, les poiriers et les **fleurs** en plein champ ou en serre.',
         'Ces anciens **clos** ont laissé des murs de pierre et de plâtre, des fonds de jardin et des arbres fruitiers. Fruits tombés et vieux murs fissurés attirent les guêpes en fin d’été : ramassez les fruits, signalez la fissure.',
         'En **1865**, un aqueduc souterrain est aménagé pour amener les eaux de la Dhuis au réservoir de Ménilmontant. Son tracé, non constructible, crée une coupure douce dans le bâti, au nord-ouest, dans le quartier de la **Dhuys**.',
         'Le quartier de la Dhuys est **pavillonnaire**, comme une partie du centre-ville, du plateau et du centre-sud. Le dessous d’un toit de pavillon, un abri de jardin ou une haie suffisent à une reine au printemps.',
         'Les **Coutures**, au sud, sont un ancien quartier industriel de menuiserie et de ferrailleurs devenu pavillonnaire, note Wikipédia. Le quartier passe de 374 habitants en 1872 à 6 500 en 1911.',
         'À Bagnolet, de vieux ateliers ont été réhabilités en lieux d’activité, en salles de spectacle ou en **lofts**. Verrières, toits de tôle, charpentes apparentes : de bons abris pour une colonie en été.',
-        'Les **Malassis**, à l’est, sont d’anciens clos à pêches remplacés par de grands ensembles. Le chantier, confié à Bernard Zehrfuss, compte 741 logements, puis 883 issus d’un projet complémentaire, selon Wikipédia.',
+        'Les **Malassis**, à l’est, sont d’anciens clos à pêches remplacés par de grands ensembles. Le chantier compte 741 logements, puis 883 issus d’un projet complémentaire, selon Wikipédia.',
         'La commune se dote d’un **office HLM** en 1951. Il construit et gère la cité Anatole-France (1955), les Malassis et les Rigondes (1957), les ensembles Girardot, Pierre-et-Marie-Curie et Robespierre, puis La Noue (1971).',
         'En **logement social**, le bailleur ou le gardien nous appelle pour un nid sur une façade, dans un arbre de résidence ou au-dessus d’une porte de hall. Compte rendu écrit et photos lui sont envoyés.',
         'Selon l’Insee, **30,2 %** des ménages sont propriétaires de leur résidence principale en 2023 et **91,7 %** des logements sont des résidences principales.',
@@ -28946,6 +28946,309 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         ],
       },
       mairieNote: 'À Bagnolet, la mairie gère les nids des écoles, des squares, du parc du château de l’Étang, des cimetières Pasteur et Raspail, des voiries et des bâtiments municipaux. Le parc Jean-Moulin et les collèges relèvent du département, les lycées de la région ; l’autoroute, le métro et les tours de bureaux, de leur gestionnaire. Pour un immeuble, le syndic ou le bailleur passe commande ; pour un pavillon, le propriétaire ou le locataire s’adresse lui-même à une entreprise de désinsectisation.',
+    },
+  },
+  'les-lilas': {
+    maj: '2026-12-05',
+    accroche: 'Les Lilas, sur la colline de Belleville : la mairie de la rue de Paris, le théâtre du Garde-Chasse, Notre-Dame-du-Rosaire, le fort de Romainville et sa tour hertzienne, les parcs Lucie-Aubrac et Simone-Veil. Guêpes et frelons y nichent de mai à octobre, dans les jardins de pavillons comme sous les toits d’immeubles.',
+    societe: {
+      titre: 'Destruction de nid de guêpes et de frelons aux Lilas (93260) : de la porte des Lilas au fort',
+      paras: [
+        'Les Lilas comptent **23 843 habitants** (Insee, 2023), **10 934 ménages** et **11 969 logements**. La densité atteint 18 923 habitants au kilomètre carré ; ses habitants sont les **Lilasiens**.',
+        'La ville occupe la **colline de Belleville**, au sud-ouest de la Seine-Saint-Denis. Elle porte le **point culminant du département**, à 131 mètres, rappelle Wikipédia. Elle a été formée en 1867 sur des terres de Romainville, de Pantin et de Bagnolet, aux portes de Paris.',
+        'Notre **société de destruction de nids** part de Saint-Maurice et monte aux Lilas par Vincennes, Montreuil et Bagnolet. En **urgence** (frelons dans un arbre de jardin, guêpes sous le toit d’un pavillon de l’Avenir, nid sur un balcon de la rue de Paris), nous arrivons en moins d’une heure en général, 7j/7. Le **traitement** se fait du sol, d’une fenêtre, d’un balcon ou des combles, à la perche jusqu’à 23 mètres.',
+        'Aux Lilas, nous traitons aussi les [rats et souris](/deratisation/les-lilas) et les [punaises de lit](/punaises-de-lit/les-lilas). Villes proches : [Bagnolet](/destruction-nid-frelon/bagnolet), [Paris 19e](/destruction-nid-frelon/paris-19), [Paris 20e](/destruction-nid-frelon/paris-20), [Montreuil](/destruction-nid-frelon/montreuil), et tout le département de la [Seine-Saint-Denis](/destruction-nid-frelon/seine-saint-denis).',
+      ],
+    },
+    chiffres: [
+      { valeur: '23 843', texte: 'habitants en 2023 (Insee), pour 10 934 ménages.', source: insee('93045', 'Les Lilas') },
+      { valeur: '39,8 %', texte: 'des ménages sont propriétaires de leur logement (Insee, 2023) ; les autres relèvent d’un bailleur ou d’un propriétaire privé.', source: insee('93045', 'Les Lilas') },
+      { valeur: '91,2 %', texte: 'des logements sont des résidences principales (Insee, 2023) ; 1,9 % sont des résidences secondaires ou logements occasionnels.', source: insee('93045', 'Les Lilas') },
+      { valeur: '131 m', texte: 'd’altitude : le point le plus haut de la Seine-Saint-Denis se trouve aux Lilas, sur la colline de Belleville (Wikipédia).', source: wiki('Les Lilas', 'géographie') },
+    ],
+    quartiers: {
+      titre: 'Frelons et guêpes aux Lilas : mairie, Garde-Chasse, Rosaire, fort de Romainville, parcs et squares',
+      intro: 'La mairie, le théâtre du Garde-Chasse, Notre-Dame-du-Rosaire, le fort de Romainville, la place du Général-de-Gaulle, les parcs Lucie-Aubrac, Simone-Veil et de la République, les squares, le cimetière : les lieux où nous intervenons.',
+      zones: [
+        {
+          nom: 'L’hôtel de ville, rue de Paris',
+          texte: 'Au 96, **rue de Paris**, l’**hôtel de ville** est bâti de **1883 à 1884** sur un terrain acquis en 1880. Tout en pierre de taille, il s’ouvre par trois portails voûtés au sommet d’un escalier extérieur, rappelle Wikipédia. Sur ce bâtiment, la mairie commande.',
+          photo: { src: '/villes/les-lilas/hotel-de-ville.jpg', alt: 'La façade en pierre de l’hôtel de ville des Lilas, ses arcades, ses drapeaux et sa tourelle à horloge', legende: 'L’**hôtel de ville** des Lilas.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'H%C3%B4tel_Ville_-_Les_Lilas_(FR93)_-_2021-05-01_-_2.jpg' },
+        },
+        {
+          nom: 'La tourelle et l’horloge',
+          texte: 'Au-dessus de l’axe central, une **tourelle de toit** se termine par une lanterne élancée ; plus bas, une horloge sous un pignon triangulaire. Lucarnes, ardoises et corniches : de quoi abriter un nid de guêpes à l’abri de la pluie.',
+          photo: { src: '/villes/les-lilas/mairie-detail.jpg', alt: 'La tourelle pointue, l’horloge et le pignon de l’hôtel de ville des Lilas, vus d’en bas', legende: 'La tourelle de l’**hôtel de ville**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Mairie_Lilas_4.jpg' },
+        },
+        {
+          nom: 'Le théâtre du Garde-Chasse',
+          texte: 'Construit au début du XXe siècle et inspiré du **Grand Trianon**, le **Garde-Chasse** est l’ancienne salle des fêtes, alors « la plus vaste de la couronne parisienne ». Son intérieur est inscrit depuis **1990**, précise Wikipédia. Équipement municipal : la mairie fait traiter.',
+          photo: { src: '/villes/les-lilas/theatre-garde-chasse-facade.jpg', alt: 'La façade en pierre du théâtre du Garde-Chasse, ses grandes baies cintrées et son perron', legende: 'Le **théâtre du Garde-Chasse**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Th%C3%A9%C3%A2tre_Garde_Chasse_Lilas_5.jpg' },
+        },
+        {
+          nom: 'Notre-Dame-du-Rosaire',
+          texte: 'Rue Jean-Moulin, l’ancienne rue de l’Avenir, l’**église Notre-Dame-du-Rosaire** est inaugurée le **30 janvier 2011**. Elle remplace une chapelle de **1887**, aux murs de bois et de plâtre, utilisée plus d’un siècle. Son campanile de béton blanc porte les cloches.',
+          photo: { src: '/villes/les-lilas/eglise-notre-dame-du-rosaire.jpg', alt: 'Le campanile blanc et ses cloches devant l’église Notre-Dame-du-Rosaire des Lilas', legende: 'Le campanile de **Notre-Dame-du-Rosaire**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + '%C3%89glise_Notre-Dame_Rosaire_Lilas_1.jpg' },
+        },
+        {
+          nom: 'La rue de l’Avenir autrefois',
+          texte: 'Sur cette carte postale, la **rue de l’Avenir** aligne la poste et le clocher de l’ancienne église, au cœur du lotissement de l’Avenir. Le quartier porte toujours ce nom ; le fort de Romainville y est rattaché.',
+          photo: { src: '/villes/les-lilas/rue-de-l-avenir-ancienne.jpg', alt: 'Carte postale ancienne : la rue de l’Avenir des Lilas, la poste et le clocher de l’église', legende: 'La **rue de l’Avenir**, carte postale ancienne.', credit: 'Auteur inconnu', licence: 'Domaine public', page: W + 'Lafontaine_7_-_LES_LILAS_-_Rue_de_l%27Avenir_-_L%27Eglise_et_la_Poste.JPG' },
+        },
+        {
+          nom: 'La rue de Paris autrefois',
+          texte: 'Dans le prolongement de la rue de Belleville, la **rue de Paris** est l’axe principal de la ville ; elle file vers Romainville et Noisy-le-Sec. La carte postale montre ses arbres d’alignement et ses rails de tramway.',
+          photo: { src: '/villes/les-lilas/rue-de-paris-ancienne.jpg', alt: 'Carte postale ancienne : la rue de Paris des Lilas, ses arbres, ses boutiques et ses rails', legende: 'La **rue de Paris**, carte postale ancienne.', credit: 'Auteur inconnu', licence: 'Domaine public', page: W + 'Gaillard_-_LES_LILAS_-_Rue_de_Paris.jpg' },
+        },
+        {
+          nom: 'La station du tramway, place Paul-de-Kock',
+          texte: 'Une ligne de **tramway** reliait Les Lilas à la place de l’Opéra. Dès la fin du XIXe siècle, la ville abritait un grand dépôt de tramways, devenu le dépôt de bus de Floréal, retrace Wikipédia.',
+          photo: { src: '/villes/les-lilas/place-paul-de-kock-tramway.jpg', alt: 'Carte postale ancienne : un tramway et des voyageurs à la station de la place Paul-de-Kock', legende: 'La station du **tramway de l’Opéra**.', credit: 'Auteur inconnu', licence: 'Domaine public', page: W + 'LES_LILAS_-_Station_du_tramway_de_l%27Op%C3%A9ra,_Place_Paul_de_Kock.JPG' },
+        },
+        {
+          nom: 'La porte du fort de Romainville',
+          texte: 'Bâti de **1844 à 1848** pour protéger Paris, le **fort de Romainville** couvrait 20 hectares, 3 aujourd’hui. Il garde le nom de la commune dont il dépendait avant 1867. En 1870, les habitants s’y réfugient, rappelle Wikipédia.',
+          photo: { src: '/villes/les-lilas/porte-du-fort.jpg', alt: 'La porte en pierre et son arche du fort de Romainville, aux Lilas, sous un ciel bleu', legende: 'La **porte du fort de Romainville**.', credit: 'Cangadoba', licence: 'CC BY-SA 4.0', page: W + 'Porte_du_fort_de_Romainville.jpg' },
+        },
+        {
+          nom: 'Le fort, lieu de mémoire',
+          texte: 'De **1940 à 1944**, le fort devient un camp d’internement par lequel passent **7 000 personnes**, surtout des femmes. Ses remparts et ses fossés enherbés offrent aujourd’hui des talus où nichent les guêpes terricoles.',
+          photo: { src: '/villes/les-lilas/fort-panorama-ancien.jpg', alt: 'Carte postale ancienne : panorama du fort de Romainville, ses remparts et ses fossés', legende: 'Le **fort de Romainville**, carte postale ancienne.', credit: 'Auteur inconnu', licence: 'Domaine public', page: W + 'BF_2_-_LES_LILAS_-_Panorama_du_Fort_de_Romainville_(cot%C3%A9_Nord-Est).JPG' },
+        },
+        {
+          nom: 'La place du Général-de-Gaulle',
+          texte: 'Au XIXe siècle, on défriche le bois de Romainville pour bâtir des maisons le long d’**allées cavalières en étoile** autour d’un rond-point : l’actuelle **place du Général-de-Gaulle**, explique Wikipédia. Ses massifs plantés attirent les ouvrières en été.',
+          photo: { src: '/villes/les-lilas/place-charles-de-gaulle.jpg', alt: 'Le rond-point planté de la place du Général-de-Gaulle, un lampadaire et des maisons bourgeoises', legende: 'La **place du Général-de-Gaulle**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Place_Charles_Gaulle_-_Les_Lilas_(FR93)_-_2020-10-14_-_2.jpg' },
+        },
+        {
+          nom: 'Une maison de la rue Jean-Moulin',
+          texte: 'Rue Jean-Moulin, une maison se dresse derrière un haut **mur de clôture** couvert de lierre. Les lotissements du XIXe siècle ont laissé des jardins clos de murs, des remises et de grands arbres : des recoins tout trouvés pour une colonie.',
+          photo: { src: '/villes/les-lilas/maison-rue-jean-moulin.jpg', alt: 'Une maison bourgeoise derrière un haut mur couvert de lierre, rue Jean-Moulin aux Lilas', legende: 'Une maison de la **rue Jean-Moulin**.', credit: 'VVVCFFrance', licence: 'CC0', page: W + 'Rue_Jean_Moulin_Les_Lilas_Maison_du_n%C2%B0_40_et_borne_des_eaux_de_Paris.jpg' },
+        },
+        {
+          nom: 'Le parc Lucie-Aubrac',
+          texte: 'Le **parc Lucie-Aubrac** garde un sous-bois de grands arbres au bord d’une pelouse. Bois mort, souches et terre meuble : les guêpes y creusent leur nid au sol, les frelons européens dans un tronc creux.',
+          photo: { src: '/villes/les-lilas/parc-lucie-aubrac.jpg', alt: 'Une pelouse et un sous-bois de grands arbres dénudés au parc Lucie-Aubrac des Lilas', legende: 'Le **parc Lucie-Aubrac**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Parc_Lucie_Aubrac_-_Les_Lilas_(FR93)_-_2021-05-01_-_1.jpg' },
+        },
+        {
+          nom: 'Les allées du parc Lucie-Aubrac',
+          texte: 'Large allée, pelouses et bancs : le parc reçoit les familles toute l’année. Un nid repéré dans un arbre ou une haie d’un parc communal se signale à la mairie, qui commande l’intervention.',
+          photo: { src: '/villes/les-lilas/parc-lucie-aubrac-hiver.jpg', alt: 'Une large allée entre des pelouses et des arbres au parc Lucie-Aubrac, devant des immeubles', legende: 'Une allée du **parc Lucie-Aubrac**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Parc_Lucie_Aubrac_-_Les_Lilas_(FR93)_-_2024-02-18_-_1.jpg' },
+        },
+        {
+          nom: 'Le parc Simone-Veil',
+          texte: 'Au **parc Simone-Veil**, une longue pergola couverte borde la pelouse. Poutres, chevrons et dessous de toiture : un abri sec où une fondatrice peut accrocher son nid au printemps.',
+          photo: { src: '/villes/les-lilas/parc-simone-veil.jpg', alt: 'Une pelouse, un jeune arbre et une longue pergola couverte au parc Simone-Veil des Lilas', legende: 'Le **parc Simone-Veil**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Parc_Simone_Veil_-_Les_Lilas_(FR93)_-_2021-05-01_-_1.jpg' },
+        },
+        {
+          nom: 'Le parc de la République',
+          texte: 'Entre les immeubles, le **parc de la République** associe arbustes, pelouse et clôture de bois. Une haie dense peut cacher un nid de guêpes à hauteur d’enfant : avant de tailler, observez les allées et venues.',
+          photo: { src: '/villes/les-lilas/parc-de-la-republique.jpg', alt: 'Des arbres, une pelouse et une clôture de bois au parc de la République, devant des immeubles', legende: 'Le **parc de la République**.', credit: 'VVVCFFrance', licence: 'CC0', page: W + 'Parc_de_la_R%C3%A9publique_Les_Lilas_1.jpg' },
+        },
+        {
+          nom: 'Le square du Docteur-Courcoux',
+          texte: 'Un long cheminement entre clôtures et arbres traverse le **square du Docteur-Courcoux**. Les palissades et les poteaux de bois, rongés par les ouvrières pour la pâte à papier de leur nid, montrent parfois des stries claires.',
+          photo: { src: '/villes/les-lilas/square-docteur-courcoux.jpg', alt: 'Un long chemin bordé de clôtures, d’arbres et d’immeubles au square du Docteur-Courcoux', legende: 'Le **square du Docteur-Courcoux**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Square_Docteur_Courcoux_-_Les_Lilas_(FR93)_-_2021-05-01_-_1.jpg' },
+        },
+        {
+          nom: 'Le square Georges-Valbon',
+          texte: 'Pelouse, arbres en fleurs et massifs au pied des immeubles : le **square Georges-Valbon** est un petit jardin public entre les immeubles. Pour un nid dans un arbre du square, la mairie ; sur la façade voisine, le syndic.',
+          photo: { src: '/villes/les-lilas/square-georges-valbon.jpg', alt: 'Une pelouse, un arbre et des massifs au pied des immeubles du square Georges-Valbon', legende: 'Le **square Georges-Valbon**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Square_Georges_Valbon_-_Les_Lilas_(FR93)_-_2021-05-01_-_1.jpg' },
+        },
+        {
+          nom: 'Le cimetière communal',
+          texte: 'Le **cimetière** communal abrite une stèle de bronze à la mémoire du génocide arménien, rappelle Wikipédia. Fleurs en pot et tombes anciennes attirent les insectes ; un nid dans une sépulture se traite sans rien démonter.',
+          photo: { src: '/villes/les-lilas/cimetiere-allee.jpg', alt: 'Des tombes fleuries de chrysanthèmes jaunes et violets au cimetière des Lilas', legende: 'Le **cimetière** des Lilas.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Cimeti%C3%A8re_Lilas_6.jpg' },
+        },
+      ],
+    },
+    local: {
+      titre: 'Les Lilas : guêpes et frelons entre jardins, immeubles et fort',
+      paras: [
+        'La ville doit son nom aux **jardins fleuris** qui couvraient la colline sous le Second Empire, et surtout aux lilas des guinguettes et des cabarets. En 1867, on avait aussi envisagé « Napoléon-le-Bois », rappelle Wikipédia.',
+        'L’agglomération s’est formée sur le **bois de Romainville**, aussi appelé bois des Bouleaux, lieu de promenade des habitants de l’est parisien. Il est défriché à partir des années 1830.',
+        'Vers 1850, les terrains de la partie ouest du bois sont lotis pour une population aisée. Ces nouveaux habitants obtiennent la création d’une **commune autonome**, le 24 juillet 1867.',
+        'La commune est taillée dans **trois communes voisines** : Romainville, Pantin et Bagnolet. Le fort, l’actuel parc des sports et le lotissement en étoile viennent de Romainville.',
+        'Ces **lotissements** ont laissé des maisons bourgeoises, des villas et des pavillons avec jardin, derrière des murs de clôture. Sous les tuiles et dans les combles, les guêpes trouvent la chaleur qu’elles recherchent.',
+        'Dans un **jardin clos**, le nid de guêpes se loge dans un mur, un tas de bois, un abri de jardin ou au ras du sol. Repérez l’entrée en suivant les ouvrières de loin, puis envoyez-nous la photo.',
+        'Avec **18 923 habitants au kilomètre carré** (Insee, 2023), la ville est surtout faite d’immeubles. Un nid sous un balcon, dans un coffre de volet roulant ou sous une corniche se traite depuis le logement ou à la perche.',
+        'Selon l’Insee, **39,8 %** des ménages sont propriétaires de leur résidence principale en 2023 et **91,2 %** des logements sont des résidences principales.',
+        'En **copropriété**, toiture, façade et arbres de la cour sont à la charge du syndicat ; un balcon ou des volets, à celle de l’occupant. Nous adressons le compte rendu au syndic.',
+        'L’Insee range Les Lilas parmi les communes les plus **mixtes** de la métropole : 78 % des habitants vivent dans des quartiers définis comme mixtes, note Wikipédia. Pavillons, immeubles anciens et résidences récentes s’y mêlent.',
+        'Perchée sur la colline, la ville domine Paris ; la **rue de Paris** y prolonge la rue de Belleville. Sur ces pentes exposées, les toitures chauffent vite au soleil d’été.',
+        'Au nord, le **fort de Romainville** porte la **tour hertzienne** de 124 mètres, achevée en 1987 : un fût de 92 mètres et une coupole de 43 mètres de diamètre. Elle sert de repère dans tout le nord-est parisien.',
+        'Les fossés et talus du fort, comme les anciennes carrières de gypse de la **Corniche des forts** voisine (64 hectares sur Romainville, Les Lilas, Pantin et Noisy-le-Sec), offrent aux guêpes un sol meuble et ensoleillé.',
+        'Les **écoles** (six maternelles et quatre primaires publiques), les parcs, les squares, le cimetière et les équipements municipaux relèvent de la **mairie**. Le collège Marie-Curie relève du département, le lycée de la région.',
+        'Un **établissement de santé** ou une maison de retraite fait appel à nous sur un créneau validé avec ses services techniques. Nous intervenons sans perturber les soins, avec un compte rendu écrit.',
+        'Au **dépôt de bus** de Floréal, aux bureaux ou dans un commerce, nous intervenons avant l’ouverture ou en fin de journée, à la demande du responsable du site.',
+        'Rue de Paris, rue Jean-Moulin, place du Général-de-Gaulle : nous stationnons au plus près, sans gêner la circulation. **Véhicule discret** sur simple demande.',
+        'Le **frelon européen**, plus gros et roux, vole aussi la nuit et se cogne aux fenêtres éclairées. Son nid se cache dans un arbre creux, un grenier ou un conduit de cheminée.',
+        'Le **frelon asiatique**, plus sombre, pattes jaunes, installe en été un grand nid en boule au sommet d’un arbre. Nous l’atteignons à la perche depuis le jardin ou la cour.',
+        'En **avril et en mai**, une reine seule construit un petit nid gris sous un rebord, un store ou une boîte aux lettres. Ne le décrochez pas : un appel suffit.',
+        'Les **lilas** et les arbres à fleurs des jardins attirent les insectes butineurs ; les guêpes, elles, cherchent surtout des proies et du sucre. Couvrez boissons et fruits en terrasse dès juillet.',
+        'Le **frelon asiatique**, que le Muséum national d’Histoire naturelle dit arrivé en France en 2004, se reconnaît à son thorax noir, à son unique anneau orange et à ses pattes jaunes au bout.',
+        'Sur un balcon, des insectes qui entrent et sortent d’un coffre de volet, d’une aération ou d’une jardinière signalent un nid actif. Fermez la fenêtre, restez à distance et envoyez-nous une photo prise de loin.',
+        'Au printemps, la **reine** fonde seule un petit nid sous un abri : auvent, treillage, lucarne, encadrement de fenêtre. En été, la colonie de frelons asiatiques peut migrer vers un nid secondaire au sommet d’un arbre de jardin, de square ou de cour.',
+        'Le **frelon européen**, plus imposant, brun-roux et jaune, cherche l’obscurité : arbre creux, grenier, conduit de cheminée. Il chasse aussi la nuit, attiré par les fenêtres éclairées.',
+        'Les **guêpes** commune et germanique bâtissent un nid gris en fibres de bois mâchées. Aux Lilas, il se loge dans un coffre de volet roulant, sous une tuile, dans un mur de clôture ou au pied d’une haie ; la colonie culmine fin août.',
+        'Des insectes qui passent sous une **ardoise**, sous une feuille de zinc ou par une ventilation de toit signalent un nid dans les combles. Ne bouchez pas le passage : la colonie chercherait une autre issue, parfois vers l’intérieur.',
+        'La **loi du 14 mars 2025** organise un plan national contre le frelon asiatique, décliné par chaque préfet. Après notre passage, vous recevez un compte rendu écrit : espèce, emplacement, date et produit utilisé.',
+        'L’Assurance maladie recommande d’appeler le **15** ou le **112** pour une piqûre dans la bouche ou la gorge, des piqûres multiples, un visage qui enfle ou une gêne respiratoire. Pour une piqûre isolée : eau, savon, puis froid.',
+        'En tenue intégrale, notre **exterminateur de frelons** dépose un insecticide professionnel dans l’orifice du nid, à la perche, à l’échelle ou depuis une fenêtre. Les ouvrières qui rentrent le portent jusqu’à la reine.',
+        'Nos **tarifs** sont annoncés sur photo : **89 € TTC** pour un nid accessible, **149 € TTC** à la perche, **199 € TTC** en toiture, combles ou cheminée ; nacelle sur devis. Le nid traité est garanti **3 mois**.',
+        'Le **18** et le **112** sont réservés aux urgences vitales. Des réponses ministérielles publiées par l’Assemblée nationale le rappellent : un nid chez un particulier se confie à une entreprise de désinsectisation.',
+        'Les futures reines passent l’hiver dans le repli d’un store, une pile de pots, un tas de bois ou une cave. **Ranger en février** leur retire ces refuges, d’où partent les nids du printemps suivant.',
+      ],
+    },
+    intervention: {
+      titre: 'Nid de frelons aux Lilas (93260) : notre intervention',
+      etapes: [
+        { t: 'La photo', x: 'Envoyée par WhatsApp depuis le jardin, la fenêtre ou la rue : espèce, hauteur, accès, prix.' },
+        { t: 'L’arrivée', x: 'Digicode, étage et portail notés ; voisins ou syndic avertis.' },
+        { t: 'Le traitement', x: 'Un technicien Certibiocide dépose l’insecticide professionnel dans le nid : échelle, perche, combles ou toiture.' },
+        { t: 'Le contrôle', x: 'Le lendemain, plus d’activité ; sinon, retour gratuit. Garantie 3 mois.' },
+      ],
+    },
+    cas: {
+      titre: 'Les Lilas : six situations que traite notre exterminateur de guêpes',
+      cas: [
+        { t: 'Des guêpes sous les tuiles d’une maison, quartier de l’Avenir', x: 'Traitement par les combles ou à la perche.' },
+        { t: 'Des frelons au sommet d’un arbre de jardin, près du fort', x: 'Perche depuis le sol.' },
+        { t: 'Un nid dans un coffre de volet roulant, rue de Paris', x: 'Injection par la fente, depuis l’intérieur.' },
+        { t: 'Des guêpes dans un mur de clôture, rue Jean-Moulin', x: 'Injection dans le joint.' },
+        { t: 'Un nid sous un balcon de copropriété, porte des Lilas', x: 'Perche depuis la cour, syndic prévenu.' },
+        { t: 'Des frelons européens dans un grenier, près de la mairie', x: 'Traitement de nuit ou au petit matin.' },
+      ],
+    },
+    quiPaie: {
+      titre: 'Nid de guêpes aux Lilas : qui s’en charge ?',
+      paras: [
+        'Dans votre **maison** ou votre jardin : vous ; locataire, prévenez votre propriétaire.',
+        'En **copropriété** ou en logement social : toitures, façades et espaces verts communs reviennent au syndic ou au bailleur ; un balcon, à son occupant.',
+        'Écoles, parcs Lucie-Aubrac, Simone-Veil et de la République, squares, cimetière et bâtiments municipaux : la **mairie**. Collège : le département ; lycée : la région.',
+        'Fort, tour hertzienne, dépôt de bus et voies publiques : leur **gestionnaire**. Pompiers : seulement en cas de danger vital.',
+      ],
+    },
+    faqComplete: true,
+    // 05/12/2026 : FAQ écrite pour Les Lilas, aucune réponse reprise d’une autre page.
+    faq: [
+      { q: 'Combien coûte la destruction d’un nid aux Lilas ?', a: 'Selon l’accès : 89 € TTC sans matériel, 149 € TTC à la perche, 199 € TTC en toiture, combles ou cheminée ; nacelle sur devis ([tarifs](/tarifs/guepes-frelons)).' },
+      { q: 'Quel délai pour une intervention aux Lilas ?', a: 'Moins d’une heure en général depuis Saint-Maurice, 7j/7, par Montreuil et Bagnolet.' },
+      { q: 'Des guêpes entrent dans mon volet roulant ?', a: 'N’actionnez plus le volet : nous injectons l’insecticide dans le coffre, depuis l’intérieur, dès 89 € TTC.' },
+      { q: 'Un nid dans un arbre du parc Lucie-Aubrac : qui appeler ?', a: 'Le parc est communal : prévenez la mairie, qui fait intervenir une entreprise.' },
+      { q: 'Je suis en copropriété, qui paie pour la toiture ?', a: 'Le syndicat des copropriétaires, via le syndic. Pour votre balcon ou vos volets, c’est vous.' },
+      { q: 'Le nid est dans le grenier de ma maison ?', a: 'Nous traitons depuis les combles, en tenue intégrale, pour 199 € TTC si l’accès se fait par une trappe.' },
+      { q: 'Un nid de frelons à 15 mètres dans un arbre ?', a: 'La perche de 23 mètres suffit, depuis le sol, pour 149 € TTC ([intervention filmée](/blog/nid-frelons-asiatiques-12-metres-nacelle-champigny-sur-marne)).' },
+      { q: 'Des guêpes dans un mur de mon jardin ?', a: 'Ne bouchez pas le trou : nous injectons le produit dans le joint, sans abîmer le mur.' },
+      { q: 'Mon commerce de la rue de Paris attire les guêpes ?', a: 'Nous passons avant l’ouverture et remontons jusqu’au nid ([professionnels](/professionnels)).' },
+      { q: 'Un gros frelon tape contre ma fenêtre la nuit ?', a: 'C’est sans doute un frelon européen, attiré par la lumière. Éteignez, fermez, et envoyez-nous la photo.' },
+      { q: 'Faut-il attendre l’hiver pour détruire un nid ?', a: 'Non : un nid actif se traite tout de suite. En hiver, les nids sont vides et ne sont pas réoccupés ([nid en hiver](/blog/nid-de-frelon-en-hiver)).' },
+      { q: 'Peut-on traiter un nid près d’une crèche ou d’une école ?', a: 'Oui, hors présence des enfants, avec un balisage ; la mairie commande pour ses bâtiments.' },
+      { q: 'Piqûre de guêpe : quand s’inquiéter ?', a: 'Gonflement du visage ou de la gorge, malaise, difficulté à respirer : le 15 ou le 112 ([que faire](/blog/piqure-guepe-frelon-que-faire)).' },
+      { q: 'Les pompiers viennent-ils aux Lilas pour un nid ?', a: 'Seulement en cas de danger vital immédiat ; le reste du temps, une entreprise de désinsectisation intervient.' },
+      { q: 'Faut-il être présent pendant l’intervention ?', a: 'Oui, ou une personne qui nous ouvre ; pour un nid visible depuis la rue, l’accès au jardin suffit parfois.' },
+      { q: 'Venez-vous aussi à Bagnolet et dans le 19e ?', a: 'Oui : [Bagnolet](/destruction-nid-frelon/bagnolet), [Paris 19e](/destruction-nid-frelon/paris-19) et [toute la Seine-Saint-Denis](/destruction-nid-frelon/seine-saint-denis).' },
+    ],
+    sources: [insee('93045', 'Les Lilas'), wiki('Les Lilas', 'géographie, sociologie, toponymie, histoire, enseignement, monuments'), wiki('Hôtel de ville des Lilas', 'historique, description'), wiki('Théâtre du Garde-Chasse', 'histoire, protection'), wiki('Église Notre-Dame-du-Rosaire des Lilas', 'histoire'), wiki('Fort de Romainville', 'historique'), MNHN, LOI_FRELON, PLAN_2026, AMELI_PIQURE, GUEPES_BXL, CARI_CRABRO],
+    blocs: {
+      essentiel: {
+        titre: 'Guêpes et frelons aux Lilas (93260) : l’essentiel',
+        points: [
+          '**Prix sur photo** : 89, 149 ou 199 € TTC ([tarifs](/tarifs/guepes-frelons)).',
+          '**Moins d’une heure** en général, depuis Saint-Maurice.',
+          '**Maisons, copropriétés, commerces, établissements**.',
+          '**Perche de 23 mètres**.',
+          '**Nacelle** sur devis.',
+          '**Garantie 3 mois**, technicien Certibiocide.',
+          '**Véhicule discret** sur simple demande.',
+        ],
+      },
+      barometre: 'Quelle espèce ? [Frelon asiatique](/blog/frelon-asiatique-tout-savoir), [frelon européen](/blog/frelon-europeen-tout-savoir), [guêpes](/blog/guepes-tout-savoir).',
+      interventionNote: 'À voir : [nid à 12 mètres en nacelle](/blog/nid-frelons-asiatiques-12-metres-nacelle-champigny-sur-marne), [nids dans les haies](/blog/nids-frelons-buissons-haies-intervention), [toutes nos interventions](/nos-interventions).',
+      methodes: {
+        titre: 'Les Lilas : du volet roulant au haut de l’arbre, nos techniques',
+        intro: 'Volet, mur, arbre, balcon ou toiture.',
+        items: [
+          { t: 'Volets roulants, stores, boîtes aux lettres', x: 'Injection par l’ouverture. Dès 89 € TTC.' },
+          { t: 'Murs, haies, pelouses', x: 'Poudre ou injection dans l’orifice. Dès 89 € TTC.' },
+          { t: 'Arbres, façades, balcons', x: 'Perche jusqu’à 23 mètres. Dès 149 € TTC.' },
+          { t: 'Toitures, combles, cheminées', x: 'Par l’intérieur ou par la couverture. Dès 199 € TTC.' },
+          { t: 'Nids inaccessibles', x: 'Nacelle, sur devis.' },
+        ],
+        note: 'Quelqu’un d’allergique chez vous ? Prévenez-nous dès l’appel.',
+      },
+      pourquoi: {
+        titre: 'Pourquoi les Lilasiens nous font confiance',
+        intro: 'Six engagements, de la porte des Lilas au fort.',
+        items: [
+          { t: 'Prix connu d’avance', x: 'Sur photo.' },
+          { t: 'Réactivité', x: 'Moins d’une heure en général.' },
+          { t: 'Matériel', x: 'Perche, échelle, nacelle.' },
+          { t: 'Discrétion', x: 'Véhicule banalisé sur demande.' },
+          { t: 'Compte rendu', x: 'Pour le syndic, le bailleur ou l’établissement.' },
+          { t: 'Garantie', x: '3 mois.' },
+        ],
+      },
+      attente: {
+        titre: 'Avant notre arrivée aux Lilas',
+        faire: [
+          '**Fenêtres** fermées du côté du nid.',
+          '**Enfants** et animaux à l’abri.',
+          'Une **photo** à distance.',
+          '**Digicode** et étage indiqués.',
+          'Les **voisins** prévenus.',
+        ],
+        eviter: [
+          'L’**eau**, le feu ou l’essence.',
+          'Les **bombes** insecticides.',
+          'Boucher le **trou**.',
+          'Remonter le **volet** roulant.',
+          'Secouer l’**arbre**.',
+        ],
+        note: 'Après une piqûre : [les bons gestes](/blog/piqure-guepe-frelon-que-faire).',
+      },
+      tarifsIntro: 'Aux Lilas, trois prix selon l’accès au nid, annoncés sur photo.',
+      garantie: {
+        titre: 'Les Lilas : garantie 3 mois',
+        paras: [
+          'Les ouvrières ramènent l’insecticide au nid, jusqu’à la reine et aux larves : l’activité cesse dans la journée.',
+          'Si le **même nid** est encore actif **48 heures** après, nous revenons gratuitement, pendant **3 mois**.',
+          'Un nid différent, construit ailleurs par une autre reine, fait l’objet d’un nouveau passage.',
+        ],
+      },
+      pros: {
+        titre: 'Syndics, établissements et commerces des Lilas',
+        intro: 'Copropriétés, établissements de santé, bureaux, commerces : passage planifié et compte rendu.',
+        items: [
+          { t: 'Syndics et bailleurs', x: 'Toitures, façades, cours. Voir [nos contrats](/professionnels).' },
+          { t: 'Établissements', x: 'Créneau validé avec les services techniques.' },
+          { t: 'Commerces', x: 'Passage avant l’ouverture, compte rendu.' },
+        ],
+      },
+      prevention: {
+        titre: 'Les Lilas : six gestes contre les nids',
+        intro: 'Au jardin, au balcon ou sous le toit.',
+        liste: [
+          '**Février** : ranger stores, pots et jardinières.',
+          '**Avril** : regarder sous les rebords et les volets.',
+          '**Mai** : surveiller murs, haies et tas de bois.',
+          '**Juillet** : écouter combles et cheminées.',
+          '**Septembre** : couvrir fruits et boissons dehors.',
+          '**Novembre** : repérer les nids dans les arbres nus.',
+        ],
+        note: 'Le guide : [nid de guêpes, que faire ?](/blog/nid-de-guepes-que-faire).',
+      },
+      urgence: {
+        titre: 'Urgence frelons aux Lilas : un exterminateur rapidement',
+        intro: 'Piqûres, allergie, guêpes dans la maison, l’appartement ou le magasin : départ immédiat, 7j/7.',
+        items: [
+          { t: 'Prix sur photo', x: 'Même prise de la rue.' },
+          { t: 'Une société de désinsectisation à Saint-Maurice', x: 'Par Montreuil et Bagnolet.' },
+          { t: 'Un exterminateur de guêpes équipé', x: 'Tenue intégrale, perche, nacelle.' },
+          { t: 'Une entreprise de désinsectisation garantie', x: '3 mois sur le nid traité.' },
+        ],
+      },
+      mairieNote: 'Aux Lilas, la mairie gère les nids des écoles, des parcs et squares, du cimetière, du théâtre du Garde-Chasse, des voiries et des bâtiments municipaux. Le collège relève du département, le lycée de la région ; le fort, la tour hertzienne et le dépôt de bus, de leur gestionnaire. Pour un immeuble, le syndic ou le bailleur passe commande ; pour une maison, le propriétaire ou le locataire s’adresse lui-même à une entreprise de désinsectisation.',
     },
   },
 }
