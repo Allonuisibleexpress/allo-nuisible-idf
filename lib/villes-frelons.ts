@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 04/12 : Hauts-de-Seine
+  'paris-11',
   'villeneuve-la-garenne',
   'gennevilliers',
   'neuilly-sur-seine',
@@ -236,6 +237,7 @@ const D91: Dep = { code: '91', departement: 'Essonne', zoneHref: '/zones/essonne
 const D77: Dep = { code: '77', departement: 'Seine-et-Marne', zoneHref: '/zones/seine-et-marne' }
 const D78: Dep = { code: '78', departement: 'Yvelines', zoneHref: '/zones/yvelines' }
 const D92: Dep = { code: '92', departement: 'Hauts-de-Seine', zoneHref: '/zones/hauts-de-seine' }
+const D75: Dep = { code: '75', departement: 'Paris', zoneHref: '/zones/paris' }
 const vg = (slug: string, nom: string, a: string, dep: Dep, description: string, contexte: string[], proches: string[], faq: { q: string; a: string }): VilleFrelons => ({
   slug, nom, a, ...dep,
   title: `Nid de frelons ou guêpes ${a} (${dep.code})`,
@@ -761,6 +763,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Villeneuve-la-Garenne, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
     ["Gennevilliers", "Asnières-sur-Seine", "Colombes", "Clichy"],
     { q: "Intervenez-vous à Villeneuve-la-Garenne le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Villeneuve-la-Garenne (92390)" },
+  { ...vg('paris-11', "Paris 11e", "à Paris 11e", D75,
+    "Nid de guêpes ou de frelons à Paris 11e : destruction en moins d’une heure, dès 89 € TTC, garantie 3 mois, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Paris 11e, depuis notre base de Saint-Maurice."],
+    ["Paris 12e", "Saint-Mandé", "Vincennes", "Charenton-le-Pont"],
+    { q: "Intervenez-vous à Paris 11e le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Paris 11e (75011)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
