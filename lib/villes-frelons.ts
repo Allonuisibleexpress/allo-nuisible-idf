@@ -21,6 +21,8 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'melun', 'pontault-combault', 'savigny-le-temple', 'bussy-saint-georges', 'champs-sur-marne', 'villeparisis',
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
+  // 05/12 : Seine-Saint-Denis
+  'montreuil',
   // 04/12 : Hauts-de-Seine
   'paris-18',
   'paris-17',
@@ -256,6 +258,7 @@ const D77: Dep = { code: '77', departement: 'Seine-et-Marne', zoneHref: '/zones/
 const D78: Dep = { code: '78', departement: 'Yvelines', zoneHref: '/zones/yvelines' }
 const D92: Dep = { code: '92', departement: 'Hauts-de-Seine', zoneHref: '/zones/hauts-de-seine' }
 const D75: Dep = { code: '75', departement: 'Paris', zoneHref: '/zones/paris' }
+const D93: Dep = { code: '93', departement: 'Seine-Saint-Denis', zoneHref: '/zones/seine-saint-denis' }
 const vg = (slug: string, nom: string, a: string, dep: Dep, description: string, contexte: string[], proches: string[], faq: { q: string; a: string }): VilleFrelons => ({
   slug, nom, a, ...dep,
   title: `Nid de frelons ou guêpes ${a} (${dep.code})`,
@@ -876,6 +879,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Paris 18e, depuis notre base de Saint-Maurice."],
     ["Paris 17e", " Paris 9e", " Paris 10e", " Paris 19e"],
     { q: "Intervenez-vous à Paris 18e le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Paris 18e (75018)" },
+  { ...vg('montreuil', "Montreuil", "à Montreuil", D93,
+    "Nid de guêpes ou de frelons à Montreuil : destruction en moins d’une heure, dès 89 € TTC, garantie 3 mois, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Montreuil, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
+    ["Vincennes", "Fontenay-sous-Bois", "Saint-Mandé", "Paris 20e"],
+    { q: "Intervenez-vous à Montreuil le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Montreuil (93100)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
