@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 04/12 : Hauts-de-Seine
+  'asnieres-sur-seine',
   'bois-colombes',
   'colombes',
   'la-garenne-colombes',
@@ -725,6 +726,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Bois-Colombes, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
     ["Colombes", "La Garenne-Colombes", "Courbevoie", "Asnières-sur-Seine"],
     { q: "Intervenez-vous à Bois-Colombes le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Bois-Colombes (92270)" },
+  { ...vg('asnieres-sur-seine', "Asnières-sur-Seine", "à Asnières-sur-Seine", D92,
+    "Nid de guêpes ou de frelons à Asnières-sur-Seine : destruction en moins d’une heure, dès 89 € TTC, garantie 3 mois, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Asnières-sur-Seine, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
+    ["Bois-Colombes", "Colombes", "Courbevoie", "Clichy"],
+    { q: "Intervenez-vous à Asnières-sur-Seine le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Asnières-sur-Seine (92600)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
