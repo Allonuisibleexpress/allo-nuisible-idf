@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 04/12 : Hauts-de-Seine
+  'levallois-perret',
   'clichy',
   'asnieres-sur-seine',
   'bois-colombes',
@@ -737,6 +738,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Clichy, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
     ["Asnières-sur-Seine", "Levallois-Perret", "Saint-Ouen-sur-Seine", "Courbevoie"],
     { q: "Intervenez-vous à Clichy le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Clichy (92110)" },
+  { ...vg('levallois-perret', "Levallois-Perret", "à Levallois-Perret", D92,
+    "Nid de guêpes ou de frelons à Levallois-Perret : destruction en moins d’une heure, dès 89 € TTC, garantie 3 mois, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Levallois-Perret, dans les Hauts-de-Seine, depuis notre base de Saint-Maurice."],
+    ["Clichy", "Neuilly-sur-Seine", "Asnières-sur-Seine", "Courbevoie"],
+    { q: "Intervenez-vous à Levallois-Perret le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Levallois-Perret (92300)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
