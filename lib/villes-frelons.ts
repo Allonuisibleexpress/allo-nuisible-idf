@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 04/12 : Hauts-de-Seine
+  'paris-9',
   'paris-8',
   'paris-2',
   'paris-1',
@@ -852,6 +853,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Paris 8e, depuis notre base de Saint-Maurice."],
     ["Paris 1er", "Paris 7e", "Paris 2e", "Paris 6e"],
     { q: "Intervenez-vous à Paris 8e le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Paris 8e (75008)" },
+  { ...vg('paris-9', "Paris 9e", "à Paris 9e", D75,
+    "Nid de guêpes ou de frelons à Paris 9e : destruction en moins d’une heure, dès 89 € TTC, garantie 3 mois, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Paris 9e, depuis notre base de Saint-Maurice."],
+    ["Paris 8e", "Paris 2e", "Paris 10e", "Paris 1er"],
+    { q: "Intervenez-vous à Paris 9e le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Paris 9e (75009)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
