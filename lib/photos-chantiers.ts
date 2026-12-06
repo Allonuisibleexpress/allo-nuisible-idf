@@ -118,6 +118,18 @@ export const PHOTOS_CHANTIERS = {
     alt: 'Perche de traitement dirigée vers un nid de frelons logé au-dessus d’une porte en bois',
     legende: 'Nid de frelons au-dessus d’une porte, traité à distance',
   },
+  frelonsCombles: {
+    src: '/chantiers/gros-nid-frelon-combles-grenier.jpg',
+    alt: 'Gros nid de frelons énorme accroché à une poutre de la charpente, dans les combles d’une maison',
+    legende: 'Un nid de frelons énorme, accroché sous la charpente des combles',
+    cadrage: '40% center',
+  },
+  frelonsToiture: {
+    src: '/chantiers/nid-frelon-sous-toiture-echafaudage.jpg',
+    alt: 'Technicien en combinaison de protection sur un échafaudage, traitant un nid de frelons sous la toiture d’une maison',
+    legende: 'Nid de frelons sous toiture, traité depuis un échafaudage',
+    cadrage: '20% center',
+  },
   frelonsArbre: {
     src: '/chantiers/frelons-arbre-echelle.jpg',
     alt: 'Grand arbre sans feuilles avec une échelle posée contre le tronc pour atteindre un nid de frelons',

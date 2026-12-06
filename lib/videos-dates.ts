@@ -1,6 +1,8 @@
 // Date de première mise en ligne de chaque vidéo sur le site (premier commit git du fichier), générée le 20/11/2026.
 // Sert au champ uploadDate des données structurées VideoObject (exigé par Google). À régénérer quand une vidéo est ajoutée.
 export const VIDEOS_DATES: Record<string, string> = {
+  "/chantiers/gros-nid-frelon-combles-grenier.mp4": '2026-12-06',
+  "/chantiers/nid-frelon-sous-toiture-echafaudage.mp4": '2026-12-06',
   "/chantiers/souris-plaque-engluee-paris-11-video.mp4": '2026-12-06',
   "/chantiers/vapeur-seche-punaises-de-lit-paris-16-video.mp4": '2026-12-06',
   "/chantiers/chenilles-processionnaires-retrait-nids-video.mp4": '2026-11-02',

@@ -78,9 +78,47 @@ export const FRELONS_ARTICLE: Bloc[] = [
   ] },
 ]
 
-export const FRELONS_VIDEOS_INTRO = 'Ces vidéos ont été tournées par nos techniciens sur de **vrais chantiers de destruction de nids** de frelons et de guêpes en Île-de-France. Pour chacune, voici le contexte, ce que nous avons fait et ce que l’on voit à l’écran.'
+export const FRELONS_VIDEOS_INTRO = 'Ces vidéos ont été tournées par nos techniciens sur de **vrais chantiers de destruction de nids** de frelons et de guêpes. Pour chacune, voici le contexte, ce que nous avons fait et ce que l’on voit à l’écran.'
 
 export const FRELONS_VIDEOS: VideoDetaillee[] = [
+  {
+    src: '/chantiers/gros-nid-frelon-combles-grenier.mp4',
+    poster: '/chantiers/posters/gros-nid-frelon-combles-grenier.jpg',
+    titre: 'Énorme nid de frelons dans les combles : le nid géant découvert au grenier',
+    lieu: 'Combles d’une maison',
+    legende: 'Gros nid de frelons accroché à la charpente, dans les combles d’une maison, avant la destruction',
+    texte: [
+      'Un **nid de frelons énorme**, de la taille d’un gros ballon, pendait sous la **charpente des combles**, accroché à une poutre au-dessus de cartons stockés. Au grenier, personne ne monte : le nid a grossi tout l’été sans être dérangé.',
+      'Notre technicien, en **combinaison intégrale avec voile**, a traité le nid **au cœur de la colonie**, puis contrôlé l’activité avant de partir. La vidéo montre le nid **avant l’intervention** : on distingue les frelons posés sur l’enveloppe en papier.',
+    ],
+    voit: [
+      'Le **nid géant** en papier beige, accroché à une poutre de la charpente',
+      'Les **frelons** posés sur l’enveloppe du nid',
+      'Le **grenier** encombré de cartons, sous les chevrons',
+    ],
+    lien: { href: '/blog/gros-nid-frelons-combles-grenier', label: 'Lire le récit : gros nid de frelons dans les combles' },
+    duree: 7.4,
+    date: '2026-12-06T22:30:00+01:00',
+  },
+  {
+    src: '/chantiers/nid-frelon-sous-toiture-echafaudage.mp4',
+    poster: '/chantiers/posters/nid-frelon-sous-toiture-echafaudage.jpg',
+    titre: 'Nid de frelons sous toiture : intervention en hauteur depuis un échafaudage',
+    lieu: 'Sous la toiture',
+    legende: 'Technicien en combinaison de protection traitant un nid de frelons sous la toiture, debout sur un échafaudage',
+    texte: [
+      'Le nid était logé **sous la toiture**, à hauteur d’une **lucarne**, au ras des ardoises : impossible à atteindre en sécurité avec une simple échelle. Le client, qui avait un **échafaudage** en place, nous l’a mis à disposition.',
+      'Notre technicien, en **combinaison intégrale avec voile**, est monté sur la plateforme et a traité le nid **directement à l’entrée**, au plus près de la colonie. Un nid sous toiture se traite sans démonter la couverture.',
+    ],
+    voit: [
+      'Le technicien en **tenue blanche intégrale**, debout sur l’échafaudage',
+      'Le traitement dirigé vers le nid, **sous le rebord de la toiture**',
+      'La façade, la lucarne et le toit en **ardoise**',
+    ],
+    lien: { href: '/blog/nid-frelons-sous-toiture-echafaudage', label: 'Lire le récit : nid de frelons sous toiture' },
+    duree: 4.8,
+    date: '2026-12-06T22:30:00+01:00',
+  },
   {
     src: '/chantiers/frelons-nacelle-champigny-sur-marne.mp4',
     poster: '/chantiers/posters/frelons-nacelle-champigny-sur-marne.jpg',
