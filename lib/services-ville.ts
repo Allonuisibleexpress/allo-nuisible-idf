@@ -27,8 +27,8 @@ const FAMILLES: { id: FamilleVille; base: string; label: string; prix: string; s
   { id: 'anthrenes', base: '/anthrenes', label: 'Anthrènes', prix: 'dès 120 €', slugs: VILLES_ANTHRENES.map((v) => v.slug) },
   { id: 'chenilles', base: '/chenilles-processionnaires', label: 'Chenilles processionnaires', prix: 'dès 89 €', slugs: VILLES_CHENILLES.map((v) => v.slug) },
   { id: 'frelons', base: '/destruction-nid-frelon', label: 'Nid de frelons ou de guêpes', prix: 'dès 89 €', slugs: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)).map((v) => v.slug) },
-  // 06/12/2026 : nettoyage syndrome de Diogène (prix au m²)
-  { id: 'diogene', base: '/nettoyage-diogene', label: 'Nettoyage syndrome de Diogène', prix: 'dès 24 €/m²', slugs: VILLES_DIOGENE.map((v) => v.slug) },
+  // 06/12/2026 : nettoyage syndrome de Diogène (sur devis, aucun prix affiché)
+  { id: 'diogene', base: '/nettoyage-diogene', label: 'Nettoyage syndrome de Diogène', prix: 'sur devis', slugs: VILLES_DIOGENE.map((v) => v.slug) },
 ]
 
 // Autres services disponibles dans la même ville (la famille de la page courante est exclue)

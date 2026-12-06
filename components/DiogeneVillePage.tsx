@@ -45,7 +45,7 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
     `Intervention ${v.a} (${v.departement}, ${v.code}) et dans les communes voisines : ${v.proches.slice(0, 4).join(', ')}.`,
     'Débarras, tri, nettoyage approfondi, désinfection et traitement des nuisibles (rats, souris, cafards, punaises de lit) par la même équipe.',
     'Véhicule discret sur simple demande, tenue neutre, aucune information donnée aux voisins.',
-    'Dès 24 € le m², débarras, nettoyage et désinfection compris. Visite et devis gratuits, le prix du devis est celui de la facture.',
+    'Sur devis, débarras, nettoyage et désinfection compris. Visite et devis gratuits, le prix du devis est celui de la facture.',
   ]
 
   const jsonLd = {
@@ -61,8 +61,7 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
         provider: schemaPrestataire(),
         offers: {
           '@type': 'Offer', priceCurrency: 'EUR', availability: 'https://schema.org/InStock',
-          priceSpecification: { '@type': 'UnitPriceSpecification', price: DIOGENE.prixNum, priceCurrency: 'EUR', unitText: 'm²', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MTK' } },
-          description: 'À partir de 24 € TTC le m², débarras, nettoyage et désinfection compris, prix confirmé par un devis gratuit après visite',
+          description: 'Sur devis gratuit après visite, débarras, nettoyage et désinfection compris',
         },
       },
       { '@type': 'FAQPage', mainEntity: r.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: brut(f.a) } })) },
@@ -84,7 +83,7 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
       <main className="recit-centre">
         <HeroVille slug={v.slug} nom={v.nom} a={v.a} titre="Nettoyage syndrome de Diogène"
           fil={{ href: DIOGENE.service, label: DIOGENE.court }}
-          prix={DIOGENE.prix} prixNote="le m², débarras, nettoyage et désinfection compris. Visite et devis gratuits."
+          prix={DIOGENE.prix} prixNote="Visite et devis gratuits. Débarras, nettoyage et désinfection compris."
           accroche={r.accroche} />
         <MiniaturesChantier a={v.a} ancre="#chantier-en-images" photos={CHANTIER_DIOGENE.photos} />
 
@@ -103,7 +102,7 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
 
         <VideosEnHaut videos={CHANTIER_DIOGENE.videos} titre="Notre chantier Diogène à Maisons-Alfort en vidéo" lien={{ href: CHANTIER_DIOGENE.article, label: 'Lire le récit complet du chantier' }} />
 
-        <BandeauDevis slug={v.slug} mot="nettoyage Diogène" a={v.a} prix={`${DIOGENE.prix} le m²`} />
+        <BandeauDevis slug={v.slug} mot="nettoyage Diogène" a={v.a} prix={null} />
 
         <PunEssentielVille r={r} />
         <PunSociete r={r} sur="Votre société de nettoyage Diogène" />
@@ -122,10 +121,10 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
         <PunBloc b={b.pourquoi} sur="Nos engagements" bg="#0d0d0d" />
         <PunAttenteVille r={r} sur="Avant notre venue" />
 
-        <TarifsVille titre={`Quel prix pour un nettoyage Diogène ${v.a}${cp ? ` (${cp})` : ''} ?`} prix={`${DIOGENE.prix} le m²`}
+        <TarifsVille titre={`Quel prix pour un nettoyage Diogène ${v.a}${cp ? ` (${cp})` : ''} ?`}
           intro={b.tarifsIntro}
           lignes={[
-            { label: 'Logement encombré', prix: 'Dès 24 €/m²', detail: 'Débarras, nettoyage et désinfection compris' },
+            { label: 'Logement encombré', prix: 'Sur devis', detail: 'Débarras, nettoyage et désinfection compris' },
             { label: 'Insalubrité sévère', prix: 'Sur devis', detail: 'Nuisibles, moisissures, déchets organiques : prix fixé après la visite' },
             { label: 'Traitement des nuisibles', prix: 'Inclus au devis', detail: 'Rats, souris, cafards, punaises de lit : garantie 1 an' },
           ]}

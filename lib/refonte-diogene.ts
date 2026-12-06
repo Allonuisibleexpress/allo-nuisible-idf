@@ -8,14 +8,14 @@ import type { RefontePun } from '@/lib/refonte-punaises'
 export const REFONTE_DIOGENE: Record<string, RefontePun> = {
 'maisons-alfort': {
     maj: '2026-12-06',
-    accroche: 'Maisons-Alfort, entre la Marne et la voie ferrée du RER D : la mairie de style Louis XIII, le vieux Maisons et le château de Réghat, l’École vétérinaire d’Alfort, les briques du square Dufourmantelle, les pavillons de Charentonneau, les tours des Juilliottes et les lotissements du Vert-de-Maisons. Un logement encombré au point qu’on ne peut plus y vivre ni y entrer ? Débarras, tri avec la famille, nettoyage, désinfection et nuisibles en une seule intervention discrète, dès 24 € le m².',
+    accroche: 'Maisons-Alfort, entre la Marne et la voie ferrée du RER D : la mairie de style Louis XIII, le vieux Maisons et le château de Réghat, l’École vétérinaire d’Alfort, les briques du square Dufourmantelle, les pavillons de Charentonneau, les tours des Juilliottes et les lotissements du Vert-de-Maisons. Un logement encombré au point qu’on ne peut plus y vivre ni y entrer ? Débarras, tri avec la famille, nettoyage, désinfection et nuisibles en une seule intervention discrète, sur devis.',
     societe: {
       titre: 'Société de nettoyage Diogène à Maisons-Alfort (94700) : débarras, désinfection et nuisibles',
       paras: [
         'D’après l’Insee, **56 799 Maisonnais** vivent dans la commune en 2023, répartis en **26 677 ménages**. Parmi eux, **11 220 ménages d’une seule personne**, soit **42,1 %** : une proportion qui a progressé depuis 2017, où elle s’établissait à 39,8 %.',
         'Chez les habitants de **80 ans ou plus**, l’Insee compte **48,0 %** de personnes qui vivent seules en 2023. La solitude ne crée pas à elle seule un logement encombré, mais elle retarde le moment où quelqu’un de l’extérieur pousse la porte et constate que la situation a glissé.',
         'Notre **entreprise de nettoyage Diogène** part de Saint-Maurice, l’une des six communes qui bordent Maisons-Alfort selon Wikipédia. Nous prenons en charge le **débarras**, le **tri** des objets de valeur, des papiers et des photos avec la famille, l’**évacuation en déchetterie**, le **nettoyage approfondi**, la **désinfection**, la **désodorisation** et le **traitement des nuisibles**, puis nous remettons un **rapport d’intervention**.',
-        'Une même équipe, un seul devis, un seul interlocuteur : la famille, le tuteur ou le curateur, le bailleur, le syndic et les services sociaux n’ont pas à coordonner trois entreprises différentes. Le prix part de **24 € le m²**, débarras, nettoyage et désinfection compris ; une insalubrité sévère se chiffre sur devis après visite.',
+        'Une même équipe, un seul devis, un seul interlocuteur : la famille, le tuteur ou le curateur, le bailleur, le syndic et les services sociaux n’ont pas à coordonner trois entreprises différentes. Le prix est fixé **sur devis**, débarras, nettoyage et désinfection compris ; une insalubrité sévère se chiffre sur devis après visite.',
         'À Maisons-Alfort, nous traitons aussi les [rats et souris](/deratisation/maisons-alfort), les [punaises de lit](/punaises-de-lit/maisons-alfort) et les [cafards](/cafards/maisons-alfort). Communes voisines : [Alfortville](/nettoyage-diogene/alfortville), [Créteil](/nettoyage-diogene/creteil), [Charenton-le-Pont](/nettoyage-diogene/charenton-le-pont), [Saint-Maurice](/nettoyage-diogene/saint-maurice) et [Saint-Maur-des-Fossés](/nettoyage-diogene/saint-maur-des-fosses).',
       ],
     },
@@ -42,7 +42,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
         },
         {
           nom: 'Alfort et l’École vétérinaire',
-          texte: 'Le quartier d’**Alfort** s’organise autour de l’**École vétérinaire**, fondée en **1765** sur **12 hectares** (Wikipédia), et de la station de la ligne 8 qui porte son nom. Les rues voisines comptent des **studios** et des **deux-pièces** : selon l’Insee, **10,1 %** des résidences principales de la commune ont une seule pièce et **22,9 %** en ont deux. Dans une petite surface, quelques mètres cubes suffisent à rendre la cuisine et la salle d’eau inutilisables ; le chiffrage au mètre carré reste alors très lisible pour la famille ou le bailleur.',
+          texte: 'Le quartier d’**Alfort** s’organise autour de l’**École vétérinaire**, fondée en **1765** sur **12 hectares** (Wikipédia), et de la station de la ligne 8 qui porte son nom. Les rues voisines comptent des **studios** et des **deux-pièces** : selon l’Insee, **10,1 %** des résidences principales de la commune ont une seule pièce et **22,9 %** en ont deux. Dans une petite surface, quelques mètres cubes suffisent à rendre la cuisine et la salle d’eau inutilisables ; le devis détaillé reste alors très lisible pour la famille ou le bailleur.',
           photo: { src: '/villes/maisons-alfort/ecole-veterinaire.jpg', alt: 'La cour du bâtiment Blin de l’École vétérinaire d’Alfort', legende: 'Le **bâtiment Blin** de l’École vétérinaire : dans les rues voisines, studios et colocations d’étudiants.', credit: 'Thesupermat', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Ecole_v%C3%A9t%C3%A9rinaire_de_Maisons-Alfort_b%C3%A2timent_Blin.JPG' },
         },
         {
@@ -94,7 +94,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
         'Wikipédia rappelle que le nom de **syndrome de Diogène** a été adopté en **1975** et qu’une première étude, en **1966**, portait sur **72 personnes âgées** vivant dans des conditions d’hygiène personnelle et domestique inquiétantes. L’article décrit une négligence de l’hygiène, une accumulation d’objets (la **syllogomanie**), un isolement social et un refus d’aide vécue comme intrusive.',
         'Le même article précise que ces situations apparaissent plutôt vers **70 à 80 ans**, sans exclure les personnes plus jeunes, et que la solitude ou l’isolement semble en être le facteur de déclenchement principal. Il insiste sur un **suivi coordonné** des services sanitaires et sociaux. Notre rôle se limite au logement : nous ne posons aucun diagnostic et nous ne remplaçons ni le médecin ni le travailleur social.',
         'En **1910**, la crue de la Seine a inondé une partie de Maisons-Alfort, entre la voie ferrée et l’axe de l’avenue du Général-de-Gaulle (Wikipédia). Les rez-de-chaussée et les caves de ce secteur restent sensibles à l’humidité : un logement encombré et mal aéré y développe plus vite des moisissures, que la désinfection et la désodorisation doivent traiter à la source.',
-        'Pour estimer le chantier, la surface compte autant que le nombre de pièces. L’Insee relève en 2023 **32,5 %** de trois-pièces, **20,5 %** de quatre-pièces et **14,0 %** de logements de cinq pièces ou plus ; une maison maisonnaise compte en moyenne **4,7 pièces**, un appartement **2,9**. Le tarif au mètre carré permet à la famille de comparer, pièce par pièce, ce qui est compris.',
+        'Pour estimer le chantier, la surface compte autant que le nombre de pièces. L’Insee relève en 2023 **32,5 %** de trois-pièces, **20,5 %** de quatre-pièces et **14,0 %** de logements de cinq pièces ou plus ; une maison maisonnaise compte en moyenne **4,7 pièces**, un appartement **2,9**. Le devis détaillé permet à la famille de voir, pièce par pièce, ce qui est compris.',
         'La population vieillit lentement : les **65 à 79 ans** forment **11,0 %** des habitants en 2023 et les **80 ans ou plus** **4,8 %**, selon l’Insee. Chez ces derniers, les femmes sont **1 792** et les hommes **917** : ce sont des veuves et des veufs qui gardent le logement familial, avec ses meubles, ses papiers et ses souvenirs, bien après le départ des enfants.',
         'Les mots varient selon les interlocuteurs : on parle d’**incurie** quand le logement n’est plus entretenu, de **syllogomanie** quand l’accumulation domine, de **syndrome de Diogène** quand les deux se mêlent à l’isolement. Pour nous, la démarche est la même : un logement à rendre sain, une personne à respecter et une famille à accompagner.',
         'Le chauffage dit aussi quelque chose du chantier : l’Insee compte en 2023 **26,5 %** de résidences principales chauffées à l’électricité et **4,7 %** au fioul. Dans un pavillon chauffé au fioul, la chaufferie et les abords de la cuve doivent être dégagés en priorité, et les radiateurs électriques recouverts d’objets sont débranchés avant le tri.',
@@ -138,7 +138,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
     faqComplete: true,
     // 06/12/2026 : FAQ écrite pour Maisons-Alfort, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Combien coûte un nettoyage Diogène à Maisons-Alfort ?', a: 'Dès 24 € le m², débarras, nettoyage et désinfection compris ; une insalubrité sévère se chiffre sur devis après visite. La visite et le devis sont gratuits, et le prix du devis est celui de la facture ([nos tarifs](/services/nettoyage-diogene)).' },
+      { q: 'Combien coûte un nettoyage Diogène à Maisons-Alfort ?', a: 'Sur devis, débarras, nettoyage et désinfection compris ; une insalubrité sévère se chiffre sur devis après visite. La visite et le devis sont gratuits, et le prix du devis est celui de la facture ([nos tarifs](/services/nettoyage-diogene)).' },
       { q: 'Faites-vous payer plus cher le soir ou le week-end ?', a: 'Non : aucune majoration le soir, le week-end ni les jours fériés. Le montant reste celui du devis signé.' },
       { q: 'Mes voisins vont-ils savoir pourquoi vous venez ?', a: 'Nous n’en parlons à personne. Véhicule discret sur simple demande, tenue neutre, sacs fermés, et aucune information donnée aux voisins ni au gardien au-delà du créneau d’ascenseur.' },
       { q: 'Mon père refuse que l’on touche à ses affaires, que faire ?', a: 'Rien ne se fait contre lui pendant la visite : nous expliquons ce que nous ferons, pièce par pièce, et ce qui sera gardé. Le tri se fait avec la famille, et les objets de valeur, les papiers et les photos sont mis de côté avant toute évacuation.' },
@@ -169,7 +169,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
       essentiel: {
         titre: 'Nettoyage Diogène à Maisons-Alfort (94700) : en bref',
         points: [
-          '**Dès 24 € le m²**, débarras, nettoyage et désinfection compris.',
+          '**Sur devis**, débarras, nettoyage et désinfection compris.',
           '**Visite et devis gratuits** : le prix du devis est celui de la facture.',
           '**Aucune majoration** le soir, le week-end ni les jours fériés.',
           '**Tri avec la famille** : objets de valeur, papiers et photos mis de côté.',
@@ -272,14 +272,14 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
   },
 'alfortville': {
     maj: '2026-12-06',
-    accroche: 'Alfortville, presqu’île de 4,5 kilomètres entre la Seine et la Marne : le confluent à la pointe nord, les quais plantés, les résidences de brique du square Berthelot, la mairie et le square Camélinat, Chantereine et le Grand Ensemble, puis le Port-à-l’Anglais au sud. Un appartement où les affaires ont pris toute la place, une odeur qui gagne le palier, des nuisibles qui passent chez le voisin ? Nous trions avec vous, débarrassons, nettoyons, désinfectons et traitons les nuisibles en une seule intervention discrète, dès 24 € le m².',
+    accroche: 'Alfortville, presqu’île de 4,5 kilomètres entre la Seine et la Marne : le confluent à la pointe nord, les quais plantés, les résidences de brique du square Berthelot, la mairie et le square Camélinat, Chantereine et le Grand Ensemble, puis le Port-à-l’Anglais au sud. Un appartement où les affaires ont pris toute la place, une odeur qui gagne le palier, des nuisibles qui passent chez le voisin ? Nous trions avec vous, débarrassons, nettoyons, désinfectons et traitons les nuisibles en une seule intervention discrète, sur devis.',
     societe: {
       titre: 'Entreprise de nettoyage Diogène à Alfortville (94140) : tri, débarras, désinfection',
       paras: [
         'Alfortville compte **45 531 habitants** en 2023 selon l’Insee, sur une bande de terre qui mesure de 500 mètres à 1 kilomètre de large (Wikipédia). Avec **12 406 habitants au km²**, c’est une ville où les logements se touchent : un appartement encombré ne reste jamais une affaire privée très longtemps, parce que l’odeur, l’humidité ou les insectes finissent par traverser la cloison.',
         'Le chiffre qui frappe le plus, dans le dossier de l’Insee, concerne les **ménages d’une seule personne** : **10 310** sur **22 077**, soit **46,7 %** en 2023, contre **42,3 %** en 2017 et **40,1 %** en 2012. Près d’un foyer alfortvillais sur deux est donc une personne qui vit seule, et cette part augmente d’un recensement à l’autre.',
         'Notre **société de nettoyage Diogène** est installée à Saint-Maurice, de l’autre côté de la Marne. Une équipe unique se charge de tout : le **tri** avec vous, le **débarras** pièce par pièce, l’**évacuation** en déchetterie agréée, le **nettoyage** des sols, murs, sanitaires et cuisine, la **désinfection**, la **désodorisation**, puis le **traitement des nuisibles** par un technicien Certibiocide. Un **compte rendu écrit** est remis à la fin.',
-        'Le tarif commence à **24 € le m²**, débarras, nettoyage et désinfection compris. Quand le logement est très dégradé (déchets organiques, moisissures, infestation installée), nous chiffrons sur devis après la visite, qui reste gratuite. Le montant signé ne bouge plus, et il n’existe aucun supplément le soir, le week-end ou les jours fériés.',
+        'Le prix est fixé **sur devis**, débarras, nettoyage et désinfection compris. Quand le logement est très dégradé (déchets organiques, moisissures, infestation installée), nous chiffrons sur devis après la visite, qui reste gratuite. Le montant signé ne bouge plus, et il n’existe aucun supplément le soir, le week-end ou les jours fériés.',
         'À Alfortville, nous traitons aussi les [rats et les souris](/deratisation/alfortville), les [punaises de lit](/punaises-de-lit/alfortville) et les [cafards](/cafards/alfortville). Pour un nettoyage Diogène dans les communes proches : [Maisons-Alfort](/nettoyage-diogene/maisons-alfort), de l’autre côté de la voie ferrée, [Charenton-le-Pont](/nettoyage-diogene/charenton-le-pont), sur l’autre rive de la Marne, [Créteil](/nettoyage-diogene/creteil), au-delà de l’A86, ainsi que [Saint-Maurice](/nettoyage-diogene/saint-maurice) et [Saint-Maur-des-Fossés](/nettoyage-diogene/saint-maur-des-fosses).',
       ],
     },
@@ -400,7 +400,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
     faqComplete: true,
     // 06/12/2026 : FAQ écrite pour Alfortville, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Quel est le prix d’un débarras Diogène à Alfortville ?', a: 'À partir de 24 € le m², avec le débarras, le nettoyage et la désinfection compris. Un logement très dégradé est chiffré sur devis. La visite ne coûte rien et le montant signé reste celui de la facture ([la prestation complète](/services/nettoyage-diogene)).' },
+      { q: 'Quel est le prix d’un débarras Diogène à Alfortville ?', a: 'Sur devis, avec le débarras, le nettoyage et la désinfection compris. Un logement très dégradé est chiffré sur devis. La visite ne coûte rien et le montant signé reste celui de la facture ([la prestation complète](/services/nettoyage-diogene)).' },
       { q: 'Venez-vous vite depuis Saint-Maurice ?', a: 'Notre base est de l’autre côté de la Marne. Pour une situation urgente (odeur dans l’immeuble, nuisibles chez les voisins, logement à libérer), nous fixons la visite au plus tôt, 7 jours sur 7.' },
       { q: 'Le gardien de la résidence doit-il être prévenu ?', a: 'Oui pour l’organisation : créneau d’ascenseur, trajet jusqu’au camion, protection des parties communes. Nous ne lui donnons aucune autre information sur la personne ni sur l’état du logement.' },
       { q: 'Mon frère ne veut pas qu’on entre chez lui, comment faire ?', a: 'Nous ne forçons personne. La première visite peut se faire avec vous seul, puis avec lui quand il l’accepte. Nous expliquons pièce par pièce ce qui sera gardé, et rien ne part sans accord.' },
@@ -432,7 +432,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
       essentiel: {
         titre: 'Nettoyage syndrome de Diogène à Alfortville (94140) : l’essentiel',
         points: [
-          '**À partir de 24 € le m²** : débarras, nettoyage et désinfection inclus.',
+          '**Sur devis** : débarras, nettoyage et désinfection inclus.',
           '**Visite gratuite**, devis écrit, montant garanti jusqu’à la facture.',
           '**Même tarif** en soirée, le week-end et les jours fériés.',
           '**Tri avec vous** : papiers, photos, bijoux et argent remis contre signature.',
@@ -535,14 +535,14 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
   },
 'creteil': {
     maj: '2026-12-06',
-    accroche: 'Créteil, préfecture du Val-de-Marne entre la Seine et la dernière boucle de la Marne : le vieux village et son colombier du XIVe siècle, les tours rondes des Choux, les grands ensembles du Mont-Mesly, le campus de l’université, les berges de l’île Sainte-Catherine et les résidences du lac. Un appartement ou une maison où les objets et les déchets ont pris toute la place ? Nous trions avec vous, débarrassons, nettoyons, désinfectons et traitons les nuisibles en une seule intervention discrète, dès 24 € le m².',
+    accroche: 'Créteil, préfecture du Val-de-Marne entre la Seine et la dernière boucle de la Marne : le vieux village et son colombier du XIVe siècle, les tours rondes des Choux, les grands ensembles du Mont-Mesly, le campus de l’université, les berges de l’île Sainte-Catherine et les résidences du lac. Un appartement ou une maison où les objets et les déchets ont pris toute la place ? Nous trions avec vous, débarrassons, nettoyons, désinfectons et traitons les nuisibles en une seule intervention discrète, sur devis.',
     societe: {
       titre: 'Entreprise de nettoyage syndrome de Diogène à Créteil (94000) : tri, débarras, désinfection, nuisibles',
       paras: [
         'L’Insee recense **93 397 Cristoliens** en 2023, soit près de deux fois la population de 1968 (**49 197** habitants). Sur **39 811 ménages**, **15 572** sont composés d’une seule personne : **39,1 %**, contre **35,3 %** six ans plus tôt.',
         'Au-delà de **80 ans**, une personne sur deux vit seule à Créteil (**50,0 %** en 2023 selon l’Insee). L’isolement n’explique pas tout, mais il laisse le logement se dégrader sans témoin : quand la famille, un voisin ou le gardien s’en aperçoit, les pièces sont déjà pleines.',
         'Notre **société de nettoyage Diogène** est installée à Saint-Maurice, à quelques minutes par l’A86. Une seule équipe se charge de tout : **visite**, **tri** des papiers et des souvenirs avec vous, **débarras**, **évacuation en déchetterie**, **nettoyage en profondeur**, **désinfection**, **désodorisation**, **dératisation ou désinsectisation** si besoin, et **rapport écrit** à la fin.',
-        'Vous n’avez qu’un devis à signer et un numéro à appeler, que vous soyez enfant de la personne, tuteur, curateur, bailleur social, syndic ou travailleur social. Le tarif démarre à **24 € le m²**, débarras, nettoyage et désinfection compris ; les situations d’insalubrité lourde sont chiffrées sur devis, après la visite gratuite.',
+        'Vous n’avez qu’un devis à signer et un numéro à appeler, que vous soyez enfant de la personne, tuteur, curateur, bailleur social, syndic ou travailleur social. Le prix est fixé **sur devis**, débarras, nettoyage et désinfection compris ; les situations d’insalubrité lourde sont chiffrées sur devis, après la visite gratuite.',
         'À Créteil, nous intervenons aussi pour les [rats](/deratisation/creteil), les [souris](/souris/creteil), les [punaises de lit](/punaises-de-lit/creteil) et les [cafards](/cafards/creteil). Autour de Créteil : [Maisons-Alfort](/nettoyage-diogene/maisons-alfort), [Alfortville](/nettoyage-diogene/alfortville), [Saint-Maur-des-Fossés](/nettoyage-diogene/saint-maur-des-fosses), [Saint-Maurice](/nettoyage-diogene/saint-maurice) et [Charenton-le-Pont](/nettoyage-diogene/charenton-le-pont).',
       ],
     },
@@ -623,7 +623,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
         'L’article signale aussi que la personne peut **économiser à l’excès** et garder chez elle des sommes importantes sans en mesurer la valeur. C’est une raison de plus pour ne rien jeter sans l’avoir ouvert : enveloppes, boîtes, poches de vêtements et livres sont vérifiés un par un, et ce que nous trouvons est remis à la famille ou au tuteur.',
         'Notre travail s’arrête au logement. Wikipédia rappelle que la prise en charge repose sur un **suivi régulier**, des visites à domicile et un travail coordonné entre médecins, infirmiers, ergothérapeutes et travailleurs sociaux. Nous ne posons aucun diagnostic ; nous rendons un logement sain, et nous nous coordonnons avec ceux qui accompagnent la personne si la famille le souhaite.',
         'Le chauffage oriente aussi le chantier : selon l’Insee, **76,2 %** des résidences principales sont chauffées au gaz de ville ou par un réseau de chaleur, **16,0 %** à l’électricité et **3,7 %** au fioul en 2023. Des objets entassés contre un radiateur ou une chaudière posent un risque d’incendie : ces abords sont dégagés en tout premier.',
-        'Côté pièces, l’Insee relève **32,5 %** de trois-pièces, **23,8 %** de quatre-pièces et **11,4 %** de cinq pièces ou plus ; un appartement cristolien compte en moyenne **3,0 pièces**, une maison **4,7**. Le tarif au mètre carré permet de comparer : un trois-pièces encombré se chiffre différemment d’un studio, et la famille sait ce qu’elle paie.',
+        'Côté pièces, l’Insee relève **32,5 %** de trois-pièces, **23,8 %** de quatre-pièces et **11,4 %** de cinq pièces ou plus ; un appartement cristolien compte en moyenne **3,0 pièces**, une maison **4,7**. Le devis détaillé permet de comparer : un trois-pièces encombré se chiffre différemment d’un studio, et la famille sait ce qu’elle paie.',
         'Pour le stationnement, **53,9 %** des résidences principales disposent d’une place réservée (box, garage ou parking) et **63,4 %** des ménages ont au moins une voiture (Insee, 2023). Les jours de débarras, nous préférons une place devant l’entrée ou une aire de livraison ; quand il n’y en a pas, nous demandons une autorisation de stationnement temporaire.',
         'Créteil est desservie par l’**A86**, avec trois échangeurs (Échat, Centre, Bordières), par **quatre stations** de la ligne 8, par le **RER D** à Créteil-Pompadour depuis **2013** et par le RER A à la gare de Saint-Maur - Créteil (Wikipédia). Nos camions font l’aller-retour vers la déchetterie sans perdre la journée.',
         'Wikipédia compte **180 hectares** d’espaces verts publics et un label **quatre fleurs** depuis **1984**. Dans une ville aussi soignée, la personne et ses proches vivent la situation avec gêne, ce qui retarde l’appel. Nos équipes viennent sans signe distinctif si vous le souhaitez, et personne dans l’immeuble ne sait pourquoi nous sommes là.',
@@ -666,7 +666,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
     faqComplete: true,
     // 06/12/2026 : FAQ écrite pour Créteil, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Quel est le prix d’un nettoyage Diogène à Créteil ?', a: 'À partir de 24 € le m², débarras, nettoyage et désinfection compris. Une insalubrité lourde est chiffrée sur devis après la visite, qui est gratuite. Le montant signé sur le devis est celui que vous payez ([tous les détails](/services/nettoyage-diogene)).' },
+      { q: 'Quel est le prix d’un nettoyage Diogène à Créteil ?', a: 'Sur devis, débarras, nettoyage et désinfection compris. Une insalubrité lourde est chiffrée sur devis après la visite, qui est gratuite. Le montant signé sur le devis est celui que vous payez ([tous les détails](/services/nettoyage-diogene)).' },
       { q: 'Y a-t-il un supplément le week-end ou un jour férié ?', a: 'Aucun : le prix ne change ni le soir, ni le week-end, ni les jours fériés. Seul le devis signé compte.' },
       { q: 'Comment restez-vous discrets dans une tour de Créteil ?', a: 'Véhicule discret sur simple demande, tenues sans logo, sacs opaques et fermés, ascenseur réservé à un horaire calme. Nous ne donnons aucune explication aux voisins.' },
       { q: 'Ma mère ne veut pas que l’on jette ses affaires, comment faites-vous ?', a: 'Nous prenons le temps de lui expliquer, pièce par pièce, ce qui part et ce qui reste. Rien n’est jeté sans l’accord de la personne ou de la famille, et nous préférons revenir un autre jour plutôt que de forcer.' },
@@ -697,7 +697,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
       essentiel: {
         titre: 'Débarras et nettoyage Diogène à Créteil (94000) : l’essentiel',
         points: [
-          '**À partir de 24 € le m²** : débarras, nettoyage et désinfection inclus.',
+          '**Sur devis** : débarras, nettoyage et désinfection inclus.',
           '**Visite gratuite** et devis écrit : le montant signé est celui de la facture.',
           '**Même prix** en soirée, le week-end et les jours fériés.',
           '**Papiers, bijoux, photos** mis de côté pendant le tri, avec vous.',
@@ -800,14 +800,14 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
   },
 'charenton-le-pont': {
     maj: '2026-12-06',
-    accroche: 'Charenton-le-Pont, entre le Bois de Vincennes et le confluent de la Seine et de la Marne : la rue de Paris et son hôtel de ville en brique et pierre, l’avenue de Gravelle, le parc de Conflans, les tours de Bercy, les immeubles des Carrières et les résidences du Pont. Un appartement tellement rempli qu’on ne peut plus y circuler, ni même ouvrir la porte en grand ? Tri avec vos proches, débarras, nettoyage, désinfection et traitement des nuisibles par une seule équipe, discrète, dès 24 € le m².',
+    accroche: 'Charenton-le-Pont, entre le Bois de Vincennes et le confluent de la Seine et de la Marne : la rue de Paris et son hôtel de ville en brique et pierre, l’avenue de Gravelle, le parc de Conflans, les tours de Bercy, les immeubles des Carrières et les résidences du Pont. Un appartement tellement rempli qu’on ne peut plus y circuler, ni même ouvrir la porte en grand ? Tri avec vos proches, débarras, nettoyage, désinfection et traitement des nuisibles par une seule équipe, discrète, sur devis.',
     societe: {
       titre: 'Société de nettoyage Diogène à Charenton-le-Pont (94220) : un appartement à vider, à laver et à assainir',
       paras: [
         'Selon l’Insee, Charenton-le-Pont compte **28 830 habitants** en 2023 et **14 011 ménages**. Parmi eux, **6 347** sont des **ménages d’une seule personne**, soit **45,3 %** : en 2012, cette part n’était que de **40,0 %**. Près d’un foyer charentonnais sur deux est donc une personne qui vit seule.',
         'L’isolement se lit aussi par âge : l’Insee relève qu’en 2023, **53,7 %** des Charentonnais de **80 ans ou plus** vivent seuls, contre **51,8 %** en 2012. Aucun chiffre ne dit combien de logements sont encombrés, mais une personne seule dont personne ne franchit plus le seuil peut voir son appartement se remplir pendant des années sans que la famille s’en rende compte.',
         'Notre **entreprise de nettoyage Diogène** est installée à **Saint-Maurice**, commune limitrophe de Charenton selon Wikipédia. Nous assurons le **débarras**, le **tri** des papiers, des photos et des objets de valeur avec la famille, l’**évacuation** des déchets vers une déchetterie, le **lavage** de toutes les surfaces, la **désinfection**, la **désodorisation** et le **traitement des nuisibles**, avant de remettre un **rapport d’intervention** écrit.',
-        'Pour la famille, le tuteur, le bailleur ou le syndic, cela veut dire une seule visite, un seul devis et une seule équipe à coordonner. Le prix démarre à **24 € le m²**, débarras, nettoyage et désinfection compris ; quand le logement est très dégradé, nous chiffrons sur devis après la visite, sans engagement.',
+        'Pour la famille, le tuteur, le bailleur ou le syndic, cela veut dire une seule visite, un seul devis et une seule équipe à coordonner. Le prix est fixé **sur devis**, débarras, nettoyage et désinfection compris ; quand le logement est très dégradé, nous chiffrons sur devis après la visite, sans engagement.',
         'À Charenton-le-Pont, nous intervenons aussi contre les [rats](/deratisation/charenton-le-pont), les [souris](/souris/charenton-le-pont), les [punaises de lit](/punaises-de-lit/charenton-le-pont) et les [cafards](/cafards/charenton-le-pont). Communes voisines : [Saint-Maurice](/nettoyage-diogene/saint-maurice), [Maisons-Alfort](/nettoyage-diogene/maisons-alfort) et [Alfortville](/nettoyage-diogene/alfortville), puis [Créteil](/nettoyage-diogene/creteil) et [Saint-Maur-des-Fossés](/nettoyage-diogene/saint-maur-des-fosses).',
       ],
     },
@@ -856,7 +856,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
         },
         {
           nom: 'Liberté, Charenton-Écoles et la ligne 8',
-          texte: 'La **ligne 8** dessert la commune aux stations **Liberté** et **Charenton-Écoles**, et le **tramway T3a** passe à la porte de Charenton et à Baron-le-Roy (Wikipédia). Autour de ces stations, on trouve des **studios** et des **deux-pièces** : à l’échelle de la ville, l’Insee compte **13,0 %** de résidences principales d’une seule pièce et **27,7 %** de deux pièces. Dans 20 ou 30 m², quelques années d’accumulation suffisent à condamner la cuisine et la salle d’eau ; le prix au mètre carré permet alors à la famille de savoir tout de suite à quoi s’attendre.',
+          texte: 'La **ligne 8** dessert la commune aux stations **Liberté** et **Charenton-Écoles**, et le **tramway T3a** passe à la porte de Charenton et à Baron-le-Roy (Wikipédia). Autour de ces stations, on trouve des **studios** et des **deux-pièces** : à l’échelle de la ville, l’Insee compte **13,0 %** de résidences principales d’une seule pièce et **27,7 %** de deux pièces. Dans 20 ou 30 m², quelques années d’accumulation suffisent à condamner la cuisine et la salle d’eau ; le devis gratuit permet alors à la famille de savoir tout de suite à quoi s’attendre.',
           photo: { src: '/villes/charenton-le-pont/allee-parc-de-conflans.jpg', alt: 'Une allée bordée d’arbustes qui descend dans le parc de Conflans', legende: 'Une **allée du parc de Conflans**, entre arbres et arbustes.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Parc_Conflans_-_Charenton-le-Pont_(FR94)_-_2021-01-03_-_3.jpg' },
         },
         {
@@ -922,7 +922,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
     faqComplete: true,
     // 06/12/2026 : FAQ écrite pour Charenton-le-Pont, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Quel est le prix d’un nettoyage Diogène à Charenton-le-Pont ?', a: 'À partir de 24 € le m², débarras, nettoyage et désinfection compris. Un logement très dégradé est chiffré sur devis, après une visite gratuite. La facture reprend le prix du devis signé ([la prestation complète](/services/nettoyage-diogene)).' },
+      { q: 'Quel est le prix d’un nettoyage Diogène à Charenton-le-Pont ?', a: 'Sur devis, débarras, nettoyage et désinfection compris. Un logement très dégradé est chiffré sur devis, après une visite gratuite. La facture reprend le prix du devis signé ([la prestation complète](/services/nettoyage-diogene)).' },
       { q: 'Le prix change-t-il si vous venez un samedi ou en soirée ?', a: 'Non. Nous n’appliquons aucune majoration le soir, le week-end ni les jours fériés : le prix est celui du devis.' },
       { q: 'J’habite un immeuble ancien sans ascenseur, est-ce possible ?', a: 'Oui. Nous protégeons l’escalier, nous utilisons des sacs plus petits et nous prévoyons le temps de portage dans le devis, après avoir vu l’immeuble.' },
       { q: 'Mon appartement est dans une tour de Bercy, comment faites-vous ?', a: 'Nous réservons l’ascenseur avec le gestionnaire, nous protégeons la cabine et nous évacuons par le parking ou l’aire de livraison, sacs fermés.' },
@@ -953,7 +953,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
       essentiel: {
         titre: 'Nettoyage Diogène à Charenton-le-Pont (94220) : l’essentiel',
         points: [
-          '**À partir de 24 € le m²**, débarras, nettoyage et désinfection compris.',
+          '**Sur devis**, débarras, nettoyage et désinfection compris.',
           '**Visite gratuite**, devis écrit, même prix sur la facture.',
           '**Même prix** en soirée, le week-end et les jours fériés.',
           '**Papiers, photos, objets de valeur** réservés pour la famille.',
@@ -1056,14 +1056,14 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
   },
 'saint-maurice': {
     maj: '2026-12-06',
-    accroche: 'Saint-Maurice, c’est notre ville : notre base est rue du Val d’Osne. Entre le plateau de Gravelle et la Marne, l’A4 posée sur l’ancien canal, le bras de Gravelle, le chemin du Moulin des Corbeaux et les immeubles neufs du Panoramis, nous vidons, trions, nettoyons et désinfectons les logements devenus impossibles à habiter, rats, souris, cafards et punaises de lit compris. Une seule équipe, partie de la commune, dès 24 € le m².',
+    accroche: 'Saint-Maurice, c’est notre ville : notre base est rue du Val d’Osne. Entre le plateau de Gravelle et la Marne, l’A4 posée sur l’ancien canal, le bras de Gravelle, le chemin du Moulin des Corbeaux et les immeubles neufs du Panoramis, nous vidons, trions, nettoyons et désinfectons les logements devenus impossibles à habiter, rats, souris, cafards et punaises de lit compris. Une seule équipe, partie de la commune, sur devis.',
     societe: {
       titre: 'Société de nettoyage Diogène à Saint-Maurice (94410) : l’équipe de votre ville',
       paras: [
         'Allo Nuisible IDF est installée **6 bis rue du Val d’Osne**, à Saint-Maurice. Quand une famille mauritienne nous appelle pour un logement encombré, l’équipe qui fait la visite est celle qui fera le chantier, et elle part de la commune. Pas de sous-traitant, pas de camion qui traverse l’Île-de-France : la **visite gratuite** se cale plus facilement, y compris tôt le matin ou en fin de journée.',
         'L’Insee recense **14 506 habitants** à Saint-Maurice en 2023, avec une densité de **10 144,1 habitants au km²**. Sur **6 592 ménages**, **2 853** sont composés d’une seule personne, soit **43,3 %** ; en 2012, cette part n’était que de **39,8 %**.',
         'Notre **entreprise de nettoyage Diogène** s’occupe de tout ce que le logement demande : **débarras** des pièces, des caves et des box, **tri** des papiers, des bijoux et des photos avec les proches, **évacuation** en déchetterie, **nettoyage en profondeur**, **désinfection**, **désodorisation**, **traitement des nuisibles** par un technicien Certibiocide, puis **rapport écrit** pour la famille ou le donneur d’ordre.',
-        'Le tarif part de **24 € le m²**, débarras, nettoyage et désinfection inclus. Une insalubrité lourde (déchets organiques, moisissures, matériaux à déposer) fait l’objet d’un **devis sur mesure** après la visite. Le chiffre écrit sur le devis est celui de la facture, sans majoration le soir, le dimanche ni les jours fériés.',
+        'Le prix est fixé **sur devis**, débarras, nettoyage et désinfection inclus. Une insalubrité lourde (déchets organiques, moisissures, matériaux à déposer) fait l’objet d’un **devis sur mesure** après la visite. Le chiffre écrit sur le devis est celui de la facture, sans majoration le soir, le dimanche ni les jours fériés.',
         'Dans la commune, nous intervenons aussi contre les [rats](/deratisation/saint-maurice), les [souris](/souris/saint-maurice), les [punaises de lit](/punaises-de-lit/saint-maurice), les [cafards](/cafards/saint-maurice) et les [puces](/puces/saint-maurice). De l’autre côté de la Marne ou du boulevard, nos pages Diogène couvrent [Maisons-Alfort](/nettoyage-diogene/maisons-alfort), [Charenton-le-Pont](/nettoyage-diogene/charenton-le-pont), [Alfortville](/nettoyage-diogene/alfortville), [Créteil](/nettoyage-diogene/creteil) et [Saint-Maur-des-Fossés](/nettoyage-diogene/saint-maur-des-fosses).',
       ],
     },
@@ -1180,7 +1180,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
     faqComplete: true,
     // 06/12/2026 : FAQ écrite pour Saint-Maurice, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Quel est le prix d’un nettoyage Diogène à Saint-Maurice ?', a: 'À partir de 24 € le m², débarras, nettoyage et désinfection inclus. Une insalubrité lourde est chiffrée sur devis après la visite, qui est gratuite. Le prix du devis est celui de la facture ([la prestation complète](/services/nettoyage-diogene)).' },
+      { q: 'Quel est le prix d’un nettoyage Diogène à Saint-Maurice ?', a: 'Sur devis, débarras, nettoyage et désinfection inclus. Une insalubrité lourde est chiffrée sur devis après la visite, qui est gratuite. Le prix du devis est celui de la facture ([la prestation complète](/services/nettoyage-diogene)).' },
       { q: 'Votre base est à Saint-Maurice, êtes-vous plus rapides ?', a: 'Notre équipe part de la rue du Val d’Osne : la visite se cale plus facilement, parfois le jour de l’appel quand le planning le permet. Nous ne promettons pas de délai sans avoir vu le logement.' },
       { q: 'Y a-t-il un supplément le dimanche ?', a: 'Non. Aucune majoration le soir, le week-end ni les jours fériés : vous payez le prix du devis signé.' },
       { q: 'Les voisins vont-ils comprendre ce qui se passe ?', a: 'Nous ne disons rien à personne. Véhicule discret sur simple demande, tenue sans inscription, sacs fermés, et le gardien n’est informé que du créneau d’ascenseur.' },
@@ -1212,7 +1212,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
         titre: 'Nettoyage Diogène à Saint-Maurice (94410) : l’essentiel',
         points: [
           '**Base à Saint-Maurice**, rue du Val d’Osne : l’équipe part de votre ville.',
-          '**Dès 24 € le m²**, débarras, nettoyage et désinfection inclus.',
+          '**Sur devis**, débarras, nettoyage et désinfection inclus.',
           '**Visite et devis gratuits**, prix du devis égal à celui de la facture.',
           '**Pas de majoration** le soir, le week-end ni les jours fériés.',
           '**Papiers, bijoux et photos** rendus à la famille après le tri.',
@@ -1314,14 +1314,14 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
   },
 'saint-maur-des-fosses': {
     maj: '2026-12-06',
-    accroche: 'Saint-Maur-des-Fossés, presqu’île dessinée par la dernière boucle de la Marne : le Vieux Saint-Maur et les vestiges de l’abbaye, Adamville et sa mairie, les villas du Parc, les pavillons de La Varenne, des Mûriers et de La Pie, les quais de Champignol et les résidences de Saint-Maur-Créteil. Une maison de famille où les pièces se sont remplies jusqu’à ne plus pouvoir y circuler ? Nous trions avec vous, débarrassons, nettoyons, désinfectons et traitons les nuisibles, en une seule intervention discrète, dès 24 € le m².',
+    accroche: 'Saint-Maur-des-Fossés, presqu’île dessinée par la dernière boucle de la Marne : le Vieux Saint-Maur et les vestiges de l’abbaye, Adamville et sa mairie, les villas du Parc, les pavillons de La Varenne, des Mûriers et de La Pie, les quais de Champignol et les résidences de Saint-Maur-Créteil. Une maison de famille où les pièces se sont remplies jusqu’à ne plus pouvoir y circuler ? Nous trions avec vous, débarrassons, nettoyons, désinfectons et traitons les nuisibles, en une seule intervention discrète, sur devis.',
     societe: {
       titre: 'Société de nettoyage Diogène à Saint-Maur-des-Fossés (94100, 94210) : tri, débarras et désinfection',
       paras: [
         'Le recensement 2023 de l’Insee compte **76 572 Saint-Mauriens** et **35 699 ménages**. Les personnes qui vivent seules forment **14 608 ménages**, soit **40,9 %** de l’ensemble ; en 2017, cette part n’était que de **38,2 %**. En six ans, la commune a gagné plus de 1 600 ménages d’une personne.',
         'Au-delà de **80 ans**, **48,7 %** des habitants vivent seuls, selon l’Insee. Quand une personne âgée reste seule dans une grande maison, personne ne voit les pièces se fermer l’une après l’autre : c’est un voisin, un médecin ou un enfant revenu après une longue absence qui finit par découvrir la situation, et c’est à ce moment que notre équipe intervient.',
         'Notre **entreprise de nettoyage Diogène** se charge de tout : le **tri** des papiers, des bijoux, des photos et des souvenirs avec la famille, le **débarras** pièce par pièce, l’**évacuation** en déchetterie, le **nettoyage en profondeur**, la **désinfection**, la **désodorisation** et le **traitement des nuisibles**. À la fin, un **rapport écrit** décrit l’état du logement avant et après.',
-        'Un devis unique, un seul responsable de chantier : la famille, le notaire de la succession, le tuteur, le bailleur ou les services sociaux ne jonglent pas avec trois prestataires. Le tarif démarre à **24 € le m²**, débarras, nettoyage et désinfection compris ; une maison très dégradée se chiffre sur devis, après une visite gratuite.',
+        'Un devis unique, un seul responsable de chantier : la famille, le notaire de la succession, le tuteur, le bailleur ou les services sociaux ne jonglent pas avec trois prestataires. Le prix est fixé **sur devis**, débarras, nettoyage et désinfection compris ; une maison très dégradée se chiffre sur devis, après une visite gratuite.',
         'À Saint-Maur-des-Fossés, nous intervenons aussi pour les [rats](/deratisation/saint-maur-des-fosses), les [souris](/souris/saint-maur-des-fosses), les [punaises de lit](/punaises-de-lit/saint-maur-des-fosses) et les [cafards](/cafards/saint-maur-des-fosses). Pour un logement Diogène dans une commune proche : [Créteil](/nettoyage-diogene/creteil), [Maisons-Alfort](/nettoyage-diogene/maisons-alfort), [Saint-Maurice](/nettoyage-diogene/saint-maurice), [Alfortville](/nettoyage-diogene/alfortville) et [Charenton-le-Pont](/nettoyage-diogene/charenton-le-pont).',
       ],
     },
@@ -1445,7 +1445,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
     faqComplete: true,
     // 06/12/2026 : FAQ écrite pour Saint-Maur-des-Fossés, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Quel est le prix d’un nettoyage Diogène à Saint-Maur-des-Fossés ?', a: 'À partir de 24 € le m², avec le débarras, le nettoyage et la désinfection. Une maison très dégradée se chiffre sur devis après la visite, qui est gratuite. Le prix du devis ne change pas à la facture ([détail de la prestation](/services/nettoyage-diogene)).' },
+      { q: 'Quel est le prix d’un nettoyage Diogène à Saint-Maur-des-Fossés ?', a: 'Sur devis, avec le débarras, le nettoyage et la désinfection. Une maison très dégradée se chiffre sur devis après la visite, qui est gratuite. Le prix du devis ne change pas à la facture ([détail de la prestation](/services/nettoyage-diogene)).' },
       { q: 'Une grande maison coûte-t-elle forcément plus cher ?', a: 'Le prix suit la surface, mais aussi le volume réel à évacuer et l’état des pièces. Une maison de cinq pièces peu encombrée peut coûter moins qu’un trois-pièces rempli jusqu’au plafond : c’est la visite qui le dit.' },
       { q: 'Vous occupez-vous du grenier, du sous-sol et du garage ?', a: 'Oui, ils sont compris dans le chantier si vous le souhaitez : grenier, cave, garage, véranda, abri de jardin. Nous les listons sur le devis pour que rien ne soit oublié.' },
       { q: 'Ma mère ne veut pas que l’on entre chez elle, que pouvons-nous faire ?', a: 'Nous ne forçons rien. La visite peut se faire en sa présence, avec des explications simples sur ce qui sera gardé. Si elle refuse, nous revenons plus tard ; le médecin ou l’assistante sociale qui la suit peut aussi aider à préparer ce moment.' },
@@ -1476,7 +1476,7 @@ export const REFONTE_DIOGENE: Record<string, RefontePun> = {
       essentiel: {
         titre: 'Nettoyage Diogène à Saint-Maur-des-Fossés : l’essentiel',
         points: [
-          '**À partir de 24 € le m²**, tri, débarras, nettoyage et désinfection compris.',
+          '**Sur devis**, tri, débarras, nettoyage et désinfection compris.',
           '**Visite gratuite**, devis écrit : la facture reprend le prix du devis.',
           '**Maison entière** : grenier, sous-sol, garage, véranda et abri de jardin.',
           '**Papiers, bijoux et photos** retrouvés et remis à la famille.',

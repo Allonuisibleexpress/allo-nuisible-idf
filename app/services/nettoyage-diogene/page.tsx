@@ -7,7 +7,7 @@ import { CHANTIER_DIOGENE } from '@/lib/photos-chantiers'
 import { VILLES_DIOGENE } from '@/lib/villes-diogene'
 
 // Nettoyage syndrome de Diogène (créé le 06/12/2026, demande de l'utilisateur). Prix aligné sur Allo Nuisible Express
-// (lecture seule) : dès 24 € le m², débarras, nettoyage et désinfection compris, visite et devis gratuits.
+// (lecture seule). 06/12 au soir : AUCUN prix affiché, tout est « Sur devis » (demande de l'utilisateur).
 // Sources : Wikipédia (syndrome de Diogène), service-public.fr, Légifrance (loi 89-462 art. 7, CSP L1311-4, CCH L511-1).
 // Ton : respectueux, sans jugement. Pas de tiret long, pas de chiffre inventé, rien de « naturel » ou « sans danger ».
 
@@ -88,7 +88,7 @@ const GUIDE: GuideService = {
     {
       titre: 'Combien coûte un nettoyage Diogène ?',
       texte: [
-        'Chez nous, le prix démarre à **24 € le m²**, débarras, nettoyage et désinfection compris. Il est confirmé par un **devis gratuit** après une visite sans engagement, car le **volume de déchets**, l’état des pièces, les nuisibles et les accès (étage, ascenseur, stationnement) comptent plus que la surface.',
+        'Chez nous, le nettoyage Diogène est **sur devis**, débarras, nettoyage et désinfection compris. Le prix est fixé par un **devis gratuit** après une visite sans engagement, car le **volume de déchets**, l’état des pièces, les nuisibles et les accès (étage, ascenseur, stationnement) comptent plus que la surface.',
         'Le prix du devis est celui de la facture, sans majoration le soir, le week-end ni les jours fériés.',
       ],
       encadre: { titre: 'Visite et devis gratuits', texte: 'Appelez le **07 68 07 72 19** ou envoyez quelques photos sur WhatsApp : nous fixons une visite discrète.' },
@@ -103,9 +103,7 @@ const data: ServiceData = {
   heroHighlight: 'Paris et Île-de-France',
   heroDescription: 'Logement très encombré, insalubre ou envahi par les nuisibles : notre équipe trie, débarrasse, nettoie, désinfecte et traite les rats, souris, cafards et punaises de lit, avec respect et en toute discrétion.',
   heroPrices: [
-    { price: '24', label: 'Le m², logement encombré' },
-    { price: 'Sur devis', label: 'Insalubrité sévère' },
-    { price: '0', label: 'Visite et devis' },
+    { price: 'Sur devis', label: 'Visite et devis gratuits, sans engagement' },
   ],
   trustBar: ['Visite et devis gratuits', 'Véhicule discret sur simple demande', 'Certibiocide', 'Rapport d’intervention', '7j/7'],
   benefits: [
@@ -130,13 +128,13 @@ const data: ServiceData = {
   guide: GUIDE,
   titres: { pricing: 'Prix d’un nettoyage Diogène', faq: 'Nettoyage Diogène : vos questions' },
   pricing: [
-    { label: 'Logement encombré', price: '24', description: 'Le m², débarras, nettoyage et désinfection compris', features: ['Tri avec vous', 'Évacuation en déchetterie', 'Nettoyage et désinfection', 'Rapport d’intervention'] },
+    { label: 'Logement encombré', price: 'Sur devis', description: 'Débarras, nettoyage et désinfection compris', features: ['Tri avec vous', 'Évacuation en déchetterie', 'Nettoyage et désinfection', 'Rapport d’intervention'] },
     { label: 'Insalubrité sévère', price: 'Sur devis', description: 'Nuisibles, déchets organiques, moisissures', features: ['Traitement des nuisibles', 'Désinfection renforcée', 'Dépose des matériaux imprégnés', 'Garantie 1 an sur les nuisibles'], highlight: true },
     { label: 'Bailleurs, syndics, tuteurs', price: 'Sur devis', description: 'Remise en état, succession, procédure', features: ['Devis au nom du payeur', 'Interlocuteur unique', 'Rapport pour le dossier', 'Intervention planifiée'], cta: 'Demander une visite' },
   ],
   faq: [
     { q: 'Comment se passe un nettoyage Diogène ?', a: 'Visite gratuite, devis détaillé, puis tri avec la personne ou sa famille, traitement des nuisibles si besoin, débarras, nettoyage, désinfection et désodorisation. Un rapport d’intervention est remis à la fin.' },
-    { q: 'Combien coûte un nettoyage Diogène ?', a: 'Dès 24 € le m², débarras, nettoyage et désinfection compris. Le prix exact est fixé après une visite gratuite, car le volume de déchets et l’état du logement comptent plus que la surface. Le prix du devis est celui de la facture.' },
+    { q: 'Combien coûte un nettoyage Diogène ?', a: 'Sur devis : débarras, nettoyage et désinfection compris. Le prix est fixé après une visite gratuite, car le volume de déchets et l’état du logement comptent plus que la surface. Le prix du devis est celui de la facture.' },
     { q: 'La personne doit-elle être présente ?', a: 'Ce n’est pas obligatoire, mais nous le proposons toujours pour le tri. À défaut, un proche, le tuteur ou le bailleur nous indique ce qui doit être conservé.' },
     { q: 'Les voisins seront-ils au courant ?', a: 'Nous ne donnons aucune information aux voisins. Tenue neutre et véhicule discret sur simple demande.' },
     { q: 'Traitez-vous les rats, les cafards et les punaises de lit ?', a: 'Oui, nos techniciens Certibiocide traitent les nuisibles avant de déplacer les déchets, pour éviter qu’ils ne se dispersent dans l’immeuble. Garantie 1 an sur ce traitement.' },
@@ -159,8 +157,8 @@ const data: ServiceData = {
 }
 
 export const metadata = pageMetadata({
-  title: 'Nettoyage syndrome de Diogène dès 24 €/m², IDF',
-  description: 'Syndrome de Diogène : débarras, nettoyage, désinfection et nuisibles en une intervention discrète. Dès 24 € le m², visite et devis gratuits.',
+  title: 'Nettoyage syndrome de Diogène IDF : devis gratuit',
+  description: 'Syndrome de Diogène : débarras, nettoyage, désinfection et nuisibles en une intervention discrète. Sur devis, visite et devis gratuits.',
   path: '/services/nettoyage-diogene',
 })
 

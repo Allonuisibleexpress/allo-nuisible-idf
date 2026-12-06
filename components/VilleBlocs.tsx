@@ -101,9 +101,13 @@ export function HeroVille({ slug, nom, a, titre, accroche, prix, prixNote, fil, 
 
         <div className="flex flex-wrap justify-center items-center gap-3 mb-7">
           <span className="inline-flex items-baseline gap-2 rounded-2xl px-5 py-3" style={{ background: 'rgba(232,68,26,0.12)', border: '1.5px solid rgba(232,68,26,0.45)' }}>
-            <span className="text-white/80 font-bold text-sm">À partir de</span>
-            <span className="font-black text-4xl" style={{ color: '#F0562A' }}>{prix}</span>
-            <span className="text-white/80 font-bold text-sm">TTC</span>
+            {/^sur devis/i.test(prix) ? (
+              <span className="font-black text-3xl" style={{ color: '#F0562A' }}>{prix}</span>
+            ) : (<>
+              <span className="text-white/80 font-bold text-sm">À partir de</span>
+              <span className="font-black text-4xl" style={{ color: '#F0562A' }}>{prix}</span>
+              <span className="text-white/80 font-bold text-sm">TTC</span>
+            </>)}
           </span>
           <span className="text-white/70 text-sm font-bold max-w-[13rem] text-left leading-snug">{prixNote}</span>
         </div>
