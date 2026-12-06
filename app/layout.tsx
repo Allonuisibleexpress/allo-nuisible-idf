@@ -22,7 +22,8 @@ export const metadata: Metadata = {
   keywords: 'nuisible, Île-de-France, Paris, dératisation, désinsectisation, punaises de lit, cafards, rongeurs, guêpes',
   openGraph: { siteName: SITE_NAME, locale: 'fr_FR', type: 'website' },
   // Validation du site sur Pinterest (compte « allonuisibleidf », 14/11/2026)
-  other: { 'p:domain_verify': '7c61f4adfef92a829607ee102c4daebf' },
+  // + validation du site dans Bing Webmaster Tools (06/12/2026) : ne pas retirer la balise msvalidate.01
+  other: { 'p:domain_verify': '7c61f4adfef92a829607ee102c4daebf', 'msvalidate.01': '6717DAF4DBF8048B75EAB8F410916B14' },
 }
 
 export default function RootLayout({
