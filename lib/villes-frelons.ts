@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 05/12 : Seine-Saint-Denis
+  'aulnay-sous-bois',
   'les-pavillons-sous-bois',
   'drancy',
   'la-courneuve',
@@ -974,6 +975,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques aux Pavillons-sous-Bois, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
     ["Bondy", "Drancy", "Bobigny", "Noisy-le-Sec"],
     { q: "Intervenez-vous aux Pavillons-sous-Bois le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes aux Pavillons-sous-Bois (93320)" },
+  { ...vg('aulnay-sous-bois', "Aulnay-sous-Bois", "à Aulnay-sous-Bois", D93,
+    "Destruction de nid de guêpes et frelons à Aulnay-sous-Bois (93600), 7j/7 : prix sur photo dès 89 €, perche 23 m, garantie 3 mois.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Aulnay-sous-Bois, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
+    ["Les Pavillons-sous-Bois", "Bondy", "Drancy", "Bobigny"],
+    { q: "Intervenez-vous à Aulnay-sous-Bois le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Aulnay-sous-Bois (93600)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
