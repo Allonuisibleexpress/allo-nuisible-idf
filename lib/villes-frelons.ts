@@ -22,6 +22,8 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 06/12 : Val-d’Oise
+  'bezons',
+  'argenteuil',
   'garges-les-gonesse',
   'sarcelles',
   // 05/12 : Seine-Saint-Denis
@@ -1126,6 +1128,16 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Garges-lès-Gonesse, dans le Val-d’Oise, depuis notre base de Saint-Maurice."],
     ["Sarcelles", "Stains", "Dugny", "Saint-Denis"],
     { q: "Intervenez-vous à Garges-lès-Gonesse le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Garges-lès-Gonesse (95140)" },
+  { ...vg('argenteuil', "Argenteuil", "à Argenteuil", D95,
+    "Destruction de nid de guêpes et de frelons à Argenteuil (95100), 7j/7 : tarif sur photo dès 89 € TTC, perche de 23 m, garantie 3 mois.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Argenteuil, dans le Val-d’Oise, depuis notre base de Saint-Maurice."],
+    ["Bezons", "Colombes", "Gennevilliers", "Sartrouville"],
+    { q: "Intervenez-vous à Argenteuil le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Argenteuil (95100)" },
+  { ...vg('bezons', "Bezons", "à Bezons", D95,
+    "Destruction de nid de guêpes et de frelons à Bezons (95870), 7j/7 : prix sur photo dès 89 € TTC, perche de 23 m, garantie 3 mois.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Bezons, dans le Val-d’Oise, depuis notre base de Saint-Maurice."],
+    ["Argenteuil", "Colombes", "Nanterre", "Houilles"],
+    { q: "Intervenez-vous à Bezons le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Bezons (95870)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
