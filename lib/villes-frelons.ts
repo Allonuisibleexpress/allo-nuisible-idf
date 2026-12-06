@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 05/12 : Seine-Saint-Denis
+  'saint-denis',
   'saint-ouen-sur-seine',
   'bondy',
   'bobigny',
@@ -944,6 +945,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Saint-Ouen-sur-Seine, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
     ["Clichy", "Paris 18e", "Paris 17e", "Asnières-sur-Seine"],
     { q: "Intervenez-vous à Saint-Ouen-sur-Seine le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Saint-Ouen (93400)" },
+  { ...vg('saint-denis', "Saint-Denis", "à Saint-Denis", D93,
+    "Destruction de nid de guêpes et frelons à Saint-Denis et Pierrefitte : prix sur photo dès 89 € TTC, moins d’une heure, garantie 3 mois.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Saint-Denis, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
+    ["Saint-Ouen-sur-Seine", "Paris 18e", "Bobigny", "Pantin"],
+    { q: "Intervenez-vous à Saint-Denis le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Saint-Denis (93200)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
