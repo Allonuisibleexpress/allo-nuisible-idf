@@ -24,7 +24,7 @@ import ChoixSecteur from '@/components/ChoixSecteur'
 import { ENTREPRISE } from '@/lib/entreprise'
 import { liensParVille } from '@/lib/tri-villes'
 import type { Secteur } from '@/lib/secteurs'
-import { prixHref } from '@/lib/prix-liens'
+import { prixHref, OBJET_PRIX, questionPrix } from '@/lib/prix-liens'
 import { LienWhatsApp, BoutonWhatsApp } from '@/components/LienWhatsApp'
 import type { PhotoKey } from '@/lib/photos-chantiers'
 import AvisGoogle from '@/components/AvisGoogle'
@@ -453,7 +453,7 @@ export default function ServicePageTemplate({ data }: { data: ServiceData }) {
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
               <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Devis gratuit</p>
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-3">{data.titres?.pricing ?? 'Devis sur mesure, sans surprise'}</h2>
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-3">{OBJET_PRIX[chemin.split('/').pop() ?? ''] ? questionPrix(OBJET_PRIX[chemin.split('/').pop() ?? ''], 'en Île-de-France') : (data.titres?.pricing ?? 'Devis sur mesure, sans surprise')}</h2>
               <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.9375rem' }}>Devis gratuit confirmé avant intervention · RC Pro incluse</p>
               {prixHref(chemin) && <p className="mt-3"><a href={prixHref(chemin)!} className="font-bold underline underline-offset-4" style={{ color: '#F0562A' }}>Voir tous les prix en détail : ce qui est compris, ce qui fait varier le prix, qui paie</a></p>}
             </div>
@@ -532,10 +532,8 @@ export default function ServicePageTemplate({ data }: { data: ServiceData }) {
                   <ul className="space-y-2">
                     {bloc!.links.map((l) => (
                       <li key={l.href}>
-                        <a href={l.href}
-                          className="flex items-center justify-between gap-3 rounded-xl px-4 py-3 text-white/80 hover:text-white text-sm font-semibold transition-colors hover:bg-white/[0.06]"
-                          style={{ background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }}>
-                          {l.label}<ArrowRight className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />
+                        <a href={l.href} className="ln-ligne">
+                          {l.label}
                         </a>
                       </li>
                     ))}

@@ -190,14 +190,14 @@ export default function ContactMairie({ slug, service, a }: { slug: string; serv
               </a>
             )}
             {m.site && (
-              <a href={m.site} target="_blank" rel="noopener noreferrer nofollow" className="flex items-center gap-2 text-sm font-bold" style={{ color: '#F0562A' }}>
+              <a href={m.site} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm font-bold" style={{ color: '#F0562A' }}>
                 <ExternalLink className="w-4 h-4 flex-shrink-0" />Site de la mairie
               </a>
             )}
             <p className="text-white/60 text-xs mt-4">
-              Source : <a href="https://lannuaire.service-public.fr/" target="_blank" rel="noopener noreferrer nofollow" className="underline">Annuaire service-public.fr</a>
+              Source : <a href="https://lannuaire.service-public.fr/" target="_blank" rel="noopener noreferrer" className="underline">Annuaire service-public.fr</a>
               {service !== 'chenilles' && service !== 'frelons' && (
-                <> · <a href={LOI_1989} target="_blank" rel="noopener noreferrer nofollow" className="underline">Loi du 6 juillet 1989</a></>
+                <> · <a href={LOI_1989} target="_blank" rel="noopener noreferrer" className="underline">Loi du 6 juillet 1989</a></>
               )}
             </p>
             </div>

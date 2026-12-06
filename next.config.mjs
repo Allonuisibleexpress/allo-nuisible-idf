@@ -1,5 +1,14 @@
+import { fileURLToPath } from 'node:url'
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Bannières de licence lucide-react raccourcies (fichiers JS signalés « non minimisés » par Semrush, 06/12/2026)
+  webpack(config) {
+    config.module.rules.push({
+      test: /lucide-react[\\/]dist[\\/].*\.js$/,
+      use: [{ loader: fileURLToPath(new URL('./lib/build/licence-courte-loader.cjs', import.meta.url)) }],
+    })
+    return config
+  },
   images: {
     unoptimized: true,
   },

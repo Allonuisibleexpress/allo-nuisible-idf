@@ -1,5 +1,6 @@
 // Pages « prix par nuisible » (/tarifs/[nuisible], 20/11/2026). Contenu dans lib/prix-nuisibles/.
 // Seuls les prix de /tarifs sont affichés (« dès X € » ou « sur devis »). Voir lib/prix-nuisibles/types.ts.
+import { OBJET_PRIX } from '@/lib/prix-liens'
 import { notFound } from 'next/navigation'
 import UrgenceNuisible, { type FamilleUrgence } from '@/components/UrgenceNuisible'
 import Navbar from '@/components/Navbar'
@@ -89,7 +90,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
         {/* Grille */}
         <section className="px-4 py-14" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto">
-            <H2>Grille de prix : {p.nom}</H2>
+            <H2>{OBJET_PRIX[p.slug] ? `Combien coûte ${OBJET_PRIX[p.slug]} en Île-de-France ?` : `Grille de prix : ${p.nom}`}</H2>
             <div className="overflow-x-auto rounded-2xl" style={card}>
               <table className="w-full text-sm text-left">
                 <caption className="sr-only">Prix d’un traitement : {p.nom}, selon la situation</caption>

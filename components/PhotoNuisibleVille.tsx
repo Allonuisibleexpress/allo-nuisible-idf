@@ -67,7 +67,7 @@ export default function PhotoNuisibleVille({ basePath, a }: { basePath: string; 
               <img src={p.src} alt={p.alt} loading="lazy" className="w-full object-cover" style={{ aspectRatio: '4 / 3' }} />
               <figcaption className="p-4">
                 <p className="text-sm text-white/75 leading-relaxed">{gras(p.legende)}</p>
-                <p className="text-[11px] text-white/60 mt-2">Photo : {p.credit}, <a href={p.page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{p.licence}</a>, Wikimedia Commons</p>
+                <p className="text-[11px] text-white/60 mt-2">Photo : {p.credit}, <a href={p.page} target="_blank" rel="noopener noreferrer" className="underline">{p.licence}</a>, Wikimedia Commons</p>
               </figcaption>
             </figure>
           ))}

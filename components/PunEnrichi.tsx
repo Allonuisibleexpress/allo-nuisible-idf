@@ -63,7 +63,7 @@ export function PunSignes({ slug, a }: Ctx) {
               <figcaption className="p-4">
                 <p className="text-white font-black mb-1">{s.t}</p>
                 <p className="text-white/70 text-sm leading-relaxed">{s.x}</p>
-                <p className="mt-2 text-[11px] text-white/50">Photo : {s.credit}, <a href={s.page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{s.licence}</a></p>
+                <p className="mt-2 text-[11px] text-white/50">Photo : {s.credit}, <a href={s.page} target="_blank" rel="noopener noreferrer" className="underline">{s.licence}</a></p>
               </figcaption>
             </figure>
           ))}
@@ -261,7 +261,7 @@ export function PunMairie({ slug, a, note }: Ctx & { note?: string }) {
     <section className="pb-14 px-4" style={{ background: '#0d0d0d' }}>
       <div className="max-w-2xl mx-auto rounded-2xl p-6 text-center" style={{ background: 'rgba(232,68,26,0.08)', border: '1px solid rgba(232,68,26,0.3)' }}>
         <h3 className="text-white font-black text-lg mb-2">Joindre la {m.mairie.charAt(0).toLowerCase() + m.mairie.slice(1)}</h3>
-        <p className="text-white/75 text-sm leading-relaxed">{m.mairie}, {m.adresse}. Téléphone : <a href={`tel:+33${m.tel.replace(/\s/g, '').slice(1)}`} className="underline font-bold">{m.tel}</a>. <a href={m.site} target="_blank" rel="noopener noreferrer nofollow" className="underline" style={{ color: O }}>Site de la mairie</a>.</p>
+        <p className="text-white/75 text-sm leading-relaxed">{m.mairie}, {m.adresse}. Téléphone : <a href={`tel:+33${m.tel.replace(/\s/g, '').slice(1)}`} className="underline font-bold">{m.tel}</a>. <a href={m.site} target="_blank" rel="noopener noreferrer" className="underline" style={{ color: O }}>Site de la mairie</a>.</p>
         <p className="text-white/60 text-xs mt-3">{note ?? 'La mairie et l’ARS peuvent orienter en cas de logement indigne ; le traitement d’un logement reste à la charge du propriétaire ou de l’occupant. Info logement indigne : 0806 706 806.'}</p>
       </div>
     </section>

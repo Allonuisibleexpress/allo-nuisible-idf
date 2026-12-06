@@ -74,7 +74,7 @@ function Photo({ f, h = 'h-44' }: { f: Fiche; h?: string }) {
       <img src={f.photo.src} alt={`${f.nom} (${f.latin}) en photo`} loading="lazy" width={480} height={320}
         className={`w-full ${h} rounded-t-2xl ${fondBlanc ? 'object-contain bg-white p-2' : 'object-cover'}`} />
       <figcaption className="px-5 pt-1.5 text-[10px] text-white/60 leading-snug text-left">
-        Photo : <a href={f.photo.page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{f.photo.credit}</a>, {f.photo.licence}
+        Photo : <a href={f.photo.page} target="_blank" rel="noopener noreferrer" className="underline">{f.photo.credit}</a>, {f.photo.licence}
       </figcaption>
     </figure>
   )

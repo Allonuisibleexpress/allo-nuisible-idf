@@ -226,3 +226,23 @@ footer a.flex.text-sm { display: flex; padding-top: 4px; padding-bottom: 4px; }
     animation: none; box-shadow: 0 0 0 2px #F5C518, 0 0 10px rgba(255,212,59,0.6);
   }
 }
+
+/* Listes de liens de maillage : styles en classes (au lieu de styles en ligne + icône SVG
+   répétée des centaines de fois) pour alléger le HTML. Rendu identique. */
+.ln-ligne, .ln-case {
+  display: flex; align-items: center; justify-content: space-between;
+  border-radius: 0.75rem; padding: 0.75rem 1rem;
+  font-size: 0.875rem; line-height: 1.25rem;
+  transition: color .15s, background-color .15s;
+}
+.ln-ligne { gap: 0.75rem; font-weight: 600; color: rgba(255,255,255,0.8); background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.08); }
+.ln-ligne:hover { color: #fff; }
+.ln-case { gap: 0.5rem; font-weight: 700; color: #fff; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10); }
+.ln-ligne::after, .ln-case::after {
+  content: ""; width: 1rem; height: 1rem; flex-shrink: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F0562A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.ln-puce { font-size: 0.75rem; line-height: 1rem; font-weight: 600; color: rgba(255,255,255,0.8); border-radius: 9999px; padding: 0.375rem 0.75rem; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.03); }
+.ln-puce:hover, .ln-pastille:hover { color: #fff; }
+.ln-pastille { display: inline-flex; align-items: center; gap: 0.375rem; border-radius: 9999px; padding: 0.375rem 0.875rem; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.8); background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); transition: color .15s; }
+.ln-pastille > span { color: rgba(255,255,255,0.6); }

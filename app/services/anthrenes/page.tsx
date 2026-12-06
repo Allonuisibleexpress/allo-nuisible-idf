@@ -29,7 +29,7 @@ function Stades() {
               <figcaption className="p-4">
                 <p className="text-white font-black mb-1">{s.titre}</p>
                 <p className="text-sm text-white/70 leading-relaxed">{s.texte}</p>
-                <p className="text-[11px] text-white/60 mt-2">Photo : {s.credit}, <a href={s.page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{s.licence}</a>, Wikimedia Commons</p>
+                <p className="text-[11px] text-white/60 mt-2">Photo : {s.credit}, <a href={s.page} target="_blank" rel="noopener noreferrer" className="underline">{s.licence}</a>, Wikimedia Commons</p>
               </figcaption>
             </figure>
           ))}
@@ -64,7 +64,7 @@ function Galerie() {
               <figcaption className="p-4">
                 <p className="text-white font-black mb-1">{s.titre}</p>
                 <p className="text-sm text-white/70 leading-relaxed">{s.texte}</p>
-                <p className="text-[11px] text-white/60 mt-2">Photo : {s.credit}, <a href={s.page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{s.licence}</a>, Wikimedia Commons</p>
+                <p className="text-[11px] text-white/60 mt-2">Photo : {s.credit}, <a href={s.page} target="_blank" rel="noopener noreferrer" className="underline">{s.licence}</a>, Wikimedia Commons</p>
               </figcaption>
             </figure>
           ))}

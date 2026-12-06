@@ -45,10 +45,8 @@ export default function ChoixSecteur({ secteur }: { secteur: Secteur }) {
                 <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 list-none p-0 m-0 text-left">
                   {d.villes.map((v) => (
                     <li key={v.href}>
-                      <a href={v.href} title={secteur.service ? `${secteur.service} ${v.nom.startsWith('Paris') ? '' : 'à '}${v.nom}`.replace('  ', ' ') : v.nom} className="flex items-center justify-between gap-2 rounded-xl px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-white/10"
-                        style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.10)' }}>
+                      <a href={v.href} title={secteur.service ? `${secteur.service} ${v.nom.startsWith('Paris') ? '' : 'à '}${v.nom}`.replace('  ', ' ') : v.nom} className="ln-case">
                         <span>{v.nom}</span>
-                        <ArrowRight className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" />
                       </a>
                     </li>
                   ))}

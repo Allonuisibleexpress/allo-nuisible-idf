@@ -15,7 +15,7 @@ export type ProfilVille = {
   accroches: string[]
   etapesTitre: (a: string) => string
   etapes: string[][]
-  tarifsTitre: (a: string) => string
+  tarifsObjet: string // « un traitement contre les puces » : sous-titre « Quel prix pour … à <ville> ? »
   tarifsIntro: string
   tarifs: { label: string; prix: string; detail: string }[]
 }
@@ -41,7 +41,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       ['Traitement du logement|Insecticide professionnel sur les sols, les fentes, les textiles et les zones de repos de l’animal.', 'Traitement|Le technicien insiste sur les plinthes, le dessous des meubles et le couchage de l’animal.'],
       ['Second passage et garantie|Les puces qui sortent des cocons sont touchées. Garantie 1 an.', 'Suivi|Aspiration quotidienne quelques semaines, second passage si besoin, garantie d’un an.'],
     ],
-    tarifsTitre: (a) => `Prix d’un traitement contre les puces ${a}`,
+    tarifsObjet: 'un traitement contre les puces',
     tarifsIntro: 'Le devis est gratuit et le prix est fixé avant l’intervention.',
     tarifs: [
       { label: 'Appartement', prix: 'dès 120 €', detail: 'Sols, textiles et couchage de l’animal' },
@@ -67,7 +67,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       ['Pose des dispositifs|Pièges mécaniques ou connectés, ou postes d’appâtage verrouillés hors de portée des enfants.', 'Traitement|Les dispositifs sont placés le long des murs, là où les souris circulent vraiment.'],
       ['Colmatage et garantie|Les accès sont bouchés avec des matériaux qu’elles ne rongent pas. Garantie 1 an.', 'Suivi|Contrôle des captures, accès fermés et garantie d’un an sur le traitement.'],
     ],
-    tarifsTitre: (a) => `Prix d’un traitement contre les souris ${a}`,
+    tarifsObjet: 'un traitement contre les souris',
     tarifsIntro: 'Le devis est gratuit et le prix est fixé avant l’intervention.',
     tarifs: [
       { label: 'Appartement', prix: 'dès 120 €', detail: 'Pièges ou postes sécurisés, colmatage' },
@@ -93,7 +93,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       ['Traitement ciblé|Gel appât dans les zones de passage, insecticide ou vapeur sèche selon l’infestation.', 'Élimination|Le gel est rapporté dans les cachettes et touche toute la colonie.'],
       ['Contrôle et garantie|Passage de contrôle si besoin, conseils pour éviter le retour, garantie 1 an.', 'Suivi|Nous vérifions le résultat et vous laissons des consignes simples. Garantie d’un an.'],
     ],
-    tarifsTitre: (a) => `Prix d’un traitement anti-cafards ${a}`,
+    tarifsObjet: 'un traitement anti-cafards',
     tarifsIntro: 'Le devis est gratuit et le prix est fixé avant l’intervention.',
     tarifs: [
       { label: 'T1 ou T2', prix: 'dès 120 €', detail: 'Gel appât professionnel' },
@@ -119,7 +119,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       ['Traitement de la colonie|Gel appât sur les pistes, ou traitement direct du nid quand il est accessible.', 'Atteindre la reine|L’appât est rapporté au nid par les ouvrières et touche la reine.'],
       ['Conseils et garantie|Joints, seuils et rangement de la nourriture : nous évitons le retour. Garantie 1 an.', 'Suivi|Passage de contrôle si besoin et garantie d’un an sur le traitement.'],
     ],
-    tarifsTitre: (a) => `Prix d’un traitement contre les fourmis ${a}`,
+    tarifsObjet: 'un traitement contre les fourmis',
     tarifsIntro: 'Le devis est gratuit et le prix est fixé avant l’intervention.',
     tarifs: [
       { label: 'Appartement', prix: 'dès 120 €', detail: 'Gel appât sur les pistes' },
@@ -145,7 +145,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       ['Retrait des nids|Coupe et destruction sécurisée des nids, en tenue de protection, à la perche si besoin.', 'Échenillage|Les nids sont retirés et détruits sans disperser les poils urticants.'],
       ['Prévention|Écopièges, pièges à phéromones et nichoirs à mésanges pour limiter la prochaine saison.', 'Suivi|Calendrier d’intervention et conseils pour protéger votre jardin l’an prochain.'],
     ],
-    tarifsTitre: (a) => `Prix d’un traitement des chenilles processionnaires ${a}`,
+    tarifsObjet: 'un traitement des chenilles processionnaires',
     tarifsIntro: 'Le devis est gratuit et le prix dépend du nombre de nids et de leur hauteur.',
     tarifs: [
       { label: 'Nid accessible', prix: 'dès 89 €', detail: 'Retrait et destruction du nid' },
@@ -172,7 +172,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       ['Traitement|Aspiration, vapeur sèche ou cryogénie, et pulvérisation ciblée sur les plinthes si besoin.', 'Traitement des textiles|La chaleur ou le froid atteignent les larves et les œufs au cœur des fibres.'],
       ['Prévention|Lainages rangés propres, moustiquaires, nids abandonnés retirés : nous vous laissons les bons gestes.', 'Conseils|Sans supprimer la source, les anthrènes reviennent : nous vous expliquons quoi faire.', 'Après le passage|Aspirez régulièrement plinthes et bords de tapis : c’est le geste qui prolonge le résultat.'],
     ],
-    tarifsTitre: (a) => `Prix d’un traitement contre les anthrènes ${a}`,
+    tarifsObjet: 'un traitement contre les anthrènes',
     tarifsIntro: 'Le devis est gratuit et le prix est fixé avant l’intervention.',
     tarifs: [
       { label: 'Une pièce', prix: 'dès 120 €', detail: 'Recherche du foyer, aspiration, traitement des textiles' },
@@ -199,7 +199,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       ['Traitement|Vapeur sèche à haute température ou cryogénie, et acaricide professionnel si besoin.', 'Traitement en profondeur|La vapeur ou le froid atteignent les acariens au cœur des textiles.'],
       ['Prévention|Humidité, aération, housses et lavage : nous vous laissons les bons gestes.', 'Conseils|Sans prévention, les acariens se réinstallent : nous vous expliquons quoi faire.', 'Après le passage|Housses anti-acariens, lavage à 60 °C et pièce bien aérée : les gestes qui prolongent le résultat.'],
     ],
-    tarifsTitre: (a) => `Prix d’un traitement anti-acariens ${a}`,
+    tarifsObjet: 'un traitement anti-acariens',
     tarifsIntro: 'Le devis est gratuit et le prix est fixé avant l’intervention.',
     tarifs: [
       { label: 'Une chambre', prix: 'dès 120 €', detail: 'Matelas, sommier et oreillers à la vapeur sèche' },
@@ -225,7 +225,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       ['Destruction du nid|Le produit est injecté au cœur du nid, à la perche télescopique si besoin.', 'Traitement|Le nid est traité directement : la colonie est neutralisée en quelques heures.'],
       ['Conseils|Les insectes encore dehors rentrent au nid et sont touchés. Nous vous disons quand le retirer.', 'Après l’intervention|Consignes pour les heures qui suivent et retrait du nid si nécessaire.'],
     ],
-    tarifsTitre: (a) => `Prix d’une destruction de nid de frelons ${a}`,
+    tarifsObjet: 'une destruction de nid de guêpes ou de frelons',
     tarifsIntro: 'Le prix dépend de la hauteur et de l’accès au nid. Devis gratuit, tarif fixé avant l’intervention.',
     tarifs: [
       { label: 'Nid accessible', prix: 'dès 89 €', detail: 'Jusqu’à 5 m environ : auvent, cabanon, haie' },

@@ -393,7 +393,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
             <ul className="space-y-1">
               {(r ? [...r.sources, ...SOURCES_PUNAISES].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i) : SOURCES_PUNAISES).map((s) => (
                 <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
                 </li>
               ))}
             </ul>

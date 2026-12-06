@@ -16,3 +16,17 @@ export function prixSlug(texte?: string | null): string | null {
 }
 export const prixHref = (texte?: string | null) => { const s = prixSlug(texte); return s ? `/tarifs/${s}` : null }
 export const prixLabel = (texte?: string | null) => { const s = prixSlug(texte); return s ? `Prix ${PRIX_LABELS[s]} : le détail` : null }
+
+// 03/12/2026 : sous-titre H2 posé exactement comme la question tapée dans Google (« Quel prix pour une dératisation
+// à Vitry-sur-Seine ? »), sur les pages ville, département, service, prix et zones.
+export const OBJET_PRIX: Record<string, string> = {
+  'punaises-de-lit': 'un traitement des punaises de lit', deratisation: 'une dératisation', cafards: 'un traitement anti-cafards',
+  fourmis: 'un traitement contre les fourmis', 'guepes-frelons': 'une destruction de nid de guêpes ou de frelons',
+  'chenilles-processionnaires': 'un traitement des chenilles processionnaires', pigeons: 'un dépigeonnage', puces: 'un traitement contre les puces',
+  acariens: 'un traitement anti-acariens', anthrenes: 'un traitement contre les anthrènes', desinfection: 'une désinfection',
+  souris: 'un traitement contre les souris', 'cafards-blattes': 'un traitement anti-cafards',
+  // pages services particulières
+  'cryogenie-punaises-de-lit': 'un traitement écologique des punaises de lit par cryogénie', 'deratisation-ecologique': 'une dératisation écologique',
+  'traitements-sans-produit-chimique': 'un traitement sans produit chimique',
+}
+export const questionPrix = (objet: string, lieu: string) => `Quel prix pour ${objet} ${lieu} ?`

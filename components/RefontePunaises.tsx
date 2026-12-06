@@ -51,7 +51,7 @@ export function PunQuartiers({ r }: { r: RefontePun }) {
                     <img src={z.photo.src.replace(/\/([^/]+\.jpe?g)$/i, '/mini/$1')} alt={z.photo.alt} loading="lazy" decoding="async" width={800} height={600} className="w-full h-full object-cover" style={{ aspectRatio: '4 / 3', background: '#111' }} />
                   </picture>
                   <figcaption className="px-4 py-2 text-[11px] text-white/60">
-                    {enrichi(z.photo.legende)} Photo : {z.photo.credit}, <a href={z.photo.page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{z.photo.licence}</a>, Wikimedia Commons
+                    {enrichi(z.photo.legende)} Photo : {z.photo.credit}, <a href={z.photo.page} target="_blank" rel="noopener noreferrer" className="underline">{z.photo.licence}</a>, Wikimedia Commons
                   </figcaption>
                 </figure>
               )}

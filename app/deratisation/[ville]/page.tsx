@@ -309,7 +309,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
         <DeratEco a={r ? undefined : v.a} />
 
 
-        <TarifsVille titre={`Prix d’une dératisation ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ""} : dès 120 €`}
+        <TarifsVille titre={`Quel prix pour une dératisation ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ""} ?`} prix="120 €" objet="une dératisation" lieu={v.a}
           intro="Le devis est gratuit et le prix est fixé avant l’intervention. Rats ou souris, le tarif dépend du lieu et de l’ampleur."
           lignes={[
             { label: 'Appartement', prix: 'dès 120 €', detail: 'Rats ou souris, postes sécurisés ou pièges' },
@@ -393,7 +393,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             <ul className="space-y-1">
               {[...(r?.sources ?? []), ...SOURCES_DERATISATION].filter((s, i, l) => l.findIndex((x) => x.url === s.url) === i).map((s) => (
                 <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
                 </li>
               ))}
             </ul>

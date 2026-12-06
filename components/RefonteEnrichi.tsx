@@ -30,7 +30,7 @@ function Figure({ img }: { img: Img }) {
       <img src={img.src} alt={img.alt} loading="lazy" className="w-full object-cover" style={{ aspectRatio: '4 / 3' }} />
       <figcaption className="px-3 py-2 text-[11px] text-white/60 text-left">
         {img.legende}{' '}
-        {img.credit ? <>Photo : {img.credit}, <a href={img.page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{img.licence}</a></> : <>Photo : Allo Nuisible IDF, chantier réel</>}
+        {img.credit ? <>Photo : {img.credit}, <a href={img.page} target="_blank" rel="noopener noreferrer" className="underline">{img.licence}</a></> : <>Photo : Allo Nuisible IDF, chantier réel</>}
       </figcaption>
     </figure>
   )

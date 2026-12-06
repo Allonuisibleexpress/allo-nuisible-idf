@@ -76,11 +76,10 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
                 <p className="text-white/60 text-sm mb-4">Par ordre alphabétique, avec la distance depuis {a.replace(/^(à|au|aux|en) /, '')}. Même protocole, même garantie, même délai d’intervention.</p>
                 <div className="flex flex-wrap justify-center gap-2">
                   {memeDep.map((v) => (
-                    <a key={v.slug} href={`${basePath}/${v.slug}`} className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-semibold text-white/80 hover:text-white transition-colors"
-                      style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.1)' }}>
+                    <a key={v.slug} href={`${basePath}/${v.slug}`} className="ln-pastille">
                       {plusProches.has(v.slug) && <MapPin className="w-3 h-3" style={{ color: '#F0562A' }} />}
                       {plusProches.has(v.slug) && !sobre ? `${mot} ${v.nom}` : v.nom}
-                      <span className="text-white/60">{kmTxt(v.km)}</span>
+                      <span>{kmTxt(v.km)}</span>
                     </a>
                   ))}
                 </div>
@@ -112,9 +111,8 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
                 )}
                 <div className="flex flex-wrap justify-center gap-2">
                   {ailleurs.map((v) => (
-                    <a key={v.slug} href={`${basePath}/${v.slug}`} className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-semibold text-white/80 hover:text-white transition-colors"
-                      style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.1)' }}>
-                      {sobre ? v.nom : `${mot} ${v.nom}`} <span className="text-white/60">({v.code})</span>
+                    <a key={v.slug} href={`${basePath}/${v.slug}`} className="ln-pastille">
+                      {sobre ? v.nom : `${mot} ${v.nom}`} <span>({v.code})</span>
                     </a>
                   ))}
                 </div>

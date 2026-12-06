@@ -141,7 +141,7 @@ function Carte({ e }: { e: Espece }) {
           <img src={PHOTOS[e.latin].src} alt={`${e.nom} (${e.latin}) en photo`} loading="lazy" width={520} height={390}
             className={`w-full h-44 rounded-t-2xl ${/April Nobile|AntWeb/.test(PHOTOS[e.latin].credit) ? 'object-contain bg-white p-2' : 'object-cover'}`} />
           <figcaption className="px-6 pt-1.5 text-[10px] text-white/60 leading-snug">
-            {PHOTOS[e.latin].legende ? `${PHOTOS[e.latin].legende}. ` : ''}Photo : <a href={PHOTOS[e.latin].page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{PHOTOS[e.latin].credit}</a>, {PHOTOS[e.latin].licence}
+            {PHOTOS[e.latin].legende ? `${PHOTOS[e.latin].legende}. ` : ''}Photo : <a href={PHOTOS[e.latin].page} target="_blank" rel="noopener noreferrer" className="underline">{PHOTOS[e.latin].credit}</a>, {PHOTOS[e.latin].licence}
           </figcaption>
         </figure>
       )}
@@ -331,7 +331,7 @@ export default function FourmisTypesPage() {
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
             <ul className="space-y-1">
               {SOURCES_FOURMIS.map((s) => (
-                <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-white/60 text-sm underline hover:text-white">{s.label}</a></li>
+                <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{s.label}</a></li>
               ))}
             </ul>
           </div>

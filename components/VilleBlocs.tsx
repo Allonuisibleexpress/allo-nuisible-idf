@@ -145,7 +145,7 @@ export function HeroVille({ slug, nom, a, titre, accroche, prix, prixNote, fil, 
             </div>
           </div>
           <figcaption className="text-[10px] text-white/60 mt-2 text-center lg:text-right">
-            Photo : <a href={PHOTOS_MAIRIES[slug].page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{PHOTOS_MAIRIES[slug].credit}</a>, {PHOTOS_MAIRIES[slug].licence}
+            Photo : <a href={PHOTOS_MAIRIES[slug].page} target="_blank" rel="noopener noreferrer" className="underline">{PHOTOS_MAIRIES[slug].credit}</a>, {PHOTOS_MAIRIES[slug].licence}
           </figcaption>
         </figure>
       )}
@@ -178,11 +178,22 @@ export function EtapesVille({ slug, a, titre, etapes }: { slug: string; a: strin
   )
 }
 
-export function TarifsVille({ titre, intro, lignes, note }: { titre: string; intro: string; lignes: { label: string; prix: string; detail: string }[]; note: string }) {
+// 03/12/2026 : le H2 est la question exacte tapée dans Google (« Quel prix pour une dératisation à Vitry-sur-Seine ? »),
+// suivie du prix de départ bien visible et d'une réponse directe en une phrase (format repris par Google en extrait).
+export function TarifsVille({ titre, intro, lignes, note, prix, objet, lieu }: { titre: string; intro: string; lignes: { label: string; prix: string; detail: string }[]; note: string; prix?: string; objet?: string; lieu?: string }) {
+  const reponse = prix && objet && lieu ? `${objet.charAt(0).toUpperCase()}${objet.slice(1)} ${lieu} coûte à partir de ${prix} TTC.` : null
   return (
-    <section className="py-14 md:py-20 px-4" style={{ background: '#080808' }}>
+    <section id="prix" className="py-14 md:py-20 px-4" style={{ background: '#080808' }}>
       <div className="max-w-3xl mx-auto text-center">
-        <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-3">{titre}</h2>
+        <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-4">{titre}</h2>
+        {prix && (
+          <p className="inline-flex items-baseline gap-2 rounded-full px-5 py-2 mb-4" style={{ background: 'rgba(232,68,26,0.12)', border: '1px solid rgba(232,68,26,0.35)' }}>
+            <span className="text-white/80 text-sm font-bold">À partir de</span>
+            <strong className="font-black text-2xl md:text-3xl" style={{ color: '#F0562A' }}>{prix}</strong>
+            <span className="text-white/80 text-sm font-bold">TTC</span>
+          </p>
+        )}
+        {reponse && <p className="text-white text-lg font-bold mb-3">{reponse}</p>}
         <p className="text-white/60 mb-8">{intro}</p>
         <div className="rounded-2xl overflow-hidden text-left" style={card}>
           {lignes.map((l, i) => (

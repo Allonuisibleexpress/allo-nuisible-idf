@@ -355,7 +355,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                       <p className="text-white/60 text-sm italic mb-2">{f.latin} · {f.taille}</p>
                       <p className="text-white/70 text-sm leading-relaxed mb-2">{f.aspect}</p>
                       <p className="text-white/60 text-sm leading-relaxed"><strong className="text-white">Indices : </strong>{f.signes}</p>
-                      <p className="text-[10px] text-white/60 mt-3">Photo : <a href={f.photo.page} target="_blank" rel="noopener noreferrer nofollow" className="underline">{f.photo.credit}</a>, {f.photo.licence}</p>
+                      <p className="text-[10px] text-white/60 mt-3">Photo : <a href={f.photo.page} target="_blank" rel="noopener noreferrer" className="underline">{f.photo.credit}</a>, {f.photo.licence}</p>
                     </figcaption>
                   </figure>
                 )
@@ -511,7 +511,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               </div>
               <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
               <ul className="space-y-1">
-                {rd.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer nofollow" className="text-white/60 text-sm underline hover:text-white">{x.label}</a></li>)}
+                {rd.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{x.label}</a></li>)}
               </ul>
             </div>
           </section>

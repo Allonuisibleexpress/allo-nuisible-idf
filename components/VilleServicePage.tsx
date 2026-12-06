@@ -314,7 +314,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
           </>
         )}
 
-        <TarifsVille titre={`${profil.tarifsTitre(v.a)}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''}${(premierPrix(c.enBref) ?? PRIX_DEPART[sl]) ? ` : dès ${premierPrix(c.enBref) ?? PRIX_DEPART[sl]}` : ''}`} intro={r?.blocs ? r.blocs.tarifsIntro : profil.tarifsIntro} lignes={profil.tarifs}
+        <TarifsVille titre={`Quel prix pour ${profil.tarifsObjet} ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''} ?`} prix={premierPrix(c.enBref) ?? PRIX_DEPART[sl] ?? undefined} objet={profil.tarifsObjet} lieu={v.a} intro={r?.blocs ? r.blocs.tarifsIntro : profil.tarifsIntro} lignes={profil.tarifs}
           note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur nos traitements, devis gratuit.`} />
 
         {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés, 3 versions par paragraphe) */}
@@ -556,7 +556,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <ul className="space-y-1">
               {[...(r?.sources ?? []), ...c.sources].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).map((s) => (
                 <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
                 </li>
               ))}
             </ul>

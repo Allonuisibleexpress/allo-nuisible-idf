@@ -20,7 +20,6 @@ const DEP_PAGES = new Set(['paris', 'hauts-de-seine', 'val-de-marne', 'seine-sai
 const depDe = (slug: string) => (slug.startsWith('paris-') ? '75' : codePostal(slug).slice(0, 2))
 const tri = <T extends { nom: string }>(l: T[]) => [...l].sort((a, b) => a.nom.localeCompare(b.nom, 'fr', { numeric: true }))
 
-const puce = { border: '1px solid rgba(255,255,255,0.12)', background: 'rgba(255,255,255,0.03)' }
 
 export default function VillesParDepartement() {
   return (
@@ -52,7 +51,7 @@ export default function VillesParDepartement() {
                       </h3>
                       <div className="flex flex-wrap gap-1.5">
                         {derat.map((v) => (
-                          <a key={v.slug} href={`/deratisation/${v.slug}`} className="text-xs font-semibold text-white/80 hover:text-white rounded-full px-3 py-1.5" style={puce}>{v.nom}</a>
+                          <a key={v.slug} href={`/deratisation/${v.slug}`} className="ln-puce">{v.nom}</a>
                         ))}
                       </div>
                     </div>
@@ -64,7 +63,7 @@ export default function VillesParDepartement() {
                       </h3>
                       <div className="flex flex-wrap gap-1.5">
                         {pun.map((v) => (
-                          <a key={v.slug} href={`/punaises-de-lit/${v.slug}`} className="text-xs font-semibold text-white/80 hover:text-white rounded-full px-3 py-1.5" style={puce}>{v.nom}</a>
+                          <a key={v.slug} href={`/punaises-de-lit/${v.slug}`} className="ln-puce">{v.nom}</a>
                         ))}
                       </div>
                     </div>

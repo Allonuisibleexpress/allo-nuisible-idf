@@ -24,7 +24,7 @@ const ARTICLE = [
     '- **Une solution durable** : le colmatage des accès règle la cause, pas seulement les rongeurs présents.',
   ] },
   { h: 'Le piège Ekomille : capturer les rats sans raticide', p: [
-    'Le **piège Ekomille** est un appareil de capture multiple et continue, posé sur le passage le plus fréquenté. Attirés par des appâts alimentaires, les rats basculent dans une cuve où ils meurent ; le cadavre reste dans l’appareil, sans se décomposer. Le rat ne va donc pas mourir dans la rue, dans une cloison ou à portée d’un chien. Il fonctionne aussi contre les souris. Voir notre article [dératisation sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats).',
+    'Le **piège Ekomille** est un appareil de capture multiple et continue, posé sur le passage le plus emprunté. Attirés par des appâts alimentaires, les rats basculent dans une cuve où ils meurent ; le cadavre reste dans l’appareil, sans se décomposer. Le rat ne va donc pas mourir dans la rue, dans une cloison ou à portée d’un chien. Il fonctionne aussi contre les souris. Voir notre article [dératisation sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats).',
   ] },
   { h: 'Pièges mécaniques professionnels', p: [
     'Pour les souris et les petites infestations, nous posons des **pièges mécaniques professionnels** dans des boîtes sécurisées, sur les passages repérés : le long des murs, derrière l’électroménager, dans les combles ou les caves. Ils sont contrôlés et relevés lors de nos passages.',

@@ -62,7 +62,7 @@ export default function DeratServiceQuestions() {
               </div>
             ))}
           </div>
-          <p className="text-[11px] text-white/60 mt-5">Sources : <a href="https://scottsmiraclegro.com/fr-ca/marques/tomcat/products/rat-control/4302506.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">fiche fabricant d’un répulsif à ultrasons (Tomcat)</a> ; <a href="https://agris.fao.org/search/fr/records/675abb110ce2cede71cf2bf1" target="_blank" rel="noopener noreferrer nofollow" className="underline">Prevalence of anticoagulant rodenticide poisoning in France: human and animal data</a> ; <a href="https://www.paris.fr/pages/les-rats-a-paris-le-saviez-vous-6418" target="_blank" rel="noopener noreferrer" className="underline">Ville de Paris, Comment Paris lutte contre les rats</a>.</p>
+          <p className="text-[11px] text-white/60 mt-5">Sources : <a href="https://scottsmiraclegro.com/fr-ca/marques/tomcat/products/rat-control/4302506.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">fiche fabricant d’un répulsif à ultrasons (Tomcat)</a> ; <a href="https://agris.fao.org/search/fr/records/675abb110ce2cede71cf2bf1" target="_blank" rel="noopener noreferrer" className="underline">Prevalence of anticoagulant rodenticide poisoning in France: human and animal data</a> ; <a href="https://www.paris.fr/pages/les-rats-a-paris-le-saviez-vous-6418" target="_blank" rel="noopener noreferrer" className="underline">Ville de Paris, Comment Paris lutte contre les rats</a>.</p>
         </div>
       </section>
 

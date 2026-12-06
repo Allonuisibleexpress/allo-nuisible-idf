@@ -88,7 +88,7 @@ export default function ZonesNuisibles({ slug, code, nom, dans }: { slug: string
       {/* Tableau des prix */}
       <section className="px-4 py-14" style={{ background: '#0d0d0d' }}>
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Prix des traitements anti-nuisibles {dans}</h2>
+          <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Quel prix pour un traitement anti-nuisibles {dans} ?</h2>
           <p className="text-white/60 mb-6">Les mêmes prix dans tout le département, annoncés avant l’intervention. Tous nos <a href="/tarifs" className="underline underline-offset-2" style={{ color: '#F0562A' }}>tarifs détaillés</a>.</p>
           <div className="overflow-x-auto rounded-2xl" style={card}>
             <table className="w-full text-sm text-left">
