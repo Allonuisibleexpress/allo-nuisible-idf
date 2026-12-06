@@ -1,3 +1,4 @@
+import { FAQ_SERVICES } from '@/lib/faq-services'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -40,13 +41,7 @@ const data: ServiceData = {
     { label: 'Professionnels', price: 'Sur devis', description: 'Hôtels, crèches, locations meublées', features: ['Intervention planifiée', 'Literie et textiles', 'Attestation d\'intervention', 'Contrat possible'], cta: 'Demander un devis' },
   ],
   avis: ['lisa', 'christine', 'jo'],
-  faq: [
-    { q: 'Comment savoir si j\'ai des acariens ?', a: 'Les acariens de la poussière sont invisibles à l\'œil nu et présents dans presque tous les logements. On les soupçonne surtout quand une personne allergique réagit au réveil ou au contact de la literie et des textiles. Le diagnostic d\'une allergie relève d\'un médecin.' },
-    { q: 'Le traitement soigne-t-il une allergie aux acariens ?', a: 'Non. Il réduit la quantité d\'acariens et de leurs allergènes dans la literie et les textiles. Le suivi d\'une allergie se fait avec votre médecin ou un allergologue.' },
-    { q: 'Quelle méthode choisir ?', a: 'La vapeur sèche et la cryogénie n\'utilisent aucun produit et conviennent à la plupart des textiles. La pulvérisation acaricide est proposée quand la population est importante ou que plusieurs pièces sont concernées. Le technicien vous conseille après le diagnostic.' },
-    { q: 'Les acariens reviennent-ils après le traitement ?', a: 'Ils vivent dans tous les logements et peuvent se réinstaller. Pour garder le résultat, l\'Assurance maladie conseille une humidité intérieure entre 40 et 60 %, une aération quotidienne, des housses anti-acariens intégrales et un lavage fréquent de la literie à 60 °C.' },
-    { q: 'Combien coûte un traitement anti-acariens ?', a: 'À partir de 120 € TTC pour une chambre traitée à la vapeur sèche. Pour un logement complet ou un professionnel, le prix est établi sur place, selon les pièces et les textiles à traiter. Le devis est gratuit.' },
-  ],
+  faq: FAQ_SERVICES['acariens'],
   related: {
     extra: maillageService('/services/acariens'),
     villes: { title: 'Traitement des acariens par ville', links: VILLES_ACARIENS.map((v) => ({ href: `/acariens/${v.slug}`, label: `Acariens ${v.a} (${v.code})` })) },

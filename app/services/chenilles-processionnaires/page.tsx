@@ -1,3 +1,4 @@
+import { FAQ_SERVICES } from '@/lib/faq-services'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -44,13 +45,7 @@ const data: ServiceData = {
     { label: 'Grand terrain', price: '149', description: 'Nid en hauteur, perche télescopique', features: ['Diagnostic complet', 'Retrait des nids en hauteur', 'Écopièges et pièges à phéromones', 'Calendrier annuel'], highlight: true },
     { label: 'Copropriété', price: 'Sur devis', description: 'Résidences, espaces verts', features: ['Intervention coordonnée', 'Sécurisation des zones', 'Rapport d\'intervention', 'Suivi saisonnier'], cta: 'Demander un devis' },
   ],
-  faq: [
-    { q: 'Comment reconnaître les chenilles processionnaires ?', a: 'Elles se déplacent en file indienne, d\'où leur nom. Celle du pin forme en hiver des nids blancs et soyeux au bout des branches de pins et de cèdres. Celle du chêne installe ses nids sur le tronc et les grosses branches des chênes, au printemps et en été.' },
-    { q: 'Les chenilles processionnaires sont-elles dangereuses ?', a: 'Oui. Leurs poils urticants, libérés au moindre contact et transportés par le vent, provoquent des démangeaisons, des irritations des yeux et parfois des voies respiratoires. Pour les chiens, un contact avec la gueule peut provoquer des lésions graves : consultez un vétérinaire en urgence.' },
-    { q: 'Quand faut-il intervenir ?', a: 'Pour la processionnaire du pin, le retrait des nids se fait en hiver, et les écopièges se posent avant la descente des chenilles à la fin de l\'hiver. Les pièges à phéromones se placent l\'été. Pour la processionnaire du chêne, on intervient au printemps et en été.' },
-    { q: 'Puis-je enlever un nid moi-même ?', a: 'C\'est déconseillé : sans équipement, vous risquez d\'être exposé aux poils urticants, qui restent actifs longtemps, même dans les vieux nids. Faites appel à un professionnel équipé.' },
-    { q: 'Que faire en cas de contact avec une chenille ?', a: 'Ne vous frottez pas, rincez abondamment la peau à l\'eau, changez de vêtements et lavez-les. En cas de réaction aux yeux, de gêne respiratoire ou de réaction importante, consultez un médecin ou appelez un centre antipoison.' },
-  ],
+  faq: FAQ_SERVICES['chenilles-processionnaires'],
   related: {
     extra: maillageService('/services/chenilles-processionnaires'),
     villes: { title: 'Chenilles processionnaires par ville', links: VILLES_CHENILLES.map((v) => ({ href: `/chenilles-processionnaires/${v.slug}`, label: `Chenilles processionnaires ${v.a} (${v.code})` })) },

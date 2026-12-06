@@ -1,3 +1,4 @@
+import { FAQ_SERVICES } from '@/lib/faq-services'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -132,16 +133,7 @@ const data: ServiceData = {
     { label: 'Insalubrité sévère', price: 'Sur devis', description: 'Nuisibles, déchets organiques, moisissures', features: ['Traitement des nuisibles', 'Désinfection renforcée', 'Dépose des matériaux imprégnés', 'Garantie 1 an sur les nuisibles'], highlight: true },
     { label: 'Bailleurs, syndics, tuteurs', price: 'Sur devis', description: 'Remise en état, succession, procédure', features: ['Devis au nom du payeur', 'Interlocuteur unique', 'Rapport pour le dossier', 'Intervention planifiée'], cta: 'Demander une visite' },
   ],
-  faq: [
-    { q: 'Comment se passe un nettoyage Diogène ?', a: 'Visite gratuite, devis détaillé, puis tri avec la personne ou sa famille, traitement des nuisibles si besoin, débarras, nettoyage, désinfection et désodorisation. Un rapport d’intervention est remis à la fin.' },
-    { q: 'Combien coûte un nettoyage Diogène ?', a: 'Sur devis : débarras, nettoyage et désinfection compris. Le prix est fixé après une visite gratuite, car le volume de déchets et l’état du logement comptent plus que la surface. Le prix du devis est celui de la facture.' },
-    { q: 'La personne doit-elle être présente ?', a: 'Ce n’est pas obligatoire, mais nous le proposons toujours pour le tri. À défaut, un proche, le tuteur ou le bailleur nous indique ce qui doit être conservé.' },
-    { q: 'Les voisins seront-ils au courant ?', a: 'Nous ne donnons aucune information aux voisins. Tenue neutre et véhicule discret sur simple demande.' },
-    { q: 'Traitez-vous les rats, les cafards et les punaises de lit ?', a: 'Oui, nos techniciens Certibiocide traitent les nuisibles avant de déplacer les déchets, pour éviter qu’ils ne se dispersent dans l’immeuble. Garantie 1 an sur ce traitement.' },
-    { q: 'Qui paie le nettoyage d’un logement Diogène ?', a: 'Selon la situation : la personne elle-même, sa famille, son tuteur, le bailleur, la copropriété ou la succession. Nous établissons le devis au nom de celui qui paie.' },
-    { q: 'Que deviennent les objets de valeur et les papiers ?', a: 'Ils sont mis de côté pendant le tri et remis à la personne, à sa famille ou à son représentant. Rien d’important ne part sans accord.' },
-    { q: 'Intervenez-vous dans toute l’Île-de-France ?', a: 'Oui, depuis notre base de Saint-Maurice (94), à Paris et dans les huit départements, 7j/7.' },
-  ],
+  faq: FAQ_SERVICES['nettoyage-diogene'],
   related: {
     extra: maillageService('/services/nettoyage-diogene'),
     villes: VILLES_DIOGENE.length ? { title: 'Nettoyage Diogène par ville', links: VILLES_DIOGENE.map((v) => ({ href: `/nettoyage-diogene/${v.slug}`, label: `Nettoyage Diogène ${v.a} (${v.code})` })) } : undefined,

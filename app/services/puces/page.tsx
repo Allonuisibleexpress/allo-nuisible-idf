@@ -1,3 +1,4 @@
+import { FAQ_SERVICES } from '@/lib/faq-services'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -39,13 +40,7 @@ const data: ServiceData = {
     { label: 'Professionnels', price: 'Sur devis', description: 'Locations meublées, hôtels, pensions', features: ['Intervention planifiée', 'Attestation', 'Suivi', 'Contrat possible'], cta: 'Demander un devis' },
   ],
   avis: ['lisa', 'christine', 'lina'],
-  faq: [
-    { q: 'Comment savoir si j’ai des puces ?', a: 'Piqûres groupées aux chevilles et aux mollets, animal qui se gratte, petits grains noirs dans son pelage qui laissent une trace rouge sur un papier humide : ce sont des excréments de puces.' },
-    { q: 'Combien de temps vit une puce ?', a: 'Son cycle complet dure de 12 à 174 jours selon la température et l’humidité. Un adulte peut attendre plusieurs semaines dans son cocon, et jeûner plusieurs mois si les conditions lui conviennent.' },
-    { q: 'Les puces transmettent-elles des maladies ?', a: 'Elles peuvent transmettre un ténia (Dipylidium caninum) à l’animal, et plus rarement des bactéries comme celles du typhus murin ou de la maladie des griffes du chat. Ces maladies restent rares en France.' },
-    { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Oui, quelques heures, le temps que le produit sèche. Le technicien vous indique quand revenir et quelles précautions prendre pour les enfants et les animaux.' },
-    { q: 'Combien coûte un traitement contre les puces ?', a: 'À partir de 120 € TTC pour un appartement. Pour une maison ou un professionnel, le prix est fixé sur devis, gratuit.' },
-  ],
+  faq: FAQ_SERVICES['puces'],
   related: {
     extra: maillageService('/services/puces'),
     villes: { title: 'Traitement des puces par ville', links: VILLES_PUCES.map((v) => ({ href: `/puces/${v.slug}`, label: `Puces ${v.a} (${v.code})` })) },

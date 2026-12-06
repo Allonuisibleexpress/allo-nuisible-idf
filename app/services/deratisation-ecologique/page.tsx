@@ -1,3 +1,4 @@
+import { FAQ_SERVICES } from '@/lib/faq-services'
 import { secteurService } from '@/lib/secteurs'
 // Dératisation écologique, sans raticide (12/11/2026, demande de l'utilisateur).
 // « Écologique » est toujours défini sur la page : aucun raticide ni poison (pièges mécaniques, piège Ekomille, colmatage).
@@ -91,17 +92,7 @@ const data: ServiceData = {
     { label: 'Établissement', price: 'Sur devis', description: 'École, crèche, restaurant, copropriété', features: ['Plan de lutte sans raticide', 'Registre et attestation', 'Passages programmés', 'Garantie 1 an'], cta: 'Demander un devis' },
   ],
   photos: ['ratPiege', 'trouRat1', 'trouRat2', 'trouRat3'],
-  faq: [
-    { q: 'Intervenez-vous en urgence pour une dératisation sans raticide ?', a: 'Oui : notre dératiseur intervient en urgence, souvent le jour même, 7j/7, et pose des pièges dès la première visite. Aucune majoration le soir, le week-end ni les jours fériés.' },
-    { q: 'Existe-t-il une dératisation écologique ?', a: 'Oui : lors d’une dératisation, il est possible de ne pas utiliser de biocide. On inspecte le lieu, on rebouche les accès, on installe des dispositifs sans biocide (piège Ekomille, pièges connectés, électriques, mécaniques type tapette, plaques de glu), puis on ferme les derniers accès à la fin de l’intervention.' },
-    { q: 'Quels pièges utilisez-vous sans raticide ?', a: 'Le piège Ekomille, des pièges connectés qui signalent les captures, des pièges électriques, des pièges mécaniques type tapette en boîtes sécurisées, et des plaques de glu posées dans des endroits fermés et contrôlés.' },
-    { q: 'Le piège Ekomille fonctionne-t-il contre les souris ?', a: 'Oui, il fonctionne contre les rats et contre les souris. Pour les souris, nous utilisons aussi des pièges mécaniques professionnels.' },
-    { q: 'Une dératisation sans raticide est-elle efficace ?', a: 'Oui pour les petites et moyennes infestations, surtout avec un bon colmatage. Pour une infestation importante, la capture prend plus de temps et demande un suivi : nous vous le disons après le diagnostic.' },
-    { q: 'Pourquoi éviter le raticide avec des animaux ?', a: 'Un chien ou un chat peut consommer un rongeur empoisonné. La faune du jardin (fouines, rapaces) aussi. Sans raticide, ce risque disparaît.' },
-    { q: 'Combien coûte une dératisation écologique ?', a: 'Le prix dépend du lieu, de l’espèce et de l’ampleur. Le devis est gratuit et donné avant l’intervention ; garantie 1 an.' },
-    { q: 'Quel piège à rat sans poison est le plus efficace ?', a: 'Cela dépend du lieu : le piège Ekomille pour les surmulots en cave ou au jardin, les tapettes et pièges électriques en boîtes pour les souris dans un appartement, les pièges connectés pour un suivi à distance dans un commerce ou une copropriété. Le colmatage des accès reste indispensable dans tous les cas.' },
-    { q: 'Faut-il quitter le logement ?', a: 'Non. Les pièges ne diffusent aucun produit ; ils sont placés hors de portée des enfants et des animaux.' },
-  ],
+  faq: FAQ_SERVICES['deratisation-ecologique'],
   related: {
     villes: { title: 'Dératisation sans raticide : nos départements', links: [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']].map(([d, n]) => ({ href: `/deratisation/${d}`, label: `Dératisation : ${n}` })) },
     guides: { title: 'Pour aller plus loin', links: [

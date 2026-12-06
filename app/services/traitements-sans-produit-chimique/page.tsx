@@ -1,3 +1,4 @@
+import { FAQ_SERVICES } from '@/lib/faq-services'
 import { secteurService } from '@/lib/secteurs'
 // Page centrale « Nos traitements écologiques, sans produit chimique » (13/11/2026, demande de l'utilisateur), onglet « Écologique » du menu.
 // Regroupe uniquement les offres réellement sans biocide : punaises de lit (cryogénie, vapeur, chambre froide),
@@ -139,24 +140,7 @@ const data: ServiceData = {
     { label: 'Rats et souris', price: 'Sur devis', description: 'Dératisation sans raticide', features: ['Inspection et colmatage', 'Pièges sans poison', 'Suivi des captures', 'Garantie 1 an'] },
     { label: 'Établissement', price: 'Sur devis', description: 'Crèche, école, hôtel, EHPAD, restaurant', features: ['Plan sans biocide', 'Planning adapté', 'Compte rendu', 'Garantie 1 an'], cta: 'Demander un devis' },
   ],
-  faq: [
-    { q: 'Que veut dire « traitement écologique » chez vous ?', a: 'Un traitement sans biocide : aucun insecticide, raticide ou autre produit chimique n’est déposé chez vous. Les nuisibles sont éliminés par le froid, la chaleur, des pièges ou des barrières physiques.' },
-    { q: 'Quels nuisibles pouvez-vous traiter sans produit ?', a: 'Les punaises de lit (cryogénie, vapeur sèche, chambre froide), les rats et souris (pièges sans raticide et colmatage), les chenilles processionnaires (retrait des nids, écopièges), les acariens (vapeur, cryogénie) et les pigeons (pics, filets).' },
-    { q: 'Le traitement écologique est-il aussi efficace qu’un insecticide ?', a: 'Pour les punaises de lit, les autorités sanitaires privilégient même la chaleur et le froid, car les punaises résistent à de nombreux insecticides. Pour les rongeurs, pièges et colmatage donnent de bons résultats. Pour une infestation très importante, nous vous disons après le diagnostic si un produit est préférable.' },
-    { q: 'Est-ce adapté avec un bébé, des enfants ou des animaux ?', a: 'Oui, c’est même la raison principale de nos clients : aucun produit n’est déposé. Après une cryogénie, il suffit d’aérer pour évacuer le dioxyde de carbone.' },
-    { q: 'Pourquoi pas pour les cafards ou les fourmis ?', a: 'Pour ces insectes, un traitement efficace demande en général un produit biocide, appliqué de façon ciblée par nos techniciens certifiés. Nous vous expliquons au devis ce qui sera utilisé.' },
-    { q: 'Un traitement sans produit est-il efficace ?', a: 'Oui pour les infestations localisées et moyennes, avec le bon protocole. Pour une infestation très importante, nous vous disons après le diagnostic si une méthode sans produit suffit.' },
-    { q: 'Combien coûte un traitement sans produit chimique ?', a: 'Le traitement écologique des punaises de lit commence à 290 € pour un studio, 2 passages inclus. Chenilles dès 89 €, acariens dès 120 €, pigeons dès 150 €. Pour les rongeurs, le devis est gratuit et donné avant l’intervention. Garantie 1 an.' },
-    { q: 'Faut-il quitter le logement ?', a: 'Non. Aucun produit n’est diffusé : vous pouvez rester chez vous et réutiliser les pièces dès la fin du passage.' },
-    { q: 'Que faire en attendant l’intervention ?', a: 'Pour les punaises de lit : lavez les textiles à 60 °C minimum ou passez-les au sèche-linge, aspirez le matelas et le sommier, et n’utilisez ni insecticide du commerce ni fumigène. Pour les rongeurs : rangez la nourriture dans des boîtes fermées et notez les endroits où vous voyez des traces.' },
-    { q: 'La détection canine est-elle une méthode écologique ?', a: 'Oui, le chien ne dépose aucun produit. Nous la proposons, sur devis. Mais c’est un diagnostic, pas un traitement : il localise les punaises de lit, et chaque signalement se confirme à l’œil avant de traiter.' },
-    { q: 'Les ultrasons sont-ils une solution écologique contre les rats ?', a: 'Leur efficacité dans la durée n’est pas démontrée. Ils ne remplacent ni le colmatage des accès ni un vrai traitement par pièges.' },
-    { q: 'Le traitement écologique est-il garanti ?', a: 'Oui, nos traitements sont garantis 1 an. Si les nuisibles reviennent dans ce délai, nous revenons.' },
-    { q: 'Quelle entreprise fait de la dératisation écologique en Île-de-France ?', a: 'Allo Nuisible IDF, basée à Saint-Maurice (94), propose une dératisation sans raticide ni poison (piège Ekomille, pièges connectés, électriques ou mécaniques, colmatage des accès) à Paris, dans le Val-de-Marne, les Hauts-de-Seine et toute l’Île-de-France, 7j/7.' },
-    { q: 'Qui traite les punaises de lit de façon écologique à Paris ?', a: 'Allo Nuisible IDF traite les punaises de lit par cryogénie (environ −78 °C) et vapeur sèche, sans insecticide, à Paris, dans le Val-de-Marne et les Hauts-de-Seine. Dès 290 € TTC, 2 passages inclus, garantie 1 an.' },
-    { q: 'Existe-t-il un traitement écologique contre les anthrènes ?', a: 'Oui : aspiration minutieuse, vapeur sèche et cryogénie, sans aucun produit, après avoir trouvé le foyer (tapis, dressing, nid d’oiseaux). La chaleur et le froid sont efficaces contre les larves et les œufs. Dès 120 € TTC.' },
-    { q: 'Intervenez-vous dans toute l’Île-de-France ?', a: 'Oui, 7j/7, à Paris, dans le Val-de-Marne, les Hauts-de-Seine, l’Essonne, les Yvelines et la Seine-et-Marne. Notre base est à Saint-Maurice (94).' },
-  ],
+  faq: FAQ_SERVICES['traitements-sans-produit-chimique'],
   related: {
     guides: { title: 'Nos pages et guides écologiques', links: [
       { href: '/services/cryogenie-punaises-de-lit', label: 'Punaises de lit : traitement écologique par cryogénie' },

@@ -1,3 +1,4 @@
+import { FAQ_SERVICES } from '@/lib/faq-services'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -54,14 +55,7 @@ const data: ServiceData = {
   ],
   avis: ['gaetan', 'christine', 'lisa'],
   photos: ['cafardsSol', 'cafardsTiroir', 'cafardsTiroir2', 'cafardsMeuble'],
-  faq: [
-    { q: 'Pourquoi y a-t-il des cafards chez moi ?', a: 'Les blattes sont attirées par la chaleur, l\'humidité et les sources alimentaires. Elles s\'introduisent via les canalisations, fissures, cartons et livraisons. Leur présence n\'est pas liée à la propreté du logement.' },
-    { q: 'Les cafards sont-ils dangereux pour la santé ?', a: 'Oui. Les blattes transportent salmonelles, E. coli et autres agents pathogènes. Elles peuvent déclencher des allergies respiratoires, notamment chez les enfants asthmatiques. Leur présence dans une cuisine est un risque sanitaire sérieux.' },
-    { q: 'Pourquoi faut-il obligatoirement 2 passages ?', a: 'Les oothèques (cocons d\'œufs) sont résistantes aux insecticides. Lors du 1er passage, seuls les adultes et larves sont éliminés. Les œufs éclosent 2 à 3 semaines plus tard : le 2e passage les détruit avant qu\'ils ne se reproduisent.' },
-    { q: 'Existe-t-il un traitement sans insecticide ?', a: 'Oui. La vapeur sèche et la cryogénie détruisent les cafards dans les joints, derrière l\'électroménager et dans les recoins, sans produit. Elles se combinent souvent avec le gel appât, qui atteint toute la colonie.' },
-    { q: 'Combien de temps après le traitement peut-on cuisiner ?', a: 'Généralement 2 à 4 heures après l\'intervention. Le gel appât est appliqué en petites quantités aux endroits ciblés et ne nécessite pas de nettoyage de toute la cuisine. Votre technicien vous donnera les instructions précises.' },
-    { q: 'Êtes-vous conformes aux normes HACCP pour les restaurants ?', a: 'Oui. Nos techniciens sont formés aux exigences HACCP et utilisent des produits homologués pour les locaux alimentaires. Nous fournissons les attestations et rapports d\'intervention requis pour vos contrôles sanitaires.' },
-  ],
+  faq: FAQ_SERVICES['cafards-blattes'],
   related: {
     extra: maillageService('/services/cafards-blattes'),
     villes: { title: 'Cafards par ville', links: VILLES_CAFARDS.map((v) => ({ href: `/cafards/${v.slug}`, label: `Cafards ${v.a} (${v.code})` })) },

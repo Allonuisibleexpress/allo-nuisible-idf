@@ -1,3 +1,4 @@
+import { FAQ_SERVICES } from '@/lib/faq-services'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -208,16 +209,7 @@ const data: ServiceData = {
     { label: 'Professionnels', price: 'Sur devis', description: 'Boutiques, hôtels, collections', features: ['Intervention planifiée', 'Pièces fragiles en cryogénie', 'Attestation d’intervention', 'Contrat possible'] },
   ],
   avis: ['lisa', 'christine', 'jo'],
-  faq: [
-    { q: 'Comment savoir si j’ai des anthrènes ?', a: 'Petits coléoptères ronds et tachetés sur les rebords de fenêtre au printemps, larves brunes et velues de 4 à 5 mm sous les tapis ou au fond des placards, petites peaux vides velues, trous irréguliers dans la laine. En cas de doute, envoyez-nous une photo.' },
-    { q: 'Les anthrènes piquent-ils ?', a: 'Non. Ni l’adulte ni la larve ne piquent et ils ne transmettent pas de maladie. Les poils et les mues des larves peuvent en revanche irriter la peau (dermatite). Des piqûres alignées au réveil font plutôt penser aux punaises de lit.' },
-    { q: 'Combien de temps vit un anthrène ?', a: 'L’adulte vit environ deux semaines. Le cycle complet de l’anthrène bigarré, de l’œuf à l’adulte, dure de 1 à 3 ans selon la température, car la larve peut se développer pendant des mois.' },
-    { q: 'Peut-on traiter les anthrènes sans insecticide ?', a: 'Oui : aspiration, vapeur sèche, cryogénie et lavage à 60 °C n’utilisent aucun produit biocide. La chaleur et le froid sont efficaces contre les larves et les œufs. Ces méthodes agissent au contact : il faut aussi supprimer le foyer.' },
-    { q: 'Faut-il jeter les tapis et les vêtements touchés ?', a: 'Rarement. La plupart se traitent par aspiration, lavage, vapeur sèche ou cryogénie. On ne jette que les pièces très abîmées ou impossibles à traiter.' },
-    { q: 'Pourquoi trouve-t-on des larves d’anthrène en hiver ?', a: 'Dans un logement chauffé, les larves mangent toute l’année. Seuls les adultes sont saisonniers (printemps et début d’été). Des larves en hiver signifient que l’infestation est installée, et c’est un bon moment pour traiter.' },
-    { q: 'Les anthrènes viennent-ils des nids d’oiseaux ?', a: 'Souvent. Leurs larves se développent dans les nids de moineaux, de martinets ou de bergeronnettes, riches en plumes et insectes morts. Un nid abandonné sous la toiture peut nourrir une infestation : il se retire hors période de nidification.' },
-    { q: 'Combien coûte un traitement contre les anthrènes ?', a: 'À partir de 120 € TTC pour une pièce. Pour un logement complet ou un professionnel, le prix est établi sur devis gratuit, selon le nombre de pièces, les textiles et la méthode choisie. Garantie 1 an.' },
-  ],
+  faq: FAQ_SERVICES['anthrenes'],
   related: {
     extra: maillageService('/services/anthrenes'),
     villes: { title: 'Traitement des anthrènes par ville', links: VILLES_ANTHRENES.map((v) => ({ href: `/anthrenes/${v.slug}`, label: `Anthrènes ${v.a} (${v.code})` })) },

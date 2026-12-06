@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation'
 import FaqLien from '@/components/FaqLien'
 import { FICHE_GOOGLE_URL } from '@/lib/avis-google'
 import { SAISONS_FAQ } from '@/lib/saisons-faq'
+import { FAMILLE_SAISON } from '@/lib/faq-services'
 import { CHAINE_YOUTUBE, PAGE_FACEBOOK, COMPTE_INSTAGRAM, COMPTE_PINTEREST, COMPTE_TIKTOK } from '@/lib/youtube'
 import {
   Phone, ShieldCheck, Clock, Star, ChevronDown, ArrowRight, CheckCircle, X,
@@ -141,12 +142,6 @@ function FaqItem({ q, a }: { q: string; a: string }) {
       )}
     </div>
   )
-}
-
-// Famille « saisons » d'une page service, d'après son adresse
-const FAMILLE_SAISON: Record<string, keyof typeof SAISONS_FAQ> = {
-  'punaises-de-lit': 'punaises', 'cryogenie-punaises-de-lit': 'punaises', deratisation: 'deratisation', 'cafards-blattes': 'cafards',
-  fourmis: 'fourmis', 'guepes-frelons': 'frelons', 'chenilles-processionnaires': 'chenilles', acariens: 'acariens', puces: 'puces',
 }
 
 // Données structurées complètes d'une page service (entreprise, note, service, offre, étapes, FAQ, fil d'Ariane)

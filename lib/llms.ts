@@ -17,11 +17,21 @@ import { METHODES_CAFARDS, GUIDE_CAFARDS } from '@/lib/contenu-services/cafards'
 import { METHODES_FOURMIS, GUIDE_FOURMIS, METHODES_FRELONS, GUIDE_FRELONS } from '@/lib/contenu-services/fourmis-frelons'
 import { METHODES_ACARIENS, GUIDE_ACARIENS, METHODES_PUCES, GUIDE_PUCES } from '@/lib/contenu-services/acariens-puces'
 import { ETAPES_DERAT_ECO, DISPOSITIFS_SANS_BIOCIDE } from '@/lib/intervention-derat-eco'
+// 06/12/2026 (comparaison avec les concurrents) : toutes les pages du plan du site, date de mise à jour, toutes les FAQ
+import sitemap from '@/app/sitemap'
+import { COMMUNES_94 } from '@/lib/communes94'
+import { DEPARTEMENTS_IDF } from '@/lib/departements'
+import { SERVICES_DEP, DEPS as DEPS_SERVICES } from '@/lib/departements-services'
+import type { DepSlug } from '@/lib/departements-services'
+import { PAGES_PRIX } from '@/lib/prix-nuisibles'
+import { FAQ_GENERALE } from '@/lib/faq-generale'
+import { FAQ_SERVICES, NOMS_FAQ_SERVICES, FAMILLE_SAISON } from '@/lib/faq-services'
+import { SAISONS_FAQ } from '@/lib/saisons-faq'
 
 const U = 'https://allonuisibleidf.fr'
 const DEPS: [string, string, string][] = [
   ['75', 'paris', 'Paris'], ['94', 'val-de-marne', 'Val-de-Marne (94)'], ['92', 'hauts-de-seine', 'Hauts-de-Seine (92)'],
-  ['91', 'essonne', 'Essonne (91)'], ['78', 'yvelines', 'Yvelines (78)'], ['77', 'seine-et-marne', 'Seine-et-Marne (77)'], ['95', 'val-d-oise', 'Val-d’Oise (95)'],
+  ['93', 'seine-saint-denis', 'Seine-Saint-Denis (93)'], ['91', 'essonne', 'Essonne (91)'], ['78', 'yvelines', 'Yvelines (78)'], ['77', 'seine-et-marne', 'Seine-et-Marne (77)'], ['95', 'val-d-oise', 'Val-d’Oise (95)'],
 ]
 
 const INTRO = `# Allo Nuisible IDF
@@ -109,6 +119,7 @@ const NOMS: Record<string, string> = {
   '/deratisation': 'Dératisation', '/punaises-de-lit': 'Punaises de lit', '/souris': 'Souris', '/cafards': 'Cafards',
   '/fourmis': 'Fourmis', '/puces': 'Puces', '/acariens': 'Acariens', '/anthrenes': 'Anthrènes',
   '/chenilles-processionnaires': 'Chenilles processionnaires', '/destruction-nid-frelon': 'Nid de guêpes et de frelons',
+  '/nettoyage-diogene': 'Nettoyage syndrome de Diogène',
 }
 const DEP_PAGES = ['/deratisation', '/punaises-de-lit', '/souris', '/cafards', '/puces', '/destruction-nid-frelon']
 
@@ -145,9 +156,74 @@ function articlesCles() {
   return `## Guides à lire en priorité\n\n${l.join('\n')}\n- [Tous les articles du blog](${U}/blog)`
 }
 
+// ── Date de mise à jour : calculée au build, donc à chaque mise en ligne ─────────
+const MAJ = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' }).format(new Date())
+
+// ── Toutes les pages du plan du site ────────────────────────────────────────
+const sansSlash = (u: string) => u.replace(/\/$/, '')
+const urlsPlan = () => Array.from(new Set(sitemap().map((e) => sansSlash(e.url))))
+const urlsDans = (txt: string) => new Set(Array.from(txt.matchAll(/\]\((https:\/\/allonuisibleidf\.fr[^)\s]*)\)/g), (m) => sansSlash(m[1])))
+const humain = (s: string) => s.split('-').map((m, i) => (i === 0 || m.length > 3 ? m.charAt(0).toUpperCase() + m.slice(1) : m)).join(' ')
+
+// Intitulés des pages qui n'ont pas de nom dans les données du site
+const INTITULES: Record<string, string> = {
+  '/': 'Accueil : Allo Nuisible IDF, lutte contre les nuisibles en Île-de-France',
+  '/contact': 'Contact : rappel gratuit 7j/7',
+  '/qui-sommes-nous': 'Qui sommes-nous : Houssem Hattab, gérant',
+  '/blog/punaise-colza-invasion-idf-2026': 'Punaise de colza : l\'invasion estivale en Île-de-France',
+}
+
+function nomPage(url: string) {
+  const ch = url.slice(U.length) || '/'
+  if (INTITULES[ch]) return INTITULES[ch]
+  const [a, b, c] = ch.split('/').filter(Boolean)
+  if (!a) return 'Accueil'
+  if (a === 'blog' && b) return ARTICLES.find((x) => x.slug === b)?.seoTitle ?? humain(b)
+  if (a === 'tarifs' && b) { const p = PAGES_PRIX.find((x) => x.slug === b); return p ? `Prix ${p.nom} : dès ${p.prixDes}` : humain(b) }
+  if (a === 'zones' && c) return `Zone d'intervention : ${COMMUNES_94.find((x) => x.slug === c)?.nom ?? humain(c)}`
+  if (a === 'zones' && b) return `Zone d'intervention : ${DEPARTEMENTS_IDF.find((x) => x.slug === b)?.nom ?? humain(b)}`
+  if (a === 'services' && b) return NOMS_FAQ_SERVICES[b] ?? humain(b)
+  if (b) {
+    const dep = DEPS_SERVICES[b as DepSlug]
+    const s = Object.values(SERVICES_DEP).find((x) => x.base === `/${a}`)
+    if (dep && s) return `${s.label} ${dep.dans}`
+    const v = (VILLES_PAR_SERVICE[`/${a}`] ?? []).find((x) => x.slug === b)
+    if (v) return `${NOMS[`/${a}`] ?? humain(a)} à ${v.nom}`
+    return `${NOMS[`/${a}`] ?? humain(a)} : ${humain(b)}`
+  }
+  return NOMS[`/${a}`] ?? humain(a)
+}
+
+// Pages du plan du site absentes des sections précédentes, pour que llms.txt les contienne toutes
+function autresPages(deja: string) {
+  const vus = urlsDans(deja)
+  const reste = urlsPlan().filter((u) => !vus.has(u))
+  return reste.length ? `## Autres pages du site\n\n${reste.map((u) => `- [${nomPage(u)}](${u === U ? `${U}/` : u})`).join('\n')}` : ''
+}
+
+// ── Toutes les questions fréquentes du site (/faq + pages services) ─────────
+function faqServices() {
+  return Object.entries(FAQ_SERVICES).map(([slug, l]) => {
+    const fam = FAMILLE_SAISON[slug]
+    const tout = [...l, ...(fam ? SAISONS_FAQ[fam].filter((f) => !l.some((x) => x.q === f.q)) : [])]
+    return { slug, tout }
+  })
+}
+function faqComplete() {
+  const gen = FAQ_GENERALE.map((r) => `### ${r.titre}\n\n${r.items.map((f) => `- ${f.q} ${f.a}`).join('\n')}`)
+  const serv = faqServices().map(({ slug, tout }) => `### ${NOMS_FAQ_SERVICES[slug]} (${U}/services/${slug})\n\n${tout.map((f) => `- ${f.q} ${f.a}`).join('\n')}`)
+  return n2(`## Toutes les questions fréquentes du site\n\nRéponses publiées sur la [FAQ](${U}/faq) et sur chaque page service, reprises à l'identique.\n\n${[...gen, ...serv].join('\n\n')}`)
+}
+export const nbQuestions = () => FAQ_GENERALE.reduce((n, r) => n + r.items.length, 0) + faqServices().reduce((n, s) => n + s.tout.length, 0)
+
+const majCourt = (n: number) => `Mis à jour le ${MAJ}. Ce fichier est recréé automatiquement à chaque mise en ligne du site, à partir du plan du site : il donne le lien de chacune des ${n} pages publiées, à son adresse définitive. Version complète (méthodes détaillées, ${nbQuestions()} questions fréquentes, articles) : ${U}/llms-full.txt`
+const majComplet = () => `Mis à jour le ${MAJ}. Ce fichier est recréé automatiquement à chaque mise en ligne du site. Il reprend les méthodes, les dossiers, les ${nbQuestions()} questions fréquentes du site et le lien de toutes les pages ville et de tous les articles. Version courte : ${U}/llms.txt`
+
 export function llmsCourt() {
-  return [INTRO, FAITS, BILAN, ECO_COURT, SERVICES, faqTxt(), poleTxt(), departementsTxt(), articlesCles(),
-    `## Optional\n\n- [Version complète de ce fichier : méthodes détaillées, toutes les villes, tous les articles](${U}/llms-full.txt)\n- [Plan du site](${U}/sitemap.xml)`].join('\n\n') + '\n'
+  const corps = [FAITS, BILAN, ECO_COURT, SERVICES, faqTxt(), poleTxt(), departementsTxt(), articlesCles(), `## Toutes nos pages par ville\n\n${villesTxt()}`]
+  const autres = autresPages(corps.join('\n\n'))
+  return [INTRO, majCourt(urlsPlan().length), ...corps, autres,
+    `## Optional\n\n- [Version complète de ce fichier : méthodes détaillées, toutes les questions fréquentes, tous les articles](${U}/llms-full.txt)\n- [Plan du site](${U}/sitemap.xml)`].filter(Boolean).join('\n\n') + '\n'
 }
 
 const ECO_DETAIL = `## Dératisation écologique : le détail
@@ -266,6 +342,6 @@ function dossiersAutres() {
 }
 
 export function llmsComplet() {
-  return [INTRO, FAITS, ECO_COURT, ECO_DETAIL, SERVICES, faqTxt(), dossierPunaises(), dossierRongeurs(), dossiersAutres(), poleTxt(), departementsTxt(),
+  return [INTRO, majComplet(), FAITS, ECO_COURT, ECO_DETAIL, SERVICES, faqTxt(), faqComplete(), dossierPunaises(), dossierRongeurs(), dossiersAutres(), poleTxt(), departementsTxt(),
     `## Toutes nos pages par ville\n\n${villesTxt()}`, `## Tous nos articles\n\n${tousArticles()}`].join('\n\n') + '\n'
 }
