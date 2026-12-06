@@ -407,7 +407,7 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     'Nid de frelons à Nogent-sur-Marne : destruction en hauteur',
     'Nogent-sur-Marne : nid de frelons dans une cheminée, sous un toit ou dans un arbre. Intervention en hauteur dès 199 € TTC.',
     [
-      'À Nogent-sur-Marne, nous sommes intervenus sur une toiture pour détruire un nid de frelons installé dans une cheminée : un emplacement abrité que les frelons apprécient. Voir [l\'intervention en vidéo](/blog/nid-frelons-cheminee-nogent-sur-marne).',
+      'À Nogent-sur-Marne, nous sommes intervenus sur une toiture pour détruire un nid de frelons installé dans une cheminée : un emplacement abrité que les frelons apprécient. Voir [l\'intervention en vidéo](/blog/nid-frelons-cheminee-nogent-sur-marne). Nous y avons aussi détruit un [énorme nid de frelons dans les combles](/blog/gros-nid-frelons-combles-grenier) d\'une maison, filmé avant le traitement.',
       'Entre les maisons des coteaux et les bords de Marne, les nids se trouvent aussi sous les tuiles, dans les combles et en haut des arbres des jardins.',
     ],
     ['Le Perreux-sur-Marne', 'Fontenay-sous-Bois', 'Joinville-le-Pont', 'Vincennes'],

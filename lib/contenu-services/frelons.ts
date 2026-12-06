@@ -85,10 +85,10 @@ export const FRELONS_VIDEOS: VideoDetaillee[] = [
     src: '/chantiers/gros-nid-frelon-combles-grenier.mp4',
     poster: '/chantiers/posters/gros-nid-frelon-combles-grenier.jpg',
     titre: 'Énorme nid de frelons dans les combles : le nid géant découvert au grenier',
-    lieu: 'Combles d’une maison',
-    legende: 'Gros nid de frelons accroché à la charpente, dans les combles d’une maison, avant la destruction',
+    lieu: 'Nogent-sur-Marne (94)',
+    legende: 'Gros nid de frelons accroché à la charpente, dans les combles d’une maison de Nogent-sur-Marne (94), avant la destruction',
     texte: [
-      'Un **nid de frelons énorme**, de la taille d’un gros ballon, pendait sous la **charpente des combles**, accroché à une poutre au-dessus de cartons stockés. Au grenier, personne ne monte : le nid a grossi tout l’été sans être dérangé.',
+      'À **Nogent-sur-Marne (Val-de-Marne)**, un **nid de frelons énorme**, de la taille d’un gros ballon, pendait sous la **charpente des combles**, accroché à une poutre au-dessus de cartons stockés. Au grenier, personne ne monte : le nid a grossi tout l’été sans être dérangé.',
       'Notre technicien, en **combinaison intégrale avec voile**, a traité le nid **au cœur de la colonie**, puis contrôlé l’activité avant de partir. La vidéo montre le nid **avant l’intervention** : on distingue les frelons posés sur l’enveloppe en papier.',
     ],
     voit: [
@@ -104,10 +104,10 @@ export const FRELONS_VIDEOS: VideoDetaillee[] = [
     src: '/chantiers/nid-frelon-sous-toiture-echafaudage.mp4',
     poster: '/chantiers/posters/nid-frelon-sous-toiture-echafaudage.jpg',
     titre: 'Nid de frelons sous toiture : intervention en hauteur depuis un échafaudage',
-    lieu: 'Sous la toiture',
-    legende: 'Technicien en combinaison de protection traitant un nid de frelons sous la toiture, debout sur un échafaudage',
+    lieu: 'Montévrain (77)',
+    legende: 'Technicien en combinaison de protection traitant un nid de frelons sous la toiture d’une maison de Montévrain (77), debout sur un échafaudage',
     texte: [
-      'Le nid était logé **sous la toiture**, à hauteur d’une **lucarne**, au ras des ardoises : impossible à atteindre en sécurité avec une simple échelle. Le client, qui avait un **échafaudage** en place, nous l’a mis à disposition.',
+      'À **Montévrain (Seine-et-Marne)**, le nid était logé **sous la toiture**, à hauteur d’une **lucarne**, au ras des ardoises : impossible à atteindre en sécurité avec une simple échelle. Le client, qui avait un **échafaudage** en place, nous l’a mis à disposition.',
       'Notre technicien, en **combinaison intégrale avec voile**, est monté sur la plateforme et a traité le nid **directement à l’entrée**, au plus près de la colonie. Un nid sous toiture se traite sans démonter la couverture.',
     ],
     voit: [

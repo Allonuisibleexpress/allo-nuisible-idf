@@ -120,14 +120,14 @@ export const PHOTOS_CHANTIERS = {
   },
   frelonsCombles: {
     src: '/chantiers/gros-nid-frelon-combles-grenier.jpg',
-    alt: 'Gros nid de frelons énorme accroché à une poutre de la charpente, dans les combles d’une maison',
-    legende: 'Un nid de frelons énorme, accroché sous la charpente des combles',
+    alt: 'Gros nid de frelons énorme accroché à une poutre de la charpente, dans les combles d’une maison à Nogent-sur-Marne',
+    legende: 'Un nid de frelons énorme, accroché sous la charpente des combles, à Nogent-sur-Marne (94)',
     cadrage: '40% center',
   },
   frelonsToiture: {
     src: '/chantiers/nid-frelon-sous-toiture-echafaudage.jpg',
-    alt: 'Technicien en combinaison de protection sur un échafaudage, traitant un nid de frelons sous la toiture d’une maison',
-    legende: 'Nid de frelons sous toiture, traité depuis un échafaudage',
+    alt: 'Technicien en combinaison de protection sur un échafaudage, traitant un nid de frelons sous la toiture d’une maison à Montévrain',
+    legende: 'Nid de frelons sous toiture à Montévrain (77), traité depuis un échafaudage',
     cadrage: '20% center',
   },
   frelonsArbre: {
