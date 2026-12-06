@@ -20,6 +20,7 @@ const LIENS = [
   { href: 'https://www.tiktok.com/@allo.nuisible.idf', label: 'TikTok : nos interventions en vidéo' },
   { href: 'https://www.youtube.com/@allonuisibleidf', label: 'YouTube : nos interventions en vidéo' },
   { href: 'https://deratiseurs.nosavis.com/', label: 'Deratiseurs.NosAvis.com : annuaire des dératiseurs' },
+  { href: 'https://www.jesuisnettoyeur.fr', label: 'Jesuisnettoyeur : annuaire des professionnels de la propreté et des nuisibles' },
 ]
 
 export default function RetrouvezNous() {
