@@ -121,6 +121,17 @@ const SITUATIONS: Record<FamilleVille, { titre: (a: string) => string; liste: Si
       { t: (a) => `Nid de frelons en hiver ${a}`, x: 'Un nid vide en hiver ne se réutilise pas : inutile de le détruire, sauf exception.', lien: { href: '/blog/nid-de-frelon-en-hiver', label: 'Nid de frelon en hiver' } },
     ],
   },
+  diogene: {
+    titre: (a) => `Nettoyage Diogène ${a} : les situations que nous prenons en charge`,
+    liste: [
+      { t: (a) => `Logement encombré à débarrasser ${a}`, x: 'Pièces remplies jusqu’au plafond, passages bloqués : nous trions avec la personne ou sa famille avant toute évacuation.' },
+      { t: (a) => `Rats et souris dans un logement Diogène ${a}`, x: 'Les déchets attirent les rongeurs : nous les traitons avant de déplacer les piles, pour ne pas les envoyer chez les voisins.', lien: { href: '/blog/deratisation-logement-syndrome-diogene', label: 'Notre chantier Diogène à Maisons-Alfort' } },
+      { t: (a) => `Cafards et punaises de lit dans un logement insalubre ${a}`, x: 'Désinsectisation par nos techniciens Certibiocide, puis nettoyage et désinfection des pièces vidées.' },
+      { t: (a) => `Nettoyage après le départ ou le décès d’un occupant ${a}`, x: 'Succession, reprise par le bailleur : débarras complet, désinfection et logement prêt pour des travaux ou une relocation.' },
+      { t: (a) => `Signalement du bailleur ou du syndic ${a}`, x: 'Odeurs, nuisibles dans l’immeuble : nous établissons un devis au nom de celui qui paie et remettons un rapport d’intervention.' },
+      { t: (a) => `Intervention discrète ${a}`, x: 'Tenue neutre, aucune information donnée aux voisins, véhicule discret sur simple demande.' },
+    ],
+  },
 }
 
 export default function SituationsVille({ famille, slug, a }: { famille: FamilleVille; slug: string; a: string }) {

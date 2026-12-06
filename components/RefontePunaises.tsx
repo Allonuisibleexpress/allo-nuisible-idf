@@ -10,11 +10,11 @@ const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(25
 const surtitre = (t: string) => <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>{t}</p>
 const lien = 'font-bold underline underline-offset-4'
 
-export function PunSociete({ r }: { r: RefontePun }) {
+export function PunSociete({ r, sur = 'Votre société de désinsectisation' }: { r: RefontePun; sur?: string }) {
   return (
     <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
       <div className="max-w-4xl mx-auto text-center">
-        {surtitre('Votre société de désinsectisation')}
+        {surtitre(sur)}
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-6">{r.societe.titre}</h2>
         <div className="space-y-4 text-white/75 leading-relaxed text-base md:text-lg">
           {r.societe.paras.map((p) => <p key={p.slice(0, 30)}>{enrichi(p)}</p>)}
@@ -178,13 +178,13 @@ export function PunEssentielVille({ r }: { r: RefontePun }) {
   )
 }
 
-export function PunAttenteVille({ r }: { r: RefontePun }) {
+export function PunAttenteVille({ r, sur = 'Avant le traitement' }: { r: RefontePun; sur?: string }) {
   if (!r.blocs) return null
   const t = r.blocs.attente
   return (
     <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
       <div className="max-w-4xl mx-auto text-center">
-        {surtitre('Avant le traitement')}
+        {surtitre(sur)}
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-8">{t.titre}</h2>
         <div className="grid md:grid-cols-2 gap-4 text-left">
           {([['À faire', t.faire], ['À éviter', t.eviter]] as [string, string[]][]).map(([h, l]) => (

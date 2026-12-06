@@ -30,6 +30,7 @@ const services = [
   { label: 'Pigeons', href: '/services/pigeons' },
   { label: 'Dératisation / Rongeurs', href: '/services/deratisation' },
   { label: 'Désinfection', href: '/services/desinfection' },
+  { label: 'Nettoyage syndrome de Diogène', href: '/services/nettoyage-diogene' },
   { label: 'Chenilles processionnaires', href: '/services/chenilles-processionnaires' },
   { label: 'Acariens', href: '/services/acariens' },
   { label: 'Anthrènes', href: '/services/anthrenes' },

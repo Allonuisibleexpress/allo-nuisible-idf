@@ -10,10 +10,11 @@ import { VILLES_ANTHRENES } from './villes-anthrenes'
 import { VILLES_CHENILLES } from './villes-chenilles'
 import { VILLES_FRELONS, frelonsIndexee } from './villes-frelons'
 import { VILLES_PUCES } from './villes-puces'
+import { VILLES_DIOGENE } from './villes-diogene'
 import { CENTRES, km } from './centres-villes'
 import { DEPS, DEP_SLUGS } from './departements-services'
 
-export type FamilleVille = 'punaises' | 'deratisation' | 'souris' | 'cafards' | 'fourmis' | 'acariens' | 'chenilles' | 'frelons' | 'puces' | 'anthrenes'
+export type FamilleVille = 'punaises' | 'deratisation' | 'souris' | 'cafards' | 'fourmis' | 'acariens' | 'chenilles' | 'frelons' | 'puces' | 'anthrenes' | 'diogene'
 
 const FAMILLES: { id: FamilleVille; base: string; label: string; prix: string; slugs: string[] }[] = [
   { id: 'punaises', base: '/punaises-de-lit', label: 'Punaises de lit', prix: 'dès 290 €', slugs: VILLES_PUNAISES.map((v) => v.slug) },
@@ -26,6 +27,8 @@ const FAMILLES: { id: FamilleVille; base: string; label: string; prix: string; s
   { id: 'anthrenes', base: '/anthrenes', label: 'Anthrènes', prix: 'dès 120 €', slugs: VILLES_ANTHRENES.map((v) => v.slug) },
   { id: 'chenilles', base: '/chenilles-processionnaires', label: 'Chenilles processionnaires', prix: 'dès 89 €', slugs: VILLES_CHENILLES.map((v) => v.slug) },
   { id: 'frelons', base: '/destruction-nid-frelon', label: 'Nid de frelons ou de guêpes', prix: 'dès 89 €', slugs: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)).map((v) => v.slug) },
+  // 06/12/2026 : nettoyage syndrome de Diogène (prix au m²)
+  { id: 'diogene', base: '/nettoyage-diogene', label: 'Nettoyage syndrome de Diogène', prix: 'dès 24 €/m²', slugs: VILLES_DIOGENE.map((v) => v.slug) },
 ]
 
 // Autres services disponibles dans la même ville (la famille de la page courante est exclue)
@@ -71,7 +74,7 @@ export function villesFamilleDep(code: string): Record<FamilleVille, { slug: str
   const listes: Record<FamilleVille, { slug: string; nom: string; code: string }[]> = {
     punaises: VILLES_PUNAISES, deratisation: VILLES_DERATISATION, souris: VILLES_SOURIS, cafards: VILLES_CAFARDS,
     fourmis: VILLES_FOURMIS, puces: VILLES_PUCES, acariens: VILLES_ACARIENS, anthrenes: VILLES_ANTHRENES,
-    chenilles: VILLES_CHENILLES, frelons: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)),
+    chenilles: VILLES_CHENILLES, frelons: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)), diogene: VILLES_DIOGENE,
   }
   const r = {} as Record<FamilleVille, { slug: string; nom: string; href: string }[]>
   for (const f of FAMILLES) {

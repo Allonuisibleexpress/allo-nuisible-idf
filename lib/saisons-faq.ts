@@ -53,6 +53,10 @@ export const SAISONS_FAQ: Record<FamilleVille, { q: string; a: string }[]> = {
     { q: 'Quand les nids de frelons sont-ils les plus gros ?', a: 'À la fin de l’été et au début de l’automne : la colonie est alors à son maximum, et les insectes plus agressifs près du nid.' },
     { q: 'Faut-il détruire un nid en hiver ?', a: 'En général non, car il est vide. Au printemps, en revanche, un petit nid de reine est le plus simple à traiter.' },
   ],
+  diogene: [
+    { q: 'Y a-t-il une saison pour faire un nettoyage Diogène ?', a: 'Non, nous intervenons toute l’année. En été, la chaleur aggrave les odeurs et l’activité des insectes ; en hiver, les rongeurs cherchent l’abri des logements encombrés. Mieux vaut ne pas attendre.' },
+    { q: 'Les nuisibles sont-ils plus actifs en été dans un logement encombré ?', a: 'Les insectes comme les cafards et les mouches se développent plus vite avec la chaleur. Les rats et les souris, eux, sont présents toute l’année.' },
+  ],
 }
 
 // Une question « saison » pour une page ville, choisie selon la ville

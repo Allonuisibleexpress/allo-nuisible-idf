@@ -18,12 +18,13 @@ const SERVICES: { path: string; base?: string; nom: string; themes: string[] }[]
   { path: '/services/guepes-frelons', base: '/destruction-nid-frelon', nom: 'Nid de frelons', themes: ['Guêpes et frelons'] },
   { path: '/services/pigeons', nom: 'Pigeons', themes: ['Pigeons'] },
   { path: '/services/desinfection', nom: 'Désinfection', themes: ['Conseils', 'Professionnels'] },
+  { path: '/services/nettoyage-diogene', nom: 'Nettoyage Diogène', themes: ['Conseils'] },
 ]
 const DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['seine-saint-denis', 'Seine-Saint-Denis (93)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']]
 const LABELS: Record<string, string> = {
   '/services/deratisation': 'Dératisation rats et souris', '/services/punaises-de-lit': 'Punaises de lit', '/services/cryogenie-punaises-de-lit': 'Punaises de lit : traitement écologique par cryogénie', '/services/deratisation-ecologique': 'Dératisation écologique sans raticide',
   '/services/cafards-blattes': 'Cafards et blattes', '/services/puces': 'Puces', '/services/fourmis': 'Fourmis', '/services/acariens': 'Acariens',
-  '/services/chenilles-processionnaires': 'Chenilles processionnaires', '/services/guepes-frelons': 'Guêpes et frelons', '/services/pigeons': 'Pigeons', '/services/desinfection': 'Désinfection',
+  '/services/chenilles-processionnaires': 'Chenilles processionnaires', '/services/guepes-frelons': 'Guêpes et frelons', '/services/pigeons': 'Pigeons', '/services/desinfection': 'Désinfection', '/services/nettoyage-diogene': 'Nettoyage syndrome de Diogène',
 }
 
 // Liens ciblés vers des sujets voisins (13/11/2026) : seulement quand le rapport est direct pour le lecteur
