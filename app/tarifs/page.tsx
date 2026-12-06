@@ -86,6 +86,16 @@ const services: { name: string; icon: string; href: string; tiers: { label: stri
     ],
   },
   {
+    name: 'Nettoyage syndrome de Diogène',
+    icon: 'desinfection',
+    href: '/services/nettoyage-diogene',
+    tiers: [
+      { label: 'Logement encombré', price: '24', unit: '/m²', details: 'Débarras, nettoyage et désinfection compris' },
+      { label: 'Insalubrité sévère', price: null, details: 'Nuisibles traités, garantie 1 an', highlight: true },
+      { label: 'Bailleurs, syndics, tuteurs', price: null, details: 'Devis au nom du payeur, rapport remis' },
+    ],
+  },
+  {
     name: 'Chenilles processionnaires',
     icon: 'chenilles',
     href: '/services/chenilles-processionnaires',
