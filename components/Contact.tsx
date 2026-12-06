@@ -1,6 +1,6 @@
 'use client'
 
-import { envoyerDemande } from '@/lib/envoi-formulaire'
+import { envoyerDemande, lienSecours } from '@/lib/envoi-formulaire'
 import { useEffect, useRef, useState } from 'react'
 import { Phone, Mail, Clock, MapPin, Send, CheckCircle2 } from 'lucide-react'
 
@@ -88,7 +88,7 @@ export default function Contact() {
     })
     setEnvoi(false)
     if (ok) setSubmitted(true)
-    else setErreur('L’envoi n’a pas abouti. Appelez-nous au 07 68 07 72 19 ou écrivez-nous sur WhatsApp.')
+    else setErreur('L’envoi n’a pas abouti. Envoyez votre demande en un geste, elle est déjà écrite :')
   }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -244,6 +244,16 @@ export default function Contact() {
                   </div>
 
                   {erreur && <p role="alert" className="text-sm font-bold rounded-lg px-3 py-2 text-[#B8330D] bg-[#E8441A]/10">{erreur}</p>}
+                  {erreur.startsWith('L’envoi') && (
+                    <div className="grid grid-cols-2 gap-3">
+                      {(['wa', 'sms'] as const).map((par) => (
+                        <a key={par} href={lienSecours({ origine: 'Formulaire de contact', nom: `${formData.prenom} ${formData.nom}`.trim(), telephone: formData.telephone, ville: formData.ville, nuisible: formData.nuisible, message: formData.message }, par)}
+                          target={par === 'wa' ? '_blank' : undefined} rel="noopener noreferrer" className="text-center font-bold text-white py-3 rounded-xl" style={{ background: par === 'wa' ? '#157A40' : '#B8330D' }}>
+                          {par === 'wa' ? 'Envoyer sur WhatsApp' : 'Envoyer par SMS'}
+                        </a>
+                      ))}
+                    </div>
+                  )}
                   <button
                     type="submit"
                     disabled={envoi}

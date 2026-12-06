@@ -6,7 +6,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { Phone, PhoneCall, X, ChevronDown, CheckCircle2, MessageCircle } from 'lucide-react'
-import { envoyerDemande, telValide } from '@/lib/envoi-formulaire'
+import { envoyerDemande, telValide, lienSecours, type Demande } from '@/lib/envoi-formulaire'
 import { NUISIBLES, nuisibleDeLaPage } from '@/components/FormulaireDemande'
 import { lienWa } from '@/components/LienWhatsApp'
 
@@ -25,6 +25,7 @@ export default function RappelFlottant() {
   const [piege, setPiege] = useState('')
   const [erreur, setErreur] = useState('')
   const [envoi, setEnvoi] = useState(false)
+  const [secours, setSecours] = useState<Demande | null>(null)
   const premierChamp = useRef<HTMLInputElement>(null)
 
   // Ouverture automatique une seule fois par visite, après 5 secondes
@@ -63,10 +64,11 @@ export default function RappelFlottant() {
     if (!telValide(tel)) return setErreur('Indiquez un numéro à 10 chiffres pour que nous puissions vous rappeler.')
     setErreur('')
     setEnvoi(true)
-    const ok = await envoyerDemande({ origine: 'Panneau de rappel', nom: nom.trim(), telephone: tel.trim(), ville: ville.trim(), nuisible, creneau, page: chemin, piege })
+    const d: Demande = { origine: 'Panneau de rappel', nom: nom.trim(), telephone: tel.trim(), ville: ville.trim(), nuisible, creneau, page: chemin, piege }
+    const ok = await envoyerDemande(d)
     setEnvoi(false)
-    if (ok) setVue('ok')
-    else setErreur('L’envoi n’a pas abouti. Appelez-nous au 07 68 07 72 19 ou écrivez-nous sur WhatsApp.')
+    if (ok) { setSecours(null); setVue('ok') }
+    else { setSecours(d); setErreur('L’envoi n’a pas abouti. Envoyez votre demande en un geste, elle est déjà écrite :') }
   }
 
   const bas = 'calc(14px + env(safe-area-inset-bottom, 0px))'
@@ -146,6 +148,12 @@ export default function RappelFlottant() {
               </select>
             </label>
             {erreur && <p role="alert" className="text-xs font-bold rounded-lg px-3 py-2" style={{ color: '#ffb4a0', background: 'rgba(232,68,26,0.14)' }}>{erreur}</p>}
+            {secours && (
+              <div className="grid grid-cols-2 gap-2">
+                <a href={lienSecours(secours, 'wa')} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-sm font-black text-white" style={{ background: '#157A40' }}><MessageCircle className="w-4 h-4" aria-hidden="true" />WhatsApp</a>
+                <a href={lienSecours(secours, 'sms')} className="flex items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-sm font-black text-white" style={{ background: '#B8330D' }}>SMS</a>
+              </div>
+            )}
             <button type="submit" disabled={envoi} className="flex items-center justify-center gap-2 rounded-xl px-4 py-3 font-black text-white disabled:opacity-60" style={{ background: ACCENT }}>
               <PhoneCall className="w-4 h-4" aria-hidden="true" /> {envoi ? 'Envoi…' : 'Être rappelé'}
             </button>

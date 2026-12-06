@@ -35,11 +35,16 @@ export async function envoyerDemande(d: Demande): Promise<boolean> {
     'Page du site': d.page ? `https://allonuisibleidf.fr${d.page}` : '',
   }
   try {
+    // Pas plus de 12 secondes d'attente : au-delà, on propose le secours WhatsApp / SMS
+    const stop = new AbortController()
+    const minuterie = setTimeout(() => stop.abort(), 12000)
     const r = await fetch(ENDPOINT, {
+      signal: stop.signal,
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(corps),
     })
+    clearTimeout(minuterie)
     if (!r.ok) return false
     const j = await r.json().catch(() => ({}))
     return String(j.success) === 'true'
@@ -49,3 +54,17 @@ export async function envoyerDemande(d: Demande): Promise<boolean> {
 }
 
 export const telValide = (t: string) => t.replace(/\D/g, '').length >= 10
+
+// Secours si l'envoi par e-mail échoue (service en panne) : la même demande, déjà écrite, sur WhatsApp ou par SMS.
+export function lienSecours(d: Demande, par: 'wa' | 'sms'): string {
+  const t = encodeURIComponent([
+    'Bonjour, je souhaite être rappelé.',
+    `Nom : ${d.nom}`,
+    `Téléphone : ${d.telephone}`,
+    d.ville ? `Ville : ${d.ville}` : '',
+    d.nuisible ? `Nuisible : ${d.nuisible}` : '',
+    d.creneau ? `Quand : ${d.creneau}` : '',
+    d.message ? `Détails : ${d.message}` : '',
+  ].filter(Boolean).join('\n'))
+  return par === 'wa' ? `https://wa.me/33768077219?text=${t}` : `sms:+33768077219?&body=${t}`
+}
