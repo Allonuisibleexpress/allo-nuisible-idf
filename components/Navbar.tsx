@@ -55,7 +55,7 @@ const navLinks: { label: string; href: string; court?: string; deuxLignes?: stri
   { label: 'FAQ', href: '/faq', external: true },
   { label: 'Professionnels', court: 'Pros', href: '/professionnels', external: true },
   { label: 'À Propos', href: '#apropos' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Contact', href: '/contact', external: true },
 ]
 
 export default function Navbar() {

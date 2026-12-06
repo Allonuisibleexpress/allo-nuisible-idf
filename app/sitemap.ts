@@ -25,7 +25,7 @@ const BASE = 'https://allonuisibleidf.fr'
 export default function sitemap(): MetadataRoute.Sitemap {
   // Pas de lastModified (22/11/2026) : la date de construction était envoyée pour toutes les pages, Google l'ignorait
 
-  const staticPages = ['', '/faq', '/identifier-nuisible', '/nos-interventions', '/blog', '/tarifs', '/professionnels', '/qui-sommes-nous', '/avis', '/auteur/houssem-hattab', '/mairies-collectivites', '/barometre-des-nuisibles-punaises-de-lit-deratisation-2026', ...PAGES_PRIX.map((p) => `/tarifs/${p.slug}`)]
+  const staticPages = ['', '/contact', '/faq', '/identifier-nuisible', '/nos-interventions', '/blog', '/tarifs', '/professionnels', '/qui-sommes-nous', '/avis', '/auteur/houssem-hattab', '/mairies-collectivites', '/barometre-des-nuisibles-punaises-de-lit-deratisation-2026', ...PAGES_PRIX.map((p) => `/tarifs/${p.slug}`)]
   const services = [
     'cafards-blattes', 'deratisation', 'desinfection', 'fourmis',
     'guepes-frelons', 'pigeons', 'punaises-de-lit', 'cryogenie-punaises-de-lit', 'chenilles-processionnaires', 'acariens', 'anthrenes', 'nettoyage-diogene', 'puces', 'deratisation-ecologique', 'traitements-sans-produit-chimique',

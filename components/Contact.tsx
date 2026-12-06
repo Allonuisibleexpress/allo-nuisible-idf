@@ -1,5 +1,6 @@
 'use client'
 
+import { envoyerDemande } from '@/lib/envoi-formulaire'
 import { useEffect, useRef, useState } from 'react'
 import { Phone, Mail, Clock, MapPin, Send, CheckCircle2 } from 'lucide-react'
 
@@ -73,10 +74,21 @@ export default function Contact() {
     return () => observer.disconnect()
   }, [])
 
-  const handleSubmit = (e: React.FormEvent) => {
+  // 06/12/2026 : ce formulaire simulait l'envoi (rien ne partait). Il envoie maintenant la demande par e-mail.
+  const [envoi, setEnvoi] = useState(false)
+  const [erreur, setErreur] = useState('')
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    // Simulate form submission
-    setTimeout(() => setSubmitted(true), 500)
+    if (formData.telephone.replace(/\D/g, '').length < 10) { setErreur('Indiquez un numéro de téléphone à 10 chiffres pour que nous puissions vous rappeler.'); return }
+    setErreur('')
+    setEnvoi(true)
+    const ok = await envoyerDemande({
+      origine: 'Formulaire de contact', nom: `${formData.prenom} ${formData.nom}`.trim(), telephone: formData.telephone, email: formData.email,
+      ville: formData.ville, nuisible: formData.nuisible, message: formData.message, page: window.location.pathname,
+    })
+    setEnvoi(false)
+    if (ok) setSubmitted(true)
+    else setErreur('L’envoi n’a pas abouti. Appelez-nous au 07 68 07 72 19 ou écrivez-nous sur WhatsApp.')
   }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -109,7 +121,7 @@ export default function Contact() {
                   </div>
                   <h3 className="text-2xl font-black text-[#1a1a1a]">Demande envoyée !</h3>
                   <p className="text-gray-400 max-w-sm">
-                    Merci pour votre message. Notre équipe vous contactera dans les plus brefs délais.
+                    Merci pour votre message. Un technicien vous rappelle rapidement. En cas d’urgence, appelez le 07 68 07 72 19.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
@@ -231,12 +243,14 @@ export default function Contact() {
                     />
                   </div>
 
+                  {erreur && <p role="alert" className="text-sm font-bold rounded-lg px-3 py-2 text-[#B8330D] bg-[#E8441A]/10">{erreur}</p>}
                   <button
                     type="submit"
+                    disabled={envoi}
                     className="group w-full bg-[#E8441A] hover:bg-[#d03a15] text-white font-bold py-4 rounded-xl uppercase tracking-wider transition-all duration-200 hover:shadow-xl hover:shadow-[#E8441A]/30 hover:scale-[1.02] flex items-center justify-center gap-2"
                   >
                     <Send className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" />
-                    Envoyer ma demande
+                    {envoi ? 'Envoi…' : 'Envoyer ma demande'}
                   </button>
 
                   <p className="text-gray-400 text-xs text-center">

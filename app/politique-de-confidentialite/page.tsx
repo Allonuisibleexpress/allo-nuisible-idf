@@ -35,8 +35,9 @@ export default function PolitiqueConfidentialite() {
       <h2>Destinataires</h2>
       <p>
         Vos données sont accessibles uniquement aux personnes d&apos;ALLO NUISIBLE IDF qui traitent votre demande. Nous faisons appel
-        à des prestataires techniques : <strong>Formspree</strong> (acheminement des formulaires du site), <strong>Vercel</strong>{' '}
-        (hébergement du site) et <strong>Hostinger</strong> (messagerie). Formspree et Vercel sont établis aux États-Unis : des données
+        à des prestataires techniques : <strong>FormSubmit</strong> (acheminement par e-mail des formulaires de rappel du site),{' '}
+        <strong>Vercel</strong> (hébergement du site), <strong>Google</strong> (messagerie Gmail) et <strong>Hostinger</strong> (nom de
+        domaine). Certains de ces prestataires sont établis hors de l&apos;Union européenne, notamment aux États-Unis : des données
         peuvent donc être transférées hors de l&apos;Union européenne, dans le cadre des garanties prévues par le RGPD.
       </p>
 

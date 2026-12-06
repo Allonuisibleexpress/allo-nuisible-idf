@@ -5,6 +5,7 @@ import './globals.css'
 import './theme-clair.css' // aperçu fond blanc, inactif sauf si APERCU_CLAIR=1 au moment de la construction
 import GlobalRdvButton from '@/components/GlobalRdvButton'
 import WhatsAppFlottant from '@/components/WhatsAppFlottant'
+import RappelFlottant from '@/components/RappelFlottant'
 import ChoixDevis from '@/components/ChoixDevis'
 import RevealManager from '@/components/RevealManager'
 import SommairePage from '@/components/SommairePage'
@@ -38,6 +39,7 @@ export default function RootLayout({
         <SommairePage />
         <GlobalRdvButton />
         <WhatsAppFlottant />
+        <RappelFlottant />
         <ChoixDevis />
         <RevealManager />
       </body>

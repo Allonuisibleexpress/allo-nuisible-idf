@@ -4,11 +4,13 @@
 // déjà écrits ; le visiteur n'a plus qu'à appuyer sur « Envoyer ». Nuisible et ville préremplis d'après la page.
 import { useState, useEffect } from 'react'
 import { usePathname } from 'next/navigation'
-import { Phone, MessageCircle, Send } from 'lucide-react'
+import { Phone, MessageCircle, Send, PhoneCall, CheckCircle2 } from 'lucide-react'
+import { envoyerDemande } from '@/lib/envoi-formulaire'
 
 const NUMERO = '33768077219'
-const NUISIBLES = ['Punaises de lit', 'Rats', 'Souris', 'Cafards ou blattes', 'Fourmis', 'Nid de guêpes ou de frelons', 'Chenilles processionnaires', 'Pigeons', 'Puces', 'Acariens', 'Anthrènes ou mites', 'Désinfection', 'Je ne sais pas']
-const PAR_CHEMIN: [string, string][] = [['punaise', 'Punaises de lit'], ['cryog', 'Punaises de lit'], ['souris', 'Souris'], ['derat', 'Rats'], ['rongeur', 'Rats'], ['cafard', 'Cafards ou blattes'], ['fourmi', 'Fourmis'], ['frelon', 'Nid de guêpes ou de frelons'], ['guepe', 'Nid de guêpes ou de frelons'], ['chenille', 'Chenilles processionnaires'], ['pigeon', 'Pigeons'], ['puce', 'Puces'], ['acarien', 'Acariens'], ['anthren', 'Anthrènes ou mites'], ['mite', 'Anthrènes ou mites'], ['desinfect', 'Désinfection']]
+export const NUISIBLES = ['Punaises de lit', 'Rats', 'Souris', 'Cafards ou blattes', 'Fourmis', 'Nid de guêpes ou de frelons', 'Chenilles processionnaires', 'Pigeons', 'Puces', 'Acariens', 'Anthrènes ou mites', 'Désinfection', 'Nettoyage Diogène', 'Je ne sais pas']
+const PAR_CHEMIN: [string, string][] = [['punaise', 'Punaises de lit'], ['cryog', 'Punaises de lit'], ['souris', 'Souris'], ['derat', 'Rats'], ['rongeur', 'Rats'], ['cafard', 'Cafards ou blattes'], ['fourmi', 'Fourmis'], ['frelon', 'Nid de guêpes ou de frelons'], ['guepe', 'Nid de guêpes ou de frelons'], ['chenille', 'Chenilles processionnaires'], ['pigeon', 'Pigeons'], ['puce', 'Puces'], ['acarien', 'Acariens'], ['anthren', 'Anthrènes ou mites'], ['mite', 'Anthrènes ou mites'], ['desinfect', 'Désinfection'], ['diogene', 'Nettoyage Diogène']]
+export const nuisibleDeLaPage = (chemin: string) => PAR_CHEMIN.find(([k]) => chemin.includes(k))?.[1] ?? ''
 const FAMILLES_VILLE = ['punaises-de-lit', 'deratisation', 'souris', 'cafards', 'fourmis', 'puces', 'acariens', 'anthrenes', 'chenilles-processionnaires', 'destruction-nid-frelon']
 
 const joli = (s: string) => s.replace(/^paris-(\d+)$/, (_, n) => `Paris ${n}${n === '1' ? 'er' : 'e'}`).split('-').map((m) => (['sur', 'sous', 'le', 'la', 'les', 'de', 'des', 'en', 'aux'].includes(m) ? m : m.charAt(0).toUpperCase() + m.slice(1))).join('-').replace(/^Paris-/, 'Paris ')
@@ -27,6 +29,8 @@ export default function FormulaireDemande() {
   const [message, setMessage] = useState('')
   const [erreur, setErreur] = useState('')
   const [ouvert, setOuvert] = useState<'' | 'wa' | 'sms'>('')
+  const [envoi, setEnvoi] = useState<'' | 'cours' | 'ok'>('')
+  const [piege, setPiege] = useState('')
 
   // Nom exact de la ville (accents) lu dans le fil d'Ariane de la page
   useEffect(() => {
@@ -58,6 +62,15 @@ export default function FormulaireDemande() {
     if (!ville.trim()) return 'Indiquez votre ville ou votre code postal.'
     return ''
   }
+  async function envoyerMail() {
+    const e = verifier()
+    setErreur(e)
+    if (e) return
+    setEnvoi('cours')
+    const ok = await envoyerDemande({ origine: 'Formulaire de demande', nom: nom.trim(), telephone: tel.trim(), ville: ville.trim(), nuisible: nuisible || 'Je ne sais pas', message: message.trim(), page: chemin, piege })
+    setEnvoi(ok ? 'ok' : '')
+    if (!ok) setErreur('L’envoi n’a pas abouti. Envoyez votre demande sur WhatsApp ou par SMS avec les boutons ci-dessous, ou appelez le 07 68 07 72 19.')
+  }
   function envoyer(par: 'wa' | 'sms') {
     const e = verifier()
     setErreur(e)
@@ -76,7 +89,8 @@ export default function FormulaireDemande() {
           <h2 id="demande-titre" className="text-2xl md:text-3xl font-black text-white mb-3">Demandez votre devis gratuit</h2>
           <p className="text-white/65">Remplissez ces 4 lignes : votre demande arrive directement sur le téléphone de notre technicien, qui vous rappelle en moins de 5 minutes.</p>
         </div>
-        <form className="rounded-2xl p-5 md:p-7 grid gap-4" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.1)' }} onSubmit={(e) => { e.preventDefault(); envoyer('wa') }} noValidate>
+        <form className="rounded-2xl p-5 md:p-7 grid gap-4" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.1)' }} onSubmit={(e) => { e.preventDefault(); envoyerMail() }} noValidate>
+          <input type="text" name="_honey" value={piege} onChange={(e) => setPiege(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="grid gap-1.5">
               <label htmlFor="dm-nom" className="text-sm font-bold text-white">Nom</label>
@@ -103,8 +117,17 @@ export default function FormulaireDemande() {
             <textarea id="dm-message" name="message" rows={3} value={message} onChange={(e) => setMessage(e.target.value)} className="rounded-xl px-4 py-3 text-white placeholder-white/40" style={champ} placeholder="Ex. piqûres au réveil depuis une semaine, crottes dans la cuisine, nid sous le toit…" />
           </div>
           {erreur && <p role="alert" className="text-sm font-bold rounded-lg px-3 py-2" style={{ color: '#ffb4a0', background: 'rgba(232,68,26,0.12)' }}>{erreur}</p>}
+          <button type="submit" disabled={envoi === 'cours'} className="inline-flex items-center justify-center gap-2 font-black text-white px-6 py-4 rounded-xl text-lg disabled:opacity-60" style={{ background: '#E8441A' }}>
+            <PhoneCall className="w-5 h-5" aria-hidden="true" /> {envoi === 'cours' ? 'Envoi…' : 'Envoyer ma demande, être rappelé'}
+          </button>
+          {envoi === 'ok' && (
+            <p role="status" className="text-sm font-bold text-white rounded-lg px-3 py-3 flex items-start gap-2" style={{ background: 'rgba(26,143,76,0.2)' }}>
+              <CheckCircle2 className="w-5 h-5 shrink-0" style={{ color: '#22c55e' }} aria-hidden="true" /> Demande bien reçue : un technicien vous rappelle au {tel}. En cas d’urgence, appelez le 07 68 07 72 19.
+            </p>
+          )}
+          <p className="text-center text-xs text-white/60">Ou envoyez la même demande avec une photo :</p>
           <div className="grid sm:grid-cols-2 gap-3">
-            <button type="submit" className="inline-flex items-center justify-center gap-2 font-black text-white px-6 py-4 rounded-xl" style={{ background: '#157A40' }}>
+            <button type="button" onClick={() => envoyer('wa')} className="inline-flex items-center justify-center gap-2 font-black text-white px-6 py-4 rounded-xl" style={{ background: '#157A40' }}>
               <MessageCircle className="w-5 h-5" aria-hidden="true" /> Envoyer sur WhatsApp
             </button>
             <button type="button" onClick={() => envoyer('sms')} className="inline-flex items-center justify-center gap-2 font-black text-white px-6 py-4 rounded-xl" style={{ background: '#B8330D' }}>
@@ -116,6 +139,7 @@ export default function FormulaireDemande() {
               Votre message est prêt dans {ouvert === 'wa' ? 'WhatsApp' : 'vos SMS'} : appuyez sur « Envoyer » pour nous le transmettre. Vous pouvez y joindre une photo.
             </p>
           )}
+          <p className="text-center text-xs text-white/60">Vos coordonnées servent uniquement à vous rappeler. <a href="/politique-de-confidentialite" className="underline">Politique de confidentialité</a>.</p>
           <p className="text-center text-sm text-white/60">
             Vous préférez parler tout de suite ? <a href="tel:+33768077219" className="font-bold text-white underline underline-offset-2 inline-flex items-center gap-1"><Phone className="w-3.5 h-3.5" aria-hidden="true" />07 68 07 72 19</a>
           </p>

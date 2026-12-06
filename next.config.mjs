@@ -24,6 +24,31 @@ const nextConfig = {
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
           { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()' },
           { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
+          // Politique de sécurité du contenu (06/12/2026, demande de l'utilisateur). Le site ne charge rien de l'extérieur :
+          // scripts, styles, images, polices, vidéos et sons viennent tous du site. Seule exception : l'envoi des formulaires
+          // de rappel vers FormSubmit (lib/envoi-formulaire.ts). 'unsafe-inline' est nécessaire à Next.js (scripts et styles
+          // en ligne des pages statiques). Si on ajoute un jour une vidéo YouTube intégrée ou un outil de mesure, il faudra
+          // l'autoriser ici (frame-src, script-src, connect-src).
+          {
+            key: 'Content-Security-Policy',
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline'",
+              "style-src 'self' 'unsafe-inline'",
+              "img-src 'self' data: blob:",
+              "media-src 'self' blob:",
+              "font-src 'self' data:",
+              "connect-src 'self' https://formsubmit.co",
+              "form-action 'self' https://formsubmit.co",
+              "frame-src 'self'",
+              "frame-ancestors 'self'",
+              "base-uri 'self'",
+              "object-src 'none'",
+              "manifest-src 'self'",
+              "worker-src 'self' blob:",
+              'upgrade-insecure-requests',
+            ].join('; '),
+          },
         ],
       },
     ]

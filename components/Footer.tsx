@@ -19,7 +19,7 @@ const quickLinks = [
   { label: 'Baromètre des nuisibles 2026', href: '/barometre-des-nuisibles-punaises-de-lit-deratisation-2026' },
   { label: 'Mairies et collectivités', href: '/mairies-collectivites' },
   { label: 'Zones d\'intervention', href: '/zones' },
-  { label: 'Contact', href: '/#contact' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 const services = [
