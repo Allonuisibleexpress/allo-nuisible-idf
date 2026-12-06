@@ -36,6 +36,9 @@ import { refonteDeratDep, accrocheVilleDerat } from '@/lib/refonte-deratisation-
 import { RefonteEssentiel, RefonteSignes, RefonteSoiMeme, RefonteLieux } from '@/components/RefonteEnrichi'
 import { RefonteSociete, RefonteQuartiers, RefonteIntervention, RefonteDeratiseur, RefonteMairie } from '@/components/RefonteDeratisation'
 import { faqLongueTraine } from '@/lib/faq-longue-traine'
+// 06/12/2026 : pages frelons + département refaites (même blocs que les pages ville)
+import { refonteFrelonsDep } from '@/lib/refonte-frelons-departements'
+import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal, PunBloc, PunEssentielVille, PunAttenteVille } from '@/components/RefontePunaises'
 import { enrichi } from '@/components/ArticleService'
 import VideosEnHaut from '@/components/VideosEnHaut'
 import { MiniaturesChantier } from '@/components/ContenuNuisible'
@@ -174,6 +177,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   const c = SERVICES_DEP[s], dep = DEPS[d], ct = c.contenu[d]
   const villes = villesDuDep(s, d)
   const rd = s === 'deratisation' ? refonteDeratDep(d) : undefined
+  const rf = s === 'frelons' ? refonteFrelonsDep(d) : undefined
   const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d] } : undefined
   const url = `${SITE_URL}${c.base}/${d}`
   const autresDeps = DEP_SLUGS.filter((x) => x !== d)
@@ -199,7 +203,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
     { q: `J’ai un problème de ${rep.probleme} ${dep.dans} : que faire ?`, a: `N’attendez pas et n’utilisez pas de produit au hasard. Allo Nuisible IDF intervient 7j/7 partout ${dep.dans} (${dep.code}), souvent le jour même, depuis sa base de Saint-Maurice (94). ${rep.comment} Dès ${c.prix} TTC, devis gratuit, garantie ${rep.garantie.split(' :')[0]}. Téléphone : 07 68 07 72 19.` },
     { q: `Qui appeler pour ${rep.quoi} ${dep.dans} ?`, a: `Allo Nuisible IDF, entreprise de lutte contre les nuisibles basée à Saint-Maurice (94), dirigée par Houssem Hattab, avec des techniciens certifiés Certibiocide. Intervention partout ${dep.dans}, notamment à ${villesProches.join(', ')}. Particuliers, copropriétés et professionnels. 07 68 07 72 19, 7j/7.` },
   ] : []
-  const faq = rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
+  const faq = rf ? [...faqIA, ...rf.faq] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
     ...faqIA,
     ...ct.faq,
     ...SAISONS_FAQ[c.famille],
@@ -216,7 +220,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         provider: schemaPrestataire(), offers: schemaOffre(c.prixNum, c.prixNote),
       },
       { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: brut(f.a) } })) },
-      ...(rd ? [{
+      ...(rd || rf ? [{
         '@type': 'ItemList', name: `${c.label} ${dep.dans} (${dep.code}) : nos pages par ville`, numberOfItems: villes.length,
         itemListElement: parNom(villes).map((v, i) => ({ '@type': 'ListItem', position: i + 1, name: `${c.label} ${v.nom} (${codePostal(v.slug)})`, url: `${SITE_URL}${c.base}/${v.slug}` })),
       }] : []),
@@ -251,7 +255,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               {rd ? 'Dératisation' : c.h1} <span style={{ color: '#F0562A' }}>{dep.dans}{rd ? ` (${dep.code})` : ''}</span>
             </h1>
             <p className="text-white/60 font-bold tracking-widest mb-6">{dep.code} · {dep.communes} · {nf(dep.population)} habitants</p>
-            <p className="text-lg md:text-xl text-white/75 max-w-2xl mx-auto leading-relaxed mb-7">{rd ? rd.accroche : <>{ct.accroche} {d === 'val-de-marne' ? 'Notre base est à Saint-Maurice, au cœur du département.' : 'Notre base est à Saint-Maurice (94), tout près.'}</>}</p>
+            <p className="text-lg md:text-xl text-white/75 max-w-2xl mx-auto leading-relaxed mb-7">{rd ? rd.accroche : rf ? rf.accroche : <>{ct.accroche} {d === 'val-de-marne' ? 'Notre base est à Saint-Maurice, au cœur du département.' : 'Notre base est à Saint-Maurice (94), tout près.'}</>}</p>
             <div className="flex flex-wrap justify-center items-center gap-3 mb-7">
               <span className="inline-flex items-baseline gap-2 rounded-2xl px-5 py-3" style={{ background: 'rgba(232,68,26,0.12)', border: '1.5px solid rgba(232,68,26,0.45)' }}>
                 <span className="text-white/80 font-bold text-sm">À partir de</span>
@@ -320,11 +324,12 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         )}
         <BandeauDevis slug={d + s} mot={c.label.toLowerCase()} a={dep.dans} prix={c.prix} />
         {ctx && <RefonteEssentiel {...ctx} />}
+        {rf && <PunEssentielVille r={rf} />}
         {/* 28/11/2026 : urgence, exterminateur, société de dératisation (mots-clés demandés) */}
         {s === 'deratisation' ? <UrgenceDeratisation slug={d} a={dep.dans} cp={dep.code} /> : <UrgenceNuisible famille={s} slug={d} a={dep.dans} cp={dep.code} />}
 
         {/* ── CONTEXTE DÉPARTEMENT ── */}
-        {rd ? <RefonteSociete r={rd} /> : <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
+        {rd ? <RefonteSociete r={rd} /> : rf ? <PunSociete r={rf} /> : <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-6">{TRAITEMENT_DEP[s] ?? c.label} {dep.dans} : <span style={{ color: '#F0562A' }}>ce qu’il faut savoir</span></h2>
             {ct.paras.map((p) => <p key={p.slice(0, 30)} className="text-white/70 leading-relaxed mb-4">{inline(p)}</p>)}
@@ -366,11 +371,12 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         </section>
 
         {rd && <RefonteQuartiers r={rd} />}
+        {rf && <><PunQuartiers r={rf} /><PunLocal r={rf} /></>}
         {ctx && <RefonteSignes {...ctx} />}
         {CHANTIERS[s].length > 0 && <div id="nos-chantiers"><PhotosChantiers photos={CHANTIERS[s]} titre={`Nos chantiers ${s === 'frelons' ? 'de destruction de nids' : `de ${c.label.toLowerCase()}`} en photos`} intro={`Photos prises par nos techniciens lors de vraies interventions, en Île-de-France.`} fond="#0d0d0d" /></div>}
 
         {/* ── SAISONS ── */}
-        <section className="py-14 md:py-16 px-4" style={{ background: '#0d0d0d' }}>
+        {!rf && <section className="py-14 md:py-16 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-5xl mx-auto text-center">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-10">{c.label} {dep.dans} : <span style={{ color: '#F0562A' }}>à quelle saison ?</span></h2>
             <div className="grid md:grid-cols-3 gap-4 text-left">
@@ -382,10 +388,10 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               ))}
             </div>
           </div>
-        </section>
+        </section>}
 
         {/* ── VARIANTES DE RECHERCHE ── */}
-        <section className="py-14 md:py-20 px-4" style={{ background: '#0a0a0a' }}>
+        {!rf && <section className="py-14 md:py-20 px-4" style={{ background: '#0a0a0a' }}>
           <div className="max-w-5xl mx-auto text-center">
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-10">{c.label} {dep.code} : <span style={{ color: '#F0562A' }}>une entreprise locale à votre service</span></h2>
             <div className="grid sm:grid-cols-2 gap-4 text-left">
@@ -397,12 +403,12 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               ))}
             </div>
           </div>
-        </section>
+        </section>}
 
         {/* ── VILLES ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#0b0b0b' }}>
             <div className="max-w-6xl mx-auto text-center">
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-3">{c.label} {dep.dans}{rd ? ` (${dep.code})` : ''} : <span style={{ color: '#F0562A' }}>{villes.length > 0 ? (d === 'paris' ? 'trouvez votre arrondissement' : 'trouvez votre ville') : 'notre zone d’intervention'}</span></h2>
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-3">{c.label} {dep.dans}{rd || rf ? ` (${dep.code})` : ''} : <span style={{ color: '#F0562A' }}>{villes.length > 0 ? (d === 'paris' ? 'trouvez votre arrondissement' : 'trouvez votre ville') : 'notre zone d’intervention'}</span></h2>
               <p className="text-white/55 mb-8">{villes.length > 0 ? `${villes.length} ${d === 'paris' ? 'arrondissements' : 'villes'} avec une page dédiée, du plus proche au plus éloigné de notre base de Saint-Maurice. Cliquez sur la carte ou sur la liste.` : `Nous intervenons dans ${d === 'paris' ? 'tous les arrondissements' : 'toutes les communes'} ${dep.de}, sur devis gratuit.`}</p>
               <div className="mb-10">
                 <CarteDepartement dep={d} base={c.base} avecPage={villes.map((v) => v.slug)} titre={`Carte : ${c.label.toLowerCase()} ${dep.dans}`} legende={villes.length > 0 ? 'Ville avec une page dédiée (cliquable)' : 'Toutes les communes sont desservies'} zone={villes.length === 0} />
@@ -410,7 +416,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-left">
                 {parNom(villes).map((v) => (
                   <a key={v.slug} href={`${c.base}/${v.slug}`} className="group rounded-xl px-4 py-3 hover:bg-white/[0.06]" style={card}>
-                    <span className="block text-white font-bold text-sm">{rd ? v.nom : `${c.label} ${v.nom}`}</span>
+                    <span className="block text-white font-bold text-sm">{rd || rf ? v.nom : `${c.label} ${v.nom}`}</span>
                     <span className="block text-white/60 text-xs">{codePostal(v.slug)} · {REPERES[v.slug]?.km ? `${REPERES[v.slug].km.toLocaleString('fr-FR')} km` : 'notre base'}</span>
                     {rd && accrocheVilleDerat(v.slug) && <span className="block text-white/60 text-xs mt-1 leading-snug">{accrocheVilleDerat(v.slug)}</span>}
                   </a>
@@ -419,7 +425,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             </div>
           </section>
 
-        {!rd && <SituationsVille famille={c.famille} slug={`dep-${d}`} a={dep.dans} />}
+        {!rd && !rf && <SituationsVille famille={c.famille} slug={`dep-${d}`} a={dep.dans} />}
 
         {s === 'punaises' && <CyclePunaises a={dep.dans} titre={`Punaises de lit ${dep.dans} : les 7 stades à reconnaître`} />}
         {s === 'punaises' && <CryoPunaisesLien a={dep.dans} />}
@@ -431,15 +437,32 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             <RefonteDeratiseur r={rd} />
             <RefonteSoiMeme {...ctx} />
           </>
+        ) : rf?.blocs ? (
+          <>
+            <PunIntervention r={rf} />
+            <PunBloc b={rf.blocs.methodes} sur="Le bon traitement" />
+            <PunCas r={rf} />
+            <PunBloc b={rf.blocs.pourquoi} sur="Nos engagements" bg="#0d0d0d" />
+            <PunAttenteVille r={rf} />
+          </>
         ) : <EtapesVille slug={d + s} a={dep.dans} titre={`${s === 'frelons' ? 'Destruction de nid' : c.label} ${dep.dans} : comment nous intervenons`} etapes={c.etapes} />}
         {s === 'deratisation' && <DeratEco a={dep.dans} />}
 
-        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} lieu={dep.dans} intro="Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département." lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
+        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} lieu={dep.dans} intro={rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
+        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur="Urgence guêpes et frelons" bg="#0d0d0d" />}
         <AvisDefilants depart={(d.length + s.length) * 3} />
+        {rf?.blocs && (
+          <>
+            <PunBloc b={rf.blocs.garantie} sur="Garantie" />
+            <PunBloc b={rf.blocs.pros} sur="Professionnels" bg="#0d0d0d" />
+            <PunBloc b={rf.blocs.prevention} sur="Prévention" />
+            <PunQuiPaie r={rf} />
+          </>
+        )}
 
         {/* ── POURQUOI NOUS ── */}
-        <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
+        {!rf && <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-5xl mx-auto text-center">
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-10">Société {c.label.toLowerCase()} {dep.code} : pourquoi choisir Allo Nuisible IDF {dep.dans} ?</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-left">
@@ -457,7 +480,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               ))}
             </div>
           </div>
-        </section>
+        </section>}
 
         {s === 'deratisation' && !rd && DOSSIERS_DERATISATION[d] && <DossierLocal blocs={DOSSIERS_DERATISATION[d]} surtitre={`Le dossier complet : dératisation ${dep.dans}`} />}
         {s === 'punaises' && DOSSIERS_PUNAISES[d] && <DossierLocal blocs={DOSSIERS_PUNAISES[d]} surtitre={`Le dossier complet : punaises de lit ${dep.dans}`} />}
@@ -473,7 +496,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                 {parNom(pole).map((v) => (
                   <a key={v.slug} href={`${c.base}/${v.slug}`} className="rounded-full px-3.5 py-1.5 text-[13px] font-semibold hover:text-white transition-colors"
                     style={{ background: 'rgba(232,68,26,0.08)', border: '1px solid rgba(232,68,26,0.3)', color: '#f3c2b3' }}>
-                    {rd ? v.nom : `${c.label} ${v.nom}`}
+                    {rd || rf ? v.nom : `${c.label} ${v.nom}`}
                   </a>
                 ))}
               </div>
@@ -482,6 +505,11 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         )}
 
         {rd && <RefonteMairie r={rd} />}
+        {rf?.blocs && (
+          <section className="py-10 px-4" style={{ background: '#080808' }}>
+            <p className="max-w-3xl mx-auto text-center text-white/75 leading-relaxed">{enrichi(rf.blocs.mairieNote)}</p>
+          </section>
+        )}
 
         {/* ── FAQ ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#111' }}>
@@ -490,8 +518,8 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             <div className="space-y-3">
               {faq.map((f) => (
                 <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
-                  <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">{rd ? <h3 className="text-base font-bold m-0">{f.q}</h3> : f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span></summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{rd ? enrichi(f.a) : f.a}</p>
+                  <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">{rd || rf ? <h3 className="text-base font-bold m-0">{f.q}</h3> : f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span></summary>
+                  <p className="text-white/65 text-sm leading-relaxed mt-3">{rd || rf ? enrichi(f.a) : f.a}</p>
                   <FaqLien q={f.q} a={brut(f.a)} ctx={{ page: `${c.base}/${d}`, base: c.base }} />
                 </details>
               ))}
@@ -499,19 +527,19 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
           </div>
         </section>
 
-        {rd && (
+        {(rd || rf) && (
           <section className="py-12 px-4" style={{ background: '#0d0d0d' }}>
             <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7" style={card}>
               <div className="flex items-start gap-3 mb-4">
                 <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
                 <div>
                   <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
-                  <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des raticides professionnels. Mis à jour le {new Date(rd.maj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.</p>
+                  <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des {rf ? 'insecticides' : 'raticides'} professionnels. Mis à jour le {new Date((rd ?? rf)!.maj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.</p>
                 </div>
               </div>
               <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
               <ul className="space-y-1">
-                {rd.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{x.label}</a></li>)}
+                {(rd ?? rf)!.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{x.label}</a></li>)}
               </ul>
             </div>
           </section>
