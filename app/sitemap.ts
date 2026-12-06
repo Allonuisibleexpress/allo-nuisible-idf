@@ -33,7 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...staticPages.map((p) => ({
-      url: `${BASE}${p}`,
+      // Accueil avec « / » final (06/12) : Semrush la voyait orpheline, les liens internes pointent vers « / »
+      url: p === '' ? `${BASE}/` : `${BASE}${p}`,
       changeFrequency: 'weekly' as const,
       priority: p === '' ? 1 : 0.7,
     })),
