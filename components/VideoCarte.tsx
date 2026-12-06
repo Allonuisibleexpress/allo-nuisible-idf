@@ -5,6 +5,7 @@
 import { useState } from 'react'
 import { Play, Youtube, MapPin, ArrowRight } from 'lucide-react'
 import type { FicheVideo } from '@/lib/videos-fiches'
+import LecteurVideo from '@/components/LecteurVideo'
 
 const THEMES: Record<FicheVideo['theme'], { bord: string; badge: string; texte: string; halo: string }> = {
   froid: { bord: 'rgba(124,198,255,0.45)', badge: 'rgba(124,198,255,0.18)', texte: '#bfe3ff', halo: 'rgba(124,198,255,0.12)' },
@@ -23,7 +24,7 @@ export default function VideoCarte({ src, poster, fiche, youtube, pageActuelle, 
       style={{ background: `linear-gradient(180deg, ${t.halo}, rgba(255,255,255,0.02) 40%), #0e0e0e`, border: `1px solid ${t.bord}`, boxShadow: '0 18px 40px rgba(0,0,0,0.45)' }}>
       <div className="relative w-full" style={{ aspectRatio: '9 / 16', background: '#111' }}>
         {lecture ? (
-          <video src={src} poster={poster} controls autoPlay={!natif} preload={natif ? 'none' : undefined} playsInline className="absolute inset-0 w-full h-full object-cover" aria-label={fiche.titre} />
+          <LecteurVideo src={src} poster={poster} titre={fiche.titre} auto={!natif} className="absolute inset-0 w-full h-full object-cover" />
         ) : (
           <button type="button" onClick={() => setLecture(true)} className="group absolute inset-0 w-full h-full">
             <span className="sr-only">Lire la vidéo : {fiche.titre}</span>

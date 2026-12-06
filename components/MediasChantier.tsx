@@ -2,6 +2,7 @@ import NextImage from 'next/image'
 import { Youtube } from 'lucide-react'
 import { PHOTOS_CHANTIERS, type PhotoKey, type PhotoChantier } from '@/lib/photos-chantiers'
 import { CHAINE_YOUTUBE, lienYoutube } from '@/lib/youtube'
+import LecteurVideo from '@/components/LecteurVideo'
 
 const ACCENT = '#E8441A'
 
@@ -61,7 +62,7 @@ export default function MediasChantier({
         {videos.map((v) => (
           <figure key={v.src} style={{ margin: 0 }}>
             <div style={tuile}>
-              <video src={v.src} poster={posterVideo(v)} controls muted playsInline preload="none" aria-label={v.legende}
+              <LecteurVideo src={v.src} poster={posterVideo(v)} titre={v.legende} muet
                 style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
               {/* La bannière « Allo Nuisible IDF » est incrustée dans toutes les vidéos (règle absolue) */}
             </div>
