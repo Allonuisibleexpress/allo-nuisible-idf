@@ -21,6 +21,9 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'melun', 'pontault-combault', 'savigny-le-temple', 'bussy-saint-georges', 'champs-sur-marne', 'villeparisis',
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
+  // 06/12 : Val-d’Oise
+  'garges-les-gonesse',
+  'sarcelles',
   // 05/12 : Seine-Saint-Denis
   'coubron',
   'l-ile-saint-denis',
@@ -297,6 +300,7 @@ const D78: Dep = { code: '78', departement: 'Yvelines', zoneHref: '/zones/yvelin
 const D92: Dep = { code: '92', departement: 'Hauts-de-Seine', zoneHref: '/zones/hauts-de-seine' }
 const D75: Dep = { code: '75', departement: 'Paris', zoneHref: '/zones/paris' }
 const D93: Dep = { code: '93', departement: 'Seine-Saint-Denis', zoneHref: '/zones/seine-saint-denis' }
+const D95: Dep = { code: '95', departement: 'Val-d’Oise', zoneHref: '/zones/val-d-oise' }
 const vg = (slug: string, nom: string, a: string, dep: Dep, description: string, contexte: string[], proches: string[], faq: { q: string; a: string }): VilleFrelons => ({
   slug, nom, a, ...dep,
   title: `Nid de frelons ou guêpes ${a} (${dep.code})`,
@@ -1112,6 +1116,16 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Coubron, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
     ["Vaujours", "Montfermeil", "Clichy-sous-Bois", "Livry-Gargan"],
     { q: "Intervenez-vous à Coubron le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Coubron (93470)" },
+  { ...vg('sarcelles', "Sarcelles", "à Sarcelles", D95,
+    "Nid de guêpes ou de frelons à Sarcelles (95200) : destruction 7j/7, prix sur photo dès 89 € TTC, perche 23 m, garantie 3 mois.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Sarcelles, dans le Val-d’Oise, depuis notre base de Saint-Maurice."],
+    ["Garges-lès-Gonesse", "Stains", "Saint-Denis", "Villetaneuse"],
+    { q: "Intervenez-vous à Sarcelles le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Sarcelles (95200)" },
+  { ...vg('garges-les-gonesse', "Garges-lès-Gonesse", "à Garges-lès-Gonesse", D95,
+    "Nid de guêpes ou de frelons à Garges-lès-Gonesse (95140) : destruction 7j/7, prix sur photo dès 89 € TTC, perche 23 m, garantie 3 mois.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Garges-lès-Gonesse, dans le Val-d’Oise, depuis notre base de Saint-Maurice."],
+    ["Sarcelles", "Stains", "Dugny", "Saint-Denis"],
+    { q: "Intervenez-vous à Garges-lès-Gonesse le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Garges-lès-Gonesse (95140)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
