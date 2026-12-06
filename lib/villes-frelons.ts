@@ -22,6 +22,7 @@ export const FRELONS_VILLES_INDEXEES: string[] = ['saint-maurice', 'nogent-sur-m
   'dammarie-les-lys', 'combs-la-ville', 'versailles', 'sartrouville', 'saint-germain-en-laye', 'mantes-la-jolie',
   'poissy', 'conflans-sainte-honorine', 'trappes', 'les-mureaux', 'houilles', 'montigny-le-bretonneux',
   // 05/12 : Seine-Saint-Denis
+  'noisy-le-sec',
   'romainville',
   'pantin',
   'le-pre-saint-gervais',
@@ -914,6 +915,11 @@ export const VILLES_FRELONS: VilleFrelons[] = [
     ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Romainville, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
     ["Les Lilas", "Montreuil", "Bagnolet", "Pantin"],
     { q: "Intervenez-vous à Romainville le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Romainville (93230)" },
+  { ...vg('noisy-le-sec', "Noisy-le-Sec", "à Noisy-le-Sec", D93,
+    "Nid de guêpes ou de frelons à Noisy-le-Sec : destruction en moins d’une heure, dès 89 € TTC, garantie 3 mois, 7j/7.",
+    ["Destruction de nids de guêpes, de frelons européens et de frelons asiatiques à Noisy-le-Sec, dans la Seine-Saint-Denis, depuis notre base de Saint-Maurice."],
+    ["Romainville", "Montreuil", "Pantin", "Les Lilas"],
+    { q: "Intervenez-vous à Noisy-le-Sec le week-end ?", a: 'Oui, 7j/7, au même tarif le soir et le week-end.' }), title: "Nid de frelons ou guêpes à Noisy-le-Sec (93130)" },
   // ── Essonne, Seine-et-Marne, Yvelines (11/11/2026) ──
   vg('evry-courcouronnes', 'Évry-Courcouronnes', 'à Évry-Courcouronnes', D91,
     'Évry-Courcouronnes : nids de frelons asiatiques dans les arbres des parcs, nids de guêpes sous les toits. Destruction dès 89 € TTC.',
