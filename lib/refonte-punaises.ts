@@ -23169,7 +23169,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         {
           nom: 'La gare de Houilles - Carrières-sur-Seine',
           texte: 'Point de jonction du **RER A** et des lignes **J et L**, la gare met La Défense à six minutes. Autour de l’avenue Charles-de-Gaulle, résidences récentes et appartements accueillent des actifs pressés : nous fixons volontiers le rendez-vous tôt le matin ou le samedi.',
-          photo: { src: '/villes/houilles/gare.jpg', alt: 'Le bâtiment de la gare de Houilles - Carrières-sur-Seine', legende: 'La **gare de Houilles - Carrières-sur-Seine** : appartements d’actifs, rendez-vous à l’heure qui convient.', credit: 'Spedona', licence: 'CC BY-SA 3.0', page: W + 'Houilles_-_Gare04.jpg' },
+          photo: { src: '/villes/houilles/gare-haut.jpg', alt: 'Le bâtiment de la gare de Houilles - Carrières-sur-Seine', legende: 'La **gare de Houilles - Carrières-sur-Seine** : appartements d’actifs, rendez-vous à l’heure qui convient.', credit: 'Spedona', licence: 'CC BY-SA 3.0', page: W + 'Houilles_-_Gare04.jpg' },
         },
         {
           nom: 'Le parc Charles-de-Gaulle et le centre',
