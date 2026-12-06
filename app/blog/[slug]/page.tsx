@@ -102,6 +102,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!a) return {}
   const url = `https://allonuisibleidf.fr/blog/${a.slug}`
   const seo = titreVideo(a.slug)?.seo ?? a.seoTitle
+  // 07/12/2026 : la photo du chantier sert d'image de partage et d'aperçu (Google Images, Discover, réseaux sociaux)
+  const photo = a.photos?.length ? PHOTOS_CHANTIERS[a.photos[0]] : undefined
+  const imagePartage = a.ogImage ? { url: a.ogImage, width: 1600, height: 1000, alt: a.seoTitle } : photo ? { url: photo.src, alt: photo.alt } : OG_IMAGE
   return {
     title: seo,
     description: a.description,
@@ -112,8 +115,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       url,
       type: 'article',
       locale: 'fr_FR',
-      images: [a.ogImage ? { url: a.ogImage, width: 1600, height: 1000, alt: a.seoTitle } : OG_IMAGE],
+      images: [imagePartage],
     },
+    ...(a.ogImage || photo ? { twitter: { card: 'summary_large_image' as const, title: seo, description: a.description, images: [imagePartage] } } : {}),
   }
 }
 
@@ -245,11 +249,29 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
   // Image de la vidéo principale chargée en priorité (premier élément visible de la page)
   const posterPrincipal = tv ? posterVideo(a.videos![0]) : undefined
   if (posterPrincipal) preload(posterPrincipal, { as: 'image', fetchPriority: 'high' })
+  const SITE = 'https://allonuisibleidf.fr'
+  const photosArticle = (a.photos ?? []).map((k) => PHOTOS_CHANTIERS[k]).filter(Boolean)
+  const imagesArticle = [...photosArticle.map((p) => SITE + p.src), ...(posterPrincipal && !photosArticle.some((p) => p.src.split('/').pop() === posterPrincipal.split('/').pop()) ? [SITE + posterPrincipal] : [])]
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
+      ...photosArticle.map((p, i) => ({
+        '@type': 'ImageObject',
+        '@id': `${SITE}${p.src}#image`,
+        url: SITE + p.src,
+        contentUrl: SITE + p.src,
+        name: p.legende,
+        caption: p.alt,
+        description: p.alt,
+        inLanguage: 'fr-FR',
+        representativeOfPage: i === 0,
+        creditText: 'Allo Nuisible IDF',
+        copyrightNotice: '© Allo Nuisible IDF',
+        creator: { '@type': 'Organization', name: 'Allo Nuisible IDF', url: SITE },
+      })),
       {
         '@type': 'Article',
+        ...(imagesArticle.length ? { image: imagesArticle } : {}),
         headline: titre,
         description: a.description,
         datePublished: a.date,

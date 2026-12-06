@@ -10,6 +10,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: IA, allow: '/', disallow: '/partage/' },
       { userAgent: '*', allow: '/', disallow: '/partage/' },
     ],
-    sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/video-sitemap.xml`],
+    sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/video-sitemap.xml`, `${SITE_URL}/image-sitemap.xml`],
   }
 }

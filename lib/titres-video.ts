@@ -17,8 +17,8 @@ export const TITRES_VIDEO: Record<string, { lignes: string[]; seo: string }> = {
   'nid-frelons-cheminee-nogent-sur-marne': { lignes: ['Vidéo : nid de frelons', 'dans une cheminée à Nogent-sur-Marne'], seo: 'Vidéo : nid de frelons dans une cheminée à Nogent' },
   'enorme-nid-frelons-asiatiques-arbre': { lignes: ['Vidéo : énorme nid', 'de frelons asiatiques dans un arbre'], seo: 'Vidéo : énorme nid de frelons asiatiques en arbre' },
   'nid-guepes-gretz-armainvilliers': { lignes: ['Vidéo : gros nid de guêpes', 'dans un abri à Gretz-Armainvilliers (77)'], seo: 'Vidéo : nid de guêpes dans un abri à Gretz (77)' },
-  'gros-nid-frelons-combles-grenier': { lignes: ['Vidéo : énorme nid de frelons', 'dans les combles d’une maison'], seo: 'Vidéo : gros nid de frelons dans les combles' },
-  'nid-frelons-sous-toiture-echafaudage': { lignes: ['Vidéo : nid de frelons sous toiture', 'traité depuis un échafaudage'], seo: 'Vidéo : nid de frelons sous toiture, échafaudage' },
+  'gros-nid-frelons-combles-grenier': { lignes: ['Vidéo : gros nid de frelons dans les combles', 'à Nogent-sur-Marne (94)'], seo: 'Gros nid de frelons dans les combles à Nogent-sur-Marne' }, // 07/12 : ville + mot-clé « gros nid de frelons », accord de l'utilisateur
+  'nid-frelons-sous-toiture-echafaudage': { lignes: ['Vidéo : nid de frelons sous toiture', 'traité sur échafaudage à Montévrain (77)'], seo: 'Nid de frelons sous toiture à Montévrain (77) : vidéo' },
   'nid-guepes-sous-tuile-essonne': { lignes: ['Vidéo : nid de guêpes', 'sous une tuile en Essonne (91)'], seo: 'Vidéo : nid de guêpes sous une tuile en Essonne' },
 }
 

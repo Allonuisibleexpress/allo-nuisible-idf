@@ -9513,8 +9513,8 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'gros-nid-frelons-combles-grenier',
-    title: "Énorme nid de frelons dans les combles : le nid géant découvert au grenier, en vidéo",
-    seoTitle: "Gros nid de frelons dans les combles : vidéo",
+    title: "Gros nid de frelons dans les combles à Nogent-sur-Marne : l'énorme nid du grenier, en vidéo",
+    seoTitle: "Gros nid de frelons dans les combles à Nogent-sur-Marne",
     description: "Nogent-sur-Marne (94) : un nid de frelons énorme accroché à la charpente d'un grenier. Les signes, les gestes à éviter et notre intervention, en vidéo.",
     date: '2026-12-06',
     category: 'Guêpes et frelons',
@@ -9527,9 +9527,9 @@ export const ARTICLES: Article[] = [
     ],
     blocks: [
       { t: 'p', x: "Il y a des nids qu'on remarque tout de suite, et d'autres qu'on découvre par hasard en montant chercher un carton. Ce **gros nid de frelons**, de la taille d'un ballon, pendait **sous la charpente des combles** d'une maison de **Nogent-sur-Marne (Val-de-Marne)**, accroché à une poutre, juste au-dessus des affaires stockées au grenier. Notre équipe l'a filmé avant de le détruire." },
-      { t: 'h2', x: "Un nid de frelons géant sous la charpente, à Nogent-sur-Marne" },
+      { t: 'h2', x: "Gros nid de frelons sous la charpente, à Nogent-sur-Marne" },
       { t: 'p', x: "Sur la vidéo, on voit l'**enveloppe en papier beige**, striée de bandes plus claires et plus foncées : c'est la signature d'un nid de frelons, construit avec du bois mâché. On distingue aussi des **frelons posés sur le nid**, qui gardent l'entrée. Sous lui, des cartons, des planches, un plancher couvert de débris : un grenier calme, où personne ne passe." },
-      { t: 'h2', x: "Pourquoi les frelons s'installent dans les combles" },
+      { t: 'h2', x: "Nid de frelons dans le grenier : pourquoi les combles les attirent" },
       { t: 'p', x: "Les combles réunissent tout ce que cherche une **reine de frelon** au printemps : un endroit **sec**, **sombre**, **abrité du vent**, avec une **charpente en bois** où accrocher le nid, et surtout **aucun passage**. Elle entre par une tuile soulevée, une chatière, un défaut d'isolation ou un passage sous l'avant-toit, puis les ouvrières agrandissent le nid tout l'été." },
       { t: 'ul', items: [
         "**Combles perdus** ou greniers de rangement, ouverts deux fois par an.",
@@ -9544,7 +9544,7 @@ export const ARTICLES: Article[] = [
         "Des **débris de papier beige** ou des insectes morts sous la trappe d'accès.",
       ] },
       { t: 'callout', tone: 'warn', title: 'Ne montez pas dans les combles', x: "Dans un grenier, on se retrouve **face au nid, sans recul**, courbé sous les chevrons. Une colonie dérangée défend son nid en groupe. Refermez la trappe, ne bouchez pas l'entrée du nid depuis l'extérieur (les frelons chercheraient une autre sortie, parfois vers la maison) et appelez un professionnel." },
-      { t: 'h2', x: "Notre intervention dans les combles à Nogent-sur-Marne, en vidéo" },
+      { t: 'h2', x: "Destruction du nid de frelons à Nogent-sur-Marne : notre intervention en vidéo" },
       { t: 'ol', items: [
         "**Repérage** du nid et de l'entrée utilisée par les frelons, depuis l'extérieur et depuis la trappe.",
         "**Tenue de protection intégrale** : combinaison, voile, gants.",
@@ -9560,6 +9560,8 @@ export const ARTICLES: Article[] = [
         ['Que faire', 'Faire détruire le nid', 'Faire détruire le nid s’il gêne ou présente un risque'],
       ] },
       { t: 'p', x: "Pour reconnaître l'insecte chez vous, voyez nos guides sur le [frelon européen](/blog/frelon-europeen-tout-savoir) et le [frelon asiatique](/blog/frelon-asiatique-tout-savoir). Une photo par WhatsApp suffit : nous vous répondons gratuitement." },
+      { t: 'h2', x: "Urgence gros nid de frelons : une société de destruction de nids, 7j/7" },
+      { t: 'p', x: "Un **gros nid de frelons** au-dessus d'une chambre, près d'une trappe ou d'un passage est une **urgence**. Allo Nuisible IDF est une **société de destruction de nids de frelons** basée dans le Val-de-Marne : un **exterminateur de frelons** certifié Certibiocide se déplace 7j/7, en général **sous 1 heure**, pour le **traitement du nid**. Envoyez une photo, vous avez le prix avant notre venue." },
       { t: 'h2', x: "Prix de la destruction d'un nid de frelons dans les combles" },
       { t: 'p', x: "Chez Allo Nuisible IDF, la destruction d'un nid commence à **89 € TTC** pour un nid accessible, **149 € TTC** à la perche et **199 € TTC** en toiture ou en cheminée. Intervention en général **sous 1 heure**, 7j/7, **garantie 3 mois**. Tous les détails sur notre page [destruction de nid de guêpes et de frelons](/services/guepes-frelons)." },
       { t: 'h2', x: "Après l'intervention : éviter un nouveau nid au grenier" },
@@ -9585,8 +9587,8 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'nid-frelons-sous-toiture-echafaudage',
-    title: "Nid de frelons sous toiture : notre intervention en hauteur depuis un échafaudage, en vidéo",
-    seoTitle: "Nid de frelons sous toiture : intervention en vidéo",
+    title: "Nid de frelons sous toiture à Montévrain (77) : notre intervention en hauteur depuis un échafaudage, en vidéo",
+    seoTitle: "Nid de frelons sous toiture à Montévrain (77) : vidéo",
     description: "Montévrain (77) : un nid de frelons logé sous la toiture, au ras des ardoises, traité depuis un échafaudage par un technicien en combinaison intégrale. Vidéo.",
     date: '2026-12-06',
     category: 'Guêpes et frelons',
@@ -9599,9 +9601,9 @@ export const ARTICLES: Article[] = [
     ],
     blocks: [
       { t: 'p', x: "Sous les tuiles, sous les ardoises, dans le coffrage d'une lucarne ou derrière une planche de rive : la **toiture** est l'un des abris préférés des frelons. Sur ce chantier, à **Montévrain (Seine-et-Marne)**, le nid était logé **sous le toit, à hauteur d'une lucarne**, au ras de la couverture en ardoise. Pour l'atteindre en sécurité, le client nous a mis à disposition l'**échafaudage** déjà monté sur sa façade." },
-      { t: 'h2', x: "À Montévrain, un nid sous toiture hors de portée d'une échelle" },
+      { t: 'h2', x: "Nid de frelons sous toiture à Montévrain : hors de portée d'une échelle" },
       { t: 'p', x: "Sur une échelle, le technicien a les deux mains prises, aucun appui et aucun moyen de reculer si la colonie réagit. Sur un **échafaudage**, il travaille **debout, stable, avec une plateforme** sous les pieds : il peut viser l'entrée du nid avec précision et redescendre calmement. La vidéo montre notre technicien en **combinaison blanche intégrale avec voile**, monté sur un tréteau posé sur la plateforme, au niveau du rebord du toit." },
-      { t: 'h2', x: "Pourquoi les frelons s'installent sous la toiture" },
+      { t: 'h2', x: "Nid de frelons sous les tuiles ou les ardoises : pourquoi le toit les attire" },
       { t: 'p', x: "Un toit offre un abri **sec**, **chauffé par le soleil** et **inaccessible** : la reine y entre par une tuile mal posée, un espace sous une ardoise, un trou dans une planche de rive ou le coffrage d'une lucarne. Le nid grossit ensuite à l'intérieur, parfois jusque dans les combles. Depuis le jardin, on ne voit que le **va-et-vient des frelons** toujours au même point du toit." },
       { t: 'h2', x: "Comment repérer un nid de frelons sous la toiture" },
       { t: 'ul', items: [
@@ -9611,7 +9613,7 @@ export const ARTICLES: Article[] = [
         "Un **bourdonnement** dans les combles, juste sous l'endroit repéré.",
       ] },
       { t: 'callout', tone: 'warn', title: 'Ne montez pas sur le toit', x: "Une chute ou une attaque en hauteur peut être grave. Ne tentez pas d'atteindre le nid avec une échelle, une bombe ou un jet d'eau, et ne bouchez pas l'entrée : les frelons chercheraient une autre sortie, parfois vers l'intérieur." },
-      { t: 'h2', x: "Notre intervention à Montévrain, en vidéo" },
+      { t: 'h2', x: "Destruction du nid de frelons à Montévrain : l'intervention en vidéo" },
       { t: 'ol', items: [
         "**Repérage** de l'entrée du nid depuis le sol et choix de l'accès : perche, échelle sécurisée, échafaudage ou nacelle.",
         "**Montée sur l'échafaudage** fourni par le client, en **combinaison intégrale** avec voile et gants.",
@@ -9628,6 +9630,8 @@ export const ARTICLES: Article[] = [
         ['Camion nacelle', 'Nid très haut, en cime d’arbre', 'Nid à 12 mètres à Champigny-sur-Marne'],
       ] },
       { t: 'p', x: "Retrouvez ces chantiers en vidéo : [nid au-dessus d'une porte, à la perche](/blog/nid-frelons-porte-hauteur-perche), [nid dans une cheminée](/blog/nid-frelons-cheminee-nogent-sur-marne), [nid à 12 mètres depuis la nacelle](/blog/nid-frelons-asiatiques-12-metres-nacelle-champigny-sur-marne) et [énorme nid de frelons dans les combles](/blog/gros-nid-frelons-combles-grenier)." },
+      { t: 'h2', x: "Urgence nid de frelons en Seine-et-Marne : notre société intervient 7j/7" },
+      { t: 'p', x: "Des frelons qui entrent sous les tuiles au-dessus d'une chambre ou d'une terrasse, c'est une **urgence**. Allo Nuisible IDF est une **société de destruction de nids de frelons** : un **exterminateur de frelons** certifié Certibiocide se déplace 7j/7, en général **sous 1 heure**, pour le **traitement du nid sous toiture**. Envoyez une photo du toit, vous avez le prix avant notre venue." },
       { t: 'h2', x: "Prix d'un nid de frelons sous toiture" },
       { t: 'p', x: "Chez Allo Nuisible IDF, la destruction d'un nid en **toiture** est à **199 € TTC** (89 € pour un nid accessible, 149 € à la perche, nacelle sur devis). Intervention en général **sous 1 heure**, 7j/7, **garantie 3 mois**. Tous les détails sur notre page [destruction de nid de guêpes et de frelons](/services/guepes-frelons), et toutes nos vidéos sur [nos interventions](/nos-interventions)." },
       { t: 'h2', x: "Après l'intervention : éviter un nouveau nid sous le toit" },
