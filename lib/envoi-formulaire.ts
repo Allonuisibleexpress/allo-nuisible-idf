@@ -6,7 +6,7 @@
 // 2. FormSubmit (sans compte ; au premier envoi il envoie un e-mail d'activation à l'adresse, lien à cliquer une fois).
 // Si les deux échouent, les formulaires proposent la même demande déjà écrite sur WhatsApp ou par SMS (lienSecours).
 export const FORM_DESTINATION = 'contact@allonuisibleidf.fr'
-export const WEB3FORMS_KEY = '' // à remplir avec la clé reçue par e-mail (web3forms.com)
+export const WEB3FORMS_KEY = '951f7ec7-06dd-4751-9607-2abd5b97dba1' // clé publique du formulaire « Demandes de rappel Allo Nuisible IDF » (compte Web3Forms de l'utilisateur, créé le 06/12/2026)
 const FORMSUBMIT = `https://formsubmit.co/ajax/${FORM_DESTINATION}`
 const WEB3FORMS = 'https://api.web3forms.com/submit'
 
