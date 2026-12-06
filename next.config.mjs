@@ -26,7 +26,7 @@ const nextConfig = {
           { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
           // Politique de sécurité du contenu (06/12/2026, demande de l'utilisateur). Le site ne charge rien de l'extérieur :
           // scripts, styles, images, polices, vidéos et sons viennent tous du site. Seule exception : l'envoi des formulaires
-          // de rappel vers FormSubmit (lib/envoi-formulaire.ts). 'unsafe-inline' est nécessaire à Next.js (scripts et styles
+          // de rappel vers FormSubmit et Web3Forms (lib/envoi-formulaire.ts). 'unsafe-inline' est nécessaire à Next.js (scripts et styles
           // en ligne des pages statiques). Si on ajoute un jour une vidéo YouTube intégrée ou un outil de mesure, il faudra
           // l'autoriser ici (frame-src, script-src, connect-src).
           {
@@ -38,8 +38,8 @@ const nextConfig = {
               "img-src 'self' data: blob:",
               "media-src 'self' blob:",
               "font-src 'self' data:",
-              "connect-src 'self' https://formsubmit.co",
-              "form-action 'self' https://formsubmit.co",
+              "connect-src 'self' https://formsubmit.co https://api.web3forms.com",
+              "form-action 'self' https://formsubmit.co https://api.web3forms.com",
               "frame-src 'self'",
               "frame-ancestors 'self'",
               "base-uri 'self'",

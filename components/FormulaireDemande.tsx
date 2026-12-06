@@ -69,7 +69,7 @@ export default function FormulaireDemande() {
     setEnvoi('cours')
     const ok = await envoyerDemande({ origine: 'Formulaire de demande', nom: nom.trim(), telephone: tel.trim(), ville: ville.trim(), nuisible: nuisible || 'Je ne sais pas', message: message.trim(), page: chemin, piege })
     setEnvoi(ok ? 'ok' : '')
-    if (!ok) setErreur('L’envoi n’a pas abouti. Envoyez votre demande sur WhatsApp ou par SMS avec les boutons ci-dessous, ou appelez le 07 68 07 72 19.')
+    if (!ok) setErreur('Votre demande est prête. Dernière étape : envoyez-la sur WhatsApp ou par SMS avec les boutons ci-dessous (elle est déjà écrite), ou appelez le 07 68 07 72 19.')
   }
   function envoyer(par: 'wa' | 'sms') {
     const e = verifier()

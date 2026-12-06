@@ -88,7 +88,7 @@ export default function Contact() {
     })
     setEnvoi(false)
     if (ok) setSubmitted(true)
-    else setErreur('L’envoi n’a pas abouti. Envoyez votre demande en un geste, elle est déjà écrite :')
+    else setErreur('Votre demande est prête. Dernière étape : envoyez-la en un geste, elle est déjà écrite.')
   }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -244,7 +244,7 @@ export default function Contact() {
                   </div>
 
                   {erreur && <p role="alert" className="text-sm font-bold rounded-lg px-3 py-2 text-[#B8330D] bg-[#E8441A]/10">{erreur}</p>}
-                  {erreur.startsWith('L’envoi') && (
+                  {erreur.startsWith('Votre demande est prête') && (
                     <div className="grid grid-cols-2 gap-3">
                       {(['wa', 'sms'] as const).map((par) => (
                         <a key={par} href={lienSecours({ origine: 'Formulaire de contact', nom: `${formData.prenom} ${formData.nom}`.trim(), telephone: formData.telephone, ville: formData.ville, nuisible: formData.nuisible, message: formData.message }, par)}

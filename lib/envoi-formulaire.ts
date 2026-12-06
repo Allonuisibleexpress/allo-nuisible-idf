@@ -1,13 +1,17 @@
 // Envoi des demandes de rappel par e-mail (06/12/2026, demande de l'utilisateur : « je n'ai pas de formulaire de contact,
-// je dois manquer énormément de clients »). Service choisi par l'utilisateur : FormSubmit (gratuit, sans compte).
-// Au premier envoi, FormSubmit envoie un e-mail d'activation à l'adresse ci-dessous : il faut cliquer sur le lien.
-// Ensuite, on peut remplacer l'adresse par l'alias aléatoire fourni par FormSubmit (adresse masquée dans le site).
-// Adresse confirmée par l'utilisateur le 06/12/2026 : celle déjà affichée dans le pied de page (messagerie Hostinger).
+// je dois manquer énormément de clients »).
+// Adresse de réception confirmée par l'utilisateur : contact@allonuisibleidf.fr (messagerie Hostinger, déjà publique).
+// Deux services, essayés l'un après l'autre pour qu'une panne de l'un ne fasse perdre aucune demande :
+// 1. Web3Forms (clé d'accès ci-dessous, publique par conception : elle ne sert qu'à envoyer vers l'adresse du compte) ;
+// 2. FormSubmit (sans compte ; au premier envoi il envoie un e-mail d'activation à l'adresse, lien à cliquer une fois).
+// Si les deux échouent, les formulaires proposent la même demande déjà écrite sur WhatsApp ou par SMS (lienSecours).
 export const FORM_DESTINATION = 'contact@allonuisibleidf.fr'
-const ENDPOINT = `https://formsubmit.co/ajax/${FORM_DESTINATION}`
+export const WEB3FORMS_KEY = '' // à remplir avec la clé reçue par e-mail (web3forms.com)
+const FORMSUBMIT = `https://formsubmit.co/ajax/${FORM_DESTINATION}`
+const WEB3FORMS = 'https://api.web3forms.com/submit'
 
 export type Demande = {
-  origine: string // « Panneau de rappel », « Formulaire de demande », « Page contact »
+  origine: string // « Panneau de rappel », « Formulaire de demande », « Formulaire de contact »
   nom: string
   telephone: string
   ville?: string
@@ -19,12 +23,31 @@ export type Demande = {
   piege?: string // champ caché anti-robots, doit rester vide
 }
 
+// Envoi JSON avec 10 secondes d'attente au plus ; vrai si le service répond « success »
+async function poster(url: string, corps: Record<string, string>): Promise<boolean> {
+  const stop = new AbortController()
+  const minuterie = setTimeout(() => stop.abort(), 10000)
+  try {
+    const r = await fetch(url, {
+      signal: stop.signal,
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(corps),
+    })
+    if (!r.ok) return false
+    const j = await r.json().catch(() => ({}))
+    return String(j.success) === 'true'
+  } catch {
+    return false
+  } finally {
+    clearTimeout(minuterie)
+  }
+}
+
 export async function envoyerDemande(d: Demande): Promise<boolean> {
   if (d.piege) return true // robot : on fait semblant que tout va bien
-  const corps = {
-    _subject: `Demande de rappel : ${d.nuisible || 'nuisible'}${d.ville ? `, ${d.ville}` : ''} (${d.nom})`,
-    _template: 'table',
-    _captcha: 'false',
+  const sujet = `Demande de rappel : ${d.nuisible || 'nuisible'}${d.ville ? `, ${d.ville}` : ''} (${d.nom})`
+  const champs: Record<string, string> = {
     Origine: d.origine,
     Nom: d.nom,
     Téléphone: d.telephone,
@@ -35,28 +58,13 @@ export async function envoyerDemande(d: Demande): Promise<boolean> {
     Message: d.message || '',
     'Page du site': d.page ? `https://allonuisibleidf.fr${d.page}` : '',
   }
-  try {
-    // Pas plus de 12 secondes d'attente : au-delà, on propose le secours WhatsApp / SMS
-    const stop = new AbortController()
-    const minuterie = setTimeout(() => stop.abort(), 12000)
-    const r = await fetch(ENDPOINT, {
-      signal: stop.signal,
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(corps),
-    })
-    clearTimeout(minuterie)
-    if (!r.ok) return false
-    const j = await r.json().catch(() => ({}))
-    return String(j.success) === 'true'
-  } catch {
-    return false
-  }
+  if (WEB3FORMS_KEY && (await poster(WEB3FORMS, { access_key: WEB3FORMS_KEY, subject: sujet, from_name: 'Site allonuisibleidf.fr', ...champs }))) return true
+  return poster(FORMSUBMIT, { _subject: sujet, _template: 'table', _captcha: 'false', ...champs })
 }
 
 export const telValide = (t: string) => t.replace(/\D/g, '').length >= 10
 
-// Secours si l'envoi par e-mail échoue (service en panne) : la même demande, déjà écrite, sur WhatsApp ou par SMS.
+// Secours si l'envoi par e-mail échoue (services en panne) : la même demande, déjà écrite, sur WhatsApp ou par SMS.
 export function lienSecours(d: Demande, par: 'wa' | 'sms'): string {
   const t = encodeURIComponent([
     'Bonjour, je souhaite être rappelé.',
