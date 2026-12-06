@@ -33,13 +33,13 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 02/12 deratisation-obligatoire-reglement-sanitaire (Dératisation obligatoire : ce que dit le règlement sanitaire)
 - [x] 03/12 deratisation-combien-de-temps-resultat (Dératisation : combien de temps pour un résultat ?)
 - [x] 03/12 ultrasons-anti-rongeurs-efficaces (Ultrasons anti-rongeurs : est-ce efficace ?)
+- [x] 04/12 raticide-chien-chat-risques (Raticide et chien ou chat : les risques)
+- [x] 04/12 souris-dans-les-murs-cloisons (Souris dans les murs et les cloisons)
+- [x] 05/12 ou-poser-piege-a-souris (Où poser un piège à souris)
+- [x] 05/12 oeufs-de-cafards-ootheques-reconnaitre (Œufs de cafards (oothèques) : les reconnaître)
+- [x] 06/12 cafards-salle-de-bain-canalisations (Cafards dans la salle de bain et les canalisations)
+- [x] 06/12 cafards-remedes-maison-acide-borique-bicarbonate (Cafards : remèdes maison (acide borique, bicarbonate) ce qui marche ou pas)
 ## À faire (priorité haute)
-- [ ] Raticide et chien ou chat : les risques
-- [ ] Souris dans les murs et les cloisons
-- [ ] Où poser un piège à souris
-- [ ] Œufs de cafards (oothèques) : les reconnaître
-- [ ] Cafards dans la salle de bain et les canalisations
-- [ ] Cafards : remèdes maison (acide borique, bicarbonate) ce qui marche ou pas
 - [ ] Nid de guêpes ou de frelons : les reconnaître
 - [ ] Guêpes dans le coffre de volet roulant
 - [ ] Frelon asiatique : la loi de 2025, qui prévenir
