@@ -1,9 +1,10 @@
 // Accueil : toutes nos villes, département par département (29/11/2026, demande de l'utilisateur : maillage « dans tous les sens »,
 // pas seulement vers le 94). La page d'accueil, la plus forte du site, relie désormais chaque page ville dératisation et punaises
 // de lit de chaque département, et chaque page département. Les listes sont dans des <details> : visibles par Google, repliées
-// pour le visiteur.
+// pour le visiteur. 06/12/2026 : ajout des pages guêpes et frelons (refonte terminée), qui ne recevaient aucun lien de l'accueil.
 import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
 import { VILLES_PUNAISES } from '@/lib/villes-punaises'
+import { VILLES_FRELONS, frelonsIndexee } from '@/lib/villes-frelons'
 import { codePostal } from '@/lib/codes-postaux'
 
 const DEPS: { code: string; slug: string; nom: string; dans: string }[] = [
@@ -28,7 +29,7 @@ export default function VillesParDepartement() {
         <div className="text-center mb-10">
           <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Toute l’Île-de-France</p>
           <h2 className="text-3xl md:text-4xl font-black text-white mb-4 leading-tight">
-            Dératisation et punaises de lit : <span style={{ color: '#F0562A' }}>toutes nos villes</span>
+            Dératisation, punaises de lit, guêpes et frelons : <span style={{ color: '#F0562A' }}>toutes nos villes</span>
           </h2>
           <p className="text-white/60 max-w-2xl mx-auto">Paris, Hauts-de-Seine, Val-de-Marne et grande couronne : choisissez votre département, puis votre ville.</p>
         </div>
@@ -36,12 +37,13 @@ export default function VillesParDepartement() {
           {DEPS.map((d) => {
             const derat = tri(VILLES_DERATISATION.filter((v) => depDe(v.slug) === d.code))
             const pun = tri(VILLES_PUNAISES.filter((v) => depDe(v.slug) === d.code))
-            if (!derat.length && !pun.length) return null
+            const fr = tri(VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug) && depDe(v.slug) === d.code))
+            if (!derat.length && !pun.length && !fr.length) return null
             return (
               <details key={d.code} className="rounded-2xl p-5 group" style={{ background: 'rgba(255,255,255,0.025)', border: '1px solid rgba(255,255,255,0.08)' }}>
                 <summary className="cursor-pointer list-none flex items-center justify-between gap-3">
                   <span className="text-white font-black text-lg">{d.nom}</span>
-                  <span className="text-xs font-bold text-white/60">{derat.length + pun.length} pages ▾</span>
+                  <span className="text-xs font-bold text-white/60">{derat.length + pun.length + fr.length} pages ▾</span>
                 </summary>
                 <div className="mt-4 space-y-5 text-left">
                   {derat.length > 0 && (
@@ -64,6 +66,18 @@ export default function VillesParDepartement() {
                       <div className="flex flex-wrap gap-1.5">
                         {pun.map((v) => (
                           <a key={v.slug} href={`/punaises-de-lit/${v.slug}`} className="ln-puce">{v.nom}</a>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  {fr.length > 0 && (
+                    <div>
+                      <h3 className="text-sm font-black text-white mb-2">
+                        <a href={`/destruction-nid-frelon/${d.slug}`} className="underline underline-offset-4 decoration-white/30 hover:decoration-white">Nid de guêpes et de frelons {d.dans}</a>
+                      </h3>
+                      <div className="flex flex-wrap gap-1.5">
+                        {fr.map((v) => (
+                          <a key={v.slug} href={`/destruction-nid-frelon/${v.slug}`} className="ln-puce">{v.nom}</a>
                         ))}
                       </div>
                     </div>
