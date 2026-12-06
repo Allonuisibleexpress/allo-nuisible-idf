@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: SITE_NAME, locale: 'fr_FR', type: 'website' },
   // Validation du site sur Pinterest (compte « allonuisibleidf », 14/11/2026)
   // + validation du site dans Bing Webmaster Tools (06/12/2026) : ne pas retirer la balise msvalidate.01
-  other: { 'p:domain_verify': '7c61f4adfef92a829607ee102c4daebf', 'msvalidate.01': '6717DAF4DBF8048B75EAB8F410916B14' },
+  other: { 'p:domain_verify': '7c61f4adfef92a829607ee102c4daebf', 'msvalidate.01': '6717DAF4DBF8048B75EAB8F410916B14', 'trustpilot-one-time-domain-verification-id': 'e1534841-f3a1-4c39-be41-29577b4ae7c0' },
 }
 
 export default function RootLayout({
