@@ -138,6 +138,41 @@ export const PHOTOS_CHANTIERS = {
     alt: 'Gros nid de frelons asiatiques caché dans le feuillage d’un arbre',
     legende: 'Le nid de frelons asiatiques, caché dans le feuillage',
   },
+  vapeur16a: {
+    src: '/chantiers/vapeur-seche-paris-16-1.jpg',
+    alt: 'Buse de vapeur sèche dirigée sur une tête de lit en bois, contre les punaises de lit, à Paris 16e',
+    legende: 'La vapeur sèche sur la tête de lit en bois, sans produit chimique',
+  },
+  vapeur16b: {
+    src: '/chantiers/vapeur-seche-paris-16-2.jpg',
+    alt: 'Technicien traitant à la vapeur sèche le bas d’une tête de lit et le sommier à lattes, à Paris 16e',
+    legende: 'Le bas de la tête de lit et le sommier à lattes, traités à la vapeur',
+  },
+  vapeur16c: {
+    src: '/chantiers/vapeur-seche-paris-16-3.jpg',
+    alt: 'Tête de lit en bois posée sur le sommier, traitée lame par lame à la vapeur sèche',
+    legende: 'La tête de lit décollée du mur, traitée lame par lame',
+  },
+  vapeur16d: {
+    src: '/chantiers/vapeur-seche-paris-16-4.jpg',
+    alt: 'Générateur de vapeur sèche professionnel posé au sol d’une chambre',
+    legende: 'Le générateur de vapeur sèche, sans aucun produit',
+  },
+  souris11a: {
+    src: '/chantiers/souris-paris-11-1.jpg',
+    alt: 'Deux souris domestiques prises sur une plaque engluée jaune posée sur le carrelage, à Paris 11e',
+    legende: 'Plaque engluée posée contre le mur : les souris prises sur leur passage',
+  },
+  souris11b: {
+    src: '/chantiers/souris-paris-11-2.jpg',
+    alt: 'Souris domestique grise prise sur une plaque engluée, près d’un sachet d’appât',
+    legende: 'Une souris domestique prise près du sachet d’appât',
+  },
+  souris11c: {
+    src: '/chantiers/souris-paris-11-3.jpg',
+    alt: 'Souris capturée au bord d’une plaque engluée posée sur le carrelage',
+    legende: 'La troisième souris, au bord de la plaque',
+  },
   sourisGlu: {
     src: '/chantiers/souris-glu-gite.jpg',
     alt: 'Souris capturée sur une plaque de glu posée sur un plancher en bois',
@@ -259,9 +294,17 @@ export const MEDIAS_PIGEONS = { photos: ['balconEncombre', 'balcon'] as PhotoKey
 // (villes, départements, service, cryogénie), à la demande de l'utilisateur.
 export const VIDEO_CRYO_TETE_DE_LIT = { src: '/chantiers/cryogenie-tete-de-lit-paris-16-video.mp4', legende: 'Punaises de lit à Paris 16e : tout le logement traité par cryogénie, sans produit chimique ni biocide. Ici, la tête de lit en bois', banniere: true }
 export const ARTICLE_CRYO_TETE_DE_LIT = '/blog/cryogenie-tete-de-lit-punaises-de-lit-paris-16'
+// 06/12/2026 : punaises de lit traitées à la vapeur sèche à Paris 16e (tête de lit et sommier), sans produit chimique
+export const ARTICLE_VAPEUR_PARIS_16 = '/blog/vapeur-seche-punaises-de-lit-paris-16'
+// 06/12/2026 : trois souris capturées sur plaque engluée à Paris 11e (vidéo en tête de la page dératisation Paris 11e)
+export const CHANTIER_SOURIS_PARIS_11 = {
+  ville: 'paris-11',
+  article: '/blog/souris-plaque-engluee-paris-11',
+  video: { src: '/chantiers/souris-plaque-engluee-paris-11-video.mp4', legende: 'Paris 11e : trois souris domestiques capturées sur une plaque engluée posée sur leur passage', banniere: true, apercu: 4 },
+}
 
 // Vrais chantiers de punaises de lit, affichés sur la page de la ville où ils ont eu lieu (03/11/2026)
-export const CHANTIERS_PUNAISES_VILLE: Record<string, { titre: string; photos?: PhotoKey[]; video: { src: string; legende: string; banniere: boolean; apercu?: number }; article?: string }> = {
+export const CHANTIERS_PUNAISES_VILLE: Record<string, { titre: string; photos?: PhotoKey[]; video: { src: string; legende: string; banniere: boolean; apercu?: number }; autres?: { src: string; legende: string; banniere: boolean; apercu?: number }[]; article?: string }> = {
   creteil: {
     titre: 'Notre chantier à Créteil : punaises localisées dans les sommiers',
     photos: ['creteilLattes1'],
@@ -294,6 +337,8 @@ export const CHANTIERS_PUNAISES_VILLE: Record<string, { titre: string; photos?: 
     video: { src: '/chantiers/cryogenie-punaises-etablissement-enfants-champigny-sur-marne.mp4', legende: 'Champigny-sur-Marne (94) : établissement scolaire accueillant des enfants en bas âge, infesté de punaises de lit. Traitement sans produit chimique (cryogénie) sur les lits à barreaux, à Champigny-sur-Marne.', banniere: true, apercu: 6 },
   },
   'paris-16': {
+    autres: [{ src: '/chantiers/vapeur-seche-punaises-de-lit-paris-16-video.mp4', legende: 'Paris 16e : tête de lit en bois et sommier à lattes traités à la vapeur sèche, sans produit chimique ni biocide', banniere: true, apercu: 15 }],
+    article: '/blog/vapeur-seche-punaises-de-lit-paris-16',
     titre: 'Énorme infestation de punaises de lit à Paris 16e : la vidéo choc, punaises vivantes en gros plan du matelas au sommier',
     video: { src: '/chantiers/punaises-de-lit-paris-16-gros-plan-video.mp4', legende: 'Paris 16e (75016) : énorme infestation de punaises de lit. Punaises vivantes et gorgées de sang filmées en gros plan sur le matelas, puis traitement du matelas et du sommier, à Paris 16e.', banniere: true, apercu: 27.2 },
   },

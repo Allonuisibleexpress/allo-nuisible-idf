@@ -7,6 +7,25 @@ export const PUNAISES_VIDEOS_INTRO = 'Ces vidéos ont été tournées par nos te
 
 export const PUNAISES_VIDEOS: VideoDetaillee[] = [
   {
+    src: '/chantiers/vapeur-seche-punaises-de-lit-paris-16-video.mp4',
+    poster: '/chantiers/posters/vapeur-seche-punaises-de-lit-paris-16-video.jpg',
+    titre: 'Paris 16e : tête de lit et sommier traités à la vapeur sèche, sans produit chimique ni biocide',
+    lieu: 'Paris 16e (75)',
+    legende: 'Punaises de lit à Paris 16e : tête de lit en bois et sommier à lattes traités à la vapeur sèche, sans insecticide ni biocide',
+    texte: [
+      'Dans un appartement du **16e arrondissement**, les punaises de lit se cachaient dans la **tête de lit en bois** et le **sommier à lattes**. Notre technicien les a traités **à la vapeur sèche**, **sans aucun produit chimique, insecticide ni biocide**.',
+      'La buse passe **lentement, lame par lame et latte par latte**, puis sur le dos de la tête de lit, décollée du mur. La chaleur tue les punaises et leurs œufs au contact, puis la vapeur se dissipe : **aucun résidu, aucune odeur**. Deux passages inclus.',
+    ],
+    voit: [
+      'La buse de vapeur sur la **tête de lit en bois**, lame par lame',
+      'Le **sommier à lattes** traité latte par latte',
+      'Le **générateur de vapeur sèche**, sans aucun produit',
+    ],
+    lien: { href: '/blog/vapeur-seche-punaises-de-lit-paris-16', label: 'Lire le récit complet de l’intervention' },
+    duree: 64,
+    date: '2026-12-06T10:00:00+01:00',
+  },
+  {
     src: '/chantiers/cryogenie-tete-de-lit-paris-16-video.mp4',
     poster: '/chantiers/posters/cryogenie-tete-de-lit-paris-16-video.jpg',
     titre: 'Paris 16e : tout le logement traité par cryogénie, sans produits chimiques ni biocide',
@@ -179,9 +198,28 @@ export const PUNAISES_VIDEOS: VideoDetaillee[] = [
   },
 ]
 
-export const DERAT_VIDEOS_INTRO = 'Ces vidéos ont été tournées par nos techniciens sur un **vrai chantier de dératisation** à Maisons-Alfort (94) : un logement envahi par les déchets et par les rats, confié par une mairie. Pour chacune, voici ce que nous avons fait et ce que l’on voit à l’écran.'
+export const DERAT_VIDEOS_INTRO = 'Ces vidéos ont été tournées par nos techniciens sur de **vrais chantiers** : trois souris capturées sur une seule plaque à **Paris 11e**, et un logement de **Maisons-Alfort (94)** envahi par les déchets et par les rats, confié par une mairie. Pour chacune, voici ce que nous avons fait et ce que l’on voit à l’écran.'
 
 export const DERAT_VIDEOS: VideoDetaillee[] = [
+  {
+    src: '/chantiers/souris-plaque-engluee-paris-11-video.mp4',
+    poster: '/chantiers/posters/souris-plaque-engluee-paris-11-video.jpg',
+    titre: 'Paris 11e : trois souris capturées sur une seule plaque',
+    lieu: 'Paris 11e (75)',
+    legende: 'Paris 11e : trois souris domestiques capturées sur une plaque engluée posée sur leur passage',
+    texte: [
+      'Dans un logement du **11e arrondissement**, notre équipe a posé une **plaque engluée** au sol, **contre le mur**, sur le passage des souris, avec un **appât** pour les attirer. Au contrôle, **trois souris domestiques** étaient prises sur la même plaque.',
+      'Une souris reste en général à moins de **9 mètres** de son nid et suit toujours les mêmes trajets le long des murs (Université de Californie) : posée au bon endroit, une seule plaque suffit à capturer tout un petit groupe. Il reste ensuite à **boucher les entrées**.',
+    ],
+    voit: [
+      'La **plaque engluée** posée contre le mur, sur le carrelage',
+      'Les **trois souris** prises sur la même plaque',
+      'Le ramassage de la plaque, **avec des gants**',
+    ],
+    lien: { href: '/blog/souris-plaque-engluee-paris-11', label: 'Lire le récit complet de l’intervention' },
+    duree: 11.1,
+    date: '2026-12-06T10:00:00+01:00',
+  },
   {
     src: '/chantiers/diogene-avant-apres-maisons-alfort.mp4',
     poster: '/chantiers/posters/diogene-avant-apres-maisons-alfort.jpg',

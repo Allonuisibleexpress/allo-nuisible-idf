@@ -10,7 +10,7 @@ const fmt = (d: number) => (d < 10 ? d.toFixed(1).replace('.', ',') : String(Mat
 
 const NOMS: Record<string, string> = {
   creteil: 'Créteil', 'l-hay-les-roses': 'L’Haÿ-les-Roses', 'ivry-sur-seine': 'Ivry-sur-Seine', 'paris-1': 'Paris 1er',
-  vincennes: 'Vincennes', 'champigny-sur-marne': 'Champigny-sur-Marne', 'paris-16': 'Paris 16e', 'paris-12': 'Paris 12e', 'maisons-alfort': 'Maisons-Alfort',
+  vincennes: 'Vincennes', 'champigny-sur-marne': 'Champigny-sur-Marne', 'paris-16': 'Paris 16e', 'paris-11': 'Paris 11e', 'paris-12': 'Paris 12e', 'maisons-alfort': 'Maisons-Alfort',
 }
 
 // « de Saint-Maurice », « du Perreux-sur-Marne », « d’Alfortville », « des Lilas »

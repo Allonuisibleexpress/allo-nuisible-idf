@@ -50,7 +50,7 @@ import { existePage, depDeCode } from '@/lib/villes-famille'
 import DossierLocal from '@/components/DossierLocal'
 import { DOSSIERS_DERATISATION } from '@/lib/dossiers-deratisation'
 import VignettesChantier from '@/components/VignettesChantier'
-import { CHANTIER_DIOGENE } from '@/lib/photos-chantiers'
+import { CHANTIER_DIOGENE, CHANTIER_SOURIS_PARIS_11 } from '@/lib/photos-chantiers'
 import { refonteDerat } from '@/lib/refonte-deratisation'
 import { RefonteEssentiel, RefonteSignes, RefonteSoiMeme, RefonteLieux } from '@/components/RefonteEnrichi'
 import { RefonteSociete, RefonteQuartiers, RefonteIntervention, RefonteDeratiseur, RefonteMairie } from '@/components/RefonteDeratisation'
@@ -223,16 +223,27 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
           <VideosEnHaut videos={[...CHANTIER_DIOGENE.videos.filter((x) => !x.src.includes('avant-apres')), ...CHANTIER_DIOGENE.videos.filter((x) => x.src.includes('avant-apres'))]} titre={`Notre dernier chantier ${v.a} en vidéo`} lien={{ href: CHANTIER_DIOGENE.article, label: 'Lire le récit complet de l’intervention' }} />
         )}
         {/* Autres villes : le chantier filmé le plus proche (Maisons-Alfort), lieu et distance indiqués (19/11/2026) */}
-        {v.slug !== CHANTIER_DIOGENE.ville && (() => {
+        {/* 06/12/2026 : chantier filmé à Paris 11e (trois souris sur une plaque), en tête de la page Paris 11e */}
+        {v.slug === CHANTIER_SOURIS_PARIS_11.ville && (
+          <VideosEnHaut videos={[CHANTIER_SOURIS_PARIS_11.video, ...CHANTIER_DIOGENE.videos.filter((x) => !x.src.includes('avant-apres')).slice(0, 1)]} titre={`Notre chantier ${v.a} en vidéo`}
+            mentions={(() => { const d = distanceDe(v.slug, CHANTIER_DIOGENE.ville); return d ? { [CHANTIER_DIOGENE.videos.filter((x) => !x.src.includes('avant-apres'))[0].src]: mentionDistance({ ville: CHANTIER_DIOGENE.ville, distance: d }, v.nom) } : undefined })()}
+            lien={{ href: CHANTIER_SOURIS_PARIS_11.article, label: 'Lire le récit de l’intervention à Paris 11e' }} />
+        )}
+        {v.slug !== CHANTIER_DIOGENE.ville && v.slug !== CHANTIER_SOURIS_PARIS_11.ville && (() => {
           const d = distanceDe(v.slug, CHANTIER_DIOGENE.ville)
           if (d === null) return null
           // 20/11 : pas la vidéo avant/après du logement (demande de l'utilisateur), seulement les rats : ramassage + rats 2 jours après
-          const vids = CHANTIER_DIOGENE.videos.filter((x) => !x.src.includes('avant-apres')).slice(0, 2)
+          const vidsD = CHANTIER_DIOGENE.videos.filter((x) => !x.src.includes('avant-apres')).slice(0, 2)
           const m = mentionDistance({ ville: CHANTIER_DIOGENE.ville, distance: d }, v.nom)
+          // 06/12/2026 : à Paris, le chantier des souris du 11e passe en premier (plus proche)
+          const d11 = v.slug.startsWith('paris-') ? distanceDe(v.slug, CHANTIER_SOURIS_PARIS_11.ville) : null
+          const vids = d11 !== null ? [CHANTIER_SOURIS_PARIS_11.video, ...vidsD] : vidsD
+          const mentions: Record<string, string> = Object.fromEntries(vidsD.map((x) => [x.src, m]))
+          if (d11 !== null) mentions[CHANTIER_SOURIS_PARIS_11.video.src] = mentionDistance({ ville: CHANTIER_SOURIS_PARIS_11.ville, distance: d11 }, v.nom)
           return (
             <VideosEnHaut videos={vids} titre={r ? 'Dératisation : notre intervention en vidéo' : `Dératisation : notre intervention en vidéo près ${deVille(v.nom)}`}
-              intro={`Nous n’avons pas encore filmé d’intervention ${v.a}. Voici notre chantier filmé le plus proche, à Maisons-Alfort : la méthode est la même chez vous.`}
-              mentions={Object.fromEntries(vids.map((x) => [x.src, m]))} />
+              intro={d11 !== null ? `Nous n’avons pas encore filmé d’intervention ${v.a}. Voici nos chantiers filmés les plus proches, à Paris 11e et à Maisons-Alfort : la méthode est la même chez vous.` : `Nous n’avons pas encore filmé d’intervention ${v.a}. Voici notre chantier filmé le plus proche, à Maisons-Alfort : la méthode est la même chez vous.`}
+              mentions={mentions} />
           )
         })()}
 

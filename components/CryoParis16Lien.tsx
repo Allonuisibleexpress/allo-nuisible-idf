@@ -1,6 +1,6 @@
 // 04/12/2026 (demande de l'utilisateur) : chantier de Paris 16e, tout le logement traité par cryogénie, sans produits chimiques ni biocide.
 // Lien texte vers le récit, sur la page punaises de Paris 16e, les pages Paris et les communes voisines.
-import { ARTICLE_CRYO_TETE_DE_LIT } from '@/lib/photos-chantiers'
+import { ARTICLE_CRYO_TETE_DE_LIT, ARTICLE_VAPEUR_PARIS_16 } from '@/lib/photos-chantiers'
 
 export const VOISINES_PARIS_16 = ['boulogne-billancourt', 'neuilly-sur-seine', 'issy-les-moulineaux', 'levallois-perret', 'saint-cloud', 'suresnes', 'puteaux', 'sevres', 'courbevoie']
 
@@ -16,6 +16,12 @@ export default function CryoParis16Lien({ a, ici = false }: { a: string; ici?: b
         </p>
         <a href={ARTICLE_CRYO_TETE_DE_LIT} className="inline-block mt-4 font-bold underline underline-offset-2" style={{ color: '#F0562A' }}>
           Cryogénie à Paris 16e : le récit et la vidéo du traitement sans produit chimique
+        </a>
+        <p className="text-white/70 leading-relaxed mt-4">
+          Toujours dans le 16e, une tête de lit en bois et un sommier à lattes traités à la <strong className="text-white">vapeur sèche</strong>, lame par lame : là encore, <strong className="text-white">zéro produit chimique, zéro biocide</strong>.
+        </p>
+        <a href={ARTICLE_VAPEUR_PARIS_16} className="inline-block mt-2 font-bold underline underline-offset-2" style={{ color: '#F0562A' }}>
+          Vapeur sèche à Paris 16e : la vidéo du traitement sans produit chimique
         </a>
       </div>
     </section>

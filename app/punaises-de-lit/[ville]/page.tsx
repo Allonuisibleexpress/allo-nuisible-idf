@@ -204,7 +204,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
 
         {/* Vidéo du chantier dans cette ville, juste sous « En bref » (19/11/2026) */}
         {CHANTIERS_PUNAISES_VILLE[v.slug] && (
-          <VideosEnHaut videos={[CHANTIERS_PUNAISES_VILLE[v.slug].video, ...(CHANTIERS_PUNAISES_VILLE[v.slug].video.src === VIDEO_CRYO_TETE_DE_LIT.src ? [] : [VIDEO_CRYO_TETE_DE_LIT])]} titre={`Notre chantier ${v.a} en vidéo`}
+          <VideosEnHaut videos={[...(CHANTIERS_PUNAISES_VILLE[v.slug].autres ?? []), CHANTIERS_PUNAISES_VILLE[v.slug].video, ...(CHANTIERS_PUNAISES_VILLE[v.slug].video.src === VIDEO_CRYO_TETE_DE_LIT.src ? [] : [VIDEO_CRYO_TETE_DE_LIT])]} titre={`Notre chantier ${v.a} en vidéo`}
             mentions={v.slug === 'paris-16' ? undefined : (() => { const d = distanceDe(v.slug, 'paris-16'); return d ? { [VIDEO_CRYO_TETE_DE_LIT.src]: mentionDistance({ ville: 'paris-16', distance: d }, v.nom) } : undefined })()}
             lien={CHANTIERS_PUNAISES_VILLE[v.slug].article ? { href: CHANTIERS_PUNAISES_VILLE[v.slug].article!, label: 'Lire le récit de l’intervention' } : undefined} />
         )}

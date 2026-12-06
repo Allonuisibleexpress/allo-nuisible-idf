@@ -40,6 +40,222 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+  // ── 06/12/2026 (demande de l'utilisateur) : intervention filmée à la vapeur sèche à Paris 16e, sans produit chimique.
+  // Vidéo IMG_7503 (64 s) : tête de lit en bois et sommier à lattes traités à la vapeur sèche, son coupé, métadonnées retirées.
+  // Faits : ARS Île-de-France (vapeur sèche > 120 °C, linge 60 °C), ANSES (cachettes, résistances, cycle), stop-punaises.gouv.fr.
+  {
+    slug: 'vapeur-seche-punaises-de-lit-paris-16',
+    title: "Punaises de lit à Paris 16e : traitement à la vapeur sèche, zéro produit chimique, zéro biocide",
+    seoTitle: 'Vapeur sèche punaises de lit Paris 16e : vidéo',
+    description: "Paris 16e : tête de lit et sommier traités à la vapeur sèche contre les punaises de lit, sans insecticide ni biocide. La vidéo.",
+    date: '2026-12-06',
+    category: 'Punaises de lit',
+    readMin: 12,
+    tldr: "Dans un appartement du **16e arrondissement de Paris**, nous avons traité les **punaises de lit à la vapeur sèche**, **sans aucun produit chimique, insecticide ni biocide**. La vidéo montre la **tête de lit en bois** et le **sommier à lattes**, traités lame par lame et joint par joint : la chaleur de la vapeur tue les punaises et leurs œufs au contact, puis s'évapore. Rien n'est pulvérisé, rien ne reste sur le lit. L'ARS Île-de-France cite la vapeur sèche **à plus de 120 °C** parmi les méthodes qui détruisent les punaises et leurs œufs. À partir de 290 € TTC pour un studio, 2 passages inclus, garantie 1 an.",
+    service: { href: '/punaises-de-lit/paris-16', label: 'Punaises de lit à Paris 16e : notre page' },
+    videos: [
+      { src: '/chantiers/vapeur-seche-punaises-de-lit-paris-16-video.mp4', legende: 'Punaises de lit à Paris 16e : tête de lit en bois et sommier à lattes traités à la vapeur sèche, sans produit chimique ni biocide', banniere: true, apercu: 15 },
+    ],
+    photos: ['vapeur16a', 'vapeur16b', 'vapeur16c', 'vapeur16d'],
+    mediasEnHaut: true,
+    blocks: [
+      { t: 'p', x: "**Aucun insecticide, aucun produit chimique, aucun biocide** : dans cet appartement du **16e arrondissement de Paris**, les **punaises de lit** ont été traitées **uniquement par la chaleur**, avec un générateur de **vapeur sèche**. La vidéo ci-dessus a été tournée pendant l'intervention, sur les deux endroits où les punaises se cachaient au plus près de la personne qui dort : la **tête de lit en bois** et le **sommier à lattes**." },
+      { t: 'callout', tone: 'ok', title: 'En bref', x: "**Paris 16e**, appartement. **Vapeur sèche** sur la tête de lit, le cadre et chaque latte du sommier. **Zéro produit chimique, zéro insecticide, zéro biocide**, aucune odeur, aucun résidu. **Deux passages** inclus, garantie 1 an." },
+
+      { t: 'h2', x: "Traitement des punaises de lit sans produit chimique à Paris 16e : ce que montre la vidéo" },
+      { t: 'p', x: "La vidéo dure un peu plus d'une minute. Elle suit notre technicien du début à la fin du traitement du lit, **sans coupure sur le geste** :" },
+      { t: 'ul', items: [
+        "La buse de vapeur passée **lentement sur la tête de lit en bois**, lame par lame, du bas vers le haut. On voit la vapeur se déposer sur le bois, puis disparaître.",
+        "La tête de lit **décollée du mur et posée sur le sommier**, pour atteindre son dos et ses assemblages, là où les punaises se tiennent à l'abri de la lumière.",
+        "Le **sommier à lattes** traité latte par latte, avec une attention particulière aux **jonctions** entre les lattes et le cadre.",
+        "Le **générateur de vapeur sèche** posé au sol, relié à la buse par un long flexible : c'est lui qui produit la vapeur à très haute température.",
+      ] },
+      { t: 'p', x: "Le son a été retiré de la vidéo et toutes les données cachées du fichier (date, lieu, appareil) ont été supprimées. La bannière « Allo Nuisible IDF » est incrustée sur toutes nos vidéos de chantier, tournées par nos techniciens sur de vraies interventions." },
+
+      { t: 'h2', x: "Zéro produit chimique : comment la vapeur sèche tue les punaises de lit" },
+      { t: 'p', x: "Un générateur professionnel chauffe l'eau sous pression et produit une vapeur **très chaude et très peu chargée en eau** : c'est pour cela qu'on l'appelle « sèche ». Projetée au plus près des surfaces, elle porte la cachette à une température que ni la **punaise adulte**, ni la **larve**, ni l'**œuf** ne supportent. L'**ARS Île-de-France** cite le nettoyage à la **vapeur sèche à plus de 120 °C** parmi les méthodes qui détruisent les punaises de lit **et leurs œufs**." },
+      { t: 'p', x: "Le point essentiel, c'est qu'**aucune molécule n'est utilisée**. La vapeur n'est que de l'eau chauffée : elle tue au contact, puis se dissipe. Aucun insecticide n'est pulvérisé, aucune poudre n'est déposée, **aucun résidu** ne reste sur le bois, le matelas ou les draps. C'est ce que nous appelons notre **traitement écologique** des punaises de lit, au sens précis où nous l'employons : **sans produits chimiques ni biocide**." },
+      { t: 'callout', tone: 'ok', title: 'Sans produit chimique, sans biocide, sans odeur', x: "Pas d'insecticide, pas de fumigène, pas de poudre, pas d'odeur de produit. Après l'intervention, on aère, on remet des draps propres, et l'on peut **dormir dans son lit le soir même**." },
+      { t: 'p', x: "Il y a une seconde raison de choisir la chaleur. L'**ANSES** rappelle que les punaises de lit ont développé des **résistances** à plusieurs familles d'insecticides. La vapeur agit autrement : elle ne dépend pas de la sensibilité de l'insecte à un produit, et elle atteint aussi les **œufs** collés dans les fentes, que les produits atteignent mal." },
+
+      { t: 'h2', x: "Urgence punaises de lit : pourquoi la tête de lit et le sommier en premier" },
+      { t: 'p', x: "Les punaises de lit piquent la nuit, puis retournent se cacher **au plus près du lit**. Selon l'**ANSES**, elles se logent dans les fentes et recoins : coutures du matelas, **sommier**, cadre et **tête de lit**, plinthes, prises électriques. Une tête de lit en lames de bois et un sommier à lattes cumulent tout ce qu'elles recherchent : l'obscurité, des interstices de quelques millimètres, et la proximité immédiate de leur repas." },
+      { t: 'p', x: "Ce sont aussi les endroits que l'on inspecte le moins. On change les draps, on retourne le matelas, mais on ne démonte presque jamais la tête de lit et l'on regarde rarement sous les lattes. Un traitement qui oublie ces deux endroits laisse un foyer intact : les piqûres reprennent quelques jours plus tard. Sur ce chantier, c'est donc par là que notre technicien a commencé." },
+      { t: 'img', src: '/piqures/dejections-punaises-latte-sommier.jpg', alt: "Déjections de punaises de lit sur une latte de sommier", legende: "Les **points noirs** sur les lattes et les assemblages : ce sont des déjections de punaises de lit, le signe qu'il faut traiter chaque latte, une à une.", credit: "NY State IPM Program at Cornell University", licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Bed_Bug_Evidence.jpg' },
+
+      { t: 'h2', x: "Notre exterminateur de punaises de lit, étape par étape" },
+      { t: 'ol', items: [
+        "**Inspection à la lampe** : lit, tête de lit, sommier, matelas, tables de nuit et plinthes, pour repérer les foyers (punaises, déjections, mues, œufs).",
+        "**Préparation** : le linge de lit part en sacs fermés, à laver à 60 °C. Le lit est dégagé et la tête de lit écartée du mur.",
+        "**Tête de lit** : la buse passe lentement sur chaque lame, chaque joint et chaque rebord, puis sur le dos et les assemblages.",
+        "**Sommier à lattes** : chaque latte, ses deux extrémités et les fixations sur le cadre, là où les punaises s'agglutinent.",
+        "**Matelas** : coutures, passepoil, poignées et étiquettes, à la vapeur, sans le mouiller.",
+        "**Abords du lit** : plinthes, fentes du parquet, tables de nuit. Près des prises et des appareils électriques, on ne met jamais de vapeur.",
+        "**Second passage**, 10 à 15 jours plus tard, pour éliminer les punaises sorties des œufs entre-temps. Il est inclus dans le prix.",
+      ] },
+      { t: 'callout', tone: 'info', title: 'Le geste fait l’efficacité', x: "La vapeur perd très vite sa chaleur en s'éloignant de la buse. Le technicien passe donc **lentement, au contact du bois et du tissu**. Passer vite ne chauffe pas la cachette : c'est l'erreur la plus fréquente avec un nettoyeur vapeur ménager." },
+
+      { t: 'h2', x: "Vapeur sèche sur du bois : est-ce que ça abîme la tête de lit ?" },
+      { t: 'p', x: "La vapeur sèche contient **très peu d'eau**, mais pas zéro. Sur la vidéo, on voit le bois du sommier **foncer légèrement** à l'endroit où la buse vient de passer : c'est une fine humidité de surface, qui sèche en quelques minutes. Sur un bois brut ou huilé comme celui-ci, il n'y a aucun risque. Sur un **vernis ancien**, un **placage** ou un **bois ciré**, le technicien teste d'abord une petite zone cachée et adapte la vitesse de passage." },
+      { t: 'p', x: "Là où la vapeur n'est pas adaptée (prises électriques, appareils, électronique, matériaux qui craignent la chaleur), nous utilisons la **cryogénie**, qui est totalement sèche : de la neige carbonique à environ −78 °C. Les deux méthodes sont **sans produits chimiques ni biocide**, et elles se combinent très bien dans un même logement." },
+      { t: 'table', head: ["Critère", "Vapeur sèche", "Cryogénie", "Insecticide pulvérisé"], rows: [
+        ["Produit chimique ou biocide", "Aucun", "Aucun", "Oui"],
+        ["Principe", "Chaleur (plus de 120 °C, ARS)", "Froid (environ −78 °C)", "Molécule insecticide"],
+        ["Action sur les œufs", "Oui, au contact", "Oui, au contact", "Variable selon le produit"],
+        ["Humidité", "Très faible, sèche vite", "Aucune", "Selon la formulation"],
+        ["Idéal pour", "Matelas, tissus, bois brut, sommiers", "Lattes, cadres, prises, électronique", "Fortes infestations"],
+        ["Effet qui dure après le passage", "Non, d'où le second passage", "Non, d'où le second passage", "Oui, quelques semaines"],
+      ] },
+
+      { t: 'h2', x: "Pourquoi deux passages, même sans produit" },
+      { t: 'p', x: "La vapeur tue ce qu'elle touche, mais elle ne laisse aucun effet après le passage. Or, d'après l'ANSES, l'œuf de punaise de lit éclot en **une à deux semaines** selon la température, et la larve passe par **cinq stades** avant de devenir adulte, chacun après un repas de sang. Un œuf resté dans une fente non atteinte peut éclore après le premier passage. Le **second passage**, 10 à 15 jours plus tard, élimine ces jeunes punaises avant qu'elles ne pondent à leur tour." },
+      { t: 'cycle' },
+
+      { t: 'h2', x: "Ce que vous pouvez faire avant notre arrivée" },
+      { t: 'ul', items: [
+        "**Laver le linge à 60 °C minimum** (draps, housses, pyjamas) ou le passer au **sèche-linge** au moins 30 minutes, comme le recommande stop-punaises.gouv.fr.",
+        "**Mettre en sacs fermés** ce qui sort de la chambre, pour ne pas disperser les punaises dans les autres pièces.",
+        "**Ne pas pulvériser d'insecticide du commerce** ni de fumigène : les punaises se dispersent et le traitement devient plus long.",
+        "**Ne pas jeter le matelas** à la hâte : il se traite très bien à la vapeur. Voir [faut-il jeter son matelas ?](/blog/punaises-de-lit-faut-il-jeter-son-matelas).",
+        "**Garder les preuves** : photos des piqûres, des points noirs ou d'un insecte. Une photo envoyée sur WhatsApp nous permet souvent de confirmer qu'il s'agit bien de punaises de lit.",
+      ] },
+      { t: 'p', x: "Un doute sur les piqûres ? Voir [reconnaître les piqûres de punaises de lit](/blog/piqures-de-punaises-de-lit)." },
+
+      { t: 'h2', x: "La société de traitement des punaises de lit qui intervient dans tout le 16e" },
+      { t: 'p', x: "Allo Nuisible IDF intervient dans **tout le 16e arrondissement** (Auteuil, Passy, Chaillot, la Muette, Porte Dauphine) et dans tout Paris, sur **devis gratuit**. Notre **exterminateur de punaises de lit** se déplace avec le générateur de **vapeur sèche** et la lance de **cryogénie**, et choisit la méthode selon les meubles, les matériaux et l'importance de l'infestation. Nos techniciens sont certifiés Certibiocide. **Véhicule discret sur simple demande.**" },
+      { t: 'p', x: "Tout sur notre page [punaises de lit à Paris 16e](/punaises-de-lit/paris-16), où nous avons aussi filmé une énorme infestation du matelas au sommier. Dans le même arrondissement, nous avons traité **tout un logement par cryogénie** : voir [la tête de lit traitée par le froid à Paris 16e](/blog/cryogenie-tete-de-lit-punaises-de-lit-paris-16)." },
+
+      { t: 'h2', x: "Traitement écologique des punaises de lit : vapeur ou cryogénie ?" },
+      { t: 'p', x: "Les deux sont **sans produits chimiques ni biocide**. La **vapeur sèche** est redoutable sur les **textiles**, les **matelas**, les **sommiers tapissiers**, les **canapés** et le **bois brut** comme sur ce chantier. La **cryogénie** est plus précise et totalement sèche : idéale pour les **lattes**, les **cadres métalliques**, les **fentes fines** et les **abords des prises**. Dans un logement entier, nous combinons souvent les deux. Pour comparer : [la vapeur sèche, ses forces et ses limites](/blog/vapeur-seche-punaises-de-lit), [le froid tue-t-il les punaises de lit ?](/blog/cryogenie-punaises-de-lit) et [les méthodes sans insecticide](/blog/punaises-de-lit-sans-insecticide)." },
+      { t: 'p', x: "Nos pages de service : [traitements sans produit chimique](/services/traitements-sans-produit-chimique), [cryogénie et vapeur contre les punaises de lit](/services/cryogenie-punaises-de-lit) et [traitement des punaises de lit en Île-de-France](/services/punaises-de-lit)." },
+
+      { t: 'h2', x: "Prix du traitement à la vapeur sèche à Paris" },
+      { t: 'p', x: "Le traitement des punaises de lit **sans produit chimique** (vapeur sèche, cryogénie ou les deux) commence à **290 € TTC pour un studio**, **deux passages inclus**, **garantie 1 an**. Le devis est gratuit et le prix est fixé avant l'intervention. Voir [nos tarifs punaises de lit](/tarifs/punaises-de-lit)." },
+
+      { t: 'h2', x: "Vapeur sèche contre les punaises de lit près du 16e" },
+      { t: 'p', x: "Même méthode, même équipe dans les arrondissements et les communes voisines : punaises de lit à [Paris 15e](/punaises-de-lit/paris-15), [Paris 17e](/punaises-de-lit/paris-17), [Paris 8e](/punaises-de-lit/paris-8), [Paris 7e](/punaises-de-lit/paris-7), [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine), [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux) et [Levallois-Perret](/punaises-de-lit/levallois-perret). Toutes nos villes à Paris : [punaises de lit à Paris](/punaises-de-lit/paris)." },
+      { t: 'p', x: "Toutes nos vidéos de chantier sont réunies sur la page [nos interventions](/nos-interventions)." },
+    ],
+    faq: [
+      { q: "La vapeur sèche est-elle vraiment sans produit chimique ?", a: "Oui. Le générateur ne produit que de la vapeur d'eau à très haute température. Aucun insecticide ni biocide n'est utilisé, et rien ne reste sur le lit après le passage." },
+      { q: "La vapeur sèche tue-t-elle les œufs de punaises de lit ?", a: "Oui, au contact. L'ARS Île-de-France cite la vapeur sèche à plus de 120 °C parmi les méthodes qui détruisent les punaises et leurs œufs. Les œufs cachés dans une fente non atteinte sont éliminés au second passage." },
+      { q: "La vapeur abîme-t-elle une tête de lit en bois ?", a: "Pas un bois brut ou huilé : la fine humidité de surface sèche en quelques minutes. Sur un vernis ancien ou un placage, le technicien teste d'abord une petite zone et adapte son geste." },
+      { q: "Peut-on dormir dans son lit le soir même ?", a: "Oui, après avoir aéré la chambre et remis des draps propres lavés à 60 °C : la vapeur ne laisse ni produit ni odeur." },
+      { q: "Pourquoi deux passages avec la vapeur ?", a: "La vapeur n'a aucun effet après le passage. Les œufs restés dans une fente éclosent en une à deux semaines (ANSES) : le second passage, 10 à 15 jours plus tard, élimine ces jeunes punaises." },
+      { q: "Vapeur sèche ou cryogénie, que choisir ?", a: "Les deux sont sans produit chimique ni biocide. La vapeur est idéale sur les textiles, les matelas et le bois brut ; la cryogénie, sèche, sur les lattes fines, les cadres métalliques et près des prises. Nous combinons souvent les deux." },
+      { q: "Combien coûte le traitement à la vapeur sèche ?", a: "À partir de 290 € TTC pour un studio, deux passages inclus, garantie 1 an. Devis gratuit avant l'intervention." },
+      { q: "Intervenez-vous en urgence dans le 16e arrondissement ?", a: "Oui, dans tout le 16e et dans tout Paris. Appelez le 07 68 07 72 19 ou envoyez une photo sur WhatsApp." },
+    ],
+    sources: [
+      { label: 'ARS Île-de-France, punaises de lit', url: 'https://www.iledefrance.ars.sante.fr/punaises-de-lit-en-ile-de-france-prevention-piqures-et-traitements' },
+      { label: 'ANSES, les punaises de lit en 13 questions', url: 'https://www.anses.fr/fr/content/les-punaises-de-lit-en-13-questions' },
+      { label: 'Gouvernement, stop-punaises.gouv.fr', url: 'https://stop-punaises.gouv.fr/' },
+    ],
+    cta: { title: 'Des punaises de lit à traiter sans produit chimique ?', text: "Vapeur sèche et cryogénie, sans insecticide ni biocide, à Paris 16e et dans toute l'Île-de-France. 2 passages inclus, à partir de 290 € TTC, garantie 1 an." },
+  },
+  // ── 06/12/2026 (demande de l'utilisateur) : trois souris capturées sur plaque engluée à Paris 11e, vidéo IMG_0424 (11 s).
+  // Choix de l'utilisateur : article honnête. La plaque porte deux sachets d'appât rodenticide anticoagulant : on ne dit PAS
+  // « sans biocide ». Espèce : souris domestiques (pas des mulots). Marque de l'appât non citée. Son coupé, métadonnées retirées.
+  // Faits : UC IPM Pest Notes House Mouse (07/2025), CDC (Trap Up, nettoyage), pas d'autre source.
+  {
+    slug: 'souris-plaque-engluee-paris-11',
+    title: "Souris à Paris 11e : trois souris capturées en une seule plaque, l'intervention en vidéo",
+    seoTitle: 'Souris à Paris 11e : 3 souris capturées, la vidéo',
+    description: "Paris 11e : trois souris domestiques prises sur une plaque engluée posée sur leur passage. L'intervention en vidéo et nos conseils.",
+    date: '2026-12-06',
+    category: 'Rongeurs',
+    readMin: 11,
+    tldr: "À **Paris 11e**, nous sommes intervenus à deux techniciens pour des **souris** dans un logement. Une **plaque engluée** a été posée sur leur passage, au sol, le long du mur, avec deux sachets d'**appât** pour les attirer. Résultat : **trois souris domestiques capturées** sur la même plaque, comme le montre la vidéo. Une souris reste en général à moins de 9 mètres de son nid (Université de Californie, UC IPM) : quand trois sont prises au même endroit, c'est que la plaque était exactement sur leur trajet. Il reste ensuite à boucher les entrées pour que d'autres ne prennent pas leur place.",
+    service: { href: '/deratisation/paris-11', label: 'Dératisation à Paris 11e : notre page' },
+    videos: [
+      { src: '/chantiers/souris-plaque-engluee-paris-11-video.mp4', legende: 'Paris 11e : trois souris domestiques capturées sur une plaque engluée posée sur leur passage', banniere: true, apercu: 4 },
+    ],
+    photos: ['souris11a', 'souris11b', 'souris11c'],
+    mediasEnHaut: true,
+    blocks: [
+      { t: 'p', x: "**Trois souris sur une seule plaque.** Dans ce logement du **11e arrondissement de Paris**, notre équipe a posé une **plaque engluée** sur le passage des souris. Au contrôle, **trois souris domestiques** y étaient prises. La vidéo, tournée par nos techniciens au moment du ramassage, montre la plaque, les trois souris et les sachets d'appât posés dessus pour les attirer." },
+      { t: 'callout', tone: 'info', title: 'En bref', x: "**Paris 11e**, logement. **Plaque engluée** au sol, le long du mur, sur le trajet des souris, avec un **appât** pour les attirer. **Trois souris domestiques capturées** sur la même plaque. Ensuite : **recherche et colmatage des entrées**, pour que d'autres ne prennent pas leur place." },
+
+      { t: 'h2', x: "Urgence souris à Paris 11e : ce que montre la vidéo" },
+      { t: 'p', x: "La vidéo dure une dizaine de secondes. On y voit :" },
+      { t: 'ul', items: [
+        "Une **plaque engluée jaune**, posée à même le carrelage, contre le mur.",
+        "**Trois souris grises**, prises à différents endroits de la plaque : l'une près du bord, deux près des sachets d'appât.",
+        "Deux **sachets d'appât** (des sachets rouges) posés sur la glu : ils attirent les souris sur la plaque.",
+        "Notre technicien, **ganté**, qui soulève la plaque pour la retirer.",
+      ] },
+      { t: 'p', x: "Le son de la vidéo a été coupé et toutes les données cachées du fichier (date, lieu, appareil) ont été supprimées. La bannière « Allo Nuisible IDF » est incrustée sur toutes nos vidéos de chantier, tournées par nos techniciens sur de vraies interventions." },
+
+      { t: 'h2', x: "Souris ou mulots ? Ce sont bien des souris domestiques" },
+      { t: 'p', x: "Sur le moment, on pense parfois à des mulots, parce que les trois rongeurs sont petits. Mais la **souris domestique** (*Mus musculus*) se reconnaît à son **pelage gris-brun uniforme**, son **ventre à peine plus clair**, ses **grandes oreilles** et sa **longue queue fine**, presque aussi longue que le corps. Le **mulot**, lui, a le dos **brun-roux**, le ventre **nettement blanc**, de **gros yeux saillants** et vit surtout dehors, dans les jardins et les bois. En plein 11e arrondissement, dans un logement, il s'agit presque toujours de souris domestiques." },
+      { t: 'p', x: "Pas sûr de ce qui court chez vous ? Les crottes donnent la réponse : voir [crottes de rat ou de souris, les reconnaître](/blog/crottes-de-rat-ou-de-souris-reconnaitre) et [rat ou souris, comment les reconnaître](/blog/rat-ou-souris-comment-reconnaitre)." },
+      { t: 'img', src: '/blog/souris-domestique-sol.jpg', alt: "Souris domestique grise vue de dessus sur un sol en béton", legende: "La **souris domestique** : 7 à 10 cm sans la queue, pelage gris uniforme, grandes oreilles. Elle reste en général à moins de 9 mètres de son nid (UC IPM).", credit: 'Ahunt', licence: 'CC0', page: 'https://commons.wikimedia.org/wiki/File:House_mouse_(Mus_musculus)_2732.jpg' },
+
+      { t: 'h2', x: "Pourquoi trois souris sur la même plaque" },
+      { t: 'p', x: "Une souris ne traverse pas un logement au hasard. Selon l'Université de Californie (**UC IPM**), elle s'aventure rarement à **plus de 9 mètres** de son nid, elle est surtout active **la nuit** et suit **toujours les mêmes trajets**, le long des murs. Le CDC (Centres américains de prévention des maladies) le confirme : les rongeurs se déplacent **le long des murs et des objets**, parce qu'ils s'y sentent à l'abri." },
+      { t: 'p', x: "Une plaque posée **pile sur ce trajet**, contre le mur, est donc empruntée par toutes les souris du même nid. Trois prises au même endroit, ce n'est pas de la chance : c'est le signe que l'emplacement était le bon, et qu'il y avait **un petit groupe** installé à proximité. Pour savoir où poser un piège chez vous : [où poser un piège à souris](/blog/ou-poser-piege-a-souris)." },
+
+      { t: 'h2', x: "Plaque engluée et appât : ce que nous avons posé, en toute transparence" },
+      { t: 'p', x: "Nous préférons être clairs : sur ce chantier, la plaque engluée a été posée **avec deux sachets d'appât rodenticide** (on les voit sur la vidéo). L'appât sert à **attirer** les souris sur la plaque. Ce n'est donc **pas** un traitement sans biocide : un rodenticide est un produit biocide, réservé à un usage encadré." },
+      { t: 'p', x: "Ces appâts sont des **anticoagulants** : ils agissent en plusieurs jours, et leur usage est encadré pour protéger les enfants, les animaux domestiques et la faune. Nos techniciens sont **certifiés Certibiocide** : ils manipulent ces produits avec des **gants** et les retirent avec la plaque en fin d'intervention." },
+      { t: 'callout', tone: 'warn', title: 'À ne pas faire chez soi', x: "Ne posez pas d'appât rodenticide à découvert dans un logement où vivent des enfants ou des animaux. Si un enfant ou un animal en a avalé, appelez **immédiatement un centre antipoison** (ou le 15) en gardant l'emballage." },
+      { t: 'p', x: "Vous souhaitez une solution **sans aucun produit** ? C'est possible : pièges mécaniques seuls, pièges multicaptures et colmatage. Voir notre [dératisation écologique, sans raticide](/services/deratisation-ecologique) et [la dératisation sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats)." },
+
+      { t: 'h2', x: "La plaque engluée : quand l'utiliser, et ses limites" },
+      { t: 'p', x: "La plaque engluée a un avantage simple : elle **capture et garde** la souris, sans qu'elle meure cachée dans une cloison (et sans l'odeur qui va avec). Elle permet aussi de **voir combien** de souris circulent et **par où**. Ses limites sont réelles, et nous préférons les dire :" },
+      { t: 'ul', items: [
+        "Le **CDC déconseille** les plaques de glu au grand public : une souris prise de panique urine et défèque, ce qui augmente le risque de contamination.",
+        "Une plaque doit être **contrôlée très souvent** et retirée dès qu'une capture a eu lieu : c'est notre règle, et c'est pour cela qu'elle est posée et ramassée par un technicien.",
+        "Elle ne règle **pas l'origine** : si les entrées restent ouvertes, d'autres souris viendront.",
+        "Elle se pose **hors de portée** des enfants, des chats et des chiens, qui pourraient s'y coller.",
+      ] },
+      { t: 'p', x: "D'autres exemples de plaques sur nos chantiers : [une souris capturée dans un gîte en location](/blog/souris-piege-glu-gite-location) et [trois petits rongeurs pris le long d'un mur](/blog/trois-rongeurs-captures-plaques-glu)." },
+
+      { t: 'h2', x: "Après la capture : le traitement complet par notre société de dératisation" },
+      { t: 'ol', items: [
+        "**Ramassage** : la plaque et les souris sont retirées avec des gants, mises en sac fermé, puis jetées.",
+        "**Nettoyage** : le CDC conseille de **ne pas balayer ni aspirer à sec** les crottes et l'urine, mais d'aérer, d'humidifier avec un désinfectant, puis d'essuyer avec des gants.",
+        "**Recherche des entrées** : passages de tuyaux sous l'évier, gaines techniques, arrière de la cuisine, bas de portes, trappes. Selon l'UC IPM, une souris passe sous un jour d'environ **6 mm** de haut.",
+        "**Colmatage** : grillage métallique ou laine d'acier, puis mortier ou mastic. La mousse expansive seule ne tient pas, les souris la rongent.",
+        "**Contrôle** : nouvelle visite pour vérifier qu'il n'y a plus de nouvelles crottes ni de traces.",
+      ] },
+      { t: 'p', x: "Dans un immeuble parisien, les souris viennent souvent des **caves**, d'un **commerce du rez-de-chaussée** ou d'un logement voisin : elles montent par les gaines et les colonnes. Voir [par où entrent les souris](/blog/souris-par-ou-entrent-elles) et [des souris dans les murs et les cloisons](/blog/souris-dans-les-murs-cloisons)." },
+
+      { t: 'h2', x: "Les signes qui doivent vous alerter" },
+      { t: 'ul', items: [
+        "Des **crottes** noires de 3 à 6 mm, en forme de grain de riz, sous l'évier, dans les placards ou derrière la cuisinière.",
+        "Des **emballages grignotés** : pâtes, riz, céréales, croquettes.",
+        "Des **grattements** la nuit dans les cloisons, le faux plafond ou derrière les meubles de cuisine.",
+        "Une **odeur musquée**, d'urine, dans un placard fermé.",
+        "Des **traces de passage** grasses le long des plinthes.",
+      ] },
+      { t: 'p', x: "Si vous voyez ces signes dans la cuisine, lisez [souris dans la cuisine, que faire ?](/blog/souris-dans-la-cuisine-que-faire)." },
+
+      { t: 'h2', x: "Exterminateur de souris à Paris 11e : notre zone d'intervention" },
+      { t: 'p', x: "Allo Nuisible IDF intervient dans **tout le 11e arrondissement** (Folie-Méricourt, Saint-Ambroise, Roquette, Sainte-Marguerite, d'Oberkampf à la Bastille) et dans tout Paris, sur **devis gratuit**, à deux techniciens quand c'est nécessaire. **Véhicule discret sur simple demande.** Notre page dédiée : [dératisation à Paris 11e](/deratisation/paris-11)." },
+      { t: 'p', x: "Près du 11e, nous traitons aussi les rats et souris à [Paris 10e](/deratisation/paris-10), [Paris 12e](/deratisation/paris-12), [Paris 20e](/deratisation/paris-20), [Paris 3e](/deratisation/paris-3) et [Paris 4e](/deratisation/paris-4). Pour les souris : [souris à Paris 12e](/souris/paris-12) et [souris à Paris](/souris/paris). Toutes nos pages : [dératisation à Paris](/deratisation/paris)." },
+
+      { t: 'h2', x: "Prix d'une intervention contre les souris à Paris" },
+      { t: 'p', x: "Une intervention contre les souris dans un appartement commence à **120 € TTC** (pièges ou postes sécurisés, selon le logement). Le devis est gratuit et le prix est fixé avant l'intervention. Voir [nos tarifs de dératisation](/tarifs/deratisation) et notre service [dératisation en Île-de-France](/services/deratisation)." },
+      { t: 'p', x: "Toutes nos vidéos de chantier sont réunies sur la page [nos interventions](/nos-interventions)." },
+    ],
+    faq: [
+      { q: "Était-ce des mulots ou des souris ?", a: "Des souris domestiques : pelage gris-brun uniforme, ventre à peine plus clair, grandes oreilles, longue queue fine. Le mulot a le dos brun-roux, le ventre nettement blanc et vit surtout dehors." },
+      { q: "Pourquoi trois souris sur la même plaque ?", a: "Une souris reste en général à moins de 9 mètres de son nid et suit toujours les mêmes trajets le long des murs (UC IPM, CDC). Une plaque posée sur ce trajet est empruntée par toutes les souris du même nid." },
+      { q: "Ce traitement est-il sans biocide ?", a: "Non. Sur ce chantier, deux sachets d'appât rodenticide étaient posés sur la plaque pour attirer les souris. Si vous voulez une solution sans aucun produit, nous proposons pièges mécaniques, multicaptures et colmatage." },
+      { q: "Les plaques de glu sont-elles une bonne idée chez soi ?", a: "Le CDC les déconseille au grand public : une souris prise de panique urine, ce qui augmente le risque de contamination. Posées par un professionnel, elles sont contrôlées souvent et retirées dès la capture." },
+      { q: "Faut-il boucher les trous après la capture ?", a: "Oui, sinon d'autres souris prennent la place. Une souris passe sous un jour d'environ 6 mm (UC IPM) : grillage métallique ou laine d'acier, puis mortier ou mastic." },
+      { q: "Comment nettoyer après des souris ?", a: "Ne balayez pas et n'aspirez pas à sec. Le CDC conseille d'aérer, d'humidifier les crottes avec un désinfectant, puis de les essuyer avec des gants." },
+      { q: "Combien coûte une intervention contre les souris à Paris ?", a: "À partir de 120 € TTC pour un appartement. Devis gratuit, prix fixé avant l'intervention." },
+      { q: "Intervenez-vous en urgence dans le 11e arrondissement ?", a: "Oui, dans tout le 11e et dans tout Paris. Appelez le 07 68 07 72 19 ou envoyez une photo sur WhatsApp." },
+    ],
+    sources: [
+      { label: 'Université de Californie, UC IPM : Pest Notes House Mouse (juillet 2025)', url: 'https://ipm.ucanr.edu/PMG/PESTNOTES/pn7483.html' },
+      { label: 'CDC, How to Trap Up to Remove Rodents (avril 2024)', url: 'https://www.cdc.gov/healthy-pets/rodent-control/trap-up.html' },
+      { label: 'CDC, nettoyer après des rongeurs', url: 'https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html' },
+    ],
+    cta: { title: 'Des souris chez vous à Paris ?', text: "Plaques, pièges ou postes sécurisés posés sur leurs passages, puis colmatage des entrées. Dans tout Paris et en Île-de-France, à partir de 120 € TTC, devis gratuit." },
+  },
   // ── Blog quotidien (tâche planifiée) du 05/12/2026 : 2 sujets de maquettes/outils/blog-a-faire.md.
   // Faits vérifiés le 05/12 : UC IPM Pest Notes House Mouse (07/2025) et Cockroaches (12/2019), CDC (Trap Up, 04/2024 ; nettoyage),
   // EPA (Options for Dealing With Rodent Infestations, 09/2026), Wikipédia (Mousetrap, Mus musculus, German/American/Oriental cockroach, Blatte germanique, Ootheca).
@@ -75,7 +291,7 @@ export const ARTICLES: Article[] = [
         "**Sur les rebords et les étagères** où des crottes ont été trouvées : l'UC IPM rappelle que la souris est une excellente grimpeuse, capable de monter sur toute surface verticale rugueuse et de courir le long des câbles.",
         "**À l'endroit exact où se trouvent les crottes les plus fraîches** : c'est le meilleur indicateur d'un passage actif (UC IPM).",
       ] },
-      { t: 'p', x: "Pas sûr qu'il s'agisse de souris ? Les crottes donnent la réponse en quelques secondes : voyez notre guide [crottes de rat ou de souris, les reconnaître](/blog/crottes-de-rat-ou-de-souris-reconnaitre). Et si vous ne savez pas par où elles entrent, lisez [par où entrent les souris](/blog/souris-par-ou-entrent-elles) avant de choisir vos emplacements." },
+      { t: 'p', x: "Un exemple en vidéo : à Paris 11e, [trois souris prises sur une seule plaque](/blog/souris-plaque-engluee-paris-11) posée contre le mur, sur leur trajet. Pas sûr qu'il s'agisse de souris ? Les crottes donnent la réponse en quelques secondes : voyez notre guide [crottes de rat ou de souris, les reconnaître](/blog/crottes-de-rat-ou-de-souris-reconnaitre). Et si vous ne savez pas par où elles entrent, lisez [par où entrent les souris](/blog/souris-par-ou-entrent-elles) avant de choisir vos emplacements." },
       { t: 'img', src: '/blog/crottes-souris-placard.jpg', alt: "Crottes de souris dans le fond d'un placard", legende: "Des **crottes de souris au fond d'un placard**, au pied d'une cloison : c'est exactement là qu'il faut poser le piège, contre le mur.", credit: 'NY State IPM Program at Cornell University', licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:House_Mouse_Droppings_(10069590893).jpg' },
 
       { t: 'h2', x: "Dans quel sens poser une tapette ? La position en « T »" },
@@ -2511,6 +2727,7 @@ export const ARTICLES: Article[] = [
       ] },
       { t: 'h2', x: "Notre intervention" },
       { t: 'p', x: "Nous repérons les passages et les entrées, posons des **postes d'appâtage sécurisés** (la méthode la plus courante) ou des **pièges**, et proposons une méthode **sans raticide** si vous préférez. Puis nous **rebouchons les accès** et revenons contrôler. Dès **120 € TTC**, garantie 1 an. Voir [notre dératisation](/services/deratisation), [la dératisation sans raticide](/services/deratisation-ecologique) et [le prix](/tarifs/deratisation)." },
+      { t: 'p', x: "Un chantier filmé à Paris : [trois souris capturées sur une seule plaque dans le 11e](/blog/souris-plaque-engluee-paris-11)." },
     ],
     faq: [
       { q: "Une souris dans la cuisine, est-ce qu'il y en a d'autres ?", a: "Souvent oui : la souris grise se reproduit toute l'année, avec 5 à 12 petits par portée en général (Wikipédia)." },
@@ -5227,6 +5444,7 @@ export const ARTICLES: Article[] = [
       { t: 'p', x: "Découvrez notre [traitement des punaises de lit](/services/punaises-de-lit). Nous intervenons partout en Île-de-France, par exemple à [Paris](/zones/paris), [Vincennes](/punaises-de-lit/vincennes), [Saint-Mandé](/punaises-de-lit/saint-mande) ou [Ivry-sur-Seine](/zones/val-de-marne/ivry-sur-seine)." },
       { t: 'p', x: "Nous traitons aussi les punaises de lit sans produit à [Bry-sur-Marne](/punaises-de-lit/bry-sur-marne) et au [Perreux-sur-Marne](/punaises-de-lit/le-perreux-sur-marne)." },
       { t: 'p', x: "Pour localiser les punaises sans aucun produit avant de traiter, voir aussi la [détection canine des punaises de lit](/blog/detection-canine-punaises-de-lit), et toutes nos méthodes sur la page [traitements écologiques, sans produit chimique](/services/traitements-sans-produit-chimique)." },
+      { t: 'p', x: "En vidéo : [une tête de lit et un sommier traités à la vapeur sèche à Paris 16e](/blog/vapeur-seche-punaises-de-lit-paris-16), sans aucun produit chimique ni biocide." },
     ],
     faq: [
       { q: "Peut-on vraiment éliminer les punaises de lit sans insecticide ?", a: "Oui, avec la cryogénie et la vapeur sèche appliquées de façon minutieuse, complétées par le lavage du linge et un passage de contrôle. Pour les infestations importantes, une combinaison avec un insecticide professionnel peut être proposée." },
@@ -5358,7 +5576,7 @@ export const ARTICLES: Article[] = [
       { t: 'p', x: "La vapeur n'agit **qu'au contact** et ne protège pas après le passage : il faut traiter chaque recoin, puis prévoir un **passage de contrôle**. On l'évite sur les **matériaux sensibles à la chaleur** et près des appareils électriques, où l'on préfère la cryogénie, qui est sèche. En cas d'infestation importante, le technicien peut proposer de combiner avec un insecticide professionnel, après vous avoir expliqué pourquoi." },
       { t: 'callout', tone: 'info', title: 'Le bon réflexe en complément', x: "Pendant que le technicien traite la literie et les meubles, lavez le linge à 60 °C pendant 1 heure, ou passez-le au sèche-linge au moins 30 minutes, comme le recommande stop-punaises.gouv.fr." },
       { t: 'p', x: "Tout savoir sur [les méthodes sans insecticide](/blog/punaises-de-lit-sans-insecticide) et notre [traitement des punaises de lit](/services/punaises-de-lit), par exemple à [Saint-Mandé](/punaises-de-lit/saint-mande) ou à [Ivry-sur-Seine](/zones/val-de-marne/ivry-sur-seine)." },
-      { t: 'p', x: "Nous intervenons à la vapeur sèche notamment à [Sucy-en-Brie](/punaises-de-lit/sucy-en-brie) et à [Santeny](/punaises-de-lit/santeny)." },
+      { t: 'p', x: "Nous intervenons à la vapeur sèche notamment à [Sucy-en-Brie](/punaises-de-lit/sucy-en-brie) et à [Santeny](/punaises-de-lit/santeny). En vidéo : [une tête de lit et un sommier traités à la vapeur sèche à Paris 16e](/blog/vapeur-seche-punaises-de-lit-paris-16), sans aucun produit chimique." },
       { t: 'p', x: "**Nous pratiquons la cryogénie** dans les logements, les hôtels et les établissements sensibles : voir notre page [traitement des punaises de lit par cryogénie](/services/cryogenie-punaises-de-lit), avec les vidéos de nos chantiers." },
       { t: 'h2', x: "Vapeur sèche, nettoyeur vapeur ménager, fer à repasser : la différence" },
       { t: 'p', x: "L'ARS Île-de-France cite le nettoyage à la **vapeur sèche à plus de 120 °C**, capable de détruire les punaises et leurs œufs, parmi les méthodes de référence. Tout se joue sur la température **à la sortie de la buse** et sur la vitesse de passage : trop d'eau mouille le matelas, trop de vitesse ne chauffe pas assez la cachette." },
@@ -7956,6 +8174,7 @@ export const ARTICLES: Article[] = [
       { t: 'p', x: "Dans tous les cas, garder une **trace écrite** de l'intervention (devis, facture, attestation) évite les discussions. Nous la remettons à chaque intervention." },
       { t: 'h2', x: "Nous intervenons dans les gîtes d'Île-de-France" },
       { t: 'p', x: "Nos techniciens interviennent dans les gîtes, chambres d'hôtes et locations saisonnières de Paris, du Val-de-Marne, des Hauts-de-Seine, de l'Essonne, des Yvelines et de la Seine-et-Marne. Pour les loueurs qui veulent éviter tout problème en haute saison, une visite de contrôle avant l'été ou avant l'automne permet de repérer les accès et de les fermer à temps." },
+      { t: 'p', x: "Autre chantier filmé : à Paris 11e, [trois souris capturées sur une seule plaque](/blog/souris-plaque-engluee-paris-11), posée contre le mur sur leur passage." },
     ],
     faq: [
       { q: "Combien coûte une intervention contre les souris dans un gîte ?", a: "À partir de 120 € TTC chez Allo Nuisible IDF, devis gratuit, garantie 1 an. Le prix exact dépend de la surface et des accès à reboucher." },
@@ -8182,6 +8401,7 @@ export const ARTICLES: Article[] = [
       { t: 'h2', x: "Une intervention en urgence : comment ça se passe" },
       { t: 'p', x: "Quand vous nous appelez en urgence, nous vous demandons d'abord ce que vous avez vu (animal, crottes, bruits, dégâts) et, si possible, une photo par WhatsApp. Cela permet de venir avec le bon matériel. Sur place, le technicien inspecte, pose les dispositifs sur les passages actifs et vous explique les gestes à faire en attendant les captures. Le prix est donné avant l'intervention. Nous intervenons 7j/7, souvent le jour même autour de notre base de Saint-Maurice." },
       { t: 'p', x: "Vous pouvez aussi nous envoyer une photo des crottes ou des dégâts : nous vous disons gratuitement de quel rongeur il s'agit." },
+      { t: 'p', x: "En vidéo, sur le même principe : [trois souris prises sur une seule plaque à Paris 11e](/blog/souris-plaque-engluee-paris-11)." },
     ],
     faq: [
       { q: "Combien coûte une intervention contre les rongeurs ?", a: "À partir de 120 € TTC pour un appartement chez Allo Nuisible IDF, devis gratuit, garantie 1 an." },
@@ -9215,7 +9435,7 @@ export const ARTICLES: Article[] = [
       { t: 'h2', x: "Prix de la cryogénie contre les punaises de lit à Paris" },
       { t: 'p', x: "Le traitement écologique des punaises de lit par cryogénie, **sans produits chimiques ni biocide**, commence à **290 € TTC pour un studio**, **deux passages inclus**, **garantie 1 an**. Le devis est gratuit et le prix est fixé avant l’intervention. Voir [nos tarifs punaises de lit](/tarifs/punaises-de-lit)." },
       { t: 'h2', x: "Nos autres interventions par cryogénie en vidéo" },
-      { t: 'p', x: "La même méthode a été filmée sur d’autres chantiers : [un sommier à lattes à L’Haÿ-les-Roses](/blog/cryogenie-punaises-de-lit-sommier) et [les lits à barreaux d’un établissement pour tout-petits](/blog/cryogenie-punaises-de-lit-foyer-enfants). Toutes nos vidéos sont réunies sur la page [nos interventions](/nos-interventions)." },
+      { t: 'p', x: "La même méthode a été filmée sur d’autres chantiers : [un sommier à lattes à L’Haÿ-les-Roses](/blog/cryogenie-punaises-de-lit-sommier) et [les lits à barreaux d’un établissement pour tout-petits](/blog/cryogenie-punaises-de-lit-foyer-enfants). Dans le même arrondissement, une tête de lit et un sommier ont aussi été traités [à la vapeur sèche, sans produit chimique](/blog/vapeur-seche-punaises-de-lit-paris-16). Toutes nos vidéos sont réunies sur la page [nos interventions](/nos-interventions)." },
       { t: 'p', x: "Près du 16e : les punaises de lit à [Paris 15e](/punaises-de-lit/paris-15), [Paris 17e](/punaises-de-lit/paris-17), [Paris 8e](/punaises-de-lit/paris-8), [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt) et [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine)." },
     ],
     faq: [
