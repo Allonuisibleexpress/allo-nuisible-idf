@@ -2,7 +2,8 @@
 // je dois manquer énormément de clients »). Service choisi par l'utilisateur : FormSubmit (gratuit, sans compte).
 // Au premier envoi, FormSubmit envoie un e-mail d'activation à l'adresse ci-dessous : il faut cliquer sur le lien.
 // Ensuite, on peut remplacer l'adresse par l'alias aléatoire fourni par FormSubmit (adresse masquée dans le site).
-export const FORM_DESTINATION = 'allonuisible2@gmail.com'
+// Adresse confirmée par l'utilisateur le 06/12/2026 : celle déjà affichée dans le pied de page (messagerie Hostinger).
+export const FORM_DESTINATION = 'contact@allonuisibleidf.fr'
 const ENDPOINT = `https://formsubmit.co/ajax/${FORM_DESTINATION}`
 
 export type Demande = {
