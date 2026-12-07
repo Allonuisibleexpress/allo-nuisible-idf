@@ -1,0 +1,284 @@
+{
+  "maj": "2026-12-07",
+  "enBref": [
+    "À **Fontenay-sous-Bois (94120)**, **Allo Nuisible IDF** élimine rats et souris dans les pavillons, les résidences, les commerces et les bureaux. Nos techniciens viennent de Saint-Maurice, à **4,3 km**.",
+    "Priorités de contrôle : **jardins** en lisière du bois de Vincennes, **sous-sols** des pavillons, **caves, vide-ordures et parkings** des résidences, **cuisines d’entreprise** et locaux techniques du Val de Fontenay.",
+    "Rongeurs rencontrés : le **surmulot**, qui aime les sous-sols humides du coteau et les terriers de jardin, la **souris domestique** dans les immeubles, le **rat noir** dans les combles, et le **mulot** dans les maisons à l’automne.",
+    "Outils : **postes d’appâtage à clé**, pièges mécaniques ou connectés, piège multicapture **Ekomille** (sans raticide), **rebouchage** à la laine métallique, grilles sur les aérations.",
+    "Tarif **dès 120 € TTC** en appartement, devis gratuit avant intervention pour une maison ou des locaux professionnels, **garantie 1 an**, équipe **Certibiocide**, déplacement 7j/7."
+  ],
+  "essentiel": [
+    "**Budget** : **120 € TTC** au minimum pour un appartement. Pour un pavillon avec jardin, une résidence ou des bureaux, nous établissons un devis gratuit à partir de vos photos, avant de fixer le rendez-vous.",
+    "**Disponibilité** : depuis Saint-Maurice, **4,3 km** de route. Nous venons **7j/7**, en général le jour même, et le soir, le week-end ou un jour férié ne changent rien au tarif.",
+    "**Diagnostic** : en maison, nous commençons par le jardin, le sous-sol et le vide sanitaire ; en résidence, par les caves, le vide-ordures et le local à poubelles ; en entreprise, par les réserves, la cuisine et les locaux techniques.",
+    "**Traitement** : postes verrouillés ou pièges posés sur les trajets, terriers traités, accès rebouchés, puis passages de contrôle jusqu’à ce que les rongeurs ne consomment plus rien.",
+    "**Alternative sans raticide** : pièges mécaniques et **Ekomille**, à privilégier dans un jardin où joue un chien, près d’un potager ou d’une aire de jeux ([dératisation écologique](/services/deratisation-ecologique)).",
+    "**Répartition des rôles** : une maison se traite à la charge de son propriétaire, une résidence à celle du bailleur ou du syndic (**article 119** du règlement sanitaire du Val-de-Marne). La rue relève de la mairie de Fontenay-sous-Bois, le bois de Vincennes de la Ville de Paris.",
+    "**Engagements** : **garantie 1 an**, techniciens certifiés **Certibiocide**, attestation d’intervention, **véhicule discret sur simple demande**."
+  ],
+  "signes": {
+    "intro": "Fontenay-sous-Bois compte **23,5 %** de maisons et **75,7 %** d’appartements (Wikipédia, 2021) : les indices ne sont pas les mêmes dans un pavillon du coteau, un immeuble des Larris ou un bureau du Val de Fontenay. Passons en revue les six signes que nos dératiseurs recherchent, avec l’endroit où ils apparaissent ici. Rat du jardin, souris d’immeuble ou mulot du garage ? Notre outil [identifier le nuisible](/identifier-nuisible) vous oriente à partir de ce que vous avez observé.",
+    "items": [
+      {
+        "t": "Crottes : au sous-sol du pavillon, au pied du vide-ordures",
+        "x": "Dans une maison, on les découvre au sous-sol, dans le garage, derrière la chaudière ou près du sac de graines. Dans une résidence, au pied des colonnes de vide-ordures et dans les caves. Longues de **1 à 2 cm** et renflées au milieu, elles viennent d’un rat ; fines et de quelques millimètres, d’une souris. Notez l’endroit et regardez de nouveau le lendemain : des crottes fraîches prouvent que le rongeur est toujours là ([rat ou souris : les reconnaître](/blog/rat-ou-souris-comment-reconnaitre))."
+      },
+      {
+        "t": "Trous : bas de porte de garage, aérations, passages de réseaux",
+        "x": "Un pavillon offre plus d’entrées qu’un appartement : porte de garage qui ne joint plus, aération de sous-sol sans grille, traversée du mur par un tuyau d’eau ou de gaz. La souris s’introduit par un jour de la taille d’un stylo. En immeuble, cherchez autour des canalisations de la cuisine et dans la gaine technique du palier ([par où entrent les souris](/blog/souris-par-ou-entrent-elles))."
+      },
+      {
+        "t": "Terriers : sous la terrasse, l’abri de jardin ou le composteur",
+        "x": "À chercher d’abord dans les jardins de Fontenay-Bois, au contact du bois de Vincennes. Le surmulot creuse une entrée propre, sans tas de terre, au pied d’un mur, d’un abri ou d’un composteur. Une coulée lisse dans l’herbe relie le trou à la nourriture. Si vous voyez des monticules, pensez plutôt à une taupe. Dans le doute, une photo prise de près nous suffit."
+      },
+      {
+        "t": "Bruits : dans les combles du pavillon, dans les gaines de l’immeuble",
+        "x": "En maison, les pas viennent du plafond ou du doublage des murs, après la tombée du jour : rat noir sous la toiture, souris ou mulot dans l’isolant. En immeuble, le bruit monte et descend le long des gaines et des colonnes de vide-ordures. Un grattement au même endroit plusieurs nuits de suite justifie un diagnostic ([rat dans les murs et cloisons](/blog/rat-dans-les-murs-cloisons))."
+      },
+      {
+        "t": "Traces grasses et odeur : le long des murs du sous-sol",
+        "x": "Les rongeurs empruntent toujours le même chemin, au ras des murs. Leur poil gras y imprime une bande sombre, visible sur le béton clair d’un parking ou sur l’enduit d’un sous-sol. Dans une cave humide et mal aérée, comme il s’en trouve sur le coteau, l’odeur d’urine se concentre. Une odeur plus lourde, derrière une cloison, fait penser à un animal mort."
+      },
+      {
+        "t": "Objets rongés : sacs de graines, tuyaux souples, câbles du garage",
+        "x": "Au garage ou dans l’abri, le sac de graines pour oiseaux, les bulbes et les croquettes sont attaqués les premiers. Dans une réserve ou une cuisine d’entreprise, ce sont les cartons du bas des rayonnages. Le rongeur s’en prend aussi aux gaines électriques et aux tuyaux souples, car ses incisives poussent toute sa vie. Un câble abîmé dans un sous-sol se fait vérifier sans délai."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Fontenay-sous-Bois, du village au Val : un dératiseur en urgence, 7j/7 et sans majoration",
+    "paras": [
+      "Un rat qui traverse la terrasse en plein après-midi, des souris dans la cuisine d’un appartement des Larris, un rongeur repéré dans le restaurant d’entreprise d’un immeuble de bureaux du Val de Fontenay : ce sont des **urgences**, et elles se traitent le jour où elles se présentent. Nos techniciens partent de Saint-Maurice, à **4,3 km**. Ils se déplacent **du lundi au dimanche**, en général **le jour même**, au même prix le soir, le week-end et les jours fériés.",
+      "On parle d’**exterminateur** de rats ; le terme est juste si l’on ajoute ce qui vient après l’extermination. Dans une ville de jardins et de sous-sols humides, d’autres rongeurs prennent la place tant que l’entrée reste ouverte. Notre **société de dératisation** envoie un technicien **Certibiocide** qui chiffre avant de venir, applique le **traitement**, s’occupe des terriers, rebouche les passages et rédige une **attestation** pour votre bailleur, votre syndic ou votre assureur.",
+      "Le calendrier joue contre vous : la femelle surmulot peut avoir ses premiers petits à **8 semaines** et enchaîner **3 à 5 portées par an**, d’après la Ville de Paris ([la reproduction des rats](/blog/reproduction-des-rats)). Un couple installé sous un abri de jardin au printemps peut être devenu une colonie à l’automne. Après le traitement, nous assurons les contrôles, la [désinfection](/services/desinfection) si nécessaire, et un [contrat de suivi](/professionnels) pour les résidences, les commerces et les entreprises de Fontenay."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "D’abord la photo et le devis",
+      "x": "Terrier, crottes, sac rongé ou rongeur mort : une photo envoyée sur WhatsApp nous permet de nommer l’espèce et d’annoncer le prix. À Fontenay-sous-Bois, un appartement se traite dès 120 € TTC."
+    },
+    {
+      "t": "La piste remontée jusqu’à l’origine",
+      "x": "D’où vient le rongeur, où niche-t-il, que mange-t-il ? Sur le coteau, la piste mène aussi bien à une aération de sous-sol qu’à un regard, à un vide-ordures ou au composteur du jardin voisin."
+    },
+    {
+      "t": "Le choix du matériel",
+      "x": "Appâts enfermés dans des postes à clé, pièges mécaniques ou connectés, ou piège Ekomille sans raticide quand un chien, un chat ou des enfants utilisent le jardin."
+    },
+    {
+      "t": "Le rebouchage et les contrôles",
+      "x": "Laine métallique dans les passages de tuyaux, grilles aux aérations, bas de porte au garage. Les postes sont relevés à chaque visite jusqu’à l’arrêt des consommations. Garantie 1 an, tarifs détaillés sur la page [prix d’une dératisation](/tarifs/deratisation)."
+    }
+  ],
+  "lieux": {
+    "intro": "Un pavillon adossé au bois, une résidence des Larris et un plateau de bureaux au Val de Fontenay n’ont en commun que le rongeur. Les accès, la nourriture disponible et l’interlocuteur changent : voici notre façon de faire dans chaque cas.",
+    "items": [
+      {
+        "t": "Appartement : les souris par les gaines, le rat par le vide-ordures",
+        "x": "Dans les immeubles de Fontenay, les souris gagnent les cuisines par les gaines et le tour des tuyaux, et le rat suit parfois la colonne de vide-ordures. Nous piégeons au plus près des passages, posons des postes fermés hors de portée des enfants et bouchons chaque ouverture. Les étapes sont détaillées sur notre page [souris à Fontenay-sous-Bois](/souris/fontenay-sous-bois). Pour un rat réfugié derrière un appareil, voyez [rat derrière l’électroménager](/blog/rat-piege-cuisine-electromenager)."
+      },
+      {
+        "t": "Pavillon, jardin et sous-sol",
+        "x": "Près d’un logement sur quatre est une maison à Fontenay, et celles de Fontenay-Bois touchent le bois de Vincennes. Le rat arrive par le fond du jardin, s’installe sous l’abri ou près du composteur, puis cherche le sous-sol. Le traitement vise les terriers ; nous protégeons ensuite les aérations, fermons le [vide sanitaire](/blog/rat-vide-sanitaire) et vous montrons comment tenir le compost hors d’atteinte."
+      },
+      {
+        "t": "Caves humides, garages et parkings",
+        "x": "Sur un sous-sol d’argile et d’anciennes sources, les caves gardent l’humidité que recherche le surmulot. La moitié des ménages disposent en outre d’un emplacement de stationnement (50,3 % d’après Wikipédia) : boxes, garages et parkings en sous-sol sont des volumes où l’on passe peu. Nous posons des postes numérotés le long des murs, vérifions regards et siphons, et conseillons sur l’aération et le rangement."
+      },
+      {
+        "t": "Résidence, bailleur social et copropriété",
+        "x": "Aux Larris, des centaines de logements partagent caves, vide-ordures et locaux à poubelles : le traitement se décide avec le bailleur et couvre toutes les parties communes, avant le rebouchage des passages vers les appartements. En copropriété, le syndic tient ce rôle. Dans les deux cas, nous fournissons plan des postes, registre des passages et attestation, au titre de l’article 119 du règlement sanitaire du Val-de-Marne."
+      },
+      {
+        "t": "Commerces du village, marché et restaurants",
+        "x": "Autour de la mairie et du marché Moreau-David, les commerces de bouche voisinent avec des caves anciennes, et chaque jour de marché laisse cagettes et déchets alimentaires. Nous intervenons rideau baissé, en véhicule discret si vous le demandez, avec des postes numérotés, un plan et un registre. Ces documents constituent votre [plan de lutte](/blog/restaurant-plan-lutte-nuisibles), à présenter lors des contrôles d’hygiène."
+      },
+      {
+        "t": "Bureaux, hôtels et restaurants d’entreprise du Val de Fontenay",
+        "x": "Le Val de Fontenay réunit des immeubles de bureaux, un centre commercial, des hôtels et les gares des RER A et E. Locaux techniques, cuisines collectives, réserves et quais de livraison y forment des abris discrets. Notre contrat prévoit des visites planifiées hors des heures de présence, des postes extérieurs, des pièges près des stocks et un rapport après chaque passage ([services aux professionnels](/professionnels))."
+      },
+      {
+        "t": "Désinfection d’un sous-sol, d’une cave ou d’un local après les rats",
+        "x": "Les rongeurs partis, il reste leurs déjections, des nids et parfois un cadavre derrière une cloison. Nous pouvons assainir le sous-sol d’un pavillon, une cave de résidence ou une réserve, à partir de **150 €** ([désinfection après nuisibles](/services/desinfection)). Dans une cave humide, c’est aussi l’occasion de trier ce qui était stocké au sol."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "À Fontenay-sous-Bois, on peut agir seul dans deux cas : une souris isolée dans un appartement, ou un jardin où l’on veut simplement éviter d’attirer les rats. Dès qu’un terrier est occupé, qu’un sous-sol est visité chaque nuit ou qu’un immeuble entier est concerné, le piégeage d’amateur ne fait que prélever quelques individus.",
+    "vous": [
+      "Fermer le composteur et n’y mettre ni viande ni restes de repas cuisinés",
+      "Ramasser les fruits tombés et rentrer le soir les gamelles du chien ou du chat",
+      "Stocker graines, croquettes et bulbes dans des bacs fermés, au garage comme à la cave",
+      "Poser un bas de porte au garage et une grille sur l’aération du sous-sol",
+      "Aux Larris comme en copropriété, signaler par écrit au bailleur ou au syndic tout rat vu dans les parties communes"
+    ],
+    "quand": "Passez la main à un dératiseur quand le terrier est rouvert le lendemain de votre rebouchage, quand les crottes se retrouvent du sous-sol à la cuisine, quand un rat sort de jour ou quand un chien rapporte un rongeur mort. Plus la colonie est jeune, plus le traitement est court. Oubliez les émetteurs à ultrasons : les rongeurs s’y habituent."
+  },
+  "eco": "Par **dératisation écologique**, nous entendons une intervention sans biocide : pas de raticide, seulement des pièges mécaniques, le piège multicapture Ekomille et le rebouchage. À Fontenay-sous-Bois, c’est la solution que nous proposons d’abord dans les jardins de Fontenay-Bois, où vivent chiens et chats, autour des potagers et dans les cours des établissements scolaires. Le détail, étape par étape.",
+  "pourquoi": {
+    "titre": "Pourquoi Fontenay-sous-Bois plaît aux rats : un coteau humide, des jardins, un quartier d’affaires",
+    "paras": [
+      "Fontenay est bâtie sur une colline, entre 44 et 111 mètres d’altitude, à l’extrémité du plateau de Belleville. Une ligne de crête la partage : un versant descend vers le bois de Vincennes, l’autre, au nord, vers Rosny et Neuilly. À flanc de coteau, des couches d’argile imperméable ont donné naissance aux sources auxquelles la ville doit son nom. Elles ont disparu en surface avec l’urbanisation et l’assainissement, mais les caves restent humides. D’après Wikipédia, d’anciennes carrières de gypse et de calcaire, exploitées jusqu’en 1928, occupent en sous-sol 10 % du territoire, et le quartier des Alouettes, au nord-est, était une prairie humide. Le **surmulot** n’a pas besoin de rivière : l’humidité, les réseaux et un sol meuble lui suffisent.",
+      "Le bâti offre ensuite tous les abris possibles. D’un côté, des maisons, **23,5 %** des logements en 2021, dont celles de Fontenay-Bois qui jouxtent le bois de Vincennes : jardins, abris, composteurs, sous-sols. De l’autre, **75,7 %** d’appartements, avec le grand ensemble des Larris, décrit comme une ville verticale, où caves, vide-ordures et locaux à poubelles servent à des centaines de foyers. Entre les deux, le village ancien, ses caves et ses commerces. Ces trois mondes se côtoient à quelques rues de distance.",
+      "Enfin, la ville travaille et mange. Le Val de Fontenay, premier pôle tertiaire de l’Est parisien, aligne bureaux, hôtels, centre commercial et restaurants d’entreprise autour des gares des RER A et E, sur d’anciennes terres agricoles où l’on cultivait la Belle de Fontenay. Au village, le marché apporte chaque semaine son lot de cagettes et de déchets alimentaires. C’est pourquoi notre entreprise de dératisation ne traite pas Fontenay comme un bloc : chaque quartier a sa source de nourriture, et c’est elle qu’il faut tarir."
+    ]
+  },
+  "saisons": {
+    "titre": "Fontenay-sous-Bois au fil de l’année : où sont les rongeurs, que vérifier",
+    "intro": "Parce qu’il se reproduit douze mois sur douze, le rat ne disparaît jamais vraiment. Il change seulement de quartier général. Dans une ville de jardins et de sous-sols comme Fontenay, ces déménagements suivent le calendrier.",
+    "items": [
+      {
+        "t": "En hiver, cap sur les sous-sols et les chaufferies",
+        "x": "Dès les premières gelées, les rongeurs quittent les jardins du coteau pour les sous-sols des pavillons, les chaufferies et les parkings des résidences. Les souris s’installent dans l’isolant et derrière les cuisines. Écoutez les plafonds le soir et inspectez le garage : une colonie prise en janvier ne grossira pas au printemps."
+      },
+      {
+        "t": "Au printemps, les jardins reprennent",
+        "x": "On retourne la terre, on remplit le composteur, on sème : le jardin redevient nourricier. Les terriers apparaissent au pied des murs, sous les abris et le long des clôtures côté bois. Passez le terrain en revue avant la pousse de l’herbe, quand les coulées se voient encore, et faites traiter sans attendre l’été."
+      },
+      {
+        "t": "En été, le marché, les terrasses et les absences",
+        "x": "Chaleur et déchets alimentaires font bon ménage pour les rats : bennes du marché, conteneurs des résidences, poubelles des restaurants d’entreprise. Les maisons vides pendant les congés leur laissent aussi le champ libre au jardin. Demandez à un voisin de ramasser les fruits tombés et de sortir les bacs."
+      },
+      {
+        "t": "En automne, les rongeurs rentrent",
+        "x": "Les nuits fraîches ramènent vers les maisons les rongeurs du bois et des jardins. Le mulot fait partie du voyage : il entre par le garage ou la cave et s’attaque aux réserves de graines. Avant novembre, grillagez les aérations du sous-sol, vérifiez le bas des portes et rangez ce qui traîne contre la façade."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Cinq erreurs courantes à Fontenay-sous-Bois, du jardin à la cave",
+    "intro": "Chaque type d’habitat a ses pièges. Voici les faux pas que l’on retrouve dans les pavillons, les résidences et les caves de Fontenay, et ce qui fonctionne mieux.",
+    "items": [
+      {
+        "t": "Laisser le composteur ouvert au fond du jardin",
+        "x": "Épluchures, restes de repas et chaleur : un bac ouvert nourrit et loge une famille de rats, surtout à quelques mètres du bois. Fermez-le et n’y jetez pas de restes de repas. Notre article [rat dans le compost](/blog/rat-compost) donne les gestes à adopter."
+      },
+      {
+        "t": "Combler le terrier à la bêche",
+        "x": "Reboucher un trou occupé ne fait pas partir les rats : ils rouvrent une sortie, parfois plus près de la maison. Le terrier se traite d’abord, et on ne le ferme qu’une fois le traitement terminé. C’est alors seulement que le rebouchage tient."
+      },
+      {
+        "t": "Semer du raticide en vrac dans le jardin",
+        "x": "Des granulés ou des blocs jetés sous une haie sont à la portée du chien, du chat, des oiseaux et des hérissons. Le professionnel enferme l’appât dans un poste verrouillé et fixé, ou travaille sans raticide. Si votre animal a pu en avaler, appelez un vétérinaire et lisez [raticide, chien et chat : les risques](/blog/raticide-chien-chat-risques)."
+      },
+      {
+        "t": "Aux Larris, traiter seul son appartement",
+        "x": "Quand caves, vide-ordures et locaux à poubelles sont communs à des centaines de logements, les pièges posés dans une cuisine ne touchent qu’une infime partie des rongeurs. Signalez la présence de rats au bailleur par écrit, avec photos et dates : c’est lui qui commande le traitement de l’immeuble."
+      },
+      {
+        "t": "Entasser cartons et vieux meubles dans une cave humide",
+        "x": "Une cave du coteau, humide et encombrée, cumule ce que le surmulot recherche : de l’eau, des cachettes et du carton pour son nid. Surélevez ce que vous gardez, jetez le reste et laissez l’air circuler. Le dératiseur y verra clair, et les postes resteront accessibles."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Après notre passage : les réflexes à garder, quartier par quartier",
+    "intro": "Une fois les consommations arrêtées et les accès fermés, il reste à ne pas rouvrir la porte. Les précautions utiles varient selon que vous habitez un pavillon, une résidence ou que vous gérez des locaux à Fontenay-sous-Bois.",
+    "items": [
+      {
+        "t": "Pavillon proche du bois de Vincennes",
+        "x": "Composteur fermé, bois de chauffage rangé à l’écart de la maison, herbe courte le long des clôtures, fruits ramassés. Contrôlez deux fois par an les grilles d’aération du sous-sol et le bas de la porte de garage."
+      },
+      {
+        "t": "Cave ou sous-sol sur le coteau",
+        "x": "Rien à même le sol, pas de carton, pas de nourriture. Aérez pour limiter l’humidité et vérifiez de temps à autre que regards et siphons sont en place. Une crotte fraîche pendant l’année de garantie ? Envoyez-nous la photo."
+      },
+      {
+        "t": "Résidence et grand ensemble",
+        "x": "Sacs fermés et jetés dans la colonne ou le conteneur, jamais déposés au pied ; porte du local à poubelles tirée derrière soi ; signalement écrit au gardien ou au bailleur dès qu’un rat est vu. Un suivi régulier des parties communes évite les retours."
+      },
+      {
+        "t": "Commerce du village ou étal de marché",
+        "x": "Cagettes évacuées en fin de journée, réserve fermée, denrées sur étagères, sol dégagé le long des murs. Gardez à jour le plan des postes et les fiches de passage : ils vous seront demandés lors d’un contrôle."
+      },
+      {
+        "t": "Bureaux, hôtel ou restaurant d’entreprise au Val de Fontenay",
+        "x": "Pas de nourriture dans les bureaux hors des espaces prévus, poubelles vidées chaque soir, quai de livraison balayé, portes techniques refermées. Un interlocuteur unique centralise les signalements et reçoit nos rapports."
+      }
+    ]
+  },
+  "prix": "À Fontenay-sous-Bois, la dératisation d’un appartement débute à 120 € TTC, pour des rats ou pour des souris. Pour un pavillon avec jardin, une résidence, un commerce du village ou des bureaux au Val de Fontenay, nous chiffrons selon la surface à couvrir, le nombre de postes et le nombre de visites. Dans tous les cas, le devis est gratuit et vous est remis avant l’intervention, sur simple envoi de photos. Le tarif ne change pas le soir, le week-end ni les jours fériés, et le travail est garanti 1 an.",
+  "faq": [
+    {
+      "q": "Quel est le tarif d’une dératisation à Fontenay-sous-Bois ?",
+      "a": "Un appartement se traite à partir de **120 € TTC**, que vous ayez des rats ou des souris. Pour une maison avec jardin, une résidence, un commerce ou des bureaux, le montant dépend des surfaces et du nombre de postes : nous vous l’indiquons gratuitement, sur photos, avant l’intervention ([prix d’une dératisation](/tarifs/deratisation)). Garantie 1 an incluse."
+    },
+    {
+      "q": "En combien de temps êtes-vous sur place à Fontenay-sous-Bois ?",
+      "a": "Nos techniciens viennent de Saint-Maurice, à 4,3 km. Ils interviennent 7j/7, en général le jour même, qu’il s’agisse du village, des Rigollots, des Larris ou du Val de Fontenay. Aucun supplément n’est demandé le soir, le week-end ou un jour férié. Une photo sur WhatsApp accélère la prise de rendez-vous."
+    },
+    {
+      "q": "Ma cave est humide : est-ce ce qui attire les rats à Fontenay ?",
+      "a": "En partie. Le sous-sol de la ville, fait d’argile et d’anciennes sources, garde les caves humides, et le surmulot recherche l’eau. Mais il lui faut aussi une entrée et de la nourriture. Nous traitons, rebouchons les passages, puis nous vous conseillons sur l’aération et le rangement ([le mode de vie du rat](/blog/rat-mode-de-vie))."
+    },
+    {
+      "q": "Les anciennes carrières de Fontenay abritent-elles des rats ?",
+      "a": "D’après Wikipédia, d’anciennes carrières de gypse et de calcaire occupent en sous-sol 10 % du territoire communal. Un sous-sol creusé et humide est favorable au surmulot, mais le rongeur entre chez vous par des points précis : regard, soupirail, passage de canalisation. C’est sur ces accès que portent notre diagnostic et le rebouchage."
+    },
+    {
+      "q": "J’habite aux Larris : à qui signaler des rats dans les caves ou le vide-ordures ?",
+      "a": "À votre bailleur, par écrit, en joignant des photos et les dates. Les parties communes sont à sa charge, et le règlement sanitaire du Val-de-Marne (article 119) fait de la lutte contre les rongeurs une obligation des propriétaires, bailleurs, syndics et occupants. Un traitement limité à votre logement ne réglerait pas un problème d’immeuble."
+    },
+    {
+      "q": "Des trous dans ma pelouse à Fontenay-Bois : rat, taupe ou campagnol ?",
+      "a": "Le rat creuse un trou net, sans monticule, au pied d’un mur, d’une terrasse ou d’un abri, relié à une coulée dans l’herbe. La taupe rejette de la terre en buttes ; le campagnol laisse de petites galeries proches de la surface. Une photo nous suffit pour vous répondre. À comparer avec [un trou dans le jardin](/blog/trou-dans-le-jardin)."
+    },
+    {
+      "q": "Mon composteur fait-il venir les rats du bois de Vincennes ?",
+      "a": "Il peut les retenir. Un bac ouvert leur donne nourriture, chaleur et abri, et les jardins de Fontenay-Bois se trouvent au contact du bois. Fermez le composteur, n’y jetez pas de restes de repas et éloignez-le de la maison. Si des rats s’y sont déjà installés, un traitement du terrier s’impose avant de le remettre en service."
+    },
+    {
+      "q": "Travaillez-vous pour les bureaux, les hôtels et les restaurants d’entreprise du Val de Fontenay ?",
+      "a": "Oui. Nous mettons en place des postes numérotés, un plan de localisation, un registre des passages et une attestation, avec un contrat de suivi si vous le souhaitez. Les visites ont lieu hors des heures d’activité, et un véhicule discret peut être demandé. Le dispositif est le même pour un siège, un hôtel ou une cuisine collective."
+    },
+    {
+      "q": "Je tiens un commerce près du marché du village : que faire contre les rats ?",
+      "a": "Un marché laisse chaque semaine des déchets alimentaires et des cagettes : gardez votre réserve et votre local à déchets fermés, sortez les poubelles au dernier moment. Côté traitement, nous passons en dehors des heures d’ouverture et constituons votre dossier pour les contrôles d’hygiène : plan des postes, registre, attestation."
+    },
+    {
+      "q": "Rats sur un trottoir, dans un square ou en lisière du bois : qui prévenir ?",
+      "a": "Pour la voie publique et les squares, la mairie de Fontenay-sous-Bois. Pour le bois de Vincennes, la Ville de Paris, dont il dépend. Dans une résidence, le bailleur ou le syndic. Dans votre maison ou votre jardin, c’est à vous, propriétaire, de faire intervenir une société de dératisation."
+    },
+    {
+      "q": "Fontenay n’a pas de cours d’eau : d’où viennent les rats d’égout ?",
+      "a": "Le surmulot porte bien son surnom : il vit dans les égouts, les caves et les terriers, pas seulement sur les berges. Aucun cours d’eau ne traverse la commune, mais les réseaux d’assainissement, les sous-sols humides du coteau et les jardins lui conviennent. Il passe d’un terrain à l’autre par les réseaux et les jardins mitoyens."
+    },
+    {
+      "q": "Une odeur de rat mort derrière une cloison : que faire ?",
+      "a": "N’ouvrez pas le mur au hasard. Nous commençons par localiser l’animal (gaine, doublage, faux plafond, vide sanitaire) avant toute ouverture. Une fois le cadavre retiré, la zone est désinfectée et l’accès rebouché, pour que cela ne se reproduise pas. La marche à suivre est expliquée dans [odeur de rat mort dans le mur](/blog/rat-mort-dans-le-mur-odeur)."
+    },
+    {
+      "q": "Mon chien vit au jardin : la dératisation est-elle compatible ?",
+      "a": "Oui, à condition de nous le dire dès le premier contact. Nous utilisons alors des pièges mécaniques et le piège Ekomille, sans raticide, ou des postes fermés à clé placés hors de sa portée. Rien n’est déposé à découvert dans le jardin. La méthode est décrite sur notre page [dératisation écologique](/services/deratisation-ecologique)."
+    },
+    {
+      "q": "Locataire à Fontenay-sous-Bois : qui paie le dératiseur ?",
+      "a": "En règle générale, votre propriétaire : la loi du 6 juillet 1989 (article 6) lui impose de délivrer un logement exempt de nuisibles. Signalez les rongeurs par écrit, avec des photos et la date. Dans une résidence, les caves, parkings et locaux à poubelles sont traités par le bailleur ou le syndic."
+    },
+    {
+      "q": "Propriétaire d’un pavillon : la dératisation de mon jardin est-elle à ma charge ?",
+      "a": "Oui. Une maison et son terrain se traitent à la charge de leur propriétaire, et l’article 119 du règlement sanitaire du Val-de-Marne lui demande d’empêcher l’installation des rongeurs. Si les rats viennent d’un terrain voisin, parlez-en à votre voisin : traiter les deux jardins en même temps donne un résultat durable."
+    },
+    {
+      "q": "Rat, souris ou mulot : qui s’est installé dans mon pavillon ?",
+      "a": "Des crottes de 1 à 2 cm et des terriers au jardin : un rat. Des crottes de quelques millimètres en cuisine : une souris. Un petit rongeur entré à l’automne par le garage ou la cave : peut-être un mulot. Le [guide des rongeurs](/blog/guide-des-rongeurs) les compare ; une photo nous permet de confirmer."
+    },
+    {
+      "q": "Combien de passages faut-il compter pour un jardin ou un immeuble ?",
+      "a": "Au premier passage, nous faisons le diagnostic, posons le dispositif et rebouchons ce qui peut l’être. Les suivants servent à relever les postes, jusqu’à l’arrêt des consommations. Un terrier isolé demande moins de visites qu’une colonie installée dans les caves d’une résidence. Ne déplacez rien entre deux visites : le rat se méfie des objets nouveaux."
+    },
+    {
+      "q": "Vous déplacez-vous aussi dans les communes voisines de Fontenay ?",
+      "a": "Oui. Nous couvrons [Vincennes](/deratisation/vincennes), [Montreuil](/deratisation/montreuil), [Nogent-sur-Marne](/deratisation/nogent-sur-marne), [Le Perreux-sur-Marne](/deratisation/le-perreux-sur-marne), [Rosny-sous-Bois](/deratisation/rosny-sous-bois) et [Neuilly-Plaisance](/deratisation/neuilly-plaisance). Le Val de Fontenay touche plusieurs de ces communes : quand un site ou une résidence se trouve en limite, le traitement couvre les deux côtés, avec le même technicien."
+    },
+    {
+      "q": "Désinfectez-vous un sous-sol ou une cave après une infestation ?",
+      "a": "Oui, dès 150 €. Quand les rongeurs sont éliminés, nous retirons déjections et nids puis désinfectons le sous-sol, la cave ou le local concerné. C’est conseillé avant de réutiliser les lieux pour du stockage. Le service est présenté sur la page [désinfection](/services/desinfection)."
+    },
+    {
+      "q": "Comment reconnaître un dératiseur fiable à Fontenay-sous-Bois ?",
+      "a": "Un vrai professionnel, qu’on l’appelle dératiseur ou exterminateur, présente sa certification Certibiocide, annonce son prix avant de venir, garantit son intervention et remet une attestation. Méfiez-vous des tarifs flous donnés par téléphone et des factures qui grimpent une fois sur place. Les pièges à éviter sont listés dans [les arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles)."
+    }
+  ]
+}
