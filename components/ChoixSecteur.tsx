@@ -31,7 +31,7 @@ export default function ChoixSecteur({ secteur }: { secteur: Secteur }) {
                 ? { background: '#B8330D', color: '#fff', border: '1px solid #E8441A' }
                 : { background: 'rgba(255,255,255,0.04)', color: '#fff', border: '1px solid rgba(255,255,255,0.18)' }}>
               <MapPin className="w-4 h-4" aria-hidden="true" />
-              {d.nom} <span className="opacity-70">({d.code})</span>
+              {d.nom} <span className="opacity-90">({d.code})</span>
             </button>
           ))}
         </div>

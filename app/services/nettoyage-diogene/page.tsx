@@ -32,7 +32,7 @@ const METHODES: BlocMethodes = {
     {
       nom: 'Nuisibles d’abord',
       titre: 'Rats, souris, cafards, punaises : les traiter avant de déplacer les déchets',
-      accroche: 'Déplacer les piles sans traitement **disperse les nuisibles** chez les voisins. Nos techniciens **Certibiocide** commencent donc par là quand il le faut.',
+      accroche: 'Déplacer les piles sans traitement **disperse les nuisibles** chez les voisins. Nos techniciens **Certibiocide**, à la fois **société de nettoyage Diogène** et **exterminateur de nuisibles**, commencent donc par là quand il le faut.',
       etapes: [
         'Repérage des traces : crottes, trous, odeurs, insectes vivants ou morts.',
         'Dératisation ou désinsectisation adaptée, puis ramassage en bacs fermés.',

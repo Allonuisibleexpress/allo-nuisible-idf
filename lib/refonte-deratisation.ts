@@ -8553,7 +8553,7 @@ REFONTE_DERATISATION['maisons-laffitte'] = {
     { q: "Les villas du parc sont-elles exposées ?", a: "Grands jardins, haies et vides sanitaires offrent des abris : un contrôle à l’automne évite l’installation pour l’hiver." },
     { q: "Je suis locataire : qui paie ?", a: "Le bailleur, qui doit fournir un logement exempt de nuisibles (loi de 1989). Prévenez-le par écrit, avec photos." },
     { q: "Qui gère les égouts à Maisons-Laffitte ?", a: "L’agglomération Saint Germain Boucles de Seine, en délégation (Sispea, 2023)." },
-    { q: "Une écurie peut-elle être dératisée sans danger pour les chevaux ?", a: "Oui : postes verrouillés hors de portée, pièges mécaniques et registre des passages." },
+    { q: "Une écurie peut-elle être dératisée en présence des chevaux ?", a: "Oui : postes verrouillés hors de portée, pièges mécaniques et registre des passages." },
     { q: "Le parc et ses grandes allées attirent-ils les rongeurs ?", a: "Pelouses et dépendances servent d’abri : contrôle avant l’hiver." },
     { q: "Peut-on dératiser sans poison ?", a: "Tout à fait : sans aucun biocide, avec des pièges et l’[Ekomille](/services/deratisation-ecologique). La fermeture des accès fait le reste." },
     { q: "Rat ou souris : comment savoir ?", a: "Une photo des traces nous suffit. Repère simple : les [crottes de rat](/blog/rat-ou-souris-comment-reconnaitre) font 1 à 2 cm, celles de souris quelques millimètres." },

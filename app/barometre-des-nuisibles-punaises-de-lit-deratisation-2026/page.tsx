@@ -78,7 +78,7 @@ export default function BilanNuisibles() {
         creditText: `${TITRE}, Allo Nuisible IDF`,
       },
       {
-        '@type': 'Article', headline: `${TITRE} : punaises de lit, dératisation, les chiffres clés sourcés`, url: URL_PAGE, inLanguage: 'fr-FR', dateModified: MAJ, datePublished: PUBLIE,
+        '@type': 'Article', image: ['https://allonuisibleidf.fr/opengraph-image'], headline: `${TITRE} : punaises de lit, dératisation, les chiffres clés sourcés`, url: URL_PAGE, inLanguage: 'fr-FR', dateModified: MAJ, datePublished: PUBLIE,
         author: GERANT, publisher: { '@id': `${SITE_URL}/#entreprise` }, mainEntityOfPage: URL_PAGE, about: { '@id': `${URL_PAGE}#donnees` },
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#en-bref'] },
       },

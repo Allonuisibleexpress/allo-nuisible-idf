@@ -5464,7 +5464,8 @@ export const VILLES_PUNAISES: VillePunaises[] = [
       ]
     },
   ...VILLES_PUNAISES_9293.map((v) => ({ ...v, faq: [...v.faq, ...FAQ_COMMUNE(v.a)] })),
-]
+  // Une ville refaite plus haut remplace sa fiche d'origine (sinon l'adresse sort deux fois dans le plan du site)
+].filter((v, i, t) => t.findIndex((x) => x.slug === v.slug) === i)
 
 export function getVillePunaises(slug: string) {
   return VILLES_PUNAISES.find((v) => v.slug === slug)

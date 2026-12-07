@@ -9579,6 +9579,8 @@ export const ARTICLES: Article[] = [
       { q: "Combien coûte la destruction d'un nid de frelons dans les combles ?", a: "Chez Allo Nuisible IDF, à partir de 89 € TTC pour un nid accessible, 149 € à la perche, 199 € en toiture. Garantie 3 mois." },
       { q: "Le nid sera-t-il réutilisé l'an prochain ?", a: "Non, un nid de frelons n'est jamais réutilisé. Une nouvelle reine peut en revanche choisir les mêmes combles : un coup d'œil au printemps suffit." },
       { q: "Faut-il retirer le nid après le traitement ?", a: "Une fois l'activité arrêtée, il peut être décroché sans risque. Le technicien vous indique quand." },
+      { q: "En combien de temps intervenez-vous pour un gros nid de frelons à Nogent-sur-Marne ?", a: "Sous 1 heure en urgence, 7j/7, à Nogent-sur-Marne et dans tout le Val-de-Marne. Envoyez une photo par WhatsApp : le devis est gratuit." },
+      { q: "Que faire en attendant le technicien ?", a: "Fermez la trappe des combles et la porte de la pièce, tenez les enfants et les animaux à distance. N'utilisez ni bombe insecticide ni jet d'eau : une colonie dérangée attaque en groupe." },
     ],
     sources: [
       { label: 'Muséum national d’Histoire naturelle, le frelon asiatique', url: 'https://frelonasiatique.mnhn.fr/home' },
@@ -9648,6 +9650,8 @@ export const ARTICLES: Article[] = [
       { q: "Pouvez-vous utiliser mon échafaudage ?", a: "Oui, quand un échafaudage est déjà monté et stable, comme sur ce chantier : c'est l'accès le plus sûr pour un nid au ras du toit." },
       { q: "Le nid peut-il revenir sous le toit ?", a: "Le même nid, non : il n'est jamais réutilisé. Une nouvelle reine peut choisir le même endroit au printemps : faites reboucher les passages." },
       { q: "Un nid sous le toit peut-il passer dans les combles ?", a: "Oui, le nid peut grossir vers l'intérieur. Ne montez pas dans les combles : appelez-nous, nous traitons par l'accès le plus sûr." },
+      { q: "Intervenez-vous en urgence à Montévrain et en Seine-et-Marne ?", a: "Oui, 7j/7, sous 1 heure en urgence à Montévrain et dans les communes voisines de Seine-et-Marne. Le devis est gratuit, sur photo envoyée par WhatsApp." },
+      { q: "Que faire en attendant l'intervention ?", a: "Restez à distance de la façade, fermez les fenêtres proches du nid, gardez les enfants et les animaux à l'intérieur. Ne tapez pas sur le toit et n'utilisez pas de bombe insecticide depuis une échelle." },
     ],
     sources: [
       { label: 'Muséum national d’Histoire naturelle, le frelon asiatique', url: 'https://frelonasiatique.mnhn.fr/home' },

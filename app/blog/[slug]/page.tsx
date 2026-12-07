@@ -251,7 +251,11 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
   if (posterPrincipal) preload(posterPrincipal, { as: 'image', fetchPriority: 'high' })
   const SITE = 'https://allonuisibleidf.fr'
   const photosArticle = (a.photos ?? []).map((k) => PHOTOS_CHANTIERS[k]).filter(Boolean)
-  const imagesArticle = [...photosArticle.map((p) => SITE + p.src), ...(posterPrincipal && !photosArticle.some((p) => p.src.split('/').pop() === posterPrincipal.split('/').pop()) ? [SITE + posterPrincipal] : [])]
+  const imagesChantier = [...photosArticle.map((p) => SITE + p.src), ...(posterPrincipal && !photosArticle.some((p) => p.src.split('/').pop() === posterPrincipal.split('/').pop()) ? [SITE + posterPrincipal] : [])]
+  // Un article sans photo de chantier déclare quand même une image (celle de partage), attendue par Google pour un article
+  const imagesArticle = imagesChantier.length ? imagesChantier : [a.ogImage ? (a.ogImage.startsWith('http') ? a.ogImage : SITE + a.ogImage) : `${SITE}/opengraph-image`]
+  // Titre déclaré à Google : 110 caractères au plus, sinon le titre court de la page
+  const titreDeclare = titre.length <= 110 ? titre : (tv?.seo ?? a.seoTitle)
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -271,8 +275,8 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
       })),
       {
         '@type': 'Article',
-        ...(imagesArticle.length ? { image: imagesArticle } : {}),
-        headline: titre,
+        image: imagesArticle,
+        headline: titreDeclare,
         description: a.description,
         datePublished: a.date,
         dateModified: a.date,

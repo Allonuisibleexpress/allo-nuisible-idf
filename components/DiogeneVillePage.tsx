@@ -126,7 +126,7 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
           lignes={[
             { label: 'Logement encombré', prix: 'Sur devis', detail: 'Débarras, nettoyage et désinfection compris' },
             { label: 'Insalubrité sévère', prix: 'Sur devis', detail: 'Nuisibles, moisissures, déchets organiques : prix fixé après la visite' },
-            { label: 'Traitement des nuisibles', prix: 'Inclus au devis', detail: 'Rats, souris, cafards, punaises de lit : garantie 1 an' },
+            { label: 'Traitement des nuisibles', prix: 'Inclus au devis', detail: 'Rats, souris, cafards, punaises de lit : notre exterminateur de nuisibles traite pendant le chantier, garantie 1 an' },
           ]}
           note="Visite et devis gratuits, sans engagement. Le prix du devis est celui de la facture, sans majoration le soir, le week-end ni les jours fériés." />
 
