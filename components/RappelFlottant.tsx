@@ -1,7 +1,7 @@
 'use client'
 // Panneau « Un problème de nuisibles ? » en bas à droite, sur toutes les pages (06/12/2026, demande de l'utilisateur,
 // inspiré du panneau de rappel vu chez un concurrent). Il suit le défilement, s'ouvre une seule fois par visite au bout
-// de 5 secondes, puis le client peut le réduire : il reste alors une pastille « Appeler / Être rappelé » en bas à droite.
+// de 4 secondes et se replie seul 5 secondes plus tard, puis le client peut le réduire : il reste alors une pastille « Appeler / Être rappelé » en bas à droite.
 // Le formulaire de rappel part par e-mail (lib/envoi-formulaire.ts).
 import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
@@ -39,7 +39,13 @@ export default function RappelFlottant() {
   const [secours, setSecours] = useState<Demande | null>(null)
   const premierChamp = useRef<HTMLInputElement>(null)
 
-  // Ouverture automatique une seule fois par visite, après 5 secondes
+  // Ouverture automatique une seule fois par visite : le panneau s'ouvre 4 secondes après l'arrivée sur le site,
+  // reste 5 secondes, puis se replie tout seul en pastille (07/12/2026, demande de l'utilisateur).
+  // Si le visiteur le survole, clique ou tape dedans, il reste ouvert.
+  const fermetureAuto = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const annulerFermetureAuto = () => {
+    if (fermetureAuto.current) { clearTimeout(fermetureAuto.current); fermetureAuto.current = null }
+  }
   useEffect(() => {
     // Pas d'ouverture automatique sur téléphone : un panneau qui couvre l'écran gêne la lecture (et Google le pénalise)
     if (window.innerWidth < 768) return
@@ -49,13 +55,14 @@ export default function RappelFlottant() {
     const t = setTimeout(() => {
       setOuvert(true)
       try { sessionStorage.setItem('rappel-vu', '1') } catch { /* navigation privée */ }
-    }, 5000)
-    return () => clearTimeout(t)
+      fermetureAuto.current = setTimeout(() => { fermetureAuto.current = null; setOuvert(false) }, 5000)
+    }, 4000)
+    return () => { clearTimeout(t); annulerFermetureAuto() }
   }, [])
 
   // Les boutons « Être rappelé » du site peuvent ouvrir directement le formulaire
   useEffect(() => {
-    const f = () => { setOuvert(true); setVue('form') }
+    const f = () => { annulerFermetureAuto(); setOuvert(true); setVue('form') }
     window.addEventListener('ouvrirRappel', f)
     return () => window.removeEventListener('ouvrirRappel', f)
   }, [])
@@ -102,6 +109,7 @@ export default function RappelFlottant() {
   const accueil = vue === 'accueil'
   return (
     <div role="dialog" aria-modal="false" aria-labelledby="rappel-titre"
+      onPointerEnter={annulerFermetureAuto} onPointerDown={annulerFermetureAuto} onFocusCapture={annulerFermetureAuto}
       className="fixed z-[60] rounded-3xl text-white overflow-y-auto overflow-x-hidden"
       style={{ right: droite, bottom: bas, width: 'min(440px, calc(100vw - 28px))', maxHeight: 'calc(100dvh - 28px)', background: '#111', border: '1.5px solid rgba(232,68,26,0.55)', boxShadow: '0 24px 70px rgba(0,0,0,0.7)' }}>
 
