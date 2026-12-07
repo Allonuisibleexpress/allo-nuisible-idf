@@ -4726,7 +4726,7 @@ export const ARTICLES: Article[] = [
     ],
     sources: [
       { label: "Arrêté du 23 avril 2007, mammifères terrestres protégés (Légifrance)", url: 'https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000649682' },
-      { label: "Espèces-menacées.fr, fiche lérot", url: 'https://www.especes-menacees.fr/dossiers/petits-mammiferes-france/lerot/' },
+      { label: "Inventaire national du patrimoine naturel (INPN), fiche du lérot, Eliomys quercinus", url: 'https://inpn.mnhn.fr/espece/cd_nom/61618' },
       { label: "ARB Île-de-France, atlas Biodiv'îdF", url: 'https://geonature.arb-idf.fr/atlas/espece/61618' },
     ],
     cta: { title: 'Des bruits au grenier la nuit ?', text: "On identifie l'animal (lérot, loir, rat ou souris) et on ferme les accès, partout en Île-de-France." },
