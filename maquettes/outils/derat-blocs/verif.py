@@ -48,6 +48,7 @@ P = {s: set(phrases(t)) for s, t in T.items()}
 S = {s: tuiles(t) for s, t in T.items()}
 bilan = 0
 for s in cibles:
+    if s not in tous: print(f'--  {s} : fichier absent'); continue
     b, E, A = tous[s], [], []
     ts = T[s]; tout = '\n'.join(ts); net = brut(tout)
     # structure
