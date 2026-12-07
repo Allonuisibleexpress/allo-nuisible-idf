@@ -11,7 +11,7 @@ import type { RefontePun } from '@/lib/refonte-punaises'
 const W = 'https://commons.wikimedia.org/wiki/File:'
 const geo = (code: string, nom: string): Source => ({ label: `Découpage administratif (Insee), geo.api.gouv.fr : commune ${code}, ${nom}`, url: `https://geo.api.gouv.fr/communes?code=${code}&fields=nom,code,codesPostaux,population,surface` })
 const insee = (code: string, nom: string): Source => ({ label: `Insee, comparateur de territoires, ${nom} (RP 2023)`, url: `https://www.insee.fr/fr/statistiques/1405599?geo=COM-${code}` })
-const wiki = (titre: string, detail: string): Source => ({ label: `Wikipédia, ${titre} (${detail})`, url: `https://fr.wikipedia.org/wiki/${encodeURIComponent(titre.replace(/ /g, '_'))}` })
+const wiki = (titre: string, detail: string): Source => ({ label: `Wikipédia, ${titre} (${detail})`, url: `https://fr.wikipedia.org/wiki/${encodeURIComponent(titre.replace(/’/g, "'").replace(/ /g, '_'))}` })
 
 // ── Sources communes ──
 export const MNHN: Source = { label: 'Muséum national d’Histoire naturelle, Le frelon asiatique (frelonasiatique.mnhn.fr)', url: 'https://frelonasiatique.mnhn.fr/home' }
@@ -30882,7 +30882,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         {
           nom: 'Les peupliers du canal',
           texte: 'Une rangée de **peupliers** longe l’eau sur des centaines de mètres. Ces grands troncs, hauts et dégagés, comptent parmi les arbres où le frelon asiatique suspend son nid d’été, hors de vue sous le feuillage.',
-          photo: { src: '/villes/bobigny/canal-bergere.jpg', alt: 'Le canal de l’Ourcq au parc de la Bergère, une piste le long de l’eau et une longue rangée de peupliers', legende: 'Le **canal** au droit de la Bergère.', credit: 'Clicouris', licence: 'CC BY-SA 2.5', page: W + 'Bobigny_-_Canal_de_l_Ourcq_au_parc_de_la_Berg%C3%A8re_01.jpg' },
+          photo: { src: '/villes/bobigny/canal-bergere.jpg', alt: 'Le canal de l’Ourcq au parc de la Bergère, une piste le long de l’eau et une longue rangée de peupliers', legende: 'Le **canal** au droit de la Bergère.', credit: 'Clicouris', licence: 'CC BY-SA 2.5', page: W + 'Bobigny_-_Canal_de_l_Ourcq_au_parc_de_la_Bergere_01.jpg' },
         },
         {
           nom: 'La piste cyclable',
@@ -57613,8 +57613,8 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
     chiffres: [
       { valeur: '66 919', texte: 'habitants recensés par l’Insee en 2023, pour 27 465 ménages.', source: insee('91228', 'Évry-Courcouronnes') },
       { valeur: '37,8 %', texte: 'des ménages possèdent leur résidence principale (Insee, 2023).', source: insee('91228', 'Évry-Courcouronnes') },
-      { valeur: '20 ha', texte: 'pour le parc des Coquibus, au centre de l’ancienne commune d’Évry (Wikipédia).', source: wiki('Évry (ancienne commune)', 'environnement') },
-      { valeur: '3,5 km', texte: 'de rive de Seine le long de la limite est (Wikipédia).', source: wiki('Évry (ancienne commune)', 'hydrographie') },
+      { valeur: '20 ha', texte: 'pour le parc des Coquibus, au centre de l’ancienne commune d’Évry (Wikipédia).', source: wiki('Évry (Essonne)', 'environnement') },
+      { valeur: '3,5 km', texte: 'de rive de Seine le long de la limite est (Wikipédia).', source: wiki('Évry (Essonne)', 'hydrographie') },
     ],
     quartiers: {
       titre: 'Frelons et guêpes à Évry-Courcouronnes : cœur urbain, Seine, châteaux et parcs',
@@ -57856,7 +57856,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
       { q: 'Les pompiers d’Évry-Courcouronnes détruisent-ils les nids ?', a: 'Seulement en cas de danger immédiat pour une personne ; dans les autres cas, un professionnel s’en charge.' },
       { q: 'Allez-vous aussi à Ris-Orangis ou Corbeil-Essonnes ?', a: 'Oui : [Ris-Orangis](/destruction-nid-frelon/ris-orangis), [Corbeil-Essonnes](/destruction-nid-frelon/corbeil-essonnes), [Viry-Châtillon](/destruction-nid-frelon/viry-chatillon), [Sainte-Geneviève-des-Bois](/destruction-nid-frelon/sainte-genevieve-des-bois) et [toute l’Essonne](/destruction-nid-frelon/essonne).' },
     ],
-    sources: [insee('91228', 'Évry-Courcouronnes'), wiki('Évry-Courcouronnes', 'transports, quartiers'), wiki('Évry (ancienne commune)', 'géographie, hydrographie, quartiers, toponymie, histoire, environnement'), wiki('Courcouronnes', 'géographie, géologie, quartiers, toponymie, histoire'), MNHN, LOI_FRELON, PLAN_2026, AMELI_PIQURE, GUEPES_BXL, CARI_CRABRO],
+    sources: [insee('91228', 'Évry-Courcouronnes'), wiki('Évry-Courcouronnes', 'transports, quartiers'), wiki('Évry (Essonne)', 'géographie, hydrographie, quartiers, toponymie, histoire, environnement'), wiki('Courcouronnes', 'géographie, géologie, quartiers, toponymie, histoire'), MNHN, LOI_FRELON, PLAN_2026, AMELI_PIQURE, GUEPES_BXL, CARI_CRABRO],
     blocs: {
       essentiel: {
         titre: 'Guêpes et frelons à Évry-Courcouronnes (91000) : l’essentiel',

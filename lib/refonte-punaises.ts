@@ -49,7 +49,7 @@ export const EPA: Source = { label: 'EPA (agence américaine de l’environnemen
 export const KENTUCKY: Source = { label: 'Université du Kentucky, Bed bugs (fiche ENTFACT-636)', url: 'https://entomology.mgcafe.uky.edu/ef636' }
 export const LOI_89: Source = { label: 'Loi n° 89-462 du 6 juillet 1989, article 6 : logement exempt de toute infestation d’espèces nuisibles et parasites (Légifrance)', url: 'https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310' }
 const geo = (code: string, nom: string): Source => ({ label: `Découpage administratif (Insee), geo.api.gouv.fr : commune ${code}, ${nom}`, url: `https://geo.api.gouv.fr/communes?code=${code}&fields=nom,code,codesPostaux,population,surface` })
-const wiki = (titre: string, detail: string): Source => ({ label: `Wikipédia, ${titre} (${detail})`, url: `https://fr.wikipedia.org/wiki/${encodeURIComponent(titre.replace(/ /g, '_'))}` })
+const wiki = (titre: string, detail: string): Source => ({ label: `Wikipédia, ${titre} (${detail})`, url: `https://fr.wikipedia.org/wiki/${encodeURIComponent(titre.replace(/’/g, "'").replace(/ /g, '_'))}` })
 
 // ── Chiffres nationaux réutilisables (Anses) ──
 export const C_FOYERS = { valeur: '11 %', texte: 'des ménages français auraient été infestés par des punaises de lit entre 2017 et 2022, selon l’enquête menée pour l’Anses.', source: ANSES_AVIS }
@@ -26872,9 +26872,9 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     },
     chiffres: [
       { valeur: '2,7', texte: 'personnes par ménage en moyenne (17 885 habitants pour 6 641 ménages, Insee 2023) : des familles, plusieurs chambres.', source: { label: 'Insee, comparateur de territoires, Limay (RP 2023)', url: 'https://www.insee.fr/fr/statistiques/1405599?geo=COM-78335' } },
-      { valeur: '49 %', texte: 'des logements sont des maisons (2018, d’après Wikipédia) : étages, escaliers, chaque niveau à inspecter.', source: wiki('Limay (Yvelines)', 'habitat et logement') },
-      { valeur: '30,1 %', texte: 'de logements sociaux parmi les résidences principales (2018) : pour ces locataires, le bailleur doit faire traiter.', source: wiki('Limay (Yvelines)', 'habitat et logement') },
-      { valeur: '1140', texte: 'date des parties les plus anciennes de l’église Saint-Aubin, classée monument historique, au cœur du vieux bourg.', source: wiki('Limay (Yvelines)', 'lieux et monuments') },
+      { valeur: '49 %', texte: 'des logements sont des maisons (2018, d’après Wikipédia) : étages, escaliers, chaque niveau à inspecter.', source: wiki('Limay', 'habitat et logement') },
+      { valeur: '30,1 %', texte: 'de logements sociaux parmi les résidences principales (2018) : pour ces locataires, le bailleur doit faire traiter.', source: wiki('Limay', 'habitat et logement') },
+      { valeur: '1140', texte: 'date des parties les plus anciennes de l’église Saint-Aubin, classée monument historique, au cœur du vieux bourg.', source: wiki('Limay', 'lieux et monuments') },
     ],
     quartiers: {
       titre: 'Punaises de lit à Limay : nos interventions, des bords de Seine au plateau',
@@ -26987,7 +26987,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Que couvre votre garantie ?', a: 'Une année durant, à partir du second rendez-vous, chaque punaise revue dans une chambre traitée nous fait revenir sans frais, jusqu’à l’**élimination** totale.' },
       { q: 'Puis-je demander à la mairie de Limay de s’en occuper ?', a: 'Non : à Limay comme ailleurs, ce sont l’occupant ou le bailleur qui commandent l’intervention ; un locataire peut s’informer au **0806 706 806**.' },
     ],
-    sources: [geo('78335', 'Limay'), { label: 'Insee, comparateur de territoires, Limay (RP 2023)', url: 'https://www.insee.fr/fr/statistiques/1405599?geo=COM-78335' }, wiki('Limay (Yvelines)', 'situation, habitat et logement, transports, enseignement, économie, patrimoine'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
+    sources: [geo('78335', 'Limay'), { label: 'Insee, comparateur de territoires, Limay (RP 2023)', url: 'https://www.insee.fr/fr/statistiques/1405599?geo=COM-78335' }, wiki('Limay', 'situation, habitat et logement, transports, enseignement, économie, patrimoine'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
         titre: 'Traitement punaises de lit à Limay (78520) : l’essentiel',
