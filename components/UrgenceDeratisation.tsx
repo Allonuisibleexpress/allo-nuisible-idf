@@ -10,9 +10,10 @@ const h = (s: string) => s.split('').reduce((a, c) => (a * 31 + c.charCodeAt(0))
 const maj = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 
-type P = { slug: string; a: string; cp?: string }
+// perso : titre et paragraphes écrits pour la ville (07/12/2026), à la place des trois versions communes
+type P = { slug: string; a: string; cp?: string; perso?: { titre: string; paras: string[] } }
 
-export default function UrgenceDeratisation({ slug, a, cp }: P) {
+export default function UrgenceDeratisation({ slug, a, cp, perso }: P) {
   const k = h(slug)
   const v = <T,>(x: T[], n: number) => x[Math.floor(k / n) % x.length]
   const ou = cp ? `${a} (${cp})` : a
@@ -52,11 +53,15 @@ export default function UrgenceDeratisation({ slug, a, cp }: P) {
     <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
       <div className="max-w-4xl mx-auto text-center">
         <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Urgence · Traitement · Élimination</p>
-        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-6">{maj(titre)}</h2>
+        <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-6">{perso?.titre ?? maj(titre)}</h2>
         <div className="space-y-4 text-white/75 leading-relaxed text-base md:text-lg">
-          <p>{enrichi(urgence)}</p>
-          <p>{enrichi(exterminateur)}</p>
-          <p>{enrichi(traitement)}</p>
+          {perso ? perso.paras.map((x) => <p key={x.slice(0, 30)}>{enrichi(x)}</p>) : (
+            <>
+              <p>{enrichi(urgence)}</p>
+              <p>{enrichi(exterminateur)}</p>
+              <p>{enrichi(traitement)}</p>
+            </>
+          )}
         </div>
         <ul className="grid sm:grid-cols-2 gap-4 mt-10 text-left list-none p-0 m-0">
           {points.map((p) => (

@@ -52,6 +52,8 @@ import { DOSSIERS_DERATISATION } from '@/lib/dossiers-deratisation'
 import VignettesChantier from '@/components/VignettesChantier'
 import { CHANTIER_DIOGENE, CHANTIER_SOURIS_PARIS_11 } from '@/lib/photos-chantiers'
 import { refonteDerat } from '@/lib/refonte-deratisation'
+import { blocsDerat } from '@/lib/blocs-deratisation'
+import { DeratPourquoi, DeratSaisons, DeratErreurs, DeratApres } from '@/components/DeratBlocsPlus'
 import { RefonteEssentiel, RefonteSignes, RefonteSoiMeme, RefonteLieux } from '@/components/RefonteEnrichi'
 import { RefonteSociete, RefonteQuartiers, RefonteIntervention, RefonteDeratiseur, RefonteMairie } from '@/components/RefonteDeratisation'
 import { VILLES_SOURIS } from '@/lib/villes-souris'
@@ -124,18 +126,21 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
   // Maillage (13/11/2026) : les 12 villes les plus proches avec une page dératisation
   const autres = voisinesGaranties(VILLES_DERATISATION, v.slug)
   // Refonte page par page (22/11/2026) : dossier local original, à la place des blocs communs répétés
-  const r = refonteDerat(v.slug)
-  const dateMaj = r?.maj ?? MAJ_DERATISATION
+  const r0 = refonteDerat(v.slug)
+  // 07/12/2026 : textes écrits pour la ville (lib/blocs-deratisation/<slug>.json), à la place des blocs communs
+  const b = r0 ? blocsDerat(v.slug) : undefined
+  const r = r0 && b ? { ...r0, intervention: { ...r0.intervention, etapes: b.intervention } } : r0
+  const dateMaj = b?.maj ?? r?.maj ?? MAJ_DERATISATION
   const maj = new Date(dateMaj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
 
   // Résumé factuel, repris tel quel pour les moteurs et les assistants IA
   const rang = Math.max(0, VILLES_DERATISATION.findIndex((x) => x.slug === v.slug))
   const faqBase = [...v.faq, ...(GUIDE_DERATISATION[v.slug]?.faq ?? []), saisonVille('deratisation', v.slug)]
   // 18/11/2026 : 8 questions par page, les nouvelles construites sur les données locales de la ville (lib/faq-locale.ts)
-  const faq = r ? [...r.faq, ...faqLongueTraine(v.slug, v.a)] : [...faqBase, ...faqLocaleDeratisation(v, faqBase)]
+  const faq = b ? b.faq : r ? [...r.faq, ...faqLongueTraine(v.slug, v.a)] : [...faqBase, ...faqLocaleDeratisation(v, faqBase)]
   // 22/11/2026 : les réponses des pages refondues peuvent contenir **gras** et [liens](/url) ; texte brut pour Google
   const brut = (s: string) => s.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-  const enBref = [
+  const enBref = b?.enBref ?? [
     v.code === '75'
       ? `Allo Nuisible IDF réalise la dératisation ${v.a} et dans les arrondissements voisins.`
       : `Allo Nuisible IDF réalise la dératisation ${v.a} (${v.departement}, ${v.code}) et dans les communes proches.`,
@@ -205,7 +210,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
               <ul className="space-y-2">
                 {enBref.map((t) => (
                   <li key={t} className="flex items-start gap-2.5 text-white/85 text-sm md:text-base leading-relaxed">
-                    <Check className="w-4 h-4 mt-1 flex-shrink-0" style={{ color: '#F0562A' }} /><span>{avecPrix(t)}</span>
+                    <Check className="w-4 h-4 mt-1 flex-shrink-0" style={{ color: '#F0562A' }} /><span>{b ? enrichi(t) : avecPrix(t)}</span>
                   </li>
                 ))}
               </ul>
@@ -251,11 +256,12 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
 
         {r ? (
           <>
-            <RefonteEssentiel r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={deVille(v.nom)} />
+            <RefonteEssentiel r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={deVille(v.nom)} b={b} />
             <RefonteSociete r={r} />
             <PhotoNuisibleVille basePath="/deratisation" a={r ? '' : v.a} />
             <RefonteQuartiers r={r} />
-            <RefonteSignes r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} />
+            <RefonteSignes r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} b={b} />
+            {b && <DeratPourquoi b={b} />}
           </>
         ) : (
           <>
@@ -289,7 +295,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
         )}
 
         {/* 28/11/2026 : urgence, exterminateur, société de dératisation, traitement (mots-clés demandés, 3 versions par paragraphe) */}
-        <UrgenceDeratisation slug={v.slug} a={v.a} cp={codePostal(v.slug)} />
+        <UrgenceDeratisation slug={v.slug} a={v.a} cp={codePostal(v.slug)} perso={b?.urgence} />
 
         {/* Page souris de la même ville : chaque page garde son sujet */}
         {VILLES_SOURIS.some((x) => x.slug === v.slug) && (
@@ -307,9 +313,11 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
         {r ? (
           <>
             <RefonteIntervention r={r} />
-            <RefonteLieux r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} />
+            <RefonteLieux r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} b={b} />
+            {b && <DeratSaisons b={b} />}
             <RefonteDeratiseur r={r} />
-            <RefonteSoiMeme r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={deVille(v.nom)} />
+            <RefonteSoiMeme r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} de={deVille(v.nom)} b={b} />
+            {b && <DeratErreurs b={b} />}
           </>
         ) : (
           <>
@@ -317,11 +325,12 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             <ProtocoleCondense p={PROTOCOLE_DERATISATION} a={v.a} />
           </>
         )}
-        <DeratEco a={r ? undefined : v.a} />
+        <DeratEco a={r ? undefined : v.a} intro={b ? enrichi(b.eco) : undefined} />
+        {b && <DeratApres b={b} />}
 
 
         <TarifsVille titre={`Quel prix pour une dératisation ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ""} ?`} prix="120 €" objet="une dératisation" lieu={v.a}
-          intro="Le devis est gratuit et le prix est fixé avant l’intervention. Rats ou souris, le tarif dépend du lieu et de l’ampleur."
+          intro={b?.prix ?? 'Le devis est gratuit et le prix est fixé avant l’intervention. Rats ou souris, le tarif dépend du lieu et de l’ampleur.'}
           lignes={[
             { label: 'Appartement', prix: 'dès 120 €', detail: 'Rats ou souris, postes sécurisés ou pièges' },
             { label: 'Commerce, restaurant', prix: 'sur devis', detail: 'Attestation fournie' },

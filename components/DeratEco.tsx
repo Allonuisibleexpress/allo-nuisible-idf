@@ -6,7 +6,7 @@ const ACCENT = '#E8441A'
 const VERT = '#3fb27f'
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 
-export default function DeratEco({ a, complet = false }: { a?: string; complet?: boolean }) {
+export default function DeratEco({ a, complet = false, intro }: { a?: string; complet?: boolean; intro?: React.ReactNode }) {
   const ou = a ? ` ${a}` : ''
   return (
     <section id="derat-ecologique" className="py-14 md:py-20 px-4 scroll-mt-20" style={{ background: '#081009' }}>
@@ -16,7 +16,7 @@ export default function DeratEco({ a, complet = false }: { a?: string; complet?:
           {complet ? 'Une dératisation écologique, étape par étape' : `Dératisation écologique${ou} : possible, sans aucun biocide`}
         </h2>
         <p className="text-white/70 max-w-3xl mx-auto mb-10 leading-relaxed">
-          Lors d’une dératisation, il est possible de <strong className="text-white">ne pas utiliser de biocide</strong> : aucun raticide ni poison n’est déposé chez vous. C’est ce que nous appelons une <strong className="text-white">dératisation écologique</strong>. Voici comment se déroule une intervention type{ou}.
+          {intro ?? <>Lors d’une dératisation, il est possible de <strong className="text-white">ne pas utiliser de biocide</strong> : aucun raticide ni poison n’est déposé chez vous. C’est ce que nous appelons une <strong className="text-white">dératisation écologique</strong>. Voici comment se déroule une intervention type{ou}.</>}
         </p>
         <ol className={`grid gap-4 text-left ${complet ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2 lg:grid-cols-3'}`}>
           {(complet ? ETAPES_DERAT_ECO : ETAPES_DERAT_ECO.slice(0, 5)).map((e, i) => (

@@ -8,6 +8,7 @@
 import { Check, X as Croix, ListChecks } from 'lucide-react'
 import { enrichi } from '@/components/ArticleService'
 import type { RefonteDerat } from '@/lib/refonte-deratisation'
+import type { BlocsDerat } from '@/lib/blocs-deratisation/types'
 import { PHOTOS_CHANTIERS, mini, type PhotoKey } from '@/lib/photos-chantiers'
 import { REPERES } from '@/lib/reperes-villes'
 import { NOTE_GOOGLE, FICHE_GOOGLE_URL } from '@/lib/avis-google'
@@ -18,7 +19,8 @@ const h = (s: string) => s.split('').reduce((a, c) => (a * 31 + c.charCodeAt(0))
 const IPM = { credit: 'NY State IPM Program, Cornell University', licence: 'CC BY 2.0', base: 'https://commons.wikimedia.org/wiki/File:' }
 
 // de / le : pages département (26/11/2026), « habitants du Val-de-Marne », « pour le Val-de-Marne »
-type Ctx = { r: RefonteDerat; slug: string; nom: string; a: string; cp: string; de?: string; le?: string }
+// b : textes écrits pour la ville (07/12/2026), à la place des deux formulations communes
+type Ctx = { r: RefonteDerat; slug: string; nom: string; a: string; cp: string; de?: string; le?: string; b?: BlocsDerat }
 type Img = { src: string; alt: string; legende: string; credit?: string; licence?: string; page?: string }
 
 const reel = (k: PhotoKey): Img => { const p = PHOTOS_CHANTIERS[k]; return { src: mini(p.src), alt: p.alt, legende: p.legende } }
@@ -37,12 +39,12 @@ function Figure({ img }: { img: Img }) {
 }
 
 /* ── 1. L'essentiel en 7 points ── */
-export function RefonteEssentiel({ r, slug, nom, a, cp, de }: Ctx) {
+export function RefonteEssentiel({ r, slug, nom, a, cp, de, b }: Ctx) {
   const km = REPERES[slug]?.km
   // 27/11/2026 : article en minuscule en milieu de phrase (« le canal », « le Mont-Mesly »), sauf noms de communes (« La Varenne », « Le Perreux »), et pas de deux-points imbriqué
   const zones = r.quartiers.zones.slice(0, 3).map((z) => z.nom.replace(/\s*\(.*\)$/, '').replace(' : ', ', ').replace(/^(Le |La |Les |L’)(?!(Varenne|Kremlin|Perreux|Plessis|Lilas|Courneuve|Garenne|Queue|Bourget|Mureaux|Vésinet|Haÿ|Défense)\b)/, (m) => m.toLowerCase())).join(' ; ')
   const k = h(slug) % 2
-  const points = [
+  const points = b?.essentiel ?? [
     `**Prix** : à partir de **120 € TTC** pour un appartement ${a} (${cp}), rats ou souris. Devis gratuit, donné avant l’intervention.`,
     km !== undefined && km > 0
       ? `**Délai** : notre base de Saint-Maurice est à **${km.toLocaleString('fr-FR')} km** ${de ?? `de ${nom}`}. Nous intervenons **7j/7**, en général le jour même, **sans majoration** la nuit, le week-end ou les jours fériés.`
@@ -73,7 +75,7 @@ export function RefonteEssentiel({ r, slug, nom, a, cp, de }: Ctx) {
 }
 
 /* ── 2. Les signes de présence ── */
-export function RefonteSignes({ slug, a }: Ctx) {
+export function RefonteSignes({ slug, a, b }: Ctx) {
   const k = h(slug + 's') % 2
   const trou = pick(slug, 'trou', ['trouRat1', 'trouRat2', 'trouRat3'] as PhotoKey[])
   const signes: { t: string; x: [string, string]; img?: Img }[] = [
@@ -107,13 +109,13 @@ export function RefonteSignes({ slug, a }: Ctx) {
       <div className="max-w-5xl mx-auto text-center">
         {surtitre('Savoir reconnaître')}
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-4">Rats ou souris {a} : les 6 signes qui ne trompent pas</h2>
-        <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{enrichi('Repérer tôt la présence de rongeurs permet un traitement plus court. Voici ce que nous cherchons en premier lors du diagnostic. Un doute ? Envoyez une photo, nous identifions gratuitement : voir aussi [rat ou souris : comment reconnaître](/blog/rat-ou-souris-comment-reconnaitre).')}</p>
+        <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{enrichi(b?.signes.intro ?? 'Repérer tôt la présence de rongeurs permet un traitement plus court. Voici ce que nous cherchons en premier lors du diagnostic. Un doute ? Envoyez une photo, nous identifions gratuitement : voir aussi [rat ou souris : comment reconnaître](/blog/rat-ou-souris-comment-reconnaitre).')}</p>
         <div className="grid md:grid-cols-2 gap-5 text-left">
-          {signes.map((s) => (
+          {signes.map((s, i) => (
             <article key={s.t} className="rounded-2xl p-5 md:p-6" style={card}>
               {s.img && <Figure img={s.img} />}
-              <h3 className="text-white font-black text-lg mb-2">{s.t}</h3>
-              <p className="text-white/75 leading-relaxed text-sm md:text-base">{s.x[k]}</p>
+              <h3 className="text-white font-black text-lg mb-2">{b?.signes.items[i]?.t ?? s.t}</h3>
+              <p className="text-white/75 leading-relaxed text-sm md:text-base">{b?.signes.items[i] ? enrichi(b.signes.items[i].x) : s.x[k]}</p>
             </article>
           ))}
         </div>
@@ -123,7 +125,7 @@ export function RefonteSignes({ slug, a }: Ctx) {
 }
 
 /* ── 3. Dératiser soi-même ou appeler un dératiseur ── */
-export function RefonteSoiMeme({ slug, a, nom, de }: Ctx) {
+export function RefonteSoiMeme({ slug, a, nom, de, b }: Ctx) {
   const k = h(slug + 'd') % 2
   const lignes: [string, string, string][] = [
     ['Trouver d’où viennent les rongeurs', 'Difficile sans expérience', 'Diagnostic complet des entrées et des nids'],
@@ -141,7 +143,7 @@ export function RefonteSoiMeme({ slug, a, nom, de }: Ctx) {
       <div className="max-w-5xl mx-auto text-center">
         {surtitre('Faire le bon choix')}
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-4">Dératiser soi-même ou faire appel à un dératiseur {a} ?</h2>
-        <p className="text-white/75 max-w-3xl mx-auto leading-relaxed mb-8">{intro}</p>
+        <p className="text-white/75 max-w-3xl mx-auto leading-relaxed mb-8">{b ? enrichi(b.soiMeme.intro) : intro}</p>
         <div className="overflow-x-auto rounded-2xl mb-10" style={card}>
           <table className="w-full text-left text-sm md:text-base">
             <caption className="sr-only">Comparatif : dératiser soi-même ou appeler un dératiseur professionnel</caption>
@@ -162,15 +164,15 @@ export function RefonteSoiMeme({ slug, a, nom, de }: Ctx) {
             <Figure img={{ src: '/identifier/rebouchage-acces-rongeurs.jpg', alt: 'Passages de câbles rebouchés avec de la laine métallique contre les rongeurs', legende: 'Rebouchage d’un passage de câbles avec de la laine métallique : le geste qui empêche le retour.', credit: IPM.credit, licence: IPM.licence, page: IPM.base + 'Rodent_Exclusion_(10069529336).jpg' }} />
             <h3 className="text-white font-black text-lg mb-2">Ce que vous pouvez faire vous-même</h3>
             <ul className="space-y-2 text-white/75 text-sm leading-relaxed list-none p-0 m-0">
-              {['Ranger la nourriture et les croquettes dans des boîtes fermées', 'Fermer les poubelles et sortir les sacs le jour même', 'Boucher les petits jours autour des tuyaux avec de la laine métallique', 'Débarrasser caves et garages pour supprimer les cachettes', 'Noter où vous voyez des traces : c’est précieux pour le diagnostic'].map((x) => (
-                <li key={x} className="flex items-start gap-2"><Check className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" />{x}</li>
+              {(b?.soiMeme.vous ?? ['Ranger la nourriture et les croquettes dans des boîtes fermées', 'Fermer les poubelles et sortir les sacs le jour même', 'Boucher les petits jours autour des tuyaux avec de la laine métallique', 'Débarrasser caves et garages pour supprimer les cachettes', 'Noter où vous voyez des traces : c’est précieux pour le diagnostic']).map((x) => (
+                <li key={x} className="flex items-start gap-2"><Check className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" /><span>{enrichi(x)}</span></li>
               ))}
             </ul>
           </div>
           <div className="rounded-2xl p-6" style={card}>
             <Figure img={reel(pick(slug, 'piege', ['ratPiege', 'ratPlaque', 'rongeursGlu'] as PhotoKey[]))} />
             <h3 className="text-white font-black text-lg mb-2">Quand appeler un dératiseur sans attendre</h3>
-            <p className="text-white/75 text-sm leading-relaxed">{enrichi(k
+            <p className="text-white/75 text-sm leading-relaxed">{enrichi(b ? b.soiMeme.quand : k
               ? 'Rat vu en plein jour, crottes dans plusieurs pièces, bruits chaque nuit, terriers dans le jardin, rongeur dans un commerce ou une cuisine : ce sont des signes de colonie. Plus on attend, plus le traitement est long. Voir aussi [les arnaques à éviter](/blog/arnaques-deratisation-nuisibles) pour bien choisir.'
               : 'Dès que les traces se multiplient, qu’un rat se montre de jour ou que vous gérez un commerce, faites intervenir un professionnel : une femelle peut avoir 3 à 5 portées par an (Ville de Paris). Comparez les devis et méfiez-vous des [prix qui changent sur place](/blog/arnaques-deratisation-nuisibles).')}</p>
           </div>
@@ -181,7 +183,7 @@ export function RefonteSoiMeme({ slug, a, nom, de }: Ctx) {
 }
 
 /* ── 4. La méthode selon le lieu ── */
-export function RefonteLieux({ r, slug, a, nom, le }: Ctx) {
+export function RefonteLieux({ r, slug, a, nom, le, b }: Ctx) {
   const k = h(slug + 'l') % 2
   const lieux: { t: string; x: [string, string]; img?: Img }[] = [
     { t: `Rats ou souris ${/^dans /.test(a) ? 'en appartement' : 'dans un appartement'} ${a}`, x: [
@@ -218,13 +220,13 @@ export function RefonteLieux({ r, slug, a, nom, le }: Ctx) {
       <div className="max-w-5xl mx-auto text-center">
         {surtitre('Chaque lieu sa méthode')}
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-4">Appartement, maison, cave ou restaurant : notre traitement anti-rongeurs {a}</h2>
-        <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{k ? `On ne traite pas une cave d’immeuble comme un pavillon avec jardin. Voici comment nous adaptons notre intervention ${a}, selon votre situation.` : `Le bon dispositif dépend du lieu, des personnes présentes et des animaux. Voici nos réponses, cas par cas, pour ${le ?? nom}.`}</p>
+        <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{b ? enrichi(b.lieux.intro) : k ? `On ne traite pas une cave d’immeuble comme un pavillon avec jardin. Voici comment nous adaptons notre intervention ${a}, selon votre situation.` : `Le bon dispositif dépend du lieu, des personnes présentes et des animaux. Voici nos réponses, cas par cas, pour ${le ?? nom}.`}</p>
         <div className="grid md:grid-cols-2 gap-5 text-left">
-          {lieux.map((l) => (
+          {lieux.map((l, i) => (
             <article key={l.t} className="rounded-2xl p-5 md:p-6" style={card}>
               {l.img && <Figure img={l.img} />}
-              <h3 className="flex items-start gap-2 text-white font-black text-lg mb-2"><ListChecks className="w-5 h-5 mt-0.5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" />{l.t}</h3>
-              <p className="text-white/75 leading-relaxed text-sm md:text-base">{enrichi(l.x[k])}</p>
+              <h3 className="flex items-start gap-2 text-white font-black text-lg mb-2"><ListChecks className="w-5 h-5 mt-0.5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" />{b?.lieux.items[i]?.t ?? l.t}</h3>
+              <p className="text-white/75 leading-relaxed text-sm md:text-base">{enrichi(b?.lieux.items[i]?.x ?? l.x[k])}</p>
             </article>
           ))}
         </div>
