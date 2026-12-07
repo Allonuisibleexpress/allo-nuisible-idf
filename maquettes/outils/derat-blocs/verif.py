@@ -92,8 +92,11 @@ for s in cibles:
     # mots-clés (dans les blocs seuls ; la page en compte d'autres)
     bas = net.lower()
     cle = {k: len(re.findall(k, bas)) for k in ['urgence', 'exterminateur', r'(?:société|entreprise) de dératisation', 'dératiseur', 'traitement', 'véhicule discret']}
-    for k, mini in [('urgence', 2), ('exterminateur', 2), (r'(?:société|entreprise) de dératisation', 2), ('dératiseur', 5), ('traitement', 8), ('véhicule discret', 1)]:
-        if cle[k] < mini: A.append(f'mot-clé « {k} » : {cle[k]} (minimum {mini})')
+    for k, mini, maxi in [('urgence', 2, 4), ('exterminateur', 2, 2), (r'(?:société|entreprise) de dératisation', 3, 5), ('dératiseur', 6, 10), ('traitement', 10, 17), ('véhicule discret', 2, 3)]:
+        if not mini <= cle[k] <= maxi: A.append(f'mot-clé « {k} » : {cle[k]} (attendu {mini} à {maxi})')
+    nl = len(re.findall(r'\]\(/', tout))
+    if not 14 <= nl <= 36: A.append(f"liens internes : {nl} (attendu 15 à 32)")
+    if len(mots(tout)) < 3900: A.append(f'texte court : {len(mots(tout))} mots (viser 4 000 à 4 500)')
     # originalité vis-à-vis des autres villes
     pire = (0, '')
     for o in tous:
