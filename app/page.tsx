@@ -12,6 +12,8 @@ import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
 import PhotosChantiers from '@/components/PhotosChantiers'
 import AvisDefilants from '@/components/AvisDefilants'
+import { AVIS_DEFILANTS } from '@/lib/avis-defilants'
+import { NOTE_GOOGLE, FICHE_GOOGLE_URL } from '@/lib/avis-google'
 import AccueilVilles from '@/components/AccueilVilles'
 import VillesParDepartement from '@/components/VillesParDepartement'
 import { CHAINE_YOUTUBE, PAGE_FACEBOOK, COMPTE_INSTAGRAM, COMPTE_PINTEREST, COMPTE_TIKTOK } from '@/lib/youtube'
@@ -23,7 +25,23 @@ export const metadata = pageMetadata({
 })
 
 // Fiche entreprise complète (lib/entreprise.ts) + passages lisibles par les assistants vocaux (22/11/2026)
-const localBusiness = { '@context': 'https://schema.org', ...ENTREPRISE }
+// Avis clients déclarés aux moteurs, sur l'accueil uniquement (07/12/2026, demande du gérant) : la note et le nombre d'avis
+// de la fiche Google (lib/avis-google.ts) et les avis 5 étoiles du bandeau défilant, mot pour mot (lib/avis-defilants.ts),
+// avec Google indiqué comme lieu de publication. Rappel : Google ne garantit pas d'étoiles pour des avis repris d'un autre
+// site (raison du retrait du 13/11/2026 sur les autres pages) ; pour revenir en arrière, supprimer aggregateRating et review.
+const localBusiness = {
+  '@context': 'https://schema.org',
+  ...ENTREPRISE,
+  aggregateRating: { '@type': 'AggregateRating', ratingValue: NOTE_GOOGLE.note.replace(',', '.'), bestRating: '5', worstRating: '1', reviewCount: String(NOTE_GOOGLE.nombre) },
+  review: AVIS_DEFILANTS.map((a) => ({
+    '@type': 'Review',
+    name: a.sujet,
+    author: { '@type': 'Person', name: a.auteur },
+    reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5', worstRating: '1' },
+    reviewBody: a.texte,
+    publisher: { '@type': 'Organization', name: 'Google', url: FICHE_GOOGLE_URL },
+  })),
+}
 const pageAccueil = {
   '@context': 'https://schema.org', '@type': 'WebPage', '@id': 'https://allonuisibleidf.fr/#accueil', url: 'https://allonuisibleidf.fr',
   name: 'Allo Nuisible IDF : lutte contre les nuisibles à Paris et en Île-de-France', inLanguage: 'fr-FR',
