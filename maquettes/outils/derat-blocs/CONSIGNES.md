@@ -14,7 +14,7 @@ Un fichier `lib/blocs-deratisation/<slug>.json` par ville, conforme à `lib/bloc
 - `soiMeme` : intro, 5 gestes (`vous`), `quand`. `eco` : un paragraphe sur la dératisation sans biocide dans la ville.
 - `pourquoi` : titre + 3 paragraphes (pourquoi des rats dans CETTE ville : géographie, bâti, activités).
 - `saisons` : titre, intro, 4 saisons (hiver, printemps, été, automne). `erreurs` : titre, intro, 5 erreurs. `apres` : titre, intro, 5 lieux (prévention après traitement).
-- Hauts-de-Seine et Paris SEULEMENT, deux champs de plus (ces sections étaient communes à toutes les villes du département) :
+- TOUS les départements SAUF le Val-de-Marne (donc 92, 75, 93, 91, 77, 78, 95), deux champs de plus, OBLIGATOIRES (ces sections étaient communes à toutes les villes du département) :
   - `cas` : 5 cas rencontrés par le dératiseur dans la ville (`t` titre, `x` 40 à 70 mots), qui remplacent ceux de la section « Dératiseur à … : les cas que nous rencontrons le plus » du dossier ;
   - `quiFait` : 2 ou 3 paragraphes qui remplacent le texte de la section « qui fait quoi » du dossier (le titre et le bloc de contact de la mairie restent). Reprendre les mêmes faits (règlement, rôle du propriétaire, du syndic, du bailleur, de la mairie, service municipal ou territorial cité dans le dossier) avec une rédaction propre à la ville, et sans recopier la formulation du dossier.
 - `prix` : texte simple, sans gras ni lien. `faq` : 20 questions-réponses (réponses de 35 à 70 mots).
@@ -43,6 +43,7 @@ Total visé : 4 000 à 4 500 mots par ville. Gras avec `**…**`, liens avec `[t
   - Val-de-Marne (94) : article 119 du règlement sanitaire départemental du Val-de-Marne (arrêté préfectoral du 26 février 1985).
   - Paris (75) : article 119 du règlement sanitaire de Paris (arrêté du 20 novembre 1979).
   - Hauts-de-Seine (92) : « règlement sanitaire départemental des Hauts-de-Seine », SANS numéro d'article pour les rongeurs (aucun texte lisible ne le donne) ; on peut citer les articles 26 et 120 qui interdisent de nourrir les animaux errants, pigeons compris, s'ils figurent dans le dossier.
+  - Seine-Saint-Denis (93) : « règlement sanitaire départemental de la Seine-Saint-Denis », SANS numéro d'article.
   - Autres départements : reprendre exactement ce que dit le dossier, sans numéro d'article s'il n'y en a pas.
 - La dératisation « écologique » = sans biocide, sans raticide (toujours la définir ainsi).
 
