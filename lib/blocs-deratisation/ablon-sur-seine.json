@@ -1,0 +1,284 @@
+{
+  "maj": "2026-12-07",
+  "enBref": [
+    "**Ablon-sur-Seine (94480)** tient sur **1,14 km²** au bord du fleuve. **Allo Nuisible IDF** y dératise maisons, jardins, petites résidences et commerces, depuis Saint-Maurice, à **10,6 km**.",
+    "Là où nous regardons en premier : **soupiraux et regards** des maisons des quais, **caves voûtées** du vieux village autour du quai Magne, **terriers** des jardins du coteau, **talus** de la voie du RER C, **composteurs et abris**.",
+    "Rongeurs rencontrés : le **surmulot**, monté des berges de la Seine ; la **souris domestique** et le **mulot**, qui s’invitent dans les pavillons aux premiers froids ; le **rat noir**, dans les combles.",
+    "Moyens employés : **postes d’appâtage verrouillés**, pièges mécaniques ou connectés, piège multicapture **Ekomille** sans raticide, **grilles et laine métallique** pour fermer derrière nous.",
+    "Tarif **dès 120 € TTC** en appartement, devis gratuit pour une maison et son terrain, **garantie 1 an**, techniciens **Certibiocide**, **véhicule discret** sur simple demande."
+  ],
+  "essentiel": [
+    "**Combien** : à partir de **120 € TTC** pour un appartement. Pour une maison, le devis tient compte du jardin, du garage et du vide sanitaire ; il est gratuit et vous l’avez en main avant que nous quittions Saint-Maurice.",
+    "**Quand** : tous les jours de la semaine, en général le jour même. Les **10,6 km** jusqu’à Ablon se font au même prix un mardi matin, un samedi soir ou un jour férié.",
+    "**Par où ils entrent** : côté Seine, par les soupiraux, les regards et le pied des murs ; côté coteau, par le jardin, l’abri et les aérations du vide sanitaire ; près de la gare, par les talus de la voie ferrée.",
+    "**Comment** : le dératiseur pose des postes **fermés à clé** ou des pièges sur les coulées, revient contrôler les consommations, puis grillage et rebouche. Le traitement s’achève quand plus rien n’est consommé.",
+    "**Sans raticide** : au jardin, près d’un potager, d’un chien ou d’enfants, pièges mécaniques et **Ekomille** remplacent l’appât. C’est notre [dératisation écologique](/services/deratisation-ecologique).",
+    "**À qui revient la démarche** : d’après Wikipédia, **62,4 %** des habitants possèdent leur logement. L’**article 119** du règlement sanitaire du Val-de-Marne leur confie, comme aux syndics, bailleurs et occupants, la lutte contre les rongeurs. Rats sur un quai ou dans la rue : mairie d’Ablon-sur-Seine.",
+    "**Ce que vous gardez** : une garantie de **1 an**, une attestation d’intervention, un technicien certifié **Certibiocide** à rappeler, et la possibilité d’une venue en véhicule discret."
+  ],
+  "signes": {
+    "intro": "Ablon est une commune de jardins posée le long d’un fleuve : les premiers indices se trouvent dehors aussi bien que dedans. Faites le tour de la maison avant d’ouvrir les placards. Voici les six signes que nos techniciens cherchent, du quai jusqu’en haut du coteau. Vous hésitez devant une trace ? Notre outil [identifier le nuisible](/identifier-nuisible) vous aide à mettre un nom dessus.",
+    "items": [
+      {
+        "t": "Des crottes au garage, dans l’abri ou contre un mur de cave",
+        "x": "Dans un pavillon, elles apparaissent là où l’on passe peu : derrière la tondeuse, sous l’établi, près du sac de graines pour oiseaux. En fuseau et longues de **1 à 2 cm**, elles viennent d’un rat ; fines, de quelques millimètres, d’une souris ou d’un mulot ([crottes de rat ou de souris](/blog/crottes-de-rat-ou-de-souris-reconnaitre)). Balayez, puis revenez le lendemain : s’il y en a de nouvelles, le rongeur est toujours là."
+      },
+      {
+        "t": "Un soupirail sans grille, un bas de porte qui bâille",
+        "x": "Les maisons anciennes du vieux village, autour du quai Magne, ont des murs de pierre, des caves voûtées et des soupiraux côté Seine. Un joint parti, une grille rouillée, et le rat entre de plain-pied. Dans les pavillons plus récents, regardez le bas de la porte de garage et le passage des tuyaux : une souris se faufile par un jour de l’épaisseur d’un stylo ([par où entrent les souris](/blog/souris-par-ou-entrent-elles))."
+      },
+      {
+        "t": "Des terriers dans la terre limoneuse des jardins",
+        "x": "Les sols d’Ablon sont limoneux, ce qui a fait vivre ses cultures ; c’est aussi une terre que le surmulot creuse sans peine. Cherchez un trou net, sans monticule, au pied d’un mur, sous la terrasse ou derrière l’abri, prolongé par une coulée dans l’herbe. La taupe, elle, laisse des buttes. Pour comparer : [un trou dans le jardin](/blog/trou-dans-le-jardin)."
+      },
+      {
+        "t": "Des pas au-dessus du plafond, des grattements sous le plancher",
+        "x": "Dans une maison, le bruit dit où chercher. Sous le plancher du rez-de-chaussée, c’est le vide sanitaire, domaine du surmulot. Au-dessus de la chambre, ce sont les combles, où grimpe le rat noir ([rats dans les combles](/blog/rats-dans-les-combles)). Dans une cloison, à petits coups pressés, pensez souris. Les rongeurs s’activent quand la maison s’endort et que le dernier RER est passé."
+      },
+      {
+        "t": "Des marques grasses sur un rebord et une odeur qui pique",
+        "x": "À force de reprendre le même trajet, le rat y laisse un film sombre : rebord de soupirail, tuyau d’évacuation, angle d’un mur de cave. Dans le sous-sol fermé d’une maison des quais, l’urine ajoute une odeur piquante, proche de l’ammoniaque. Une trace luisante est récente ; sèche et poussiéreuse, elle peut dater d’une ancienne visite."
+      },
+      {
+        "t": "Des sacs de graines, des tuyaux et des fils attaqués",
+        "x": "Sac de terreau éventré, croquettes du chien entamées dans le garage, tuyau d’arrosage percé, isolant du vide sanitaire en charpie : le rongeur s’attaque à tout ce qui passe à portée pour user ses incisives, dont la pousse ne s’arrête pas. Vérifiez surtout les fils : rallonge de l’abri, moteur du portail, câbles du garage. Un fil dénudé peut causer un court-circuit."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Urgence rats à Ablon-sur-Seine (94480) : votre dératiseur 7j/7, même tarif le week-end",
+    "paras": [
+      "Un rat qui traverse la terrasse en plein après-midi, des bruits de galop au-dessus du lit, un museau dans la cuvette des toilettes d’une maison du quai : à Ablon, l’**urgence** a le visage d’un pavillon où plus personne ne dort tranquille. Notre **société de dératisation** part de Saint-Maurice, à **10,6 km**, **7 jours sur 7**, et arrive en général **le jour même**. Le premier **traitement** est posé pendant cette visite. Soir, samedi, dimanche, jour férié : le prix annoncé ne change pas.",
+      "On nous demande parfois un « **exterminateur de rats** à Ablon-sur-Seine ». Le terme décrit la première moitié du travail. La seconde consiste à comprendre comment un rat de berge est arrivé jusqu’à votre cuisine, puis à lui fermer la route : grille au soupirail, laine métallique autour des tuyaux, seuil au garage. Nos techniciens **Certibiocide** donnent le tarif avant de partir et vous laissent une **attestation d’intervention**.",
+      "Attendre complique tout. Une femelle surmulot est capable de se reproduire dès **8 semaines** et peut avoir **3 à 5 portées** par an, selon la Ville de Paris ([la reproduction des rats](/blog/reproduction-des-rats)). Dans une rue de jardins mitoyens, la colonie d’un terrain devient en une saison celle de la rue. Après l’élimination, une désinfection du garage ou de la cave reste possible. Résidences, commerces et établissements d’Ablon peuvent demander un [contrat de suivi](/professionnels)."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "Une photo envoyée, un prix reçu",
+      "x": "Terrier au pied du mur, crottes dans l’abri, sac rongé : envoyez la photo sur WhatsApp. Nous identifions le rongeur et chiffrons. Pour un appartement à Ablon-sur-Seine, c’est à partir de 120 € TTC ; pour une maison, sur devis gratuit."
+    },
+    {
+      "t": "Le tour complet de la maison et du terrain",
+      "x": "Soupiraux et regards côté Seine, pied des murs, abri, compost, garage, aérations du vide sanitaire, clôture du fond : le dératiseur suit les coulées jusqu’à l’entrée et jusqu’au nid."
+    },
+    {
+      "t": "Postes, pièges ou Ekomille : le choix se fait avec vous",
+      "x": "Postes d’appâtage verrouillés et fixés au sol, pièges mécaniques ou connectés, ou [piège Ekomille sans raticide](/services/deratisation-ecologique) si un chien, des poules ou un potager occupent le jardin."
+    },
+    {
+      "t": "On ferme, on contrôle, on garantit",
+      "x": "Grilles sur les soupiraux, laine métallique dans les passages, relevés des postes jusqu’à l’arrêt des consommations, garantie 1 an. Tous les tarifs : [prix d’une dératisation](/tarifs/deratisation)."
+    }
+  ],
+  "lieux": {
+    "intro": "D’après Wikipédia, Ablon compte **32,9 %** de maisons et **65,5 %** d’appartements : le traitement d’un pavillon du coteau n’a rien à voir avec celui d’une résidence proche de la gare. Du coteau aux quais, voici comment le traitement s’adapte à chaque type de lieu.",
+    "items": [
+      {
+        "t": "En appartement : la souris d’abord",
+        "x": "Dans les résidences d’Ablon, c’est la souris domestique qui occupe les étages. Elle suit les gaines et sort sous l’évier, derrière le four, dans le placard du chauffe-eau. Nous plaçons des pièges et des postes fermés sur ces points, puis nous calfeutrons le tour des canalisations. Personne n’a besoin de quitter les lieux. Toutes nos pages [souris dans le Val-de-Marne](/souris/val-de-marne)."
+      },
+      {
+        "t": "Maison avec jardin : le chantier type à Ablon",
+        "x": "Ici, on dératise un terrain en même temps qu’un bâtiment. Le rat s’installe sous l’abri ou la terrasse, se nourrit au [composteur](/blog/rat-compost) ou sous la mangeoire, puis gagne le garage et le [vide sanitaire](/blog/rat-vide-sanitaire). Nous traitons les galeries, protégeons le compost, posons des grilles sur les aérations et vérifions la clôture commune : si le terrier passe chez le voisin, il faut le lui dire."
+      },
+      {
+        "t": "Cave voûtée, sous-sol et garage enterré",
+        "x": "Dans les maisons anciennes proches du quai Magne, la cave est en pierre, fraîche, percée d’un soupirail : un abri tout trouvé à deux pas de la berge. Nous y fixons des postes le long des murs, inspectons les regards et le siphon de sol, puis fermons chaque ouverture avec une grille à mailles serrées. Même démarche dans le parking d’une résidence, rampe et local technique compris."
+      },
+      {
+        "t": "Petite copropriété ou résidence : l’affaire du syndic",
+        "x": "Local à poubelles, caves, parking, espaces verts : ces parties communes dépendent du syndic ou du bailleur, que l’article 119 du règlement sanitaire départemental oblige à agir ([la dératisation est-elle obligatoire ?](/blog/deratisation-obligatoire-reglement-sanitaire)). Nous leur fournissons plan des postes, registre des passages et rapport. Dans une petite résidence, un contrat à passages réguliers évite de repartir de zéro chaque hiver."
+      },
+      {
+        "t": "Commerces et restaurants proches de la gare et des quais",
+        "x": "Boulangerie, restaurant, épicerie, cantine : dès qu’il y a une réserve et des déchets alimentaires, le rat du quai n’a qu’une rue à traverser. Nous passons hors des heures d’ouverture, en **véhicule discret** si vous le demandez, et constituons le dossier exigé lors d’un contrôle d’hygiène : postes numérotés, plan de localisation, registre, attestation."
+      },
+      {
+        "t": "Locaux d’activité, écoles et équipements sportifs",
+        "x": "Ablon dispose de deux écoles maternelles, d’une école élémentaire, d’un collège, d’un stade et d’un gymnase. Vestiaires, réserves de matériel et locaux techniques restent fermés pendant les vacances : les rongeurs en profitent. Pour ces sites comme pour les bureaux et les ateliers, nous proposons des visites planifiées et un rapport après chaque passage ([services aux professionnels](/professionnels))."
+      },
+      {
+        "t": "Désinfection du garage, de la cave ou du vide sanitaire",
+        "x": "Le rat souille ce qu’il traverse : urine le long des murs, crottes près de la nourriture. Une fois la colonie éliminée, la cave d’une maison des quais ou le garage d’un pavillon mérite un nettoyage sérieux. Notre [désinfection](/services/desinfection) démarre à **150 €** ; nous la recommandons avant d’y remettre bocaux, pommes de terre ou jouets d’enfants."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "Peut-on régler le problème soi-même à Ablon ? Contre une souris entrée par le garage en novembre, oui : quelques tapettes le long des murs, un bas de porte, et l’affaire est close. Contre des surmulots qui ont un terrier au jardin et la Seine pour réserve, les pièges du magasin de bricolage prennent un ou deux jeunes, et la colonie continue.",
+    "vous": [
+      "Fermer le composteur et n’y mettre ni viande, ni poisson, ni restes cuisinés",
+      "Rentrer chaque soir la gamelle du chien et ramasser les graines tombées sous la mangeoire",
+      "Ranger le bois de chauffage sur des tasseaux, à distance des murs de la maison",
+      "Poser une grille fine sur chaque soupirail et chaque aération qui regarde vers la Seine",
+      "Prévenir les voisins dont le jardin touche le vôtre et photographier chaque trou"
+    ],
+    "quand": "Faites venir un dératiseur si le rat se montre de jour, si un terrier rouvre après avoir été comblé, si vous entendez courir sous le plancher ou dans les combles, ou si un rongeur est apparu dans les toilettes. Ne comptez pas sur les ultrasons, les rongeurs finissent par s’y accoutumer ([ultrasons anti-rongeurs](/blog/ultrasons-anti-rongeurs-efficaces)). Et avant de signer quoi que ce soit avec un démarcheur, lisez [les arnaques à éviter](/blog/arnaques-deratisation-nuisibles)."
+  },
+  "eco": "À Ablon-sur-Seine, où un logement sur trois est une maison avec son terrain, la **dératisation écologique** s’adresse d’abord aux jardins. Elle se fait sans biocide et sans raticide. Elle convient aux terrains où vit un chien, où picorent des poules, où poussent des légumes, ainsi qu’aux abords des écoles. Pièges mécaniques, piège multicapture Ekomille, puis fermeture des accès : le déroulement est détaillé ci-dessous.",
+  "pourquoi": {
+    "titre": "Pourquoi des rats à Ablon-sur-Seine ? Un village bâti le long du fleuve",
+    "paras": [
+      "Ablon occupe 1,14 km² tout au sud du Val-de-Marne, sur la rive gauche de la Seine, face à Vigneux-sur-Seine. Sur un territoire aussi étroit, le fleuve n’est jamais loin d’une maison. À hauteur de la Saussaie des Gobelins, l’écluse d’Ablon aligne deux sas, un barrage central et une passerelle. Berges, quais, ouvrages et végétation de rive : c’est le milieu de vie du **surmulot**, qui nage et creuse ses galeries dans les talus. De là, il remonte vers les jardins par les regards et le pied des murs.",
+      "L’histoire du lieu explique le bâti. Vers 1601, Ablon n’était qu’un hameau d’une trentaine de foyers, des maisons alignées sur la rive près d’un castel de 1348 dont il reste la tour, quai Magne. Le village a longtemps vécu du fleuve : commerce par l’eau et cultures sur des sols limoneux. Les maisons anciennes en gardent des caves voûtées et des murs de pierre ; les jardins, une terre qui se creuse facilement.",
+      "Puis la commune est devenue résidentielle, traditionnellement pavillonnaire, desservie par la gare d’Ablon sur la ligne C du RER. D’après Wikipédia, 8,8 % des logements y sont vacants. Chaque pavillon ajoute un jardin, un abri, un compost, un garage ; chaque maison fermée, un refuge où personne ne dérange les rongeurs ; la voie ferrée, ses talus. Pour notre entreprise de dératisation, Ablon se traite donc rue par rue, en parlant aux voisins : un terrier ignore les clôtures."
+    ]
+  },
+  "saisons": {
+    "titre": "Du gel de janvier aux fruits de septembre : les rongeurs à Ablon, saison après saison",
+    "intro": "Le rat fait des petits douze mois sur douze. Ce qui varie à Ablon-sur-Seine, c’est ce que le jardin lui offre et l’endroit où il se met à l’abri. Petit calendrier pour savoir quoi vérifier.",
+    "items": [
+      {
+        "t": "Hiver : garage, cave et vide sanitaire",
+        "x": "Quand le jardin gèle, la vie se replie sous la maison. Le vide sanitaire reste hors gel, le garage abrite les sacs de graines et la chaudière réchauffe la cave. C’est la saison des bruits sous le plancher. Dans les maisons des quais, jetez un œil aux soupiraux après chaque coup de vent : une grille tombée ne se remarque pas de l’intérieur."
+      },
+      {
+        "t": "Printemps : la terre remuée, les terriers visibles",
+        "x": "On bêche le potager, on vide l’abri, on retourne le compost, et l’on tombe sur une galerie ou un nid. La terre limoneuse, ramollie par les pluies, se creuse vite. Un terrier repéré en mars, avant que l’herbe ne le cache, se traite plus simplement qu’en plein été. Ne le comblez pas : photographiez-le et laissez-le ouvert pour le diagnostic."
+      },
+      {
+        "t": "Été : les quais, les repas dehors et le compost",
+        "x": "Promenades sur les quais, repas en terrasse, compost gonflé d’épluchures, eau de l’arrosage : en été, le jardin nourrit et abreuve. Le rat sort à la tombée du jour, longe la haie et repart. Avant de partir en vacances, videz la mangeoire, fermez le composteur et demandez à un voisin de vous signaler tout trou nouveau."
+      },
+      {
+        "t": "Automne : souris et mulots poussent la porte",
+        "x": "Les fruits tombés attirent les rongeurs au pied des arbres ; puis les premières nuits froides les envoient vers le garage, le cellier et les combles. Le mulot, hôte des haies et des talus de la voie ferrée, entre alors dans les pavillons, tout comme la souris. C’est le moment de poser un bas de porte, de boucher le tour des tuyaux et de contrôler les aérations."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Ablon-sur-Seine : cinq réflexes de jardinier qui arrangent les rats",
+    "intro": "Dans une commune de pavillons, on a l’habitude de régler soi-même les soucis du jardin. Avec les rats, certains réflexes se retournent contre vous. En voici cinq, relevés par nos dératiseurs, avec la bonne manière de s’y prendre.",
+    "items": [
+      {
+        "t": "Noyer le terrier au tuyau d’arrosage",
+        "x": "Le surmulot est un nageur, un rat de rivière. L’eau envoyée dans la galerie le fait sortir par une autre issue, parfois du côté de la maison, et il recreuse le soir même dans une terre devenue plus tendre. Un terrier se traite avec un poste ou un piège placé sur la coulée, pas avec le jet."
+      },
+      {
+        "t": "Lancer des sachets de raticide sous l’abri",
+        "x": "Un sachet jeté sous l’abri ou dans le trou peut finir dans la gueule du chien, le bec d’une poule ou le jardin d’à côté. Personne ne sait ce qui a été mangé, ni par qui. Nos appâts sont enfermés dans des postes à clé, fixés au sol, et chaque relevé est noté : c’est ce qui permet de dire quand la colonie est finie."
+      },
+      {
+        "t": "Déplacer le poste pour tondre ou ratisser",
+        "x": "Un rat met des jours à accepter un objet posé sur son chemin. Si le poste change de place à chaque tonte, il redevient suspect à ses yeux et reste intact. Tondez autour, ratissez autour, et laissez-le au même endroit jusqu’à notre retour ([le mode de vie du rat](/blog/rat-mode-de-vie))."
+      },
+      {
+        "t": "Planter des ultrasons au potager ou au garage",
+        "x": "Piquets à ultrasons au jardin, boîtier sur une prise du garage : l’effet, quand il existe, dure le temps que les rongeurs s’y fassent. Pendant ces semaines perdues, le nid se remplit. Un seuil sous la porte et un compost fermé coûtent moins cher et servent plus longtemps."
+      },
+      {
+        "t": "Cimenter le soupirail avec les rats à l’intérieur",
+        "x": "Boucher d’abord, traiter ensuite : c’est l’ordre inverse du bon. Les rats enfermés dans la cave rongent pour ressortir. Et une cave du bord de Seine privée d’aération prend l’humidité. On traite, on attend l’arrêt des consommations, puis on pose une grille métallique qui laisse passer l’air."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Après la dératisation : un jardin et une maison qui n’invitent plus les rats",
+    "intro": "Le traitement terminé, il reste à ne pas remettre le couvert. À Ablon, où la Seine fournira toujours de nouveaux candidats, ces habitudes comptent double.",
+    "items": [
+      {
+        "t": "Au jardin",
+        "x": "Composteur fermé et posé sur un grillage fin, fruits ramassés, mangeoire au-dessus d’un plateau, herbe courte le long des clôtures. Rien ne doit rester appuyé contre l’abri : planches, tuiles et pots empilés font un toit pour un terrier."
+      },
+      {
+        "t": "Dans la maison, le garage et le vide sanitaire",
+        "x": "Graines, croquettes et farine dans des bidons ou des boîtes à couvercle. Seuil en bon état sous la porte du garage, grilles en place sur toutes les aérations, tour des tuyaux bouché. Au printemps puis avant l’hiver, refaites ce tour avec une lampe."
+      },
+      {
+        "t": "Dans une maison des quais",
+        "x": "Soupiraux grillagés, regards fermés par leur tampon, abattant des toilettes baissé si la maison reste vide. Avant une absence prolongée, descendez vérifier la cave : une maison silencieuse au bord de l’eau est vite visitée."
+      },
+      {
+        "t": "En résidence",
+        "x": "Local à poubelles fermé, conteneurs avec couvercle, rien au sol, espaces verts entretenus au pied des façades. Demandez au syndic d’inscrire un passage de contrôle régulier et d’afficher la marche à suivre dans le hall : qui appeler, quoi photographier."
+      },
+      {
+        "t": "Dans un commerce, une école ou un club",
+        "x": "Réserves surélevées, déchets sortis chaque soir, placards du goûter et local du stade vidés avant les vacances. Tenez un cahier des signalements : la date, le lieu et une photo suffisent à notre technicien pour agir dès son arrivée."
+      }
+    ]
+  },
+  "prix": "Pour Ablon-sur-Seine, nous fixons le prix avant de venir, à partir de vos photos, et le devis ne coûte rien. Un appartement, rats ou souris, démarre à 120 € TTC. Une maison se chiffre selon la taille du terrain, le nombre de postes, les accès à fermer (soupiraux, vide sanitaire, garage) et les visites de contrôle nécessaires. Ce montant vaut en semaine comme le soir, le week-end ou un jour férié, et le travail est garanti 1 an.",
+  "faq": [
+    {
+      "q": "À quel prix revient une dératisation à Ablon-sur-Seine ?",
+      "a": "Le tarif part de **120 € TTC** pour un appartement, rats ou souris. Pour une maison avec jardin, il dépend du terrain et des accès à fermer : nous vous l’indiquons sur devis gratuit, avant de nous déplacer. Notre grille complète, de l’appartement près de la gare à la maison des quais, se trouve sur la page [prix d’une dératisation](/tarifs/deratisation)."
+    },
+    {
+      "q": "Pouvez-vous venir le jour même à Ablon, y compris un dimanche ?",
+      "a": "Oui, en général. Nos techniciens partent de Saint-Maurice, à 10,6 km, 7j/7, et le dimanche, le soir ou un jour férié sont facturés comme un jour ordinaire. En cas d’urgence, appelez ou envoyez une photo sur WhatsApp : nous vous donnons un créneau dans la foulée."
+    },
+    {
+      "q": "La Seine est-elle la cause des rats à Ablon ?",
+      "a": "Elle en est la première explication. Le surmulot vit sur les berges, nage et creuse dans les talus. Ablon s’étire sur la rive gauche du fleuve : les maisons des quais sont en première ligne, et les jardins du coteau ne sont qu’à quelques rues."
+    },
+    {
+      "q": "L’écluse d’Ablon et la Saussaie des Gobelins sont-elles des secteurs à rats ?",
+      "a": "Ce sont des lieux où l’eau, les berges et la végétation se rejoignent, donc un habitat qui convient au surmulot. Si vous y voyez des rats, prévenez la mairie d’Ablon-sur-Seine, compétente pour les quais et la voie publique. Riverain, faites vérifier vos soupiraux, vos regards et le pied de vos murs."
+    },
+    {
+      "q": "Ma maison ancienne près du quai Magne a une cave voûtée : comment la protéger ?",
+      "a": "Commencez par le soupirail : il lui faut une grille métallique à mailles fines, solidement scellée. Faites ensuite reprendre les joints ouverts des murs de pierre et vérifiez le tampon des regards. S’il y a déjà des crottes, le traitement passe avant le rebouchage, sinon vous enfermez les rats à l’intérieur."
+    },
+    {
+      "q": "Trou dans la pelouse : rat, taupe ou mulot ?",
+      "a": "Le rat creuse un trou net, sans terre rejetée, au pied d’un mur, d’une terrasse ou d’un abri, avec une coulée tassée dans l’herbe. La taupe laisse des monticules, le mulot de petits orifices près des haies. Une photo prise de près, à côté d’un objet qui donne l’échelle, nous permet de trancher."
+    },
+    {
+      "q": "Mon jardin longe la voie du RER C : est-ce un risque ?",
+      "a": "Les talus ferroviaires sont des bandes de végétation peu dérangées, où rats et mulots circulent et nichent. Un jardin en bordure reçoit leurs visites, surtout s’il offre un compost ou des graines. Nous posons des postes le long de la clôture du fond et vérifions qu’aucun terrier ne passe dessous."
+    },
+    {
+      "q": "Faut-il renoncer au composteur à Ablon ?",
+      "a": "Non, mais il doit être fermé, couvercle compris, et posé sur un grillage fin qui empêche de creuser par-dessous. N’y mettez ni viande, ni poisson, ni plats cuisinés, et brassez-le régulièrement. Si un terrier s’ouvre à côté du bac, demandez un traitement avant de le déplacer."
+    },
+    {
+      "q": "Qui doit payer : propriétaire, locataire ou syndic ?",
+      "a": "Pour un logement loué, le propriétaire : c’est au bailleur, selon l’article 6 de la loi du 6 juillet 1989, de remettre un logement exempt de nuisibles, qu’il s’agisse d’un pavillon du coteau ou d’un appartement près de la gare. Pour les parties communes d’une résidence, le syndic ou le bailleur. Pour sa propre maison, le propriétaire occupant, qui appelle directement une société de dératisation."
+    },
+    {
+      "q": "Un terrier passe sous la clôture depuis le jardin voisin : comment s’organiser ?",
+      "a": "Parlez-lui, simplement : un terrier traverse les clôtures et aucun des deux jardins ne s’en débarrassera sans l’autre. Proposez un traitement le même jour des deux côtés, c’est ce qui marche le mieux dans une rue de pavillons. Nous pouvons établir un devis pour chaque terrain."
+    },
+    {
+      "q": "Peut-on dératiser un jardin sans poison, avec un chien et des enfants ?",
+      "a": "Oui. Nous utilisons alors des pièges mécaniques et le [piège multicapture Ekomille](/services/deratisation-ecologique), sans raticide ni autre biocide, puis nous fermons les accès. Si un appât s’avère nécessaire, il est enfermé dans un poste à clé, fixé hors d’atteinte. Pour aller plus loin : [dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats)."
+    },
+    {
+      "q": "Un rat peut-il vraiment sortir des toilettes dans une maison proche de la Seine ?",
+      "a": "Oui. Le surmulot nage et remonte les canalisations depuis le réseau d’assainissement, chemin direct quand le fleuve est proche. Baissez l’abattant, chargez-le d’un objet lourd et prévenez-nous. La parade durable est un clapet anti-retour posé par un plombier ([rat dans les toilettes](/blog/rat-dans-les-toilettes))."
+    },
+    {
+      "q": "J’entends courir dans les combles : rat ou souris ?",
+      "a": "Sous un toit, les deux suspects sont le rat noir, bon grimpeur, et la souris. Le premier fait un bruit de pas, la seconde un trottinement léger. Montez voir l’isolant : galeries, crottes, laine déplacée. Dans une maison du coteau, ils montent par une gouttière, une branche ou une gaine : le traitement des combles va donc de pair avec la fermeture de ces accès."
+    },
+    {
+      "q": "Comment distinguer un rat d’une souris sans l’avoir vu ?",
+      "a": "Par les crottes : 1 à 2 cm et en fuseau pour un rat, quelques millimètres pour une souris ([rat ou souris](/blog/rat-ou-souris-comment-reconnaitre)). Par le lieu aussi : terrier au jardin et cave, c’est le rat ; placard de cuisine et cloison, la souris. Envoyez-nous une photo, l’identification est gratuite."
+    },
+    {
+      "q": "Combien de temps pour être débarrassé des rats dans un jardin ?",
+      "a": "Comptez plusieurs passages. Les premiers jours, les rats évitent les postes ; puis les consommations montent, baissent, s’arrêtent. C’est cet arrêt, constaté lors des relevés, qui marque la fin du traitement, et non une date fixée d’avance. Repères dans [combien de temps dure une dératisation](/blog/deratisation-combien-de-temps-resultat)."
+    },
+    {
+      "q": "Pourquoi les rats boudent-ils le poste installé au jardin ?",
+      "a": "Parce qu’ils se méfient de toute nouveauté sur leur parcours. Il faut en général quelques jours avant la première consommation. Le poste doit rester exactement où il est : ni déplacé pour la tondeuse, ni recouvert, ni doublé d’un produit du commerce. Notre technicien juge de l’évolution à chaque relevé."
+    },
+    {
+      "q": "La maison d’à côté est vide depuis des mois : est-ce un problème ?",
+      "a": "Cela peut l’être : d’après Wikipédia, 8,8 % des logements d’Ablon sont vacants. Un jardin en friche et une maison fermée offrent aux rongeurs le calme, l’abri et parfois des fruits au sol. Nous pouvons poser une ligne de postes de votre côté de la clôture et fermer les passages sous le grillage."
+    },
+    {
+      "q": "Désinfectez-vous un garage ou une cave après le passage des rats ?",
+      "a": "Oui. La désinfection se fait après la dératisation, à partir de 150 €. Elle est utile dans un garage où l’on range l’alimentation du chien, une cave où l’on garde bocaux et bouteilles, ou un vide sanitaire resté occupé longtemps par les rongeurs."
+    },
+    {
+      "q": "Intervenez-vous aussi à Villeneuve-le-Roi, Athis-Mons et Vigneux-sur-Seine ?",
+      "a": "Oui. Ablon touche [Villeneuve-le-Roi](/deratisation/villeneuve-le-roi) et [Athis-Mons](/deratisation/athis-mons), et fait face à [Vigneux-sur-Seine](/deratisation/vigneux-sur-seine) de l’autre côté du fleuve. Nous dératisons aussi à [Orly](/deratisation/orly), à [Villeneuve-Saint-Georges](/deratisation/villeneuve-saint-georges) et à [Paray-Vieille-Poste](/deratisation/paray-vieille-poste), avec la même méthode et la même garantie."
+    },
+    {
+      "q": "Exterminateur, dératiseur : comment choisir le bon professionnel à Ablon ?",
+      "a": "Peu importe le nom sur la carte de visite. À Ablon, demandez à voir le certificat Certibiocide du technicien, exigez un montant ferme avant qu’il traverse la ville, une garantie par écrit et, en fin de traitement, une attestation. Méfiez-vous du démarcheur qui sonne au portail, comme du devis qui enfle une fois le technicien entré dans le jardin."
+    }
+  ]
+}

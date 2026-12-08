@@ -1,0 +1,284 @@
+{
+  "maj": "2026-12-07",
+  "enBref": [
+    "À **Boissy-Saint-Léger (94470)**, **Allo Nuisible IDF** élimine rats et souris dans les cités du nord de la gare, le vieux bourg, les pavillons et les écuries proches de Grosbois. Départ de Saint-Maurice, à **10,1 km**.",
+    "Ce que nous contrôlons d’abord à Boissy : **caves, vide-ordures et locaux à poubelles** de la Haie Griselle et de la Hêtraie, **soupiraux** des maisons en pierre du bourg, **réserves de grain et de fourrage**, **abris et poulaillers** des jardins en lisière.",
+    "Espèces en cause : **surmulot** dans les sous-sols et autour des bennes, **souris domestique** dans les immeubles et les réserves d’aliments, **rat noir** dans les greniers, **mulot** à l’automne côté bois.",
+    "Outils : **postes d’appâtage verrouillés** tenus hors d’atteinte des chevaux et des chiens, pièges mécaniques ou connectés, **Ekomille** multicapture sans raticide, puis **rebouchage** des accès.",
+    "Appartement **dès 120 € TTC**, devis gratuit pour un pavillon, une écurie ou une résidence, **garantie 1 an**, techniciens **Certibiocide**, **véhicule discret sur simple demande**."
+  ],
+  "essentiel": [
+    "**Tarif** : un appartement de la Haie Griselle, de la Hêtraie ou du parvis de la gare se traite **dès 120 € TTC**. Pavillon, écurie, commerce du bourg : le devis, gratuit, part d’une photo et vous parvient avant le rendez-vous.",
+    "**Trajet** : **10,1 km** depuis Saint-Maurice. Le dératiseur vient à Boissy **7j/7**, en général le jour même ; ni la soirée, ni le dimanche, ni un jour férié ne modifient le prix.",
+    "**Trois Boissy** : le domaine de Grosbois et ses chevaux, les grands ensembles au nord du RER A, le bourg ancien entouré de pavillons. Grain et fourrage ici, sous-sols partagés là, caves en pierre ailleurs : la recherche ne démarre pas au même endroit.",
+    "**Déroulé du traitement** : repérage des trajets, pose de postes fermés à clé ou de pièges, obturation des passages, puis relevés jusqu’à ce que les appâts restent entiers.",
+    "**Option sans raticide** : pièges et **Ekomille**, à privilégier dans une écurie, un poulailler ou un jardin où le chien circule ([dératisation écologique](/services/deratisation-ecologique)).",
+    "**Responsabilités** : à Boissy comme dans tout le département, l’**article 119** du règlement sanitaire départemental fait de chaque propriétaire, bailleur, syndic ou occupant un acteur de la lutte contre les rongeurs. À la Haie Griselle, les parties communes regardent le bailleur ; un pavillon, son propriétaire ; la rue, la mairie de Boissy-Saint-Léger.",
+    "**Engagements** : garantie **1 an**, certification **Certibiocide**, attestation d’intervention, et véhicule discret quand vous préférez que la résidence ou la clientèle ne remarque rien."
+  ],
+  "signes": {
+    "intro": "Une écurie de Boissy-Saint-Léger, un sous-sol de la Hêtraie et une maison en pierre du bourg ne livrent pas leurs indices au même endroit. Les six signes ci-dessous sont ceux que notre dératiseur contrôle en premier. Vous ne savez pas à qui vous avez affaire ? La page [identifier le nuisible](/identifier-nuisible) aide à mettre un nom sur l’animal.",
+    "items": [
+      {
+        "t": "Des crottes près du grain, des conteneurs ou du garde-manger",
+        "x": "Dans une réserve d’aliments pour chevaux, cherchez au pied des sacs et le long des murs. À la Haie Griselle et à la Hêtraie, descendez à la cave et regardez sous la colonne du vide-ordures. Mesurez ensuite ce que vous trouvez, sachant qu’un rat laisse des crottes de **1 à 2 cm** et une souris des grains de quelques millimètres ([crottes de rat ou de souris](/blog/crottes-de-rat-ou-de-souris-reconnaitre))."
+      },
+      {
+        "t": "Des trous dans les portes de box, les abris et les soupiraux",
+        "x": "Le bois d’une porte d’écurie ou d’un abri de jardin finit par céder sous les dents, et l’ouverture ronde, aux bords rongés, ne trompe pas. Dans le bourg, autour de l’église Saint-Léger, les maisons en pierre ont des soupiraux qui, sans grille, mènent droit à la cave. En appartement, la souris se contente du jeu autour d’un tuyau, large comme un stylo."
+      },
+      {
+        "t": "Des terriers sous le poulailler, le composteur ou la dalle de l’abri",
+        "x": "Dans les jardins des quartiers pavillonnaires, le rat creuse là où la nourriture tombe, c’est-à-dire au pied du poulailler, à côté du bac à compost ou sous la dalle de l’abri. Près des écuries, les stocks de fourrage lui offrent le couvert en plus du gîte. L’entrée est nette, sans monticule, et l’herbe est couchée sur le trajet qui y conduit ([un trou dans le jardin](/blog/trou-dans-le-jardin))."
+      },
+      {
+        "t": "Des galopades au grenier ou dans le plafond de la cave",
+        "x": "Dans un pavillon proche des bois, les bruits viennent des combles ou du grenier et commencent à la tombée du jour : rat noir, souris, ou lérot si la maison touche la lisière ([lérot dans le grenier](/blog/lerot-grenier-combles)). Dans les cités du nord de la gare, on entend gratter dans les gaines, d’un étage à l’autre."
+      },
+      {
+        "t": "Des coulées noircies sur les poutres, les tuyaux et les bas de mur",
+        "x": "À force de passer, le rat graisse son itinéraire : une marque brune suit la poutre d’une écurie, la canalisation d’une cave de la Hêtraie, le bas d’un mur de parking près de la gare. Ajoutez une odeur d’urine qui pique le nez dans un local fermé, et vous tenez la preuve d’un trajet emprunté chaque nuit."
+      },
+      {
+        "t": "Des sacs d’aliments, des bacs et des câbles attaqués",
+        "x": "Sac de granulés éventré, couvercle de bac à grain entamé, seau d’aliment renversé : près des chevaux, les dégâts sautent aux yeux. En pavillon, ce sont les croquettes du garage et les gaines électriques. Un rongeur lime sur ce qu’il trouve des incisives qui poussent toute sa vie, et un câble dénudé dans un bâtiment où l’on stocke du fourrage est un risque électrique à prendre au sérieux."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Dératiseur en urgence à Boissy-Saint-Léger (94470) : rats et souris, 7j/7 depuis Saint-Maurice",
+    "paras": [
+      "Des rats dans un box au moment de nourrir les chevaux, une souris qui file dans un couloir de la Haie Griselle, des crottes dans la réserve d’un point de restauration rapide de la gare : ces situations relèvent de l’**urgence**. Notre **entreprise de dératisation** part de Saint-Maurice, à **10,1 km** de Boissy-Saint-Léger, **7 jours sur 7**. Le technicien arrive en général **le jour même**, sans tarif spécial pour une soirée, un dimanche ou un jour férié, et pose le premier dispositif avant de repartir.",
+      "Vous cherchez un **exterminateur** de rats à Boissy ? Le terme est celui que l’on tape, mais un bon **exterminateur** est d’abord quelqu’un qui cherche d’où vient l’animal. Dans une écurie, c’est le grain mal fermé ; dans une cité, la cave et le vide-ordures ; dans le bourg, le soupirail. Nos techniciens, certifiés **Certibiocide**, annoncent le prix à l’avance, éliminent les rongeurs avec des moyens autorisés, condamnent les accès et délivrent une **attestation d’intervention**.",
+      "Près des chevaux comme près des bennes de la gare, la nourriture ne manque pas, et la Ville de Paris rappelle qu’une femelle surmulot peut se reproduire dès **8 semaines** et avoir **3 à 5 portées par an** ([la reproduction des rats](/blog/reproduction-des-rats)). Notre **société de dératisation** enchaîne donc sans attendre le diagnostic, le **traitement**, les relevés et, au besoin, la désinfection. Écuries, bailleurs et commerces de Boissy peuvent demander un [suivi à l’année](/professionnels)."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "D’abord la photo, ensuite le prix",
+      "x": "Un sac de grain percé, des crottes au pied du vide-ordures, un trou sous le poulailler : photographiez et envoyez par WhatsApp. Nous nommons le rongeur et chiffrons la dératisation, dès 120 € TTC pour un appartement de Boissy-Saint-Léger."
+    },
+    {
+      "t": "L’enquête sur place, selon le secteur",
+      "x": "Écurie ou réserve : points d’alimentation, portes de box, plafonds. Haie Griselle et Hêtraie : caves, vide-ordures, locaux à poubelles. Bourg : soupiraux et caves en pierre. Pavillon : jardin, abri, garage, vide sanitaire."
+    },
+    {
+      "t": "Le choix du matériel, animaux compris",
+      "x": "Postes d’appâtage verrouillés et fixés hors de portée des chevaux, des chiens et des chats, pièges mécaniques ou connectés, ou bien [Ekomille sans raticide](/services/deratisation-ecologique) là où des animaux vivent tout près."
+    },
+    {
+      "t": "L’obturation, les relevés, la garantie d’un an",
+      "x": "Laine métallique dans les passages de tuyaux, grilles aux soupiraux et aux aérations, puis relevés jusqu’à ce que plus rien ne soit consommé. Garantie 1 an. Voir nos [prix de dératisation](/tarifs/deratisation), valables à Boissy comme dans tout le Val-de-Marne."
+    }
+  ],
+  "lieux": {
+    "intro": "On ne dératise pas un deux-pièces de la Hêtraie comme une cour d’écurie, ni la cave d’une maison du bourg comme la réserve d’un commerce de la gare. Voici comment le traitement se règle sur chaque type de lieu à Boissy-Saint-Léger.",
+    "items": [
+      {
+        "t": "Appartement à la Haie Griselle, à la Hêtraie ou près de la gare",
+        "x": "Dans ces immeubles, la souris est chez elle. Elle monte par les colonnes, passe d’un logement à l’autre derrière les cuisines et se cache sous les plinthes. Pièges et postes fermés vont sur ses trajets, puis nous bouchons le pourtour des tuyaux à la laine métallique. Vous gardez l’usage de toutes vos pièces ([souris à Boissy-Saint-Léger](/souris/boissy-saint-leger))."
+      },
+      {
+        "t": "Pavillon avec jardin, poulailler et vide sanitaire",
+        "x": "Les quartiers pavillonnaires de Boissy additionnent ce qui retient un rat : composteur, poulailler, mangeoire à oiseaux, abri posé sur dalle. Nous traitons les terriers, protégeons le compost ([rat dans le compost](/blog/rat-compost)), puis nous grillageons les aérations et la trappe du [vide sanitaire](/blog/rat-vide-sanitaire)."
+      },
+      {
+        "t": "Caves en pierre du bourg, sous-sols et parkings des immeubles",
+        "x": "Deux sortes de sous-sols coexistent à Boissy. Autour de l’église Saint-Léger et de la mairie, des caves anciennes à soupiraux, où le rat entre depuis la rue. Au nord de la gare et sur le parvis, des caves collectives et des parkings, où il suit les murs jusqu’aux locaux à poubelles. Dans les deux cas : postes numérotés, contrôle des regards, fermeture des traversées."
+      },
+      {
+        "t": "Bailleur, syndic et parties communes",
+        "x": "La Haie Griselle et la Hêtraie réunissent plus de 4 000 habitants autour de sous-sols communs. Un rat aperçu dans un hall y vient, en règle générale, de la cave, et c’est tout le sous-sol qu’il faut équiper, à la demande du bailleur. Celui-ci reçoit le plan des postes, le registre de nos passages et un rapport, utiles pour montrer qu’il respecte l’article 119. En copropriété, la même démarche passe par le syndic."
+      },
+      {
+        "t": "Restauration rapide de la gare et commerces du bourg",
+        "x": "Autour du RER A, les points de restauration rapide et leurs bennes nourrissent les rongeurs du quartier ; dans le bourg, ce sont les réserves des commerces de proximité. Le traitement a lieu hors des heures d’ouverture et laisse un dossier complet, avec des postes numérotés, leur plan, le registre des passages et l’attestation qu’un contrôle d’hygiène vous réclamera ([plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles))."
+      },
+      {
+        "t": "Écuries, réserves de fourrage, entrepôts et bureaux",
+        "x": "À Boissy, le local professionnel le plus exposé n’est pas un bureau, c’est un bâtiment où l’on stocke du grain. Postes placés hors d’atteinte des chevaux, pièges près des bacs, aliments transvasés dans des contenants fermés, visites planifiées et rapport à chaque passage : voilà ce que contient un [contrat professionnel](/professionnels). Entrepôts et bureaux de la commune reçoivent le même suivi."
+      },
+      {
+        "t": "Désinfection d’une cave, d’une réserve ou d’un local à poubelles",
+        "x": "Les rongeurs souillent ce qu’ils traversent, et l’urine imprègne le sol d’une cave du bourg comme le béton d’un local à poubelles. Quand les relevés ne montrent plus de consommation, nous pouvons désinfecter, **dès 150 €** à Boissy ([désinfection après nuisibles](/services/desinfection)). C’est utile avant de remettre des aliments, pour les habitants comme pour les chevaux, dans un local qui a été occupé."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "Une souris isolée dans un pavillon de Boissy-Saint-Léger se piège sans nous, à condition de trouver par où elle est entrée. Des rats installés près d’une réserve de grain, dans les caves d’une cité ou sous un poulailler, c’est une autre histoire : la nourriture est permanente, la colonie aussi.",
+    "vous": [
+      "Transvaser le grain, les granulés et les croquettes dans des bacs rigides à couvercle, dès l’ouverture du sac",
+      "Balayer chaque soir ce qui est tombé devant les mangeoires, au poulailler comme à l’écurie",
+      "Poser une grille sur les soupiraux des maisons du bourg et sur les aérations des pavillons",
+      "À la Haie Griselle et à la Hêtraie, ne rien déposer au pied des conteneurs et prévenir le gardien d’un vide-ordures bouché",
+      "Noter où et quand vous voyez des traces, photos à l’appui, avant de nous appeler"
+    ],
+    "quand": "Passez la main à un professionnel si vous voyez un rat en plein jour, si le grain disparaît malgré les bacs, si les crottes reviennent après nettoyage ou si un terrier s’ouvre contre la maison. À Boissy comme ailleurs, les rongeurs finissent par ignorer les ultrasons ([ultrasons anti-rongeurs](/blog/ultrasons-anti-rongeurs-efficaces)), et un devis obtenu par démarchage mérite une vérification ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles))."
+  },
+  "eco": "Près des chevaux, des poules et des chiens, la **dératisation écologique** a toute sa place à Boissy-Saint-Léger : c’est un traitement mené sans biocide ni raticide. Tout repose alors sur les pièges mécaniques, les pièges connectés et le piège multicapture Ekomille, puis sur le rebouchage des accès. La méthode convient aux écuries, aux poulaillers, aux jardins en lisière et aux logements où vivent de jeunes enfants.",
+  "pourquoi": {
+    "titre": "Pourquoi des rats à Boissy-Saint-Léger ? Le grain de Grosbois, les cités de la gare, les jardins",
+    "paras": [
+      "Boissy-Saint-Léger abrite un voisin hors norme : le domaine de Grosbois, 450 hectares autour d’un château, achetés en 1962 pour y installer un centre d’entraînement de chevaux de course. Qui dit chevaux dit paddocks, écuries, fourrage et céréales, autrement dit le gîte et le couvert pour un rongeur. Rats et souris ne restent pas derrière le mur d’enceinte, élevé en 1623 : bois et prairies les conduisent jusqu’aux jardins des maisons en lisière, surtout quand l’automne arrive.",
+      "Deuxième raison, l’histoire récente de la ville. À partir des années 1960, la population a triplé avec les grands ensembles construits au nord de la gare du RER A. La Haie Griselle et la Hêtraie logent à elles seules plus de 4 000 habitants, autour de caves, de vide-ordures et de locaux à poubelles communs. Dans ce type d’habitat, un seul local mal fermé alimente une colonie, et les gaines font le lien entre le sous-sol et les étages.",
+      "Reste le Boissy d’avant : un bourg serré autour de l’église Saint-Léger, de la mairie et du château du Piple, avec ses maisons en pierre, ses caves et ses soupiraux, puis des quartiers de pavillons où chaque jardin a son composteur, son abri, parfois ses poules. La commune s’étend sur 8,92 km² le long de la RN19, à 18 km de Notre-Dame de Paris, et compte 17 325 habitants. Ces trois visages expliquent qu’un dératiseur n’y pose pas le même dispositif d’un quartier à l’autre."
+    ]
+  },
+  "saisons": {
+    "titre": "Rats, souris et saisons à Boissy-Saint-Léger : où regarder, et quand",
+    "intro": "À Boissy, le calendrier des rongeurs suit celui des bois, des prairies et du chauffage collectif. La reproduction du rat, elle, ne connaît pas de trêve dans l’année.",
+    "items": [
+      {
+        "t": "Hiver : les sous-sols tempérés et les réserves de fourrage",
+        "x": "De décembre à février, les caves de la Haie Griselle et de la Hêtraie restent tièdes, et les stocks de fourrage offrent un abri sec. Les rongeurs y passent la mauvaise saison sans bouger. Bailleurs et responsables d’écurie ont intérêt à faire relever les postes avant que la colonie ne grossisse."
+      },
+      {
+        "t": "Printemps : les jardins des pavillons se réveillent",
+        "x": "Le composteur redémarre, les poules pondent, on sème : les quartiers pavillonnaires redeviennent intéressants pour le rat. Les terriers se voient bien quand l’herbe est encore rase, au pied des abris et des clôtures. Un trou neuf justifie une photo et un appel."
+      },
+      {
+        "t": "Été : les bennes de la gare et les repas dehors",
+        "x": "Autour du RER A, restauration rapide, bennes et parkings attirent les rongeurs, et la chaleur renforce les odeurs ; dans les jardins, gamelles et restes de repas passent la nuit dehors. Commerçants du parvis, c’est le moment de vérifier la fermeture de vos réserves et la tenue de votre registre."
+      },
+      {
+        "t": "Automne : des bois et des prairies vers les maisons",
+        "x": "Quand les prairies et les bois se refroidissent, souris et mulots cherchent la chaleur des maisons en lisière : garages, abris, combles et greniers. Posez les grilles et les bas de porte dès septembre, et fermez tous les contenants d’aliments, ceux des chevaux comme ceux du chien."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Cinq habitudes qui entretiennent les rats à Boissy-Saint-Léger",
+    "intro": "Entre les chevaux, les poules et les locaux à poubelles, Boissy offre aux rongeurs de quoi manger tous les jours. Certaines habitudes leur facilitent encore la tâche et allongent le travail du dératiseur.",
+    "items": [
+      {
+        "t": "Laisser le grain dans son sac, posé au sol",
+        "x": "Un sac de céréales ou de granulés ne résiste pas à des incisives. À l’écurie comme au poulailler, tout ce qui se mange doit passer dans un bac rigide fermé, et ce qui tombe doit être balayé le soir même. Sans cela, aucun dispositif ne tient la distance."
+      },
+      {
+        "t": "Mettre du raticide en vrac là où vivent des animaux",
+        "x": "Des appâts déposés à découvert dans une écurie, une cour ou un jardin de Boissy sont accessibles aux chevaux, aux chiens, aux chats et aux poules. Seuls des postes verrouillés et fixés, placés par un professionnel hors de leur portée, ou une méthode sans raticide, conviennent à ces lieux ([dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats))."
+      },
+      {
+        "t": "Traiter un seul logement de la cité",
+        "x": "À la Haie Griselle comme à la Hêtraie, la source est au sous-sol. Un piège dans votre cuisine soulage quelques jours, puis d’autres rongeurs montent. Prévenez le bailleur par écrit, avec photos et dates : le traitement doit porter sur l’ensemble des parties communes."
+      },
+      {
+        "t": "Déranger les postes pour voir si « ça marche »",
+        "x": "Le rat de Boissy n’est pas plus hardi qu’un autre : un objet nouveau l’inquiète, et un poste soulevé, retourné ou changé de mur redevient un objet nouveau. Laissez le dispositif tranquille entre deux relevés ([le mode de vie du rat](/blog/rat-mode-de-vie))."
+      },
+      {
+        "t": "Condamner le soupirail avant la fin des relevés",
+        "x": "Dans une cave en pierre du bourg, obturer trop tôt enferme les rats à l’intérieur et les pousse à chercher une issue vers la maison. Il faut d’abord éliminer, puis vérifier, et poser ensuite une grille qui laisse la cave respirer."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Après notre passage à Boissy-Saint-Léger : garder les rongeurs dehors",
+    "intro": "La garantie court un an, mais la suite dépend aussi de vous. Les réflexes utiles varient selon que vous vivez en cité, dans le bourg, en pavillon, ou que vous travaillez près des chevaux.",
+    "items": [
+      {
+        "t": "À la Haie Griselle, à la Hêtraie, dans un immeuble de la gare",
+        "x": "Aliments en boîtes fermées, sacs jetés dans les conteneurs et non à côté, vide-ordures refermé après usage. Signalez au gardien ou au bailleur tout sac éventré au sous-sol, et à nous toute nouvelle trace pendant la garantie."
+      },
+      {
+        "t": "Dans une maison en pierre du bourg",
+        "x": "Gardez les grilles des soupiraux en place, ne stockez pas de carton à même le sol de la cave et regardez le bas de la porte de cave à chaque changement de saison. Une cave rangée laisse voir tout de suite une crotte fraîche."
+      },
+      {
+        "t": "En pavillon, côté jardin",
+        "x": "Composteur fermé et posé sur grillage, poulailler nettoyé le soir, mangeoire à oiseaux en hauteur, bois de chauffage écarté des murs. Contrôlez la trappe du vide sanitaire et le joint du garage avant l’automne."
+      },
+      {
+        "t": "Dans une écurie ou un local de stockage",
+        "x": "Bacs à grain fermés, fourrage rangé à distance des murs pour pouvoir inspecter, sol balayé, portes de box réparées dès qu’elles sont entamées. Un contrat de suivi fixe la date des relevés et vous laisse un registre."
+      },
+      {
+        "t": "Dans un commerce ou un point de restauration",
+        "x": "Réserve fermée, denrées sur étagères, bennes à couvercle, seuil de la porte arrière étanche. Classez plan des postes, fiches de passage et attestations dans un même classeur : c’est ce qu’un contrôle d’hygiène vous demandera près de la gare comme dans le bourg."
+      }
+    ]
+  },
+  "prix": "À Boissy-Saint-Léger, la dératisation d’un appartement, pour des rats ou des souris, est facturée à partir de 120 € TTC. Pour un pavillon avec jardin, une écurie, un commerce ou les parties communes d’une résidence, nous établissons un devis gratuit à partir de vos photos, avant de venir : il dépend de la surface, du nombre de postes à poser et des visites de contrôle à prévoir. Le prix ne varie pas selon le jour ou l’heure, week-end et jours fériés compris, et le travail est garanti 1 an.",
+  "faq": [
+    {
+      "q": "Combien coûte un dératiseur à Boissy-Saint-Léger ?",
+      "a": "Comptez **120 € TTC** au minimum pour un appartement, que ce soit pour des rats ou des souris ([prix d’une dératisation](/tarifs/deratisation)). Pavillon, écurie, commerce ou résidence de Boissy : le devis est gratuit, fait sur photo et remis avant l’intervention, avec une garantie de 1 an."
+    },
+    {
+      "q": "Sous quel délai intervenez-vous à Boissy-Saint-Léger ?",
+      "a": "Saint-Maurice, notre base, est à 10,1 km. Nous venons à Boissy 7j/7, en général le jour même, et le tarif reste identique en soirée, le week-end et les jours fériés. Nous desservons aussi [Limeil-Brévannes](/deratisation/limeil-brevannes), [Valenton](/deratisation/valenton) et [Sucy-en-Brie](/deratisation/sucy-en-brie)."
+    },
+    {
+      "q": "Traitez-vous les écuries et les réserves de grain autour de Grosbois ?",
+      "a": "Oui. Le grain et le fourrage attirent rats et souris, et le dispositif se pense autour des animaux : postes verrouillés hors de portée des chevaux, des chiens et des chats, pièges, conseils de stockage en bacs fermés. Un traitement sans raticide est possible si vous le préférez."
+    },
+    {
+      "q": "Le domaine de Grosbois explique-t-il les rongeurs dans mon jardin ?",
+      "a": "En partie. Ses 450 hectares de bois, de prairies et d’écuries abritent des rongeurs, et les maisons en lisière les voient passer, surtout à l’automne. Mais c’est ce qu’ils trouvent chez vous qui les retient : graines, compost ouvert, abri accessible. Nous traitons les abords et fermons les accès."
+    },
+    {
+      "q": "J’habite à la Haie Griselle ou à la Hêtraie : qui paie la dératisation ?",
+      "a": "Les caves, le vide-ordures et le local à poubelles sont des parties communes : leur traitement revient au bailleur. Adressez-lui un signalement écrit, avec photos et dates. Pour votre appartement, la loi du 6 juillet 1989 (article 6) lui impose de fournir un logement exempt de nuisibles."
+    },
+    {
+      "q": "Un rat dans le hall de mon immeuble : d’où vient-il ?",
+      "a": "Du sous-sol, en règle générale : caves, vide-ordures et local à poubelles communiquent avec le hall. À Boissy, les deux ensembles du nord de la gare sont bâtis sur ce modèle. Il faut équiper tout le sous-sol, puis reboucher les passages vers les logements, ce qui se décide avec le bailleur."
+    },
+    {
+      "q": "Qui paie dans une copropriété ou un pavillon de Boissy ?",
+      "a": "En copropriété, les parties communes relèvent du syndic ; dans un pavillon, le traitement est à la charge de son propriétaire. Le règlement sanitaire départemental, en son article 119, ne dispense personne : à Boissy, le copropriétaire d’un immeuble du parvis comme l’occupant d’une maison du bourg doivent empêcher les rongeurs de s’installer. Locataire d’une maison, prévenez votre bailleur par écrit avant toute dépense."
+    },
+    {
+      "q": "Des rats près de la gare du RER A : qui prévenir ?",
+      "a": "Sur le parvis, la voie publique ou dans un espace vert, la mairie de Boissy-Saint-Léger. Dans un immeuble qui borde le parvis, le syndic ou le bailleur. Si vous tenez un commerce, c’est à vous de faire appel à une entreprise de dératisation : nous passons hors des heures d’ouverture et remettons une attestation."
+    },
+    {
+      "q": "Maison en pierre du vieux bourg : par où passent les rats ?",
+      "a": "Par les soupiraux sans grille et par le bas d’une porte de cave usée. Autour de l’église Saint-Léger et du château du Piple, les maisons anciennes ont gardé leurs caves, et chaque ouverture compte. Nous les inspectons une à une, posons le traitement, puis fermons avec grilles et laine métallique."
+    },
+    {
+      "q": "Mon poulailler et mes mangeoires attirent-ils les rats ?",
+      "a": "Oui, dès que des graines restent au sol. Dans les jardins de Boissy, poulaillers, mangeoires et compost ouvert sont les premiers points que nous contrôlons. Rentrez l’aliment le soir, suspendez les mangeoires et lisez [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats)."
+    },
+    {
+      "q": "Des souris dans mon pavillon chaque automne : est-ce lié aux bois ?",
+      "a": "Oui. Quand les bois et les prairies qui entourent Boissy se refroidissent, les souris cherchent la chaleur et entrent par le moindre interstice ([par où entrent les souris](/blog/souris-par-ou-entrent-elles)). Nous repérons ces entrées et les bouchons ; la page [souris à Boissy-Saint-Léger](/souris/boissy-saint-leger) détaille la méthode."
+    },
+    {
+      "q": "Commerce ou point de restauration près du RER : comment se passe l’intervention ?",
+      "a": "Avant l’ouverture ou après la fermeture, pour ne pas gêner le service. Nous posons des postes numérotés, traçons le plan, tenons le registre et délivrons l’attestation. Si vous ne voulez pas que le parvis sache qu’un dératiseur est passé, demandez un véhicule discret."
+    },
+    {
+      "q": "Peut-on dératiser sans poison près des chevaux et des chiens ?",
+      "a": "Oui. Pièges mécaniques, pièges connectés et [Ekomille sans raticide](/services/deratisation-ecologique), complétés par le rebouchage des accès : c’est la dératisation dite écologique, sans biocide. Si un appât s’avère nécessaire dans une écurie de Boissy, il est enfermé dans un poste verrouillé, placé là où aucun animal ne passe."
+    },
+    {
+      "q": "Rat ou souris : comment trancher à Boissy ?",
+      "a": "Par la taille des crottes et par l’endroit. Le rat (1 à 2 cm) reste au niveau du sol, près des bennes, des caves et des stocks de grain ; la souris (quelques millimètres) s’installe dans les cuisines, les cloisons et les réserves. Notre comparatif : [rat ou souris, comment reconnaître](/blog/rat-ou-souris-comment-reconnaitre)."
+    },
+    {
+      "q": "Combien de temps faut-il pour venir à bout d’une colonie ?",
+      "a": "Plusieurs passages : la pose, puis des relevés jusqu’à ce que les appâts ne soient plus entamés. Une souris dans un pavillon de Boissy se règle vite ; des rats nourris par une réserve de grain ou un local à poubelles demandent plus de visites ([combien de temps dure une dératisation](/blog/deratisation-combien-de-temps-resultat))."
+    },
+    {
+      "q": "Les rats ne touchent pas aux postes les premiers jours : le traitement échoue-t-il ?",
+      "a": "Non. Ils se méfient de ce qui est nouveau sur leur parcours, dans une écurie comme dans une cave de la Hêtraie. Il s’écoule en général quelques jours avant la première consommation. Nous revenons contrôler plutôt que de déplacer le matériel, et nous vous demandons de faire de même."
+    },
+    {
+      "q": "Les rats d’une écurie ou d’un jardin voisin peuvent-ils venir chez moi ?",
+      "a": "Oui. Une colonie circule par les jardins mitoyens, les haies, les réseaux et les caves. À Boissy, où pavillons, bois et écuries se touchent, mieux vaut prévenir vos voisins et traiter le secteur ensemble. De votre côté, supprimez la nourriture accessible et faites fermer les entrées de la maison."
+    },
+    {
+      "q": "Désinfectez-vous après des rats à Boissy-Saint-Léger ?",
+      "a": "Oui, à partir de 150 €, quand la dératisation est achevée. Crottes, urine et nids laissent des souillures dans une cave du bourg, une réserve d’aliments ou un local à poubelles de résidence. Le détail figure sur la page [désinfection après nuisibles](/services/desinfection)."
+    },
+    {
+      "q": "Un boîtier à ultrasons suffit-il dans un garage ou une écurie ?",
+      "a": "Non. Les rongeurs s’y habituent, et à Boissy la présence de grain ou de croquettes pèse plus lourd qu’un bruit gênant. Fermez d’abord les aliments, puis faites poser un dispositif adapté. Dans une écurie, mieux vaut investir dans des bacs à couvercle que dans un boîtier."
+    },
+    {
+      "q": "À quoi reconnaît-on un dératiseur sérieux à Boissy-Saint-Léger ?",
+      "a": "Il détient le Certibiocide, donne son prix avant de venir à Boissy, utilise des postes sécurisés, rebouche les accès et remet une attestation. Méfiez-vous d’un tarif annoncé au téléphone puis multiplié une fois le camion garé devant l’écurie ou le pavillon. Le [guide des rongeurs](/blog/guide-des-rongeurs) vous aide à savoir quoi demander."
+    }
+  ]
+}
