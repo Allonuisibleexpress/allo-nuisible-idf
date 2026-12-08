@@ -44,7 +44,8 @@ Total visé : 4 000 à 4 500 mots par ville. Gras avec `**…**`, liens avec `[t
   - Paris (75) : article 119 du règlement sanitaire de Paris (arrêté du 20 novembre 1979).
   - Hauts-de-Seine (92) : « règlement sanitaire départemental des Hauts-de-Seine », SANS numéro d'article pour les rongeurs (aucun texte lisible ne le donne) ; on peut citer les articles 26 et 120 qui interdisent de nourrir les animaux errants, pigeons compris, s'ils figurent dans le dossier.
   - Seine-Saint-Denis (93) : « règlement sanitaire départemental de la Seine-Saint-Denis », SANS numéro d'article.
-  - Autres départements : reprendre exactement ce que dit le dossier, sans numéro d'article s'il n'y en a pas.
+  - Essonne (91) : « règlement sanitaire départemental de l'Essonne » ; Seine-et-Marne (77) : « règlement sanitaire départemental de Seine-et-Marne » ; Yvelines (78) : « règlement sanitaire départemental des Yvelines » ; Val-d'Oise (95) : « règlement sanitaire départemental du Val-d'Oise ». Toujours SANS numéro d'article.
+  - Service municipal ou intercommunal (hygiène, agglomération) : seulement s'il figure dans le dossier comme service compétent pour les rongeurs, et tel qu'il y est écrit.
 - La dératisation « écologique » = sans biocide, sans raticide (toujours la définir ainsi).
 
 ## Écriture
@@ -59,6 +60,15 @@ Total visé : 4 000 à 4 500 mots par ville. Gras avec `**…**`, liens avec `[t
   « dératiseur » 6 à 9 fois, « traitement » 10 à 16 fois, « véhicule discret » 2 ou 3 fois. Le titre du bloc `urgence` contient « urgence », le nom de la ville et « exterminateur » ou « dératiseur ».
 - Liens internes : uniquement ceux de la liste « Liens internes autorisés » du dossier (15 à 32 liens dans le fichier, dont /souris/<slug> si elle existe, /tarifs/deratisation, /services/deratisation-ecologique, /services/desinfection, /professionnels et des articles du blog).
 - Cas particulier de Saint-Maurice : notre base est dans la commune même (pas de distance à annoncer).
+
+## Leçons des lots précédents (à respecter strictement)
+- Distance depuis Saint-Maurice : celle du dossier, telle quelle ; si le dossier n'en donne pas, écrire seulement « basés à Saint-Maurice (94) », sans chiffre.
+- Aucun engagement que le gérant n'a pas confirmé : pas de « nous n'utilisons que des pièges », pas de « aucun frais de déplacement », pas de « nous n'intervenons pas dans… », pas de délai chiffré autre que « en général le jour même », pas de « inclus dans la garantie » ni de « nous revenons gratuitement » au-delà de « garantie 1 an », pas de « le montant ne bouge plus ». Écrire « nous privilégions » plutôt qu'une promesse absolue.
+- Aucune intervention inventée, aucun exemple présenté comme un chantier réel, aucune situation chiffrée imaginée (pas de « au quinzième étage d'une tour » si le dossier ne le dit pas).
+- Une usine, un magasin, un centre commercial se décrit sans sa marque. Les noms de lieux publics (rues, quartiers, parcs, gares, même s'ils portent le nom d'une personne) sont permis s'ils sont dans le dossier.
+- Un chiffre garde le sens exact que lui donne le dossier ; ne pas l'écrire en lettres pour contourner le contrôle. Ne rien déduire que le dossier n'écrit pas : siècle, classement entre communes, propriétaire d'un lieu, espèce de rongeur non citée (lérot, mulot), type d'immeuble (tours, barres).
+- Préparer chaque fichier dans un sous-dossier temporaire à soi et ne l'écrire dans lib/blocs-deratisation/ qu'une fois complet : un fichier inachevé fait planter le contrôle des autres rédacteurs, qui travaillent en même temps.
+- Longueur réelle attendue : 4 650 à 5 200 mots par fichier (le total « 4 000 à 4 500 » ci-dessus est un minimum dépassé depuis le Val-de-Marne).
 
 ## Contrôle obligatoire avant de rendre
 `python3 maquettes/outils/derat-blocs/verif.py <slug>` doit afficher `OK` sans ligne `E`. Corriger aussi les lignes `A` (chiffre absent du dossier, mot-clé manquant,

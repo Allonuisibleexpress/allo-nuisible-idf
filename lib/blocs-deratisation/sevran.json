@@ -1,0 +1,311 @@
+{
+  "maj": "2026-12-08",
+  "enBref": [
+    "**Allo Nuisible IDF** dératise Sevran (93270) depuis sa base de Saint-Maurice (94) : rats et souris dans les immeubles des Beaudottes comme dans les pavillons des Trèfles ou de Freinville.",
+    "Sevran a été bâtie sur la **Morée**, une rivière aujourd’hui **canalisée et souterraine** : le surmulot circule dans ces réseaux, sous les rues, puis ressort par les regards et les caves.",
+    "Secteurs à surveiller : **berges du canal de l’Ourcq** et quartier Perrin, **sous-sols de Rougemont et de Montceleux**, maisons en **lisière de la Poudrerie**, commerces du centre autour du marché.",
+    "Notre réponse : **postes d’appâtage fermés à clé**, pièges mécaniques ou connectés, piège **Ekomille** sans raticide, **rebouchage** des accès et contrôles jusqu’à l’arrêt des consommations.",
+    "**Dès 120 € TTC** pour un appartement, devis gratuit sur photo, **garantie 1 an**, techniciens **Certibiocide**, **véhicule discret** si vous le demandez."
+  ],
+  "essentiel": [
+    "**Un tarif connu d’avance** : à partir de **120 € TTC** pour un appartement à Sevran, rats ou souris. Pour une maison des Sablons, un sous-sol d’immeuble ou une boutique du centre, nous chiffrons gratuitement sur photo, avant de nous déplacer.",
+    "**Disponibilité** : nos techniciens, basés à Saint-Maurice (94), viennent à Sevran **7 jours sur 7**, en général le jour même. Le soir, le dimanche ou un jour férié, le prix reste celui de la semaine.",
+    "**Une ville, deux bâtis** : d’après Wikipédia, **63,4 %** des logements sevranais sont des appartements et **33,3 %** des maisons. On ne cherche pas le rat au même endroit dans un immeuble du Pont-Blanc et dans un pavillon de Primevères-Savigny.",
+    "**La méthode** : repérer l’entrée, poser des postes verrouillés ou des pièges sur le trajet, refermer les passages, revenir contrôler. Le [détail des tarifs](/tarifs/deratisation) précise ce que comprend chaque formule.",
+    "**Option sans biocide** : en lisière du parc forestier, près d’un potager ou avec un chien au jardin, nous privilégions les pièges et le multicapture Ekomille. Voir la [dératisation écologique](/services/deratisation-ecologique).",
+    "**Responsabilités** : le **règlement sanitaire départemental de la Seine-Saint-Denis** encadre l’hygiène des caves, cours et locaux à déchets. Logement loué : le bailleur. Parties communes : le syndic ou le bailleur social. Rue et parcs : la mairie.",
+    "**Après le passage** : garantie **1 an**, attestation d’intervention remise au syndic, au bailleur ou à l’assureur, techniciens certifiés **Certibiocide**."
+  ],
+  "signes": {
+    "intro": "Sevran mêle grands ensembles, quartiers pavillonnaires et lisières boisées : les indices d’une présence de rongeurs n’apparaissent donc pas au même endroit selon que vous habitez Rougemont, les Trèfles ou les Sablons. Voici les six signes que notre technicien relève, dans l’ordre où il les cherche. Un doute sur l’animal ? Comparez avec notre outil pour [identifier le nuisible](/identifier-nuisible).",
+    "items": [
+      {
+        "t": "Crottes au pied des conteneurs et le long des caves",
+        "x": "Dans les sous-sols des Beaudottes ou de Montceleux, elles s’accumulent derrière les bacs du local à poubelles et le long des murs de caves. Fuseau de **1 à 2 cm** : c’est un rat. Petits grains de quelques millimètres dans un tiroir de cuisine : une souris. Une crotte luisante date de la nuit, une crotte grise et sèche de plusieurs jours."
+      },
+      {
+        "t": "Des jours autour des canalisations",
+        "x": "Dans les appartements, la souris profite du moindre espace autour d’un tuyau d’évacuation : un trou de la taille d’un stylo lui suffit. Dans un pavillon de Freinville ou des Trèfles, regardez plutôt les soupiraux sans grille, le bas des portes de garage et les briques descellées au ras du sol. Notre article [par où entrent les souris](/blog/souris-par-ou-entrent-elles) liste les points faibles."
+      },
+      {
+        "t": "Des galeries dans les jardins pavillonnaires",
+        "x": "Le surmulot creuse son terrier dans la terre meuble, au pied d’un mur, sous une dalle ou derrière un abri. Plusieurs orifices nets, de la terre tassée à l’entrée, une piste dans l’herbe : ce n’est pas une taupe. En cas d’hésitation, voyez [un trou dans le jardin](/blog/trou-dans-le-jardin) ou envoyez-nous la photo."
+      },
+      {
+        "t": "Des bruits de course la nuit",
+        "x": "Grattements dans un faux plafond, trottinements dans une gaine technique, frottements derrière un doublage : les rongeurs s’activent quand le bâtiment se tait. En immeuble, le bruit suit les colonnes d’un étage à l’autre. En maison, il vient des combles ou du vide sanitaire. Notez l’heure et l’endroit pour le diagnostic."
+      },
+      {
+        "t": "Des frottements sombres et une odeur âcre",
+        "x": "Le rat suit les mêmes murs chaque nuit et laisse une trace grise, grasse, à hauteur de plinthe. Dans un parking ou un couloir de caves sevranais, cette marque, associée à une odeur d’urine qui pique le nez, signale un passage établi depuis plusieurs semaines. Ne la lavez pas avant notre visite : elle indique où placer les postes."
+      },
+      {
+        "t": "Des matériaux entamés",
+        "x": "Sac de graines percé dans un garage des Sablons, isolant arraché dans des combles, carton grignoté dans une réserve du centre, câble électrique dénudé : les incisives du rongeur poussent toute sa vie et il les use sur tout ce qu’il trouve. Un fil mis à nu crée un risque électrique et doit être signalé tout de suite."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Rats en urgence à Sevran (93270) : un exterminateur de rongeurs 7j/7, sans majoration",
+    "paras": [
+      "Un rat qui sort d’une bouche de vide-ordures à Rougemont, une souris qui traverse la cuisine d’un pavillon de Primevères-Savigny, un rongeur aperçu près des étals du marché : à Sevran, ces situations relèvent de l’**urgence**. Notre **société de dératisation** part de Saint-Maurice (94) par l’A86 puis l’A3, 7 jours sur 7, en général le jour même. Le **dératiseur** pose un premier dispositif dès sa visite, au même prix le soir et le week-end.",
+      "Sur internet, on nous trouve aussi en tapant **exterminateur** de rats à Sevran. Le travail réel ne se limite pas à supprimer les rongeurs visibles : si la grille d’un regard manque ou si une gaine reste ouverte vers les caves, d’autres prendront la place. Notre **entreprise de dératisation**, certifiée **Certibiocide**, annonce son tarif avant de venir, utilise des produits autorisés enfermés dans des postes verrouillés, referme les entrées et vous remet une attestation.",
+      "Attendre coûte cher : une femelle surmulot peut se reproduire dès **8 semaines** et avoir **3 à 5 portées par an**, selon la Ville de Paris ([la reproduction des rats](/blog/reproduction-des-rats)). Dans les sous-sols d’un immeuble des Beaudottes, quelques individus deviennent une colonie en une saison. Le **traitement** se fait en plusieurs passages, puis, si les lieux sont souillés, une [désinfection](/services/desinfection) termine le travail."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "Vous envoyez une photo, nous donnons le prix",
+      "x": "Une crotte, un trou, un câble rongé : la photo suffit pour dire s’il s’agit d’un rat ou d’une souris. Le prix est fixé avant le déplacement, dès 120 € TTC pour un appartement à Sevran."
+    },
+    {
+      "t": "Le technicien remonte la piste",
+      "x": "Grands ensembles : local à poubelles, caves, vide-ordures, gaines. Pavillons des Trèfles, de Freinville ou de Perrin : jardin, garage, soupiraux, regards. Lisière de la Poudrerie : combles et passages de tuyaux."
+    },
+    {
+      "t": "Un dispositif adapté aux occupants",
+      "x": "Postes d’appâtage fermés à clé, tapettes professionnelles, pièges connectés, ou [méthode sans raticide](/services/deratisation-ecologique) avec le piège Ekomille quand des enfants, un chat ou un potager sont en jeu."
+    },
+    {
+      "t": "Fermer, vérifier, garantir",
+      "x": "Laine métallique autour des tuyaux, grilles sur les soupiraux, contrôles jusqu’à ce que plus rien ne soit consommé. Garantie 1 an. Les [prix de la dératisation](/tarifs/deratisation) sont détaillés par type de lieu."
+    }
+  ],
+  "lieux": {
+    "intro": "Un trois-pièces au Pont-Blanc, une maison des Trèfles avec jardin, un box de parking à Rougemont et une boutique près de la mairie ne posent pas le même problème. Voici comment notre traitement s’organise selon le lieu, à Sevran.",
+    "items": [
+      {
+        "t": "Souris ou rat dans un appartement à Sevran",
+        "x": "Dans l’habitat collectif, la souris remonte par les gaines et apparaît sous l’évier, derrière le réfrigérateur ou dans le placard à compteurs. Le traitement consiste à placer les pièges sur ses passages, à fermer le tour des canalisations et à vous montrer ce qu’il ne faut pas déplacer. Pour bien placer une tapette en attendant, lisez [où poser un piège à souris](/blog/ou-poser-piege-a-souris). Notre page [souris en Seine-Saint-Denis](/souris/seine-saint-denis) complète ce traitement des logements."
+      },
+      {
+        "t": "Pavillon, jardin et vide sanitaire",
+        "x": "Aux Trèfles, premier secteur pavillonnaire de la ville, à Freinville ou à Primevères-Savigny, le rat vient du jardin : terrier sous une terrasse, abri à outils, tas de bois. Le dératiseur traite les galeries, grillage les aérations basses et condamne l’accès au [vide sanitaire](/blog/rat-vide-sanitaire). En lisière de la Poudrerie, les combles sont aussi contrôlés."
+      },
+      {
+        "t": "Caves, box et parkings en sous-sol",
+        "x": "Rougemont, où deux mille logements ont été construits entre 1960 et 1974, et Montceleux/Pont-Blanc, avec trois mille logements, sont des quartiers d’habitat collectif : caves, parkings et locaux à déchets y servent à des immeubles entiers. Le surmulot y trouve abri et nourriture. Postes numérotés le long des murs, regards contrôlés, traversées vers les étages refermées : le traitement couvre le niveau entier, car un seul box traité ne suffit pas."
+      },
+      {
+        "t": "Copropriété et logement social",
+        "x": "Aux Beaudottes, quatre secteurs bâtis à des époques différentes, de 1957-1960 à 1982-1992, n’ont ni les mêmes caves ni les mêmes gaines. Notre traitement se décide avec le syndic ou le bailleur et porte sur tout le sous-sol, vide-ordures compris ; nous remettons ensuite plan des postes, registre et rapport, conformément au règlement sanitaire départemental de la Seine-Saint-Denis."
+      },
+      {
+        "t": "Restaurant, commerce de bouche et marché",
+        "x": "Le centre, autour de l’église Saint-Martin, de la mairie et du marché, concentre les commerces alimentaires. Nous intervenons hors des heures d’ouverture, avec postes numérotés, plan de localisation, registre et attestation, les documents demandés lors d’un contrôle d’hygiène ([plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles))."
+      },
+      {
+        "t": "Entrepôt, bureaux et équipements",
+        "x": "Locaux techniques, archives, réserves, cuisines d’établissements : pour les entreprises et les structures de Sevran, nous proposons un contrat de suivi avec passages planifiés, postes extérieurs autour du bâtiment et rapport après chaque visite. Tout est expliqué sur la page [professionnels](/professionnels)."
+      },
+      {
+        "t": "Nettoyer et désinfecter après les rongeurs",
+        "x": "Une fois les rats partis, crottes, urine et matériaux de nid restent dans la cave, le garage ou le local. Nous pouvons désinfecter ces zones à partir de **150 €** : voir [désinfection après nuisibles](/services/desinfection). C’est recommandé avant de ranger à nouveau des affaires dans une cave sevranaise."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "Faut-il appeler un professionnel pour une seule souris ? À Sevran, dans un studio, quelques tapettes bien placées règlent parfois le problème. Mais dès que des rats occupent les caves d’un immeuble ou les galeries d’un jardin pavillonnaire, les tentatives isolées laissent la colonie s’étendre aux voisins.",
+    "vous": [
+      "Descendre les ordures dans des sacs fermés et les mettre dans le bac, pas à côté",
+      "Garder céréales, riz et nourriture pour animaux dans des boîtes hermétiques",
+      "Colmater le pourtour des tuyaux sous l’évier avec de la laine métallique",
+      "Ne pas jeter de pain aux oiseaux au parc des Sœurs ni au bord du canal",
+      "Photographier les traces avec un objet pour l’échelle et noter où vous les avez vues"
+    ],
+    "quand": "Rat aperçu en pleine journée, crottes dans plusieurs pièces, grattements toutes les nuits, terrier au jardin, rongeur dans un commerce : vous avez affaire à une colonie, et chaque semaine compte. Les produits vendus en grande surface, posés sans poste, exposent les enfants et les animaux sans régler l’origine. Avant de signer, lisez aussi [les arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles)."
+  },
+  "eco": "À Sevran, la **dératisation écologique** signifie : aucun raticide et aucun biocide déposés chez vous. Nous la conseillons en lisière du parc forestier de la Poudrerie, dans les jardins des Sablons ou des Trèfles, près des écoles et des aires de jeux, ou quand un animal vit au logement. Pièges mécaniques, pièges connectés et multicapture Ekomille capturent les rongeurs, puis nous refermons les accès. Voici comment se déroule l’intervention.",
+  "pourquoi": {
+    "titre": "Des rats à Sevran : une rivière sous la ville, un canal et une forêt",
+    "paras": [
+      "D’après Wikipédia, Sevran s’est édifiée sur les rives de la **Morée**, petite rivière née dans le marais du Souci. Elle coule aujourd’hui en grande partie dans des conduites souterraines, intégrées au réseau départemental d’assainissement. Pour le **surmulot**, qui nage et vit près de l’eau, c’est un couloir caché sous les rues. Au sud, le **canal de l’Ourcq** et l’écluse de Sevran ajoutent des berges, des regards et des ouvrages où creuser.",
+      "La ville a ensuite changé d’échelle : sa population a quadruplé en moins de quarante ans pendant les années 1960 et 1970. Les grands ensembles des Beaudottes, de Rougemont et de Montceleux/Pont-Blanc ont apporté des caves, des vide-ordures et des locaux à déchets partagés par tous les habitants d’un immeuble. En parallèle, les quartiers pavillonnaires, des Trèfles à Freinville et aux Sablons, gardent jardins, garages et vides sanitaires.",
+      "Enfin, de grands espaces verts ponctuent la ville : parc forestier de la Poudrerie, parc départemental de la Tussion, parc des Sœurs, parc Badier, jardin des Senteurs. Les mulots et les souris y vivent et, à l’automne, gagnent les maisons voisines. Ajoutez les gares de Sevran-Beaudottes et de Sevran-Livry, le marché et les commerces du centre : notre société de dératisation commence toujours par chercher d’où vient l’animal avant de décider comment le capturer."
+    ]
+  },
+  "saisons": {
+    "titre": "Une année de rongeurs à Sevran : où regarder selon la saison",
+    "intro": "Le rat ne connaît pas de saison de reproduction : il se reproduit toute l’année. Ce qui change à Sevran, c’est l’endroit où il se montre. Voici ce que notre dératiseur vérifie selon le mois.",
+    "items": [
+      {
+        "t": "Hiver : chaufferies et colonnes techniques",
+        "x": "Quand il gèle, les caves chauffées des grands ensembles et les gaines des immeubles deviennent les abris recherchés. Les bruits dans les cloisons augmentent, les souris montent dans les étages. C’est le moment de faire vérifier les parties communes avec le gardien ou le syndic."
+      },
+      {
+        "t": "Printemps : jardins des Trèfles et de Freinville",
+        "x": "La terre se retourne, les composts se remplissent, les terriers deviennent visibles au pied des clôtures et sous les abris. Une galerie fraîche repérée en avril appelle un traitement rapide, avant que les jeunes de la portée suivante ne s’installent à leur tour."
+      },
+      {
+        "t": "Été : canal, parcs et poubelles",
+        "x": "Promenades le long de la piste de l’Ourcq, pique-niques au parc des Sœurs, conteneurs qui fermentent dans les locaux à déchets : la nourriture abonde dehors. Au crépuscule, les rats viennent fouiller autour des bacs et des points de collecte. Pour les commerces du centre, c’est la période où le plan de lutte doit être à jour."
+      },
+      {
+        "t": "Automne : la lisière de la Poudrerie",
+        "x": "Les nuits fraîchissent et mulots comme souris quittent les sous-bois pour les garages, les combles et les caves des maisons proches du parc forestier et des Sablons. Fermez les passages de tuyaux et posez un bas de porte au garage avant novembre. Pour distinguer le mulot de la souris, consultez le [guide des rongeurs](/blog/guide-des-rongeurs)."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Cinq réflexes qui prolongent une infestation à Sevran",
+    "intro": "Avant d’appeler un professionnel, les Sevranais essaient d’abord de régler le problème eux-mêmes. Certains gestes, pourtant, donnent du temps aux rongeurs. Voici ceux que nos techniciens rencontrent à Sevran.",
+    "items": [
+      {
+        "t": "Se taire face au gardien ou au bailleur",
+        "x": "Aux Beaudottes ou à Rougemont, les rats circulent par les caves et les vide-ordures, pas d’un seul logement. Si personne ne prévient le bailleur ou le syndic, chaque foyer traite dans son coin et la colonie se déplace d’une cage d’escalier à l’autre. Un signalement écrit avec photos change la donne."
+      },
+      {
+        "t": "Disperser du poison en sachet",
+        "x": "Des granulés jetés dans un coin de cave ou au fond d’un jardin peuvent être mangés par un chien, un hérisson ou ramassés par un enfant. Les professionnels enferment l’appât dans des postes verrouillés, placés exactement sur le trajet des rongeurs."
+      },
+      {
+        "t": "Bouger les pièges sans cesse",
+        "x": "Le rat se méfie de tout ce qui est nouveau. Chaque fois qu’un piège change de place, il redevient suspect et la méfiance recommence. Laissez le matériel où le technicien l’a posé jusqu’à la visite suivante ([le mode de vie du rat](/blog/rat-mode-de-vie))."
+      },
+      {
+        "t": "Brancher un appareil à ultrasons et attendre",
+        "x": "Les rongeurs s’habituent au son de ces boîtiers. Pendant que l’appareil tourne, les portées se succèdent. À Sevran comme ailleurs, seuls la capture et le rebouchage des accès donnent un résultat durable."
+      },
+      {
+        "t": "Murer les trous trop tôt",
+        "x": "Fermer un passage pendant que des rats vivent encore à l’intérieur les pousse à ronger une autre sortie, parfois vers un logement voisin. Le bon ordre : capture d’abord, rebouchage ensuite, à la laine métallique ou au mortier."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Une fois les rongeurs partis : garder Sevran à distance des rats",
+    "intro": "La dératisation terminée, les bons gestes dépendent du type de logement. Voici nos conseils pour les grands ensembles, les pavillons et les commerces de Sevran.",
+    "items": [
+      {
+        "t": "Dans un appartement des grands ensembles",
+        "x": "Ne laissez pas de sacs sur le palier, fermez les aliments, videz la gamelle du chat le soir. Si une trappe de vide-ordures ferme mal, signalez-le au gardien. Pendant l’année de garantie qui suit le traitement, toute nouvelle trace justifie un appel."
+      },
+      {
+        "t": "Dans un pavillon des Trèfles, de Freinville ou de Perrin",
+        "x": "Coupez l’herbe au pied des clôtures, éloignez le bois de chauffage des murs, ramassez les fruits tombés et fermez le compost. Deux fois par an, contrôlez les grilles des soupiraux et des aérations."
+      },
+      {
+        "t": "Dans une copropriété",
+        "x": "Proposez au syndic un contrat de suivi avec registre, une porte de local à poubelles qui se referme seule et un lavage régulier des bacs. Un mot affiché près des boîtes aux lettres évite les sacs posés par terre."
+      },
+      {
+        "t": "Dans un commerce du centre",
+        "x": "Stockez les denrées sur des étagères, à distance du sol, sortez les déchets chaque soir et gardez le classeur du plan de lutte à jour. Un bas de porte sur l’accès de livraison ferme le passage le plus utilisé."
+      },
+      {
+        "t": "Dans une maison en lisière du parc forestier",
+        "x": "Un traitement ne protège pas des entrées futures : avant chaque automne, vérifiez le garage, les combles et les passages de câbles. Ne stockez pas de graines pour oiseaux dans un abri ouvert : elles attirent mulots et souris jusqu’à la maison."
+      }
+    ]
+  },
+  "prix": "Le devis ne coûte rien et le montant est annoncé avant l’intervention, sur simple photo. À Sevran, un appartement, rats ou souris, démarre à 120 € TTC. Pour une maison avec jardin aux Sablons, le sous-sol d’une résidence de Rougemont ou un commerce du centre, le prix dépend de la surface, du nombre de postes et du nombre de visites de contrôle. Le tarif reste identique en soirée, le samedi, le dimanche et les jours fériés.",
+  "cas": [
+    {
+      "t": "Un vide-ordures qui attire les rats à Rougemont",
+      "x": "Sacs éventrés au pied de la colonne, crottes dans le local, gardien qui alerte le bailleur : le cas se règle à l’échelle de l’immeuble. Le dératiseur place des postes numérotés dans tout le sous-sol, contrôle les trappes et les caves, rebouche les passages vers les logements et remet un plan pour suivre les consommations."
+    },
+    {
+      "t": "Un regard ouvert près de l’écluse",
+      "x": "Dans le quartier Perrin, au bord du canal de l’Ourcq, un surmulot peut remonter par un regard sans grille ou un siphon défaillant jusqu’au jardin ou à la cave. Nous traitons les galeries, vérifions les regards, posons des grilles sur les soupiraux et conseillons, si besoin, un clapet sur les évacuations."
+    },
+    {
+      "t": "Des souris dans une maison des Sablons",
+      "x": "Ce quartier pavillonnaire, situé au nord du parc de la Poudrerie, vit au contact des sous-bois. À l’automne, les souris entrent par le garage ou par les passages de tuyaux et s’installent dans les combles. Nous posons des pièges sur leurs pistes, fermons les ouvertures et vérifions l’isolation pour retrouver les nids éventuels."
+    },
+    {
+      "t": "Une boutique alimentaire près du marché",
+      "x": "Les commerces du centre reçoivent des livraisons et stockent des denrées sur place. Un rongeur repéré en réserve impose d’agir vite. Nous intervenons avant l’ouverture, installons des postes numérotés, tenons le registre des passages et proposons un contrat de suivi pour présenter des documents à jour lors d’un contrôle."
+    },
+    {
+      "t": "Un terrier sous l’abri d’un jardin de Freinville",
+      "x": "Trou net au pied de l’abri, piste tassée dans la pelouse, sac de terreau rongé : les rats ont élu domicile au jardin et tentent de gagner la maison. Le traitement de la galerie se fait sans raticide si des enfants jouent au jardin, puis nous fermons les accès au garage et au vide sanitaire."
+    }
+  ],
+  "quiFait": [
+    "À Sevran, **42,4 %** des ménages sont propriétaires de leur logement (Insee). Si vous louez, votre premier interlocuteur est le **bailleur**, privé ou social. La **loi du 6 juillet 1989** (article 6) lui impose de fournir un logement décent, exempt de nuisibles. Envoyez-lui un courrier ou un courriel daté, accompagné de photos, et conservez-en la copie.",
+    "Dans les grands ensembles comme dans les petites copropriétés, caves, vide-ordures, parkings et locaux à déchets sont des parties communes : leur dératisation revient au **syndic** ou au **bailleur social**. Le **règlement sanitaire départemental de la Seine-Saint-Denis** impose de tenir ces lieux propres et protégés des rongeurs. Pour un pavillon, le jardin et le sous-sol, la démarche incombe à celui qui en est propriétaire.",
+    "La commune, elle, s’occupe de la voie publique et de ses espaces verts. Un rat qui traverse une rue ou un square se signale donc à la mairie ; s’il sort d’une cour, d’une cave ou d’un jardin privé, c’est au propriétaire, au syndic ou au bailleur de mandater une entreprise de dératisation."
+  ],
+  "faq": [
+    {
+      "q": "Quel est le prix d’une dératisation à Sevran ?",
+      "a": "À Sevran, un appartement se traite à partir de **120 € TTC**, que l’intrus soit un rat ou une souris ([tarifs de la dératisation](/tarifs/deratisation)). Une maison des Trèfles, un sous-sol de résidence ou un local commercial se chiffrent sur devis gratuit, à partir de photos, avant toute intervention. La garantie est d’un an."
+    },
+    {
+      "q": "Sous quel délai pouvez-vous intervenir à Sevran ?",
+      "a": "Nous sommes basés à Saint-Maurice (94) et rejoignons Sevran par l’A86 et l’A3. Nous intervenons 7 jours sur 7, en général le jour même, sans majoration le soir, le week-end ni les jours fériés. Envoyez une photo pour recevoir un prix et un créneau."
+    },
+    {
+      "q": "La Morée canalisée peut-elle expliquer des rats dans ma cave ?",
+      "a": "D’après Wikipédia, la Morée coule aujourd’hui en grande partie sous terre, dans le réseau départemental d’assainissement. Le surmulot suit ces conduites et ressort par un regard abîmé ou un siphon sec. Gardez les regards fermés, les soupiraux grillagés, et faites vérifier les évacuations de la maison."
+    },
+    {
+      "q": "Le canal de l’Ourcq attire-t-il les rats vers le quartier Perrin ?",
+      "a": "Le surmulot est un rat des berges : il nage et creuse près de l’eau. Les maisons et copropriétés proches de l’écluse ont donc intérêt à surveiller jardins, caves et regards. Un terrier au pied d’une clôture ou des crottes dans un garage justifient un diagnostic rapide."
+    },
+    {
+      "q": "J’habite en lisière de la Poudrerie : pourquoi des souris chaque automne ?",
+      "a": "Le parc forestier abrite mulots et souris. Quand les nuits fraîchissent, ils cherchent un abri chaud dans les garages, combles et caves des maisons voisines, aux Sablons notamment. Fermer les passages de tuyaux, poser un bas de porte et grillager les aérations en septembre limite les entrées."
+    },
+    {
+      "q": "Des rats aux Beaudottes : qui doit payer ?",
+      "a": "Aux Beaudottes, le sous-sol, les vide-ordures et le local à poubelles appartiennent aux parties communes : c’est le bailleur ou le syndic qui commande et règle le traitement. Le règlement sanitaire départemental de la Seine-Saint-Denis encadre l’entretien de ces espaces. Signalez le problème par écrit, avec photos et dates, au gardien et au gestionnaire."
+    },
+    {
+      "q": "Je suis locataire à Sevran : mon propriétaire doit-il prendre en charge ?",
+      "a": "En règle générale, oui. La loi du 6 juillet 1989 (article 6) oblige le bailleur à louer un logement décent, sans nuisibles. Écrivez-lui avec des photos datées et gardez une copie. Si les rongeurs viennent des parties communes, la demande vise aussi le syndic ou le bailleur social."
+    },
+    {
+      "q": "Que faire si je vois des rats au parc des Sœurs ou au parc Badier ?",
+      "a": "Les parcs communaux relèvent de la mairie : signalez-lui le lieu, l’heure et si possible une photo. Évitez de nourrir les oiseaux sur place, le pain attire aussi les rongeurs ([nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats)). Si les rats gagnent votre jardin, appelez-nous."
+    },
+    {
+      "q": "Intervenez-vous dans les commerces du centre de Sevran ?",
+      "a": "Oui, en dehors des heures d’ouverture. Nous installons des postes numérotés, établissons un plan de localisation, tenons le registre des passages et remettons une attestation. Ces documents sont ceux qu’un contrôle d’hygiène demande. Un véhicule discret peut être envoyé sur simple demande."
+    },
+    {
+      "q": "Des souris montent-elles d’un étage à l’autre à Montceleux ou au Pont-Blanc ?",
+      "a": "Oui. Dans un immeuble, les souris suivent les gaines techniques, les colonnes d’eau et les vides entre cloisons. Traiter un seul appartement ne suffit pas toujours : il faut prévenir le bailleur pour que les gaines et les caves soient contrôlées en même temps que votre logement."
+    },
+    {
+      "q": "Un rat peut-il entrer par la cheminée d’un pavillon ?",
+      "a": "Le rat noir grimpe bien et peut passer par un conduit ou une toiture mal protégée, surtout dans les maisons anciennes. Un grillage en tête de conduit et la vérification des combles limitent ce risque. Notre article [rat dans la cheminée](/blog/rat-cheminee-intervention) décrit la marche à suivre."
+    },
+    {
+      "q": "Rat ou souris dans mon logement sevranais : comment trancher ?",
+      "a": "Posez une pièce de monnaie à côté d’une crotte et photographiez : 1 à 2 cm, c’est le rat ; quelques millimètres, la souris. Le rat se tient près du sol, dans les caves et les jardins ; la souris se loge au chaud, derrière le four ou le lave-vaisselle. Notre guide [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre) montre les différences en photos."
+    },
+    {
+      "q": "Pouvez-vous dératiser sans produit toxique à Sevran ?",
+      "a": "Oui. Le traitement sans raticide associe tapettes professionnelles, pièges connectés et multicapture Ekomille, avant la fermeture des trous. Nous le proposons près des écoles, des potagers et dans les maisons avec animaux. Voir aussi [dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats)."
+    },
+    {
+      "q": "Mes animaux risquent-ils quelque chose pendant l’intervention ?",
+      "a": "Les appâts sont enfermés dans des postes verrouillés, hors de portée des chiens et des chats, et nous vous montrons où ils sont. Si vous préférez éviter tout appât, nous passons aux pièges et au multicapture. Précisez-nous au téléphone si un chien, un chat ou un lapin partage le logement."
+    },
+    {
+      "q": "Faut-il libérer l’appartement le jour du passage ?",
+      "a": "Non. Les postes sont fermés, les pièges glissés derrière les meubles ou dans les gaines, et vous pouvez rester dans votre logement. Le technicien vous indique les emplacements pour que personne ne déplace le matériel entre deux visites."
+    },
+    {
+      "q": "Combien de visites prévoir contre les rats à Sevran ?",
+      "a": "Le traitement commence par un passage de diagnostic, de pose du dispositif et de rebouchage. Nous revenons ensuite jusqu’à l’arrêt des consommations. Une souris isolée se règle plus vite qu’une colonie installée dans les caves d’un grand ensemble : la durée dépend du lieu et de l’ampleur."
+    },
+    {
+      "q": "Pourquoi les rats ignorent-ils les appâts au début ?",
+      "a": "Parce qu’ils se méfient de tout objet nouveau sur leur parcours. Les premières consommations arrivent après quelques jours. Laissez les postes à leur place, sans y ajouter un produit acheté en magasin : la méfiance repartirait de zéro."
+    },
+    {
+      "q": "Les rats de mon voisin peuvent-ils venir chez moi à Sevran ?",
+      "a": "Oui. Dans les quartiers pavillonnaires, les jardins mitoyens et les réseaux relient les maisons ; en immeuble, ce sont les caves et les gaines. Prévenir les voisins, le syndic ou le bailleur permet de traiter tout le secteur et d’éviter un retour quelques semaines plus tard."
+    },
+    {
+      "q": "Proposez-vous la désinfection d’une cave après des rats ?",
+      "a": "Oui. Après la dératisation, nous désinfectons la cave, le garage ou le local à partir de 150 € : voir [notre service de désinfection](/services/desinfection). C’est utile quand l’endroit a servi de nid ou de passage pendant longtemps, avant d’y ranger à nouveau des affaires."
+    },
+    {
+      "q": "Comment choisir un dératiseur sérieux à Sevran ?",
+      "a": "Un bon dératiseur possède le Certibiocide, chiffre son travail avant de se déplacer, s’engage par une garantie écrite et laisse une attestation d’intervention. Méfiez-vous des tarifs annoncés au téléphone puis multipliés sur place, et des démarcheurs qui se présentent sans avoir été appelés ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles))."
+    }
+  ]
+}
