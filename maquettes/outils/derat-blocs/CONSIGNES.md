@@ -36,7 +36,11 @@ Total visé : 4 000 à 4 500 mots par ville. Gras avec `**…**`, liens avec `[t
 - Rongeurs : surmulot (rat d'égout, près de l'eau, des caves, des égouts, creuse des terriers, bon nageur), rat noir (bon grimpeur, parties hautes, combles), souris domestique (immeubles, cuisines, cloisons ; passe par un jour de la taille d'un stylo), mulot (entre dans les maisons à l'automne).
 - Crottes : rat 1 à 2 cm, souris quelques millimètres. Une femelle surmulot peut se reproduire dès 8 semaines et avoir 3 à 5 portées par an (Ville de Paris). Le rat se reproduit toute l'année.
 - Le rat se méfie des objets nouveaux (ne pas déplacer les postes). Les rongeurs s'habituent aux ultrasons. Les incisives poussent en continu (câbles rongés = risque électrique).
-- Qui paie : loi du 6 juillet 1989, article 6 (le bailleur doit un logement exempt de nuisibles) ; parties communes à la charge du syndic ou du bailleur ; règlement sanitaire départemental cité dans le dossier (Val-de-Marne : article 119) ; voie publique = mairie.
+- Qui paie : loi du 6 juillet 1989, article 6 (le bailleur doit un logement exempt de nuisibles) ; parties communes à la charge du syndic ou du bailleur ; voie publique = mairie. Règlement sanitaire, selon le département, et UNIQUEMENT sous cette forme :
+  - Val-de-Marne (94) : article 119 du règlement sanitaire départemental du Val-de-Marne (arrêté préfectoral du 26 février 1985).
+  - Paris (75) : article 119 du règlement sanitaire de Paris (arrêté du 20 novembre 1979).
+  - Hauts-de-Seine (92) : « règlement sanitaire départemental des Hauts-de-Seine », SANS numéro d'article pour les rongeurs (aucun texte lisible ne le donne) ; on peut citer les articles 26 et 120 qui interdisent de nourrir les animaux errants, pigeons compris, s'ils figurent dans le dossier.
+  - Autres départements : reprendre exactement ce que dit le dossier, sans numéro d'article s'il n'y en a pas.
 - La dératisation « écologique » = sans biocide, sans raticide (toujours la définir ainsi).
 
 ## Écriture
