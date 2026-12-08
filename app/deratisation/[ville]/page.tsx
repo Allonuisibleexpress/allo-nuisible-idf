@@ -129,7 +129,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
   const r0 = refonteDerat(v.slug)
   // 07/12/2026 : textes écrits pour la ville (lib/blocs-deratisation/<slug>.json), à la place des blocs communs
   const b = r0 ? blocsDerat(v.slug) : undefined
-  const r = r0 && b ? { ...r0, intervention: { ...r0.intervention, etapes: b.intervention } } : r0
+  const r = r0 && b ? { ...r0, intervention: { ...r0.intervention, etapes: b.intervention }, dératiseur: b.cas ? { ...r0.dératiseur, cas: b.cas } : r0.dératiseur, mairie: b.quiFait ? { ...r0.mairie, paras: b.quiFait } : r0.mairie } : r0
   const dateMaj = b?.maj ?? r?.maj ?? MAJ_DERATISATION
   const maj = new Date(dateMaj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
 

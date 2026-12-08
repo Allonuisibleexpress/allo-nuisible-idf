@@ -24,6 +24,8 @@ def textes(b):
     for k in ('saisons', 'erreurs', 'apres'):
         out += [b[k]['titre'], b[k]['intro']]
         for i in b[k]['items']: out += [i['t'], i['x']]
+    for i in b.get('cas', []): out += [i['t'], i['x']]
+    out += b.get('quiFait', [])
     for f in b['faq']: out += [f['q'], f['a']]
     return out
 
@@ -63,6 +65,8 @@ for s in cibles:
     for k, n in (('saisons', 4), ('erreurs', 5), ('apres', 5)):
         if len(b[k]['items']) != n: E.append(f'{k} : {n} attendus')
     if re.search(r'\*\*|\]\(', b['prix']): E.append('prix : texte simple, sans gras ni lien')
+    if 'cas' in b and len(b['cas']) != 5: E.append('cas : 5 attendus')
+    if 'quiFait' in b and not 2 <= len(b['quiFait']) <= 3: E.append('quiFait : 2 ou 3 paragraphes attendus')
     if len(b['faq']) < 20: E.append(f"faq : {len(b['faq'])} questions, 20 attendues")
     if not re.match(r'\d{4}-\d\d-\d\d$', b['maj']): E.append('maj : date ISO attendue')
     qs = [f['q'] for f in b['faq']]

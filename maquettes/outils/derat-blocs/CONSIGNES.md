@@ -14,6 +14,9 @@ Un fichier `lib/blocs-deratisation/<slug>.json` par ville, conforme à `lib/bloc
 - `soiMeme` : intro, 5 gestes (`vous`), `quand`. `eco` : un paragraphe sur la dératisation sans biocide dans la ville.
 - `pourquoi` : titre + 3 paragraphes (pourquoi des rats dans CETTE ville : géographie, bâti, activités).
 - `saisons` : titre, intro, 4 saisons (hiver, printemps, été, automne). `erreurs` : titre, intro, 5 erreurs. `apres` : titre, intro, 5 lieux (prévention après traitement).
+- Hauts-de-Seine et Paris SEULEMENT, deux champs de plus (ces sections étaient communes à toutes les villes du département) :
+  - `cas` : 5 cas rencontrés par le dératiseur dans la ville (`t` titre, `x` 40 à 70 mots), qui remplacent ceux de la section « Dératiseur à … : les cas que nous rencontrons le plus » du dossier ;
+  - `quiFait` : 2 ou 3 paragraphes qui remplacent le texte de la section « qui fait quoi » du dossier (le titre et le bloc de contact de la mairie restent). Reprendre les mêmes faits (règlement, rôle du propriétaire, du syndic, du bailleur, de la mairie, service municipal ou territorial cité dans le dossier) avec une rédaction propre à la ville, et sans recopier la formulation du dossier.
 - `prix` : texte simple, sans gras ni lien. `faq` : 20 questions-réponses (réponses de 35 à 70 mots).
 Total visé : 4 000 à 4 500 mots par ville. Gras avec `**…**`, liens avec `[texte](/adresse)`.
 

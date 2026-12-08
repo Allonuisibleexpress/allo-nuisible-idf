@@ -19,5 +19,7 @@ export type BlocsDerat = {
   erreurs: { titre: string; intro: string; items: { t: string; x: string }[] } // 5 erreurs qui font durer l'infestation
   apres: { titre: string; intro: string; items: { t: string; x: string }[] } // 5 lieux : prévention après le traitement
   prix: string // texte simple (ni gras ni lien), au-dessus du tableau des prix
+  cas?: { t: string; x: string }[] // facultatif : 5 cas rencontrés, remplace la section « Dératiseur à … : les cas » de la refonte
+  quiFait?: string[] // facultatif : 2 ou 3 paragraphes, remplace le texte de la section « qui fait quoi » (titre et contact de la mairie gardés)
   faq: { q: string; a: string }[] // 20 questions, toute la FAQ de la page
 }
