@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Le local vide-ordures d’une grande résidence du Plateau",
+      "x": "Dans les immeubles du Plateau, la colonne du vide-ordures descend jusqu’à un local en sous-sol où les sacs s’accumulent la nuit. Le gardien trouve des sacs ouverts et des crottes au sol. Nous plaçons les postes autour du local et du parking, contrôlons les trappes d’étage et demandons un nettoyage complet du local avant la visite suivante."
+    },
+    {
+      "t": "Une cave voûtée près de l’église Saint-Rémy",
+      "x": "Le vieux Vanves garde des caves basses, voûtées, éclairées par un soupirail sur la rue. Les rats y entrent par une grille rouillée ou un joint de pierre effrité. Nous fixons des grilles à maille serrée, rejointoyons les fissures repérées et installons les postes à l’abri de l’humidité, en accord avec le syndic de l’immeuble."
+    },
+    {
+      "t": "Une résidence riveraine du parc Frédéric-Pic",
+      "x": "Massifs, grands arbres et pelouses du parc touchent des jardins de résidence. Le gardien remarque des trous au pied d’une haie, côté immeuble. La partie publique se signale à la mairie ; sur la parcelle privée, nous traitons les galeries, plaçons des postes verrouillés le long de la clôture et fermons les aérations du sous-sol."
+    },
+    {
+      "t": "Un parking souterrain commun à plusieurs halls",
+      "x": "Sur le Plateau, un même sous-sol dessert parfois plusieurs entrées et plusieurs gestionnaires, privés et sociaux. Des câbles de voiture rongés alertent un résident. Nous réunissons les interlocuteurs pour couvrir tout le niveau d’un seul tenant, faute de quoi les rongeurs passent d’une travée à l’autre, et nous vérifions les grilles des rampes et des ventilations."
+    },
+    {
+      "t": "Une maison des Hauts-de-Vanves visitée par le grenier",
+      "x": "Le long des avenues arborées, les branches frôlent parfois les toits. Le rat noir, excellent grimpeur, passe des arbres aux gouttières puis aux combles. Les occupants entendent courir au-dessus du plafond à la nuit tombée. Nous inspectons le grenier, posons les pièges sur les poutres empruntées et conseillons d’élaguer les branches qui touchent la toiture."
+    }
+  ],
+  "quiFait": [
+    "Vanves est petite et presque entièrement bâtie : un problème de rats concerne vite plusieurs voisins. Dans une copropriété, caves, parkings et locaux à poubelles relèvent du **syndic** ; dans les résidences sociales du Plateau, du **bailleur** ; une maison des Hauts-de-Vanves, de son propriétaire. Pour un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** de remettre un logement décent, exempt de nuisibles.",
+    "La ville répond pour la voie publique, ses parcs et ses bâtiments : un terrier dans une allée du parc Frédéric-Pic se signale en mairie. Nourrir pigeons et animaux errants sur le Plateau ou au bord d’un parc vanvéen est par ailleurs défendu par les articles 26 et 120 du **règlement sanitaire départemental des Hauts-de-Seine**. Locataire, faites votre demande par écrit, photos datées à l’appui, et conservez-en une copie.",
+    "Nous intervenons aussi de l’autre côté des limites de la ville : à [Issy-les-Moulineaux](/deratisation/issy-les-moulineaux), à [Malakoff](/deratisation/malakoff), à Clamart et dans le 15e arrondissement de Paris."
+  ],
   "prix": "Le devis est gratuit et le prix arrêté avant l’intervention, à partir de vos photos. À Vanves, un appartement démarre à 120 € TTC, rats ou souris. Pour une maison des Hauts, une résidence du Plateau, une école ou un commerce du centre, le tarif dépend de la surface, du nombre de postes et du nombre de passages nécessaires. Le soir, le week-end et les jours fériés, le tarif ne bouge pas.",
   "faq": [
     {

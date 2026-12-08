@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Des regards d’eaux pluviales au bas du coteau",
+      "x": "Dans le quartier Blagis-Gare, au point le plus bas de la ville, passe le collecteur qui a remplacé l’ancien ruisseau. Après un orage, des rats sont aperçus près d’une grille de cour. Nous ouvrons les regards accessibles de la résidence, vérifions l’état des tampons et des siphons, puis posons des postes aux points de passage vers les caves."
+    },
+    {
+      "t": "Une villa au jardin clos de vieux murs",
+      "x": "Dans les rues de villas, les jardins sont fermés par des murs anciens aux joints creusés. Une colonie s’installe derrière un appentis et ressort par une fissure côté voisin. Nous suivons les coulées le long du mur, plaçons les postes à l’abri, puis conseillons de rejointoyer la maçonnerie pour couper le passage d’une parcelle à l’autre."
+    },
+    {
+      "t": "Un parking de résidence ouvert sur la coulée verte",
+      "x": "La coulée verte longe des résidences récentes dont les parkings donnent sur les talus. Un résident retrouve des fils rongés sous le capot de sa voiture. Nous inspectons rampes, grilles de ventilation et locaux techniques avec le syndic ou le bailleur, posons le dispositif le long des parois et refermons les passages vers les caves."
+    },
+    {
+      "t": "Un commerce du vieux centre, côté marché",
+      "x": "Autour de l’église Saint-Pierre-et-Saint-Paul, commerces et marchés produisent des déchets alimentaires que le rongeur repère vite. Le commerçant trouve des crottes derrière un meuble réfrigéré. Nous passons en dehors des heures d’ouverture, posons des postes numérotés et notons chaque visite dans un registre, avec une attestation pour le dossier d’hygiène."
+    },
+    {
+      "t": "Des souris dans une résidence près du parc Sainte-Barbe",
+      "x": "Au cœur du quartier Parc-Centre-Ville, le parc et ses grands arbres jouxtent des immeubles. À l’arrivée du froid, des souris gagnent les rez-de-chaussée par les gaines et les tuyaux. Nous posons des pièges dans les cuisines touchées, colmatons le pourtour des canalisations et prévenons le syndic quand plusieurs logements sont concernés."
+    }
+  ],
+  "quiFait": [
+    "Fontenay-aux-Roses mêle résidences sociales, copropriétés et villas, et chacune a son responsable. Les sous-sols et les locaux à déchets d’une résidence sociale relèvent du **bailleur** ; ceux d’une copropriété, du **syndic** ; une villa et son jardin, de leur propriétaire. Dans un logement loué, la **loi du 6 juillet 1989** (article 6) impose au **bailleur** de louer un logement décent, exempt de nuisibles.",
+    "La mairie agit sur la voie publique et dans ses bâtiments : un terrier sous un trottoir ou un rat aperçu dans un square se signale à ses services. Les articles 26 et 120 du **règlement sanitaire départemental des Hauts-de-Seine** défendent en outre de nourrir les animaux errants, pigeons compris : graines et restes posés sur un muret du coteau attirent surtout les rongeurs. Locataire, écrivez à votre propriétaire en joignant des photos datées, et conservez une copie de votre courrier.",
+    "Sur le coteau et au-delà, nous intervenons aussi à [Châtillon](/deratisation/chatillon), à [Châtenay-Malabry](/deratisation/chatenay-malabry), à Sceaux, à Bagneux et à Clamart."
+  ],
   "prix": "Le devis est gratuit, et le prix est fixé avant que nous nous déplacions, d’après une photo. À Fontenay-aux-Roses, comptez 120 € TTC au minimum pour un appartement, rats ou souris. Pour une villa avec jardin, une résidence, un commerce du vieux centre ou un établissement de soins, le montant varie selon la surface, le nombre de postes et le nombre de visites. Intervenir un soir, un week-end ou un jour férié ne coûte pas plus cher.",
   "faq": [
     {

@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Une cave en pierre au-dessus des anciennes carrières",
+      "x": "Dans un immeuble de la fin du XIXe siècle, les caves descendent profond et leurs soupiraux s’ouvrent au ras du trottoir. Le locataire d’un box y remarque des crottes et des sacs percés. Nous inspectons tout le niveau avec le syndic, plaçons les postes verrouillés le long des murs, puis fixons des grilles fines sur chaque soupirail."
+    },
+    {
+      "t": "Un îlot où les caves se touchent",
+      "x": "À Montrouge, des immeubles mitoyens partagent parfois des murs de cave percés de vieilles communications. Une copropriété fait intervenir, puis les rats reviennent par l’immeuble d’à côté. Nous proposons alors d’accorder les copropriétés voisines : un même calendrier de passages, des postes de part et d’autre du mur commun et le rebouchage des anciennes ouvertures."
+    },
+    {
+      "t": "La réserve d’un commerce de bouche près de la place Émile-Cresp",
+      "x": "Autour du marché et de la mairie, un traiteur ou une boulangerie découvre un sac de farine entamé au petit matin. Nous passons après la fermeture, numérotons les postes, remettons le plan de localisation et tenons le registre des visites. L’exploitant garde ainsi une trace écrite à présenter lors d’un contrôle sanitaire."
+    },
+    {
+      "t": "Des terriers au bord d’un square",
+      "x": "Le square Renaudel ou le jardin Pablo-Picasso offrent l’une des rares terres meubles de la ville. Quand des trous apparaissent dans la plate-bande d’une cour voisine, la colonie fait la navette entre le massif public et le local à poubelles. Nous protégeons la résidence avec des postes en pied de façade et des grilles d’aération contrôlées, et la mairie est prévenue pour le square."
+    },
+    {
+      "t": "Un parking sous des bureaux de l’avenue Aristide-Briand",
+      "x": "Sur l’ancienne route d’Orléans, les sous-sols mêlent places de stationnement, locaux techniques et archives. Un gestionnaire constate des gaines entamées ou des crottes près d’une colonne de ventilation. Nous dressons le plan des postes, passons hors des heures de bureau et vérifions les chemins de câbles, car des incisives qui poussent sans arrêt attaquent aussi les fils électriques."
+    }
+  ],
+  "quiFait": [
+    "Dans une ville faite d’appartements, la question se règle à l’échelle de l’immeuble. Les caves, les cours et le local à poubelles d’une copropriété relèvent du **syndic**, qui commande l’intervention ; la réserve d’un commerce relève de celui qui l’exploite. Locataire, appuyez-vous sur la **loi du 6 juillet 1989** (article 6) : le **bailleur** vous doit un logement décent, exempt de nuisibles. Prévenez-le par écrit, photos datées à l’appui.",
+    "La mairie, de son côté, s’occupe de la voie publique, des squares et des bâtiments communaux : un rat qui traverse la place Émile-Cresp ou un terrier dans un square se signale à ses services. Quant aux miettes lancées aux pigeons dans une cour montrougienne, elles tombent sous le coup du **règlement sanitaire départemental des Hauts-de-Seine**, dont les articles 26 et 120 défendent de nourrir les animaux errants : ce sont les rongeurs qui en profitent d’abord.",
+    "Montrouge touche Paris et plusieurs communes où nous nous déplaçons aussi : [Malakoff](/deratisation/malakoff), [Bagneux](/deratisation/bagneux), Châtillon, Arcueil, Gentilly et le [14e arrondissement](/deratisation/paris-14). Quand deux immeubles situés de part et d’autre d’une limite communale partagent le même problème, nous pouvons organiser les passages ensemble."
+  ],
   "prix": "Le devis est gratuit et le prix fixé avant l’intervention, sur simple photo. À Montrouge, un appartement démarre à 120 € TTC, qu’il s’agisse de rats ou de souris. Pour une cave commune, un immeuble entier, un local commercial ou l’un des rares pavillons de la ville, le montant dépend de la surface, du nombre de postes et du nombre de passages. Un passage à Montrouge le soir, un samedi ou un jour férié se facture au même prix qu’en semaine.",
   "faq": [
     {

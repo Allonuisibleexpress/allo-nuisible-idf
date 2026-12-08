@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Un jardin en meulière à la lisière du grand parc",
+      "x": "Dans le lotissement du Parc de Sceaux, les maisons en meulière ont des jardins tout proches des bosquets du parc. Un monticule de terre fraîche apparaît au pied d’un massif. Nous vérifions que la galerie est habitée, posons des postes verrouillés ou des pièges selon la présence d’animaux, et fermons garage, soupiraux et vide sanitaire."
+    },
+    {
+      "t": "Un soupirail à barreaux dans le Vieux Sceaux",
+      "x": "Les immeubles anciens du centre gardent des soupiraux à barreaux espacés, que franchit sans peine un rat adulte. Les habitants trouvent des crottes de 1 à 2 cm près des compteurs. Nous doublons les barreaux d’une grille à maille fine, posons les postes dans la cave et examinons les passages de canalisations dans les murs."
+    },
+    {
+      "t": "Une boutique de la rue Houdan",
+      "x": "Dans la rue piétonne, commerces et restaurants partagent arrière-cours et locaux à déchets. Un commerçant trouve des emballages grignotés dans sa réserve. Nous intervenons hors des heures d’ouverture, avec postes numérotés, plan, registre et attestation, et nous signalons au syndic de l’immeuble les ouvertures communes à refermer."
+    },
+    {
+      "t": "Un parking d’immeuble aux Blagis",
+      "x": "Au nord, le quartier des Blagis compte davantage d’immeubles, au-dessus d’un collecteur qui a remplacé l’ancien ruisseau. Le surmulot remonte par les réseaux jusqu’aux parkings et aux caves. Nous inspectons siphons, regards et locaux techniques avec le syndic ou le bailleur, puis plaçons les postes près des arrivées d’eau."
+    },
+    {
+      "t": "Un grenier près des voies de Robinson",
+      "x": "Autour de la gare de Robinson, les talus de la voie et la coulée verte forment un couloir végétal continu. Le rat noir, qui grimpe aux arbres et aux murs, peut s’installer dans un grenier. Des bruits de course la nuit au-dessus du plafond alertent l’occupant. Nous inspectons les combles et posons les pièges sur les passages."
+    }
+  ],
+  "quiFait": [
+    "À Sceaux, le **parc départemental** relève du Département : ce qui s’y passe ne dépend ni de la ville ni des riverains. Chez vous, en revanche, c’est au propriétaire d’agir pour une maison et son jardin, au **syndic** pour les caves et les parkings d’une copropriété, à l’exploitant pour un commerce. Dans un logement loué, la **loi du 6 juillet 1989** (article 6) oblige le **bailleur** à louer un logement décent, exempt de nuisibles.",
+    "La commune s’occupe de la voie publique et de ses bâtiments. En lisière de parc, lancer du pain aux pigeons revient à nourrir les rats ; c’est d’ailleurs proscrit par les articles 26 et 120 du **règlement sanitaire départemental des Hauts-de-Seine**, qui visent tous les animaux errants. Locataire, signalez la présence de rongeurs par écrit, avec photos et dates.",
+    "Nous intervenons aussi tout près : à [Antony](/deratisation/antony), à Bourg-la-Reine, à Fontenay-aux-Roses, à Châtenay-Malabry et à Bagneux."
+  ],
   "prix": "Aucun déplacement n’est facturé pour établir le devis : vos photos suffisent, et le prix est connu avant notre venue. À Sceaux, une dératisation d’appartement commence à 120 € TTC, rats ou souris. Une maison en meulière avec jardin, une copropriété ou un commerce de la rue Houdan se chiffrent selon la taille des lieux, les postes à installer et les visites de contrôle à prévoir. Un rendez-vous le soir ou un dimanche à Sceaux se facture comme un rendez-vous en semaine.",
   "faq": [
     {

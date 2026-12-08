@@ -198,6 +198,32 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Des pavillons mitoyens aux Castors",
+      "x": "Dans ce quartier de maisons mitoyennes, les jardins se suivent et les vides sanitaires se touchent parfois. Une colonie installée sous une maison circule chez les voisins. Nous proposons de visiter ensemble les pavillons concernés, plaçons les postes de part et d’autre des clôtures et grillageons les aérations de chaque façade."
+    },
+    {
+      "t": "Un sous-sol humide au-dessus des marnes",
+      "x": "Les couches de marnes retiennent l’eau sous la ville, si bien que certains sous-sols restent frais et humides toute l’année, ce que le surmulot apprécie. Un propriétaire du centre ancien trouve des traces grasses au bas de l’escalier de cave. Nous logeons les appâts dans des boîtiers étanches, cherchons les fissures du dallage et les rebouchons."
+    },
+    {
+      "t": "Des rats venus des berges du parc Heller",
+      "x": "Dans le parc, la Bièvre coule à l’air libre avant d’être recouverte en aval. Les maisons et résidences voisines reçoivent la visite de rats venus des berges et des réseaux. Côté parc, le signalement va à son gestionnaire ; sur la parcelle privée, nous plaçons les postes, contrôlons les regards du jardin et fermons les soupiraux."
+    },
+    {
+      "t": "Un local à poubelles partagé au Noyer-Doré",
+      "x": "Dans ce quartier, dont la rénovation s’est achevée en 2014, les locaux à déchets et les caves restent les points sensibles. Un agent d’entretien découvre des sacs percés. Le bailleur commande l’intervention : nous couvrons caves, locaux et gaines, demandons que les bacs restent fermés et rebouchons les passages vers les logements du rez-de-chaussée."
+    },
+    {
+      "t": "Une cuisine de restaurant à la Croix-de-Berny",
+      "x": "Près de l’A86 et de la N20, bureaux, commerces et restaurants se partagent le pôle d’activités. Un gérant découvre des crottes près de la plonge. Nous intervenons avant l’ouverture ou après la fermeture, avec postes numérotés, plan de localisation, registre et attestation, puis examinons les gaines techniques communes avec les locaux voisins."
+    }
+  ],
+  "quiFait": [
+    "Les pavillons occupent une grande partie d’Antony, et dans une maison c’est le propriétaire qui fait intervenir, jardin et vide sanitaire compris. Dans une copropriété, caves et locaux à poubelles relèvent du **syndic** ; à la Cité Blanche ou au Noyer-Doré, du **bailleur** ; un commerce, de son exploitant. Locataire à Antony ? La **loi du 6 juillet 1989** (article 6) impose à votre **bailleur** de vous louer un logement décent, exempt de nuisibles : envoyez-lui votre demande par écrit, photos et dates à l’appui.",
+    "La mairie s’occupe de la voie publique et de ses bâtiments ; un rat sur un trottoir ou dans un square se signale à ses services. Le **règlement sanitaire départemental des Hauts-de-Seine** défend de nourrir les animaux errants, pigeons compris (articles 26 et 120). Entre voisins de pavillons, enfin, une colonie ignore les clôtures : une intervention groupée dans la même rue évite que les rats changent simplement de jardin. Nous nous déplaçons aussi dans les communes voisines, de Châtenay-Malabry à Bourg-la-Reine."
+  ],
   "prix": "Le devis ne coûte rien et le montant est arrêté avant l’intervention, à partir d’une photo. À Antony, un appartement se traite à partir de 120 € TTC, rats comme souris. Pour un pavillon avec jardin, une maison de meulière du centre ancien, une résidence ou un local de la Croix-de-Berny, le prix tient compte de la surface, du nombre de postes et des passages de contrôle. Le soir, le week-end et les jours fériés sont facturés au même tarif.",
   "faq": [
     {

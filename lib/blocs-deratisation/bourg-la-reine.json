@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Une cave d’immeuble sur la RD 920",
+      "x": "Le long de l’ancienne nationale 20, les immeubles d’appartements ont des caves sous la rue et des commerces au rez-de-chaussée. Les déchets de la boutique et les sacs des habitants se croisent dans la même cour. Nous couvrons cave et cour avec le syndic, contrôlons le regard de branchement et fermons les soupiraux côté rue."
+    },
+    {
+      "t": "Une sortie trouvée sur le collecteur des Blagis",
+      "x": "L’ancien ru, devenu collecteur d’eaux pluviales, passe sous les rues de la ville. Le surmulot, bon nageur, s’y déplace puis cherche une issue : tampon mal ajusté, canalisation fendue, siphon de sol sans grille. Nous inspectons ces points dans le sous-sol, posons les postes à proximité et recommandons les réparations à confier au plombier."
+    },
+    {
+      "t": "La cuisine d’un restaurant de la rue piétonne",
+      "x": "Entre la gare et la mairie, la rue piétonne aligne restaurants et commerces de bouche. Une souris traverse la salle pendant le service, sous les yeux des clients. Nous revenons après la fermeture, posons pièges et postes numérotés en cuisine et en réserve, puis colmatons les passages derrière le comptoir, plan et registre remis à l’exploitant."
+    },
+    {
+      "t": "Un pavillon du sud de la ville et son vide sanitaire",
+      "x": "Au sud et à l’est, les rues de pavillons gardent des jardins sur un sol d’alluvions facile à creuser. Des grattements sous le parquet trahissent une colonie installée dans le vide sanitaire. Nous accédons à l’espace sous la maison, plaçons le dispositif et posons des grilles en inox sur les aérations de façade."
+    },
+    {
+      "t": "Les talus du RER B vers les Bas-Coquarts",
+      "x": "Au nord-ouest, vers Bagneux, les voies bordent des résidences et quelques immeubles d’habitat social. Les rongeurs circulent le long des talus puis gagnent les locaux à poubelles. Avec le bailleur ou le syndic, nous plaçons les postes côté résidence, vérifions les portes des locaux et refermons les ouvertures au pied des murs."
+    }
+  ],
+  "quiFait": [
+    "À Bourg-la-Reine, la répartition suit le type de bâtiment. Dans une copropriété du centre, les caves, parkings et locaux à poubelles reviennent au **syndic** ; dans les immeubles d’habitat social, au **bailleur** ; un pavillon, à son propriétaire ; une boutique ou un restaurant, à son exploitant. Pour un logement loué, la **loi du 6 juillet 1989** (article 6) charge le **bailleur** de remettre un logement décent, exempt de nuisibles.",
+    "La commune gère la voie publique et ses propres bâtiments : un rat sur un trottoir du centre ou dans la rue piétonne se signale à la mairie. Distribuer du pain aux pigeons devant la gare ou sur une place du centre est contraire au **règlement sanitaire départemental des Hauts-de-Seine** (articles 26 et 120), qui vise tous les animaux errants. Locataire, faites votre demande par écrit, avec photos datées, et gardez-en une copie.",
+    "Nous intervenons aussi dans les communes voisines : [Fontenay-aux-Roses](/deratisation/fontenay-aux-roses), [L’Haÿ-les-Roses](/deratisation/l-hay-les-roses), Sceaux, Antony, Bagneux et Cachan."
+  ],
   "prix": "Le devis est gratuit et le prix vous est communiqué avant l’intervention, d’après vos photos. À Bourg-la-Reine, un appartement coûte 120 € TTC au minimum, rats ou souris. Pour un pavillon avec jardin, un immeuble ou un commerce de l’ancienne nationale 20, le montant dépend de la surface, du nombre de postes et du nombre de visites nécessaires. Le soir, le week-end ou un jour férié, aucun supplément n’est appliqué.",
   "faq": [
     {

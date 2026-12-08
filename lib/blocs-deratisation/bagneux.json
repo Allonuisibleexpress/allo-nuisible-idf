@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Des sacs éventrés au pied d’une colonne de vide-ordures",
+      "x": "Dans une cité comme celle des Musiciens, au nord, le local du vide-ordures est la première cantine des rats. Les agents d’entretien trouvent les sacs ouverts au matin. Le bailleur commande l’intervention : nous couvrons le local, les caves et les gaines techniques, puis signalons les trappes qui ferment mal pour qu’elles soient réparées."
+    },
+    {
+      "t": "Un pavillon le long d’un sentier bordé de haies",
+      "x": "Entre les résidences, les sentiers de Bagneux longent des jardins clos par des haies épaisses. Un tas de bois ou un compost ouvert y attire une colonie, qui creuse sous la clôture. Nous repérons les galeries des deux côtés de la haie, plaçons les postes et conseillons d’enterrer une bande de grillage au pied de la clôture."
+    },
+    {
+      "t": "Une maison de bourg près de la Maison Richelieu",
+      "x": "Dans le vieux Bagneux, les maisons anciennes ont des murs de pierre, des caves voûtées et des cours. Un soupirail sans grille ou un mur de cave fissuré laisse entrer le surmulot. Nous inspectons le sous-sol à la lampe, posons les postes dans les recoins secs et refermons chaque ouverture avec grille et laine métallique."
+    },
+    {
+      "t": "Des terriers dans une pelouse voisine de la coulée verte",
+      "x": "La promenade plantée traverse la ville et longe des pieds d’immeubles. Des trous ronds apparaissent dans la pelouse d’une résidence, avec de la terre fraîche devant. Nous vérifions qu’ils sont habités, plaçons des postes verrouillés hors de portée des enfants et contrôlons les soupiraux du bâtiment le plus proche, que la colonie cherche à gagner."
+    },
+    {
+      "t": "Une résidence du sud, près du terminus de la ligne 4",
+      "x": "Autour des Tertres-Cuverons et de l’Abbé-Grégoire-Mirabeau-Lincoln, plusieurs bâtiments partagent cours, parkings et locaux à déchets. Si un seul hall reçoit notre visite, la colonie se replie chez le voisin. Nous proposons donc au bailleur un plan qui couvre l’ensemble des parties communes, avec un relevé des consommations à chaque passage."
+    }
+  ],
+  "quiFait": [
+    "Avec une vingtaine de cités d’habitat social, Bagneux compte bien des locataires pour qui l’interlocuteur est le **bailleur** : c’est lui qui fait intervenir dans les caves, les vide-ordures et les locaux à poubelles, et la **loi du 6 juillet 1989** (article 6) l’oblige à louer un logement décent, exempt de nuisibles. Dans une copropriété, l’initiative revient au **syndic** ; dans un pavillon, à son propriétaire.",
+    "La commune s’occupe de la voie publique et de ses bâtiments ; le cimetière parisien, lui, est géré par la Ville de Paris, à qui revient ce qui se passe dans ses allées. Le pain jeté aux pigeons au pied d’une cité nourrit aussi les rats, et les articles 26 et 120 du **règlement sanitaire départemental des Hauts-de-Seine** l’interdisent, comme tout nourrissage d’animaux errants. Locataire, adressez votre signalement par écrit, avec photos et dates, et gardez-en le double.",
+    "Bagneux touche plusieurs communes où nous intervenons : [Montrouge](/deratisation/montrouge), [Châtillon](/deratisation/chatillon), Fontenay-aux-Roses, Bourg-la-Reine, Arcueil et Cachan."
+  ],
   "prix": "Le devis est gratuit et le prix fixé avant de venir, à partir de vos photos. À Bagneux, l’appartement démarre à 120 € TTC, rats ou souris. Pour un pavillon, un immeuble de cité, une copropriété ou un commerce, le tarif dépend de la surface, du nombre de postes et du nombre de passages. Les interventions du soir, du week-end et des jours fériés sont au prix habituel.",
   "faq": [
     {

@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Une cave de la cité-jardin de la Butte-Rouge",
+      "x": "Dans ce grand ensemble posé dans la verdure, les pelouses arrivent au pied des immeubles et les caves s’ouvrent à quelques pas. Les rats passent de l’herbe au sous-sol par une porte mal jointe ou un soupirail. Avec le bailleur, nous couvrons les caves et les locaux à déchets, puis faisons poser des bas de porte et des grilles."
+    },
+    {
+      "t": "Une maison en lisière de la forêt de Verrières",
+      "x": "À l’ouest, sur le plateau, les rues de maisons touchent les bois. Quand les nuits fraîchissent, souris et mulots cherchent la chaleur d’un garage ou d’un grenier. Un occupant entend gratter dans la cloison de la buanderie. Nous repérons l’entrée (bas de porte, passage de gaine, tuile déplacée), plaçons les pièges et fermons l’ouverture."
+    },
+    {
+      "t": "Un jardin du vallon de la Vallée-aux-Loups",
+      "x": "Dans le vallon nord, le ru d’Aulnay coule à l’air libre à travers le parc et l’arboretum, et les maisons voisines ont des jardins en pente vers l’eau. Une coulée dans l’herbe mène à un terrier sous l’abri à outils. Nous privilégions les pièges ou le piège multicapture sans raticide si le jardin accueille enfants ou animaux, puis grillageons le pied de l’abri."
+    },
+    {
+      "t": "Un regard de cour dans le vieux Châtenay",
+      "x": "Sur la crête, autour du lavoir, maisons anciennes et résidences récentes se côtoient. Sous le vallon sud, le ru de Châtenay coule entièrement sous terre. Un rat aperçu près d’un regard de cour signale un passage par les canalisations. Nous inspectons les regards et le sous-sol, posons les postes et faisons reprendre les branchements fissurés."
+    },
+    {
+      "t": "Un local à vélos d’une résidence du Petit-Châtenay",
+      "x": "Le long de l’avenue de la Division-Leclerc, les résidences ont parkings, locaux à vélos et locaux à poubelles au rez-de-chaussée. Un sac de croquettes rangé là a été percé. Nous retraçons le chemin des rongeurs, plaçons des postes verrouillés et demandons au syndic de remplacer les grilles et les bas de porte abîmés."
+    }
+  ],
+  "quiFait": [
+    "À la Butte-Rouge et dans les autres résidences sociales, c’est le **bailleur** qui commande l’intervention dans les caves, les vide-ordures et les locaux à poubelles. Il y est tenu : selon la **loi du 6 juillet 1989** (article 6), il doit à ses locataires châtenaisiens un logement décent, exempt de nuisibles. En copropriété, la décision revient au **syndic** ; dans une maison en lisière des bois, au propriétaire.",
+    "La mairie intervient sur la voie publique et dans ses bâtiments. Du pain laissé sur une pelouse de la cité-jardin profite d’abord aux rats : le **règlement sanitaire départemental des Hauts-de-Seine** (articles 26 et 120) interdit d’ailleurs d’y nourrir pigeons et animaux errants. Locataire, écrivez à votre bailleur, photos datées jointes, et gardez une copie de l’envoi.",
+    "Nous intervenons aussi à Sceaux, à Antony et à Fontenay-aux-Roses, ainsi que dans le reste du département : voir la page [dératisation dans les Hauts-de-Seine](/deratisation/hauts-de-seine)."
+  ],
   "prix": "Le devis est gratuit et le prix fixé avant de venir, à partir d’une photo. À Châtenay-Malabry, un appartement se traite dès 120 € TTC, contre les rats comme contre les souris. Pour une maison en lisière, un pavillon du vieux Châtenay, une résidence ou un commerce, nous tenons compte de la surface, du terrain, du nombre de postes et des contrôles à prévoir. Le tarif reste identique le soir, le week-end et les jours fériés.",
   "faq": [
     {

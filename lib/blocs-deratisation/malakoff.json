@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Un jardin adossé au talus de la coulée verte",
+      "x": "Le long de la ligne TGV, les talus plantés forment une bande continue de terre et de haies. Un propriétaire voit une coulée tracée dans la pelouse jusqu’à l’abri de jardin. Nous cherchons les galeries côté jardin, plaçons les postes à l’écart des enfants et des animaux, puis fermons garage et vide sanitaire par des grilles."
+    },
+    {
+      "t": "Une ancienne cour d’atelier devenue logements",
+      "x": "Murs de brique, appentis, pavés disjoints : ces cours héritées du passé industriel gardent des recoins où le rongeur s’abrite. Les nouveaux occupants entendent gratter derrière une cloison. Nous suivons les traces grasses au pied des murs, bouchons les fissures à la laine métallique et au mortier, et posons les pièges dans les angles morts."
+    },
+    {
+      "t": "Les caves d’un petit immeuble près du boulevard Camélinat",
+      "x": "Côté Paris, les immeubles anciens sont bas et serrés, avec des caves voûtées qui se succèdent. Un rat aperçu dans l’escalier suffit à inquiéter toute la copropriété. Avec le syndic, nous visitons chaque cave accessible, faisons ouvrir celles qui restent fermées et vérifions le regard d’égout de la cour avant de placer le dispositif."
+    },
+    {
+      "t": "Un commerce de l’avenue Pierre-Larousse voisin d’un chantier",
+      "x": "Quand un immeuble proche est en rénovation, les rongeurs délogés cherchent un autre abri, et une réserve alimentaire leur convient très bien. Le gérant découvre des emballages percés. Nous intervenons après la fermeture, posons des postes numérotés avec plan et registre, et contrôlons les gaines communes avec le bâtiment en travaux."
+    },
+    {
+      "t": "Une maison du sud de la ville, côté cimetière",
+      "x": "Vers le fort de Vanves et la limite de Clamart, les rues résidentielles alternent pavillons, haies et jardins, à deux pas des allées plantées du cimetière communal. Un bruit de course dans le plafond du garage révèle un passage par le toit ou les gouttières. Nous visitons combles et garage, posons les pièges et fermons les ouvertures repérées."
+    }
+  ],
+  "quiFait": [
+    "À Malakoff, l’habitat mêle petits immeubles en copropriété, résidences sociales et maisons : la personne à prévenir dépend donc du bâtiment. Les parties communes d’une copropriété (caves, cours, locaux à poubelles) se décident avec le **syndic** ; celles d’une résidence sociale, avec le **bailleur** ; une maison ou un ancien atelier, avec son propriétaire. Si vous louez votre logement à Malakoff, c’est la **loi du 6 juillet 1989** (article 6) qui s’applique : votre **bailleur** doit vous le remettre décent et exempt de nuisibles.",
+    "La commune intervient sur la voie publique, dans les squares et dans ses propres bâtiments ; un terrier au bord d’un trottoir lui est signalé directement. Gardez aussi en tête le **règlement sanitaire départemental des Hauts-de-Seine**, qui défend de nourrir les animaux errants, pigeons compris (articles 26 et 120) : un reste de pain déposé au pied d’un talus nourrit d’abord les rats. Locataire, écrivez à votre bailleur et gardez une copie, avec photos et dates.",
+    "Les talus de la coulée verte se prolongent chez nos voisins : nous nous déplaçons aussi à [Vanves](/deratisation/vanves), à Montrouge, à Châtillon et à Clamart."
+  ],
   "prix": "Le devis est gratuit et le prix connu avant l’intervention, sur simple photo. À Malakoff, l’appartement démarre à 120 € TTC, rats ou souris. Pour une maison avec jardin au sud de la ville, une copropriété, un ancien atelier ou un commerce, le montant dépend de la surface à traiter, du nombre de postes et du nombre de passages. Le soir, le week-end et les jours fériés restent au même tarif.",
   "faq": [
     {

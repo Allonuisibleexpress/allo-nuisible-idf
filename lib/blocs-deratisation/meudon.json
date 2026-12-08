@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Un immeuble du bord de Seine quand le fleuve monte",
+      "x": "Au Bas-Meudon, face à l’île Seguin, les berges et les réseaux abritent le surmulot. Quand le niveau de la Seine s’élève, les rongeurs cherchent refuge plus haut, dans les caves des immeubles riverains. Nous inspectons le sous-sol, contrôlons regards et clapets, puis plaçons les postes près des arrivées de canalisations."
+    },
+    {
+      "t": "Un jardin en terrasses sur le coteau de Bellevue",
+      "x": "Sur les pentes, les jardins s’étagent entre murets de pierre et talus. Les rats creusent dans la terre retenue derrière un muret et ressortent sous l’escalier extérieur. Nous plaçons les postes dans les recoins des terrasses, à l’écart des allées, puis faisons rejointoyer les pierres déchaussées par lesquelles la colonie circule."
+    },
+    {
+      "t": "Une cave du Val-Fleury sur l’ancien ru devenu égout",
+      "x": "Dans le vallon, le ru d’Arthelon coule sous la chaussée depuis qu’il a été transformé en égout. Les immeubles anciens et les maisons du Val-Fleury et du centre ont des caves proches de ce réseau. Un rat surgit d’un siphon de sol. Nous contrôlons les branchements, posons une grille sur le siphon et installons les postes dans la cave."
+    },
+    {
+      "t": "Une maison voisine d’un étang de la forêt",
+      "x": "Près des étangs de Villebon ou de Trivaux, la forêt touche des rues de maisons. À l’automne, souris et rats quittent les bois pour les garages et les combles. Nous visitons la maison du sol au grenier, repérons les ouvertures sous les portes et autour des gaines, plaçons les pièges et refermons chaque accès avant l’hiver."
+    },
+    {
+      "t": "Un sous-sol de résidence à Meudon-la-Forêt",
+      "x": "Sur le plateau desservi par le T6, les grandes résidences des années 1960 partagent caves, parkings et locaux à poubelles. Un habitant signale un rongeur près des boxes. Avec le syndic ou le bailleur, nous couvrons tout le niveau, numérotons les postes et indiquons les portes ou les grilles à remettre en état."
+    }
+  ],
+  "quiFait": [
+    "À Meudon, la **Ville** s’occupe des espaces publics (espaces verts, réseaux, bâtiments communaux), mène chaque année une campagne contre les rongeurs et coordonne des opérations dans certaines résidences sociales. Le **réseau d’assainissement** relève du territoire **Grand Paris Seine Ouest (GPSO)**. La commune rappelle aussi que chaque habitant doit prendre part à l’effort de salubrité publique.",
+    "Dans les propriétés privées, l’initiative revient aux occupants : le propriétaire pour sa maison et son jardin, le **syndic** pour les parties communes d’une copropriété, le **bailleur** pour un logement loué, puisque la **loi du 6 juillet 1989** (article 6) l’oblige à fournir un logement exempt de nuisibles. Enfin, les articles 26 et 120 du **règlement sanitaire départemental des Hauts-de-Seine**, que la Ville rappelle, défendent de nourrir les animaux errants, pigeons compris.",
+    "Locataire, adressez votre demande par écrit, photos et dates à l’appui. Nous intervenons aussi à Issy-les-Moulineaux, à Clamart, à Boulogne-Billancourt et dans le reste du département : voir [dératisation dans les Hauts-de-Seine](/deratisation/hauts-de-seine)."
+  ],
   "prix": "Pas de mauvaise surprise : le devis est gratuit et le montant arrêté avant l’intervention, à partir d’une photo. À Meudon comme à Meudon-la-Forêt, un appartement se traite dès 120 € TTC, rats ou souris. Pour une villa de Bellevue, une maison en terrasses, une copropriété du centre ou un commerce, le prix dépend de la surface, du terrain, du nombre de postes et des passages prévus. Soirée, week-end ou jour férié : le tarif reste le même.",
   "faq": [
     {

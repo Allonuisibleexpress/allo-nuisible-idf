@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Le restaurant d’entreprise d’un campus de bureaux",
+      "x": "Châtillon accueille de grands campus où l’on sert le déjeuner aux salariés chaque jour. Une crotte trouvée dans la réserve sèche suffit à déclencher l’alerte. Nous travaillons en dehors du service, avec postes numérotés, plan, registre et attestation, et nous examinons les quais de livraison, par où arrivent à la fois les cartons et les rongeurs."
+    },
+    {
+      "t": "Une haie de la coulée verte au fond d’une résidence",
+      "x": "La promenade est étroite et se faufile entre les immeubles. Des galeries s’ouvrent sous la haie qui sépare le talus du jardin collectif. Nous intervenons côté résidence, logeons les appâts dans des boîtiers fermés à clé, puis vérifions les grilles des caves et les portes du local à vélos, par lesquelles la colonie rejoint le sous-sol."
+    },
+    {
+      "t": "Un garage visité à l’automne près du parc des Sarments",
+      "x": "Quand les sous-bois et les talus du parc se couvrent de feuilles, les rongeurs se rapprochent des maisons voisines. Un occupant découvre un paquet de graines entamé dans son garage. Nous cherchons l’entrée (bas de porte, gaine, soupirail), posons les pièges le long des murs et fermons l’accès avant l’hiver."
+    },
+    {
+      "t": "Un vide sanitaire autour de la Folie Desmares",
+      "x": "Les rues de maisons qui entourent la demeure classée gardent haies, abris et vides sanitaires. Une odeur forte monte du plancher et l’isolant paraît arraché par endroits. Nous ouvrons la trappe, évaluons l’activité, installons le dispositif sous la maison et grillageons les aérations par lesquelles le rongeur se glisse."
+    },
+    {
+      "t": "Des caves en enfilade dans le centre",
+      "x": "Autour de la mairie et de l’église Saint-Philippe-et-Saint-Jacques, les immeubles anciens ont des caves reliées par des couloirs. Un rat vu près du local à poubelles inquiète la copropriété. Nous parcourons tout le couloir de caves avec le syndic, posons les postes aux croisements et bouchons les trous autour des canalisations."
+    }
+  ],
+  "quiFait": [
+    "À Châtillon, le bon interlocuteur dépend de l’endroit où vivent les rongeurs. Dans un immeuble en copropriété, caves et locaux à poubelles relèvent du **syndic** ; dans une résidence sociale, du **bailleur** ; une maison, de son propriétaire ; un restaurant d’entreprise, de son exploitant ou du gestionnaire du site. Côté location, la **loi du 6 juillet 1989** (article 6) fait peser sur le **bailleur** l’obligation de louer à Châtillon un logement décent, exempt de nuisibles.",
+    "La mairie prend en charge la voie publique et les bâtiments communaux : un rongeur repéré sur un trottoir ou dans un square lui est signalé. Le **règlement sanitaire départemental des Hauts-de-Seine** proscrit le nourrissage des animaux errants, pigeons compris (articles 26 et 120) : les graines jetées au bord de la coulée verte finissent dans les terriers. Locataire, faites votre demande par courrier ou par courriel, photos datées jointes.",
+    "Autour de Châtillon, nous intervenons aussi à [Montrouge](/deratisation/montrouge), à [Malakoff](/deratisation/malakoff), à Bagneux, à Clamart et à Fontenay-aux-Roses."
+  ],
   "prix": "Le devis ne coûte rien et le montant est annoncé avant le déplacement, sur la foi de vos photos. À Châtillon, un appartement démarre à 120 € TTC, pour des rats comme pour des souris. Pour une maison avec jardin, un immeuble entier, un commerce du centre ou des bureaux, le montant tient compte des mètres carrés, des postes à installer et des visites de contrôle à prévoir. Une intervention un dimanche soir à Châtillon coûte le même prix qu’un mardi matin.",
   "faq": [
     {

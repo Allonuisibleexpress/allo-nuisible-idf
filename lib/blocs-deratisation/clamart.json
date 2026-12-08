@@ -198,6 +198,33 @@
       }
     ]
   },
+  "cas": [
+    {
+      "t": "Une cave où la nappe affleure",
+      "x": "Sur la quasi-totalité de la ville, la nappe remonte et garde les sous-sols humides. Un propriétaire du Bas-Clamart découvre des traces de pattes dans la boue d’une cave. Nous logeons les appâts dans des boîtiers surélevés, à l’abri de l’eau, cherchons les fissures du sol et des murs et conseillons d’aérer la pièce."
+    },
+    {
+      "t": "Un garage au bord du bois de Clamart",
+      "x": "Le bois coupe la ville en deux et ses lisières touchent des rues entières de maisons. Un sac de graines pour oiseaux, rangé au garage, se vide nuit après nuit. Nous identifions l’espèce grâce aux crottes, posons les pièges contre les murs et installons un joint brosse sous la porte basculante, par où passent souris et mulots."
+    },
+    {
+      "t": "Une cité du Jardin-Parisien, le long du T10",
+      "x": "Sur l’ancien plateau des champs de petits pois, les immeubles construits à partir des années 1950 partagent caves, vide-ordures et locaux à poubelles. Le bailleur reçoit plusieurs signalements de locataires. Nous couvrons l’ensemble des parties communes, contrôlons les colonnes et laissons un plan des postes pour suivre les consommations d’une visite à l’autre."
+    },
+    {
+      "t": "Un pavillon longé par la voie ferrée",
+      "x": "De part et d’autre de la gare, des pavillons ont leur jardin contre les talus de la voie. Les rongeurs suivent ces talus et descendent dans les potagers. Une galerie s’ouvre sous la dalle de la terrasse. Nous plaçons le dispositif, comblons la cavité une fois l’activité arrêtée et posons un grillage au pied de la clôture."
+    },
+    {
+      "t": "Les combles d’une maison au Petit-Clamart",
+      "x": "Au Petit-Clamart et dans le quartier Percy, autour de l’hôpital, les rues de pavillons avec jardin sont plantées d’arbres. Le rat noir, grimpeur agile, passe d’une branche à une gouttière puis sous les tuiles. Des bruits de course la nuit et de l’isolant éparpillé au grenier le trahissent. Nous inspectons les combles et fermons les ouvertures en toiture."
+    }
+  ],
+  "quiFait": [
+    "Clamart compte une part importante de logements sociaux, répartis dans tous les quartiers : pour ces locataires, l’interlocuteur est le **bailleur**, qui fait intervenir dans les caves, les vide-ordures et les locaux à poubelles. La **loi du 6 juillet 1989** (article 6) lui impose de louer un logement décent, exempt de nuisibles. En copropriété, la décision appartient au **syndic** ; dans un pavillon, à son propriétaire.",
+    "La commune agit sur la voie publique, dans les squares et dans ses bâtiments. Sur les deux versants du bois, nourrir les pigeons ou les animaux errants est défendu par le **règlement sanitaire départemental des Hauts-de-Seine** (articles 26 et 120). Locataire, envoyez votre demande par écrit avec photos et dates, et gardez-en la trace.",
+    "Des deux côtés du bois, nous intervenons aussi dans les communes voisines : [Vanves](/deratisation/vanves), [Malakoff](/deratisation/malakoff), [Fontenay-aux-Roses](/deratisation/fontenay-aux-roses), ainsi que Meudon, Issy-les-Moulineaux et Châtillon."
+  ],
   "prix": "À Clamart, le devis ne vous coûte rien : une photo nous suffit pour fixer le prix avant de venir. Un appartement se traite à partir de 120 € TTC, contre les rats ou les souris. Pour un pavillon du Petit-Clamart, une maison ancienne du centre, une résidence du Jardin-Parisien ou un commerce de la gare, le tarif dépend de la surface, de l’état des caves, du nombre de postes et des passages de contrôle. Intervenir un soir de semaine, un dimanche ou un jour férié ne change pas le montant.",
   "faq": [
     {
