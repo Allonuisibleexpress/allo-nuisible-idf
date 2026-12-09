@@ -1,0 +1,310 @@
+{
+  "maj": "2026-12-08",
+  "enBref": [
+    "**Allo Nuisible IDF** prend en charge la dératisation d’**Ozoir-la-Ferrière (77330)** depuis Saint-Maurice (94), par la RN 4 : rats, souris, mulots et lérots, du Vieux Village aux rues de la Brèche-aux-Loups.",
+    "Endroits à surveiller en priorité : les **pavillons de l’Archevêché** autour de la gare, les **maisons de lisière** côté forêt d’Armainvilliers, les **jardins longés par le ru de la Ménagerie**, les **caves** des maisons anciennes du Vieux Village.",
+    "Rongeurs en cause : le **surmulot** au jardin et dans les réseaux, le **rat noir** sous les toitures, la **souris domestique** dans les cuisines, le **mulot** et le **lérot** à l’approche de l’hiver.",
+    "Notre façon de faire : **postes d’appâtage verrouillés**, pièges mécaniques ou connectés, piège **Ekomille** sans raticide, **laine métallique** et **grilles** pour fermer les accès.",
+    "Appartement **dès 120 € TTC**, devis gratuit sur photo pour une maison, **garantie 1 an**, techniciens **Certibiocide**, intervention en **véhicule discret** si vous le souhaitez."
+  ],
+  "essentiel": [
+    "**Combien ça coûte à Ozoir** : **120 € TTC** au départ pour un appartement d’Ozoir, que l’intrus soit un rat ou une souris. Pour une maison de Belle-Croix ou de la Doutre, une résidence ou un commerce de la zone d’activités, devis gratuit, chiffré d’après vos photos, avant tout passage.",
+    "**Quand nous venons** : 7j/7, en général le jour même. Nos techniciens prennent la RN 4 depuis Saint-Maurice ; le soir, le dimanche et les jours fériés sont facturés au même prix qu’un mardi matin.",
+    "**Où nous cherchons** : la commune compte près de deux tiers de maisons (65,9 % en 2016, d’après Wikipédia). Le dératiseur commence donc par le jardin, l’abri, le garage et le vide sanitaire, avant de remonter jusqu’à la pièce où l’animal a été vu.",
+    "**Le traitement** : appâts enfermés dans des postes cadenassés ou pièges posés sur les coulées, trous fermés à la laine métallique, grilles sur les soupiraux, puis contrôles jusqu’à ce que plus rien ne soit consommé.",
+    "**Sans raticide, c’est possible** : pièges et **Ekomille** pour un jardin où jouent des enfants, une maison avec chat ou un potager au bord du bois. Voir notre [dératisation écologique](/services/deratisation-ecologique).",
+    "**Qui doit agir** : le **règlement sanitaire départemental de Seine-et-Marne** fixe l’hygiène des bâtiments ; le bailleur doit un logement exempt de nuisibles (loi du 6 juillet 1989, article 6) ; voirie et espaces publics relèvent de la mairie.",
+    "**Ce que vous recevez** : une garantie d’**1 an**, des techniciens certifiés **Certibiocide** et une attestation d’intervention à transmettre au syndic, au bailleur ou à l’assureur."
+  ],
+  "signes": {
+    "intro": "Dans une maison de l’Archevêché, les premiers indices se lisent au garage et au jardin ; dans un appartement proche de la gare, sous l’évier et dans les gaines. Voici les six signes que nos techniciens relèvent à Ozoir-la-Ferrière, et l’endroit exact où regarder. Un doute sur l’animal ? Passez par [identifier le nuisible](/identifier-nuisible) ou envoyez-nous une photo.",
+    "items": [
+      {
+        "t": "Des crottes noires sur l’établi ou au fond du placard",
+        "x": "Fuseaux de **1 à 2 cm** aux bouts arrondis : c’est le rat. Grains fins de quelques millimètres semés le long d’une plinthe : la souris ou le mulot. À Ozoir, nous les trouvons d’abord sur les étagères des garages, près des sacs de graines, et dans les placards bas des cuisines. Notre guide [rat ou souris](/blog/rat-ou-souris-comment-reconnaitre) détaille la différence."
+      },
+      {
+        "t": "Un jour sous la porte, un trou autour d’un tuyau",
+        "x": "Une souris adulte se glisse par une ouverture de la taille d’un stylo. Regardez le bas des portes de garage, les passages de câbles vers le portail électrique, le tour des tuyaux sous l’évier et les grilles d’aération cassées. Dans les pavillons plus anciens, contrôlez aussi les aérations du vide sanitaire ([par où entrent les souris](/blog/souris-par-ou-entrent-elles))."
+      },
+      {
+        "t": "Une galerie qui s’ouvre près du ru ou sous l’abri",
+        "x": "Le surmulot creuse son terrier dans la terre meuble, au pied d’une haie, sous une dalle de terrasse ou derrière l’abri de jardin. Dans les jardins proches du ru de la Ménagerie, la terre humide lui facilite la tâche. L’entrée est propre, sans taupinière, et une coulée tassée la relie au reste du terrain ([un trou dans le jardin](/blog/trou-dans-le-jardin))."
+      },
+      {
+        "t": "Des courses et des grattements quand la maison s’endort",
+        "x": "Bruit dans le plafond, dans le doublage d’un mur ou au-dessus d’une chambre : rat noir, souris ou lérot. En lisière de la forêt d’Armainvilliers, le lérot est un suspect sérieux dès l’automne. Notez le moment et l’endroit ; ce sont les deux premières questions que nous vous poserons ([souris dans les murs](/blog/souris-dans-les-murs-cloisons))."
+      },
+      {
+        "t": "Des frottis gras et une odeur d’urine au sous-sol",
+        "x": "Le rat suit toujours les mêmes trajets, le flanc collé au mur, des plinthes du garage jusqu’à la cave : il y laisse une trace grasse et sombre, à hauteur de plinthe ou sur une poutre. Dans un garage fermé, un sous-sol ou une cave du Vieux Village, une odeur d’ammoniaque persistante accompagne ces marques quand l’animal est là depuis un moment."
+      },
+      {
+        "t": "Isolant arraché, sacs troués, gaines grignotées",
+        "x": "Les incisives des rongeurs poussent sans arrêt : ils rongent pour les user. Laine de verre éventrée dans les combles, sacs de croquettes percés, tuyau d’arrosage entaillé, faisceau électrique entamé sous le capot ([câbles rongés](/blog/rongeur-moteur-voiture-cables)). Un fil dénudé dans une maison crée un risque électrique qui ne doit pas attendre."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Ozoir-la-Ferrière (77330) : dératiseur en urgence 7j/7, même tarif le soir",
+    "paras": [
+      "Un rat qui sort de sous l’évier, des souris dans le coffre à jouets, un rongeur aperçu entre les rayons d’un commerce de la zone d’activités : à Ozoir-la-Ferrière, ces cas relèvent de l’**urgence**. Notre **société de dératisation**, basée à Saint-Maurice (94), arrive par la RN 4, **7 jours sur 7**, en général **le jour même**, sans majoration de soirée, de week-end ni de jour férié. Le **traitement** démarre dès cette première visite.",
+      "Le mot d’**exterminateur** revient dans les recherches des habitants. Il résume mal notre métier : éliminer les rats d’un jardin de la Doutre sans fermer le vide sanitaire ni grillager le soupirail par où ils entraient, c’est laisser la place libre à la génération suivante. Notre **entreprise de dératisation**, certifiée **Certibiocide**, fixe son prix avant de venir, enferme ses produits dans des postes verrouillés, bouche les accès et remet une **attestation** écrite.",
+      "Chaque semaine compte. La Ville de Paris indique qu’une femelle surmulot peut se reproduire dès **8 semaines**, et le rat n’a pas de saison pour ses portées. Une famille de rats installée sous un abri de jardin au printemps peut devenir une colonie à l’automne. Copropriétés, bailleurs et commerçants peuvent demander un [suivi professionnel](/professionnels) ; une [désinfection](/services/desinfection) complète le travail dans un garage ou une cave souillés."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "Une photo envoyée, un tarif annoncé",
+      "x": "Crottes, galerie, isolant arraché : photographiez la trace et envoyez-la sur WhatsApp. Nous vous disons de quel rongeur il s’agit et combien coûtera l’intervention à Ozoir-la-Ferrière, dès 120 € TTC pour un appartement."
+    },
+    {
+      "t": "L’enquête sur place, du jardin aux combles",
+      "x": "Archevêché, Belle-Croix, Brèche-aux-Loups : abri, garage, vide sanitaire, combles. Vieux Village : caves et soupiraux. Résidences près de la gare : local à déchets, gaines, parking. Le dératiseur remonte la piste jusqu’à l’entrée."
+    },
+    {
+      "t": "Des postes ou des pièges, selon votre foyer",
+      "x": "Postes d’appâtage fermés à clé, pièges mécaniques ou connectés, ou [Ekomille sans raticide](/services/deratisation-ecologique) quand un enfant, un animal ou un potager partagent l’extérieur."
+    },
+    {
+      "t": "Boucher les accès, puis revenir contrôler",
+      "x": "Laine métallique dans les trous, grilles sur les aérations et les soupiraux, relevé des postes jusqu’à l’arrêt des consommations, garantie 1 an. Le détail des [prix d’une dératisation](/tarifs/deratisation)."
+    }
+  ],
+  "lieux": {
+    "intro": "Ozoir se partage en une douzaine de quartiers, et chacun pose ses propres questions. Voici comment notre traitement se règle selon le lieu, du studio près de la gare à l’entrepôt de la zone industrielle.",
+    "items": [
+      {
+        "t": "Rats ou souris en appartement à Ozoir-la-Ferrière",
+        "x": "Environ un logement sur trois est un appartement (32,6 % en 2016, selon Wikipédia), en particulier autour de la gare. La souris y passe d’un logement à l’autre par les gaines ; nous posons pièges et postes sur ses trajets et refermons le tour des tuyaux. Si les gaines communes sont touchées, nous prévenons le syndic pour que le traitement couvre tout l’immeuble et pas un seul logement. En savoir plus : [souris en Seine-et-Marne](/souris/seine-et-marne)."
+      },
+      {
+        "t": "Maison, jardin et vide sanitaire",
+        "x": "Ville de pavillons, Ozoir offre au rat ce qu’il recherche : abris de jardin, tas de bois, composteurs, terrasses posées sur la terre. Le traitement porte d’abord sur les galeries, puis sur le [vide sanitaire](/blog/rat-vide-sanitaire) et ses aérations, que nous grillageons. Un bac à compost ouvert attire les rongeurs de toute la rue."
+      },
+      {
+        "t": "Caves, garages et sous-sols",
+        "x": "Caves des maisons anciennes du Vieux Village, garages des pavillons, parkings des résidences : le surmulot y cherche la tiédeur et le calme. Nous disposons des postes numérotés contre les murs, contrôlons les regards et les siphons de sol, puis fermons ce qui communique avec les pièces habitées."
+      },
+      {
+        "t": "Copropriété, résidence et bailleur",
+        "x": "Dans un immeuble, traiter un seul appartement revient à repousser les souris chez le voisin. Nous travaillons pour le syndic ou le bailleur à l’échelle du bâtiment, caves, local à déchets et gaines compris, avec plan des postes, registre des passages et rapport, dans le cadre du règlement sanitaire départemental de Seine-et-Marne."
+      },
+      {
+        "t": "Commerces du centre, restaurants, marché",
+        "x": "Autour de la place Horizon, où se tient le marché le mercredi et le samedi matin, et dans la zone commerciale, nous passons hors des heures d’ouverture, en véhicule discret sur simple demande. Postes numérotés, plan de localisation, registre et attestation forment le dossier à présenter lors d’un contrôle d’hygiène."
+      },
+      {
+        "t": "Zone industrielle, entrepôts et bureaux",
+        "x": "D’après Wikipédia, l’économie d’Ozoir repose en partie sur sa zone industrielle et commerciale et sur le marché de la place Horizon. Quais de chargement, stocks sur palettes, locaux techniques, bureaux : nous proposons un contrat avec visites planifiées, postes extérieurs autour des bâtiments, pièges près des marchandises et rapport écrit après chaque passage ([services aux professionnels](/professionnels))."
+      },
+      {
+        "t": "Désinfecter après le départ des rats",
+        "x": "Un grenier où des rongeurs ont niché, un garage couvert de crottes, une cave imprégnée d’urine restent insalubres une fois les animaux partis. La [désinfection après nuisibles](/services/desinfection) est proposée **dès 150 €**, une fois la dératisation achevée, avant de réutiliser les lieux."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "Une souris isolée dans une cuisine d’Ozoir peut se régler avec quelques tapettes et un peu de patience. En revanche, un terrier sous l’abri de jardin, des lérots dans les combles ou des rats qui traversent le garage chaque nuit demandent plus qu’un essai du samedi après-midi.",
+    "vous": [
+      "Ne pas laisser de sacs de déchets devant le garage la veille du ramassage",
+      "Stocker graines, croquettes et aliments pour animaux dans des boîtes métalliques",
+      "Garnir de laine métallique le tour des tuyaux qui entrent dans la maison",
+      "Couper l’herbe haute et éloigner le bois de chauffage des façades",
+      "Noter où et quand vous voyez les traces : le technicien gagnera du temps"
+    ],
+    "quand": "Un rongeur visible de jour, des crottes dans plusieurs pièces, une odeur d’urine au sous-sol, un terrier qui s’agrandit, des bruits chaque nuit : la colonie est installée et la situation devient une urgence, car chaque semaine qui passe rend le traitement plus long et plus coûteux. Les plaques de glu posent d’autres problèmes ([trois rongeurs sur des plaques de glu](/blog/trois-rongeurs-captures-plaques-glu)), et les ultrasons ne règlent rien : les rongeurs s’y habituent."
+  },
+  "eco": "À Ozoir-la-Ferrière, nous pratiquons une **dératisation écologique**, c’est-à-dire sans raticide ni aucun biocide : capture par pièges mécaniques ou connectés et par le piège multicapture **Ekomille**, puis fermeture des trous par lesquels les rongeurs entraient. Elle convient aux maisons de lisière où passent chats et hérissons, aux jardins avec potager, aux écoles et aux crèches de la ville. Voici comment se passe l’intervention.",
+  "pourquoi": {
+    "titre": "Rats à Ozoir-la-Ferrière : une ville de jardins entre la forêt et la RN 4",
+    "paras": [
+      "Ozoir-la-Ferrière doit probablement la seconde moitié de son nom aux forges de fer installées autrefois dans la forêt, et la forêt est toujours là. La forêt domaniale d’Armainvilliers borde la ville ; en 2017, les champs, les bois et les autres espaces non construits couvraient 59,03 % du territoire communal, d’après Wikipédia. Mulots, souris et lérots vivent dans ces bois et ces champs, et dès que les nuits fraîchissent, les maisons de lisière deviennent leur refuge le plus proche.",
+      "Le bâti fait le reste. Après la Grande Guerre, les nouveaux habitants se sont installés près de la gare, dans le lotissement de l’Archevêché, loti à partir de 1927, loin du bourg rural d’origine. D’autres quartiers de pavillons ont suivi : Belle-Croix, la Brèche-aux-Loups, la Doutre, Armainvilliers. Avec 65,9 % de maisons en 2016, chaque parcelle ajoute un jardin, un abri, un garage ou un vide sanitaire que le surmulot sait occuper.",
+      "L’eau et la route complètent le tableau. Le ru de la Ménagerie, cours d’eau à faible débit, naît en forêt d’Armainvilliers et traverse la commune ; ses abords humides conviennent au surmulot, qui creuse et nage. La RN 4, la voie du RER E et la zone industrielle et commerciale forment d’autres couloirs, avec leurs talus, leurs réseaux et leurs déchets. C’est pourquoi notre entreprise de dératisation regarde toujours au-delà de la clôture : bois, ru, voie ferrée."
+    ]
+  },
+  "saisons": {
+    "titre": "Ozoir-la-Ferrière au fil de l’année : où passent les rongeurs",
+    "intro": "Les rats ont des petits en toute saison, mais leurs déplacements suivent le rythme de la forêt et des jardins. Voici à quoi s’attendre à Ozoir, d’un trimestre à l’autre.",
+    "items": [
+      {
+        "t": "Hiver : combles, doublages, chaufferies",
+        "x": "Souris et rats entrés à l’automne passent l’hiver au chaud, dans les doublages, les combles et les chaufferies. Le gel les retient à l’intérieur : c’est le moment où l’on entend le plus de bruits la nuit et où les crottes s’accumulent dans les garages. Dans les résidences autour de la gare, les caves restent tempérées et les rats n’y marquent aucune pause."
+      },
+      {
+        "t": "Printemps : les jardins se réveillent",
+        "x": "En taillant les haies et en retournant le potager, on découvre les galeries creusées pendant l’hiver. Les abords du ru de la Ménagerie et les jardins voisins de la Doutre sont à inspecter. Un traitement posé tôt évite la portée suivante."
+      },
+      {
+        "t": "Été : terrasses, sable et barbecues",
+        "x": "L’été, la ville vit dehors, et l’animation « Ozoir les pieds dans le sable » occupe juillet-août. Restes de grillades, poubelles pleines, gamelles oubliées et bacs à compost qui chauffent au soleil attirent les rongeurs vers les terrasses des pavillons, puis vers les sous-sols. Fermez les conteneurs et ne laissez pas de gamelle dehors la nuit."
+      },
+      {
+        "t": "Automne : la forêt d’Armainvilliers se vide vers les maisons",
+        "x": "Mulots, souris et lérots quittent les bois pour les greniers, les garages et les vides sanitaires de lisière. Avant la fin septembre, faites le tour de la maison : bas de porte, aérations, passages de câbles, fissures en pied de mur."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Ozoir-la-Ferrière : ce qui fait durer une invasion de rats",
+    "intro": "Entre la première crotte trouvée au garage et l’appel au dératiseur, les habitants d’Ozoir essaient d’abord par eux-mêmes. Certaines de ces réactions aggravent la situation ; en voici cinq que nos techniciens rencontrent dans les pavillons de la ville.",
+    "items": [
+      {
+        "t": "Coller des plaques de glu partout",
+        "x": "Les plaques engluées capturent au hasard, provoquent une mort lente et ne règlent pas l’entrée des rongeurs dans la maison. Nous privilégions des pièges mécaniques bien placés ou des postes verrouillés ([une souris prise sur une plaque engluée](/blog/souris-plaque-engluee-paris-11))."
+      },
+      {
+        "t": "Fermer le trou avant tout le reste",
+        "x": "Boucher l’entrée d’une galerie avant d’avoir traité enferme parfois les rats dans un vide sanitaire ou une cloison, d’où ils rongent une autre sortie. Le traitement passe d’abord ; on rebouche quand les consommations ont cessé."
+      },
+      {
+        "t": "Laisser le compost ouvert",
+        "x": "Restes cuits, épluchures et pain dans un bac sans couvercle : c’est un garde-manger pour tout le quartier. Il faut un composteur fermé, posé sur une grille, et uniquement des déchets végétaux crus."
+      },
+      {
+        "t": "Bouger les pièges dès le lendemain",
+        "x": "Le rat contourne d’abord tout objet inconnu sur son trajet. Déplacé chaque jour, un piège reste inconnu et n’est jamais approché. Il faut patienter jusqu’à la visite de contrôle ([le mode de vie du rat](/blog/rat-mode-de-vie))."
+      },
+      {
+        "t": "Agir seul dans une rue de pavillons",
+        "x": "Les rats passent d’un jardin à l’autre sous les clôtures. Si un seul voisin agit, la colonie se déplace à côté puis revient. Parlez-en autour de vous : une action groupée dans la rue tient plus longtemps."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Après la dératisation : vos bons réflexes à Ozoir-la-Ferrière",
+    "intro": "Le travail du dératiseur s’achève avec la garantie, mais la prévention dépend aussi de vous. Les gestes utiles changent selon l’endroit.",
+    "items": [
+      {
+        "t": "Maison en bordure de forêt",
+        "x": "Vérifiez avant l’automne les grilles d’aération, le joint du portail, les tuiles et les passages de câbles. Ne stockez rien contre les façades et gardez les branches à distance du toit."
+      },
+      {
+        "t": "Appartement près de la gare",
+        "x": "Rangez les aliments dans des boîtes, descendez la poubelle le soir même, signalez au gardien ou au syndic tout sac éventré dans le local commun."
+      },
+      {
+        "t": "Résidence et copropriété",
+        "x": "Une porte de local à déchets à fermeture automatique, des conteneurs lavés, un contrat de suivi avec passages planifiés : trois points à porter à l’ordre du jour de l’assemblée générale."
+      },
+      {
+        "t": "Commerce ou restaurant",
+        "x": "Rayonnages à distance du sol, déchets sortis à la fermeture, porte de livraison close, classeur du plan de lutte tenu à jour pour le prochain contrôle."
+      },
+      {
+        "t": "Jardin et potager",
+        "x": "Ramassez les fruits tombés, évitez de nourrir les oiseaux au sol, gardez le compost fermé et l’herbe rase le long des clôtures et des murs."
+      }
+    ]
+  },
+  "prix": "Nous annonçons le tarif avant de venir, grâce à un devis gratuit établi sur photo. À Ozoir-la-Ferrière, la dératisation d’un appartement commence à 120 € TTC, qu’il s’agisse de rats ou de souris. Une maison avec jardin, une résidence ou un local de la zone industrielle se chiffre selon la surface, le nombre de postes et le nombre de visites. Soirées, week-ends et jours fériés sans supplément.",
+  "cas": [
+    {
+      "t": "Un lérot ou un rat dans les combles en lisière",
+      "x": "Une maison au bord de la forêt d’Armainvilliers, des courses au plafond à la tombée de la nuit : avant de choisir le dispositif, nous identifions l’animal par les crottes et les traces de passage. Le traitement terminé, nous fermons les ouvertures sous la toiture et autour des câbles qui entrent dans les combles."
+    },
+    {
+      "t": "Un terrier sous la terrasse d’un pavillon de l’Archevêché",
+      "x": "Une galerie au bord de la pelouse, de la terre fraîche sous la dalle, des crottes près de l’abri : le surmulot s’est installé. Nous traitons la galerie, sans raticide si le jardin accueille des enfants ou un chien, puis grillageons les aérations du vide sanitaire pour couper l’accès à la maison."
+    },
+    {
+      "t": "Des souris qui ont pris le garage",
+      "x": "Sacs de graines percés, crottes sur l’établi, odeur au fond du garage : les souris passent sous la porte ou par la gaine du portail. Les pièges sont posés sur leurs trajets ; une fois les captures terminées, nous bouchons à la laine métallique le jour sous la porte et les passages de câbles."
+    },
+    {
+      "t": "Un compost devenu garde-manger",
+      "x": "Bac sans couvercle, restes cuits, rats aperçus le soir : le composteur nourrit une colonie entière. Nous traitons les galeries voisines et conseillons un bac fermé, sur grille, réservé aux déchets végétaux crus. Notre article sur le [rat dans le compost](/blog/rat-compost) détaille les bons réglages."
+    },
+    {
+      "t": "Des fils rongés sur une voiture garée près des bois",
+      "x": "Voyant allumé au tableau de bord, faisceau électrique entamé : un rongeur a trouvé refuge sous le capot. Nous cherchons le nid dans le garage et ses abords, posons le dispositif, puis fermons les entrées. La vigilance s’impose pour les voitures qui restent plusieurs jours garées en lisière."
+    }
+  ],
+  "quiFait": [
+    "À Ozoir-la-Ferrière, 66 % des ménages sont propriétaires (Insee) : pour une maison, son jardin, son garage et son vide sanitaire, c’est le propriétaire qui commande et paie la dératisation. Le locataire, lui, s’adresse à son **bailleur**, tenu par la **loi du 6 juillet 1989** (article 6) de fournir un logement exempt de nuisibles ; dans une résidence, caves, parkings et locaux à poubelles relèvent du **syndic** ou du bailleur. Dans tous les cas, prévenez par écrit, photos jointes.",
+    "La mairie intervient sur la voirie et dans les espaces publics. Les eaux usées sont collectées par la commune, en délégation ; un syndicat de la Brie et le **SIAAP** assurent ensuite le transport et la dépollution (Sispea). Les obligations d’hygiène des immeubles d’Ozoir figurent au **règlement sanitaire départemental de Seine-et-Marne**. Nous intervenons aussi à [Roissy-en-Brie](/deratisation/roissy-en-brie), [Pontault-Combault](/deratisation/pontault-combault) et [Combs-la-Ville](/deratisation/combs-la-ville), et dans toute la [Seine-et-Marne](/deratisation/seine-et-marne)."
+  ],
+  "faq": [
+    {
+      "q": "Combien faut-il compter pour une dératisation à Ozoir-la-Ferrière ?",
+      "a": "La dératisation d’un appartement démarre à **120 € TTC**, rats ou souris ([nos tarifs](/tarifs/deratisation)). Pour une maison avec jardin, une résidence ou un local de la zone industrielle, nous envoyons un devis gratuit, établi d’après vos photos, avant de nous déplacer. Le travail est garanti 1 an."
+    },
+    {
+      "q": "Un dératiseur peut-il venir aujourd’hui à Ozoir-la-Ferrière ?",
+      "a": "En général oui : nos techniciens partent de Saint-Maurice et prennent la RN 4, tous les jours de la semaine. Le passage a lieu en général le jour même, au même prix le soir, le dimanche et les jours fériés. Envoyez une photo pour recevoir un créneau."
+    },
+    {
+      "q": "La forêt d’Armainvilliers fait-elle venir des souris dans les maisons ?",
+      "a": "Oui, surtout à l’automne. Souris, mulots et lérots vivent en forêt et cherchent un abri tempéré quand les nuits fraîchissent. Les pavillons de lisière, côté Armainvilliers notamment, sont visités les premiers : fermez garages, soupiraux et passages de câbles avant les premiers froids."
+    },
+    {
+      "q": "Le ru de la Ménagerie peut-il amener des rats dans les jardins ?",
+      "a": "Ce petit cours d’eau, qui naît en forêt d’Armainvilliers et traverse la commune, offre au surmulot de l’eau et une terre humide facile à creuser. Les jardins qui le bordent ont intérêt à surveiller le pied des haies et des abris, et à garder le compost fermé."
+    },
+    {
+      "q": "Des bruits dans le grenier d’une maison d’Armainvilliers : rat ou lérot ?",
+      "a": "Les deux sont possibles en lisière. Le lérot, rongeur forestier, gagne les combles à l’automne ; le rat noir, bon grimpeur, occupe lui aussi les parties hautes. Crottes, traces et horaires des bruits permettent de trancher avant de choisir le dispositif, puis nous fermons les accès sous la toiture."
+    },
+    {
+      "q": "Qui s’occupe des égouts à Ozoir-la-Ferrière ?",
+      "a": "D’après l’observatoire public Sispea (données 2025), la collecte des eaux usées est assurée par la commune en délégation ; un syndicat de la Brie et le SIAAP prennent en charge le transport et la dépollution. Un rat qui sort d’un regard de la rue se signale à la mairie."
+    },
+    {
+      "q": "Je suis propriétaire d’une maison à Ozoir : qui paie la dératisation ?",
+      "a": "Vous. Maison, jardin, abri, garage et vide sanitaire sont à la charge du propriétaire. Si les rongeurs viennent d’un terrain voisin, prévenez le voisin : un traitement mené des deux côtés de la clôture donne de meilleurs résultats qu’une action isolée."
+    },
+    {
+      "q": "Locataire à Ozoir-la-Ferrière, que dois-je faire face aux rats ?",
+      "a": "Écrivez à votre bailleur, photos datées à l’appui, et gardez une copie. La loi du 6 juillet 1989 (article 6) l’oblige à vous louer un logement exempt de nuisibles. Si les rongeurs viennent de la cave ou du local à poubelles de la résidence, la demande va aussi au syndic."
+    },
+    {
+      "q": "Intervenez-vous pour les commerces de la place Horizon ?",
+      "a": "Oui, avant l’ouverture ou après la fermeture, y compris autour du marché du mercredi et du samedi matin. Nous posons des postes numérotés, tenons le registre des passages et remettons une attestation utile en cas de contrôle. Véhicule discret sur simple demande."
+    },
+    {
+      "q": "Les maisons du Vieux Village sont-elles plus exposées aux rats ?",
+      "a": "Leurs caves, leurs soupiraux et leurs vieux murs offrent des passages que le rat sait exploiter, surtout quand une grille manque ou qu’un regard ferme mal. Nous traitons les caves, puis posons des grilles sur les soupiraux et bouchons les trous à la laine métallique."
+    },
+    {
+      "q": "Comment dératiser sans poison avec un chat ou un potager ?",
+      "a": "Avec des pièges mécaniques ou connectés et le [piège multicapture Ekomille](/services/deratisation-ecologique), sans raticide, suivis du rebouchage des passages. À Ozoir, nous proposons cette méthode pour les potagers, les maisons avec animaux, les écoles et les crèches ([dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats))."
+    },
+    {
+      "q": "Les appâts sont-ils dangereux pour mon chien ?",
+      "a": "Nous plaçons l’appât dans des postes fermés à clé, hors de portée des animaux, ou nous travaillons entièrement sans raticide. Précisez dès votre appel si un chien circule au jardin ou si un chat va au garage : le technicien adaptera l’emplacement de chaque poste."
+    },
+    {
+      "q": "Rat ou souris, comment faire la différence chez soi ?",
+      "a": "La taille des crottes tranche : fuseaux de 1 à 2 cm pour le rat, petits grains pour la souris. Le rat vit plutôt au jardin, au garage et en cave ; la souris préfère la chaleur des cuisines et le creux des cloisons. Pour les autres espèces, voir le [guide des rongeurs](/blog/guide-des-rongeurs)."
+    },
+    {
+      "q": "Doit-on dormir ailleurs le temps de la dératisation à Ozoir ?",
+      "a": "Pas du tout. Vous continuez à vivre chez vous : les appâts sont enfermés dans des postes cadenassés, les pièges posés derrière les meubles ou au garage. Le technicien vous montre chaque emplacement pour que personne ne déplace rien avant le contrôle."
+    },
+    {
+      "q": "Au bout de combien de temps n’y a-t-il plus de rats ?",
+      "a": "Il faut compter plusieurs passages : diagnostic et pose, puis contrôles tant que les appâts disparaissent. Une souris dans une cuisine se règle plus vite qu’une colonie sous un abri de jardin ou dans un vide sanitaire. Ensuite court la garantie d’un an, pendant laquelle une nouvelle trace justifie un nouvel examen du traitement en place."
+    },
+    {
+      "q": "Les rats d’un pavillon voisin peuvent-ils passer chez moi ?",
+      "a": "Oui, sans difficulté : sous les clôtures, le long des murs mitoyens, par les canalisations. Dans une rue de pavillons comme celles de Belle-Croix ou de la Brèche-aux-Loups, une action menée en même temps chez plusieurs voisins tient bien plus longtemps."
+    },
+    {
+      "q": "Les rongeurs se reproduisent-ils vite ?",
+      "a": "Oui : la Ville de Paris note qu’à 8 semaines une femelle surmulot est déjà en âge de se reproduire, pour 3 à 5 portées annuelles. Une poignée de rats installés au printemps peut former une colonie avant l’hiver ([la reproduction des rats](/blog/reproduction-des-rats))."
+    },
+    {
+      "q": "Proposez-vous la désinfection après des rats à Ozoir-la-Ferrière ?",
+      "a": "Oui, une fois la dératisation terminée. Garage, grenier ou cave souillés par l’urine et les crottes sont désinfectés dès 150 € ([désinfection après nuisibles](/services/desinfection)). Nous la conseillons avant de réutiliser un local où les rongeurs ont longtemps séjourné."
+    },
+    {
+      "q": "Une souris collée sur une plaque de glu : que faire ?",
+      "a": "Évitez ce type de piège, qui fait souffrir l’animal sans fermer l’entrée de la maison. Si c’est déjà arrivé, appelez-nous : nous reprenons le traitement avec des pièges adaptés et le rebouchage des passages ([souris et piège à glu](/blog/souris-piege-glu-gite-location))."
+    },
+    {
+      "q": "Exterminateur ou dératiseur : qui appeler à Ozoir-la-Ferrière ?",
+      "a": "C’est le même métier sous deux noms. Choisissez une entreprise de dératisation certifiée Certibiocide, qui donne son prix avant de venir, garantit son travail par écrit et remet une attestation. Un démarcheur insistant ou un prix qui change sur place doivent vous alerter ([les arnaques à éviter](/blog/arnaques-deratisation-nuisibles))."
+    }
+  ]
+}

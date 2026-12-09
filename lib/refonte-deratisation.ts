@@ -8118,7 +8118,7 @@ REFONTE_DERATISATION['trappes'] = {
   },
   chiffres: [
     { valeur: "34 689", texte: "habitants (Insee, 2023), code postal 78190.", source: insee78('78621', "Trappes") },
-    { valeur: "13 610", texte: "logements recensés (Insee, 2023), de la gare et les emprises ferroviaires à les Dents de Scie et les pavillons.", source: insee78('78621', "Trappes") },
+    { valeur: "13 610", texte: "logements recensés (Insee, 2023), de la gare et les emprises ferroviaires aux Dents de Scie et les pavillons.", source: insee78('78621', "Trappes") },
     { valeur: "1930", texte: "construction des cités cheminotes, dont les Dents de Scie (Wikipédia) : une ville née du rail.", source: wiki78("Trappes", "histoire, urbanisme") },
     { valeur: "34,1 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee78('78621', "Trappes") },
   ],
@@ -8503,7 +8503,7 @@ REFONTE_DERATISATION['maisons-laffitte'] = {
   },
   chiffres: [
     { valeur: "23 093", texte: "habitants (Insee, 2023), code postal 78600.", source: insee78('78358', "Maisons-Laffitte") },
-    { valeur: "11 974", texte: "logements recensés (Insee, 2023), de le château à le parc et ses villas.", source: insee78('78358', "Maisons-Laffitte") },
+    { valeur: "11 974", texte: "logements recensés (Insee, 2023), du château au parc et ses villas.", source: insee78('78358', "Maisons-Laffitte") },
     { valeur: "2 200 m", texte: "de ligne droite à l’hippodrome, la plus grande d’Europe (Wikipédia) : une ville d’écuries, de grain et de paille.", source: wiki78("Maisons-Laffitte", "équitation, hippodrome") },
     { valeur: "57,7 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee78('78358', "Maisons-Laffitte") },
   ],
@@ -8888,7 +8888,7 @@ REFONTE_DERATISATION['rambouillet'] = {
   },
   chiffres: [
     { valeur: "27 724", texte: "habitants (Insee, 2023), code postal 78120.", source: insee78('78517', "Rambouillet") },
-    { valeur: "14 249", texte: "logements recensés (Insee, 2023), de le centre ancien et Saint-Lubin à le château et son parc.", source: insee78('78517', "Rambouillet") },
+    { valeur: "14 249", texte: "logements recensés (Insee, 2023), du centre ancien et Saint-Lubin au château et son parc.", source: insee78('78517', "Rambouillet") },
     { valeur: "788", texte: "habitants au km² (Insee, 2023) : une clairière bâtie au cœur de la forêt, entourée de lisières.", source: wiki78("Rambouillet", "géographie") },
     { valeur: "53,5 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee78('78517', "Rambouillet") },
   ],
@@ -9273,7 +9273,7 @@ REFONTE_DERATISATION['carrieres-sous-poissy'] = {
   },
   chiffres: [
     { valeur: "20 825", texte: "habitants (Insee, 2023), code postal 78955.", source: insee78('78123', "Carrières-sous-Poissy") },
-    { valeur: "8 978", texte: "logements recensés (Insee, 2023), de le centre et Saint-Joseph à l’étang de la Galiotte.", source: insee78('78123', "Carrières-sous-Poissy") },
+    { valeur: "8 978", texte: "logements recensés (Insee, 2023), du centre et Saint-Joseph à l’étang de la Galiotte.", source: insee78('78123', "Carrières-sous-Poissy") },
     { valeur: "3 km", texte: "de ville étirée dans une boucle de la Seine, île de la Dérivation comprise (Wikipédia) : berges et étangs sur toute la longueur.", source: wiki78("Carrières-sous-Poissy", "géographie, quartiers") },
     { valeur: "39,2 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee78('78123', "Carrières-sous-Poissy") },
   ],
@@ -10053,7 +10053,7 @@ REFONTE_DERATISATION['chelles'] = {
   },
   chiffres: [
     { valeur: "54 620", texte: "habitants (Insee, 2023), code postal 77500.", source: insee77('77108', "Chelles") },
-    { valeur: "24 563", texte: "logements recensés (Insee, 2023), de le vieux bourg à le quartier Gambetta.", source: insee77('77108', "Chelles") },
+    { valeur: "24 563", texte: "logements recensés (Insee, 2023), du vieux bourg au quartier Gambetta.", source: insee77('77108', "Chelles") },
     { valeur: "44,9 %", texte: "des logements étaient des maisons en 2016 (Wikipédia) : jardins, abris et vides sanitaires à surveiller.", source: wiki77("Chelles", "logement") },
     { valeur: "55,7 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee77('77108', "Chelles") },
   ],
@@ -10438,7 +10438,7 @@ REFONTE_DERATISATION['champs-sur-marne'] = {
   },
   chiffres: [
     { valeur: "27 451", texte: "habitants (Insee, 2023), code postal 77420.", source: insee77('77083', "Champs-sur-Marne") },
-    { valeur: "12 291", texte: "logements recensés (Insee, 2023), de le Vieux Champs à les Pyramides.", source: insee77('77083', "Champs-sur-Marne") },
+    { valeur: "12 291", texte: "logements recensés (Insee, 2023), du Vieux Champs aux Pyramides.", source: insee77('77083', "Champs-sur-Marne") },
     { valeur: "67,8 %", texte: "des logements étaient des appartements en 2016 (Wikipédia) : sous-sols et locaux à déchets à traiter avec le bailleur.", source: wiki77("Champs-sur-Marne", "logement") },
     { valeur: "41,7 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee77('77083', "Champs-sur-Marne") },
   ],
@@ -10447,7 +10447,7 @@ REFONTE_DERATISATION['champs-sur-marne'] = {
     intro: "De quartier en quartier, Champs-sur-Marne change de bâti : chaque secteur a ses points d’entrée et ses abris.",
     zones: [
       { nom: "Le Vieux Champs", texte: "Le **château de Champs**, l’église et la mairie forment le **Vieux Champs** : maisons anciennes, murs et caves. Le parc du château offre abri aux rongeurs qui gagnent les jardins voisins ; postes extérieurs verrouillés.", photo: { src: '/villes/champs-sur-marne/chateau.jpg', alt: "La façade du château de Champs-sur-Marne et sa cour d’honneur", legende: "Le **château de Champs** : parc et maisons anciennes voisines.", credit: "Benh LIEU SONG", licence: "CC BY 2.5", page: W + "Chateau_Champs_sur_Marne.jpg" } },
-      { nom: "Les Pyramides", texte: "Le quartier des **Pyramides**, entre la Marne et le parc : pavillons, jardins et vides sanitaires. Les rats creusent sous les dalles ; grilles sur les aérations. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/champs-sur-marne/pyramides.jpg', alt: "Le rond-point des Pyramides à Champs-sur-Marne", legende: "Les **Pyramides** : pavillons et jardins.", credit: "Thibault.taillandier", licence: "CC BY-SA 3.0", page: W + "Quartier_des_Pyramides,_Champs-sur-Marne,_France.jpg" } },
+      { nom: "Les Pyramides", texte: "Le quartier des **Pyramides**, entre la Marne et le parc : pavillons, jardins et vides sanitaires, autour de la résidence qui lui donne son nom. Les rats creusent sous les dalles ; grilles sur les aérations. Voir [rat dans le vide sanitaire](/blog/rat-vide-sanitaire).", photo: { src: '/villes/champs-sur-marne/pyramides.jpg', alt: "Le rond-point des Pyramides à Champs-sur-Marne", legende: "Les **Pyramides** : pavillons et jardins.", credit: "Thibault.taillandier", licence: "CC BY-SA 3.0", page: W + "Quartier_des_Pyramides,_Champs-sur-Marne,_France.jpg" } },
       { nom: "La Cité Descartes", texte: "Universités, écoles et résidences étudiantes : restaurants universitaires, cafétérias, locaux à déchets. Les établissements tiennent un registre ; nous posons des postes numérotés et sécurisés.", photo: { src: '/villes/champs-sur-marne/cite-descartes.jpg', alt: "Les bâtiments universitaires de la Cité Descartes à Champs-sur-Marne", legende: "La **Cité Descartes** : restauration collective et résidences.", credit: "Chabe01", licence: "CC BY-SA 4.0", page: W + "Cit%C3%A9_Descartes_-_Champs-sur-Marne_(FR77)_-_2025-01-15_-_1.jpg" } },
       { nom: "La Marne", texte: "La **passerelle** franchit la Marne vers Gournay. Sur les berges, le surmulot creuse ses terriers et remonte vers les caves par les réseaux, surtout après une crue. Voir [mode de vie du rat](/blog/rat-mode-de-vie).", photo: { src: '/villes/champs-sur-marne/passerelle.jpg', alt: "La passerelle de Champs au-dessus de la Marne", legende: "La **passerelle sur la Marne** : berges et caves riveraines.", credit: "Thibault.taillandier", licence: "CC BY-SA 4.0", page: W + "Passerelle_de_Champs,_Champs-sur-Marne,_France.jpg" } },
       { nom: "Le bois de Grâce et le Luzard", texte: "Le **bois de Grâce** et ses étangs encadrent le **Luzard** et **Pablo-Picasso**, où dominent les immeubles. Parkings, vide-ordures, pelouses : le bailleur doit traiter l’ensemble des sous-sols reliés.", photo: { src: '/villes/champs-sur-marne/etang.jpg', alt: "L’étang de la base de loisirs de Champs-sur-Marne", legende: "Les **étangs du bois de Grâce** : immeubles et parkings voisins.", credit: "Chris93", licence: "CC BY 4.0", page: W + "%C3%89tang_de_la_base_de_loisirs_de_Champs-sur-Marne.jpg" } },
@@ -10823,7 +10823,7 @@ REFONTE_DERATISATION['roissy-en-brie'] = {
   },
   chiffres: [
     { valeur: "23 229", texte: "habitants (Insee, 2023), code postal 77680.", source: insee77('77390', "Roissy-en-Brie") },
-    { valeur: "8 940", texte: "logements recensés (Insee, 2023), de le bourg à la gare du RER E.", source: insee77('77390', "Roissy-en-Brie") },
+    { valeur: "8 940", texte: "logements recensés (Insee, 2023), du bourg à la gare du RER E.", source: insee77('77390', "Roissy-en-Brie") },
     { valeur: "56,4 %", texte: "des logements étaient des maisons en 2016 (Wikipédia) : jardins, abris et vides sanitaires à protéger.", source: wiki77("Roissy-en-Brie", "logement") },
     { valeur: "63,8 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee77('77390', "Roissy-en-Brie") },
   ],
@@ -11208,7 +11208,7 @@ REFONTE_DERATISATION['mitry-mory'] = {
   },
   chiffres: [
     { valeur: "20 456", texte: "habitants (Insee, 2023), code postal 77290.", source: insee77('77294', "Mitry-Mory") },
-    { valeur: "8 061", texte: "logements recensés (Insee, 2023), de le Bourg et Saint-Martin à le Bourg entouré de champs.", source: insee77('77294', "Mitry-Mory") },
+    { valeur: "8 061", texte: "logements recensés (Insee, 2023), du Bourg et Saint-Martin au Bourg entouré de champs.", source: insee77('77294', "Mitry-Mory") },
     { valeur: "3", texte: "secteurs séparés par la plaine agricole (Wikipédia) : chaque quartier touche des champs.", source: wiki77("Mitry-Mory", "géographie, quartiers") },
     { valeur: "59,5 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee77('77294', "Mitry-Mory") },
   ],
@@ -11978,7 +11978,7 @@ REFONTE_DERATISATION['vaires-sur-marne'] = {
   },
   chiffres: [
     { valeur: "13 931", texte: "habitants (Insee, 2023), code postal 77360.", source: insee77('77479', "Vaires-sur-Marne") },
-    { valeur: "6 277", texte: "logements recensés (Insee, 2023), de le centre et Sainte-Jeanne-d’Arc à la gare de Vaires-Torcy.", source: insee77('77479', "Vaires-sur-Marne") },
+    { valeur: "6 277", texte: "logements recensés (Insee, 2023), du centre et Sainte-Jeanne-d’Arc à la gare de Vaires-Torcy.", source: insee77('77479', "Vaires-sur-Marne") },
     { valeur: "12,8 %", texte: "du territoire en eaux continentales (Wikipédia) : Marne, canal et lac, terrain du surmulot.", source: wiki77("Vaires-sur-Marne", "occupation des sols") },
     { valeur: "60 %", texte: "de propriétaires parmi les ménages (Insee, 2023) : les autres peuvent exiger un traitement de leur bailleur.", source: insee77('77479', "Vaires-sur-Marne") },
   ],

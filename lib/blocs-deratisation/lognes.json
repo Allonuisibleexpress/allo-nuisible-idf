@@ -1,0 +1,311 @@
+{
+  "maj": "2026-12-08",
+  "enBref": [
+    "**Allo Nuisible IDF** dératise **Lognes (77185)**, ville nouvelle de **15 074 habitants** au cœur du Val Maubuée. Notre équipe, **basée à Saint-Maurice (94)**, y arrive par l’A4.",
+    "Une ville d’immeubles : **76,7 %** des logements sont des appartements (Wikipédia, 2016). Le rat s’y loge d’abord dans les **parkings**, les **caves** et les **locaux à déchets**, la souris dans les gaines.",
+    "Cinq **étangs artificiels**, des Pêcheurs aux Ibis, sur plus de **18 hectares**, et la **forêt du Val Maubuée** jusqu’au centre : berges et lisières complètent la carte des zones à surveiller.",
+    "Dispositif : **postes d’appâtage verrouillés**, pièges mécaniques ou connectés, **Ekomille** sans raticide ; puis fermeture des passages et grilles sur les ventilations, en guise de fin de **traitement**.",
+    "Prix **dès 120 € TTC** pour un appartement, devis gratuit sur photo, **garantie 1 an**, techniciens **Certibiocide**, **véhicule discret** possible sur simple demande."
+  ],
+  "essentiel": [
+    "**Le prix** : **120 € TTC** pour commencer, en appartement, rats ou souris. Résidence du Mandinet, maison du village, commerce près de la gare : nous chiffrons gratuitement d’après vos photos, avant tout déplacement.",
+    "**Le délai** : nos équipes quittent Saint-Maurice **7j/7** et arrivent à Lognes en général le jour même ; une demande à 20 heures ou un dimanche se facture comme un mardi.",
+    "**Une ville bâtie d’un coup** : de **248 habitants** en 1975 à une ville de plusieurs milliers en 25 ans. Voies, réseaux et parkings ont été conçus ensemble : un rat qui entre dans un sous-sol peut y trouver un réseau continu.",
+    "**L’eau de pluie en plein centre** : les étangs servent à recueillir le ruissellement et à réguler les eaux pluviales. Leurs berges attirent oiseaux, promeneurs, et surmulots.",
+    "**Sans poison, sur demande** : près des étangs, d’une école ou d’un chat d’appartement, nous capturons sans biocide ([dératisation écologique](/services/deratisation-ecologique)).",
+    "**À qui s’adresser** : au **syndic** ou au **bailleur** pour les parties communes, au propriétaire pour une maison, à la mairie pour les rues, la promenade et les abords des lacs.",
+    "**Ce qui vous reste** : une **attestation** d’intervention, un plan des postes pour les immeubles et commerces, une **garantie 1 an**."
+  ],
+  "signes": {
+    "intro": "Dans une commune où plus de trois logements sur quatre sont des appartements, les premiers indices se trouvent rarement au jardin. Voici les six signes que notre dératiseur passe en revue à Lognes, et l’endroit où ils se montrent selon que vous vivez au Segrais, à la Maillière ou dans le village. Un doute ? Notre page [identifier le nuisible](/identifier-nuisible) vous aide à mettre un nom sur l’animal.",
+    "items": [
+      {
+        "t": "Des crottes près des bacs et sous l’évier",
+        "x": "Dans les résidences, les premières se repèrent au sol du local à déchets, entre deux voitures au parking ou au fond du placard sous l’évier. Le rat laisse des crottes de **1 à 2 cm**, en forme de fuseau ; la souris, des grains de quelques millimètres, éparpillés le long de son trajet."
+      },
+      {
+        "t": "Des ouvertures autour des gaines et des câbles",
+        "x": "Un logement de ville nouvelle est traversé par des gaines techniques, des colonnes et des passages de câbles. La souris s’y glisse par une fente de la taille d’un stylo et ressort derrière le four ou le lave-vaisselle. Le chemin type est décrit dans [par où entrent les souris](/blog/souris-par-ou-entrent-elles)."
+      },
+      {
+        "t": "Des terriers sur les talus et au bord des étangs",
+        "x": "Le surmulot creuse sur les talus des berges, au pied des haies des résidences et dans les jardins du quartier Hameaux-Village. Un trou net, sans terre rejetée, avec un passage tassé dans l’herbe : c’est sa signature. Pour éviter la confusion avec la taupe, lisez [trou dans le jardin](/blog/trou-dans-le-jardin)."
+      },
+      {
+        "t": "Des grattements dans la cloison ou le plafond",
+        "x": "Le soir, un bruit de petites pattes derrière la cloison de la cuisine ou dans le faux plafond de la salle de bain : souris, parfois rat. Dans les combles proches de la forêt, ce peut être un lérot. Notre article [rat dans les murs](/blog/rat-dans-les-murs-cloisons) aide à interpréter ces bruits."
+      },
+      {
+        "t": "Une ligne noire sur le béton, une odeur qui pique",
+        "x": "Dans un parking souterrain, une rampe ou un couloir de caves, le rat suit toujours les mêmes murs et y laisse une trace grasse au ras du sol. Une odeur d’ammoniaque persistante dans un local fermé indique une présence qui dure. Dans les locaux à vélos et les caves en enfilade, regardez aussi le bas des portes : le frottement y laisse une auréole grise."
+      },
+      {
+        "t": "Le placard pillé, la gaine électrique mise à nu",
+        "x": "Carton de céréales percé dans le placard, sac de croquettes ouvert sur le balcon, gaine électrique grignotée dans un local technique : ces dents de devant, qui s’allongent sans fin, l’obligent à ronger. Un câble dénudé présente un risque électrique à prendre au sérieux, surtout dans un local technique où passent les alimentations de tout un immeuble."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Urgence rongeurs à Lognes (77185) : dératiseur et exterminateur, 7j/7",
+    "paras": [
+      "Un rat sur le palier d’une résidence du Mandinet, des souris dans la chambre d’un enfant à la Tour d’Auvergne, un rongeur dans la réserve d’un commerce près de la gare du RER A : ces situations relèvent de l’**urgence**. Notre **dératiseur** part de Saint-Maurice et intervient à Lognes **7 jours sur 7**, en général **le jour même**, sans majoration le soir, le week-end ni les jours fériés.",
+      "Certains clients nous appellent en cherchant un **exterminateur**. Le rongeur visible n’est pourtant que la partie émergée : sans fermer la gaine, la trappe ou le regard qu’il emprunte, d’autres prendront sa place. Notre **société de dératisation** fixe son prix avant de venir, installe le premier **traitement** à la visite, rebouche les passages et remet une **attestation**. Tous nos techniciens sont certifiés **Certibiocide**.",
+      "Le temps presse aussi pour une raison simple : d’après la Ville de Paris, une femelle surmulot est apte à se reproduire dès **8 semaines** et peut avoir **3 à 5** portées par an. Dans un parking de résidence, la colonie prend de l’ampleur en une saison. Gestionnaires et commerçants de Lognes peuvent souscrire un [contrat de suivi](/professionnels), avec des passages planifiés qui évitent de découvrir le problème au moment d’un contrôle."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "Un prix établi sur image",
+      "x": "Crottes, trou, carton rongé : une photo sur WhatsApp suffit pour identifier le rongeur et chiffrer la dératisation à Lognes. Base de 120 € TTC pour un appartement."
+    },
+    {
+      "t": "Le repérage, du parking aux étages",
+      "x": "Résidence : parking, local à déchets, caves, colonnes et gaines. Village : caves, soupiraux, jardins. Bord d’étang : talus, haies et façades exposées."
+    },
+    {
+      "t": "La pose, choisie avec vous",
+      "x": "Postes verrouillés sur les trajets, pièges mécaniques ou connectés, ou Ekomille sans raticide quand des enfants ou des animaux sont présents. Chaque emplacement vous est indiqué."
+    },
+    {
+      "t": "Les accès fermés, le suivi assuré",
+      "x": "Laine métallique, grilles, bas de porte ; relevés jusqu’à ce que l’appât ne bouge plus. Garantie 1 an. Le détail des [tarifs de dératisation](/tarifs/deratisation)."
+    }
+  ],
+  "lieux": {
+    "intro": "Un appartement au-dessus d’un parking, une maison briarde du village et un commerce de la zone d’activités ne se traitent pas de la même façon. Voici comment notre dératisation s’adapte aux lieux de Lognes, de la résidence du centre urbain aux entrepôts de la zone d’activités.",
+    "items": [
+      {
+        "t": "Appartement en résidence",
+        "x": "C’est le cas le plus courant à Lognes. La souris remonte par les gaines et sort sous l’évier ; le rat reste plutôt au sous-sol. Le traitement place pièges et postes fermés sur leur passage, puis nous colmatons le pourtour des tuyaux. Vous restez chez vous. Plus de conseils : [les souris en Seine-et-Marne](/souris/seine-et-marne)."
+      },
+      {
+        "t": "Maison du village et jardin",
+        "x": "Autour de l’église Saint-Martin, construite entre 1898 et 1903, le quartier Hameaux-Village garde d’anciennes maisons d’architecture briarde, avec caves et jardins : un tout autre terrain que les résidences du centre. Le rat creuse sous la terrasse, s’abrite dans un appentis, entre par un soupirail. Le traitement commence aux terriers ; viennent ensuite les grilles sur les ouvertures et la fermeture des passages. Un composteur ouvert l’attire : voir [rat et compost](/blog/rat-compost)."
+      },
+      {
+        "t": "Parkings souterrains et caves",
+        "x": "La ville a été conçue avec ses stationnements, dont un parc de 320 places près de la gare du RER. Dans les sous-sols des résidences, les rats circulent entre les niveaux et les bâtiments. Le traitement s’étend à tout le niveau : postes numérotés, regards contrôlés, traversées vers les étages refermées. Un box traité isolément ne fait que repousser les rats vers celui d’à côté."
+      },
+      {
+        "t": "Copropriétés et logements sociaux",
+        "x": "Selon Wikipédia, **27,1 %** des ménages louent un logement HLM. Bailleurs et syndics commandent le traitement des parties communes ; nous leur remettons un plan des postes, un registre des passages et un rapport après chaque visite, pour suivre l’évolution d’un passage à l’autre."
+      },
+      {
+        "t": "Commerces et restauration",
+        "x": "Près de la gare et dans les quartiers commerçants, réserves et cuisines concentrent les denrées. Le traitement a lieu avant l’ouverture ou après la fermeture, avec postes numérotés, plan de localisation, registre et attestation, à présenter lors d’un contrôle d’hygiène. Véhicule discret sur simple demande."
+      },
+      {
+        "t": "Zone d’activités, entrepôts et bureaux",
+        "x": "D’après Wikipédia, zones industrielles, commerciales et réseaux couvrent **34,9 %** de Lognes. Quais, stocks, locaux techniques : notre **entreprise de dératisation** propose aux entreprises un contrat avec passages planifiés, postes extérieurs et rapport écrit ([offre professionnels](/professionnels))."
+      },
+      {
+        "t": "Désinfection après le passage des rongeurs",
+        "x": "Un local à déchets, une cave ou une réserve visités par les rats gardent urine et crottes. Après la dératisation, nous pouvons désinfecter ces espaces, dès **150 €** ([désinfection après nuisibles](/services/desinfection)). Conseillé avant de réutiliser un cellier ou d’y ranger des provisions."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "Agir seul contre des rongeurs à Lognes ? Pour une souris égarée dans une cuisine, deux ou trois tapettes placées contre les plinthes peuvent suffire. Pour des rats installés dans le parking d’une résidence ou au bord d’un étang, une action isolée n’atteint qu’une fraction de la colonie. Les gestes ci-dessous ne remplacent pas une intervention, mais ils retirent aux rongeurs une partie de leur nourriture et de leurs cachettes, et rendent le travail du technicien plus rapide.",
+    "vous": [
+      "Jeter ses sacs fermés dans les bacs, et refermer le local derrière soi",
+      "Résister à l’envie de nourrir les canards de la promenade et des étangs",
+      "Conserver céréales, farine et croquettes dans des boîtes rigides",
+      "Prévenir le gardien dès qu’un sac éventré traîne au parking",
+      "Photographier chaque indice en notant le jour et l’endroit"
+    ],
+    "quand": "Rat aperçu de jour, crottes renouvelées chaque matin, bruits dans les cloisons toutes les nuits, rongeur dans un commerce : la colonie est installée et l’intervention d’un professionnel s’impose. Les boîtiers à ultrasons ne changent rien, les rongeurs s’y habituent ([ultrasons anti-rongeurs](/blog/ultrasons-anti-rongeurs-efficaces)). Et avant de signer, voyez [les arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles)."
+  },
+  "eco": "Lognes a ses cinq étangs, sa promenade et la forêt du Val Maubuée jusqu’au centre : la **dératisation écologique**, sans **biocide ni raticide**, y répond à une attente réelle. Nous capturons les rongeurs avec des pièges mécaniques et l’Ekomille, piège multicapture, puis nous fermons leurs entrées. C’est la méthode que nous proposons près des écoles, des aires de jeux, des berges et dans les logements avec animaux. Au Segrais, entre la médiathèque ouverte en 2008 et le bord de l’étang, ou dans les jardins du village, elle évite de déposer le moindre appât toxique là où passent enfants et chiens.",
+  "pourquoi": {
+    "titre": "Pourquoi des rats à Lognes ? Étangs, sous-sols et lisière de forêt",
+    "paras": [
+      "Lognes n’est traversée par aucune rivière, mais l’eau y est partout. Le ru Maubuée marque sa limite est avec Torcy et relie une partie des **cinq étangs** creusés pendant la construction de la ville nouvelle : les Pêcheurs, le Maubuée, le Segrais, le Grand Bassin et les Ibis. Ils récupèrent les eaux de ruissellement et régulent les eaux de pluie, sur plus de **18 hectares**. Berges, roseaux et pain jeté aux oiseaux : le **surmulot** y a tout ce qu’il lui faut.",
+      "Le bâti explique le reste. Simple bourg rural au début des années 1970, Lognes est devenue une ville en 25 ans, avec voies, réseaux et équipements réalisés en même temps. Résultat : **76,7 %** d’appartements, des parkings souterrains, des locaux à déchets communs, des gaines techniques qui relient les étages. Pour une souris, c’est un immeuble entier à parcourir sans sortir ; pour un rat, un sous-sol continu. La réhabilitation du centre-ville, entre 1995 et 2000, a ajouté des équipements de proximité, sans changer cette trame de boulevards urbains, de stationnements et de sous-sols.",
+      "Enfin, Lognes vit en lisière. La forêt du Val Maubuée entre jusqu’au centre, les forêts couvrent **8,9 %** du territoire et une ancienne ligne de fret, abandonnée depuis 2009, traverse la commune vers la zone d’activités. Mulots, souris et lérots y vivent et se rapprochent des résidences à l’automne, en longeant haies, talus et emprises abandonnées. Notre **société de dératisation** commence donc chaque visite par situer l’origine : étang, sous-sol ou lisière ?"
+    ]
+  },
+  "saisons": {
+    "titre": "Rats et souris à Lognes : ce que chaque saison apporte",
+    "intro": "Le rat se reproduit en toute saison, mais il ne se montre pas aux mêmes endroits en janvier et en juillet. Voici le fil de l’année tel que nous l’observons à Lognes, entre étangs, forêt et sous-sols.",
+    "items": [
+      {
+        "t": "Hiver : la chaleur des parkings",
+        "x": "Les berges se vident, les rongeurs gagnent les sous-sols chauffés : parkings, chaufferies, caves, locaux techniques. Les souris suivent les gaines jusqu’aux cuisines. C’est l’époque des grattements dans les cloisons et des crottes derrière les conteneurs. Les parkings des résidences du Four-Colliberts ou de la Tour d’Auvergne, tièdes et déserts la nuit, deviennent des abris de choix."
+      },
+      {
+        "t": "Printemps : carnaval, jardins et premières portées",
+        "x": "Les rues s’animent, les jardins du village reprennent, les talus des étangs reverdissent. Les terriers redeviennent visibles et la première portée de l’année s’installe. Un traitement lancé dès le premier signe évite qu’elle ne vienne grossir la colonie."
+      },
+      {
+        "t": "Été : fêtes au bord de l’eau",
+        "x": "Pique-niques sur la promenade, feu d’artifice sur les rives de l’étang du Maubuée, organisé avec Torcy, terrasses : les restes ne manquent pas. Les rats sortent le soir près des corbeilles et des points de collecte. Commerçants et résidences ferment leurs bacs avec soin."
+      },
+      {
+        "t": "Automne : la forêt pousse ses rongeurs vers les immeubles",
+        "x": "Quand les nuits fraîchissent, mulots, souris et lérots quittent la forêt du Val Maubuée pour les résidences voisines : combles, caves, locaux à vélos. Le troc et puces du Segrais, en septembre, rappelle aussi qu’un garage encombré est un abri idéal. Rangez, grillagez, bouchez."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Lognes : cinq mauvaises réponses à une invasion de rongeurs",
+    "intro": "Face au premier rat, chacun réagit, et l’on comprend pourquoi : personne n’aime croiser un rongeur dans son parking. Certaines réactions retardent pourtant le résultat. Voici celles que nos dératiseurs relèvent à Lognes, et ce qu’il vaut mieux faire.",
+    "items": [
+      {
+        "t": "Garder le problème pour soi",
+        "x": "Dans une résidence du Segrais ou du Mandinet, les rongeurs circulent par les sous-sols et les gaines communes. Piéger son appartement sans prévenir le gardien, le syndic ou le bailleur laisse le reste de la colonie intact. Un courrier avec photos fait avancer les choses."
+      },
+      {
+        "t": "Nourrir les oiseaux des étangs",
+        "x": "Le pain lancé aux canards tombe en partie sur la berge, et les rats viennent le ramasser la nuit. Ce geste nourrit plus de rongeurs que d’oiseaux : notre article [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats) le montre."
+      },
+      {
+        "t": "Répandre de la mort-aux-rats",
+        "x": "Des grains ou des pâtes déposés à découvert dans une cave ou un parking exposent les enfants et les animaux. Le professionnel enferme l’appât dans un poste verrouillé, ou travaille sans raticide ([dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats))."
+      },
+      {
+        "t": "Poser des plaques de glu",
+        "x": "Le rongeur collé souffre longtemps, et le reste de la colonie apprend à éviter l’endroit. Une plaque peut aussi piéger un chat ou un oiseau. Pourquoi nous les évitons : [souris collée sur une plaque](/blog/souris-plaque-engluee-paris-11)."
+      },
+      {
+        "t": "Changer les pièges de place",
+        "x": "Le rat se tient à distance de ce qui est nouveau. Un piège déplacé chaque jour reste nouveau, et le rat ne s’en approche pas. Patience : ce qui reste immobile finit par faire partie du décor, et c’est alors que le rat s’y risque ([le mode de vie du rat](/blog/rat-mode-de-vie))."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Une fois la dératisation finie : tenir les rongeurs à distance à Lognes",
+    "intro": "Le dernier passage du technicien ouvre une période de vigilance. À Lognes, les bons gestes dépendent surtout de votre type de logement et de sa distance aux étangs ou à la forêt.",
+    "items": [
+      {
+        "t": "Dans un appartement",
+        "x": "Aliments en boîtes fermées, gamelle vidée le soir, poubelle à couvercle, tour des tuyaux vérifié sous l’évier. Pendant l’année de garantie, un nouvel indice se signale par photo sur WhatsApp."
+      },
+      {
+        "t": "Au parking et à la cave",
+        "x": "Aucun carton posé au sol, cave rangée pour repérer une trace d’un coup d’œil, porte de box fermée. Un sac éventré ou une crotte au parking se signale aussitôt au gardien. Les sous-sols d’une ville nouvelle se ressemblent : ce qui se passe dans le vôtre se passe peut-être déjà chez le voisin."
+      },
+      {
+        "t": "Pour le syndic ou le bailleur",
+        "x": "Contrat de suivi avec passages planifiés et registre, porte du local à déchets qui se referme seule, bacs lavés, grilles de ventilation des sous-sols contrôlées. Une affiche dans le hall rappelle la règle : rien au sol."
+      },
+      {
+        "t": "Dans une maison du village",
+        "x": "Herbe tondue au pied des murs, bois rangé à l’écart, compost fermé, soupiraux grillagés. Dans les combles, une visite à l’automne permet de repérer un lérot avant qu’il ne s’installe ([lérot dans le grenier](/blog/lerot-grenier-combles))."
+      },
+      {
+        "t": "Au bord des étangs",
+        "x": "Les résidences riveraines tiennent leurs locaux à déchets fermés, rappellent de ne pas nourrir les oiseaux et font contrôler les façades et talus exposés au printemps et à l’automne. Après le feu d’artifice ou une journée de grand soleil sur la promenade, un ramassage rapide des déchets prive les rats d’un festin."
+      }
+    ]
+  },
+  "prix": "Le devis est gratuit, réalisé à partir de vos photos, et le prix est arrêté avant l’intervention. À Lognes, une dératisation d’appartement démarre à 120 € TTC, rats ou souris. Pour une maison du village, une résidence avec parking ou un local de la zone d’activités, le montant dépend de la surface, du nombre de postes et du nombre de visites. Le soir, le week-end et les jours fériés, aucune majoration sur le traitement.",
+  "cas": [
+    {
+      "t": "Un parking de résidence au Mandinet",
+      "x": "Crottes entre les places, sacs éventrés devant le local, odeur au pied de la rampe : le sous-sol est devenu le domaine du rat. À la demande du syndic, le traitement couvre tout le niveau, avec postes numérotés, contrôle des regards et rebouchage des traversées vers les étages. Chaque compte rendu indique, sur plan, l’emplacement et l’état de chaque poste."
+    },
+    {
+      "t": "Une résidence au bord de l’étang du Segrais",
+      "x": "Entre l’eau, les roseaux et les promeneurs, le surmulot trouve de quoi vivre et s’approche des façades. Nous posons des postes extérieurs verrouillés le long des bâtiments et des locaux à déchets, contrôlons les soupiraux et rappelons aux habitants de ne pas nourrir les canards."
+    },
+    {
+      "t": "Des souris dans un appartement de la Maillière",
+      "x": "Des crottes dans le tiroir à couverts, un grignotage sur un paquet de pâtes : la souris arrive par les gaines. Le dératiseur pose les pièges sur son trajet, colmate le pourtour des canalisations et prévient le bailleur si les gaines communes doivent être traitées."
+    },
+    {
+      "t": "Une réserve de commerce près de la gare",
+      "x": "Cartons percés, crottes derrière les palettes : nous intervenons après la fermeture, posons des postes numérotés, établissons le plan et le registre, puis vérifions le bas de porte de l’accès de livraison. L’attestation remise au commerçant sert lors des contrôles d’hygiène."
+    },
+    {
+      "t": "Des bruits dans une cloison",
+      "x": "Un grattement le soir derrière le placard de la cuisine : souris, rat ou lérot près de la forêt ? Nous localisons le passage sans démolir, posons les pièges au bon endroit et refermons l’accès. Les explications dans [rat dans les murs](/blog/rat-dans-les-murs-cloisons)."
+    }
+  ],
+  "quiFait": [
+    "À Lognes, **50,3 %** des ménages sont propriétaires, et la ville compte surtout des appartements : le **syndic** de copropriété est donc un interlocuteur central, puisque caves, parkings et locaux à déchets sont des parties communes. Quand on loue, c’est au **bailleur** de régler la question : depuis la **loi du 6 juillet 1989** (article 6), il doit remettre à son locataire un logement sans nuisibles. Pour une maison du village, c’est au propriétaire d’agir. Dans tous les cas, gardez une trace écrite de vos signalements.",
+    "La communauté d’agglomération **Paris Vallée de la Marne** fait collecter les eaux usées de Lognes en délégation, et le syndicat de **Marne-la-Vallée** assure leur dépollution (observatoire Sispea). La mairie gère les rues, la promenade et les espaces publics ; à l’intérieur des propriétés, propriétaires et gestionnaires appliquent le **règlement sanitaire départemental de Seine-et-Marne**. Notre **entreprise de dératisation** intervient à la demande des uns comme des autres, et remet à chacun les documents dont il a besoin : attestation pour le propriétaire, plan et registre pour le syndic ou le bailleur.",
+    "Nous nous déplaçons aussi à [Torcy](/deratisation/torcy), de l’autre côté du ru Maubuée, à [Noisiel](/deratisation/noisiel) et à [Champs-sur-Marne](/deratisation/champs-sur-marne). Toutes nos villes : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne)."
+  ],
+  "faq": [
+    {
+      "q": "Combien faut-il prévoir pour dératiser à Lognes ?",
+      "a": "Un appartement, rats ou souris, démarre à **120 € TTC** ([la grille des tarifs](/tarifs/deratisation)). Une maison du village, une résidence avec parking ou un commerce se chiffrent sur devis gratuit, selon l’ampleur du traitement, d’après vos photos, la surface et le nombre de postes. Le prix est arrêté avant l’intervention. Garantie 1 an."
+    },
+    {
+      "q": "Quand un technicien peut-il passer à Lognes ?",
+      "a": "En général le jour même, 7j/7. Nous partons de Saint-Maurice et rejoignons Lognes par l’A4. Le dératiseur applique le même prix en soirée, le week-end ou un jour férié qu’en pleine semaine. Une photo envoyée sur WhatsApp nous permet de vous proposer un horaire et un montant."
+    },
+    {
+      "q": "Les étangs de Lognes attirent-ils les rats ?",
+      "a": "Oui. Les cinq étangs, des Pêcheurs aux Ibis, offrent au surmulot de l’eau, des berges et des restes laissés par les promeneurs, surtout le pain jeté aux oiseaux. Les résidences riveraines ferment leurs locaux à déchets et font surveiller leurs façades et leurs sous-sols."
+    },
+    {
+      "q": "Locataire au Mandinet : qui doit faire venir le dératiseur ?",
+      "a": "Le bailleur, pour votre logement comme pour les parties communes : la loi du 6 juillet 1989 l’oblige à fournir un logement exempt de nuisibles. Écrivez-lui avec photos et dates, gardez une copie et prévenez le gardien. En copropriété, le syndic s’occupe des caves et du parking."
+    },
+    {
+      "q": "Traiter mon seul appartement suffit-il ?",
+      "a": "Pas si les sous-sols restent occupés. À Lognes, les gaines et les parkings relient les logements : une souris éliminée chez vous sera remplacée par une autre. Le syndic ou le bailleur doit faire traiter les parties communes en même temps ; votre dératiseur peut d’ailleurs leur adresser son constat."
+    },
+    {
+      "q": "La forêt du Val Maubuée envoie-t-elle des rongeurs dans les résidences ?",
+      "a": "À l’automne, mulots, souris et lérots cherchent un abri et quittent la lisière pour les bâtiments voisins : combles, caves, locaux techniques. Grillager les ventilations, poser des bas de porte et ranger les caves limitent leur installation."
+    },
+    {
+      "q": "Un lérot dans les combles : que faire ?",
+      "a": "Le lérot, petit rongeur des bois au masque noir, s’installe dans les greniers proches des arbres et fait du bruit la nuit. Sa prise en charge diffère de celle d’un rat. Une photo nous permet de l’identifier ; notre article [lérot dans le grenier](/blog/lerot-grenier-combles) explique la démarche."
+    },
+    {
+      "q": "Qui appeler pour un rat sur la promenade ou dans une rue de Lognes ?",
+      "a": "La mairie, qui gère les rues, la promenade, les squares et les abords des étangs. Une bouche d’égout d’où sortent des rats concerne en plus le service d’assainissement de Paris Vallée de la Marne. Dans votre résidence, alertez le gardien ou le syndic ; chez vous, la dératisation incombe à vous ou à votre bailleur."
+    },
+    {
+      "q": "Propriétaire d’une maison dans le village : est-ce à moi de payer ?",
+      "a": "Oui : la maison, son jardin, sa cave et ses dépendances sont à la charge de leur propriétaire. Si les rats viennent d’un terrain voisin, un traitement coordonné entre voisins est plus efficace. Le devis gratuit vous donne le prix avant la visite."
+    },
+    {
+      "q": "Intervenez-vous dans la zone d’activités de Lognes ?",
+      "a": "Oui. Entrepôts, quais, bureaux et locaux techniques peuvent bénéficier d’un contrat de suivi : passages planifiés, postes numérotés à l’extérieur et à l’intérieur, plan, registre et rapport écrit. Nous intervenons hors des heures d’activité ([offre professionnels](/professionnels))."
+    },
+    {
+      "q": "Rat ou souris : à quoi reconnaître l’intrus ?",
+      "a": "Aux crottes, d’abord : un rat en sème de 1 à 2 cm, une souris de toutes petites, à peine quelques millimètres. Au lieu, ensuite : le rat hante le parking, la cave et le local à déchets ; la souris préfère le tiroir à provisions et l’intérieur des doublages. Voir [rat ou souris : comment reconnaître](/blog/rat-ou-souris-comment-reconnaitre)."
+    },
+    {
+      "q": "Peut-on dératiser sans raticide près des étangs ?",
+      "a": "Oui. Nous utilisons des pièges mécaniques ou connectés et l’Ekomille, sans aucun raticide, puis nous fermons les accès. C’est la méthode que nous conseillons au bord de l’eau, près des écoles et dans les logements avec animaux ([traitements sans produit chimique](/services/traitements-sans-produit-chimique))."
+    },
+    {
+      "q": "Mon chat vit à l’intérieur : la dératisation est-elle compatible ?",
+      "a": "Oui. Les postes sont fermés à clé et installés là où il ne peut pas aller, ou nous renonçons au raticide pour des pièges et l’Ekomille. Précisez dès votre appel quels animaux vivent chez vous et à quelles pièces ils ont accès."
+    },
+    {
+      "q": "Faut-il quitter l’appartement pendant l’intervention ?",
+      "a": "Non, vous restez chez vous. Rien ne traîne au milieu des pièces : postes sous clé, pièges glissés derrière l’électroménager ou dans les gaines techniques. Le technicien vous indique où ils se trouvent afin que personne ne les déplace pendant la période de contrôle."
+    },
+    {
+      "q": "Combien de temps dure la dératisation d’un parking ?",
+      "a": "Il faut une première visite de diagnostic et de pose, puis des contrôles réguliers jusqu’à ce que plus rien ne soit consommé, et enfin la fermeture des accès. Un parking de résidence demande plus de visites qu’une souris isolée dans une cuisine."
+    },
+    {
+      "q": "Pourquoi les rats tardent-ils à toucher aux appâts ?",
+      "a": "Parce qu’un objet inconnu les rend méfiants. Ils l’inspectent plusieurs nuits avant de consommer. Laissez les postes en place et n’ajoutez aucun produit à côté, sous peine de retarder le résultat ([le mode de vie du rat](/blog/rat-mode-de-vie))."
+    },
+    {
+      "q": "En combien de temps une colonie de rats s’agrandit-elle ?",
+      "a": "Vite : la Ville de Paris indique qu’une femelle surmulot peut se reproduire dès 8 semaines et avoir 3 à 5 portées par an, sans pause hivernale dans un sous-sol chauffé. Quelques rats deviennent une colonie en une saison ([la reproduction des rats](/blog/reproduction-des-rats))."
+    },
+    {
+      "q": "Proposez-vous la désinfection après une dératisation à Lognes ?",
+      "a": "Oui. Une fois les rongeurs partis, nous pouvons désinfecter un local à déchets, une cave ou une réserve, dès 150 € ([désinfection après nuisibles](/services/desinfection)). C’est recommandé quand le lieu a été très visité ou avant d’y entreposer de nouveau."
+    },
+    {
+      "q": "Des plaques engluées au parking, bonne ou mauvaise idée ?",
+      "a": "Mauvaise idée. Le rongeur collé souffre, ses congénères apprennent à éviter la zone, et un animal domestique peut s’y prendre. Nous privilégions les postes verrouillés, les pièges mécaniques et l’Ekomille. Voir aussi [trois rongeurs pris sur des plaques de glu](/blog/trois-rongeurs-captures-plaques-glu)."
+    },
+    {
+      "q": "À quels critères reconnaître une société sérieuse à Lognes ?",
+      "a": "Des techniciens certifiés Certibiocide, un prix connu avant le déplacement, une garantie écrite et une attestation d’intervention. Un démarchage pressant ou un tarif qui augmente sur place doivent vous alerter. Notre [guide des rongeurs](/blog/guide-des-rongeurs) vous aide aussi à identifier l’animal."
+    }
+  ]
+}

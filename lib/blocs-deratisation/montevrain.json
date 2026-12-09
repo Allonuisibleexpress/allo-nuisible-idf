@@ -1,0 +1,311 @@
+{
+  "maj": "2026-12-08",
+  "enBref": [
+    "**Allo Nuisible IDF** intervient contre les rats et les souris à **Montévrain (77144)**, depuis sa base de Saint-Maurice (94) : appartements de l’écoquartier des Roseaux, maisons du vieux village, commerces et locaux d’activité près de la gare.",
+    "Points sensibles à Montévrain : les **parkings et locaux à déchets des résidences neuves**, les **composteurs des jardins en terrasses**, les **haies de la rue des Binaches**, les **berges de l’étang** et les **terrains en chantier**.",
+    "Rongeurs visés : le **surmulot** au bord de l’étang, des rus et de la Marne, la **souris domestique** dans les logements récents, le **mulot** qui gagne les maisons à l’automne depuis les cultures.",
+    "Outils : **postes d’appâtage verrouillés**, pièges mécaniques ou connectés, multicapture **Ekomille** sans raticide, **rebouchage** à la laine métallique et grilles sur les aérations.",
+    "Pour un logement de Montévrain, **dès 120 € TTC** en appartement, devis gratuit établi sur photo, **garantie 1 an**, techniciens **Certibiocide** et **véhicule discret** sur simple demande."
+  ],
+  "essentiel": [
+    "**Le prix à Montévrain** : à partir de **120 € TTC** pour un appartement des Roseaux ou du quartier de la gare, rats ou souris. Pour une maison du vieux village, une copropriété ou un local commercial, envoyez une photo : le devis gratuit vous parvient avant que nous prenions la route.",
+    "**Le délai** : nos techniciens partent de Saint-Maurice par l’A4 et viennent tous les jours de la semaine, en général le jour même. Une intervention en soirée, un dimanche ou un jour férié se facture au tarif normal.",
+    "**Une ville qui a changé de visage** : d’après Wikipédia, les espaces artificialisés sont passés de **19,7 %** du territoire en 1990 à **60,3 %** en 2018. Chaque terrain retourné peut chasser des rongeurs vers les bâtiments voisins.",
+    "**La logique du traitement** : repérer l’entrée, poser des postes fermés à clé ou des pièges sur le passage, refermer les ouvertures, puis revenir contrôler jusqu’à ce que plus rien ne soit consommé.",
+    "**Sans raticide si vous le souhaitez** : pièges et **Ekomille**, aucun biocide déposé, adapté aux potagers partagés, aux écoles et aux maisons avec animaux. Le détail des pièges employés figure sur la page [dératisation écologique](/services/deratisation-ecologique).",
+    "**Qui fait appel à nous** : le syndic pour un parking ou un local à déchets de copropriété, le bailleur pour un logement loué (loi du 6 juillet 1989, article 6), le propriétaire pour sa maison. Les obligations d’hygiène des immeubles relèvent du règlement sanitaire départemental de Seine-et-Marne.",
+    "**À la fin** : une **attestation d’intervention**, une **garantie 1 an**, des techniciens certifiés **Certibiocide**, et un **véhicule discret** pour ceux qui préfèrent que la résidence n’en sache rien."
+  ],
+  "signes": {
+    "intro": "Dans une résidence livrée il y a peu à Montévrain, dans une maison ancienne près de l’église Saint-Rémy ou dans un jardin de la rue des Binaches, le rongeur se trahit par six indices. Notre dératiseur les vérifie un à un lors du diagnostic. Si vous ne savez pas quel animal vous rend visite, commencez par [identifier le nuisible](/identifier-nuisible).",
+    "items": [
+      {
+        "t": "Des crottes dans le local vélos ou le cellier",
+        "x": "Dans les immeubles neufs des Roseaux, les premières crottes se cachent dans les pièces où l’on passe peu : local vélos, cellier, local à déchets, bas de la rampe du parking. Le rat en laisse de **1 à 2 cm**, effilées aux deux bouts ; la souris, de minuscules grains de quelques millimètres. Humides et brillantes, elles datent de la nuit précédente."
+      },
+      {
+        "t": "Des fourreaux et des seuils restés ouverts",
+        "x": "Une construction récente garde parfois des défauts de finition : gaine électrique non rebouchée, joint de seuil absent, grille d’aération manquante. Une souris franchit une fente de la largeur d’un stylo. Dans les maisons du vieux village, ce sont plutôt les soupiraux et les bas de porte de cave usés qu’il faut examiner."
+      },
+      {
+        "t": "Des galeries au bord de l’étang et dans les talus",
+        "x": "Autour de l’étang bordé de roseaux, le long des rus ou au pied des talus remués par un chantier, le surmulot creuse des terriers aux entrées nettes, sans tas de terre, reliées par une coulée tassée dans l’herbe. Cette sente quotidienne trahit le rat, là où la taupe laisse des monticules."
+      },
+      {
+        "t": "Des grattements derrière les cloisons sèches",
+        "x": "Les cloisons en plaques des logements récents résonnent : un rongeur qui circule derrière s’entend nettement la nuit. Dans une maison ancienne, le bruit vient plutôt des combles ou du plancher. Notez l’heure et la pièce, et si le son se déplace : l’information guide la pose des pièges ([rat dans les murs](/blog/rat-dans-les-murs-cloisons))."
+      },
+      {
+        "t": "Des salissures grasses le long des rampes de parking",
+        "x": "Le rat longe toujours les mêmes murs et y laisse une trace sombre, au ras du sol. Sur le béton clair d’un parking neuf, ce liseré se voit bien, parfois accompagné d’une odeur d’ammoniaque près d’une grille d’évacuation ou d’un local technique."
+      },
+      {
+        "t": "Des sacs de terreau, des tuyaux et des câbles entamés",
+        "x": "Dans un abri des jardins en terrasses, un sac de graines ou de terreau percé ; au garage, une gaine dénudée ; sous l’évier, un tuyau grignoté. Les incisives du rongeur poussent sans cesse et il les use sur tout. Un câble mis à nu présente un risque électrique à régler sans attendre."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Urgence rongeurs à Montévrain (77144) : un exterminateur de rats 7j/7, au tarif normal",
+    "paras": [
+      "Un rat qui sort du local à déchets d’une résidence des Roseaux, une souris dans la réserve d’un commerce près de la gare du Val d’Europe, des bruits la nuit dans le plafond d’une chambre d’enfant : ces appels ne se reportent pas. Notre **société de dératisation**, basée à Saint-Maurice (94), rejoint Montévrain par l’A4. Elle intervient **7 jours sur 7**, en général le jour même, sans supplément le soir, le week-end ni les jours fériés, et pose le premier **traitement** pendant la visite.",
+      "Le mot d’exterminateur plaît aux moteurs de recherche, mais il ne raconte qu’une partie de l’histoire. À Montévrain, où les bâtiments sont récents, l’entrée du rongeur est parfois un fourreau resté ouvert, une grille d’aération oubliée ou un joint de seuil manquant : tant qu’elle n’est pas refermée, d’autres rats prendront la place. Notre **entreprise de dératisation**, aux techniciens **Certibiocide**, annonce son prix avant de venir, élimine les rongeurs, ferme les accès et remet une **attestation**.",
+      "Agir tôt a une raison chiffrée : d’après la Ville de Paris, une femelle surmulot se reproduit dès **8 semaines** et peut avoir **3 à 5 portées par an**. Dans le parking d’une copropriété neuve, quelques individus suffisent à fonder une colonie. Après les postes et les contrôles vient, si besoin, la [désinfection](/services/desinfection) des locaux souillés. Syndics, gestionnaires et commerçants peuvent souscrire un [contrat de suivi](/professionnels)."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "Une photo d’abord, un prix ensuite",
+      "x": "Une crotte, un trou dans une plinthe, un sac percé à Montévrain : une image prise au téléphone et transmise par WhatsApp nous suffit. Nous identifions le rongeur et donnons le prix avant de partir : à Montévrain, un appartement commence à 120 € TTC."
+    },
+    {
+      "t": "Le diagnostic, du chantier voisin à la cuisine",
+      "x": "Roseaux et quartier de la gare : parkings, gaines, locaux à déchets, fourreaux. Vieux village : caves, soupiraux, combles. Jardins en terrasses et rue des Binaches : composts, haies, abris, terriers."
+    },
+    {
+      "t": "Le matériel adapté aux occupants",
+      "x": "Postes verrouillés hors de portée, pièges mécaniques ou connectés, ou piège [Ekomille sans raticide](/services/deratisation-ecologique) près des potagers partagés, des écoles ou des animaux de compagnie."
+    },
+    {
+      "t": "Passages fermés, relevés, garantie",
+      "x": "Fourreaux et jours colmatés à la laine métallique, aérations grillagées, visites de contrôle jusqu’à l’arrêt des consommations. Garantie 1 an. Tous nos [tarifs de dératisation](/tarifs/deratisation)."
+    }
+  ],
+  "lieux": {
+    "intro": "À Montévrain, un deux-pièces de l’écoquartier, une maison au pied du clocher roman et une boutique proche de la passerelle de la gare se défendent différemment contre les rongeurs. Voici comment notre traitement s’ajuste à chaque cas.",
+    "items": [
+      {
+        "t": "Appartement neuf ou récent",
+        "x": "D’après Wikipédia, les appartements formaient **68,4 %** des logements de la commune en 2016. La souris y passe par les gaines techniques et ressort derrière l’électroménager encastré. Nous posons pièges et postes verrouillés sur son trajet et refermons le pourtour des arrivées d’eau, pendant que vous continuez à vivre normalement chez vous. Voir aussi [souris en Seine-et-Marne](/souris/seine-et-marne)."
+      },
+      {
+        "t": "Maison, haies et jardin",
+        "x": "Rue des Binaches et dans le vieux village, les haies, tas de bois et composts abritent le rat avant qu’il ne s’approche de la maison. Notre traitement vise les galeries, puis nous grillageons les aérations et fermons l’accès au [vide sanitaire](/blog/rat-vide-sanitaire). Un compost mal fermé nourrit une colonie entière ([rat et compost](/blog/rat-compost))."
+      },
+      {
+        "t": "Parkings et locaux techniques des résidences",
+        "x": "Les sous-sols des résidences neuves relient plusieurs halls. Nous répartissons des postes numérotés sur tout le niveau, ouvrons les regards, vérifions les locaux techniques et fermons les passages de gaines vers les étages. Un box traité seul ne protège pas le reste du parking."
+      },
+      {
+        "t": "Copropriétés et bailleurs",
+        "x": "Avec près de 2 500 logements ajoutés par l’écoquartier des Roseaux, d’après Wikipédia, une bonne part du parc de Montévrain est faite d’immeubles récents. Le traitement des parties communes se décide pour l’immeuble entier : plan des postes, registre des passages, rapport remis au syndic ou au bailleur."
+      },
+      {
+        "t": "Commerces, restaurants et cuisines collectives",
+        "x": "Près de la gare de Serris-Montévrain Val d’Europe, commerces et restaurants partagent parfois les locaux à poubelles des résidences. Nous passons hors des heures d’ouverture et laissons postes numérotés, plan, registre et attestation, demandés lors d’un contrôle d’hygiène ([plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles))."
+      },
+      {
+        "t": "Bureaux, ateliers et sites d’activité",
+        "x": "Bureaux proches de la gare, établissements industriels, entrepôts : réserves, archives et quais de livraison attirent aussi les rongeurs, surtout quand un terrain voisin vient d’être retourné. Nous proposons un contrat avec passages planifiés, postes extérieurs et compte rendu après chaque visite ([offre professionnels](/professionnels))."
+      },
+      {
+        "t": "Désinfection d’un local souillé",
+        "x": "Crottes, urine et restes de nid salissent un local vélos, une cave ou un local à déchets. Le traitement terminé, nos techniciens désinfectent sols et murs du local, **dès 150 €** ([désinfection après nuisibles](/services/desinfection)). Conseillé avant de remettre poussettes, vélos ou cartons dans la pièce."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "Faut-il un professionnel pour une souris aperçue dans un appartement neuf de Montévrain ? Pas toujours : quelques tapettes placées contre les plinthes de la cuisine règlent parfois un cas isolé. Contre des rats installés dans un parking de résidence ou sous un abri de la rue des Binaches, les essais en solo laissent à la colonie le temps de prendre ses aises.",
+    "vous": [
+      "Fermer les bacs du compost collectif et n’y jeter ni viande ni plats cuisinés",
+      "Stocker croquettes, graines et farine dans des boîtes rigides",
+      "Signaler au syndic tout fourreau ou toute grille manquante dans les parties communes",
+      "Ne pas nourrir les canards de l’étang de Montévrain",
+      "Photographier les crottes et noter l’endroit et la date avant notre arrivée"
+    ],
+    "quand": "Rat aperçu en plein jour, crottes neuves chaque matin, terrier frais au jardin, odeur d’urine dans le parking, rongeur dans une réserve de commerce : ce sont les marques d’une colonie établie, et le traitement s’allonge à chaque semaine d’attente. Les prises à ultrasons ne servent à rien sur la durée, les rongeurs s’y font. Avant de signer avec un intervenant, lisez notre mise en garde sur [les arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles)."
+  },
+  "eco": "La **dératisation écologique**, c’est-à-dire sans aucun biocide ni raticide, a toute sa place à Montévrain : jardins en terrasses de l’écoquartier, potagers et composts collectifs, écoles, maisons avec un chien ou un chat. Nous capturons les rongeurs avec des pièges mécaniques ou connectés et le multicapture Ekomille, puis nous refermons leurs entrées. Voici les étapes.",
+  "pourquoi": {
+    "titre": "Pourquoi les rats s’installent à Montévrain : une ville neuve sur une colline briarde",
+    "paras": [
+      "Montévrain tient son nom d’une colline, le Mont Evrins, au début du plateau de la Brie, à l’est de Lagny-sur-Marne. La Marne borde la commune au nord, et plusieurs ruisseaux la traversent : le ru Bicheret, qui rejoint la rivière, le ru des Gassets et le ru des Longuiolles. Au milieu des nouveaux quartiers, l’étang bordé de roseaux complète le tableau. Pour le surmulot, nageur et terrassier, chaque berge est un lieu de vie possible.",
+      "Mais le facteur le plus marquant reste la vitesse des chantiers. D’après Wikipédia, les espaces artificialisés couvraient **19,7 %** du territoire en 1990 et **60,3 %** en 2018, et l’écoquartier des Roseaux, découpé en quatre zones d’aménagement, a apporté près de 2 500 logements. Les terrassements délogent les rongeurs des terres agricoles et des talus ; ils trouvent ensuite des parkings tièdes, des locaux à déchets et des fourreaux pas toujours rebouchés dans les bâtiments qui viennent d’être livrés.",
+      "Restent les zones de contact. D’un côté, les terres arables, encore **24,7 %** de la commune en 2018 : souris et mulots en sortent à l’automne. De l’autre, le vieux village autour de l’église Saint-Rémy, avec ses caves et ses murs anciens, et les composts des jardins partagés. Notre société de dératisation commence donc chaque visite à Montévrain en regardant ce qui entoure le bâtiment : un chantier, une haie, un ru, un champ."
+    ]
+  },
+  "saisons": {
+    "titre": "Rats et souris à Montévrain : ce que change chaque saison",
+    "intro": "Les rongeurs se reproduisent toute l’année, mais leurs déplacements suivent les saisons et les travaux. Voici où les chercher à Montévrain selon le moment de l’année.",
+    "items": [
+      {
+        "t": "Hiver : les sous-sols chauffés des résidences",
+        "x": "Le froid concentre les rongeurs dans les parkings, les locaux techniques et les celliers des immeubles récents, où la température reste douce. C’est la période des bruits derrière les cloisons sèches. Faites contrôler les parties communes avant que les souris ne s’installent dans les logements."
+      },
+      {
+        "t": "Printemps : composts et jardins en terrasses",
+        "x": "Les jardins partagés reprennent, les composteurs reçoivent leurs premiers déchets verts, la terre se réchauffe. Les terriers deviennent visibles au pied des haies de la rue des Binaches ou près des abris. Une galerie fraîche à cette saison annonce une portée : intervenez avant."
+      },
+      {
+        "t": "Été : l’étang, les terrasses, les chantiers",
+        "x": "Pique-niques au bord de l’étang, terrasses de cafés, poubelles qui chauffent : les rongeurs mangent dehors et se montrent au crépuscule. Les chantiers d’été remuent aussi les terrains vagues. Commerçants du quartier de la gare : l’été se prête bien à la révision du plan de lutte."
+      },
+      {
+        "t": "Automne : souris et mulots entrent",
+        "x": "Les nuits fraîchissent et les cultures sont récoltées : souris et mulots cherchent un toit dans les garages, les celliers et les vides sanitaires des maisons en bordure. Posez des bas de porte, grillagez les aérations et rebouchez les passages de tuyaux dès octobre."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Montévrain : 5 faux pas qui laissent le champ libre aux rongeurs",
+    "intro": "À Montévrain comme ailleurs, il s’écoule parfois des semaines d’essais solitaires avant qu’un dératiseur soit appelé. Voici les faux pas que nous croisons sur le terrain à Montévrain, et comment les éviter.",
+    "items": [
+      {
+        "t": "Croire qu’un logement neuf est à l’abri",
+        "x": "Les rongeurs ne regardent pas la date de livraison. Un fourreau non rebouché ou un local à déchets mal fermé suffit à les faire entrer. Signalez la moindre crotte au syndic ou au promoteur pendant les premières années, photo à l’appui."
+      },
+      {
+        "t": "Jeter des restes cuits dans le compost collectif",
+        "x": "Viande, pain ou plats cuisinés transforment un composteur des jardins en terrasses en garde-manger. Les rats y creusent leurs terriers et les composteurs voisins suivent. Seuls les déchets végétaux crus y ont leur place ([rat et compost](/blog/rat-compost))."
+      },
+      {
+        "t": "Poser du poison acheté en grande surface à découvert",
+        "x": "Des granulés dispersés exposent enfants, chiens, chats et oiseaux. Le professionnel enferme l’appât dans un poste fermé à clé, posé uniquement sur le passage repéré du rongeur."
+      },
+      {
+        "t": "Déplacer le matériel faute de résultat immédiat",
+        "x": "Le rat craint les objets nouveaux et attend plusieurs jours avant de s’en approcher. Un poste déplacé relance sa méfiance. Le dératiseur reviendra relever le dispositif : d’ici là, n’y touchez pas ([le mode de vie du rat](/blog/rat-mode-de-vie))."
+      },
+      {
+        "t": "Reboucher trop tôt",
+        "x": "Fermer l’entrée alors que des rongeurs sont encore dedans les pousse à ronger une cloison pour sortir, parfois côté chambre. Le bon ordre : éliminer, puis reboucher à la laine métallique et avec des grilles qui tiennent face aux dents."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Après notre intervention : tenir les rongeurs à distance à Montévrain",
+    "intro": "Une fois les postes retirés, quelques habitudes évitent le retour des rongeurs. Elles varient selon le type de lieu.",
+    "items": [
+      {
+        "t": "Dans un appartement des Roseaux",
+        "x": "Poubelle de cuisine fermée, aliments en boîtes, gamelles rangées la nuit. Si un sac éventré traîne au local à déchets, prévenez le gardien ou le syndic. Pendant la garantie d’un an, signalez-nous toute nouvelle trace avec une photo."
+      },
+      {
+        "t": "Dans une maison du vieux village",
+        "x": "Grilles des soupiraux vérifiées deux fois par an, bas de porte de cave en bon état, bois de chauffage rangé loin des murs. Les joints anciens qui s’effritent se rebouchent avant l’hiver."
+      },
+      {
+        "t": "Dans les jardins en terrasses",
+        "x": "Composteurs fermés, déchets végétaux seulement, pas de graines au sol pour les oiseaux, outils et sacs de terreau rangés dans des bacs. Un référent par jardin peut noter les galeries repérées."
+      },
+      {
+        "t": "En copropriété récente",
+        "x": "Demandez au syndic un contrat de suivi avec registre, une porte de local à déchets à fermeture automatique et la vérification des fourreaux lors des réserves de fin de chantier."
+      },
+      {
+        "t": "Dans un commerce ou un bureau",
+        "x": "Stock surélevé et éloigné des murs, déchets sortis chaque soir, bas de porte sur l’accès de service, classeur du plan de lutte tenu à jour avec plan des postes, fiches de passage et attestations."
+      }
+    ]
+  },
+  "prix": "Le devis est gratuit et le prix est fixé avant notre venue, d’après vos photos. À Montévrain, un appartement de l’écoquartier ou du quartier de la gare se traite à partir de 120 € TTC, contre les rats comme contre les souris. Pour une maison du vieux village, un parking de copropriété ou un commerce, le montant dépend de la surface, du nombre de postes et du nombre de visites. Soirée, week-end et jours fériés sont facturés comme un jour de semaine.",
+  "cas": [
+    {
+      "t": "Un parking neuf déjà colonisé",
+      "x": "Crottes sur la rampe, sacs percés au local à déchets, rat aperçu par un résident : le syndic nous appelle. Le dératiseur répartit des postes numérotés sur tout le niveau, vérifie les regards et les locaux techniques, puis rebouche les fourreaux restés ouverts vers les halls. Plan des postes et registre sont remis au syndic."
+    },
+    {
+      "t": "Un compost collectif devenu terrier",
+      "x": "Dans un jardin partagé, des galeries s’ouvrent au pied du composteur et la terre est retournée chaque matin. Le traitement des terriers se fait sans raticide si le jardin accueille des enfants ; nous conseillons de fermer les bacs et de n’y mettre que des déchets végétaux, puis contrôlons jusqu’à ce que plus rien ne bouge."
+    },
+    {
+      "t": "Des rats entre l’étang et les résidences",
+      "x": "Les berges de l’étang offrent eau et abri, les immeubles voisins la nourriture. Notre dératiseur installe des postes extérieurs verrouillés autour des résidences concernées, contrôle les regards et grillage les ouvertures des sous-sols. Le gestionnaire reçoit un plan des postes pour suivre l’évolution."
+    },
+    {
+      "t": "Des souris dans un appartement tout juste livré",
+      "x": "Elles circulent par les gaines techniques et sortent derrière l’électroménager encastré. Notre traitement place des pièges sur leur trajet ; nous bouchons les passages autour des tuyaux et prévenons le syndic si les gaines communes doivent être traitées. Le guide [par où entrent les souris](/blog/souris-par-ou-entrent-elles) aide à repérer les points faibles."
+    },
+    {
+      "t": "Des câbles rongés dans un box",
+      "x": "Une voiture qui refuse de démarrer, des gaines grignotées sous le capot : un rongeur passe ses nuits dans le box ou le parking. Le traitement couvre le sous-sol ; nous fermons ensuite les accès et conseillons de ne laisser aucune nourriture près du véhicule ([rongeur et câbles de voiture](/blog/rongeur-moteur-voiture-cables))."
+    }
+  ],
+  "quiFait": [
+    "À Montévrain, **51 %** des ménages sont propriétaires de leur logement (Insee). Pour un locataire, le premier interlocuteur est le **bailleur** : la **loi du 6 juillet 1989** (article 6) l’oblige à louer un logement décent, sans rongeurs. Dans une copropriété des Roseaux ou du quartier de la gare, le **syndic** fait traiter parkings, caves et locaux à déchets. Une maison du vieux village relève de son propriétaire. Dans tous les cas, un signalement écrit, daté et illustré de photos fait avancer le dossier.",
+    "L’espace public, rues, parcs et abords de l’étang, est l’affaire de la collectivité. La collecte des eaux usées est confiée en délégation par la communauté d’agglomération **Marne et Gondoire**, le syndicat de Marne-la-Vallée assurant la dépollution (Sispea, données 2025). Les obligations d’hygiène des immeubles sont posées par le **règlement sanitaire départemental de Seine-et-Marne** ; sur un terrain ou dans un bâtiment privé, c’est à son propriétaire ou à son gestionnaire de mandater une entreprise de dératisation.",
+    "Nous intervenons aussi dans les communes voisines : [Lagny-sur-Marne](/deratisation/lagny-sur-marne), [Bussy-Saint-Georges](/deratisation/bussy-saint-georges) et [Torcy](/deratisation/torcy). Toutes nos villes du département : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne)."
+  ],
+  "faq": [
+    {
+      "q": "Quel budget prévoir pour une dératisation à Montévrain ?",
+      "a": "Pour un appartement, le tarif part de **120 € TTC**, rats ou souris ([voir nos tarifs](/tarifs/deratisation)). Maison du vieux village, parking de copropriété ou commerce : nous calculons le prix sur photo et vous envoyons un devis gratuit avant le déplacement. La garantie couvre un an après l’intervention."
+    },
+    {
+      "q": "Pouvez-vous intervenir rapidement à Montévrain ?",
+      "a": "Oui. Nos techniciens partent de Saint-Maurice par l’A4 et viennent sept jours sur sept, en général le jour même. Le tarif reste le même en soirée, le week-end et les jours fériés. Envoyez une photo sur WhatsApp, nous vous rappelons avec un créneau et un prix."
+    },
+    {
+      "q": "Pourquoi des rats dans une résidence neuve de l’écoquartier des Roseaux ?",
+      "a": "Parce que les chantiers voisins délogent les rongeurs des terrains remués, et que les bâtiments récents leur offrent des parkings tièdes, des locaux à déchets et parfois des fourreaux non rebouchés. Le syndic doit faire traiter les parties communes et refermer ces passages avant que les souris ne gagnent les logements."
+    },
+    {
+      "q": "L’étang de Montévrain attire-t-il les rats ?",
+      "a": "Le surmulot aime l’eau et les berges où il peut creuser. L’étang bordé de roseaux lui convient, d’autant plus si l’on y jette du pain pour les canards. Les résidences proches gagnent à garder leurs locaux à déchets fermés et leurs ouvertures de sous-sol grillagées. Pour les berges publiques, prévenez la mairie."
+    },
+    {
+      "q": "Le compost de notre jardin partagé attire des rats : que faire ?",
+      "a": "Fermez le composteur, retirez tout reste cuit, viande ou pain, et ne gardez que des déchets végétaux crus. Si des galeries apparaissent au pied du bac, appelez-nous : nous traitons les terriers, sans raticide quand des enfants jardinent sur place, puis nous contrôlons jusqu’à l’arrêt de toute activité."
+    },
+    {
+      "q": "Qui gère l’assainissement à Montévrain ?",
+      "a": "La collecte des eaux usées est confiée en délégation par la communauté d’agglomération Marne et Gondoire, le syndicat de Marne-la-Vallée assurant la dépollution (Sispea, données 2025). Un rat qui sort d’un regard de voirie se signale à la mairie et au service d’assainissement de l’agglomération ; chez vous, l’intervention vous incombe."
+    },
+    {
+      "q": "Un rat traverse la rue près de la gare du Val d’Europe : qui prévenir ?",
+      "a": "Pour la voie publique et les espaces verts, la mairie ; pour le réseau d’égouts, le service d’assainissement intercommunal. Si le rongeur entre dans votre résidence, prévenez le gardien ou le syndic par écrit, photo à l’appui. Notez l’heure et l’endroit exacts, cela aide à trouver son point de départ."
+    },
+    {
+      "q": "Les maisons anciennes du vieux village sont-elles plus exposées ?",
+      "a": "Elles ont leurs propres faiblesses : caves, soupiraux, joints de pierre creusés, combles accessibles. Autour de l’église Saint-Rémy, le rat noir peut s’installer dans les parties hautes et le surmulot dans les caves. Nous posons des grilles sur les soupiraux, rebouchons les passages et plaçons des postes verrouillés."
+    },
+    {
+      "q": "Les haies de la rue des Binaches abritent-elles des rats ?",
+      "a": "Une haie épaisse, un tas de bois ou un abri de jardin donnent au rat un couvert à l’abri des regards, à deux pas des composts. Taillez le pied des haies, rangez le bois sur un support surélevé loin des murs et fermez les composteurs. Si un terrier apparaît, une photo nous suffit pour vous répondre."
+    },
+    {
+      "q": "Les chantiers de Montévrain font-ils fuir les rats vers les maisons ?",
+      "a": "Les terrassements remuent le sol et détruisent des terriers : les rongeurs cherchent alors un nouvel abri, et les bâtiments les plus proches sont les premiers visités. Si un chantier démarre près de chez vous, vérifiez les grilles de vos aérations, vos bas de porte et vos passages de tuyaux."
+    },
+    {
+      "q": "Rat ou souris : à quoi voir la différence ?",
+      "a": "Chez le rat, la crotte mesure 1 à 2 cm, quand la souris laisse des grains qui dépassent à peine quelques millimètres. Le rat reste près du sol, des parkings, des caves et des berges ; la souris s’installe dans les cuisines et derrière les cloisons. Une photo suffit pour trancher ([rat ou souris](/blog/rat-ou-souris-comment-reconnaitre))."
+    },
+    {
+      "q": "Une dératisation sans poison est-elle possible à Montévrain ?",
+      "a": "Oui : pièges mécaniques ou connectés et multicapture Ekomille, sans raticide ni biocide, puis rebouchage des entrées. Nous la proposons pour les jardins partagés, les écoles, les maisons avec animaux ou les familles qui préfèrent éviter tout produit ([dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats))."
+    },
+    {
+      "q": "J’ai un chien et un chat : comment protégez-vous mes animaux ?",
+      "a": "Les appâts restent enfermés dans des postes fermés à clé, fixés et placés hors de leur portée. Si vos animaux circulent au jardin ou au garage, nous pouvons nous limiter aux pièges et à l’Ekomille. Indiquez-nous dès l’appel où ils vont et ce qu’ils ont l’habitude de fouiller."
+    },
+    {
+      "q": "Dois-je m’absenter le jour de la dératisation ?",
+      "a": "Non, vous restez chez vous à Montévrain pendant toute l’opération. Les postes sont verrouillés, les pièges posés derrière les meubles, dans les gaines ou au sous-sol. Le technicien vous montre où ils sont, pour que personne ne les touche avant la visite de contrôle."
+    },
+    {
+      "q": "Combien de temps dure une dératisation dans un parking de résidence ?",
+      "a": "Le traitement demande plusieurs visites : repérage et pose, puis relevés des postes jusqu’à ce que les rongeurs ne mangent plus rien. Un parking qui dessert plusieurs halls demande plus de passages qu’un appartement où une seule souris a été vue. Le rat se méfie aussi du matériel nouveau les premiers jours."
+    },
+    {
+      "q": "Pourquoi une colonie grandit-elle si vite dans un sous-sol ?",
+      "a": "Selon la Ville de Paris, la femelle surmulot peut se reproduire dès 8 semaines et avoir 3 à 5 portées par an, et le rat se reproduit en toute saison. Un sous-sol chauffé, avec un local à déchets, réunit tout ce qu’il lui faut ([la reproduction des rats](/blog/reproduction-des-rats))."
+    },
+    {
+      "q": "Locataire à Montévrain : mon propriétaire doit-il payer la dératisation ?",
+      "a": "En règle générale, oui : la loi du 6 juillet 1989 (article 6) impose au bailleur de louer un logement décent, exempt de nuisibles. Adressez-lui un courrier avec vos photos datées des Roseaux ou du vieux village, et gardez-en un exemplaire. Si les rongeurs viennent du parking ou du local à déchets, le syndic doit aussi être prévenu."
+    },
+    {
+      "q": "Un rat peut-il remonter par les toilettes dans un immeuble neuf ?",
+      "a": "Cela peut arriver : le surmulot nage bien et suit les canalisations, quel que soit l’âge du bâtiment. Gardez l’abattant baissé et appelez-nous. La protection durable passe par un clapet anti-retour sur la canalisation ; notre article [un rat dans les toilettes](/blog/rat-dans-les-toilettes) explique la démarche."
+    },
+    {
+      "q": "Faites-vous aussi la désinfection d’un local vélos ou d’une cave ?",
+      "a": "Oui. Une fois les rongeurs éliminés, nous désinfectons local vélos, cave, cellier ou local à déchets, dès 150 € ([désinfection](/services/desinfection)). C’est recommandé quand le sol est couvert de crottes et d’urine, avant d’y ranger à nouveau poussettes, vélos ou cartons."
+    },
+    {
+      "q": "Venez-vous en urgence le week-end à Montévrain, et comment vous choisir ?",
+      "a": "Oui, sept jours sur sept, en général le jour même, sans majoration. Pour choisir un dératiseur, vérifiez le Certibiocide, un prix ferme annoncé avant le déplacement, une garantie écrite et une attestation. Méfiez-vous des tarifs qui gonflent sur place ([arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles))."
+    }
+  ]
+}

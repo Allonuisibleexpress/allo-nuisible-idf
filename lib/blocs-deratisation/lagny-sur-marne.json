@@ -1,0 +1,311 @@
+{
+  "maj": "2026-12-08",
+  "enBref": [
+    "**Allo Nuisible IDF** traite les rats et les souris à **Lagny-sur-Marne (77400)** depuis Saint-Maurice (94) : immeubles anciens du centre, maisons des coteaux, commerces de bouche et restaurants, caves et cours intérieures.",
+    "Endroits à inspecter en priorité : les **caves et cours du centre ancien** autour de l’abbatiale Notre-Dame-des-Ardents, les **réserves des rues commerçantes** près de Saint-Fursy, les **maisons du quai Saint-Père** au bord de la Marne, les **jardins des coteaux** au sud.",
+    "Les espèces : le **surmulot** sur les quais et dans les réseaux, le **rat noir** dans les greniers et les parties hautes des maisons anciennes, la **souris domestique** qui passe d’un logement mitoyen à l’autre.",
+    "Les moyens : **postes d’appâtage verrouillés**, pièges mécaniques ou connectés, piège **Ekomille** sans raticide, **rebouchage** à la laine métallique, grilles sur soupiraux et aérations.",
+    "Appartement à Lagny : **dès 120 € TTC**, avec devis gratuit d’après photo, **garantie 1 an**, techniciens **Certibiocide** et **véhicule discret** si vous le demandez."
+  ],
+  "essentiel": [
+    "**Le tarif à Lagny-sur-Marne** : **120 € TTC** au départ pour un appartement du centre ou des quartiers sud, rats ou souris. Maison sur les coteaux, immeuble ancien en copropriété, boutique ou restaurant : nous chiffrons d’après vos photos et le devis gratuit vous parvient avant notre venue.",
+    "**Le délai** : nos équipes partent de Saint-Maurice par l’A4 et passent à Lagny tous les jours de la semaine, en général le jour même. Une soirée, un samedi ou un jour férié ne coûtent pas un centime de plus.",
+    "**Le piège du centre ancien** : maisons hautes, murs mitoyens, caves et cours communiquent d’une parcelle à l’autre. Traiter un seul logement laisse les rongeurs repartir chez le voisin ; nous regardons l’îlot entier quand c’est possible.",
+    "**Notre méthode** : remonter les traces jusqu’à l’entrée, poser des postes fermés à clé ou des pièges sur le passage, boucher les ouvertures à la laine métallique et grillager les soupiraux, puis contrôler jusqu’à l’arrêt des consommations.",
+    "**Sans raticide si vous préférez** : pièges et **Ekomille**, aucun biocide, pour un jardin des coteaux avec potager, une école, une crèche ou une maison avec animaux. Voir la [dératisation écologique](/services/deratisation-ecologique).",
+    "**Qui décide** : le syndic pour les caves et cours communes d’un immeuble, le bailleur pour un logement loué (loi du 6 juillet 1989, article 6), le propriétaire pour sa maison. Le règlement sanitaire départemental de Seine-et-Marne encadre l’hygiène des bâtiments.",
+    "**Les garanties** : **garantie 1 an**, **attestation d’intervention** pour le syndic, le bailleur ou l’assureur, techniciens titulaires du **Certibiocide**."
+  ],
+  "signes": {
+    "intro": "Une cave sous une maison du centre, un appartement au-dessus d’une boutique, un pavillon sur les coteaux : à Lagny-sur-Marne, les rongeurs se signalent de six manières que notre dératiseur passe en revue pendant sa visite. Vous ne savez pas à quel animal vous avez affaire ? Notre outil [identifier le nuisible](/identifier-nuisible) vous aide.",
+    "items": [
+      {
+        "t": "Des crottes au pied des escaliers de cave",
+        "x": "Dans les immeubles anciens autour de l’abbatiale, les premières crottes se trouvent sur les marches de cave, le long des murs et près des compteurs. Celles du rat font **1 à 2 cm**, en forme de grain de riz allongé ; celles de la souris, quelques millimètres, semées dans les placards de cuisine. Luisantes, elles sont fraîches."
+      },
+      {
+        "t": "Des joints creusés et des soupiraux ouverts",
+        "x": "Les murs de pierre du centre ont des joints qui s’effritent, des soupiraux sans grille, des passages de canalisations jamais refermés. La souris s’y glisse par une ouverture de la taille d’un stylo ; le rat élargit au besoin. Regardez aussi le bas des portes de cave et de cour."
+      },
+      {
+        "t": "Des terriers sur les talus des coteaux et au bord de l’eau",
+        "x": "Dans les jardins en pente des quartiers sud ou sur les berges proches du quai Saint-Père, le surmulot creuse sous les murets, les abris et les haies. Une entrée nette, sans déblai, prolongée par une coulée dans l’herbe, désigne un rat plutôt qu’une taupe."
+      },
+      {
+        "t": "Des bruits dans les planchers et les greniers",
+        "x": "Dans une maison ancienne, le rat noir grimpe : on l’entend dans les combles, sous les tuiles ou entre les solives. Le surmulot, lui, reste au rez-de-chaussée et à la cave. Le bruit qui court derrière un mur mitoyen annonce parfois un rongeur coincé dans le doublage ([rat dans les murs](/blog/rat-dans-les-murs-cloisons))."
+      },
+      {
+        "t": "Des marques noires sur la pierre et une odeur de cave",
+        "x": "Le pelage du rat laisse un dépôt gras et sombre sur les murs qu’il longe chaque nuit, bien visible sur une pierre claire ou un enduit à la chaux. Une odeur d’urine forte, qui persiste malgré l’aération, complète le diagnostic. Une odeur de décomposition signale parfois un [rat mort dans un mur](/blog/rat-mort-dans-le-mur-odeur)."
+      },
+      {
+        "t": "Des sacs, des cartons et des câbles grignotés",
+        "x": "Réserve de commerce entamée, carton d’archives déchiqueté dans une cave, gaine électrique mise à nu : les incisives du rongeur poussent toute sa vie et il les use sans relâche. Dans un immeuble ancien, un câble dénudé est un risque d’incendie à traiter en priorité."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Dératiseur en urgence à Lagny-sur-Marne (77400) : rats et souris, 7 jours sur 7",
+    "paras": [
+      "Un rat dans la réserve d’un commerce de bouche près de Saint-Fursy, une souris qui traverse la salle d’un restaurant près de la place de la Fontaine, des courses la nuit dans le grenier d’une maison du centre : ces situations demandent une réponse rapide. Notre **société de dératisation**, basée à Saint-Maurice (94), se rend à Lagny-sur-Marne **7j/7**, en général le jour même, sans majoration le soir, le week-end ni les jours fériés. Dès cette première visite, le **traitement** démarre.",
+      "On nous cherche aussi comme **exterminateur de rats** à Lagny. Dans une ville de pierre comme celle-ci, l’élimination ne suffit pourtant pas : tant que le soupirail, le joint creusé ou le passage de canalisation reste ouvert, la cave voisine renverra ses rongeurs. Notre **entreprise de dératisation**, aux techniciens **Certibiocide**, annonce son prix avant de venir, élimine les rongeurs, referme les passages et remet une **attestation**.",
+      "Pourquoi ne pas attendre ? D’après la Ville de Paris, une femelle surmulot est capable de se reproduire dès **8 semaines**, à raison de **3 à 5 portées par an**. Dans un ensemble de caves reliées, une petite famille devient vite une colonie. Après les postes et les contrôles, nous pouvons [désinfecter](/services/desinfection) la cave ou la réserve. Commerçants et syndics de Lagny peuvent opter pour un [contrat de suivi](/professionnels)."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "Le prix annoncé d’après votre photo",
+      "x": "Crotte, trou, emballage déchiré : une image envoyée sur WhatsApp nous permet de nommer le rongeur et d’annoncer le prix. À Lagny-sur-Marne, un appartement commence à 120 € TTC."
+    },
+    {
+      "t": "Le diagnostic du centre aux coteaux",
+      "x": "Centre ancien : caves, cours, soupiraux, greniers, murs mitoyens. Quai Saint-Père : regards, clapets, caves au ras de l’eau. Coteaux : jardins, abris, composts, garages."
+    },
+    {
+      "t": "Le dispositif choisi pour le lieu",
+      "x": "Postes verrouillés, pièges mécaniques ou connectés, ou [Ekomille sans raticide](/services/deratisation-ecologique) dans une cuisine de restaurant, une école ou une maison avec animaux."
+    },
+    {
+      "t": "Les accès fermés, le suivi, la garantie",
+      "x": "Laine métallique dans les joints et autour des tuyaux, grilles sur les soupiraux, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Le barème : [tarifs de dératisation](/tarifs/deratisation)."
+    }
+  ],
+  "lieux": {
+    "intro": "À Lagny-sur-Marne, on ne protège pas de la même manière un appartement sous les toits d’une maison du centre, un pavillon sur les coteaux et la cuisine d’un restaurant. Voici comment notre traitement s’adapte.",
+    "items": [
+      {
+        "t": "Appartement dans un immeuble ancien",
+        "x": "Dans les maisons hautes du centre, la souris circule entre les planchers, le long des conduits et derrière les placards. Nous posons pièges et postes verrouillés sur son passage et colmatons le pourtour des tuyaux à la laine métallique, sans vous demander de quitter les lieux. Voir aussi [souris en Seine-et-Marne](/souris/seine-et-marne)."
+      },
+      {
+        "t": "Maison et jardin sur les coteaux",
+        "x": "Au sud de la ville, les pavillons en pente ont jardins, murets, abris et composts. Le rat creuse sous les terrasses et cherche l’accès au sous-sol. Notre traitement vise les galeries, puis nous grillageons les aérations et fermons les passages. Un compost ouvert entretient une colonie ([rat et compost](/blog/rat-compost))."
+      },
+      {
+        "t": "Caves et cours intérieures du centre",
+        "x": "Autour de l’abbatiale et de la place de la Fontaine, les caves se touchent et les cours sont partagées. Nous plaçons des postes numérotés le long des murs, vérifions les regards et grillageons les soupiraux. Un traitement concerté entre voisins donne de meilleurs résultats qu’une cave traitée seule."
+      },
+      {
+        "t": "Copropriétés et petits immeubles",
+        "x": "Dans les petites copropriétés du centre, caves et cours communes sont parfois peu surveillées. Le syndic reçoit de notre part un plan des postes, un registre des passages et un rapport. Un contrat de suivi évite que les rats reviennent d’une saison à l’autre."
+      },
+      {
+        "t": "Commerces de bouche et restaurants",
+        "x": "Les rues commerçantes autour des vestiges de Saint-Fursy alignent commerces de bouche et restaurants, avec leurs réserves. Nous passons avant l’ouverture ou après la fermeture, posons des postes numérotés et laissons plan, registre et attestation pour le contrôle d’hygiène ([plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles))."
+      },
+      {
+        "t": "Bureaux, écoles et locaux d’activité",
+        "x": "Archives en sous-sol, réserves, locaux techniques, cantines : les établissements de Lagny ont aussi leurs points faibles. Nous proposons un contrat avec passages planifiés, postes extérieurs, pièges près des stocks et compte rendu après chaque visite ([solutions pour les professionnels](/professionnels))."
+      },
+      {
+        "t": "Désinfection après la dératisation",
+        "x": "Une cave ancienne garde longtemps les souillures : crottes, urine, nids dans les recoins. Une fois les rongeurs éliminés, nous désinfectons les lieux, **dès 150 €** ([désinfection après nuisibles](/services/desinfection)). Conseillé avant d’y entreposer de nouveau du vin, des cartons ou du matériel."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "Une souris dans un studio du centre de Lagny peut se régler avec quelques tapettes bien orientées le long des plinthes. Mais des rats dans une enfilade de caves reliées ou sous un abri des coteaux ne se laissent pas déloger par des essais ponctuels : la colonie se déplace d’une cave à l’autre et revient.",
+    "vous": [
+      "Garder les portes de cave et de cour fermées, surtout la nuit",
+      "Ranger provisions et croquettes dans des bocaux ou des boîtes rigides",
+      "Ne pas nourrir les canards ni les pigeons sur les quais de la Marne",
+      "Garnir de laine métallique les jours autour des tuyaux de la cuisine",
+      "Noter et photographier crottes, bruits et dégâts avant de nous appeler"
+    ],
+    "quand": "Un rat aperçu en plein jour sur le quai ou dans la cour, des crottes dans plusieurs pièces, des bruits chaque nuit dans le grenier, une odeur d’urine qui ne part plus, un rongeur dans un commerce : la colonie est bien installée, et chaque semaine d’attente rallonge le traitement. Les boîtiers à ultrasons n’y changent rien sur la durée. Un devis à signer ? Lisez d’abord [les arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles), pour éviter les mauvaises surprises."
+  },
+  "eco": "Une **dératisation écologique**, c’est-à-dire sans biocide ni raticide, se pratique aussi à Lagny-sur-Marne : pièges mécaniques ou connectés et piège multicapture Ekomille, puis fermeture des entrées. Nous la proposons dans les jardins des coteaux, près des écoles, dans les cuisines où l’on préfère éviter tout produit, ou quand un chien ou un chat vit à la maison. Voici son déroulement.",
+  "pourquoi": {
+    "titre": "Pourquoi les rats aiment Lagny-sur-Marne : une rivière, des pierres et des marchés",
+    "paras": [
+      "Lagny-sur-Marne s’étend sur le flanc d’une colline, entre la vallée de la Marne et le début du plateau de la Brie. La rivière forme sa limite nord : en face, Thorigny et Pomponne ; la Marne y est franchie par le pont Joffre et le pont Maunoury. Deux ruisseaux, le ru Bicheret et le ru du Bouillon, descendent vers la Marne. Le surmulot, rat des berges, trouve sur les quais et dans les réseaux qui y aboutissent un milieu qui lui convient parfaitement : de l’eau, de la terre à creuser et des caves toutes proches.",
+      "La ville est aussi très ancienne. L’abbaye fondée au bord de la Marne a créé dès le XIe siècle la foire des Saints-Innocents, l’une des grandes foires de Champagne, et la cité s’est entourée de remparts. Le centre en garde des rues étroites, des maisons hautes, des murs mitoyens, des caves et des cours. Ce bâti serré permet aux rongeurs de passer d’une maison à l’autre sans sortir : la souris par les planchers et les conduits, le rat par les caves, le rat noir par les greniers.",
+      "Enfin, Lagny vit de son commerce. Les rues autour de Saint-Fursy et de l’abbatiale alignent boutiques, commerces de bouche et restaurants, avec réserves et locaux à déchets. D’après Wikipédia, les zones urbanisées couvraient **71,6 %** de la commune en 2018 ; au sud, la voie rapide traverse des quartiers de pavillons et de jardins. Notre dératiseur commence donc chaque diagnostic en remontant le fil : la rivière, la cave, la cour ou la réserve qui a donné accès au bâtiment."
+    ]
+  },
+  "saisons": {
+    "titre": "Lagny-sur-Marne au fil des saisons : où les rongeurs se cachent",
+    "intro": "Le rat se reproduit toute l’année, mais l’eau, le froid et les fêtes de la ville déplacent ses cachettes. Voici le calendrier que nous suivons à Lagny-sur-Marne.",
+    "items": [
+      {
+        "t": "Hiver : la Marne monte, les rats aussi",
+        "x": "Les hautes eaux chassent les surmulots des berges vers les caves des maisons proches du quai Saint-Père. Dans le centre, caves et greniers restent plus doux que l’extérieur. C’est la saison des bruits dans les planchers : faites vérifier soupiraux et regards dès les premières traces."
+      },
+      {
+        "t": "Printemps : les jardins des coteaux se réveillent",
+        "x": "Les potagers reprennent, les composts se remplissent, les talus reverdissent. Les galeries apparaissent au pied des murets et sous les abris des quartiers sud. Une entrée fraîche à cette période précède une nouvelle portée : c’est le bon moment pour traiter."
+      },
+      {
+        "t": "Été : fêtes, quais et terrasses",
+        "x": "Fête de la Marne en juin, animations de l’été, pique-niques sur les berges, terrasses des restaurants : les restes de repas abondent. Les rats se montrent le soir près des corbeilles et des conteneurs. Les commerçants ont intérêt à vérifier leur plan de lutte avant la haute saison."
+      },
+      {
+        "t": "Automne : retour vers les maisons",
+        "x": "Quand les nuits fraîchissent, les rongeurs des jardins et des berges cherchent un abri : cave, garage, cellier, grenier. Le mulot s’invite lui aussi dans les maisons des coteaux à cette époque. Posez des bas de porte et grillagez les soupiraux avant l’hiver."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Rats à Lagny-sur-Marne : 5 erreurs qui font revenir les rongeurs",
+    "intro": "Dans une ville de caves reliées et de maisons mitoyennes, certaines erreurs coûtent cher. Voici celles que nos techniciens observent à Lagny, avec la bonne pratique en face.",
+    "items": [
+      {
+        "t": "Traiter sa cave sans parler aux voisins",
+        "x": "Dans le centre, les caves communiquent et les rongeurs passent d’une parcelle à l’autre. Un traitement isolé les fait simplement déménager chez le voisin, puis revenir. Prévenez les occupants mitoyens et le syndic : une intervention concertée tient plus longtemps."
+      },
+      {
+        "t": "Nourrir les oiseaux sur les quais",
+        "x": "Le pain jeté aux canards et aux pigeons le long de la Marne profite d’abord aux rats, qui sortent le soir pour le ramasser. Pourquoi le pain des canards finit chez les rats : voir [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats)."
+      },
+      {
+        "t": "Laisser du poison en vrac dans une cave",
+        "x": "Des granulés posés à même le sol exposent les enfants, les animaux et les autres occupants de l’immeuble. Le professionnel utilise des postes fermés à clé, placés sur le trajet du rongeur et répertoriés sur un plan."
+      },
+      {
+        "t": "Changer les pièges de place trop vite",
+        "x": "Le rat se méfie des objets nouveaux et laisse passer quelques jours avant d’y toucher. Déplacer le piège relance sa méfiance. Laissez le matériel où le technicien l’a posé jusqu’à la visite suivante ([mode de vie du rat](/blog/rat-mode-de-vie))."
+      },
+      {
+        "t": "Sceller un trou avant la fin de l’élimination",
+        "x": "Fermer un passage quand des rats sont encore dans le mur ou la cave les force à ronger ailleurs, parfois vers une pièce habitée. Une odeur peut suivre si l’un d’eux meurt dans la cloison. L’ordre reste : éliminer d’abord, reboucher ensuite."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Après le traitement : garder sa maison de Lagny-sur-Marne sans rongeurs",
+    "intro": "Les bons gestes ne sont pas les mêmes dans un immeuble ancien du centre, une maison des coteaux ou un commerce des rues commerçantes. Voici l’essentiel.",
+    "items": [
+      {
+        "t": "Dans un immeuble ancien du centre",
+        "x": "Portes de cave et de cour fermées, poubelles dans des bacs à couvercle, provisions en boîtes. Prévenez le syndic si un soupirail perd sa grille. Pendant l’année de garantie, toute crotte fraîche mérite d’être signalée."
+      },
+      {
+        "t": "Dans une maison des coteaux",
+        "x": "Composteur fermé, bois rangé loin des murs, fruits tombés ramassés, pied des haies dégagé. Vérifiez au printemps et à l’automne les grilles des aérations et le bas de la porte du garage."
+      },
+      {
+        "t": "Près des quais",
+        "x": "Clapet anti-retour sur les canalisations des maisons basses, grilles sur les soupiraux côté rivière, contrôle des caves après chaque montée des eaux. Ne laissez aucun sac de déchets dehors la nuit."
+      },
+      {
+        "t": "Dans un commerce ou un restaurant",
+        "x": "Réserve rangée sur étagères, à distance du sol et des murs, déchets sortis à chaque fermeture, bas de porte sur l’accès de livraison, classeur du plan de lutte tenu à jour avec plan des postes, fiches de passage et attestations."
+      },
+      {
+        "t": "Dans les écoles, bureaux et salles associatives de Lagny",
+        "x": "Aucune nourriture dans les tiroirs, corbeilles vidées chaque soir, goûters rangés dans des boîtes fermées. Une personne référente note les signalements, pour réagir avant qu’une colonie ne s’installe."
+      }
+    ]
+  },
+  "prix": "Le devis est gratuit et le prix vous est donné avant toute intervention, à partir d’une photo. À Lagny-sur-Marne, un appartement du centre ou des quartiers sud se traite dès 120 € TTC, contre les rats ou les souris. Pour une maison des coteaux, un ensemble de caves en copropriété ou un commerce de bouche, le montant dépend de la surface, du nombre de postes et du nombre de visites nécessaires. Intervenir un soir de semaine ou un jour férié à Lagny ne modifie pas ce montant.",
+  "cas": [
+    {
+      "t": "Un rat dans une cave du centre ancien",
+      "x": "Des crottes sur les marches, un carton rongé, une odeur d’urine : la cave sert de passage depuis la cave voisine. Notre dératiseur pose des postes verrouillés le long des murs, grillage le soupirail et bouche les joints creusés à la laine métallique. Il conseille au propriétaire de prévenir les occupants mitoyens pour traiter l’îlot."
+    },
+    {
+      "t": "Un commerce de bouche avant un contrôle d’hygiène",
+      "x": "La réserve en sous-sol d’un commerce de bouche montre des traces de souris. Nous passons hors des heures d’ouverture, plaçons des postes numérotés et des pièges près des stocks, puis remettons le plan de localisation, le registre et l’attestation, les pièces demandées lors d’une inspection."
+    },
+    {
+      "t": "Des rats remontés d’une rive de la Marne",
+      "x": "Après une montée des eaux, des surmulots apparaissent dans la cave d’une maison proche du quai. Nous vérifions le regard et la présence d’un clapet anti-retour, grillageons les soupiraux et posons des postes dans la cave. Le guide [un rat dans les toilettes](/blog/rat-dans-les-toilettes) détaille le rôle du clapet."
+    },
+    {
+      "t": "Un terrier sous la terrasse d’un pavillon des coteaux",
+      "x": "Une galerie s’ouvre sous la dalle, la terre est fraîche, des crottes apparaissent au garage. Le traitement de la galerie se fait sans raticide si des enfants ou un chien profitent du jardin ; nous fermons ensuite l’accès au sous-sol et grillageons les aérations."
+    },
+    {
+      "t": "Des grattements dans un mur mitoyen",
+      "x": "Le bruit court la nuit derrière une cloison ancienne et s’arrête au lever du jour. Le traitement commence par l’entrée, côté cave ou grenier ; nous posons ensuite des pièges sur le trajet et refermons les passages une fois les rongeurs éliminés. Voir [rat dans les murs](/blog/rat-dans-les-murs-cloisons)."
+    }
+  ],
+  "quiFait": [
+    "À Lagny-sur-Marne, **51,9 %** des ménages sont propriétaires (Insee). Dans un immeuble du centre, un rat dans la cave commune relève du **syndic** ; un appartement loué, du **bailleur**, que la **loi du 6 juillet 1989** (article 6) oblige à fournir un logement décent, exempt de nuisibles ; une maison des coteaux, de son propriétaire. Faites vos signalements par écrit, photos à l’appui, et gardez-en la trace.",
+    "Les rues, les quais et les espaces publics sont du ressort de la ville. La collecte des eaux usées est confiée en délégation par la communauté d’agglomération **Marne et Gondoire**, le syndicat de Marne-la-Vallée assurant le transport (Sispea, données 2025). Pour les bâtiments privés, c’est le **règlement sanitaire départemental de Seine-et-Marne** qui fixe les obligations d’hygiène des propriétaires et des gestionnaires ; notre entreprise de dératisation intervient à la demande de l’un ou de l’autre.",
+    "Nous travaillons aussi autour de Lagny : [Torcy](/deratisation/torcy), [Chelles](/deratisation/chelles) et [Bussy-Saint-Georges](/deratisation/bussy-saint-georges). La liste de nos communes : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne)."
+  ],
+  "faq": [
+    {
+      "q": "Combien coûte la dératisation d’un appartement à Lagny-sur-Marne ?",
+      "a": "À partir de **120 € TTC**, que vous ayez des rats ou des souris ([le détail de nos prix](/tarifs/deratisation)). Pour une maison des coteaux, une copropriété du centre ou un commerce, le prix dépend de la surface et du nombre de postes : nous l’établissons sur photo, en devis gratuit, avant de venir. Garantie 1 an."
+    },
+    {
+      "q": "Dans quel délai un technicien peut-il passer à Lagny ?",
+      "a": "Nous partons de Saint-Maurice, dans le Val-de-Marne, par l’A4, et intervenons sept jours sur sept, en général le jour même. Le soir, le week-end et les jours fériés sont facturés au même prix qu’en semaine. Le plus simple : une photo envoyée sur WhatsApp, et nous proposons un horaire."
+    },
+    {
+      "q": "Pourquoi des rats dans les caves du centre ancien de Lagny ?",
+      "a": "Le centre garde des maisons hautes, des caves, des cours et des murs mitoyens hérités de l’ancienne ville de foire. Les caves se touchent, les soupiraux s’ouvrent au ras de la rue et les joints de pierre se creusent : le rat circule d’une parcelle à l’autre. Notre traitement associe grilles, rebouchage et postes verrouillés."
+    },
+    {
+      "q": "Les maisons du quai Saint-Père sont-elles exposées aux rats de la Marne ?",
+      "a": "Oui, le surmulot vit sur les berges et remonte par les réseaux, surtout après une montée des eaux. Les maisons proches du quai ont intérêt à vérifier leurs regards, à installer un clapet anti-retour sur leurs canalisations et à grillager les soupiraux côté rivière."
+    },
+    {
+      "q": "Un rat noir peut-il vivre dans le grenier d’une maison ancienne ?",
+      "a": "Oui. Le rat noir grimpe très bien et s’installe dans les parties hautes : combles, greniers, dessous de toiture. Dans les maisons anciennes du centre de Lagny, on l’entend la nuit au-dessus des plafonds. Le dératiseur place les postes en hauteur, sur son trajet, et ferme les accès par la toiture ou les conduits."
+    },
+    {
+      "q": "Qui gère les égouts à Lagny-sur-Marne ?",
+      "a": "La communauté d’agglomération Marne et Gondoire, qui a confié la collecte des eaux usées en délégation, le syndicat de Marne-la-Vallée assurant le transport (Sispea, données 2025). Pour un rat qui sort d’un regard de rue, prévenez la mairie et le service d’assainissement de l’agglomération."
+    },
+    {
+      "q": "Un rat traverse la rue près de l’abbatiale : à qui le signaler ?",
+      "a": "Pour la voie publique, les quais et les squares, c’est la mairie. Si le rongeur entre dans votre immeuble, votre cave ou votre cour, il revient au syndic, au bailleur ou à vous, selon le cas, de faire intervenir un professionnel. Notez l’endroit exact et l’heure, une photo aide toujours."
+    },
+    {
+      "q": "Les rats d’une cave voisine peuvent-ils passer dans la mienne ?",
+      "a": "Dans le centre de Lagny, c’est un passage classique : les caves sont mitoyennes et les murs anciens laissent des passages. Prévenez vos voisins et votre syndic. Traiter l’îlot en même temps évite que la colonie se replie dans la cave non traitée, puis revienne chez vous."
+    },
+    {
+      "q": "Nourrir les canards sur les bords de Marne attire-t-il les rats ?",
+      "a": "Oui. Le pain et les graines jetés aux canards et aux pigeons tombent au sol, et les rats viennent les ramasser à la tombée du jour. Mieux vaut s’en abstenir le long des quais. Notre article [nourrir les oiseaux attire les rats](/blog/nourrir-oiseaux-pigeons-attire-rats) explique pourquoi."
+    },
+    {
+      "q": "Faut-il fermer mon restaurant du centre pendant la dératisation ?",
+      "a": "Non. Nous intervenons avant l’ouverture ou après la fermeture, posons des postes numérotés et des pièges hors de portée des clients et du personnel, puis tenons le registre des passages. Vous recevez un plan de localisation et une attestation, les pièces utiles lors d’un contrôle d’hygiène."
+    },
+    {
+      "q": "Rat, rat noir ou souris : qui s’est installé dans ma maison de Lagny ?",
+      "a": "Une crotte longue de 1 à 2 cm trahit un rat, un grain de quelques millimètres une souris. Des bruits dans le grenier orientent vers le rat noir, des traces à la cave vers le surmulot, des grains dans le placard de cuisine vers la souris. Une photo nous suffit ([rat ou souris](/blog/rat-ou-souris-comment-reconnaitre))."
+    },
+    {
+      "q": "Peut-on dératiser sans poison à Lagny-sur-Marne ?",
+      "a": "Oui : pièges mécaniques ou connectés et piège multicapture Ekomille, sans raticide ni biocide, puis rebouchage des accès. C’est la solution que nous proposons dans une cuisine où l’on veut éviter tout produit, près d’une école ou dans un jardin avec potager ([dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats))."
+    },
+    {
+      "q": "Mes animaux peuvent-ils rester à la maison pendant l’intervention ?",
+      "a": "Oui. Les appâts sont enfermés dans des postes fermés à clé, hors de portée de votre chien ou de votre chat, et nous vous indiquons où ils sont placés. Si votre animal descend à la cave ou court au jardin, nous pouvons travailler seulement avec des pièges et l’Ekomille."
+    },
+    {
+      "q": "Puis-je continuer à habiter mon logement pendant la dératisation ?",
+      "a": "Oui, vous n’avez pas à partir. Les postes sont verrouillés, les pièges placés derrière les meubles, à la cave ou au grenier. Le technicien vous montre leur emplacement pour que personne n’y touche entre deux visites, et revient les relever lors des contrôles prévus."
+    },
+    {
+      "q": "Combien de visites faut-il pour se débarrasser des rats ?",
+      "a": "Le traitement se fait en plusieurs passages : un pour le diagnostic et la pose, puis des contrôles jusqu’à ce que les rongeurs ne consomment plus rien. Dans un ensemble de caves reliées du centre, il en faut davantage que pour une souris isolée dans un studio. La méfiance du rat retarde aussi les premiers résultats."
+    },
+    {
+      "q": "Une colonie de rats peut-elle grandir vite dans une cave ?",
+      "a": "Oui. La Ville de Paris rappelle qu’une femelle surmulot devient féconde à 8 semaines et peut enchaîner 3 à 5 portées par an, sans saison de repos. Une cave tranquille avec de la nourriture à proximité suffit à une colonie ([la reproduction des rats](/blog/reproduction-des-rats))."
+    },
+    {
+      "q": "Je loue un appartement à Lagny : qui doit payer la dératisation ?",
+      "a": "En général, votre propriétaire. Depuis la loi du 6 juillet 1989 (article 6), il lui revient de remettre au locataire un logement décent et sans rongeurs. Envoyez-lui un courrier, photos datées jointes, et conservez une copie. Si les rongeurs viennent de la cave commune ou de la cour, le syndic doit aussi être informé."
+    },
+    {
+      "q": "Après des rats dans ma cave, faut-il désinfecter ?",
+      "a": "C’est conseillé si la cave sert de rangement ou de cellier : crottes, urine et nids laissent des souillures dans les recoins. Une fois la dératisation terminée, nous désinfectons, dès 150 € ([notre service de désinfection](/services/desinfection)). Vous pouvez ensuite y entreposer de nouveau vos affaires."
+    },
+    {
+      "q": "Venez-vous en urgence le dimanche à Lagny-sur-Marne ?",
+      "a": "Oui, sept jours sur sept, sans majoration le dimanche, le soir ou les jours fériés. Un rat dans une chambre ou dans la cuisine d’un restaurant ne peut pas attendre lundi : un appel ou une photo, et le dératiseur cale un passage à Lagny, en général le jour même. Véhicule discret possible sur simple demande."
+    },
+    {
+      "q": "Comment choisir une entreprise sérieuse pour dératiser à Lagny ?",
+      "a": "Dératiseur ou exterminateur, peu importe le nom : vérifiez que le technicien possède le Certibiocide, que le prix est annoncé avant le déplacement, que la garantie est écrite et qu’une attestation vous est remise. Évitez les intervenants qui donnent un tarif au téléphone puis le multiplient une fois chez vous ([arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles))."
+    }
+  ]
+}
