@@ -39,9 +39,9 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 05/12 oeufs-de-cafards-ootheques-reconnaitre (Œufs de cafards (oothèques) : les reconnaître)
 - [x] 06/12 cafards-salle-de-bain-canalisations (Cafards dans la salle de bain et les canalisations)
 - [x] 06/12 cafards-remedes-maison-acide-borique-bicarbonate (Cafards : remèdes maison (acide borique, bicarbonate) ce qui marche ou pas)
+- [x] 10/12 nid-guepes-ou-frelons-reconnaitre (Nid de guêpes ou de frelons : les reconnaître)
+- [x] 10/12 guepes-coffre-volet-roulant (Guêpes dans le coffre de volet roulant)
 ## À faire (priorité haute)
-- [ ] Nid de guêpes ou de frelons : les reconnaître
-- [ ] Guêpes dans le coffre de volet roulant
 - [ ] Frelon asiatique : la loi de 2025, qui prévenir
 - [ ] Puces au retour de vacances / logement vide
 - [ ] Piqûres : punaise de lit, puce ou moustique ?
