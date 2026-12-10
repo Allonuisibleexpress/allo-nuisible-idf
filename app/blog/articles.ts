@@ -40,6 +40,262 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+  // ── Blog quotidien (tâche planifiée) du 10/12/2026, second lot : 2 sujets de maquettes/outils/blog-a-faire.md.
+  // Faits vérifiés le 10/12 : loi n° 2025-237 et décret n° 2025-1377 (texte intégral sur AIDA, Ineris), communiqué du ministère de la Transition écologique
+  // du 16/09/2026 et PDF du plan national (ecologie.gouv.fr), MNHN (pages Lutte et Signaler), université du Kentucky Entfact-602, Wikipédia (Ctenocephalides felis, Cat flea, Flea).
+  {
+    slug: 'frelon-asiatique-loi-2025-qui-prevenir',
+    title: "Frelon asiatique : ce que change la loi de 2025, et qui prévenir quand vous trouvez un nid",
+    seoTitle: 'Frelon asiatique : la loi de 2025 et qui prévenir',
+    description: "Loi du 14 mars 2025, plan national publié en septembre 2026, plans des préfets : qui prévenir pour un nid de frelons asiatiques, qui paie, que faire.",
+    date: '2026-12-10',
+    category: 'Guêpes et frelons',
+    readMin: 13,
+    tldr: "La loi n° 2025-237 du 14 mars 2025 a créé dans le code de l'environnement (article L. 411-9-1) un plan national de lutte contre le frelon asiatique, décliné dans chaque département par un plan du préfet. Le plan national a été adopté par arrêté publié au Journal officiel le 16 septembre 2026 ; chaque département doit adopter le sien dans les six mois. Ce plan départemental organise le signalement des nids (possible par l'intermédiaire du maire), l'évaluation du danger et la destruction. En attendant, le Muséum national d'Histoire naturelle conseille de signaler un nid trouvé entre juin et novembre à l'organisme sanitaire local ou à la collectivité, et d'en informer la mairie. La loi ne prévoit pas de prise en charge des frais pour les particuliers : seules les pertes des apiculteurs sont indemnisées.",
+    service: { href: '/services/guepes-frelons', label: 'Destruction de nids de guêpes et de frelons, dès 89 €' },
+    photos: ['frelonsArbre', 'frelonsCombles'],
+    videos: [
+      { src: '/chantiers/frelons-asiatiques-nid-video.mp4', legende: 'Le nid de frelons asiatiques, filmé depuis le pied de l’arbre', banniere: true },
+    ],
+    blocks: [
+      { t: 'p', x: "Un ballon brun découvert en haut d'un platane, une boule beige sous l'abri de jardin, des frelons sombres qui guettent devant les ruches d'un voisin : depuis 2025, le **frelon asiatique** n'est plus seulement une affaire de jardiniers et d'apiculteurs, c'est un sujet de **loi**. Beaucoup de propriétaires se demandent désormais s'ils ont une **obligation de déclarer** un nid, **qui appeler**, et **qui paie** la destruction. Voici ce que disent réellement les textes, sans extrapoler, et ce qu'il faut faire concrètement en Île-de-France." },
+      { t: 'callout', tone: 'info', title: 'En bref', x: "**Loi n° 2025-237 du 14 mars 2025** : un **plan national** de lutte et un **plan par département**, arrêté par le **préfet**. Le plan national est **adopté depuis le 16 septembre 2026** ; les plans départementaux doivent suivre **dans les six mois**. Ce sont eux qui fixent **la procédure de signalement et de destruction**, et le signalement peut passer **par le maire**. La loi **n'a pas créé de prise en charge** des frais pour les particuliers. Dans tous les cas : on ne s'approche pas **à moins de 5 mètres** du nid." },
+
+      { t: 'h2', x: "La loi du 14 mars 2025 en 5 points clairs" },
+      { t: 'p', x: "Le texte est court : un **article unique**, publié au Journal officiel du **15 mars 2025**, qui insère deux articles dans le **code de l'environnement**, juste après l'article L. 411-9 consacré aux plans de lutte contre les espèces envahissantes. Son nom officiel dit tout : loi **visant à endiguer la prolifération du frelon asiatique et à préserver la filière apicole**." },
+      { t: 'ol', items: [
+        "**Un plan national** de lutte contre le **frelon asiatique à pattes jaunes** (article L. 411-9-1, I), établi par les ministres de l'agriculture et de l'environnement, avec les organismes sanitaires, les élus locaux, les associations de protection de l'environnement et des scientifiques.",
+        "**Une classification des départements** selon la pression du frelon et les dégâts causés aux ruchers et aux pollinisateurs sauvages.",
+        "**Des financements** identifiés (État, collectivités, acteurs économiques et sanitaires) pour l'information du public, la recherche et la lutte.",
+        "**Un plan départemental** élaboré par le **préfet** (article L. 411-9-1, II), qui organise l'évaluation du danger des nids déclarés pour la santé publique et pour les ruchers, ainsi que **la procédure de signalement et de destruction**.",
+        "**L'indemnisation des apiculteurs** (article L. 411-9-2) : leurs pertes économiques causées par le frelon sont indemnisées dans les conditions de l'article L. 361-3 du code rural.",
+      ] },
+      { t: 'p', x: "La loi demandait aussi d'examiner **l'opportunité** de reclasser le frelon parmi les **dangers sanitaires de deuxième catégorie** pour l'abeille domestique. Le Muséum national d'Histoire naturelle (**MNHN**) rappelle qu'il y avait déjà figuré **de 2012 à 2022** (arrêté du 26 décembre 2012), avant d'en être retiré par un arrêté du **3 mai 2022**." },
+      { t: 'img', src: '/blog/frelon-asiatique-adulte-gros-plan.jpg', alt: "Frelon asiatique à livrée sombre et anneau orangé posé sur une ombelle jaune, à côté d'une guêpe", legende: "Un **frelon asiatique à pattes jaunes** (au premier plan) : corps **brun noir**, un seul **anneau orangé**, bout des pattes **jaune**. Le MNHN le décrit comme la seule guêpe d'Europe à livrée aussi foncée.", credit: 'Tsaag Valren', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Vespa_velutina_nigrithorax,_Josselin,_France_05.jpg' },
+
+      { t: 'h2', x: "Le calendrier : où en est-on en décembre 2026 ?" },
+      { t: 'p', x: "Une loi de ce type ne s'applique pas du jour au lendemain : il lui faut un décret, puis un plan national, puis des plans départementaux. Voici les étapes vérifiées, dans l'ordre :" },
+      { t: 'table', head: ['Date', 'Texte ou étape', 'Ce que cela change'], rows: [
+        ['14 mars 2025 (JO du 15 mars)', 'Loi n° 2025-237', 'Crée le plan national, les plans départementaux et l’indemnisation des apiculteurs'],
+        ['29 décembre 2025 (JO du 30 décembre)', 'Décret n° 2025-1377', 'Plan national adopté par arrêté des deux ministres ; plans départementaux par arrêté du préfet'],
+        ['16 septembre 2026', 'Arrêté portant adoption du plan national, publié au JO', '3 axes, 4 niveaux de pression par département, 3 millions d’euros mobilisés en 2026'],
+        ['Dans les 6 mois suivants (vers mars 2027)', 'Plans départementaux', 'Procédure locale de signalement, d’évaluation du danger et de destruction des nids'],
+      ] },
+      { t: 'p', x: "Sources : loi et décret (texte publié au Journal officiel, reproduit par AIDA, Ineris), communiqué du ministère de la Transition écologique du 16 septembre 2026. Le décret précise aussi les avis à recueillir : le plan départemental est pris **après avis de deux instances régionales** (le conseil scientifique régional chargé du patrimoine écologique, ou **CSRPN**, et le conseil d'orientation de la politique sanitaire animale et végétale, ou **CROPSAV**), et il doit être **mis à jour dans les six mois** après toute modification du plan national." },
+      { t: 'p', x: "Concrètement, en décembre 2026, les **plans départementaux d'Île-de-France sont en cours d'élaboration** : renseignez-vous auprès de votre **mairie** ou de la **préfecture** de votre département pour connaître la procédure retenue chez vous." },
+
+      { t: 'h2', x: "Ce que prévoit le plan national publié en septembre 2026" },
+      { t: 'p', x: "Le ministère le dit sans détour : présent **dans tous les départements de l'Hexagone** depuis son introduction accidentelle **en 2004**, le frelon asiatique ne peut plus être éradiqué. Le plan vise donc à **limiter ses impacts**, autour de trois axes :" },
+      { t: 'ul', items: [
+        "**Recherche et connaissances** : impacts sur la biodiversité, l'agriculture et la santé humaine, méthodes de lutte plus efficaces et plus sélectives.",
+        "**Une lutte adaptée à la pression locale** : chaque département est classé selon **4 niveaux** (densité nulle ou très faible, faible, moyenne, forte), calculés à partir du **nombre de nids détectés**. Les signalements doivent être centralisés sur une plateforme unique, celle de l'**INPN** (l'inventaire national géré par le MNHN).",
+        "**Une gouvernance** nationale, déclinée dans chaque département sous l'autorité du préfet, avec un comité de pilotage et un bilan annuel.",
+      ] },
+      { t: 'h3', x: "La règle qui surprend : on ne détruit pas tous les nids partout" },
+      { t: 'p', x: "Le plan national hiérarchise les actions selon la densité. Là où le frelon est **rare**, on favorise la **destruction des nids**. Là où il est **très présent**, le plan demande de ne privilégier la destruction **que pour les nids qui présentent un danger pour le public** ou qui sont **proches de ruchers**, et de miser sur le **piégeage de printemps** et la protection des ruches. La raison est expliquée par le MNHN : une estimation publiée en 2020 évalue à environ **11,9 millions d'euros par an** les dépenses engagées en France pour détruire **30 à 40 % des nids**, un taux insuffisant pour faire baisser la population." },
+      { t: 'p', x: "Pour vous, la conséquence est simple : **un nid près d'une maison, d'une école, d'un passage ou d'une terrasse reste prioritaire**, quel que soit le niveau du département." },
+      { t: 'img', src: '/blog/nid-frelon-asiatique-arbre-loi.jpg', alt: "Nid de frelon asiatique ovale et beige suspendu dans les branches d'un arbre presque sans feuilles, sur fond de ciel bleu", legende: "Un **nid secondaire de frelon asiatique** dans un arbre : ovale, écailles beige et brun. Selon le plan national, la colonie quitte son nid primaire **dans environ 70 % des cas** pour s'installer plus haut, **souvent à plus de 10 m**.", credit: 'Fredciel', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Vespa_velutina_nid.jpg' },
+
+      { t: 'h2', x: "Vous trouvez un nid : qui prévenir, et quand ?" },
+      { t: 'p', x: "Tant que le plan de votre département n'est pas publié, la référence est la page **Signaler** du MNHN, qui distingue deux cas selon la **période** de l'observation." },
+      { t: 'table', head: ['Votre situation', 'Qui prévenir (selon le MNHN)', 'À savoir'], rows: [
+        ['Nid ou ouvrières observés entre juin et novembre, et vous voulez le faire détruire', 'L’organisme sanitaire local de lutte, une association ou la collectivité ; la mairie devrait être informée', 'Le futur plan départemental fixera la procédure ; la loi permet de passer par le maire'],
+        ['Observation à une autre période, ou nid sans danger que vous ne souhaitez pas faire détruire', 'Signalement sur l’application INPN Espèces, photo obligatoire', 'Le signalement sert au suivi scientifique de l’espèce'],
+        ['Nid près d’une porte, d’une fenêtre, d’une école ou d’un lieu de passage', 'Un désinsectiseur pour la destruction, et la mairie pour l’information', 'Ce sont les nids prioritaires du plan national'],
+        ['Piqûre au visage, à la gorge, ou signes d’allergie', 'Le 15 ou le 112', 'Voir les bons gestes plus bas'],
+      ] },
+      { t: 'p', x: "Le texte de loi précise que **le signalement peut être établi par l'intermédiaire du maire** de la commune où se trouve le nid, ou d'un conseiller municipal qu'il désigne. Dans la pratique, **appeler la mairie** est donc toujours un bon réflexe : elle sait si une procédure locale ou une aide existe déjà." },
+      { t: 'callout', tone: 'warn', title: "L'erreur qui peut coûter cher : s'approcher pour prendre la photo", x: "Le plan national indique que le frelon asiatique devient **agressif à moins de 5 mètres** de son nid. Photographiez **avec le zoom**, depuis le côté, sans passer sous le nid ni sur la trajectoire des insectes. Ne tirez pas dessus, ne l'arrosez pas, ne secouez pas la branche." },
+
+      { t: 'h2', x: "Qui paie la destruction d'un nid ?" },
+      { t: 'p', x: "C'est la question la plus fréquente, et la réponse tient en une phrase : **la loi de 2025 n'a pas créé de prise en charge nationale** de la destruction pour les particuliers. Le seul mécanisme d'indemnisation qu'elle prévoit vise les **pertes économiques des apiculteurs** (article L. 411-9-2)." },
+      { t: 'ul', items: [
+        "**Le plan national** prévoit une **cartographie des financements** et un plan de financement sur **6 ans**, pour l'État, les collectivités et les filières. Il ne fixe pas de remboursement aux particuliers.",
+        "**Les collectivités** peuvent décider d'aider leurs habitants : c'est un choix local. Demandez à votre **mairie** ou à votre **conseil départemental** si un dispositif existe.",
+        "**Les pouvoirs du préfet** : le MNHN rappelle que, pour une espèce exotique envahissante, le préfet peut **ordonner la destruction** de spécimens, y compris **sur une propriété privée** (article L. 411-8 du code de l'environnement), mais que ces règles ne précisent pas qui finance.",
+      ] },
+      { t: 'p', x: "Sans aide locale, la destruction reste donc à la charge de la personne qui la commande, en général le **propriétaire** ou l'**occupant** du terrain. Pour un logement loué, les règles de répartition entre bailleur et locataire sont expliquées dans [nuisibles en location et en copropriété : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)." },
+
+      { t: 'h2', x: "Ce que la réglementation interdit déjà (et depuis longtemps)" },
+      { t: 'p', x: "La loi de 2025 s'ajoute à un cadre plus ancien, rappelé par le MNHN :" },
+      { t: 'ul', items: [
+        "Depuis le **13 juillet 2016**, le frelon asiatique figure sur la **liste des espèces exotiques envahissantes préoccupantes pour l'Union européenne** (règlement d'exécution 2016/1141).",
+        "En France, l'arrêté du **14 février 2018** l'inscrit sur la liste nationale ; l'article **L. 411-6** du code de l'environnement interdit alors **l'introduction, la détention, le transport, la vente ou l'achat** de tout spécimen **vivant**. Pas question, donc, de déplacer un nid habité « un peu plus loin ».",
+        "Le **dioxyde de soufre**, parfois cité sur internet, **n'est pas autorisé** pour détruire un nid (MNHN).",
+      ] },
+
+      { t: 'h2', x: "Comment un nid doit être détruit : les bonnes pratiques officielles" },
+      { t: 'p', x: "Le plan national contient une **fiche technique** sur la destruction des nids. Ses principales règles :" },
+      { t: 'ul', items: [
+        "**Prioriser les nids qui présentent un risque pour le public.**",
+        "**Confier la destruction à un désinsectiseur** qui respecte les bonnes pratiques et évite les produits toxiques pour l'environnement et la santé.",
+        "**Intervenir le soir ou tôt le matin** : le MNHN explique que le frelon asiatique est **diurne** et rentre au nid à la tombée de la nuit, ce qui permet d'éliminer presque toute la colonie. Une destruction en pleine journée laisse des frelons dehors, qui reconstruisent ailleurs et restent **énervés plusieurs jours**.",
+        "**Nids en hauteur** : injection dans le nid à l'aide d'une **perche télescopique** (ou d'un drone). Le **tir au paintball** est à **proscrire**, sauf impasse technique, et la **perméthrine** aussi.",
+        "**Après le 15 novembre environ** (date indicative), détruire un nid **n'a plus d'utilité** : les futures reines l'ont quitté, et les nids **ne sont jamais réoccupés**.",
+      ] },
+      { t: 'img', src: '/blog/nid-primaire-frelon-asiatique.jpg', alt: "Petit nid primaire de frelon asiatique, rond et beige, de la taille d'une orange, fixé sous un rebord", legende: "Un **nid primaire** au printemps : il est souvent **abrité, à moins de 5 m de haut**, contre un bâtiment ou dans un buisson (plan national). C'est le plus simple à traiter, avec la reine fondatrice dedans.", credit: 'APictche', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Forest-Montiers,_nid_primaire_de_Frelon_asiatique.jpg' },
+      { t: 'p', x: "Un nid découvert en décembre, dans un arbre dénudé, ne demande donc en général **aucune intervention urgente**. Tous les détails sont dans [nid de frelon en hiver : faut-il le détruire ?](/blog/nid-de-frelon-en-hiver), et pour être sûr de l'espèce : [nid de guêpes ou de frelons, les 6 indices pour les reconnaître](/blog/nid-guepes-ou-frelons-reconnaitre)." },
+
+      { t: 'h2', x: "La vérité sur les pièges à frelons au jardin" },
+      { t: 'p', x: "Chaque printemps, les bouteilles coupées remplies de bière fleurissent dans les jardins. Le MNHN est très clair : les pièges de type **bouteille coupée en deux** ou **cloche** sont **à proscrire**, parce qu'ils capturent surtout d'**autres insectes**. Il précise aussi qu'**aucun piège n'est réellement sélectif** et que l'efficacité du piégeage des reines fondatrices **en dehors des ruchers** n'est **pas démontrée** : une colonie produit environ **500 futures reines** (plan national), et en tuer quelques-unes laisse la place aux autres." },
+      { t: 'p', x: "Le plan national réserve le **piégeage de printemps** aux zones de densité moyenne ou forte, autour des **ruchers** touchés, avec des pièges **sélectifs**, posés **2 mois au maximum** autour du pic de mi-avril, et **contrôlés** régulièrement pour libérer les autres insectes. Ce n'est pas un geste à faire « au cas où » dans un jardin de ville." },
+      { t: 'img', src: '/blog/piege-frelons-bouteille.jpg', alt: "Piège artisanal fait d'une bouteille en plastique remplie de liquide vert, suspendue à un grillage", legende: "Un **piège bouteille** suspendu à un grillage. Le MNHN déconseille ces pièges peu sélectifs, qui tuent surtout **d'autres insectes**, dont des pollinisateurs.", credit: 'Abrahami', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Piege-frelons.JPG' },
+
+      { t: 'h2', x: "Piqûre de frelon asiatique : les chiffres du plan national" },
+      { t: 'ul', items: [
+        "Le frelon asiatique injecte **autant de venin qu'une abeille** (environ **15 µL**) ; sa piqûre **n'est pas plus dangereuse** que celle d'une guêpe ou d'un frelon européen.",
+        "Le danger vient du **nombre** : un risque mortel existerait chez l'adulte **à partir d'une cinquantaine de piqûres**, et il est aggravé en cas de piqûre dans la bouche ou la gorge.",
+        "Environ **3 % de la population** serait **allergique** à son venin.",
+        "En France, on estime **entre 10 et 20 décès par an** liés aux piqûres d'hyménoptères, **toutes espèces confondues**.",
+      ] },
+      { t: 'p', x: "En cas de piqûre dans la bouche ou la gorge, de piqûres multiples ou de signes d'allergie (gonflement du visage, malaise), appelez le **15 ou le 112**. Les gestes à faire en attendant sont détaillés dans [piqûre de guêpe ou de frelon : que faire ?](/blog/piqure-guepe-frelon-que-faire)." },
+
+      { t: 'h2', x: "Urgence nid de frelons en Île-de-France : notre intervention" },
+      { t: 'p', x: "Notre **société de destruction de nids de guêpes et de frelons** applique les bonnes pratiques décrites ci-dessus. Le technicien commence par **identifier l'espèce**, évalue le risque pour les occupants et le voisinage, puis réalise le **traitement** par injection **dans l'entrée du nid**, à la **perche télescopique**, sans percer l'enveloppe. Le nid est **décroché quand il est accessible**. Pour les nids très hauts, nous travaillons à la nacelle, comme sur ce [nid de frelons asiatiques à 12 mètres à Champigny-sur-Marne](/blog/nid-frelons-asiatiques-12-metres-nacelle-champigny-sur-marne)." },
+      { t: 'p', x: "Après chaque intervention, nous laissons un **compte rendu** (espèce, emplacement, date, produit employé) : un document utile si votre commune ou votre département vous demande de déclarer le nid traité. Le portrait complet de l'espèce est dans [frelon asiatique : tout savoir](/blog/frelon-asiatique-tout-savoir), et le Baromètre des nuisibles résume son arrivée et sa loi : [le thème frelon asiatique du Baromètre 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#frelons)." },
+      { t: 'img', src: '/blog/nid-frelon-asiatique-2.jpg', alt: "Nid de frelon asiatique brun caché dans les branches nues d'un grand arbre en hiver", legende: "Un nid de frelon asiatique **découvert en hiver**, quand les feuilles sont tombées. À cette saison, la colonie est en fin de vie : le plan national juge la destruction **inutile après la mi-novembre**.", credit: 'Tsaag Valren', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Nid_de_frelon_asiatique.jpg' },
+
+      { t: 'h2', x: "Prix et garantie" },
+      { t: 'p', x: "La destruction d'un nid de guêpes ou de frelons commence **dès 89 € TTC** pour un nid accessible, avec une **intervention souvent dans l'heure** en Île-de-France, 7j/7. Les nids en grande hauteur, dans un arbre ou dans le bâti font l'objet d'un **devis gratuit**. Chaque intervention contre les guêpes et les frelons est **garantie 3 mois**. Le détail est sur [le prix d'une destruction de nid de guêpes ou de frelons](/tarifs/guepes-frelons)." },
+    ],
+    faq: [
+      { q: "Que dit la loi de 2025 sur le frelon asiatique ?", a: "La loi n° 2025-237 du 14 mars 2025 crée un plan national de lutte contre le frelon asiatique, décliné dans chaque département par un plan du préfet, qui organise le signalement, l'évaluation du danger et la destruction des nids. Elle prévoit aussi l'indemnisation des pertes des apiculteurs." },
+      { q: "Est-on obligé de déclarer un nid de frelons asiatiques ?", a: "La loi ne crée pas d'obligation générale de déclaration pour les particuliers : c'est le plan départemental qui fixe la procédure de signalement. Le MNHN indique que, dans certains départements, la destruction peut être obligatoire, et conseille d'informer la mairie. Renseignez-vous auprès de votre commune." },
+      { q: "Qui prévenir quand on trouve un nid de frelons asiatiques ?", a: "Entre juin et novembre, le MNHN conseille de le signaler à l'organisme sanitaire local, à une association ou à la collectivité, et d'en informer la mairie. Le reste de l'année, ou pour un nid sans danger, le signalement se fait sur l'application INPN Espèces avec une photo." },
+      { q: "La mairie paie-t-elle la destruction d'un nid de frelons ?", a: "Pas obligatoirement : la loi de 2025 ne prévoit pas de prise en charge pour les particuliers. Certaines communes ou départements peuvent décider d'une aide : c'est un choix local, à vérifier auprès de votre mairie." },
+      { q: "Le plan national contre le frelon asiatique est-il en vigueur ?", a: "Oui. L'arrêté portant adoption du plan national a été publié au Journal officiel le 16 septembre 2026. Chaque département doit adopter son plan dans les six mois, sous l'autorité du préfet." },
+      { q: "Quand faut-il détruire un nid de frelons asiatiques ?", a: "Du printemps à l'automne, en priorité pour les nids proches des habitations ou des lieux de passage. Le plan national juge la destruction inutile après le départ des futures reines, vers le 15 novembre (date indicative), et le MNHN conseille d'intervenir le soir ou tôt le matin." },
+      { q: "Peut-on détruire soi-même un nid de frelons asiatiques ?", a: "C'est déconseillé : le frelon asiatique devient agressif à moins de 5 m de son nid (plan national) et une destruction ratée laisse des frelons énervés plusieurs jours (MNHN). Le plan national recommande de confier la destruction à un désinsectiseur respectant les bonnes pratiques." },
+      { q: "Les pièges à frelons en bouteille sont-ils utiles ?", a: "Le MNHN demande de proscrire les pièges bouteille et cloche, qui tuent surtout d'autres insectes. Le plan national réserve le piégeage de printemps aux abords des ruchers touchés, avec des pièges sélectifs, contrôlés régulièrement, pendant 2 mois au maximum." },
+      { q: "La piqûre du frelon asiatique est-elle plus dangereuse ?", a: "Non. Selon le plan national, il injecte autant de venin qu'une abeille et sa piqûre n'est pas plus dangereuse que celle des autres guêpes et frelons. Le risque vient des piqûres multiples et des allergies, qui toucheraient environ 3 % de la population." },
+      { q: "Peut-on déplacer un nid de frelons asiatiques ?", a: "Non. Espèce exotique envahissante, le frelon asiatique est soumis à l'article L. 411-6 du code de l'environnement, qui interdit notamment le transport et la détention de spécimens vivants. Un nid habité doit être détruit, pas déplacé." },
+      { q: "Les apiculteurs sont-ils indemnisés ?", a: "Oui : l'article L. 411-9-2 du code de l'environnement, créé par la loi de 2025, prévoit que leurs pertes économiques causées par le frelon asiatique sont indemnisées dans les conditions de l'article L. 361-3 du code rural et de la pêche maritime." },
+      { q: "Combien coûte la destruction d'un nid de frelons asiatiques ?", a: "Dès 89 € TTC pour un nid accessible, avec une intervention souvent dans l'heure en Île-de-France. Devis gratuit pour un nid en grande hauteur ou dans le bâti. Garantie 3 mois sur chaque intervention contre les guêpes et les frelons." },
+    ],
+    sources: [
+      { label: 'Loi n° 2025-237 du 14 mars 2025 visant à endiguer la prolifération du frelon asiatique et à préserver la filière apicole (Légifrance, lien ELI)', url: 'https://www.legifrance.gouv.fr/eli/loi/2025/3/14/TECX2410458L/jo/texte' },
+      { label: 'Loi n° 2025-237 du 14 mars 2025, texte intégral (AIDA, Ineris)', url: 'https://aida.ineris.fr/reglementation/loi-ndeg-2025-237-140325-visant-a-endiguer-proliferation-frelon-asiatique-a' },
+      { label: 'Décret n° 2025-1377 du 29 décembre 2025 précisant les modalités d’adoption du plan national et des plans départementaux (AIDA, Ineris)', url: 'https://aida.ineris.fr/reglementation/decret-ndeg-2025-1377-291225-precisant-modalites-dadoption-plan-national-plans' },
+      { label: 'Ministère de la Transition écologique, adoption du plan national de lutte contre le frelon à pattes jaunes (16 septembre 2026)', url: 'https://www.ecologie.gouv.fr/presse/lutte-contre-frelon-pattes-jaunes-adoption-du-plan-national-renforcer-coordonner-lutte' },
+      { label: 'Plan national de lutte contre le frelon asiatique à pattes jaunes (PDF, ecologie.gouv.fr)', url: 'https://www.ecologie.gouv.fr/sites/default/files/documents/26193_PN.frelon-asiatique_BATweb_0.pdf' },
+      { label: 'Muséum national d’Histoire naturelle (MNHN), Le frelon asiatique : Lutte (réglementation, recommandations)', url: 'https://frelonasiatique.mnhn.fr/lutte/' },
+      { label: 'Muséum national d’Histoire naturelle (MNHN), Le frelon asiatique : Signaler', url: 'https://frelonasiatique.mnhn.fr/signaler-informations/' },
+    ],
+    cta: { title: 'Un nid de frelons asiatiques chez vous ?', text: "Identification de l'espèce, traitement à la perche dans l'entrée du nid, retrait quand il est accessible, compte rendu remis après l'intervention. Dès 89 € TTC, devis gratuit, intervention souvent dans l'heure, garantie 3 mois, 7j/7 à Paris et en Île-de-France." },
+  },
+  {
+    slug: 'puces-retour-de-vacances-logement-vide',
+    title: "Puces au retour de vacances ou dans un logement resté vide : pourquoi elles surgissent d'un coup, et les 7 gestes qui marchent",
+    seoTitle: 'Puces au retour de vacances : 7 gestes qui marchent',
+    description: "Des puces partout en rentrant de vacances ou en emménageant ? Les cocons attendaient votre retour. Pourquoi, que faire dans les 48 h, comment l'éviter.",
+    date: '2026-12-10',
+    category: 'Puces',
+    readMin: 12,
+    tldr: "Si des puces surgissent au retour de vacances ou à l'arrivée dans un logement resté vide, ce sont des puces qui attendaient dans leur cocon. La puce adulte peut rester enfermée dans son cocon tant qu'aucun hôte ne passe ; elle en sort quand elle détecte la chaleur, la pression, le dioxyde de carbone ou les vibrations (Wikipédia). L'université du Kentucky précise que la sortie peut être retardée quand un logement infesté devient vacant, et que le cocon résiste aux insecticides. La solution : aspirer chaque jour pour les faire sortir, laver le linge et le couchage de l'animal, faire traiter l'animal chez le vétérinaire et faire traiter le logement, puis continuer à aspirer pendant quelques semaines.",
+    service: { href: '/services/puces', label: 'Traitement contre les puces, dès 120 €' },
+    blocks: [
+      { t: 'p', x: "Deux semaines de vacances, une maison fermée, et au retour, en posant les valises, des **dizaines de petites bêtes noires** qui sautent sur les chaussettes et des **piqûres aux chevilles** dès le premier soir. Même scénario quand on **emménage** dans un appartement resté vide quelques semaines, ou quand on rouvre une **maison de campagne** au printemps. Ce n'est ni une coïncidence ni une invasion venue de dehors : ces puces étaient **déjà là**, enfermées dans leur cocon, et c'est **votre retour** qui les a réveillées. Voici comment ça marche, et comment s'en débarrasser sans perdre de temps." },
+      { t: 'callout', tone: 'info', title: 'En bref', x: "Les puces vivent **surtout dans le logement**, pas sur l'animal : environ **95 %** de la population s'y trouve sous forme d'œufs, de larves et de cocons (Wikipédia). Dans son cocon, la puce adulte **attend un hôte**. La **chaleur**, la **pression**, le **CO2** de la respiration et les **vibrations** des pas déclenchent une **sortie massive**. Au retour : **aspirer chaque jour**, **laver** à chaud, **traiter l'animal** chez le vétérinaire, **faire traiter le logement**, puis **continuer à aspirer** quelques semaines." },
+
+      { t: 'h2', x: "Pourquoi les puces « explosent » au retour de vacances" },
+      { t: 'p', x: "Tout se joue au stade du **cocon**. La larve de puce, cachée dans le tapis ou une fente du parquet, tisse un **cocon de soie** d'environ **5 mm** (Wikipédia, Ctenocephalides felis), qui se couvre de poussière, de poils et de débris et devient presque invisible. À l'intérieur, elle se transforme en **adulte**. Mais l'adulte **ne sort pas forcément** : il peut rester enfermé, en attente, tant qu'aucun hôte ne passe à proximité." },
+      { t: 'p', x: "Les déclencheurs de la sortie sont bien connus : la **chaleur** d'un corps, la **pression** mécanique, la **hausse du dioxyde de carbone** (celui que nous expirons) et les **vibrations**, y compris les sons (Wikipédia, Flea). L'encyclopédie résume le phénomène en une phrase : un grand nombre de puces prêtes à sortir peuvent se trouver dans un environnement qui **semble indemne**, et **l'arrivée d'un hôte peut déclencher une sortie massive**." },
+      { t: 'p', x: "L'université du Kentucky le confirme pour les logements : les puces restent en général **1 à 4 semaines** dans leur cocon, mais leur sortie peut être **retardée** quand les conditions deviennent défavorables, **par exemple quand un logement infesté devient vacant**. Pendant vos vacances, il n'y avait plus personne pour les réveiller : elles se sont accumulées, puis sont toutes sorties **en même temps**, le jour de votre retour. Une fois dehors, la nouvelle puce saute sur un hôte **en quelques secondes** et commence à se nourrir **en quelques minutes** (Wikipédia, Cat flea)." },
+      { t: 'img', src: '/blog/cocons-puces-plinthe.jpg', alt: "Cocons de puces couverts de poussière sur une moquette le long d'une plinthe, à côté d'une règle graduée", legende: "Des **cocons de puces** sur une moquette, **le long d'une plinthe** (règle graduée en mm). Couverts de poussière, ils passent inaperçus : c'est là que les puces attendent votre retour.", credit: 'Auguste Le Roux', licence: 'CC BY 3.0', page: 'https://commons.wikimedia.org/wiki/File:Ctenocephalides_felis,_cocons_le_long_d%27une_plinthe.JPG' },
+
+      { t: 'h2', x: "Les 4 situations où ça arrive le plus" },
+      { t: 'table', head: ['Situation', 'D’où viennent les puces', 'Le piège'], rows: [
+        ['Retour de vacances avec votre chien ou votre chat', 'Une infestation déjà installée avant le départ : œufs et larves ont eu le temps de devenir des cocons', 'Les puces adultes sur l’animal étaient peu nombreuses, on ne les avait pas remarquées'],
+        ['Retour de vacances, animal laissé en pension ou en garde', 'L’animal a pu attraper des puces en pension ou au toilettage (université du Kentucky), ou en rapporter à la maison', 'On accuse le logement alors que tout est parti de l’animal'],
+        ['Emménagement dans un logement resté vide', 'L’animal de l’ancien occupant : les cocons sont restés dans les sols', 'Les meubles et les tapis posés par-dessus compliquent le traitement'],
+        ['Réouverture d’une maison de campagne ou d’une location saisonnière', 'Un animal de la saison précédente, ou un animal errant ou sauvage installé dans les combles, sous le plancher ou dans une dépendance', 'L’infestation est découverte par les premiers occupants qui arrivent'],
+      ] },
+      { t: 'p', x: "L'université du Kentucky rappelle que, **sans animal domestique**, les puces viennent souvent d'un **animal sauvage ou errant** installé dans le grenier, la cheminée ou sous la maison. Dans ce cas, il faut d'abord **faire partir l'animal**, puis traiter le logement. Ce cas est détaillé dans [puces dans la maison sans animal : d'où viennent-elles ?](/blog/puces-maison-sans-animal)." },
+
+      { t: 'h2', x: "Puces ou autre chose ? Les 3 vérifications de la première soirée" },
+      { t: 'ol', items: [
+        "**Le test des chaussettes blanches.** L'université du Kentucky le recommande : marchez dans chaque pièce avec des **chaussettes blanches remontées haut** sur la jambe. Les puces sautent dessus et se voient très bien sur le fond blanc. Faites le test en priorité là où l'animal dort et le long des murs.",
+        "**Les piqûres.** Les puces sautent à environ **15 cm de haut** (université du Kentucky ; jusqu'à 18 cm selon Wikipédia) : leurs piqûres se concentrent donc souvent sur les **chevilles et le bas des jambes**, chez une personne debout ou qui marche. Elles forment de petits boutons qui démangent, avec un point central (Wikipédia).",
+        "**Le pelage de l'animal.** Écartez les poils au niveau du dos et de la base de la queue : des **grains noirs comme du poivre moulu**, ce sont des **excréments de puces**, faits de sang digéré (université du Kentucky).",
+      ] },
+      { t: 'img', src: '/puces/puce-du-chat.jpg', alt: "Puce du chat Ctenocephalides felis vue de profil, corps brun aplati sur les côtés", legende: "La **puce du chat**, de loin la plus fréquente dans les logements, chiens compris : 1 à 3 mm, corps **aplati sur les côtés**, pattes arrière taillées pour **sauter**.", credit: 'Erturac', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Flea.JPG' },
+      { t: 'p', x: "Si les piqûres apparaissent plutôt **la nuit**, **en ligne** sur les bras, le cou ou le dos, et que personne n'a vu de petite bête sauter, pensez aussi aux punaises de lit : [punaises de lit, à quoi ça ressemble](/blog/punaise-de-lit-a-quoi-ca-ressemble)." },
+
+      { t: 'h2', x: "Les 7 gestes qui marchent dans les 48 premières heures" },
+      { t: 'ol', items: [
+        "**Aspirez partout, tous les jours.** C'est le geste n° 1 selon l'université du Kentucky : l'aspirateur enlève une partie des œufs, des larves et des cocons, et ses **vibrations font sortir les puces** de leur cocon plus vite. Insistez sur les endroits où dort l'animal, le **long des plinthes**, sous les meubles, les coussins, les lits et les petits tapis.",
+        "**Videz le sac ou le bac aussitôt**, enfermé dans un sac poubelle fermé, **dans une poubelle extérieure**.",
+        "**Lavez à chaud** le couchage de l'animal, les plaids, les housses de coussins et le linge qui a traîné au sol.",
+        "**Emmenez l'animal chez le vétérinaire.** Les produits récents tuent les puces adultes **dans les 24 heures** après qu'elles ont sauté sur lui, ce qui les empêche de pondre (université du Kentucky). **Ne traitez jamais l'animal** avec un produit prévu pour les sols ou les tapis.",
+        "**Dégagez les sols** : jouets, vêtements, objets rangés sous les lits et au fond des placards. Le traitement doit atteindre toutes les zones.",
+        "**Oubliez les fumigènes.** L'université du Kentucky les juge **rarement efficaces** contre les puces : le produit part vers le haut et n'atteint pas les cachettes des larves. Ils sont en plus **inflammables** près d'une flamme.",
+        "**Faites traiter le logement** si l'infestation est forte ou si les piqûres continuent : c'est ce qui accélère le plus la fin du problème.",
+      ] },
+      { t: 'img', src: '/puces/chat-panier.jpg', alt: "Chat endormi dans son panier", legende: "Le **couchage de l'animal** concentre les œufs, les larves et les cocons : c'est **le premier endroit à laver** et à aspirer, puis à traiter.", credit: 'JW2009', licence: 'CC BY 4.0', page: 'https://commons.wikimedia.org/wiki/File:A_cat_sleeping_in_a_cat_bed.jpg' },
+
+      { t: 'h2', x: "L'erreur qui fait durer l'infestation : traiter puis arrêter d'aspirer" },
+      { t: 'p', x: "Le **cocon est imperméable aux insecticides**, rappelle l'université du Kentucky. Un traitement, même bien fait, ne tue donc pas les puces encore enfermées : elles sortent **dans les jours et les semaines qui suivent**, et c'est en traversant les surfaces traitées qu'elles meurent. La même source prévient qu'il faut **s'attendre à voir quelques puces pendant quelques semaines** après un traitement : ce sont de **nouvelles sorties**, pas un échec." },
+      { t: 'p', x: "Le bon réflexe est donc de **continuer à aspirer** chaque jour après le traitement, pour forcer les dernières puces à sortir. Ce n'est que si des puces adultes sont **encore visibles au-delà de 4 semaines** qu'un **nouveau passage** est à envisager (université du Kentucky). Wikipédia rappelle aussi qu'aucun traitement n'est efficace à 100 % sur tous les stades : il faut parfois le **répéter** pour éliminer les puces issues des formes qui ont survécu." },
+      { t: 'img', src: '/blog/cocon-nymphe-puce.jpg', alt: "Cocon de puce ouvert au microscope montrant la nymphe blanchâtre à l'intérieur et une ancienne peau de larve", legende: "Un **cocon ouvert** au microscope : la **nymphe** à l'intérieur, et l'ancienne peau de la larve (exuvie). Tant qu'elle est dans son cocon, la future puce est **à l'abri des insecticides**.", credit: 'Auguste Le Roux', licence: 'CC BY 3.0', page: 'https://commons.wikimedia.org/wiki/File:Ctenocephalides_felis._cocon_et_nymphe..JPG' },
+
+      { t: 'h2', x: "Combien de temps les puces peuvent-elles attendre ?" },
+      { t: 'p', x: "Tout dépend de la **température** et de l'**humidité**. Les chiffres publiés pour la puce du chat donnent une idée de la vitesse du cycle :" },
+      { t: 'table', head: ['Étape', 'Durée observée', 'Source'], rows: [
+        ['Ponte', 'Environ 25 œufs par jour (40 à 50 selon l’université du Kentucky), qui tombent de l’animal', 'Wikipédia, université du Kentucky'],
+        ['Éclosion des œufs', '6 jours à 13 °C, 32 heures seulement à 32 °C', 'Wikipédia (Ctenocephalides felis)'],
+        ['Stades de larve', 'Environ 15 jours à 15-20 °C', 'Wikipédia (Ctenocephalides felis)'],
+        ['Du cocon aux premières sorties', 'Environ 20 jours à 15-20 °C', 'Wikipédia (Ctenocephalides felis)'],
+        ['Séjour dans le cocon', '1 à 4 semaines en général, plus si le logement devient vacant', 'Université du Kentucky'],
+        ['Cycle complet', 'De 12 à 174 jours selon la température et l’humidité', 'Wikipédia (Ctenocephalides felis)'],
+      ] },
+      { t: 'p', x: "Deux enseignements pour vous. D'abord, **quelques semaines d'absence** suffisent largement pour qu'une petite infestation de départ se transforme en « tapis » de cocons prêts à éclore. Ensuite, les **larves craignent le froid** : elles meurent à des températures **proches du gel** (Wikipédia, Cat flea). Un logement chauffé leur convient au contraire très bien, toute l'année. Le cycle complet, stade par stade, est expliqué dans [le cycle de vie de la puce](/blog/cycle-de-vie-puce)." },
+      { t: 'img', src: '/blog/cocon-ouvert-puce.jpg', alt: "Cocon de puce vide vu au microscope, fait de soie et de fibres, avec les anciennes peaux de la nymphe et de la larve", legende: "Un **cocon vide** après la sortie de la puce : on y voit les **deux anciennes peaux** (larve et nymphe). Un cocon vide signifie qu'une puce adulte est sortie.", credit: 'Auguste Le Roux', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Ctenocephalides_felis,_cocon_ouvert..JPG' },
+
+      { t: 'h2', x: "5 astuces pour ne plus jamais rentrer dans une maison pleine de puces" },
+      { t: 'ul', items: [
+        "**Traitez l'animal avant de partir**, et gardez un traitement préventif régulier : l'université du Kentucky le présente comme **le meilleur moyen d'éviter** une nouvelle infestation, parce que les puces attrapées sont tuées **avant de pondre**.",
+        "**Avant une pension ou un toilettage**, vérifiez que la protection de l'animal est à jour : ce sont des lieux où il peut attraper des puces (université du Kentucky).",
+        "**Aspirez à fond et lavez son couchage la veille du départ.** Moins il reste d'œufs et de larves, moins il y aura de cocons au retour.",
+        "**Au retour, faites le test des chaussettes blanches** avant de vous installer, surtout là où dort l'animal.",
+        "**Avant d'emménager**, faites ce même test dans le logement **encore vide** : traiter des sols nus est plus simple et plus efficace que traiter sous les meubles.",
+      ] },
+
+      { t: 'h2', x: "Location, logement vide, maison de vacances : qui paie ?" },
+      { t: 'p', x: "Si vous découvrez des puces **en entrant dans un logement loué**, prévenez le bailleur **sans attendre**, photos et date à l'appui. La loi impose au propriétaire de remettre un logement décent, **exempt de toute infestation d'espèces nuisibles et parasites**. Les règles, les cas particuliers (meublé, copropriété) et un modèle de courrier sont réunis dans [nuisibles en location et en copropriété : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie). Si c'est **votre propre animal** qui a ramené les puces, le traitement est en revanche à votre charge." },
+
+      { t: 'h2', x: "Les puces sont-elles dangereuses ?" },
+      { t: 'p', x: "Surtout **gênantes**, mais pas anodines. L'université du Kentucky rappelle que les piqûres provoquent des **démangeaisons intenses**, qu'un animal sensible peut avoir besoin de soins vétérinaires, et que les puces peuvent transmettre des **vers (ténias)** et des **infections bactériennes**. Selon Wikipédia, la puce du chat peut notamment transmettre des bactéries du genre **Bartonella** et le **ténia du chien**, qu'un animal ou une personne peut attraper en **avalant une puce**. Une infestation massive peut même provoquer une **anémie** chez les jeunes animaux. Pour le reste, consultez votre médecin en cas de réaction importante aux piqûres." },
+      { t: 'img', src: '/blog/excrements-de-puces.jpg', alt: "Excréments de puces vus au microscope, en forme de virgules sombres", legende: "Des **excréments de puces** vus de très près : des grains sombres en virgule, faits de **sang digéré**. À l'œil nu, ils ressemblent à du **poivre moulu** dans le pelage ou le couchage.", credit: 'Auguste Le Roux', licence: 'CC BY 3.0', page: 'https://commons.wikimedia.org/wiki/File:Ctenocephalides_felis_excr%C3%A9ments.jpg' },
+
+      { t: 'h2', x: "Urgence puces : notre traitement en Île-de-France" },
+      { t: 'p', x: "Notre **société de traitement contre les puces** intervient à Paris et en Île-de-France. Le technicien repère d'abord les zones de développement (couchage de l'animal, tapis, moquettes, fentes de parquet, plinthes, canapés), puis réalise le **traitement des sols et des textiles** avec un produit qui agit sur les **adultes** et un régulateur de croissance qui bloque le développement des **œufs et des larves**, la combinaison recommandée par l'université du Kentucky. Il vous laisse les consignes pour la suite : rester hors des surfaces traitées jusqu'à ce qu'elles soient sèches, aspirer chaque jour, faire traiter l'animal chez le vétérinaire en même temps. Toutes les étapes sont décrites sur notre page [traitement contre les puces](/services/puces), et les bases sont dans [puces : tout savoir](/blog/puces-tout-savoir)." },
+
+      { t: 'h2', x: "Prix et garantie" },
+      { t: 'p', x: "Le traitement contre les puces commence **dès 120 € TTC**, avec un **devis gratuit** pour les grandes surfaces ou les infestations importantes. Chaque intervention est **garantie 1 an**. Le détail est sur [le prix d'un traitement contre les puces](/tarifs/puces). Les chiffres sourcés sur les nuisibles en Île-de-France sont réunis dans le [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026)." },
+    ],
+    faq: [
+      { q: "Pourquoi y a-t-il des puces quand je rentre de vacances ?", a: "Parce que des puces attendaient dans leur cocon. La puce adulte peut y rester enfermée tant qu'aucun hôte ne passe, puis sortir d'un coup quand elle détecte la chaleur, la pression, le dioxyde de carbone ou les vibrations (Wikipédia). Votre retour déclenche une sortie massive." },
+      { q: "Combien de temps les puces survivent-elles dans un logement vide ?", a: "Les puces restent en général 1 à 4 semaines dans leur cocon, mais leur sortie peut être retardée quand un logement infesté devient vacant (université du Kentucky). Le cycle complet de la puce du chat dure de 12 à 174 jours selon la température et l'humidité (Wikipédia)." },
+      { q: "Peut-on avoir des puces en emménageant dans un appartement vide ?", a: "Oui, si l'ancien occupant avait un animal : œufs, larves et cocons restent dans les sols. Faites le test des chaussettes blanches dans le logement encore vide et prévenez le bailleur si vous êtes locataire." },
+      { q: "Que faire en premier contre les puces au retour de vacances ?", a: "Aspirer partout chaque jour et vider le sac dehors, laver à chaud le couchage de l'animal et le linge, emmener l'animal chez le vétérinaire, puis faire traiter le logement si les puces sont nombreuses." },
+      { q: "Pourquoi aspirer est-il si important contre les puces ?", a: "L'aspirateur enlève une partie des œufs, des larves et des cocons, et ses vibrations font sortir les puces de leur cocon, ce qui les expose au traitement plus vite (université du Kentucky)." },
+      { q: "Les fumigènes anti-puces sont-ils efficaces ?", a: "Rarement, selon l'université du Kentucky : le produit monte dans l'air et n'atteint pas les cachettes des larves, sous les meubles et dans les fibres. Ils sont aussi inflammables près d'une flamme." },
+      { q: "Pourquoi vois-je encore des puces après le traitement ?", a: "Le cocon est imperméable aux insecticides : des puces continuent de sortir pendant quelques semaines et meurent au contact des surfaces traitées. Continuez à aspirer chaque jour ; un second passage n'est à envisager que si des puces sont encore visibles au-delà de 4 semaines (université du Kentucky)." },
+      { q: "Comment savoir si j'ai des puces dans la maison ?", a: "Marchez avec des chaussettes blanches remontées haut : les puces sautent dessus et se voient bien. Cherchez aussi des grains noirs comme du poivre dans le pelage ou le couchage de l'animal : ce sont des excréments de puces." },
+      { q: "Mon animal était en pension, peut-il avoir ramené des puces ?", a: "Oui. L'université du Kentucky cite les pensions et les salons de toilettage parmi les lieux où les animaux attrapent des puces. Un traitement préventif à jour, donné par le vétérinaire, les tue avant qu'elles ne pondent." },
+      { q: "Les puces piquent-elles les humains ?", a: "Oui, surtout aux chevilles et au bas des jambes, car elles sautent à environ 15 à 18 cm de haut. Les piqûres forment de petits boutons qui démangent, avec un point central." },
+      { q: "Le froid tue-t-il les puces dans une maison fermée l'hiver ?", a: "Les larves meurent à des températures proches du gel (Wikipédia), mais un logement chauffé, même au minimum, leur convient. Ne comptez pas sur le froid pour régler une infestation." },
+      { q: "Combien coûte un traitement contre les puces ?", a: "Dès 120 € TTC en Île-de-France, avec un devis gratuit pour les grandes surfaces. Chaque intervention est garantie 1 an." },
+    ],
+    sources: [
+      { label: 'Université du Kentucky, Entfact-602 : Flea Control and Prevention (révisé en mars 2026)', url: 'https://entomology.ca.uky.edu/ef602' },
+      { label: 'Wikipédia, Ctenocephalides felis (puce du chat) : cocon, durée des stades, cycle de 12 à 174 jours', url: 'https://fr.wikipedia.org/wiki/Ctenocephalides_felis' },
+      { label: 'Wikipedia (en), Cat flea : répartition des stades, sortie du cocon, larves et froid', url: 'https://en.wikipedia.org/wiki/Cat_flea' },
+      { label: 'Wikipedia (en), Flea : déclencheurs de la sortie du cocon, sortie massive, saut', url: 'https://en.wikipedia.org/wiki/Flea' },
+      { label: 'Loi n° 89-462 du 6 juillet 1989, article 6 : logement exempt de toute infestation (Légifrance)', url: 'https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310' },
+    ],
+    cta: { title: 'Des puces partout à votre retour ?', text: "Repérage des zones de développement, traitement des sols et des textiles contre les adultes, les œufs et les larves, consignes pour la suite. Dès 120 € TTC, devis gratuit, garantie 1 an, 7j/7 à Paris et en Île-de-France." },
+  },
   // ── Blog quotidien (tâche planifiée) du 10/12/2026 : 2 sujets de maquettes/outils/blog-a-faire.md.
   // Faits vérifiés le 10/12 : MNHN (frelonasiatique.mnhn.fr, pages Identification et Biologie), UC IPM Pest Notes Yellowjackets pn7450,
   // université du Kentucky Entfact-620 et Entfact-600, Assurance Maladie (piqûres, 16/03/2026), Wikipédia (Vespa crabro, Guêpe germanique, Vespula vulgaris, Polistes dominula).
