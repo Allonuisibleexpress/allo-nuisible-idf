@@ -33,6 +33,8 @@ import CryoPunaisesLien from '@/components/CryoPunaisesLien'
 import CryoParis16Lien from '@/components/CryoParis16Lien'
 // 26/11/2026 : pages dératisation + département refaites dans le style des pages ville refondues
 import { refonteDeratDep, accrocheVilleDerat } from '@/lib/refonte-deratisation-departements'
+import { blocsDerat } from '@/lib/blocs-deratisation'
+import { DeratPourquoi, DeratSaisons, DeratErreurs, DeratApres } from '@/components/DeratBlocsPlus'
 import { RefonteEssentiel, RefonteSignes, RefonteSoiMeme, RefonteLieux } from '@/components/RefonteEnrichi'
 import { RefonteSociete, RefonteQuartiers, RefonteIntervention, RefonteDeratiseur, RefonteMairie } from '@/components/RefonteDeratisation'
 import { faqLongueTraine } from '@/lib/faq-longue-traine'
@@ -176,9 +178,12 @@ const TRAITEMENT_DEP: Record<string, string> = {
 export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: DepSlug }) {
   const c = SERVICES_DEP[s], dep = DEPS[d], ct = c.contenu[d]
   const villes = villesDuDep(s, d)
-  const rd = s === 'deratisation' ? refonteDeratDep(d) : undefined
+  const rd0 = s === 'deratisation' ? refonteDeratDep(d) : undefined
+  // 10/12/2026 : textes écrits pour le département (lib/blocs-deratisation/<dep>.json), à la place des blocs communs, comme pour les villes
+  const b = rd0 ? blocsDerat(d) : undefined
+  const rd = rd0 && b ? { ...rd0, maj: b.maj, intervention: { ...rd0.intervention, etapes: b.intervention }, dératiseur: b.cas ? { ...rd0.dératiseur, cas: b.cas } : rd0.dératiseur, mairie: b.quiFait ? { ...rd0.mairie, paras: b.quiFait } : rd0.mairie } : rd0
   const rf = s === 'frelons' ? refonteFrelonsDep(d) : undefined
-  const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d] } : undefined
+  const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d], b } : undefined
   const url = `${SITE_URL}${c.base}/${d}`
   const autresDeps = DEP_SLUGS.filter((x) => x !== d)
   // Articles du blog sur le même nuisible (13/11/2026)
@@ -203,7 +208,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
     { q: `J’ai un problème de ${rep.probleme} ${dep.dans} : que faire ?`, a: `N’attendez pas et n’utilisez pas de produit au hasard. Allo Nuisible IDF intervient 7j/7 partout ${dep.dans} (${dep.code}), souvent le jour même, depuis sa base de Saint-Maurice (94). ${rep.comment} Dès ${c.prix} TTC, devis gratuit, garantie ${rep.garantie.split(' :')[0]}. Téléphone : 07 68 07 72 19.` },
     { q: `Qui appeler pour ${rep.quoi} ${dep.dans} ?`, a: `Allo Nuisible IDF, entreprise de lutte contre les nuisibles basée à Saint-Maurice (94), dirigée par Houssem Hattab, avec des techniciens certifiés Certibiocide. Intervention partout ${dep.dans}, notamment à ${villesProches.join(', ')}. Particuliers, copropriétés et professionnels. 07 68 07 72 19, 7j/7.` },
   ] : []
-  const faq = rf ? [...faqIA, ...rf.faq] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
+  const faq = b ? b.faq : rf ? [...faqIA, ...rf.faq] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
     ...faqIA,
     ...ct.faq,
     ...SAISONS_FAQ[c.famille],
@@ -274,7 +279,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               </a>
             </div>
             <ul className="grid grid-cols-2 md:grid-cols-4 gap-2.5 max-w-3xl mx-auto">
-              {[{ i: Clock, t: '7j/7, souvent le jour même' }, { i: BadgeCheck, t: 'Techniciens Certibiocide' }, { i: ShieldCheck, t: `Garantie ${s === 'frelons' ? '3 mois' : '1 an'}` }, { i: MapPin, t: `Tout le ${dep.code}` }].map(({ i: I, t }) => (
+              {[{ i: Clock, t: b ? '7j/7, en général le jour même' : '7j/7, souvent le jour même' }, { i: BadgeCheck, t: 'Techniciens Certibiocide' }, { i: ShieldCheck, t: `Garantie ${s === 'frelons' ? '3 mois' : '1 an'}` }, { i: MapPin, t: `Tout le ${dep.code}` }].map(({ i: I, t }) => (
                 <li key={t} className="flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs md:text-sm font-bold text-white/85" style={card}>
                   <I className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />{t}
                 </li>
@@ -284,7 +289,21 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         </section>
 
         {rd && <MiniaturesChantier a={dep.dans} photos={CHANTIER_DIOGENE.photos} />}
-        {rep && (
+        {b && (
+          <section className="px-4 py-10 md:py-12" style={{ background: '#0d0d0d' }}>
+            <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7" style={{ background: 'rgba(232,68,26,0.07)', border: '1px solid rgba(232,68,26,0.25)' }}>
+              <p className="text-xs font-bold uppercase tracking-widest mb-3 text-center" style={{ color: '#F0562A' }}>En bref</p>
+              <ul className="space-y-2">
+                {b.enBref.map((t) => (
+                  <li key={t} className="flex items-start gap-2.5 text-white/85 text-sm md:text-base leading-relaxed">
+                    <Check className="w-4 h-4 mt-1 flex-shrink-0" style={{ color: '#F0562A' }} /><span>{enrichi(t)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+        {rep && !b && (
           <section className="px-4 py-10 md:py-12" style={{ background: '#0d0d0d' }} aria-labelledby="reponse-directe">
             <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-8" style={{ background: 'rgba(232,68,26,0.07)', border: '1.5px solid rgba(232,68,26,0.35)' }}>
               <p className="text-xs font-black uppercase tracking-[.15em] mb-2 text-center" style={{ color: '#F0562A' }}>La réponse en bref</p>
@@ -326,7 +345,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {ctx && <RefonteEssentiel {...ctx} />}
         {rf && <PunEssentielVille r={rf} />}
         {/* 28/11/2026 : urgence, exterminateur, société de dératisation (mots-clés demandés) */}
-        {s === 'deratisation' ? <UrgenceDeratisation slug={d} a={dep.dans} cp={dep.code} /> : <UrgenceNuisible famille={s} slug={d} a={dep.dans} cp={dep.code} />}
+        {s === 'deratisation' ? <UrgenceDeratisation slug={d} a={dep.dans} cp={dep.code} perso={b?.urgence} /> : <UrgenceNuisible famille={s} slug={d} a={dep.dans} cp={dep.code} />}
 
         {/* ── CONTEXTE DÉPARTEMENT ── */}
         {rd ? <RefonteSociete r={rd} /> : rf ? <PunSociete r={rf} /> : <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
@@ -373,10 +392,11 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {rd && <RefonteQuartiers r={rd} />}
         {rf && <><PunQuartiers r={rf} /><PunLocal r={rf} /></>}
         {ctx && <RefonteSignes {...ctx} />}
+        {b && <DeratPourquoi b={b} />}
         {CHANTIERS[s].length > 0 && <div id="nos-chantiers"><PhotosChantiers photos={CHANTIERS[s]} titre={`Nos chantiers ${s === 'frelons' ? 'de destruction de nids' : `de ${c.label.toLowerCase()}`} en photos`} intro={`Photos prises par nos techniciens lors de vraies interventions, en Île-de-France.`} fond="#0d0d0d" /></div>}
 
         {/* ── SAISONS ── */}
-        {!rf && <section className="py-14 md:py-16 px-4" style={{ background: '#0d0d0d' }}>
+        {!rf && !b && <section className="py-14 md:py-16 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-5xl mx-auto text-center">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-10">{c.label} {dep.dans} : <span style={{ color: '#F0562A' }}>à quelle saison ?</span></h2>
             <div className="grid md:grid-cols-3 gap-4 text-left">
@@ -391,7 +411,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         </section>}
 
         {/* ── VARIANTES DE RECHERCHE ── */}
-        {!rf && <section className="py-14 md:py-20 px-4" style={{ background: '#0a0a0a' }}>
+        {!rf && !b && <section className="py-14 md:py-20 px-4" style={{ background: '#0a0a0a' }}>
           <div className="max-w-5xl mx-auto text-center">
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-10">{c.label} {dep.code} : <span style={{ color: '#F0562A' }}>une entreprise locale à votre service</span></h2>
             <div className="grid sm:grid-cols-2 gap-4 text-left">
@@ -434,8 +454,10 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
           <>
             <RefonteIntervention r={rd} />
             <RefonteLieux {...ctx} />
+            {b && <DeratSaisons b={b} />}
             <RefonteDeratiseur r={rd} />
             <RefonteSoiMeme {...ctx} />
+            {b && <DeratErreurs b={b} />}
           </>
         ) : rf?.blocs ? (
           <>
@@ -446,9 +468,10 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             <PunAttenteVille r={rf} />
           </>
         ) : <EtapesVille slug={d + s} a={dep.dans} titre={`${s === 'frelons' ? 'Destruction de nid' : c.label} ${dep.dans} : comment nous intervenons`} etapes={c.etapes} />}
-        {s === 'deratisation' && <DeratEco a={dep.dans} />}
+        {s === 'deratisation' && <DeratEco a={dep.dans} intro={b ? enrichi(b.eco) : undefined} />}
+        {b && <DeratApres b={b} />}
 
-        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} lieu={dep.dans} intro={rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
+        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
         {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur="Urgence guêpes et frelons" bg="#0d0d0d" />}
         <AvisDefilants depart={(d.length + s.length) * 3} />

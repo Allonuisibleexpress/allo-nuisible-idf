@@ -60,6 +60,7 @@ import b_elancourt from './elancourt.json'
 import b_epinay_sur_seine from './epinay-sur-seine.json'
 import b_eragny_sur_oise from './eragny-sur-oise.json'
 import b_ermont from './ermont.json'
+import b_essonne from './essonne.json'
 import b_evry_courcouronnes from './evry-courcouronnes.json'
 import b_fontainebleau from './fontainebleau.json'
 import b_fontenay_aux_roses from './fontenay-aux-roses.json'
@@ -75,6 +76,7 @@ import b_gonesse from './gonesse.json'
 import b_gournay_sur_marne from './gournay-sur-marne.json'
 import b_goussainville from './goussainville.json'
 import b_guyancourt from './guyancourt.json'
+import b_hauts_de_seine from './hauts-de-seine.json'
 import b_herblay_sur_seine from './herblay-sur-seine.json'
 import b_houilles from './houilles.json'
 import b_issy_les_moulineaux from './issy-les-moulineaux.json'
@@ -145,6 +147,7 @@ import b_ozoir_la_ferriere from './ozoir-la-ferriere.json'
 import b_palaiseau from './palaiseau.json'
 import b_pantin from './pantin.json'
 import b_paray_vieille_poste from './paray-vieille-poste.json'
+import b_paris from './paris.json'
 import b_paris_1 from './paris-1.json'
 import b_paris_10 from './paris-10.json'
 import b_paris_11 from './paris-11.json'
@@ -197,6 +200,8 @@ import b_sartrouville from './sartrouville.json'
 import b_savigny_le_temple from './savigny-le-temple.json'
 import b_savigny_sur_orge from './savigny-sur-orge.json'
 import b_sceaux from './sceaux.json'
+import b_seine_et_marne from './seine-et-marne.json'
+import b_seine_saint_denis from './seine-saint-denis.json'
 import b_sevran from './sevran.json'
 import b_soisy_sous_montmorency from './soisy-sous-montmorency.json'
 import b_stains from './stains.json'
@@ -208,6 +213,8 @@ import b_torcy from './torcy.json'
 import b_trappes from './trappes.json'
 import b_tremblay_en_france from './tremblay-en-france.json'
 import b_vaires_sur_marne from './vaires-sur-marne.json'
+import b_val_d_oise from './val-d-oise.json'
+import b_val_de_marne from './val-de-marne.json'
 import b_valenton from './valenton.json'
 import b_vanves from './vanves.json'
 import b_vaujours from './vaujours.json'
@@ -230,6 +237,7 @@ import b_viroflay from './viroflay.json'
 import b_viry_chatillon from './viry-chatillon.json'
 import b_vitry_sur_seine from './vitry-sur-seine.json'
 import b_wissous from './wissous.json'
+import b_yvelines from './yvelines.json'
 
 export const BLOCS_DERATISATION = {
   'ablon-sur-seine': b_ablon_sur_seine,
@@ -292,6 +300,7 @@ export const BLOCS_DERATISATION = {
   'epinay-sur-seine': b_epinay_sur_seine,
   'eragny-sur-oise': b_eragny_sur_oise,
   'ermont': b_ermont,
+  'essonne': b_essonne,
   'evry-courcouronnes': b_evry_courcouronnes,
   'fontainebleau': b_fontainebleau,
   'fontenay-aux-roses': b_fontenay_aux_roses,
@@ -307,6 +316,7 @@ export const BLOCS_DERATISATION = {
   'gournay-sur-marne': b_gournay_sur_marne,
   'goussainville': b_goussainville,
   'guyancourt': b_guyancourt,
+  'hauts-de-seine': b_hauts_de_seine,
   'herblay-sur-seine': b_herblay_sur_seine,
   'houilles': b_houilles,
   'issy-les-moulineaux': b_issy_les_moulineaux,
@@ -377,6 +387,7 @@ export const BLOCS_DERATISATION = {
   'palaiseau': b_palaiseau,
   'pantin': b_pantin,
   'paray-vieille-poste': b_paray_vieille_poste,
+  'paris': b_paris,
   'paris-1': b_paris_1,
   'paris-10': b_paris_10,
   'paris-11': b_paris_11,
@@ -429,6 +440,8 @@ export const BLOCS_DERATISATION = {
   'savigny-le-temple': b_savigny_le_temple,
   'savigny-sur-orge': b_savigny_sur_orge,
   'sceaux': b_sceaux,
+  'seine-et-marne': b_seine_et_marne,
+  'seine-saint-denis': b_seine_saint_denis,
   'sevran': b_sevran,
   'soisy-sous-montmorency': b_soisy_sous_montmorency,
   'stains': b_stains,
@@ -440,6 +453,8 @@ export const BLOCS_DERATISATION = {
   'trappes': b_trappes,
   'tremblay-en-france': b_tremblay_en_france,
   'vaires-sur-marne': b_vaires_sur_marne,
+  'val-d-oise': b_val_d_oise,
+  'val-de-marne': b_val_de_marne,
   'valenton': b_valenton,
   'vanves': b_vanves,
   'vaujours': b_vaujours,
@@ -462,6 +477,7 @@ export const BLOCS_DERATISATION = {
   'viry-chatillon': b_viry_chatillon,
   'vitry-sur-seine': b_vitry_sur_seine,
   'wissous': b_wissous,
+  'yvelines': b_yvelines,
 } as unknown as Record<string, BlocsDerat>
 
 export const blocsDerat = (slug: string): BlocsDerat | undefined => BLOCS_DERATISATION[slug]
