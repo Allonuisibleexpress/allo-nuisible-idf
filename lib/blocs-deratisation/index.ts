@@ -5,6 +5,7 @@ import b_acheres from './acheres.json'
 import b_alfortville from './alfortville.json'
 import b_antony from './antony.json'
 import b_arcueil from './arcueil.json'
+import b_argenteuil from './argenteuil.json'
 import b_asnieres_sur_seine from './asnieres-sur-seine.json'
 import b_athis_mons from './athis-mons.json'
 import b_aubervilliers from './aubervilliers.json'
@@ -12,6 +13,7 @@ import b_aulnay_sous_bois from './aulnay-sous-bois.json'
 import b_avon from './avon.json'
 import b_bagneux from './bagneux.json'
 import b_bagnolet from './bagnolet.json'
+import b_bezons from './bezons.json'
 import b_bobigny from './bobigny.json'
 import b_boissy_saint_leger from './boissy-saint-leger.json'
 import b_bondy from './bondy.json'
@@ -22,6 +24,7 @@ import b_brie_comte_robert from './brie-comte-robert.json'
 import b_bry_sur_marne from './bry-sur-marne.json'
 import b_bussy_saint_georges from './bussy-saint-georges.json'
 import b_cachan from './cachan.json'
+import b_carrieres_sous_poissy from './carrieres-sous-poissy.json'
 import b_champigny_sur_marne from './champigny-sur-marne.json'
 import b_champs_sur_marne from './champs-sur-marne.json'
 import b_charenton_le_pont from './charenton-le-pont.json'
@@ -40,6 +43,7 @@ import b_colombes from './colombes.json'
 import b_combs_la_ville from './combs-la-ville.json'
 import b_conflans_sainte_honorine from './conflans-sainte-honorine.json'
 import b_corbeil_essonnes from './corbeil-essonnes.json'
+import b_cormeilles_en_parisis from './cormeilles-en-parisis.json'
 import b_coubron from './coubron.json'
 import b_coulommiers from './coulommiers.json'
 import b_courbevoie from './courbevoie.json'
@@ -54,10 +58,13 @@ import b_fontenay_aux_roses from './fontenay-aux-roses.json'
 import b_fontenay_sous_bois from './fontenay-sous-bois.json'
 import b_fresnes from './fresnes.json'
 import b_gagny from './gagny.json'
+import b_garges_les_gonesse from './garges-les-gonesse.json'
 import b_gennevilliers from './gennevilliers.json'
 import b_gentilly from './gentilly.json'
 import b_gif_sur_yvette from './gif-sur-yvette.json'
+import b_gonesse from './gonesse.json'
 import b_gournay_sur_marne from './gournay-sur-marne.json'
+import b_goussainville from './goussainville.json'
 import b_houilles from './houilles.json'
 import b_issy_les_moulineaux from './issy-les-moulineaux.json'
 import b_ivry_sur_seine from './ivry-sur-seine.json'
@@ -79,16 +86,21 @@ import b_le_plessis_trevise from './le-plessis-trevise.json'
 import b_le_pre_saint_gervais from './le-pre-saint-gervais.json'
 import b_le_raincy from './le-raincy.json'
 import b_le_vesinet from './le-vesinet.json'
+import b_les_clayes_sous_bois from './les-clayes-sous-bois.json'
 import b_les_lilas from './les-lilas.json'
+import b_les_mureaux from './les-mureaux.json'
 import b_les_pavillons_sous_bois from './les-pavillons-sous-bois.json'
 import b_levallois_perret from './levallois-perret.json'
 import b_lieusaint from './lieusaint.json'
+import b_limay from './limay.json'
 import b_limeil_brevannes from './limeil-brevannes.json'
 import b_livry_gargan from './livry-gargan.json'
 import b_lognes from './lognes.json'
 import b_maisons_alfort from './maisons-alfort.json'
 import b_maisons_laffitte from './maisons-laffitte.json'
 import b_malakoff from './malakoff.json'
+import b_mantes_la_jolie from './mantes-la-jolie.json'
+import b_mantes_la_ville from './mantes-la-ville.json'
 import b_marly_le_roi from './marly-le-roi.json'
 import b_massy from './massy.json'
 import b_meaux from './meaux.json'
@@ -99,6 +111,7 @@ import b_moissy_cramayel from './moissy-cramayel.json'
 import b_montereau_fault_yonne from './montereau-fault-yonne.json'
 import b_montevrain from './montevrain.json'
 import b_montfermeil from './montfermeil.json'
+import b_montigny_les_cormeilles from './montigny-les-cormeilles.json'
 import b_montreuil from './montreuil.json'
 import b_montrouge from './montrouge.json'
 import b_nanterre from './nanterre.json'
@@ -135,8 +148,11 @@ import b_paris_6 from './paris-6.json'
 import b_paris_7 from './paris-7.json'
 import b_paris_8 from './paris-8.json'
 import b_paris_9 from './paris-9.json'
+import b_plaisir from './plaisir.json'
+import b_poissy from './poissy.json'
 import b_pontault_combault from './pontault-combault.json'
 import b_puteaux from './puteaux.json'
+import b_rambouillet from './rambouillet.json'
 import b_ris_orangis from './ris-orangis.json'
 import b_roissy_en_brie from './roissy-en-brie.json'
 import b_romainville from './romainville.json'
@@ -152,7 +168,9 @@ import b_saint_maur_des_fosses from './saint-maur-des-fosses.json'
 import b_saint_maurice from './saint-maurice.json'
 import b_saint_ouen_sur_seine from './saint-ouen-sur-seine.json'
 import b_sainte_genevieve_des_bois from './sainte-genevieve-des-bois.json'
+import b_sannois from './sannois.json'
 import b_santeny from './santeny.json'
+import b_sarcelles from './sarcelles.json'
 import b_sartrouville from './sartrouville.json'
 import b_savigny_le_temple from './savigny-le-temple.json'
 import b_savigny_sur_orge from './savigny-sur-orge.json'
@@ -169,6 +187,7 @@ import b_valenton from './valenton.json'
 import b_vanves from './vanves.json'
 import b_vaujours from './vaujours.json'
 import b_velizy_villacoublay from './velizy-villacoublay.json'
+import b_verneuil_sur_seine from './verneuil-sur-seine.json'
 import b_versailles from './versailles.json'
 import b_vigneux_sur_seine from './vigneux-sur-seine.json'
 import b_villejuif from './villejuif.json'
@@ -178,6 +197,7 @@ import b_villeneuve_saint_georges from './villeneuve-saint-georges.json'
 import b_villeparisis from './villeparisis.json'
 import b_villepinte from './villepinte.json'
 import b_villetaneuse from './villetaneuse.json'
+import b_villiers_le_bel from './villiers-le-bel.json'
 import b_villiers_sur_marne from './villiers-sur-marne.json'
 import b_vincennes from './vincennes.json'
 import b_viroflay from './viroflay.json'
@@ -191,6 +211,7 @@ export const BLOCS_DERATISATION = {
   'alfortville': b_alfortville,
   'antony': b_antony,
   'arcueil': b_arcueil,
+  'argenteuil': b_argenteuil,
   'asnieres-sur-seine': b_asnieres_sur_seine,
   'athis-mons': b_athis_mons,
   'aubervilliers': b_aubervilliers,
@@ -198,6 +219,7 @@ export const BLOCS_DERATISATION = {
   'avon': b_avon,
   'bagneux': b_bagneux,
   'bagnolet': b_bagnolet,
+  'bezons': b_bezons,
   'bobigny': b_bobigny,
   'boissy-saint-leger': b_boissy_saint_leger,
   'bondy': b_bondy,
@@ -208,6 +230,7 @@ export const BLOCS_DERATISATION = {
   'bry-sur-marne': b_bry_sur_marne,
   'bussy-saint-georges': b_bussy_saint_georges,
   'cachan': b_cachan,
+  'carrieres-sous-poissy': b_carrieres_sous_poissy,
   'champigny-sur-marne': b_champigny_sur_marne,
   'champs-sur-marne': b_champs_sur_marne,
   'charenton-le-pont': b_charenton_le_pont,
@@ -226,6 +249,7 @@ export const BLOCS_DERATISATION = {
   'combs-la-ville': b_combs_la_ville,
   'conflans-sainte-honorine': b_conflans_sainte_honorine,
   'corbeil-essonnes': b_corbeil_essonnes,
+  'cormeilles-en-parisis': b_cormeilles_en_parisis,
   'coubron': b_coubron,
   'coulommiers': b_coulommiers,
   'courbevoie': b_courbevoie,
@@ -240,10 +264,13 @@ export const BLOCS_DERATISATION = {
   'fontenay-sous-bois': b_fontenay_sous_bois,
   'fresnes': b_fresnes,
   'gagny': b_gagny,
+  'garges-les-gonesse': b_garges_les_gonesse,
   'gennevilliers': b_gennevilliers,
   'gentilly': b_gentilly,
   'gif-sur-yvette': b_gif_sur_yvette,
+  'gonesse': b_gonesse,
   'gournay-sur-marne': b_gournay_sur_marne,
+  'goussainville': b_goussainville,
   'houilles': b_houilles,
   'issy-les-moulineaux': b_issy_les_moulineaux,
   'ivry-sur-seine': b_ivry_sur_seine,
@@ -265,16 +292,21 @@ export const BLOCS_DERATISATION = {
   'le-pre-saint-gervais': b_le_pre_saint_gervais,
   'le-raincy': b_le_raincy,
   'le-vesinet': b_le_vesinet,
+  'les-clayes-sous-bois': b_les_clayes_sous_bois,
   'les-lilas': b_les_lilas,
+  'les-mureaux': b_les_mureaux,
   'les-pavillons-sous-bois': b_les_pavillons_sous_bois,
   'levallois-perret': b_levallois_perret,
   'lieusaint': b_lieusaint,
+  'limay': b_limay,
   'limeil-brevannes': b_limeil_brevannes,
   'livry-gargan': b_livry_gargan,
   'lognes': b_lognes,
   'maisons-alfort': b_maisons_alfort,
   'maisons-laffitte': b_maisons_laffitte,
   'malakoff': b_malakoff,
+  'mantes-la-jolie': b_mantes_la_jolie,
+  'mantes-la-ville': b_mantes_la_ville,
   'marly-le-roi': b_marly_le_roi,
   'massy': b_massy,
   'meaux': b_meaux,
@@ -285,6 +317,7 @@ export const BLOCS_DERATISATION = {
   'montereau-fault-yonne': b_montereau_fault_yonne,
   'montevrain': b_montevrain,
   'montfermeil': b_montfermeil,
+  'montigny-les-cormeilles': b_montigny_les_cormeilles,
   'montreuil': b_montreuil,
   'montrouge': b_montrouge,
   'nanterre': b_nanterre,
@@ -321,8 +354,11 @@ export const BLOCS_DERATISATION = {
   'paris-7': b_paris_7,
   'paris-8': b_paris_8,
   'paris-9': b_paris_9,
+  'plaisir': b_plaisir,
+  'poissy': b_poissy,
   'pontault-combault': b_pontault_combault,
   'puteaux': b_puteaux,
+  'rambouillet': b_rambouillet,
   'ris-orangis': b_ris_orangis,
   'roissy-en-brie': b_roissy_en_brie,
   'romainville': b_romainville,
@@ -338,7 +374,9 @@ export const BLOCS_DERATISATION = {
   'saint-maurice': b_saint_maurice,
   'saint-ouen-sur-seine': b_saint_ouen_sur_seine,
   'sainte-genevieve-des-bois': b_sainte_genevieve_des_bois,
+  'sannois': b_sannois,
   'santeny': b_santeny,
+  'sarcelles': b_sarcelles,
   'sartrouville': b_sartrouville,
   'savigny-le-temple': b_savigny_le_temple,
   'savigny-sur-orge': b_savigny_sur_orge,
@@ -355,6 +393,7 @@ export const BLOCS_DERATISATION = {
   'vanves': b_vanves,
   'vaujours': b_vaujours,
   'velizy-villacoublay': b_velizy_villacoublay,
+  'verneuil-sur-seine': b_verneuil_sur_seine,
   'versailles': b_versailles,
   'vigneux-sur-seine': b_vigneux_sur_seine,
   'villejuif': b_villejuif,
@@ -364,6 +403,7 @@ export const BLOCS_DERATISATION = {
   'villeparisis': b_villeparisis,
   'villepinte': b_villepinte,
   'villetaneuse': b_villetaneuse,
+  'villiers-le-bel': b_villiers_le_bel,
   'villiers-sur-marne': b_villiers_sur_marne,
   'vincennes': b_vincennes,
   'viroflay': b_viroflay,
