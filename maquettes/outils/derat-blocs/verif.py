@@ -95,7 +95,7 @@ for s in cibles:
             if n2 not in NB_OK and n2 not in dd: A.append('chiffre absent du dossier : ' + n2)
     else: A.append('dossier absent : ' + dos)
     # règlement : jamais l'article 119 hors du Val-de-Marne et de Paris
-    dep94_75 = s.startswith('paris') or re.search(r'\]\(/deratisation/val-de-marne\) / ', dd) if os.path.exists(dos) else True
+    dep94_75 = s.startswith('paris') or s == 'val-de-marne' or re.search(r'\]\(/deratisation/val-de-marne\) / ', dd) if os.path.exists(dos) else True
     if re.search(r'(?<!\d)119(?!\d)', net) and not dep94_75:
         E.append('article 119 cité alors que le dossier ne le donne pas (règlement d’un autre département)')
     # mots-clés (dans les blocs seuls ; la page en compte d'autres)

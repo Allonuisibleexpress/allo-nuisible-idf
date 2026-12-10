@@ -1,0 +1,311 @@
+{
+  "maj": "2026-12-10",
+  "enBref": [
+    "**Allo Nuisible IDF** traite les rats, les souris et les mulots à **Osny (95520)**, dans le Vexin, depuis sa base de Saint-Maurice (94) : maisons du vieux village, pavillons de la Ravinière et du Vauvarois, hameau d’Immarmont, commerces et locaux d’activité.",
+    "À inspecter en priorité à Osny : les **granges et dépendances** du vieux village, les **jardins au bord de la Viosne** et de la Couleuvre, les **maisons en lisière des champs** au nord, les **garages et vides sanitaires** des lotissements.",
+    "Les rongeurs d’Osny : le **surmulot**, qui suit la Viosne, le **rat noir**, qui grimpe dans les greniers et les dépendances, la **souris domestique**, et le **mulot**, qui quitte les cultures après la moisson pour les maisons.",
+    "Le dispositif : **postes d’appâtage verrouillés**, pièges mécaniques ou connectés, piège **Ekomille** sans raticide, **grilles** sur soupiraux et aérations, **laine métallique** dans les passages, suivi jusqu’à l’arrêt des consommations.",
+    "**120 € TTC** au départ pour un appartement, devis gratuit pour une maison ou un local, **garantie 1 an**, techniciens **Certibiocide**, **véhicule discret** sur simple demande."
+  ],
+  "essentiel": [
+    "**Tarif à Osny** : un appartement démarre à **120 € TTC**. Ici, 60,4 % des logements sont des maisons individuelles (Wikipédia, 2019) : pour un pavillon, une maison ancienne ou une grange, nous établissons un devis gratuit sur photo avant de venir.",
+    "**Délai** : 7j/7, en général le jour même, depuis Saint-Maurice (94). Venir un soir de semaine, un samedi ou un jour férié ne change rien au prix.",
+    "**Point de départ** : la limite entre la maison et l’extérieur. Le nord d’Osny mêle pavillons, terres agricoles et bois ; les rongeurs des champs y vivent dehors l’été et cherchent à entrer à l’automne, par le garage, le soupirail ou le vide sanitaire.",
+    "**Traitement** : postes d’appâtage verrouillés ou pièges sur les passages repérés, fermeture des accès, puis visites de contrôle jusqu’à ce que plus rien ne soit consommé.",
+    "**Sans raticide** : pièges et piège multicapture **Ekomille**, pour un jardin avec potager, une maison où vivent un chien ou des poules, une école proche des champs. Voir la [dératisation écologique](/services/deratisation-ecologique).",
+    "**Qui décide** : à Osny, 65,7 % des ménages sont propriétaires (Insee, 2023) et commandent donc eux-mêmes la dératisation de leur maison. Le bailleur répond d’un logement loué (loi du 6 juillet 1989, article 6), le syndic des parties communes.",
+    "**Ce que vous obtenez** : une garantie de **1 an**, une attestation à présenter à l’assureur ou au bailleur, et un dératiseur certifié **Certibiocide** pour chaque intervention à Osny."
+  ],
+  "signes": {
+    "intro": "Dans une maison d’Immarmont, une grange réhabilitée du vieux village ou un pavillon du Val de Viosne, les rongeurs ne laissent pas les mêmes indices. Voici les six signes que notre dératiseur cherche à Osny, et l’endroit où regarder chez vous. Besoin d’aide pour nommer l’intrus ? Essayez notre outil pour [identifier le nuisible](/identifier-nuisible).",
+    "items": [
+      {
+        "t": "Des crottes sur les étagères du garage et dans le cellier",
+        "x": "Dans un pavillon, les crottes se trouvent d’abord là où l’on stocke : garage, cellier, abri de jardin, buanderie. Un rat laisse des crottes de **1 à 2 cm** au pied des étagères ; celles de la souris et du mulot, quelques millimètres, éparpillées près des sacs de graines ou de croquettes. Pour trancher, voyez [rat ou souris : comment reconnaître](/blog/rat-ou-souris-comment-reconnaitre)."
+      },
+      {
+        "t": "Des passages sous les portes et autour des tuyaux",
+        "x": "Un bas de porte de garage usé, un soupirail sans grille, une gaine qui traverse le mur sans être colmatée : à Osny, ces ouvertures donnent directement sur le jardin ou sur les champs. Une souris passe par un trou de la taille d’un stylo ([par où entrent les souris](/blog/souris-par-ou-entrent-elles))."
+      },
+      {
+        "t": "Des galeries au jardin, près des haies et des berges",
+        "x": "Le surmulot creuse au pied des haies, sous les dalles de terrasse et sur les berges de la Viosne. Son trou est net, sans monticule, prolongé par une coulée dans l’herbe. Une butte de terre signale plutôt la taupe : notre article [un trou dans le jardin](/blog/trou-dans-le-jardin) aide à les distinguer."
+      },
+      {
+        "t": "Des grattements dans les combles quand la moisson est finie",
+        "x": "À la fin de l’été, quand les champs du nord sont moissonnés, les grattements reprennent dans les combles, les doublages et les plafonds des maisons proches des cultures. Un pas léger et rapide évoque la souris ou le mulot ; un bruit plus lourd au grenier, le rat noir."
+      },
+      {
+        "t": "Des frottis sombres et une odeur âcre dans les dépendances",
+        "x": "Dans une grange ou une remise du vieux village, le rat longe toujours les mêmes murs et laisse à leur base une trace grasse et sombre. Une odeur d’urine piquante dans un local fermé confirme le passage régulier d’une colonie installée depuis plusieurs semaines."
+      },
+      {
+        "t": "Des sacs de graines, des tuyaux d’arrosage et des câbles grignotés",
+        "x": "Sac de graines pour oiseaux éventré, tuyau d’arrosage percé, câble de tondeuse dénudé, isolant arraché sous le plancher : les incisives des rongeurs poussent toute leur vie, ce qui les oblige à ronger. Un fil électrique mis à nu dans un garage présente un risque d’incendie : faites intervenir rapidement."
+      }
+    ]
+  },
+  "urgence": {
+    "titre": "Urgence rongeurs à Osny (95520) : dératiseur et exterminateur de rats et de souris, 7j/7",
+    "paras": [
+      "Un rat dans la cuisine d’une maison du Vauvarois, des souris qui courent dans la chambre d’un enfant à la Ravinière, un rongeur dans la réserve d’un commerce : chez soi comme au travail, ce sont des **urgences**. Notre **société de dératisation**, basée à Saint-Maurice (94), se rend à Osny **7 jours sur 7**, en général **le jour même**, au même tarif le soir, le week-end et les jours fériés. Le **traitement** commence dès la première visite.",
+      "Certains habitants d’Osny nous trouvent en cherchant un **exterminateur** de rats. Éliminer les rongeurs présents n’est pourtant qu’une partie du travail : dans une commune entourée de cultures, d’autres arriveront tant que le garage, le soupirail ou le vide sanitaire restent ouverts. Notre technicien certifié **Certibiocide** repère donc les entrées, choisit le dispositif, fait fermer les passages et remet une **attestation**.",
+      "D’après la Ville de Paris, une femelle surmulot peut se reproduire à partir de **8 semaines** et compter **3 à 5 portées par an**. Dans une dépendance tranquille, avec du grain à portée de dents, une colonie se forme vite. Après la dératisation, nous pouvons [désinfecter](/services/desinfection) une grange ou un garage souillé, et les entreprises d’Osny peuvent souscrire un [contrat de suivi](/professionnels)."
+    ]
+  },
+  "intervention": [
+    {
+      "t": "Vous envoyez une photo, nous répondons avec un prix",
+      "x": "Crottes, trou au jardin, sac grignoté : une photo sur WhatsApp nous permet de dire s’il s’agit d’un rat, d’une souris ou d’un mulot, et d’annoncer le prix. Appartement à Osny : dès 120 € TTC."
+    },
+    {
+      "t": "Le tour de la maison, du jardin au grenier",
+      "x": "Le dératiseur fait le tour complet. Pavillon : garage, vide sanitaire, combles, abri, haies. Maison ancienne du vieux village : cave, grange, grenier. Résidence collective : local à déchets, caves, gaines ([rat dans le vide sanitaire](/blog/rat-vide-sanitaire))."
+    },
+    {
+      "t": "Le dispositif qui convient au lieu",
+      "x": "Postes verrouillés au garage et le long des murs extérieurs, pièges mécaniques ou connectés dans les pièces de vie, ou [Ekomille sans raticide](/services/deratisation-ecologique) près d’un potager, d’un poulailler ou d’un animal."
+    },
+    {
+      "t": "Les accès fermés, puis le suivi",
+      "x": "Grilles sur les soupiraux et les aérations du vide sanitaire, laine métallique autour des tuyaux, contrôles jusqu’à l’arrêt des consommations. Garantie 1 an. Voir nos [prix de dératisation](/tarifs/deratisation)."
+    }
+  ],
+  "lieux": {
+    "intro": "À Osny, une maison sur un grand terrain voisin des champs, un pavillon de lotissement, une ferme transformée et une boutique de zone commerciale n’ont ni les mêmes accès ni les mêmes rongeurs. Voici comment nous adaptons notre méthode.",
+    "items": [
+      {
+        "t": "Rats ou souris dans un appartement à Osny",
+        "x": "Les appartements représentent 38,9 % des logements d’Osny (Wikipédia, 2019). La souris y circule par les gaines et ressort derrière le four ou sous l’évier. Nous posons pièges et boîtes verrouillées sur ses trajets, puis le pourtour des canalisations est colmaté. Pendant le traitement, vous continuez d’habiter votre appartement d’Osny comme d’habitude."
+      },
+      {
+        "t": "Pavillons, maisons anciennes et jardins",
+        "x": "C’est le cœur de notre travail à Osny. Le rat creuse sous la terrasse ou l’abri, la souris et le mulot entrent par le garage et le vide sanitaire. Le traitement porte d’abord sur les galeries, puis les aérations sont grillagées et le bas des portes fermé. Un tas de bois collé au mur ou un composteur ouvert attire les rongeurs près de la maison."
+      },
+      {
+        "t": "Caves, garages et vides sanitaires",
+        "x": "Sous les maisons du vieux village, les caves anciennes ont des soupiraux au ras du sol ; dans les lotissements, c’est le vide sanitaire qui sert de refuge. Postes numérotés, contrôle des regards, grilles sur les ouvertures : il s’agit d’empêcher toute remontée du sous-sol vers les pièces."
+      },
+      {
+        "t": "Résidences, copropriétés et logements loués",
+        "x": "Dans les résidences collectives d’Osny, caves, local à déchets et gaines sont des parties communes : nous travaillons avec le syndic ou le bailleur, à qui nous remettons plan des postes, registre et rapport, au regard du règlement sanitaire départemental du Val-d’Oise. Un contrat de suivi permet de surveiller le sous-sol entre deux saisons."
+      },
+      {
+        "t": "Commerces et restaurants des zones commerciales",
+        "x": "Au nord de la commune, le développement de la RD 915 a fait naître deux zones commerciales. Réserves, quais de livraison et poubelles y attirent rats et souris, d’autant que les champs sont proches. Nous intervenons avant l’ouverture ou après la fermeture, en **véhicule discret** sur demande, avec postes numérotés, plan, registre et attestation ([le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles))."
+      },
+      {
+        "t": "Locaux d’activité, bureaux et établissements scolaires",
+        "x": "Osny accueille un parc d’activité, des bureaux, des écoles, des collèges et un lycée. Archives, réserves, cuisines collectives et locaux techniques demandent un suivi planifié : postes extérieurs, pièges près des stocks, rapport écrit après chaque passage ([nos services aux professionnels](/professionnels)). Pour une école voisine des champs, une méthode sans raticide autour des cours et de la cantine est un choix prudent."
+      },
+      {
+        "t": "Nettoyer et désinfecter une dépendance",
+        "x": "Dans une grange, un garage ou une cave, crottes, urine et nids restent après la dératisation. Nous pouvons ensuite désinfecter les surfaces, à partir de **150 €** ([désinfection après nuisibles](/services/desinfection)), avant que vous ne rangiez de nouveau outils, bois ou provisions."
+      }
+    ]
+  },
+  "soiMeme": {
+    "intro": "Dératiser soi-même à Osny ? Contre une souris isolée, deux tapettes au bon endroit règlent parfois l’affaire. Mais une maison entourée de jardins et de champs reçoit sans cesse de nouveaux candidats : sans fermeture des accès, les captures se succèdent et la colonie du jardin, elle, continue de grandir.",
+    "vous": [
+      "Ranger graines pour oiseaux, croquettes et grain des poules dans des bacs métalliques fermés",
+      "Poser un bas de porte au garage et vérifier que chaque soupirail a sa grille",
+      "Éloigner le bois de chauffage et les tas de branches des murs de la maison",
+      "Fermer le composteur et ne pas y jeter de restes de viande ni de pain",
+      "Photographier les traces et noter la pièce et l’heure des bruits entendus"
+    ],
+    "quand": "Passez la main à une société de dératisation quand les indices se répètent : rat vu en plein jour, crottes dans plusieurs pièces, grattements toutes les nuits, terrier au pied de la maison, rongeur dans un commerce. Chaque semaine d’attente rend le traitement plus long. Avant de signer, lisez [les arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles) ; pour comprendre l’animal, [le mode de vie du rat](/blog/rat-mode-de-vie)."
+  },
+  "eco": "À Osny, la **dératisation écologique** consiste à se passer de tout raticide et de tout biocide : le travail repose sur des pièges mécaniques ou connectés et sur le piège multicapture Ekomille, avant la fermeture des passages. Sur un terrain qui touche les cultures, ce choix évite aussi de mettre du raticide à portée de la faune sauvage. Elle se prête aux jardins potagers, aux maisons avec chiens, chats ou poules, aux abords de la Viosne et aux écoles. Voici comment nous la menons.",
+  "pourquoi": {
+    "titre": "Pourquoi des rongeurs à Osny ? Des champs, une rivière, des maisons",
+    "paras": [
+      "Osny est d’abord un village du Vexin français. Avec 12,52 km², elle possède le plus vaste territoire de l’agglomération de Cergy-Pontoise ; au nord, quartiers pavillonnaires, terres agricoles et bois se partagent l’espace, un ensemble qui représente la moitié du territoire selon Wikipédia. Là où l’on moissonne vivent des rongeurs des champs : après la récolte, privés d’abri et de nourriture, souris et mulots se rapprochent des maisons. Un garage entrouvert ou un soupirail sans grille leur suffit pour entrer.",
+      "Au sud, la **Viosne** et son bras, la Couleuvre, traversent la commune. La rivière faisait tourner des moulins à blé, dont celui d’Ars, qui a donné son nom au Moulinard, devenu le Val de Viosne. Le **surmulot** est un rat des berges : il nage, creuse dans la terre meuble et suit les cours d’eau. Les jardins et les caves proches de la Viosne sont donc les premiers à recevoir sa visite.",
+      "Le bâti d’Osny offre enfin des abris variés. Le vieux village garde une église en partie du XIIIe siècle, un colombier logé dans une tour du Xe siècle, des granges et des dépendances qui stockaient autrefois le grain ; les lotissements du sud et les pavillons du nord ajoutent garages, vides sanitaires et jardins. Avec **17 954 habitants** (Insee, 2023) et 65,7 % de ménages propriétaires, Osny est une ville de maisons. La gare, ouverte en 1866, et la voie ferrée vers Gisors ajoutent talus et emprises où les rongeurs circulent à couvert. Notre **entreprise de dératisation** y raisonne donc maison par maison, du grenier au fond du jardin."
+    ]
+  },
+  "saisons": {
+    "titre": "Osny au rythme des saisons : quand les rongeurs bougent",
+    "intro": "Le rat se reproduit en toute saison, mais à Osny le calendrier agricole pèse sur les déplacements des rongeurs. Voici ce qui se passe au fil de l’année, et ce que vous pouvez faire.",
+    "items": [
+      {
+        "t": "Hiver : greniers, garages et caves",
+        "x": "Le froid installe rats et souris dans les parties chauffées ou abritées : caves du vieux village, garages des pavillons, combles isolés. Les grattements nocturnes atteignent leur pic. C’est aussi le moment de vérifier les stocks de bois et de graines rangés dans les dépendances. Dans les maisons anciennes du vieux village, la souris profite des joints de pierre pour passer d’une pièce à l’autre."
+      },
+      {
+        "t": "Printemps : terriers au jardin et campagne des réseaux",
+        "x": "La terre se réchauffe, les jardins reprennent vie et les terriers apparaissent au pied des haies et des murets. Le SIARP peut conduire à cette saison l’une de ses campagnes dans les égouts ; elle ne s’étend pas aux jardins privés. Un trou frais près de la maison appelle un traitement sans attendre."
+      },
+      {
+        "t": "Été : la Viosne et les jardins",
+        "x": "Les rongeurs vivent dehors, le long de la Viosne, dans les haies et les champs. Composteurs ouverts, fruits tombés et gamelles laissées dehors les attirent près des maisons. Profitez-en pour faire poser des grilles sur les aérations du vide sanitaire avant la fin de l’été."
+      },
+      {
+        "t": "Automne : après la moisson, l’entrée dans les maisons",
+        "x": "Les champs moissonnés n’offrent plus ni couvert ni nourriture : mulots et souris cherchent un abri dans les maisons du hameau d’Immarmont, les pavillons du nord et les lisières. Garages, soupiraux et passages de tuyaux sont à fermer avant les premières gelées. Le SIARP peut aussi mener une campagne dans ses réseaux."
+      }
+    ]
+  },
+  "erreurs": {
+    "titre": "Rongeurs à Osny : 5 erreurs qui font revenir les intrus",
+    "intro": "Dans une commune où les champs touchent les jardins, certaines erreurs relancent l’infestation saison après saison. Voici les cinq que nous rencontrons à Osny, et ce qu’il vaut mieux faire.",
+    "items": [
+      {
+        "t": "Piéger sans fermer les accès",
+        "x": "Dans une maison de lisière, capturer quelques souris ne sert à rien si le garage reste ouvert sur le jardin : d’autres les remplacent dès la semaine suivante. La fermeture des passages compte autant que le traitement lui-même."
+      },
+      {
+        "t": "Stocker le grain et les croquettes dans des sacs",
+        "x": "Grain pour les poules, graines pour les oiseaux, croquettes du chien : dans un sac en papier au garage, c’est un garde-manger ouvert. Des bacs métalliques ou des boîtes rigides fermées privent les rongeurs de cette ressource."
+      },
+      {
+        "t": "Répandre du raticide au jardin",
+        "x": "Des grains posés à découvert dans une haie ou un abri exposent la faune du jardin, hérissons et oiseaux compris, ainsi que les animaux de la maison. Un professionnel enferme l’appât dans un poste verrouillé, sur le trajet du rongeur. Lisez [dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats)."
+      },
+      {
+        "t": "Déplacer les pièges chaque matin",
+        "x": "Un rat de jardin se méfie de tout ce qui apparaît sur son chemin habituel. Bouger un piège tous les jours entretient cette méfiance et retarde le résultat. Laissez le dispositif où le dératiseur l’a posé jusqu’à son retour."
+      },
+      {
+        "t": "Oublier les jardins voisins",
+        "x": "À Osny, les jardins se touchent et les rongeurs passent de l’un à l’autre par les haies et les clôtures. Prévenir les voisins, ou le syndic d’un lotissement, permet de traiter un secteur entier plutôt qu’une seule parcelle."
+      }
+    ]
+  },
+  "apres": {
+    "titre": "Après la dératisation : garder sa maison d’Osny fermée aux rongeurs",
+    "intro": "La fin du traitement ne marque pas celle de la vigilance, surtout près des champs. Voici les gestes utiles selon votre situation à Osny.",
+    "items": [
+      {
+        "t": "Dans une maison en lisière des champs",
+        "x": "Avant chaque automne, faites le tour des grilles de soupiraux, des bas de portes et des passages de tuyaux. Gardez une bande d’herbe rase le long des murs et ne laissez pas de bois appuyé contre la façade."
+      },
+      {
+        "t": "Dans le vieux village",
+        "x": "Granges, caves et greniers anciens ont des joints qui se rouvrent. Inspectez-les deux fois par an, rangez les provisions en hauteur et dans des bacs fermés, et signalez-nous toute nouvelle trace pendant l’année de garantie."
+      },
+      {
+        "t": "Près de la Viosne et de la Couleuvre",
+        "x": "Fermez le composteur, ramassez les fruits tombés et surveillez les berges du jardin après une période de pluie. Un regard mal fermé ou un tuyau d’évacuation sans grille sont des portes d’entrée."
+      },
+      {
+        "t": "Dans une résidence ou un lotissement",
+        "x": "Demandez au syndic ou au bailleur un local à déchets qui ferme bien, des bacs lavés et des passages de contrôle planifiés. Entre voisins, convenez d’alerter tout le monde dès qu’un terrier apparaît."
+      },
+      {
+        "t": "Dans une boutique de zone commerciale ou un local d’activité",
+        "x": "Gardez les stocks sur palettes ou étagères, à distance des murs, sortez les déchets chaque soir, posez un bas de porte sur le quai de livraison et tenez à jour le classeur du plan de lutte."
+      }
+    ]
+  },
+  "prix": "Le devis est gratuit et le prix vous est annoncé avant notre départ de Saint-Maurice. À Osny, la dératisation d’un appartement commence à 120 € TTC, rats ou souris. Pour une maison avec jardin, une grange réhabilitée, une résidence ou un local de zone commerciale, le montant dépend de la surface, du nombre de postes et du nombre de passages. Les interventions du soir, du week-end et des jours fériés sont facturées au même tarif.",
+  "cas": [
+    {
+      "t": "Des mulots dans une maison d’Immarmont après la moisson",
+      "x": "Fin d’été, des crottes minuscules au garage et des bruits dans le doublage : les mulots ont quitté les champs voisins. Nous posons des pièges sur leurs passages, repérons le bas de porte usé et les soupiraux sans grille, puis ces ouvertures sont fermées avant que l’hiver n’installe les rongeurs pour de bon."
+    },
+    {
+      "t": "Un rat dans un jardin au bord de la Viosne",
+      "x": "Un terrier sous l’abri, une coulée vers la rivière, des fruits grignotés : le surmulot vient des berges. Le traitement de la galerie se fait sans raticide si le jardin accueille enfants ou animaux ; nous contrôlons les regards et conseillons de fermer le composteur et d’éloigner le bois des murs."
+    },
+    {
+      "t": "Des souris dans un pavillon de la Ravinière",
+      "x": "Grattements dans les cloisons, crottes dans le placard de la cuisine : les souris arrivent par le vide sanitaire. Nous plaçons des pièges dans les pièces touchées et au sous-sol, faisons grillager les aérations et colmater les traversées de tuyaux, puis revenons contrôler."
+    },
+    {
+      "t": "Des rongeurs dans une grange réhabilitée",
+      "x": "Une ancienne grange du vieux village, transformée en habitation, garde des murs épais et des recoins sous la charpente. Rats noirs et souris y trouvent leur place. Postes verrouillés dans les combles et les dépendances, pièges dans les pièces de vie, joints et passages refermés à la laine métallique."
+    },
+    {
+      "t": "Un commerce de zone commerciale",
+      "x": "Réserve à côté du quai de livraison, champs à proximité : le gérant constate des emballages rongés. Nous installons des postes numérotés à l’extérieur et en réserve, dressons le plan de localisation, tenons le registre des passages et remettons l’attestation demandée en cas de contrôle."
+    }
+  ],
+  "quiFait": [
+    "Sous les rues d’Osny, la collecte, le transport et le traitement des eaux usées sont assurés en **régie** par le **SIARP** (Sispea, données 2025). Ce syndicat regroupe 43 communes, exploite environ 900 km de réseaux et tient une astreinte technique jour et nuit, d’après la ville d’Osny. Ses campagnes de dératisation, une à deux chaque année, portent sur les réseaux publics. Cette astreinte concerne les incidents du réseau public ; pour l’intérieur de votre propriété, c’est à vous de faire venir une entreprise.",
+    "Ce qui se trouve dans une propriété reste l’affaire de son propriétaire : dépendances des maisons anciennes, colombier du vieux village, jardins en bord de Viosne. Le **règlement sanitaire départemental du Val-d’Oise** fixe les règles d’hygiène des immeubles et la commune agit sur l’espace public. Dans une résidence en copropriété d’Osny, c’est le **syndic** qui commande le traitement des parties communes ; pour un logement loué, le **bailleur** doit un logement exempt de nuisibles (**loi du 6 juillet 1989**, article 6). Notre société de dératisation intervient à leur demande.",
+    "La Viosne descend vers [Pontoise](/deratisation/pontoise), où elle rejoint l’Oise, et la commune touche [Cergy](/deratisation/cergy) au sud : nous intervenons dans ces deux villes. Toutes les communes couvertes : [dératisation dans le Val-d’Oise](/deratisation/val-d-oise)."
+  ],
+  "faq": [
+    {
+      "q": "Quel budget prévoir pour une dératisation à Osny ?",
+      "a": "Un appartement démarre à **120 € TTC**, rats ou souris ([nos prix de dératisation](/tarifs/deratisation)). Pour une maison, une grange ou un local, le prix dépend de la surface et du nombre de postes : nous le fixons sur devis gratuit, à partir de photos, avant l’intervention. La garantie couvre 1 an."
+    },
+    {
+      "q": "Un dératiseur peut-il passer à Osny le jour même ?",
+      "a": "En général, oui. Nous partons de Saint-Maurice (94) et intervenons à Osny tous les jours de la semaine, y compris le soir, le week-end et les jours fériés, sans majoration. Envoyez une photo par WhatsApp : vous recevez un prix et un horaire."
+    },
+    {
+      "q": "Les champs d’Osny amènent-ils des souris dans les maisons ?",
+      "a": "Oui, surtout après la moisson. Privés de couvert, souris et mulots quittent les terres agricoles du nord de la commune et cherchent un abri dans les maisons voisines. Grilles sur les soupiraux, bas de porte au garage et colmatage des passages de tuyaux limitent ces entrées. Les maisons du hameau d’Immarmont et les pavillons du nord, au contact des cultures, sont les premières concernées."
+    },
+    {
+      "q": "Quelle différence entre un mulot et une souris ?",
+      "a": "Le mulot vit dehors, dans les champs, les haies et les bois, et entre dans les maisons surtout à l’automne. La souris domestique, elle, vit toute l’année dans les bâtiments. Leurs crottes sont petites toutes les deux, quelques millimètres. Notre [guide des rongeurs](/blog/guide-des-rongeurs) présente chaque espèce."
+    },
+    {
+      "q": "Y a-t-il des rats le long de la Viosne ?",
+      "a": "Le surmulot suit les cours d’eau, et la Viosne comme son bras, la Couleuvre, lui offrent des berges où creuser. Les maisons du Val de Viosne et les jardins riverains ont intérêt à surveiller caves, regards et composteurs, et à nous signaler tout terrier frais."
+    },
+    {
+      "q": "Qui gère les égouts et leur dératisation à Osny ?",
+      "a": "Le SIARP, en régie : ce syndicat de 43 communes exploite environ 900 km de réseaux et mène une à deux campagnes de dératisation par an. Il dispose d’une astreinte technique jour et nuit, selon la ville. Sa mission s’arrête aux réseaux publics : votre maison reste à votre charge."
+    },
+    {
+      "q": "Ma grange réhabilitée du vieux village a des rats : comment faire ?",
+      "a": "Les murs épais et la charpente offrent des recoins aux rats noirs et aux souris. Nous posons des postes verrouillés dans les combles et les dépendances, des pièges dans les pièces habitées, puis les joints ouverts et les passages sont refermés. Sans raticide si vous le souhaitez."
+    },
+    {
+      "q": "Le colombier et les vieilles dépendances attirent-ils les rongeurs ?",
+      "a": "Pigeonniers, granges et dépendances stockaient autrefois le grain : ils restent des abris recherchés par les rats et les souris. Si votre propriété comprend ce type de bâtiment, faites-le contrôler au moindre indice ; nous y plaçons des postes verrouillés hors de portée des animaux."
+    },
+    {
+      "q": "Locataire à Osny : qui paie la dératisation ?",
+      "a": "En principe le propriétaire, que la loi du 6 juillet 1989 (article 6) oblige à fournir un logement exempt de nuisibles. Envoyez-lui un écrit accompagné de photos datées. Si les rongeurs viennent des caves ou du local à déchets d’une résidence, le syndic ou le bailleur prend en charge les parties communes."
+    },
+    {
+      "q": "Dans un lotissement d’Osny, faut-il traiter avec les voisins ?",
+      "a": "C’est conseillé. Les rongeurs passent d’un jardin à l’autre par les haies et les clôtures, et un traitement isolé laisse la colonie se replier chez le voisin. Une intervention coordonnée, ou portée par le syndic du lotissement, donne un résultat plus durable."
+    },
+    {
+      "q": "J’ai un trou au pied d’une haie : rat, taupe ou mulot ?",
+      "a": "Une entrée nette au pied de la haie, sans terre rejetée autour, avec une coulée tassée qui y mène : c’est probablement un terrier de surmulot. Une butte de terre signale la taupe. De petits trous multiples en surface évoquent plutôt les rongeurs des champs. Comparez avec [un trou dans le jardin](/blog/trou-dans-le-jardin)."
+    },
+    {
+      "q": "Rat ou souris : à quoi voir la différence dans un pavillon ?",
+      "a": "Aux crottes d’abord : un rat laisse des crottes de 1 à 2 cm dans le garage, une souris des grains de quelques millimètres dans les placards de la cuisine. Puis au lieu : le rat reste au jardin, au garage, à la cave, la souris s’installe dans la cuisine et les cloisons. Voir [rat ou souris : comment reconnaître](/blog/rat-ou-souris-comment-reconnaitre)."
+    },
+    {
+      "q": "Peut-on dératiser sans poison avec des poules au jardin ?",
+      "a": "Oui. Dans ce cas, le dispositif repose sur des pièges mécaniques ou connectés et sur le [piège multicapture Ekomille](/services/deratisation-ecologique), sans raticide ; les accès sont refermés ensuite, et aucun appât toxique ne se retrouve près du poulailler. Pensez aussi à ranger le grain dans un bac fermé. Voir [dératiser sans mort-aux-rats](/blog/deratisation-sans-mort-aux-rats)."
+    },
+    {
+      "q": "Mon chien peut-il atteindre les postes posés au garage ?",
+      "a": "Ils sont conçus pour ne pas l’être : les appâts sont enfermés dans des postes verrouillés, placés hors de son passage, au garage ou le long des murs. Si vous préférez éviter tout produit, nous travaillons avec des pièges et l’Ekomille. Précisez au téléphone si votre chien a accès au garage ou au jardin : nous en tenons compte pour placer chaque poste."
+    },
+    {
+      "q": "Faut-il quitter la maison pendant l’intervention à Osny ?",
+      "a": "Non, vous restez chez vous. Les postes sont fermés à clé, les pièges posés derrière les meubles, au garage ou dans les combles. Chaque poste vous est montré, afin que personne dans la famille ne le déplace. Aucun appât n’est laissé à découvert dans les pièces de vie."
+    },
+    {
+      "q": "Combien de temps faut-il pour débarrasser un pavillon d’Osny de ses rongeurs ?",
+      "a": "Le traitement s’étale sur plusieurs passages : le premier pour le diagnostic et la pose, les suivants pour vérifier ce qui a été consommé, jusqu’à ce que plus rien ne bouge. Une souris isolée se règle plus vite qu’une colonie installée entre jardin et vide sanitaire. Notre article [combien de temps dure une dératisation](/blog/deratisation-combien-de-temps-resultat) en détaille les étapes."
+    },
+    {
+      "q": "Les rats évitent les postes posés au garage : est-ce normal ?",
+      "a": "Oui. Le rat se méfie de tout objet nouveau sur son trajet, et les premières consommations n’arrivent qu’au bout de quelques jours. Ne déplacez pas les postes, cela relancerait sa méfiance. Plus on attend pour traiter, plus la colonie s’agrandit : voir [la reproduction des rats](/blog/reproduction-des-rats)."
+    },
+    {
+      "q": "La dératisation est-elle obligatoire pour un propriétaire ?",
+      "a": "Le règlement sanitaire départemental du Val-d’Oise fixe les règles d’hygiène des immeubles, et un bailleur doit louer un logement exempt de nuisibles. Un propriétaire qui constate des rongeurs a donc intérêt à agir vite. Détails dans [la dératisation est-elle obligatoire ?](/blog/deratisation-obligatoire-reglement-sanitaire)"
+    },
+    {
+      "q": "Désinfectez-vous un garage ou une grange après des rats ?",
+      "a": "Oui. Après la dératisation, nous pouvons désinfecter garage, grange, cave ou cellier, à partir de 150 € ([désinfection après nuisibles](/services/desinfection)). C’est utile quand crottes et urine se sont accumulées sur des étagères ou au sol, avant d’y ranger de nouveau outils ou provisions."
+    },
+    {
+      "q": "Comment choisir son dératiseur à Osny ?",
+      "a": "À Osny comme ailleurs, vérifiez quatre points : la certification Certibiocide du technicien, un prix connu avant qu’il se déplace, une garantie écrite et l’attestation remise en fin d’intervention. Fuyez le démarchage insistant et les tarifs qui changent une fois sur place ([les arnaques à la dératisation](/blog/arnaques-deratisation-nuisibles)). Un **véhicule discret** peut être demandé pour notre venue."
+    }
+  ]
+}
