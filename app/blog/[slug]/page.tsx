@@ -81,12 +81,19 @@ function groupeTheme(cat: string): string[] {
 function villesTheme(cat: string, article: string) {
   const t = VILLES_PAR_THEME[cat]
   if (!t) return null
-  return { ...t, liste: villesTournantes(t.villes, article, groupeTheme(cat)) }
+  const liste = villesTournantes(t.villes, article, groupeTheme(cat))
+  // 11/12/2026 (demande de l'utilisateur) : chaque article punaises lie Boulogne-Billancourt et 3 villes phares du 92 en rotation
+  if (cat !== 'Punaises de lit') return { ...t, liste }
+  const phares = PHARES_92.map((s) => t.villes.find((v) => v.slug === s)).filter((v): v is { slug: string; nom: string } => !!v)
+  const boulogne = phares.filter((v) => v.slug === BOULOGNE)
+  const fixes = [...boulogne, ...rotation(phares.filter((v) => v.slug !== BOULOGNE), article + '-phares', 3)]
+  return { ...t, liste: [...fixes, ...liste.filter((v) => !fixes.some((f) => f.slug === v.slug))] }
 }
 import IdentifierRongeur from '@/components/blog/IdentifierRongeur'
 import EchelleCrottes from '@/components/blog/EchelleCrottes'
 import BruitsRongeurs from '@/components/blog/BruitsRongeurs'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
+import { PHARES_92, BOULOGNE } from '@/lib/phares-92'
 
 // Maillage blog → pages dératisation par ville (12/11/2026) : sur chaque article rongeurs,
 // les départements et les villes où nos pages sont déjà vues par Google.

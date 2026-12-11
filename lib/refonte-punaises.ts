@@ -10571,6 +10571,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un nourrisson, une personne âgée ou malade est piqué, qu’une famille ne dort plus ou qu’un meublé doit être reloué. Appelez-nous : nous proposons la première date libre, au tarif habituel le samedi et le dimanche.',
         'Pour choisir une **entreprise de désinsectisation** à Boulogne, demandez le numéro **Certibiocide** du technicien, un prix écrit, le **second passage** compris et une **attestation** de garantie. Un tarif annoncé au téléphone qui triple une fois sur place, ou un paiement exigé en espèces, doivent vous alerter ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Issy-les-Moulineaux, Meudon, Paris 16e et Paris 15e entourent Boulogne-Billancourt. Lorsqu’un étudiant partage sa vie entre un studio boulonnais et le logement familial dans l’une de ces villes, notre **exterminateur de punaises de lit** traite les deux à quelques jours d’écart : c’est la seule voie vers une **élimination** complète.',
+        'Depuis Boulogne-Billancourt, notre **exterminateur de punaises de lit** suit aussi la Seine jusqu’au quartier d’affaires de La Défense : nous traitons les appartements de [Puteaux](/punaises-de-lit/puteaux), de [Courbevoie](/punaises-de-lit/courbevoie) et de [Suresnes](/punaises-de-lit/suresnes), et, de l’autre côté du bois de Boulogne, ceux de [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine).',
       ],
     },
     intervention: {
@@ -10799,6 +10800,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un nourrisson, une personne âgée ou malade est piqué, ou qu’une famille ne dort plus. Appelez-nous : nous proposons la date la plus proche, au même prix le week-end.',
         'Pour choisir une **entreprise de désinsectisation** à Nanterre, vérifiez le numéro **Certibiocide** du technicien, exigez un prix écrit, le **second passage** inclus et une **attestation** de garantie. Méfiez-vous des affichettes dans les halls et des démarcheurs qui se présentent sans avoir été appelés ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Rueil-Malmaison, Suresnes, Puteaux, Courbevoie, La Garenne-Colombes et Colombes entourent Nanterre. Lorsqu’un étudiant vit la semaine en résidence et le week-end chez ses parents dans l’une de ces villes, notre **exterminateur de punaises de lit** traite les deux logements à quelques jours d’écart, condition d’une **élimination** durable.',
+        'Au-delà de La Défense, la même équipe traite les punaises de lit à [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine) et à [Levallois-Perret](/punaises-de-lit/levallois-perret), sur l’autre rive de la Seine, à [Asnières-sur-Seine](/punaises-de-lit/asnieres-sur-seine) au nord, et jusqu’à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), la ville la plus peuplée du département.',
       ],
     },
     intervention: {
@@ -11027,6 +11029,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un nourrisson, un aîné ou un malade se fait piquer, ou que la famille ne dort plus. Appelez-nous : nous proposons la première date libre, sans surcoût le dimanche.',
         'Pour choisir votre **entreprise de désinsectisation** à Asnières, demandez le numéro **Certibiocide** du technicien, un prix écrit, le **second passage** compris et une **attestation** de garantie. Un prix d’appel très bas sur une affichette, qui grimpe une fois le technicien entré, est un signal d’alerte ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Gennevilliers, Colombes, Courbevoie, Clichy, Levallois-Perret et Paris 17e entourent Asnières. Lorsqu’un couple partage son temps entre deux logements de ces villes, notre **exterminateur de punaises de lit** traite les deux à quelques jours d’intervalle, pour une **élimination** sans retour.',
+        'Vers l’ouest, le secteur de La Défense est proche d’Asnières-sur-Seine : nous y traitons les logements de [Puteaux](/punaises-de-lit/puteaux), de [Nanterre](/punaises-de-lit/nanterre) et de [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes), et plus au sud ceux de [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine) ; [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt) est aussi desservie par notre équipe.',
       ],
     },
     intervention: {
@@ -11259,6 +11262,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un nourrisson, une personne âgée ou malade est piqué, ou que plus personne ne dort à la maison. Téléphonez-nous : nous fixons la date la plus proche, sans supplément le week-end.',
         'Pour choisir une **entreprise de désinsectisation** à Colombes, vérifiez le numéro **Certibiocide** du technicien, exigez un devis écrit, le **second passage** inclus et une **attestation** de garantie. Méfiez-vous des démarcheurs qui sonnent aux portes des pavillons ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Asnières-sur-Seine, Gennevilliers, La Garenne-Colombes, Nanterre et Courbevoie bordent Colombes, et Argenteuil est de l’autre côté de la Seine. Quand une famille vit entre deux maisons de ces villes, notre **exterminateur de punaises de lit** traite les deux sur la même quinzaine, pour une **élimination** sans retour.',
+        'Au sud de Colombes, derrière La Garenne-Colombes, s’élèvent les tours de La Défense : nous traitons aussi les punaises de lit à [Puteaux](/punaises-de-lit/puteaux), à [Suresnes](/punaises-de-lit/suresnes) et à [Rueil-Malmaison](/punaises-de-lit/rueil-malmaison), et, de l’autre côté de la Seine, à [Levallois-Perret](/punaises-de-lit/levallois-perret) et à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt).',
       ],
     },
     intervention: {
@@ -11494,6 +11498,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** s’impose quand un nourrisson, une femme enceinte ou une personne âgée se fait piquer, ou quand le sommeil de toute la famille est compromis. Appelez-nous : nous proposons la première date libre, sans supplément le soir ni le week-end.',
         'Pour choisir une **entreprise de désinsectisation** à Courbevoie, demandez le numéro **Certibiocide** du technicien, un **devis écrit** avant toute intervention, le **second passage** inclus et une **attestation** à la fin. Refusez les offres trop basses par téléphone, avec un prix qui triple sur place ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Courbevoie touche Puteaux, La Garenne-Colombes, Bois-Colombes et Asnières-sur-Seine ; de l’autre côté de la Seine se trouvent Levallois-Perret, Neuilly-sur-Seine et, plus loin, le 17e arrondissement de Paris. Notre **exterminateur de punaises de lit** traite, au besoin, deux adresses liées sur la même quinzaine, pour une **élimination** complète.',
+        'Courbevoie partage le quartier d’affaires de La Défense avec [Nanterre](/punaises-de-lit/nanterre), Puteaux et La Garenne-Colombes ; au-delà, notre **société de désinsectisation** traite les punaises de lit à [Suresnes](/punaises-de-lit/suresnes), à [Rueil-Malmaison](/punaises-de-lit/rueil-malmaison), à [Colombes](/punaises-de-lit/colombes) et jusqu’à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt).',
       ],
     },
     intervention: {
@@ -11733,6 +11738,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un nourrisson, une femme enceinte ou une personne malade est piqué, ou quand plus personne ne dort. Appelez-nous : nous fixons la date la plus proche, au même tarif le week-end.',
         'Pour choisir une **entreprise de désinsectisation** à Rueil, exigez le numéro **Certibiocide** du technicien, un devis écrit avant de commencer, le **second passage** inclus et une **attestation** de fin de traitement. Méfiez-vous des prospectus glissés dans les boîtes aux lettres avec des prix d’appel qui triplent sur place ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Rueil touche Nanterre, Suresnes, Garches et Vaucresson dans le 92, et Bougival, Croissy-sur-Seine, Chatou et Carrières-sur-Seine dans les Yvelines, de l’autre côté de la Seine. Notre **exterminateur de punaises de lit** traite deux logements liés sur la même quinzaine quand une famille vit entre deux de ces villes, pour une **élimination** complète.',
+        'Le RER A met Rueil-Malmaison à trois stations de La Défense : nous traitons aussi les appartements de [Courbevoie](/punaises-de-lit/courbevoie) et de [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes), puis ceux de [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine), de [Levallois-Perret](/punaises-de-lit/levallois-perret) et de [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt).',
       ],
     },
     intervention: {
@@ -11969,6 +11975,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un nourrisson, une femme enceinte ou une personne âgée est piqué, ou que personne ne dort plus. Un coup de fil suffit : le créneau le plus proche vous est réservé, même un dimanche, sans supplément.',
         'Pour choisir une **entreprise de désinsectisation** à Levallois, exigez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** à la fin. Un prix d’appel au téléphone qui triple une fois chez vous est le signe d’une arnaque ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Levallois touche Clichy, Neuilly-sur-Seine et le 17e arrondissement de Paris ; de l’autre côté de la Seine, par le pont de Levallois, se trouvent Courbevoie et Asnières. Notre **exterminateur de punaises de lit** traite, si besoin, deux adresses liées sur la même quinzaine, pour une **élimination** complète.',
+        'Face à Levallois-Perret, de l’autre côté de la Seine, commencent Courbevoie et le secteur de La Défense : nous traitons aussi les punaises de lit à [Puteaux](/punaises-de-lit/puteaux), à [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes) et à [Nanterre](/punaises-de-lit/nanterre), et au sud à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt) et à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux).',
       ],
     },
     intervention: {
@@ -12204,6 +12211,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** s’impose quand un nourrisson, une femme enceinte ou une personne âgée est piqué, ou que plus personne ne dort. Nous réservons alors le créneau le plus proche, week-end compris, au tarif de la semaine.',
         'Pour choisir une **entreprise de désinsectisation** à Issy, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** finale. Fuyez les prix d’appel annoncés au téléphone et multipliés une fois chez vous ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Issy touche le **15e arrondissement**, Boulogne-Billancourt, Meudon, Clamart et Vanves, et Malakoff n’est pas loin. Notre **exterminateur de punaises de lit** traite, si besoin, deux logements liés sur la même quinzaine, pour une **élimination** complète.',
+        'Le tramway T2 part d’Issy-les-Moulineaux et longe la Seine jusqu’à La Défense : sur son tracé, nous traitons aussi les punaises de lit à [Suresnes](/punaises-de-lit/suresnes), à [Puteaux](/punaises-de-lit/puteaux) et à [Courbevoie](/punaises-de-lit/courbevoie), et plus au nord à [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine) et à [Levallois-Perret](/punaises-de-lit/levallois-perret).',
       ],
     },
     intervention: {
@@ -12439,6 +12447,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un nourrisson, une femme enceinte ou une personne âgée est piqué, ou quand la famille ne dort plus. Appelez-nous : la première date libre vous est réservée, au même tarif le week-end.',
         'Pour choisir une **entreprise de désinsectisation** à Clichy, exigez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation**. Les démarcheurs qui annoncent un prix très bas au téléphone puis le triplent sur place sont à éviter ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Clichy touche Levallois-Perret, Asnières-sur-Seine par le pont, Saint-Ouen et le **17e arrondissement** ; Gennevilliers est à quelques minutes. Quand un Clichois partage sa vie entre deux adresses de ces communes, notre **exterminateur de punaises de lit** programme les deux traitements ensemble, gage d’une **élimination** sans retour.',
+        'À l’ouest de Clichy, au-delà de Levallois-Perret, se dressent les tours de La Défense : nous y traitons les punaises de lit à [Courbevoie](/punaises-de-lit/courbevoie), à [Puteaux](/punaises-de-lit/puteaux) et à [Nanterre](/punaises-de-lit/nanterre), et nous intervenons aussi à [Colombes](/punaises-de-lit/colombes) et à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt).',
       ],
     },
     intervention: {
@@ -12673,6 +12682,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un nourrisson, une femme enceinte ou une personne âgée est piqué, ou que la maison ne dort plus. Un appel suffit : nous fixons le rendez-vous le plus proche, dimanche compris, sans supplément.',
         'Pour choisir une **entreprise de désinsectisation** à Antony, demandez le numéro **Certibiocide** du technicien, un devis écrit avant toute intervention, le **second passage** inclus et une **attestation**. Les prospectus aux prix très bas qui triplent sur place sont à fuir ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Antony touche Bourg-la-Reine, Sceaux et Châtenay-Malabry dans le 92, Fresnes et L’Haÿ-les-Roses dans le 94, Massy, Wissous et Verrières-le-Buisson dans l’Essonne. Notre **exterminateur de punaises de lit** coordonne, au besoin, deux logements liés sur la même quinzaine, pour une **élimination** complète.',
+        'Au nord du département, notre équipe traite aussi les punaises de lit à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), la ville la plus peuplée des Hauts-de-Seine, à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux), et dans le secteur de La Défense, à [Courbevoie](/punaises-de-lit/courbevoie), à [Puteaux](/punaises-de-lit/puteaux) et à [Nanterre](/punaises-de-lit/nanterre) : même protocole qu’à Antony, même garantie d’un an.',
       ],
     },
     intervention: {
@@ -12907,6 +12917,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Il y a **urgence** dès qu’un bébé, une future maman ou un aîné se réveille couvert de boutons, ou quand le sommeil de la maisonnée est compromis. Un appel suffit : nous réservons le premier créneau libre, le dimanche au même prix.',
         'Pour choisir une **entreprise de désinsectisation** à Neuilly, demandez le numéro **Certibiocide** du technicien, un devis écrit, la **seconde visite** comprise et une **attestation** de fin de traitement. Un tarif annoncé au téléphone puis multiplié sur place est le signe d’un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Neuilly touche le **16e** et le **17e arrondissement**, Levallois-Perret, et fait face à Courbevoie et Puteaux de l’autre côté de la Seine. Notre **exterminateur de punaises de lit** traite, si nécessaire, une résidence principale et un pied-à-terre sur la même quinzaine, pour une **élimination** complète.',
+        'Le pont de Neuilly ouvre sur La Défense : nous traitons aussi les appartements de [Nanterre](/punaises-de-lit/nanterre), de [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes) et de [Suresnes](/punaises-de-lit/suresnes), et, au sud, par-delà le bois de Boulogne, ceux de [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt).',
       ],
     },
     intervention: {
@@ -13144,6 +13155,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un bébé, une femme enceinte ou une personne âgée est piqué, ou quand la famille ne dort plus. Un appel suffit : le premier créneau libre est pour vous, dimanche compris, sans supplément.',
         'Pour choisir une **entreprise de désinsectisation** à Clamart, exigez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** finale. Un prix d’appel annoncé au téléphone puis triplé sur place signe un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Clamart touche Issy-les-Moulineaux, Vanves, Malakoff, Châtillon, Fontenay-aux-Roses, Le Plessis-Robinson, Meudon et Vélizy-Villacoublay. Notre **exterminateur de punaises de lit** traite, au besoin, deux logements liés sur la même quinzaine, pour une **élimination** complète.',
+        'Clamart est voisine d’Issy-les-Moulineaux et de Meudon ; un peu plus au nord, nous traitons les punaises de lit à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), et jusqu’au secteur de La Défense, à [Puteaux](/punaises-de-lit/puteaux), à [Courbevoie](/punaises-de-lit/courbevoie) et à [Suresnes](/punaises-de-lit/suresnes).',
       ],
     },
     intervention: {
@@ -13382,6 +13394,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un bébé, une femme enceinte ou une personne âgée est piqué, ou que la famille ne dort plus. Un appel suffit : le premier rendez-vous libre vous est réservé, sans supplément le week-end.',
         'Pour choisir une **entreprise de désinsectisation** à Gennevilliers, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation**. Méfiez-vous des démarcheurs qui annoncent un petit prix au téléphone puis le triplent ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Gennevilliers touche Asnières-sur-Seine, Colombes, Villeneuve-la-Garenne, Saint-Denis et L’Île-Saint-Denis, Épinay-sur-Seine par la Seine, et Argenteuil au-delà du pont. Si une famille est répartie entre deux de ces villes, notre **exterminateur de punaises de lit** cale les deux traitements dans la même quinzaine : c’est la clé d’une **élimination** durable.',
+        'De Gennevilliers, l’A86 mène à La Défense : nous traitons aussi les punaises de lit à [Courbevoie](/punaises-de-lit/courbevoie), à [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes) et à [Nanterre](/punaises-de-lit/nanterre), et plus au sud à [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine), à [Levallois-Perret](/punaises-de-lit/levallois-perret) et à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt).',
       ],
     },
     intervention: {
@@ -13618,6 +13631,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un bébé, une femme enceinte ou un aîné est piqué, ou quand la famille ne dort plus. Un appel suffit : nous fixons le premier rendez-vous libre, même le dimanche, sans supplément.',
         'Pour choisir une **entreprise de désinsectisation** à Suresnes, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation**. Un tarif d’appel qui triple une fois le technicien chez vous est le signe d’un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Suresnes touche Puteaux, Nanterre, Rueil-Malmaison et Saint-Cloud, et fait face au bois de Boulogne et au **16e arrondissement** de l’autre côté de la Seine. Lorsqu’un proche vit dans l’une de ces villes et que les deux foyers se rendent visite, notre **exterminateur de punaises de lit** traite les deux logements dans la même quinzaine, pour une **élimination** sans va-et-vient.',
+        'Suresnes touche Puteaux et le quartier d’affaires : au-delà de La Défense, nous traitons aussi les punaises de lit à [Courbevoie](/punaises-de-lit/courbevoie) et à [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes), et le long de la Seine à [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine) et à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux).',
       ],
     },
     intervention: {
@@ -13852,6 +13866,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un bébé, une future maman ou un aîné est piqué, ou que la famille ne dort plus. Un coup de fil suffit : nous réservons le premier créneau disponible, week-end compris, sans majoration.',
         'Pour choisir une **entreprise de désinsectisation** à Meudon, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** de fin de traitement. Un prix d’appel qui triple sur place est le signe d’un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Meudon touche Issy-les-Moulineaux, Clamart, Sèvres, Chaville et Vélizy-Villacoublay, et regarde Boulogne-Billancourt de l’autre côté de la Seine. Notre **exterminateur de punaises de lit** traite, si deux foyers liés sont touchés, les deux logements dans la même quinzaine, pour une **élimination** sans retour.',
+        'Le tramway T2 longe la Seine au pied de Meudon et remonte jusqu’à La Défense : nous traitons aussi les punaises de lit à [Suresnes](/punaises-de-lit/suresnes), à [Puteaux](/punaises-de-lit/puteaux), à [Courbevoie](/punaises-de-lit/courbevoie) et, plus au nord, à [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine).',
       ],
     },
     intervention: {
@@ -14090,6 +14105,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un bébé, une femme enceinte ou une personne âgée est piqué, ou que personne ne dort plus à la maison. Appelez-nous : la première date libre vous est réservée, samedi et dimanche compris, sans supplément.',
         'Pour choisir une **entreprise de désinsectisation** à Montrouge, exigez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation**. Un tarif d’appel annoncé au téléphone puis multiplié une fois chez vous signe un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Montrouge touche le **14e arrondissement**, Malakoff, Châtillon, Bagneux, Arcueil et Gentilly. Quand deux foyers liés vivent dans deux de ces villes, notre **exterminateur de punaises de lit** programme les deux adresses à quelques jours d’intervalle : c’est ainsi qu’on obtient une **élimination** sans rechute.',
+        'Montrouge est à l’opposé de La Défense dans le département, mais la même équipe intervient partout : punaises de lit traitées à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux), à [Courbevoie](/punaises-de-lit/courbevoie) et à [Puteaux](/punaises-de-lit/puteaux).',
       ],
     },
     intervention: {
@@ -14329,6 +14345,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie dès qu’un bébé, une femme enceinte ou une personne âgée est piqué, ou que plus personne ne dort. Appelez-nous : la date la plus proche vous est réservée, week-end compris, sans majoration.',
         'Pour choisir une **entreprise de désinsectisation** à Bagneux, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** de fin de traitement. Méfiez-vous des prospectus qui affichent un prix très bas, multiplié une fois le technicien chez vous ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Bagneux touche Montrouge, Châtillon, Fontenay-aux-Roses, Sceaux et Bourg-la-Reine dans le 92, et Arcueil et Cachan dans le Val-de-Marne. Quand deux foyers liés vivent de part et d’autre de la limite, notre **exterminateur de punaises de lit** traite les deux logements à quelques jours d’intervalle, pour une **élimination** sans rechute.',
+        'Depuis Bagneux, notre **entreprise de désinsectisation** couvre tout le 92 : [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt) et [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux) au sud-ouest de Paris, puis les villes du quartier d’affaires de La Défense, [Nanterre](/punaises-de-lit/nanterre), [Courbevoie](/punaises-de-lit/courbevoie) et [Puteaux](/punaises-de-lit/puteaux).',
       ],
     },
     intervention: {
@@ -14564,6 +14581,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'On parle d’**urgence** quand un nourrisson, une future maman ou un parent âgé se fait dévorer chaque nuit, ou quand l’épuisement gagne toute la famille. Un appel suffit : le premier rendez-vous libre vous est réservé, week-end compris, sans majoration.',
         'Pour choisir une **entreprise de désinsectisation** à Puteaux, exigez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** finale. Un prix d’appel au téléphone qui triple sur place trahit un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Puteaux touche Courbevoie, Nanterre et Suresnes, et fait face à Neuilly-sur-Seine et au bois de Boulogne de l’autre côté de la Seine. Si vos enfants ou vos parents habitent l’une de ces communes et que vous vous rendez visite, notre **exterminateur de punaises de lit** traite les deux adresses dans la même quinzaine : sans cela, l’**élimination** ne tient pas.',
+        'Puteaux partage La Défense avec Courbevoie, Nanterre et [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes) ; de là, nous traitons aussi les punaises de lit à [Rueil-Malmaison](/punaises-de-lit/rueil-malmaison) par le RER A, à [Levallois-Perret](/punaises-de-lit/levallois-perret) et, en remontant la Seine, à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt) et à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux).',
       ],
     },
     intervention: {
@@ -14800,6 +14818,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un nourrisson, une femme enceinte ou une personne fragile est piqué, ou quand la famille ne dort plus. Un appel suffit : nous réservons le premier créneau disponible, samedi et dimanche compris, au tarif de la semaine.',
         'Pour choisir une **entreprise de désinsectisation** à Châtillon, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** de fin de traitement. Un petit prix annoncé par téléphone qui triple sur place est le signe d’un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Châtillon touche Montrouge, Malakoff, Bagneux, Fontenay-aux-Roses et Clamart. Quand deux foyers proches habitent deux de ces villes et se rendent visite, notre **exterminateur de punaises de lit** traite les deux logements dans la même quinzaine, condition d’une **élimination** durable des punaises.',
+        'Châtillon est au sud du département ; plus au nord-ouest, nous traitons aussi les punaises de lit à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux), à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt) et jusqu’au secteur de La Défense, à [Puteaux](/punaises-de-lit/puteaux) et à [Courbevoie](/punaises-de-lit/courbevoie).',
       ],
     },
     intervention: {
@@ -15037,6 +15056,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un bébé, une femme enceinte ou une personne âgée est piqué, ou que la famille ne dort plus. Un appel suffit : le premier rendez-vous libre vous est réservé, samedi et dimanche compris, sans majoration.',
         'Pour choisir une **entreprise de désinsectisation** à Châtenay-Malabry, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** de fin de traitement. Un prix d’appel au téléphone qui triple sur place est le signe d’un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Châtenay-Malabry touche Antony, Sceaux et Le Plessis-Robinson, et Verrières-le-Buisson dans l’Essonne ; Fontenay-aux-Roses et Bourg-la-Reine sont à quelques minutes. Quand deux foyers liés habitent deux de ces villes, notre **exterminateur de punaises de lit** cale les deux interventions dans la même période, condition d’une **élimination** sans rechute.',
+        'De Châtenay-Malabry à La Défense, la même entreprise intervient dans tout le 92 : [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux), [Rueil-Malmaison](/punaises-de-lit/rueil-malmaison), puis [Nanterre](/punaises-de-lit/nanterre) et [Puteaux](/punaises-de-lit/puteaux).',
       ],
     },
     intervention: {
@@ -15272,6 +15292,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un bébé, une future maman ou un aîné est piqué, ou que la famille ne dort plus. Un appel suffit : le premier créneau libre vous est réservé, même le dimanche, au tarif de la semaine.',
         'Pour choisir une **entreprise de désinsectisation** à Malakoff, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** finale. Un tarif d’appel qui triple une fois chez vous signe un démarcheur ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Malakoff touche Vanves, les **14e** et **15e arrondissements**, Montrouge, Châtillon et Clamart. Si vos proches vivent dans l’une de ces villes et que vous vous rendez visite, notre **exterminateur de punaises de lit** traite les deux logements dans la même période, pour une **élimination** qui tienne, sans va-et-vient de punaises.',
+        'Malakoff touche Vanves et Clamart, et [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux) n’est pas loin : nous y traitons les punaises de lit, comme à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt) et, plus au nord, à [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine), à [Courbevoie](/punaises-de-lit/courbevoie) et à [Puteaux](/punaises-de-lit/puteaux), autour de La Défense.',
       ],
     },
     intervention: {
@@ -15507,6 +15528,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Pour un parent très âgé qui ne dort plus, un nourrisson couvert de boutons ou une grossesse en cours, n’attendez pas : c’est une **urgence**. Un appel suffit : le premier créneau libre vous est réservé, samedi et dimanche compris, sans majoration.',
         'Pour choisir une **entreprise de désinsectisation** à Vanves, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** finale. Méfiez-vous des démarchages auprès des personnes âgées, avec des prix qui triplent une fois sur place ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Vanves touche Issy-les-Moulineaux, Malakoff, Clamart et le **15e arrondissement**, et le 14e est à quelques rues. Si deux foyers d’une même famille habitent deux de ces villes et se rendent visite, notre **exterminateur de punaises de lit** programme les deux interventions à quelques jours d’intervalle, pour une **élimination** sans retour.',
+        'Vanves est voisine d’Issy-les-Moulineaux ; juste après vient [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), où nous traitons aussi les punaises de lit, comme dans les villes de La Défense, [Courbevoie](/punaises-de-lit/courbevoie), [Puteaux](/punaises-de-lit/puteaux) et [Nanterre](/punaises-de-lit/nanterre).',
       ],
     },
     intervention: {
@@ -15742,6 +15764,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** se justifie quand un nourrisson, une femme enceinte ou un aîné est piqué, ou que plus personne ne dort. Un coup de fil suffit : nous réservons le premier créneau, samedi et dimanche compris, au tarif de la semaine.',
         'Pour choisir une **entreprise de désinsectisation** à Sceaux, demandez le numéro **Certibiocide** du technicien, un devis écrit, le **second passage** inclus et une **attestation** finale. Fuyez les offres alléchantes au téléphone qui gonflent une fois la porte ouverte ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Sceaux touche Bourg-la-Reine, Antony, Châtenay-Malabry, Le Plessis-Robinson et Fontenay-aux-Roses. Quand un étudiant loge à Sceaux et rentre le week-end chez ses parents dans l’une de ces villes, notre **exterminateur de punaises de lit** traite le studio et la maison familiale à quelques jours d’intervalle : c’est la seule façon d’obtenir une **élimination** sans retour.',
+        'De Sceaux, notre **entreprise de désinsectisation** intervient aussi dans le nord du département : [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine), [Levallois-Perret](/punaises-de-lit/levallois-perret) et le secteur de La Défense, avec [Courbevoie](/punaises-de-lit/courbevoie) et [Puteaux](/punaises-de-lit/puteaux).',
       ],
     },
     intervention: {
@@ -15977,6 +16000,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Une **urgence** est justifiée quand un aîné ne dort plus, qu’un bébé est piqué ou que la famille campe au salon. Appelez : nous proposons le premier créneau libre, y compris le week-end, sans majoration.',
         'Pour choisir une **entreprise de désinsectisation** à Bourg-la-Reine, exigez un devis écrit avant le passage, le numéro Certibiocide du technicien, une contre-visite comprise et une attestation de fin de traitement. Méfiez-vous des tarifs annoncés au téléphone qui triplent sur place ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Bourg-la-Reine touche Bagneux, Cachan, L’Haÿ-les-Roses, Antony et Sceaux, et Fontenay-aux-Roses n’est qu’à quelques rues. Quand une famille se partage entre deux de ces villes, chez des grands-parents ou en garde alternée, notre **exterminateur de punaises de lit** traite les deux logements dans la même semaine : c’est la condition d’une **élimination** durable.',
+        'Bourg-la-Reine est au sud du département ; à l’ouest de Paris, nous traitons aussi les punaises de lit à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux) et dans les villes de La Défense, [Nanterre](/punaises-de-lit/nanterre), [Puteaux](/punaises-de-lit/puteaux) et [Courbevoie](/punaises-de-lit/courbevoie).',
       ],
     },
     intervention: {
@@ -16212,6 +16236,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'L’**urgence** est réelle quand un bébé, une femme enceinte ou une personne âgée est piqué, ou que plus personne ne dort dans l’appartement. Un appel suffit : nous gardons le premier créneau disponible, week-end inclus, sans supplément.',
         'Pour choisir une **entreprise de désinsectisation** à Fontenay-aux-Roses, demandez un devis écrit, le numéro Certibiocide du technicien, une contre-visite comprise dans le prix et une attestation à la fin. Fuyez les annonces qui affichent un prix d’appel puis facturent le triple sur place ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Fontenay-aux-Roses touche Châtillon, Bagneux, Clamart, Sceaux, Châtenay-Malabry et Le Plessis-Robinson, et Bourg-la-Reine est toute proche. Quand une famille vit entre deux de ces villes, chez des grands-parents ou en garde alternée, notre **exterminateur de punaises de lit** traite les deux logements à quelques jours d’écart : sans cela, aucune **élimination** n’est durable.',
+        'Fontenay-aux-Roses est voisine de Clamart ; en remontant vers le nord, nous traitons aussi les punaises de lit à [Issy-les-Moulineaux](/punaises-de-lit/issy-les-moulineaux), à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), puis à [Suresnes](/punaises-de-lit/suresnes), à [Puteaux](/punaises-de-lit/puteaux) et à [Courbevoie](/punaises-de-lit/courbevoie), autour de La Défense.',
       ],
     },
     intervention: {
@@ -16445,6 +16470,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Il y a **urgence** quand un nourrisson ou une femme enceinte est piqué, ou que plus personne ne dort dans l’appartement. Appelez : nous réservons le premier créneau disponible, samedi et dimanche compris, au prix habituel.',
         'Pour choisir une **entreprise de désinsectisation** à La Garenne-Colombes, demandez un devis écrit, le numéro Certibiocide du technicien, une contre-visite incluse et une attestation de fin de traitement. Méfiez-vous des tarifs d’appel annoncés au téléphone qui triplent une fois sur place ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'La Garenne-Colombes est bordée par Colombes au nord, Bois-Colombes à l’est, Courbevoie au sud et Nanterre à l’ouest. Quand un couple vit entre deux de ces villes, ou qu’un enfant passe une semaine sur deux chez l’autre parent, notre **exterminateur de punaises de lit** traite les deux logements à quelques jours d’intervalle : c’est la condition d’une **élimination** durable.',
+        'Une partie de La Garenne-Colombes, les Champs-Philippe, relève de l’aménagement de La Défense : nous traitons aussi les punaises de lit à [Suresnes](/punaises-de-lit/suresnes) et à [Rueil-Malmaison](/punaises-de-lit/rueil-malmaison), de l’autre côté du pont de Neuilly à [Neuilly-sur-Seine](/punaises-de-lit/neuilly-sur-seine), et jusqu’à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt).',
       ],
     },
     intervention: {

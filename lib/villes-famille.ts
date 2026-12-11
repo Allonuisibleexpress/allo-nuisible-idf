@@ -13,6 +13,7 @@ import { VILLES_DIOGENE } from './villes-diogene'
 import { VILLES_FRELONS, frelonsIndexee } from './villes-frelons'
 import { CENTRES } from './centres-villes'
 import { POLE } from './pole-saint-maurice'
+import { PHARES_92, BOULOGNE } from './phares-92'
 
 type V = { slug: string; nom: string; code: string }
 const simple = (l: { slug: string; nom: string; code: string }[]): V[] => l.map(({ slug, nom, code }) => ({ slug, nom, code }))
@@ -88,7 +89,17 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
   }
   const pris = new Set(proches.map((v) => v.slug))
   // Rotation : 4 villes du 92 (sauf sur les pages du 92), puis 3 villes des autres départements hors 94 (le 94 est déjà très relié)
-  const du92 = code === '92' ? [] : tourner(avecKm.filter((v) => v.code === '92' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), slug + basePath, 4)
+  // 11/12/2026 (demande de l'utilisateur) : sur les pages punaises hors 92, Boulogne-Billancourt toujours, 3 villes phares
+  // (La Défense, grandes villes) en rotation, puis 4 autres villes du 92 en rotation (comme avant)
+  const phares = basePath === '/punaises-de-lit' && code !== '92'
+    ? (() => {
+        const l = PHARES_92.map((s) => avecKm.find((v) => v.slug === s && !pris.has(s))).filter((v): v is V & { km: number } => !!v)
+        const b = l.filter((v) => v.slug === BOULOGNE)
+        return [...b, ...tourner(l.filter((v) => v.slug !== BOULOGNE), 'phares' + slug, 3)]
+      })()
+    : []
+  phares.forEach((v) => pris.add(v.slug))
+  const du92 = code === '92' ? [] : [...phares, ...tourner(avecKm.filter((v) => v.code === '92' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), slug + basePath, 4)]
   du92.forEach((v) => pris.add(v.slug))
   // 30/11/2026 : 2 villes du 93 en rotation (les villes du 93 étaient les moins liées de leurs familles)
   const du93 = code === '93' ? [] : tourner(avecKm.filter((v) => v.code === '93' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), '93' + slug + basePath, 2)
@@ -99,4 +110,18 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
   // 01/12/2026 (bilan : grande couronne à 40-49 liens entrants contre 55-80 dans le 94) : 8 villes de grande couronne en rotation au lieu de 3
   const autres = tourner(avecKm.filter((v) => !['75', '92', '93', '94'].includes(v.code) && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 8)
   return [...proches, ...du92, ...du93, ...du75, ...autres]
+}
+
+// 11/12/2026 (audit du maillage punaises 92) : les pages département ne liaient, hors de leur département, que les villes
+// autour de Saint-Maurice. Voici les villes des autres départements les plus proches de ce département (distance minimale à
+// l'une de ses villes), pour relier chaque page département à ses vrais voisins.
+export function villesVoisinesDep(basePath: string, code: string, n = 12): (V & { km: number })[] {
+  const liste = VILLES_PAR_SERVICE[basePath] ?? []
+  const dedans = liste.filter((v) => v.code === code)
+  if (!dedans.length) return []
+  return liste.filter((v) => v.code !== code)
+    .map((v) => ({ ...v, km: Math.min(...dedans.map((x) => km(x.slug, v.slug))) }))
+    .filter((v) => v.km < 999)
+    .sort((a, b) => a.km - b.km || a.nom.localeCompare(b.nom))
+    .slice(0, n)
 }

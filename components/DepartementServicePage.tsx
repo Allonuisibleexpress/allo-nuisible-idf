@@ -165,7 +165,8 @@ import DossierLocal from '@/components/DossierLocal'
 import FaqLien from '@/components/FaqLien'
 import { DOSSIERS_DERATISATION } from '@/lib/dossiers-deratisation'
 import { DOSSIERS_PUNAISES } from '@/lib/dossiers-punaises'
-import { villesPoleService } from '@/lib/villes-famille'
+import { villesPoleService, villesVoisinesDep } from '@/lib/villes-famille'
+import PunaisesPhares92 from '@/components/PunaisesPhares92'
 import { parNom } from '@/lib/tri-villes'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 
@@ -192,7 +193,10 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   const autresServices = (Object.keys(SERVICES_DEP) as ServiceDep[]).filter((x) => x !== s)
   const villesProches = villes.slice(0, 6).map((v) => v.nom)
   // Villes autour de notre base de Saint-Maurice (18/11/2026), mises en avant sur toutes les pages département
-  const pole = villesPoleService(c.base, '').filter((v) => !villes.some((x) => x.slug === v.slug))
+  const pole0 = villesPoleService(c.base, '').filter((v) => !villes.some((x) => x.slug === v.slug))
+  // 11/12/2026 (audit maillage 92) : hors 94, 5 villes du pôle seulement, et les villes voisines du département d'abord
+  const voisinsDep = d === 'val-de-marne' ? [] : villesVoisinesDep(c.base, dep.code, 12)
+  const pole = d === 'val-de-marne' ? pole0 : pole0.filter((v) => !voisinsDep.some((x) => x.slug === v.slug)).slice(0, 5)
   // Réponse directe par nuisible (13/11/2026), pour les moteurs de recherche et les IA
   const REP: Record<string, { probleme: string; quoi: string; comment: string; garantie: string }> = {
     deratisation: { probleme: 'rats ou de souris', quoi: 'une dératisation', comment: 'Inspection et recherche des accès, postes d’appâtage sécurisés ou, sans raticide, piège Ekomille et pièges, puis accès rebouchés.', garantie: '1 an : si les rongeurs reviennent, le technicien revient.' },
@@ -510,6 +514,22 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         <PhotoNuisibleVille basePath={c.base} a={dep.dans} />
         <div className="px-4 pt-4" style={{ background: '#0b0b0b' }}><LienEcologique basePath={c.base} slug={d} a={dep.dans} /></div>
 
+        {d === 'hauts-de-seine' && <PunaisesPhares92 fond="#0b0b0b" />}
+        {voisinsDep.length > 0 && (
+          <section className="py-12 px-4" style={{ background: '#0b0b0b' }}>
+            <div className="max-w-5xl mx-auto text-center">
+              <h2 className="text-xl md:text-2xl font-black text-white mb-2">{c.label} : les villes voisines {dep.de}</h2>
+              <p className="text-white/55 text-sm mb-6">Juste de l’autre côté de la limite départementale : même équipe, même méthode, même garantie.</p>
+              <div className="flex flex-wrap justify-center gap-2">
+                {parNom(voisinsDep).map((v) => (
+                  <a key={v.slug} href={`${c.base}/${v.slug}`} className="ln-pastille">
+                    {c.label} {v.nom} <span>({v.code})</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
         {pole.length > 0 && (
           <section className="py-12 px-4" style={{ background: '#0d0d0d' }}>
             <div className="max-w-5xl mx-auto text-center">

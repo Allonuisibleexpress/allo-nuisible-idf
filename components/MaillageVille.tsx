@@ -6,6 +6,7 @@ import { ArrowRight, BookOpen, MapPin } from 'lucide-react'
 import { villesDuDepartement, villesPoleService, villesAutresDepartements } from '@/lib/villes-famille'
 import LienEcologique from '@/components/LienEcologique'
 import { parNom } from '@/lib/tri-villes'
+import PunaisesPhares92 from '@/components/PunaisesPhares92'
 
 const ACCENT = '#E8441A'
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
@@ -54,6 +55,8 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
   const kmTxt = (n: number) => (n < 100 ? ` · ${n.toFixed(1).replace('.', ',')} km` : '')
   if (!dep && !choix.length) return null
   return (
+    <>
+    {code === '92' && basePath !== '/punaises-de-lit' && <PunaisesPhares92 exclure={slug} fond="#0d0d0d" />}
     <section className="py-14 md:py-16 px-4" style={{ background: '#0a0a0a' }}>
       <div className="max-w-5xl mx-auto text-center">
         <LienEcologique basePath={basePath} slug={slug} a={a} />
@@ -150,5 +153,6 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
         )}
       </div>
     </section>
+    </>
   )
 }
