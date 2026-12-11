@@ -1,0 +1,472 @@
+{{Voir homonymes|Mandres (homonymie)}}
+{{Infobox Commune de France
+ | nom                      = Mandres-les-Roses
+ | image                    = Ferme de Monsieur à Mandres-les-Roses.JPG
+ | légende                  = La ferme de Monsieur, inscrite aux monuments historiques.
+ | blason                   = Blason Mandres-les-Roses 94.svg
+ | légende blason           = #Héraldique, logotype et devise
+ | drapeau                  = Logo Mandres-les-Roses.svg
+ | légende drapeau          = 
+ | région                   = [[Île-de-France]]
+ | département              = [[Val-de-Marne]]
+ | arrondissement           = [[Arrondissement de Créteil|Créteil]]
+ | canton                   = [[Canton du Plateau briard]]
+ | circonscription législative = {{Circonscription fr|3|Val-de-Marne}}
+ | insee                    = 94047
+ | cp                       = 94520
+ | maire                    = Nathalie Guesdon
+ | mandat maire             = [[Élections municipales de 2026 dans le Val-de-Marne|2026]]-2032
+ | intercomm                = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]]
+ | latitude                 = 48.7022222222
+ | longitude                = 2.54444444444
+ | alt mini                 = 39
+ | alt maxi                 = 97
+ | superficie               = 3.3
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = <!-- facultatif -->
+ | gentilé                  = Mandrions
+ | géoloc-département       = Val-de-Marne/Île-de-France
+ | siteweb                  = http://www.ville-mandres-les-roses.fr
+}}
+
+'''Mandres-les-Roses''' est une [[commune (France)|commune française]] située dans le [[département français|département]] du [[Val-de-Marne]] en [[région française|région]] [[Île-de-France]].
+
+== Géographie ==
+=== Situation ===
+[[Fichier:VdM-Mandres-les-Roses.png|200px|left|Localisation de Mandres-les-Roses dans le Val-de-Marne.]]
+Mandres-les-Roses est distante de Paris d'environ {{unité|25|km}}, au sud-est de la capitale. Géographiquement, elle appartient au plateau de Brie, vaste plateau bordé par la Marne et la Seine, la côte d'Île-de-France entre Reims et Nogent-sur-Seine, et le rebord oriental du bassin de Paris. C'est une commune dont le territoire est encore aux deux tiers rural. L'altitude moyenne au centre du village est de {{unité|90|m}} et varie entre environ {{unité|39|m}} au niveau de l'Yerres et jusqu'à {{unité|97|m}} en limite avec [[Santeny]]. Elle constitue une zone de transition entre la banlieue parisienne urbanisée ([[Yerres (Essonne)|Yerres]], [[Brunoy]] dans l'Essonne ; [[Boissy-Saint-Léger]] dans le Val-de-Marne) et les plaines agricoles de Seine-et-Marne.
+
+=== Communes limitrophes ===
+{{Section communes limitrophes d'article de commune de France
+ | commune     = Mandres-les-Roses
+ | nord        = 
+ | nord-est    = [[Santeny]]
+ | est         = [[Servon (Seine-et-Marne)|Servon]]<br><small>(''[[Seine-et-Marne]]'')</small>
+ | sud-est     = [[Périgny (Val-de-Marne)|Périgny]]
+ | sud         = [[Boussy-Saint-Antoine]]<br><small>(''[[Essonne (département)|Essonne]]'')</small>
+ | sud-ouest   = [[Épinay-sous-Sénart]]<br><small>(''[[Essonne (département)|Essonne]]'')</small>
+ | ouest       = [[Brunoy]]<br><small>(''[[Essonne (département)|Essonne]]'')</small>
+ | nord-ouest  = [[Villecresnes]]
+ | description = 
+}}
+
+=== Transports ===
+Mandres-les-Roses est desservie par la ligne 23 du [[réseau de bus Pays Briard]] depuis Créteil et Boissy-Saint-Léger, et les lignes C, M et S du [[réseau de bus Val d'Yerres Val de Seine]] depuis Brunoy.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat du Val-de-Marne}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue=fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155|consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1| Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5|°C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine|site=pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.3|°C}}, avec une [[amplitude thermique]] annuelle de {{tmp|15.4|°C}}. Le cumul annuel moyen de précipitations est de {{Unité|660 mm}}, avec {{Unité|10.6|jours}} de précipitations en janvier et {{Unité|7.9|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique installée sur la commune est de {{tmp|11.9|°C}} et le cumul annuel moyen de précipitations est de {{Unité|698.3|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_94042001.pdf|titre= Station Météo-France « Mandres » (commune de Joinville-le-Pont) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_94042001.pdf|titre=Station Météo-France « Mandres » (commune de Mandres-les-Roses) - fiche de métadonnées|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web|url=https://meteofrance.com/climadiag-commune|titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité|date=novembre 2022|site=meteofrance.fr|consulté le=28 décembre 2023}}</ref>.
+
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 94047001.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station MANDRES (94)       {{abréviation discrète|- alt|- altitude}} : {{Unité|93|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=48.709167_N_2.549722_E_scale:300000 lat : 48°42'33"N, lon : 2°32'59"E]</span><br><small>Records établis sur la période du {{date|01-01-1988}} au {{date|31-12-2021}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_94047001.pdf|titre=Fiche 94047001|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=1.8
+|tmin-fev=1.6
+|tmin-mar=3.8
+|tmin-avr=5.8
+|tmin-mai=9.6
+|tmin-jui=12.7
+|tmin-jul=14.5
+|tmin-aou=14
+|tmin-sep=10.8
+|tmin-oct=8.2
+|tmin-nov=4.7
+|tmin-dec=2.4
+|tmin-ann=7.5
+|tmoy-jan=4.5
+|tmoy-fev=5
+|tmoy-mar=8.2
+|tmoy-avr=11
+|tmoy-mai=14.8
+|tmoy-jui=18.1
+|tmoy-jul=20.2
+|tmoy-aou=20
+|tmoy-sep=16.3
+|tmoy-oct=12.4
+|tmoy-nov=7.8
+|tmoy-dec=5
+|tmoy-ann=11.9
+|tmax-jan=7.2
+|tmax-fev=8.6
+|tmax-mar=12.7
+|tmax-avr=16.4
+|tmax-mai=19.9
+|tmax-jui=23.5
+|tmax-jul=25.9
+|tmax-aou=26.1
+|tmax-sep=21.8
+|tmax-oct=16.6
+|tmax-nov=10.9
+|tmax-dec=7.5
+|tmax-ann=16.4
+|prec-jan=57.2
+|prec-fev=50.9
+|prec-mar=49.8
+|prec-avr=50.6
+|prec-mai=67.4
+|prec-jui=58.6
+|prec-jul=60
+|prec-aou=61.1
+|prec-sep=52.4
+|prec-oct=58
+|prec-nov=61.8
+|prec-dec=70.5
+|prec-ann=698.3
+|tmax-record-jan=16.1 | tmax-record-date-jan=<small>27.1.2003</small>
+|tmax-record-fev=22 | tmax-record-date-fev=<small>27.2.2019</small>
+|tmax-record-mar=25 | tmax-record-date-mar=<small>31.3.2021</small>
+|tmax-record-avr=29 | tmax-record-date-avr=<small>20.4.2018</small>
+|tmax-record-mai=33 | tmax-record-date-mai=<small>28.5.2017</small>
+|tmax-record-jui=38 | tmax-record-date-jui=<small>22.6.2017</small>
+|tmax-record-jul=39.5 | tmax-record-date-jul=<small>31.7.2020</small>
+|tmax-record-aou=40.1 | tmax-record-date-aou=<small>6.8.2003</small>
+|tmax-record-sep=35 | tmax-record-date-sep=<small>15.9.2020</small>
+|tmax-record-oct=29.5 | tmax-record-date-oct=<small>1.10.2011</small>
+|tmax-record-nov=23 | tmax-record-date-nov=<small>8.11.2015</small>
+|tmax-record-dec=17.3 | tmax-record-date-dec=<small>16.12.1989</small>
+|tmax-record-ann=40.1 | tmax-record-date-ann=<small>2003</small>
+|tmin-record-jan=-16 | tmin-record-date-jan=<small>8.1.2010</small>
+|tmin-record-fev=-13 | tmin-record-date-fev=<small>7.2.1991</small>
+|tmin-record-mar=-10.5 | tmin-record-date-mar=<small>1.3.2005</small>
+|tmin-record-avr=-3 | tmin-record-date-avr=<small>7.4.2021</small>
+|tmin-record-mai=0.5 | tmin-record-date-mai=<small>7.5.1997</small>
+|tmin-record-jui=1.8 | tmin-record-date-jui=<small>4.6.1991</small>
+|tmin-record-jul=6.1 | tmin-record-date-jul=<small>4.7.1990</small>
+|tmin-record-aou=6 | tmin-record-date-aou=<small>28.8.1998</small>
+|tmin-record-sep=1 | tmin-record-date-sep=<small>30.9.2012</small>
+|tmin-record-oct=-3.8 | tmin-record-date-oct=<small>30.10.1997</small>
+|tmin-record-nov=-10.4 | tmin-record-date-nov=<small>24.11.1998</small>
+|tmin-record-dec=-10.3 | tmin-record-date-dec=<small>29.12.1996</small>
+|tmin-record-ann=-16 | tmin-record-date-ann=<small>2010</small>
+|pluie-record-jan=35 | pluie-record-date-jan=<small>21.1.1995</small>
+|pluie-record-fev=28 | pluie-record-date-fev=<small>15.2.2006</small>
+|pluie-record-mar=25 | pluie-record-date-mar=<small>20.3.2010</small>
+|pluie-record-avr=36.3 | pluie-record-date-avr=<small>14.4.1999</small>
+|pluie-record-mai=60 | pluie-record-date-mai=<small>10.5.2019</small>
+|pluie-record-jui=60 | pluie-record-date-jui=<small>3.6.2020</small>
+|pluie-record-jul=75 | pluie-record-date-jul=<small>13.7.2021</small>
+|pluie-record-aou=49 | pluie-record-date-aou=<small>7.8.2007</small>
+|pluie-record-sep=55.4 | pluie-record-date-sep=<small>23.9.2006</small>
+|pluie-record-oct=40 | pluie-record-date-oct=<small>20.10.2001</small>
+|pluie-record-nov=25 | pluie-record-date-nov=<small>20.11.2015</small>
+|pluie-record-dec=32 | pluie-record-date-dec=<small>15.12.2011</small>
+|pluie-record-ann=75 | pluie-record-date-ann=<small>2021</small>
+|pluie-jour+1mm-jan=11.6
+|pluie-jour+1mm-fev=10.7
+|pluie-jour+1mm-mar=9.8
+|pluie-jour+1mm-avr=9.0
+|pluie-jour+1mm-mai=9.7
+|pluie-jour+1mm-jui=8.9
+|pluie-jour+1mm-jul=8.2
+|pluie-jour+1mm-aou=8.2
+|pluie-jour+1mm-sep=8.0
+|pluie-jour+1mm-oct=10.0
+|pluie-jour+1mm-nov=11.4
+|pluie-jour+1mm-dec=13.0
+|pluie-jour+1mm-ann=118.4
+|pluie-jour+5mm-jan=4.2
+|pluie-jour+5mm-fev=3.8
+|pluie-jour+5mm-mar=3.5
+|pluie-jour+5mm-avr=3.4
+|pluie-jour+5mm-mai=4.4
+|pluie-jour+5mm-jui=3.8
+|pluie-jour+5mm-jul=3.5
+|pluie-jour+5mm-aou=4.1
+|pluie-jour+5mm-sep=3.6
+|pluie-jour+5mm-oct=4.2
+|pluie-jour+5mm-nov=4.5
+|pluie-jour+5mm-dec=5.5
+|pluie-jour+5mm-ann=48.5
+|pluie-jour+10mm-jan=1.4
+|pluie-jour+10mm-fev=1.1
+|pluie-jour+10mm-mar=1.0
+|pluie-jour+10mm-avr=1.4
+|pluie-jour+10mm-mai=2.0
+|pluie-jour+10mm-jui=1.8
+|pluie-jour+10mm-jul=1.9
+|pluie-jour+10mm-aou=1.9
+|pluie-jour+10mm-sep=1.6
+|pluie-jour+10mm-oct=1.9
+|pluie-jour+10mm-nov=1.8
+|pluie-jour+10mm-dec=2.0
+|pluie-jour+10mm-ann=19.7
+}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Mandres-les-Roses est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=[[Institut national de la statistique et des études économiques|Insee]]|date=28 mai 2024 |consulté le= 30 juin 2024}}.</ref>.
+
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie. </ref>, une agglomération inter-départementale regroupant {{nobr|407 communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |titre=Unité urbaine 2020 de Paris|site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|94047|mandres-les-roses|Mandres-les-Roses}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris|titre=Liste des communes composant l'aire d'attraction de Paris|site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>.
+
+== Toponymie ==
+{{…}}
+Du [[latin tardif]] ''mandra'', de l{{,}}[[ancien français]] ''mandre'' qui signifie « étable, bergerie », pluriel de l'[[Langue d'oïl|oil]] ''mandre'' « parc à moutons, cabane des bergers, cellule d'ermite »<ref>{{Ouvrage|auteur1=Ernest Nègre|titre=Toponymie générale de la France|lieu=Genève|éditeur=[[Librairie Droz|Droz]]|année=1998|passage=1446|isbn=}}.</ref>. Le terme ''Mandres'' viendrait du terme ''mandre'' voulant dire « monastère ».
+
+== Histoire ==
+=== Préhistoire ===
+Deux [[menhir]]s, désormais détruits, sont attestés sur le territoire de la commune. Le premier, dénommé ''La Pierre'' est « dessiné sur le plan Mignon ({{S|XVIII}}) à cent mètres environ au nord-ouest de l'église, en bordure du chemin qui s'appelait anciennement chemin du Cailloux »<ref name="Savary">{{Article|langue=fr|auteur1=Jean-Pierre Savary|titre=Mégalithes du bassin de l'Yerres (S.-et-O., S.-et-M.)|périodique=Bulletin de la Société préhistorique de France|volume=54|numéro=11-12|date=1957|issn=|lire en ligne=http://www.persee.fr/doc/bspf_0249-7638_1957_num_54_11_8084|pages=750-756}}.</ref>. Le second, appelé le ''Gros Grès'', se dressait anciennement sur la place du monument aux morts de 1914, elle-même appelée ''Carrefour du Gros Grès''<ref name="Savary"/>.
+
+=== Antiquité ===
+{{...}}
+
+La région appartenait dans l'[[Antiquité]] au territoire des [[Parisii]], dont la capitale était [[Lutèce]] ([[Paris]]). Ils combattent aux côtés de [[Vercingétorix]] contre les [[Rome antique|Romains]].
+
+La région fait ensuite partie de la [[République romaine]], puis de l'[[Empire romain]]. De 260 à 274, elle appartient à l'[[Empire des Gaules]]. À partir de 395, elle appartient à l'[[Empire romain d'Occident]].
+
+=== Moyen Âge ===
+Mandres apparaît dans un [[cartulaire]] de l'[[Prieuré Saint-Martin-des-Champs|abbaye Saint-Martin-des-Champs de Paris]] en [[1117]]<ref>J. Depoin, ''Recueil des chartes de Saint-Martin-des-Champs'' (Ligué 1912-1921). La charte est citée dans le ''Glossarium mediae et infimae latinitatis'' de [[Charles du Fresne, sieur du Cange|Charles Du Cange]], sous l'article ''mandra''.</ref>. La donation de l'archidiacre de Brie (chapitre [[Cathédrale Notre-Dame de Paris|cathédral de Notre-dame de Paris]]) à l'[[abbaye de Saint-Martin-des-Champs]] se situe près du Bois d'Auteuil en limite de [[Villecresnes]]. Il semble que le village n'était pas encore constitué, mais se présentait sous forme de deux hameaux de colonisation agricole. Selon Pierre Nicol<ref>{{Ouvrage|langue=fr|auteur1=Pierre Nicol|titre=À l'ombre des Thibault|sous-titre=Histoire de Mandres et de ses habitants|lieu=Mandres-les-Roses|éditeur=Les Amis de Mandres|année=1991|pages totales=363|isbn=|bnf=426358433}}.</ref> des ermites installés près de l'église actuelle (cour 1, des Thibault) auraient mis en valeur le coteau de l'Yerres et la plaine des Vinots. [[Robert Ier de Dreux|Robert de Dreux]] (fils du roi [[Louis VI le Gros|Louis VI]]) seigneur de [[Brie-Comte-Robert]], fit édifier la ferme des Tours Grises-les-Roses vers [[1145]], La conquête des terroirs humides vers [[Santeny]], [[Servon (Seine-et-Marne)|Servon]] et [[Périgny (Val-de-Marne)|Périgny]] a attiré une population nouvelle installée dans des cours dont les travées regroupaient les maisons des colons et étaient bordées de jardins cultivés.
+
+Le village fut dévasté par la chevauchée anglo-bourguignonne de [[1419]] ([[guerre civile entre Armagnacs et Bourguignons]]), et pratiquement dépeuplé. La reprise économique vers 1450-1460 a redonné vie au village de Mandres-en-Brie. Il est constitué en paroisse vers [[1475]] en réunissant le Bout-d'en-Bas (possession de la [[famille Budé]]) qui était desservi par le curé de Boussy-Saint-Antoine, et le Bout-d'en-Haut (ferme des Tours Grises) qui était desservi par le curé de Villecresnes. Cette création provoqua plusieurs incidents. D'autre part Dreux Budé avait vendu sa seigneurie aux Chartreux, tandis que la ferme des Tours Grises passait dans les mains d'une famille de négociants italiens : les Cenesme.
+
+=== Époque moderne ===
+Mandres eut à souffrir des troubles des [[Guerres de religion (France)|guerres de Religion]] et de la [[Fronde (histoire)|Fronde]]. Ravagée et partiellement incendiée en [[1652]] par les troupes de Charles de Lorraine, quand les troupes royales de Turenne et les Frondeurs du grand Condé « jouaient à cache-cache » entre [[Villeneuve-Saint-Georges]] et [[Meaux]], Mandres put rapidement se relever. Les vignerons et la ferme des Tours Grises assuraient l'essentiel de l'activité. De nouveaux commerçants ouvrirent leurs étals dans la grande rue de Monsieur-Saint-Thibault (actuelle rue du Maréchal-Leclerc) auprès du boucher installé là depuis la fin du {{s|XV}}. Une première activité horticole s'y implanta au {{s|XVIII}}.
+
+Le {{date|16 octobre 1774}}, Monsieur, [[comte de Provence]], frère du roi [[Louis XVI]], futur [[Louis XVIII]], acquit la ferme des Tours Grises. Il l'intégra dans le vaste domaine qu'il avait constitué autour du château de Brunoy et du [[château de Grosbois]] (Boissy-Saint-Léger et Villecresnes) pour les plaisirs de la chasse notamment en [[forêt de Sénart]]. Monsieur ne mit jamais les pieds à Mandres mais son nom fut retenu pour nommer l'ensemble des bâtiments quand la municipalité s'y installa. L'activité chasseresse de cet aristocrate était vivement contestée par les Mandrions. Le premier article du cahier de doléances rédigé en [[1789]] à l'occasion des [[États généraux de 1789|États généraux]], demande que cesse cette activité et que les pigeons soient enfermés pendant la saison des récoltes.
+
+La ferme et les terres qui y étaient exploitées furent déclarées « [[bien national]] » en [[1791]].
+
+=== {{sp-|XIX|-|XX}}s ===
+[[Fichier:Gare de Mandres-les-Roses.jpg|vignette|La [[gare de Mandres-les-Roses|gare ferroviaire désaffectée de Mandres-les Roses]] en 2024. Fermée en 1953, elle est aujourd'hui un logement privé, et l'ancienne voie ferrée (avant-plan) a été transformée en chemin pédestre et cyclable.]]
+Dans les années 1860, des descendants de vignerons (les vignes n'occupaient plus qu'1/5 des superficies couvertes avant [[1789]]) adoptent la culture de la [[rose (fleur)|rose]] en plein champ. Les fleurs coupées sont alors vendues sur le Carreau des [[Halles de Paris]]. Un train spécial acheminait marchandises et vendeuses en fin d'après-midi sur la [[Ligne de Paris-Bastille à Marles-en-Brie|ligne dite de la Bastille]], passant par la [[gare de Mandres]] (ouverte en 1876, fermée en 1953). Cette ligne avait été prolongée jusqu'à [[Brie-Comte-Robert]] en [[1875]]. Cette culture gagnera en extension jusqu'après la Première Guerre mondiale.
+
+Pendant la [[Première Guerre mondiale]], le château de madame Jarcy accueille l'Hôpital auxiliaire de la société de secours aux blessés militaires (HASSBM) n° 85<ref>{{Ouvrage|langue=fr|auteur1=Marie-Claire Roux|titre=En arrière toutes ! Des villes de banlieue dans la Grande Guerre|lieu=Athis-Mons|éditeur=Maison de Banlieue et de l’Architecture|date=octobre 2018|pages totales=96|passage=35|isbn=978-2-9538890-8-6}}.</ref>.
+
+Dans les années 1930 sont implantées les premières serres vitrées et chauffées qui permettent de produire des fleurs sur une saison plus longue. L'activité des rosiéristes sera durement touchée par le renchérissement du [[fioul]] en [[1974]], la concurrence tant interne que hollandaise.
+
+La commune a complété son nom par la fleur cultivée sur ses terres. Un décret du {{date|10 octobre 1958}} lui confère le nom qui consacre sa réputation : Mandres-les-Roses.
+
+En 1962, la ferme des Tours Grises est achetée par la SCIC, filiale immobilière de la [[Caisse des Dépôts et Consignations]]. Un projet d'urbanisation est conçu pour densifier la plaine de Mandres. Les bâtiments de la ferme sont abandonnés et se dégradent (ainsi fut détruite la ferme d'[[Épinay-sous-Sénart]] et furent perdus les plafonds peints par [[Le Vau]] au château Lambert de [[Sucy-en-Brie]]). En 1975, l'association des Amis de Mandres lance une campagne d'information pour sauver cette ferme briarde typique. Dans un premier temps, les toitures sont réparées. La ferme est définitivement sauvée grâce à l'énergique intervention de [[Lucien Lanier]], ancien préfet du [[Val-de-Marne]], ancien préfet de la région [[Île-de-France]] et directeur du cabinet du président de la République : elle est inscrite sur la liste des opérations financées dans le cadre de l'année du Patrimoine en 1980. Sur les terres de culture sont créées deux lotissements à vocation horticole et maraîchère : Rosebrie et Roseval.
+
+== Politique et administration ==
+[[Fichier:Mairie de Mandres-les-Roses (Val-de-Marne).jpg|vignette|Bâtiment de la mairie.]]
+
+=== Rattachements administratifs et électoraux ===
+; Rattachements administratifs
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°}}64-707 du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°}}162 du 12 juillet 1964, {{p.}}6204–6209, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département du [[Val-de-Marne]] et à son [[arrondissement de Créteil]] après un transfert administratif effectif au {{date|1|janvier|1968}}.
+
+Elle faisait partie depuis 1801 du [[canton de Boissy-Saint-Léger]] de Seine-et-Oise. Lors de la mise en place des Yvelines, elle intègre en 1967 le [[canton de Villecresnes]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], cette circonscription administrative territoriale a disparu, et le canton n'est plus qu'une circonscription électorale.
+
+; Rattachements électoraux
+Pour les [[élections départementales en France|élections départementales]], la commune fait partie [[redécoupage cantonal de 2014 en France|depuis 2014]] du [[canton du Plateau briard]].
+
+{{Article détaillé|Liste des cantons du Val-de-Marne |Conseil départemental du Val-de-Marne |Liste des conseillers départementaux du Val-de-Marne }}
+Pour l'[[élections législatives en France|élection des députés]], elle fait partie de la [[troisième circonscription du Val-de-Marne]].
+{{Article détaillé|Liste des circonscriptions législatives du Val-de-Marne |Liste des députés du Val-de-Marne }}
+
+=== Intercommunalité ===
+La commune était membre de la [[communauté de communes du Plateau briard]], un [[établissement public de coopération intercommunale]] (EPCI) à fiscalité propre créé fin 2002.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Grand Paris Sud Est Avenir]], qui succède notamment à la CCPB<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1519868D|texte= Décret n° 2015-1664 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Créteil}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Sud Est Avenir}}
+
+=== Tendances politiques et résultats ===
+{{...}}
+{{Article détaillé|Élections municipales de 2014 dans le Val-de-Marne}}
+
+Lors du premier tour des [[élections municipales de 2020 dans le Val-de-Marne]], la liste conduite par Yves Thoreau (SE) {{Incise|Premier adjoint du précédent maire Jean-Claude Perrault, qui ne se représentait pas}} remporte le scrutin avec 22 voix d'avance sur celle menée par Nathalie Guesdon (SE), avec 639 voix (50,88 % des suffrages exprimés) pour la première, contre 612 voix (49,12 %) pour la seconde, l'abstention s'étant élevée à 58,11 %<ref>{{Lien web|url=https://www.lemonde.fr/resultats-elections/mandres-les-roses-94047/|titre=https://www.lemonde.fr/resultats-elections/mandres-les-roses-94047/|série=Résultats aux municipales 2020 |site=lemonde.fr|consulté le=8 octobre 2020}}.</ref>. Le recours formé par madame Guesdon a été rejeté par le [[tribunal administratif (France)|tribunal administratif]] malgré le faible écart des voix obtenues par les deux listes<ref>{{Article|auteur1=Marine Legrand|titre=Val-de-Marne : le tribunal confirme l’élection du maire de Mandres-les-Roses et se penche sur celle de Rungis|sous-titre=Le tribunal administratif étudie ce jeudi le recours en annulation formulé à Rungis par Béatrice Willem. Il a déjà tranché pour Mandres-les-Roses : Yves Thoreau reste le nouveau maire malgré les 22 voix d’écart avec son opposante|périodique=[[Le Parisien]], édition du Val-de-Marne |date=7/10/2020|lire en ligne=https://www.leparisien.fr/val-de-marne-94/val-de-marne-le-tribunal-confirme-l-election-du-maire-de-mandres-les-roses-et-se-penche-sur-celle-de-rungis-07-10-2020-8398644.php|consulté le=08/10/2020 }}.</ref>
+
+{{Article détaillé|Élections municipales de 2020 dans le Val-de-Marne}}
+
+=== Liste des maires ===
+{{Article détaillé|contenu=L'article [[histoire des maires de France]] retrace l'évolution des modalités d'élection ou de nomination des [[Maire (France)|maires]] de la commune.}}
+
+{{ÉluDébut |Titre= Liste des maires successifs |Charte= commune}}
+<!-- {{Élu |Début=  |Fin=  |Identité=  |Parti=  |Qualité= }} -->
+{{Élu |Début= décembre 1789 |Fin= novembre 1791 |Identité= Cantien Dumesnil<ref group=Note>Cantien Dumesnil, né le 25 décembre 1756 à [[Larchant]] ([[Seine-et-Marne]]), décédé le 26 mai 1816 à [[Brie-Comte-Robert]] ([[Seine-et-Marne]]).</ref> |Parti=  |Qualité= Cultivateur<br>Maire de [[Périgny (Val-de-Marne)|Périgny-sur-Yerres]] <small>(1800 → 1803)</small>}}
+{{Élu |Début= novembre 1791 |Fin= décembre 1792 |Identité= Jean François Gauthier |Parti=  |Qualité= }}
+{{Élu |Début= décembre 1792 |Fin= février 1795 |Identité= Pierre Gérard Boudin |Parti=  |Qualité= }}
+{{ÉluDonnées}}
+{{Élu |Début= 1799 |Fin= 1808 |Identité= Gabriel Blondat<ref group=Note>Guillaume Gabriel Blondat, né le 16 septembre 1733 à [[Decize]] (Nièvre), décédé le 25 août 1815 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Avocat et procureur au [[Parlement de Paris]]<br>Président au grenier à sel de [[Verneuil (Nièvre)|Verneuil]]<br>Premier juge de paix du [[canton de Brunoy]] }}
+{{Élu |Début= 1808 |Fin= 1812 |Identité= François Mathieu Loche |Parti=  |Qualité= }}
+{{Élu |Début= 1812 |Fin= 1815 |Identité= Antoine Urbain Sellier |Parti=  |Qualité= Cultivateur}}
+{{Élu |Début= 1815 |Fin= 1816 |Identité= Pierre Piault |Parti=  |Qualité= }}
+{{Élu |Début= juillet 1816 |Fin= octobre 1830 |Identité= Hippolyte Cazeaux<ref group=Note>Hippolyte Cazeaux, né le 10 janvier 1754 à [[Charlas]] ([[Haute-Garonne]]), décédé le 15 septembre 1831 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Ancien clerc de procureur}}
+{{Élu |Début= 1830 |Fin= 1837 |Identité= François-René Maillard |Parti=  |Qualité= Propriétaire<br>[[Canton de Boissy-Saint-Léger#Conseillers d'arrondissement (de 1833 à 1940)|Conseiller d'arrondissement]] <small>(1833 → 1839)</small>}}
+{{Élu |Début= 1837 |Fin= 1838 |Identité= Antoine Rousselle |Parti=  |Qualité= }}
+{{Élu |Début= 1838 |Fin= avril 1840 |Identité= François-René Maillard |Parti=  |Qualité= Propriétaire<br>[[Canton de Boissy-Saint-Léger#Conseillers d'arrondissement (de 1833 à 1940)|Conseiller d'arrondissement]] <small>(1833 → 1839)</small>}}
+{{Élu |Début= avril 1840 |Fin= décembre 1844 |Identité= Jacques Deville<ref group=Note>Jacques Jean Baptiste Deville, né le 20 mars 1783 à Mandres-les-Roses, décédé le 2 février 1862 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Vigneron, propriétaire cultivateur}}
+{{Élu |Début= décembre 1844 |Fin= mars 1848 |Identité= Pierre Pelliez<ref group=Note name="p_pelliez">Pierre Pelliez, né le 8 août 1791 à [[Bauquay]] ([[Calvados (département)|Calvados]]), décédé le 22 août 1852 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Propriétaire}}
+{{Élu |Début= mars 1848 |Fin= juin 1852 |Identité= Pierre Henry Pillier |Parti=  |Qualité= }}
+{{Élu |Début= juin 1852 |Fin= août 1852<br><small>(décès)</small> |Identité= Pierre Pelliez<ref group=Note name="p_pelliez"/> |Parti=  |Qualité= Propriétaire}}
+{{Élu |Début= septembre 1852 |Fin= novembre 1853 |Identité= Achille Jullien<ref group=Note>Achille Jullien, né le 21 mars 1789 à [[Paris]] ([[Seine (département)|Seine]]), décédé le 14 juin 1858 à Mandres-les-Roses.</ref> |Parti=  |Qualité= }}
+{{Élu |Début= novembre 1853 |Fin= 1865 |Identité= Thomé Boucher |Parti=  |Qualité= }}
+{{Élu |Début= 1865 |Fin= 1870 |Identité= Antoine Didier |Parti=  |Qualité= }}
+{{Élu |Début= 1870 |Fin= 1871 |Identité= Jean François Boullet |Parti=  |Qualité= }}
+{{Élu |Début= 1871 |Fin= décembre 1872 |Identité= Charles Scourgeon |Parti=  |Qualité= Cultivateur}}
+{{Élu |Début= décembre 1872 |Fin= mai 1874 |Identité= Gabriel Motteau<ref group=Note>Gabriel Victor Motteau, né le 16 octobre 1818 à Mandres-les-Roses, décédé le 28 juillet 1891 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Vigneron}}
+{{Élu |Début= mai 1874 |Fin= octobre 1876 |Identité= Edmond Massienne<ref group=Note>Joseph Louis Edmond Massienne, né le 3 août 1818 à [[Paris]] ([[Seine (département)|Seine]]), décédé le 13 janvier 1893 à [[Paris]] ([[Seine (département)|Seine]]).</ref> |Parti=  |Qualité= Ancien chef de bataillon<br><small>[[Officier de la Légion d'honneur]] (1866)</small>}}
+{{Élu |Début= octobre 1876 |Fin= janvier 1878 |Identité= Louis Pierre Deherme<ref group=Note>Louis Pierre Deherme, né le 15 mars 1828 à [[Paris]] ([[Seine (département)|Seine]]), décédé.</ref> |Parti=  |Qualité= Retraité}}
+{{Élu |Début= janvier 1878 |Fin= février 1879 |Identité= Jules Motteau<ref group=Note>Jules Victor Motteau, né le 30 octobre 1839 à Mandres-les-Roses, décédé.</ref> |Parti=  |Qualité= Rosiériste}}
+{{Élu |Début= février 1879 |Fin= octobre 1886 |Identité= Hippolyte Marichal<ref group=Note>Joseph Hippolyte François Marichal, né le 11 mars 1833 à [[Boussy-Saint-Antoine]] ([[Seine-et-Oise]]), décédé le 21 janvier 1890 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Entrepreneur de maçonnerie, ancien adjoint au maire}} 
+{{Élu |Début= novembre 1886 |Fin= mai 1896 |Identité= Arsène Affichard<ref group=Note>Arsène Affichard, né le 2 avril 1826 à [[Avranches]] ([[Manche (département)|Manche]]), décédé le 8 février 1914 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Docteur en médecine}}
+{{Élu |Début= mai 1896 |Fin= mai 1904 |Identité= Auguste Leroux-Chenel<ref group=Note>Auguste Charles Henri Leroux-Chenel, né le 11 septembre 1850 à Mandres-les-Roses, décédé le 7 juillet 1926 à Mandres-les-Roses.</ref> |Parti=  |Qualité= }}
+{{Élu |Début= mai 1904 |Fin= avril 1910<br><small>(décès)</small> |Identité= Appolonius Nourry<ref group=Note>Appolonius Maximin Nourry, né le 31 mai 1842 à [[Authon-la-Plaine]] ([[Seine-et-Oise]]), décédé le 27 avril 1910 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Instituteur, ancien adjoint au maire}}
+{{Élu |Début= juin 1910 |Fin= décembre 1918 |Identité= Charles Grimault<ref group=Note>Charles Eugène Grimault, né le 11 juillet 1862 à [[Brunoy]] ([[Seine-et-Oise]]), décédé le 2 juillet 1924 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Propriétaire, ancien adjoint au maire}}
+{{Élu |Début= décembre 1918 |Fin= juillet 1921 |Identité= Henri Bonarmé<ref group=Note>Henri Pierre Bonarmé, né le 21 décembre 1872 au [[Le Blanc|Blanc]] ([[Indre (département)|Indre]]), décédé en 1934 au [[Le Blanc|Blanc]] ([[Indre (département)|Indre]]).</ref> |Parti=  |Qualité= Docteur en médecine}}
+{{Élu |Début= juillet 1921 |Fin= décembre 1929 |Identité= Charles Froissard<ref group=Note>Charles Antoine Froissard, né le 9 janvier 1867 à [[Périgny (Val-de-Marne)|Périgny-sur-Yerres]], décédé le 26 mars 1934 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Cultivateur}}
+{{Élu |Début= janvier 1930 |Fin= février 1952<br><small>(décès)</small> |Identité= René Thibault<ref group=Note>René Ernest Thibault, né le 22 octobre 1878 à [[Greneville-en-Beauce]] ([[Loiret (département)|Loiret]]), décédé le 18 février 1952 à Mandres-les-Roses.</ref> |Parti=  |Qualité= Libraire}}
+{{Élu |Début= février 1952 |Fin= mars 1971 |Identité= André Ravier |Parti=  |Qualité= }}
+{{Élu |Début= mars 1971 |Fin= mars 1983 |Identité= Marcel Boureau |Parti= [[Divers droite|DVD]] |Qualité= Rosiériste}}
+{{Élu |Début= mars 1983 |Fin= mars 2001 |Identité= Alain Traonouez |Parti= [[Rassemblement pour la République|RPR]] |Qualité= }}
+{{Élu |Début= mars 2001 |Fin= mars 2008 |Identité= Jean-Brice de Bary |Parti= [[Union pour la démocratie française|UDF]] puis [[Mouvement démocrate (France)|MoDem]] |Qualité= Médecin généraliste}}
+
+{{Élu |Début= mars 2008 |Fin= mai 2020<ref>{{Article
+ |auteur1= Marine Legrand
+ |titre= Municipales à Mandres-les-Roses : qui pour succéder à Jean-Claude Perrault ?
+ |sous-titre= Les électeurs auront le choix entre Yves Thoreau, adoubé par le maire sortant, et Nathalie Guesdon, l’opposante active
+ |périodique= Le Parisien, édition du Val-de-Marne |lien périodique= Le Parisien |date= 19/02/2020
+ |lire en ligne= https://www.leparisien.fr/val-de-marne-94/mandres-les-roses-qui-succedera-a-jean-claude-perrault-19-02-2020-8262708.php
+ |consulté le= 07/07/2020}} {{Citation|Il est prêt à tourner la page sans trop de nostalgie, juste heureux du devoir accompli. Jean-Claude Perrault (LR) vit ses dernières semaines comme maire de Mandres-les-Roses, après deux mandats successifs}}.</ref> |Identité= Jean-Claude Perrault |Parti= [[Sans étiquette|SE]] puis [[Union pour un mouvement populaire|UMP]] → [[Les Républicains|LR]] |Qualité= Directeur commercial}}
+
+{{Élu |Début= mai 2020<ref>{{Article
+ |auteur1= Marine Legrand
+ |titre= Municipales dans le Val-de-Marne : un vent de dégagisme souffle sur le Plateau briard
+ |sous-titre= Guille perd la mairie à Villecresnes, Gerinte est distancée à Marolles ; Perrault, Urlacher et Gendronneau passent la main à leurs poulains parfois avec difficulté
+ |périodique= Le Parisien, édition du Val-de-Marne |lien périodique= Le Parisien |date= 16/3/2020
+ |lire en ligne= https://www.leparisien.fr/val-de-marne-94/municipales-dans-le-val-de-marne-un-vent-de-degagisme-souffle-sur-le-plateau-briard-16-03-2020-8281269.php
+ |consulté le= 07/07/2020}} {{Citation|À Mandres-les-Roses, cela s'est joué à 22 voix près pour Yves Thoreau (DVD), élu au premier tour ce dimanche soir. Le premier adjoint avait été adoubé par Jean-Claude Perrault (LR), le maire sortant, pour prendre sa suite. Mais c'était sans compter sur la candidature de l'élue d'opposition Nathalie Guesdon (DVD) qui a fait une campagne très active sur le terrain. Elle a récolté 617 voix, Yves Thoreau 639}}.</ref>{{,}}<ref>{{Article
+ |auteur1= Marine Legrand
+ |titre= Val-de-Marne : voici les cinq nouveaux maires du plateau briard
+ |sous-titre= Mandres-les-Roses, Marolles-en-Brie, Périgny-sur-Yerres, Santeny et Villecresnes ont élu de nouveaux maires. Mais le plateau briard conserve son ancrage de centre droit. Portraits de ces élus aux parcours parfois étonnants
+ |périodique= Le Parisien, édition de l'Essonne |lien périodique= Le Parisien |date= 06/07/2020
+ |lire en ligne= https://www.leparisien.fr/val-de-marne-94/municipales-dans-le-val-de-marne-un-vent-de-degagisme-souffle-sur-le-plateau-briard-16-03-2020-8281269.php
+ |consulté le= 07/07/2020}}.</ref> |Fin= mars 2026 |Identité= Yves Thoreau |Parti= [[Divers droite|DVD]] |Qualité= Ancien cadre dirigeant en banque et assurance}}
+
+{{Élu actuel |Début= mars 2026 |Fin=  |Identité= Nathalie Guesdon |Parti= [[Divers droite|DVD]] |Qualité= Cadre de la fonction publique |Date à jour= 15 juillet 2026}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+==== Évolution de la population ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 46,6 %, soit en dessous de la moyenne départementale (53,5 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 18,5 % la même année, alors qu'il est de 15,4 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94047#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|2379|hommes}} pour {{Unité|2543|femmes}}, soit un taux de 51,67 % de femmes, inférieur au taux départemental (51,85 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94047#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Val-de-Marne
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=3.6 |f80=7.5
+ |h65=13.1 |f65=12.7
+ |h55=13.9 |f55=13.4
+ |h40=21.0 |f40=21.7
+ |h25=16.2 |f25=15.3
+ |h15=12.3 |f15=12.1
+ |h00=20.0 |f00=17.2
+}}
+
+==== Population active de 15 à 64 ans ====
+En 2022, la population âgée de 15 à 64 ans est de {{unité|3071|pesonnes}} dont {{unité|2286|actifs}}<ref name=doscom group=I>{{Lien web |langue=fr |auteur=[[INSEE|Insee]] |titre=Dossier complet de la commune |sous-titre=Mandres-les-Roses (94047)|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94047|date=06/11/2025 |consulté le=2025-12-28}}</ref>.
+
+La répartition des actifs au sein de cette population et leurs catégories socio-professionnelles s'établissent comme suit:
+{{Type activite insee|act=68.3|cho=6.2|ret=5.7|ele=11.5|aut=8.4|annee=2022|float=left|ref=<ref name=doscom group=I />}}{{Groupe socioprofessionnel Insee||agr=0|art=152|cadr=536|inter=729|emplo=545|ouvr=317|annee=2022|ref=<ref name=doscom group=I />|float=}}
+
+==== Revenus de la population ====
+En 2022, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu median par unité de consommation]] s'établit à {{unité|28200|€}} sur la commune contre {{unité|24270|€}} au niveau départemental. Le taux de pauvreté est de {{unité|7|%}} contre {{unité|17,2|%}} sur l'ensemble du département<ref name=doscom group=I />{{,}}<ref name=dosdep group=I>{{Lien web |auteur=[[INSEE|Insee]] |titre= Dossier complet − Département du Val-de-Marne (94) |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |date=06/11/2025 |consulté le=29/12/2025}}</ref>.
+
+=== Enseignement ===
+Les élèves de Mandres-les-Roses sont rattachés à l'[[Académie de Créteil (éducation)|académie de Créteil]]. La commune possède trois établissements scolaires : l'école maternelle de la Ferme-de-Monsieur, l'école élémentaire Les Charmilles, et le collège Simone-Veil.
+
+=== Manifestations culturelles et festivités ===
+Du 25 au {{date|28 mai 2017}}, la ville a accueilli le Congrès français d'[[espéranto]].
+
+== Économie ==
+{{…}}
+
+== Culture locale et patrimoine ==
+La commune est connue pour sa production de roses. Un train qui ne circule plus aujourd'hui les emmenait jusqu'à Paris où elles étaient vendues. [[Raymond Radiguet]] évoque ce {{Citation|train des roses}} dans ''[[Le Diable au corps (Radiguet)|Le diable au corps]]''.
+
+=== Lieux et monuments ===
+* [[Fichier:Mûrier quadricentenaire et église Saint-Thibault de Mandres-les-Roses.jpg|vignette|Mûrier quadricentenaire planté par Vincent Meurdrac et [[Église Saint-Thibault de Mandres-les-Roses|église Saint-Thibault]] de Mandres-les-Roses.]]Ferme des Tours Grises dite de Monsieur ;
+* [[Église Saint-Thibault de Mandres-les-Roses|Église Saint-Thibault]] ;
+* Mûrier du parc des Charmilles planté en 1606 par monsieur de Meurdracq, père de madame de La Guette ;
+* Pavillon de l'ancien manoir du Paradis, (Les Charmilles) ;
+* Mascaron sculpté (rue Paul-Doumer près Les Charmilles).
+* Croix Rouge
+* Puits
+* Cours
+* Ancienne mairie - école aujourd'hui une médiathèque
+* Parc Beauséjour et demeure Follot
+
+=== Personnalités liées à la commune ===
+* [[Madame de La Guette]], née Catherine de Meurdracq, est née à Mandres-les-Roses en 1613 et s'y est mariée ; sa sœur [[Marie Meurdrac]] y est aussi née.
+* Hippolyte Cazeaux (affaire Solar où il fut défendu par l'avocat [[Guillaume Alexandre Tronsson|Tronson du Coudray]], plus connu comme défenseur de Marie-Antoinette).
+* [[François Coppée]], écrivain, académicien (Académie française), qui y eut sa maison de campagne (La Fraizière).
+* Robert Marichal ancien élève de l'École des Chartes, académicien (Académie des Inscriptions et des Belles Lettres).
+* [[Joël Lautier]], champion d'échecs.
+* [[Jean Dybowski]], explorateur
+* [[Jean Raynal (journaliste sportif)|Jean Raynal]], journaliste sportif
+* [[Marie Atmadjian]], poétesse
+* [[Henri Jacques-Félix]], botaniste
+* [[Arsène Gros]], politique français
+* [[Paul Follot]], ébéniste français
+* [[Consuelo de Saint-Exupéry]] (l'histoire de la rose)
+* [[Raymond Radiguet]], qui mentionne Mandres dans le ''Diable au corps''.
+* [[Simone Veil]], qui a inauguré le collège Simone Veil
+
+=== Héraldique, logotype et devise ===
+{{Blason-ville-fr
+| img1=Blason Mandres-les-Roses 94.svg
+| l1=100px
+| legende1=Armes
+| texte= Les armes de Mandres-les-Roses se [[blasonnement|blasonnent]] ainsi :
+
+''D'argent aux trois roses de gueules, au chef d'azur chargé d'un monde cerclé et croisé d'or entouré de sept étoiles du même''.
+}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets| commons= Category:Mandres-les-Roses| commons titre= Mandres-les-Roses| | wiktionary= Mandres-les-Roses}}
+
+=== Articles connexes ===
+* [[Église Saint-Thibault de Mandres-les-Roses]]
+* [[Liste des communes du Val-de-Marne]]
+
+=== Liens externes ===
+{{Liens}}
+* [http://www.ville-mandres-les-roses.fr Site de la mairie]
+
+{{Palette|Aire urbaine de Paris|Villes du Val de Marne}}
+{{Portail|Val-de-Marne|communes de France}}
+
+[[Catégorie:Commune dans le Val-de-Marne]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Forum métropolitain du Grand Paris]]
+[[Catégorie:Mandres-les-Roses| ]]

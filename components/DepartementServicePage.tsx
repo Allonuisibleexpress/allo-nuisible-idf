@@ -515,6 +515,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         <div className="px-4 pt-4" style={{ background: '#0b0b0b' }}><LienEcologique basePath={c.base} slug={d} a={dep.dans} /></div>
 
         {d === 'hauts-de-seine' && <PunaisesPhares92 fond="#0b0b0b" />}
+        {d === 'val-de-marne' && <PunaisesPhares92 dep="94" fond="#0b0b0b" />}
         {voisinsDep.length > 0 && (
           <section className="py-12 px-4" style={{ background: '#0b0b0b' }}>
             <div className="max-w-5xl mx-auto text-center">

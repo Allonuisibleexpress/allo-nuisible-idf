@@ -1,0 +1,285 @@
+{{Voir homonymes|Ormesson}}
+{{Infobox Commune de France
+ | nom                         = Ormesson-sur-Marne
+ | image                       = Ormesson-sur-Marne - Castle.jpg
+ | légende                     = Le [[château d'Ormesson]].
+ | blason                      = Blason ville fr Ormesson-sur-Marne (Val-de-Marne).svg
+ | légende blason              = #Héraldique, logotype et devise
+ | drapeau                     = <!-- facultatif -->
+ | région                      = [[Île-de-France]]
+ | département                 = [[Val-de-Marne]]
+ | arrondissement              = [[Arrondissement de Créteil|Créteil]]
+ | canton                      = [[Canton de Saint-Maur-des-Fossés-2]]
+ | circonscription législative = [[Quatrième circonscription du Val-de-Marne|Quatrième circonscription]]
+ | insee                       = 94055
+ | cp                          = 94490
+ | maire                       = Marie-Christine Ségui
+ | mandat maire                = [[Élections municipales de 2026 dans le Val-de-Marne|2026]]-2032
+ | intercomm                   = [[Métropole du Grand Paris]]
+ | longitude                   = 2.53833333333
+ | latitude                    = 48.7858333333
+ | alt mini                    = 39.5
+ | alt maxi                    = 105.4
+ | superficie                  = 3.41
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population                  = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                   = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération    = <!-- 106 818 -->
+ | gentilé                     = Ormessonnais
+ | siteweb                     = [http://www.ormesson.fr ormesson.fr]
+ | géoloc-département          = Val-de-Marne/Île-de-France
+}}
+
+'''Ormesson-sur-Marne''' est une [[commune (France)|commune]] [[France|française]] située dans le [[département français|département]] du [[Val-de-Marne]], en [[région française|région]] [[Île-de-France]].
+
+Ses habitants [[gentilé|sont appelés]] les ''Ormessonnais''.
+
+== Géographie ==
+=== Localisation ===
+[[Fichier:VdM-Ormesson-sur-Marne.png|vignette|redresse|Localisation d'Ormesson-sur-Marne dans le Val-de-Marne]]
+Ormesson-sur-Marne est l'une des 47 communes du [[Val-de-Marne]]. Elle dépend de l'[[arrondissement de Nogent-sur-Marne]] dont elle est le chef-lieu.
+{{Clr|left}}
+
+=== Communes limitrophes ===
+{{Section communes limitrophes d'article de commune de France
+ |élision= d
+ | commune     = Ormesson-sur-Marne
+ | éliséon     = d
+ | nord        = [[Chennevières-sur-Marne]]
+ | nord-est    = 
+ | est         = [[La Queue-en-Brie]]
+ | sud-est     = [[Noiseau]]
+ | sud         = 
+ | sud-ouest   = [[Sucy-en-Brie]]
+ | ouest       = 
+ | nord-ouest  = 
+ | description = 
+}}
+
+=== Géologie, relief et hydrographie ===
+* Le [[Morbras]] longe le sud-est de la commune.
+
+=== Voies de communication et transports ===
+==== Transports en commun ====
+Lignes de bus desservant la commune :
+* lignes 437, 438, 440, 447 et 448 du [[réseau de bus Marne et Seine]] ;
+* ligne 308 du [[réseau de bus RATP]].
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat du Val-de-Marne}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=https://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}.</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.1| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.3| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|665 mm}}, avec {{Unité|10.7|jours}} de précipitations en janvier et {{Unité|7.8|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Joinville-le-Pont]] à {{Unité|6|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Ormesson-sur-Marne,Val-de-Marne/joinville-le-pont,Val-de-Marne |titre=Orthodromie entre Ormesson-sur-Marne et Joinville-le-Pont |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|12.9| °C }} et le cumul annuel moyen de précipitations est de {{Unité|654.0|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_94042001.pdf|titre= Station Météo-France « Joinville » (commune de Joinville-le-Pont) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_94042001.pdf|titre= Station Météo-France « Joinville » (commune de Joinville-le-Pont) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |url=https://meteofrance.com/climadiag-commune|titre= Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité.|date =novembre 2022 |site=meteofrance.fr |consulté le=28 décembre 2023}}.</ref>.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Ormesson-sur-Marne est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]|date=28 mai 2024 |consulté le= 30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |titre=Unité urbaine 2020 de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|94055|ormesson-sur-marne}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris|titre=Liste des communes composant l'aire d'attraction de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>.
+
+=== Logement ===
+La commune ne comportait que 1 % de logements sociaux en 2015<ref>[http://www.franceinfo.fr/actu/politique/article/descente-de-ministre-chez-un-cancre-du-logement-social-733793. Anne-Laure Dagnet. Descente de ministre chez un cancre du logement social. France Info, 25 septembre 2015.]</ref>.
+
+== Toponymie ==
+La commune tire son nom de la [[famille Le Fèvre d'Ormesson]], installée depuis 1604 dans l’ancienne seigneurie d’[[Amboile]], à l'occasion du mariage d'[[André Lefèvre d'Ormesson (1577-1665)|André Lefèvre d'Ormesson]] avec Anne Le Prévost. [[Ormesson (Épinay-sur-Seine)|Ormesson]] est la seigneurie d'origine de la famille, acquise en 1554 et située dans l'actuelle commune d'[[Épinay-sur-Seine]]. Ce château est peu à peu abandonné par la famille, qui s'installe dans le château d'Amboile<ref name=":0">{{Ouvrage|langue=fr|prénom1=Françoise|nom1=Mosser|titre=Les Intendants des Finances au XVIIIe siècle. Les Lefèvre d'Ormession et le département des impositions (1715-1777)|lieu=Genève-Paris|éditeur=[[Librairie Droz]]|collection=Mémoires et documents publiés par la société de l'Ecole des Chartes|numéro dans collection=23|année=1978|isbn=978-2-600-04527-8|lire en ligne=https://books.google.fr/books?id=R6b3UNFg_UMC&printsec=frontcover|consulté le=2021-07-04}}</ref>.
+
+En 1706-1707,  [[Henri François de Paule Lefèvre d'Ormesson|Henri François de Paule d'Ormesson]] agrandit son domaine foncier en achetant la moitié de la baronnie de [[La Queue-en-Brie]] et la seigneurie de [[Noiseau]], voisines d'Amboile. Cela lui permet de posséder 800 hectares<ref>{{Ouvrage|auteur1=Jean-François Solnon|titre=Les Ormesson au plaisir de l'Etat|lieu=Paris|éditeur=[[Librairie Arthème Fayard|Fayard]]|année=1992|pages totales=538|isbn=9782213028484}}</ref>.
+
+En 1758, ces seigneuries réunies constituent, avec [[Chennevières-sur-Marne]], le noyau du marquisat érigé pour son fils, Marie François Lefèvre d'Ormesson (1710-1775), [[intendant des finances]], sous le nom de marquisat d'Ormesson, dont Amboile prendra le nom<ref name=":0" />. En 1927, Ormesson prend le nom d'Ormesson-sur-Marne<ref>{{Lien web |langue=fr-fr |titre=L'Histoire de la commune |url=https://www.ormesson.fr/ma-ville/ma-ville/l-histoire-de-la-commune |site=Ormesson-sur-Marne |consulté le=2021-07-07|brisé le = 2024-02-10}}.</ref>.
+
+== Histoire ==
+{{…}}
+[[André Lefèvre d'Ormesson (1577-1665)|André Le Fèvre d'Ormesson]] devient propriétaire des terres de l'ancien village d'[[Amboile]] et de son château en épousant en 1604 la fille de Nicolas Le Prévost, seigneur d'Amboile.
+
+Leur fils  [[Olivier Lefèvre d'Ormesson|Olivier (1616-1685)]], membre de la [[Chambre de justice]] chargée de juger [[Nicolas Fouquet]] pour crime de lèse-majesté, sauva la tête de celui-ci en refusant les faux documents fabriqués par [[Jean-Baptiste Colbert|Colbert]]. On lui attribue cette réponse à un envoyé du Roi ou de Colbert : {{citation|La Cour rend des arrêts, non des services}}, ce qui lui valut la disgrâce définitive de [[Louis XIV]].
+
+Cette famille revint en grâce sous Louis XV avec [[Henri François de Paule Lefèvre d'Ormesson|Henri François de Paule d'Ormesson]], [[Intendant des finances|intendant de finances]]. Il agrandit son domaine d'Amboile.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article détaillé|Élections municipales de 2014 dans le Val-de-Marne}}
+
+=== Administration municipale ===
+Ormesson-sur-Marne appartient au Territoire du [[Établissement public territorial Grand Paris Sud Est Avenir|Grand Paris Sud Est Avenir]] depuis la création de la Métropole du Grand Paris et de l'[[Établissement public territorial|EPT]] le {{date|1 janvier 2016}}.
+
+=== Liste des maires ===
+[[Fichier:Hôtel ville Ormesson Marne 1.jpg|vignette|Le bâtiment de la mairie.]]
+{{Article détaillé|contenu=L'article [[histoire des maires de France]] retrace l'évolution des modalités d'élection ou de nomination des [[Maire (France)|maires]] de la commune.}}
+{{Article détaillé|Liste des maires d'Ormesson-sur-Marne}}
+
+Quatre maires se sont succédé depuis la [[Libération de la France]] :
+{{clr}}
+{{ÉluDébut |Titre= Liste des derniers maires}}
+{{Élu |Début= 1944 |Fin= 1947 |Identité=Louis Albert Gauthier<ref>Notice « Louis Albert Gauthier » (1897-1972), in ''[[Dictionnaire biographique du mouvement ouvrier français]]'' ([[Le Maitron]]) par [[Jean Maitron]] & [[Claude Pennetier]].</ref> |Parti=[[Parti communiste français|PCF]] |Qualité=Maire d'Ormesson <small>(1934 → 1939)</small><ref>Suspendu en novembre 1939, déchu de son mandat en février 1940.</ref><br />[[Canton de Boissy-Saint-Léger|Conseiller général de Boissy-Saint-Léger]] <small>([[Seine-et-Oise]])</small> <small>(1937 → 1940 et 1945 → 1949)</small> }}
+
+{{Élu |Début= 1947 |Fin= 1998 |Identité=[[Olivier d'Ormesson (homme politique)|Olivier d'Ormesson]] | Parti= [[Centre national des indépendants et paysans|CNI]] puis [[Rassemblement national|FN]]<br>puis [[Centre national des indépendants et paysans|CNI]] |Qualité= Député <small>(1958 → 1962 et 1986 → 1988)</small><br/>[[Canton de Chennevières-sur-Marne|Conseiller général de Chennevières]] <small>(1970 → 1985)</small> }}
+
+{{Élu |Début= 1998 |Fin= 2014<ref>{{Article
+|titre=Ormesson : vers un duel fratricide à droite
+|périodique=Le Parisien, édition du Val-de-Marne |lien périodique=Le Parisien |date=25 septembre 2013
+|url texte=https://www.leparisien.fr/espace-premium/val-de-marne-94/ormesson-vers-un-duel-fratricide-a-droite-25-09-2013-3166875.php
+|consulté le=3 mai 2015
+}}.</ref>{{,}}<ref>{{Article
+|titre=A Ormesson, la dissidente UMP reçoit un nouveau renfort
+|périodique=Le Parisien, édition du Val-de-Marne |lien périodique=Le Parisien |date=29 octobre 2013
+|url texte=https://www.leparisien.fr/espace-premium/val-de-marne-94/a-ormesson-la-dissidente-ump-recoit-un-nouveau-renfort-29-10-2013-3267081.php
+|consulté le=3 mai 2015
+}}.</ref>{{,}}<ref>{{Article
+|auteur=Fanny Delporte 
+|titre=Municipales à Ormesson : la guerre de succession fait rage
+|périodique=Le Parisien, édition du Val-de-Marne |lien périodique=Le Parisien |date=12 février 2014
+|url texte=https://www.leparisien.fr/espace-premium/val-de-marne-94/la-guerre-de-succession-fait-rage-a-ormesson-12-02-2014-3581497.php
+|consulté le=3 mai 2015
+}}.</ref> |Identité= Guy Le Dœuff |Parti= [[Rassemblement pour la République|RPR]] puis [[Union pour un mouvement populaire|UMP]] |Qualité= Ingénieur retraité<br>[[Canton d'Ormesson-sur-Marne|Conseiller général d'Ormesson-sur-Marne]] <small>(1999 → 2015)</small><br>Vice-président de la [[Communauté d'agglomération du Haut Val-de-Marne|CA Haut Val-de-Marne]] <small>(? → 2014)</small>}}
+
+{{Élu actuel |Début= 2014 |Date à jour= 23 mars 2026 |Identité= Marie-Christine Ségui |Parti= [[Union pour un mouvement populaire|UMP]] → [[Les Républicains|LR]]<br>puis [[Horizons|HOR]] |Qualité= Chef de cabinet à la mairie de Villiers-sur-Marne<br>[[Canton de Saint-Maur-des-Fossés-2|Conseillère départementale de Saint-Maur-des-Fossés-2]] <small>(2015 → )</small><br>Vice-présidente de la [[Communauté d'agglomération du Haut Val-de-Marne|CA Haut Val-de-Marne]] <small>(2014 → 2015)</small><br>Vice-présidente de l'[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]] <small>(2016 → )</small>}}
+{{ÉluFin}}
+
+=== Politique environnementale ===
+{{…}}
+
+=== Jumelages ===
+{{Jumelages|zoom=2}}
+
+== Population et société ==
+=== Démographie ===
+==== Évolution de la population ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 43,8 %, soit en dessous de la moyenne départementale (53,5 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 22,1 % la même année, alors qu'il est de 15,4 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94055#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|5366|hommes}} pour {{Unité|5611|femmes}}, soit un taux de 51,12 % de femmes, inférieur au taux départemental (51,85 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94055#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Val-de-Marne
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=4.6 |f80=7.5
+ |h65=14.8 |f65=17.2
+ |h55=13.6 |f55=12.2
+ |h40=21.6 |f40=21.0
+ |h25=14.3 |f25=14.3
+ |h15=13.1 |f15=10.6
+ |h00=18.1 |f00=17.2
+}}
+==== Population active de 15 à 64 ans ====
+En 2022, la population âgée de 15 à 64 ans est de {{unité|6373|pesonnes}} dont {{unité|4882|actifs}}<ref name=doscom group=I>{{Lien web |langue=fr |auteur=[[INSEE|Insee]] |titre=Dossier complet de la commune |sous-titre=Ormesson-sur-Marne (94055)|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94055|date=06/11/2025 |consulté le=2025-12-28}}</ref>.
+
+La répartition des actifs au sein de cette population et leurs catégories socio-professionnelles s'établissent comme suit:
+{{Type activite insee|act=70.9|cho=5.7|ret=5.1|ele=12.4|aut=6|annee=2022|float=left|ref=<ref name=doscom group=I />}}{{Groupe socioprofessionnel Insee||agr=0|art=432|cadr=1333|inter=1308|emplo=1098|ouvr=666|annee=2022|ref=<ref name=doscom group=I />|float=}}
+==== Revenus de la population ====
+En 2022, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu median par unité de consommation]] s'établit à {{unité|29610|€}} sur la commune contre {{unité|24270|€}} au niveau départemental. Le taux de pauvreté est de {{unité|6|%}} contre {{unité|17,2|%}} sur l'ensemble du département<ref name=doscom group=I />{{,}}<ref name=dosdep group=I>{{Lien web |auteur=[[INSEE|Insee]] |titre= Dossier  complet − Département du Val-de-Marne (94) |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |date=06/11/2025 |consulté le=29/12/2025}}</ref>.
+
+=== Enseignement ===
+==== Petite enfance ====
+* La Halte-garderie ;
+* La crèche familiale.
+
+==== Écoles primaires ====
+* École maternelle et élémentaire Anatole-France ;
+* École maternelle et élémentaire André-Le Nôtre ;
+* École élémentaire Jules-Ferry ;
+* École maternelle La Fontaine.
+
+==== Collège ====
+* Collège Saint-Exupéry.
+
+==== Lycée ====
+Il n'y a pas de lycée implanté à Ormesson-sur-Marne, le lycée public le plus proche est le lycée Champlain de [[Chennevières-sur-Marne]].
+
+==== Enseignement supérieur ====
+Il n'y a pas d'établissement d'enseignement supérieur à Ormesson-sur-Marne.
+
+=== Manifestations culturelles et festivités ===
+{{…}}
+
+=== Santé ===
+L'offre de santé sur la ville d'Ormesson-sur-Marne est assez variée : 
+* [[médecine générale]]
+* [[cardiologie]] ;
+* [[dentiste]] ;
+* [[dermatologie]], [[vénérologie]] ;
+* [[gastro-entérologie]] ;
+* [[gynécologie]], [[obstétrique]] ;
+* [[kinésithérapie]] ;
+* [[ophtalmologie]] ;
+* [[orthophonie]] ;
+* [[oto-rhino-laryngologie]] ;
+* [[pédiatrie]] ;
+* [[pédicure]], [[podologie]], [[orthopédie]] ;
+* [[phlébologie]] ;
+* [[radiologie]], [[échographie]] ;
+* [[rhumatologie]].
+
+=== Culte ===
+* [[Église Notre-Dame-de-l'Assomption d'Ormesson-sur-Marne|Église Notre-Dame de l'Assomption]].
+
+== Économie ==
+{{…}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+Le [[château d'Ormesson]]<ref>[http://www.all-free-photos.com/images/chateaux-3/PI10331-hr.jpg Photographie] de l'entrée du château d'Ormesson sur ''all-free-photos.com''.</ref>, construit à partir de 1598 sur ce qui était la paroisse d'[[Amboile]], est situé sur le territoire de la commune. Il a été classé par les [[Monument historique (France)|monuments historiques]] en 1889<ref>[http://www.culture.gouv.fr/public/mistral/memoire_fr?ACTION=CHERCHER&FIELD_5=LBASE&VALUE_5=PA00079897 Description du  château d'Ormesson] dans la [[base Mérimée]] du ministère de la Culture.</ref>.
+
+=== Patrimoine naturel ===
+* Parc départemental du Morbras.
+
+=== Personnalités liées à la commune ===
+* Marie Henri d'Ormesson (de la [[famille Lefèvre d'Ormesson]]) (1785-1858), gendre du [[Emmanuel de Grouchy|maréchal Grouchy]], maire de 1813 à 1830.
+* [[Wladimir d'Ormesson|Wladimir Le Fèvre d'Ormesson]] (1888-1973), écrivain, journaliste et diplomate, maire de 1919 à 1925, inhumé au [[cimetière d'Ormesson-sur-Marne]].
+* [[Olivier d'Ormesson (homme politique)|Olivier d'Ormesson]] (1918-2012), homme politique, maire de 1947 à 1998.
+
+=== Héraldique, logotype et devise ===
+{{Article général|Armorial des communes du Val-de-Marne}}
+{{Blason commune
+ |commune       = Ormesson-sur-Marne
+ | image        = Blason ville fr Ormesson-sur-Marne (Val-de-Marne).svg
+ | devise       = 
+ | blasonnement = D'azur à trois lis de jardin d'[[Argent (héraldique)|argent]], tigés et feuillés de [[sinople]]<ref>{{Lien web|url=https://armorialdefrance.fr/page_blason.php?ville=14379 |titre= L'Armorial des Villes et des Villages de France - Ormesson-sur-Marne, Val-de-Marne}}.</ref>.
+ |explications = Armes de la famille d'Ormesson.
+ |statut       = Adopté le 21 juin 1957.
+}}
+
+== Voir aussi ==
+{{Autres projets
+ | commons= Category:Ormesson-sur-Marne
+ | commons titre= Ormesson-sur-Marne
+ | wiktionary= Ormesson-sur-Marne
+}}
+
+=== Articles connexes ===
+* [[Château d'Ormesson]]
+* [[Église Notre-Dame-de-l'Assomption d'Ormesson-sur-Marne]]
+* [[Liste des communes du Val-de-Marne]]
+
+=== Liens externes ===
+{{Liens}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+{{Palette|Villes du Val de Marne}}
+{{Portail|Val-de-Marne|communes de France}}
+
+[[Catégorie:Commune dans le Val-de-Marne]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Forum métropolitain du Grand Paris]]
+[[Catégorie:Ormesson-sur-Marne| ]]

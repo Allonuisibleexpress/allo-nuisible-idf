@@ -1,0 +1,599 @@
+{{Voir homonymes|Villiers|Villiers-sur-Marne (homonymie)}}
+{{Infobox Commune de France
+ | nom                      = Villiers-sur-Marne
+ | image                    = Place Rémoiville.jpg
+ | légende                  = La place Rémoiville.
+ | blason                   = Blason ville fr Villiers-sur-Marne (Val-de-Marne).svg
+ | légende blason           = #Héraldique, logotype et devise
+ | drapeau                  = Logo Villers-sur-Marne - 2021.svg
+ | légende drapeau          = #Héraldique, logotype et devise
+ | région                   = [[Île-de-France]]
+ | département              = [[Val-de-Marne]]
+ | arrondissement           = [[Arrondissement de Nogent-sur-Marne|Nogent-sur-Marne]]
+ | canton                   = [[Canton de Villiers-sur-Marne]]<br/><small>([[bureau centralisateur]])</small>
+ | circonscription législative = {{Circonscription fr|4|Val-de-Marne}}
+ | insee                    = 94079
+ | cp                       = 94350
+ | maire                    = Jacques-Alain Bénisti
+ | mandat maire             = [[Élections municipales de 2026 dans le Val-de-Marne|2026]]-2032
+ | intercomm                = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Paris-Est-Marne et Bois|EPT Paris-Est-Marne et Bois]]
+ | longitude                = 2.54472222222
+ | latitude                 = 48.8275
+ | alt mini                 = 66
+ | alt maxi                 = 103
+ | superficie               = 4.33
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | gentilé                  = Villiérains
+ | siteweb                  = https://www.villiers94.fr/
+ | géoloc-département       = Val-de-Marne/Île-de-France
+}}
+
+'''Villiers-sur-Marne''' est une [[Commune (France)|commune française]] située dans le [[département français|département]] du [[Val-de-Marne]] en [[Région française|région]] [[Île-de-France]].
+
+== Géographie ==
+=== Localisation ===
+[[Fichier:VdM-Villiers-sur-Marne.png|vignette|200px|gauche|Localisation de Villiers-sur-Marne dans le Val-de-Marne.]]
+La commune est située à une quinzaine de kilomètres de [[Paris]]. Venant de la capitale, Villiers marque ainsi l'une des portes d'entrée de la ville nouvelle de [[Marne-la-Vallée]].
+{{clr|left}}
+
+=== Communes limitrophes ===
+{{Carte communes limitrophes|intro=oui|zoom=11 |largeur=450}}
+
+{{Section communes limitrophes d'article de commune de France
+ | commune    = Villiers-sur-Marne
+ | élision    = 
+ | nord       =[[Noisy-le-Grand]] 
+ | nord-est   = [[Noisy-le-Grand]]
+ | est        =[[Noisy-le-Grand]] 
+ | sud-est    = [[Le Plessis-Trévise]]
+ | sud        =[[Champigny-sur-Marne]] 
+ | sud-ouest  = [[Champigny-sur-Marne]]
+ | ouest      =[[Bry-sur-Marne]] 
+ | nord-ouest = [[Bry-sur-Marne]]
+ | description = 
+}}
+
+=== Hydrographie ===
+Curieusement, il s'avère que la [[Marne (rivière)|Marne]] ne coule pas à Villiers-sur-Marne. La rivière passe en effet moins de 800 mètres à l'ouest, à [[Bry-sur-Marne]], puis tout au nord à [[Noisy-le-Grand]]. Néanmoins, de petits ruisseaux coulaient autrefois à Villiers-sur-Marne, dont le ru de la Lande, désormais canalisé et transformé en égout souterrain, en dessous de la voie de chemin de fer. Le nom ''Marne'' vient du fait que le sous-sol est formé entre autres de marne bleue, glaise qui est humidifiée par le réseau souterrain des eaux et qui rend le sol instable lors de périodes de sécheresse suivies de réhydratation. Ainsi les constructions subissent ces mouvements de terrains qui les fragilisent et des fissures plus ou moins importantes apparaissent régulièrement.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat du Val-de-Marne}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |titre=Zonages climatiques en France métropolitaine. |url=http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html |site=pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}.</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.1| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.2| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|675 mm}}, avec {{Unité|10.4|jours}} de précipitations en janvier et {{Unité|7.8|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située à [[Neuilly-sur-Marne]] à {{Unité|4|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Villiers-sur-Marne,Val-de-Marne/neuilly-sur-marne,Seine-Saint-Denis |titre=Orthodromie entre Villiers-sur-Marne et Neuilly-sur-Marne |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|12.3| °C }} et le cumul annuel moyen de précipitations est de {{Unité|721.2|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_93050001.pdf|titre= Station Météo-France « Neuilly-sur-M. » (commune de Neuilly-sur-Marne) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_93050001.pdf|titre= Station Météo-France « Neuilly-sur-M. » (commune de Neuilly-sur-Marne) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}.</ref>.
+
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 93050001.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station NEUILLY-SUR-M. (93)       {{abréviation discrète|- alt|- altitude}} : {{Unité|30|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=48.859722_N_2.546111_E_scale:300000 lat : 48°51'35"N, lon : 2°32'46"E]</span><br><small>Records établis sur la période du {{date|01-01-1921}} au {{date|20-09-2026}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_93050001.pdf|titre=Fiche 93050001|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=2.1
+|tmin-fev=1.9
+|tmin-mar=4
+|tmin-avr=6.2
+|tmin-mai=9.8
+|tmin-jui=13.1
+|tmin-jul=15.1
+|tmin-aou=14.7
+|tmin-sep=11.2
+|tmin-oct=8.5
+|tmin-nov=5
+|tmin-dec=2.6
+|tmin-ann=7.8
+|tmoy-jan=4.9
+|tmoy-fev=5.4
+|tmoy-mar=8.5
+|tmoy-avr=11.5
+|tmoy-mai=15.1
+|tmoy-jui=18.4
+|tmoy-jul=20.7
+|tmoy-aou=20.4
+|tmoy-sep=16.6
+|tmoy-oct=12.7
+|tmoy-nov=8.1
+|tmoy-dec=5.4
+|tmoy-ann=12.3
+|tmax-jan=7.7
+|tmax-fev=9
+|tmax-mar=13.1
+|tmax-avr=16.8
+|tmax-mai=20.4
+|tmax-jui=23.8
+|tmax-jul=26.2
+|tmax-aou=26.2
+|tmax-sep=22
+|tmax-oct=16.9
+|tmax-nov=11.3
+|tmax-dec=8.1
+|tmax-ann=16.8
+|prec-jan=57.7
+|prec-fev=50.6
+|prec-mar=51.5
+|prec-avr=50.2
+|prec-mai=72.4
+|prec-jui=62.4
+|prec-jul=64.4
+|prec-aou=60.4
+|prec-sep=52.2
+|prec-oct=60.5
+|prec-nov=62.8
+|prec-dec=76.1
+|prec-ann=721.2
+|tmax-record-jan=16.6 | tmax-record-date-jan=<small>28.1.2002</small>
+|tmax-record-fev=22.2 | tmax-record-date-fev=<small>25.2.2026</small>
+|tmax-record-mar=26.9 | tmax-record-date-mar=<small>31.3.2021</small>
+|tmax-record-avr=29.9 | tmax-record-date-avr=<small>20.4.2018</small>
+|tmax-record-mai=36.1 | tmax-record-date-mai=<small>30.5.2026</small>
+|tmax-record-jui=41.7 | tmax-record-date-jui=<small>24.6.2026</small>
+|tmax-record-jul=42.5 | tmax-record-date-jul=<small>25.7.2019</small>
+|tmax-record-aou=40.8 | tmax-record-date-aou=<small>14.8.2026</small>
+|tmax-record-sep=36.3 | tmax-record-date-sep=<small>8.9.2023</small>
+|tmax-record-oct=29.7 | tmax-record-date-oct=<small>3.10.2011</small>
+|tmax-record-nov=22.5 | tmax-record-date-nov=<small>8.11.2015</small>
+|tmax-record-dec=18 | tmax-record-date-dec=<small>7.12.2000</small>
+|tmax-record-ann=42.5 | tmax-record-date-ann=<small>2019</small>
+|tmin-record-jan=-17 | tmin-record-date-jan=<small>17.1.1985</small>
+|tmin-record-fev=-12.5 | tmin-record-date-fev=<small>8.2.1991</small>
+|tmin-record-mar=-9.5 | tmin-record-date-mar=<small>13.3.2013</small>
+|tmin-record-avr=-4.3 | tmin-record-date-avr=<small>6.4.2021</small>
+|tmin-record-mai=-0.6 | tmin-record-date-mai=<small>6.5.2019</small>
+|tmin-record-jui=4 | tmin-record-date-jui=<small>4.6.2001</small>
+|tmin-record-jul=7.5 | tmin-record-date-jul=<small>31.7.2015</small>
+|tmin-record-aou=5 | tmin-record-date-aou=<small>30.8.1986</small>
+|tmin-record-sep=1.5 | tmin-record-date-sep=<small>30.9.2018</small>
+|tmin-record-oct=-4.5 | tmin-record-date-oct=<small>30.10.1997</small>
+|tmin-record-nov=-8.7 | tmin-record-date-nov=<small>24.11.1998</small>
+|tmin-record-dec=-8.9 | tmin-record-date-dec=<small>29.12.1996</small>
+|tmin-record-ann=-17 | tmin-record-date-ann=<small>1985</small>
+|pluie-record-jan=42.5 | pluie-record-date-jan=<small>21.1.1995</small>
+|pluie-record-fev=45.5 | pluie-record-date-fev=<small>8.2.1941</small>
+|pluie-record-mar=37.8 | pluie-record-date-mar=<small>13.3.1980</small>
+|pluie-record-avr=48 | pluie-record-date-avr=<small>30.4.1993</small>
+|pluie-record-mai=58.6 | pluie-record-date-mai=<small>9.5.1927</small>
+|pluie-record-jui=68.4 | pluie-record-date-jui=<small>19.6.2013</small>
+|pluie-record-jul=70.7 | pluie-record-date-jul=<small>13.7.1980</small>
+|pluie-record-aou=97.3 | pluie-record-date-aou=<small>24.8.1987</small>
+|pluie-record-sep=39.5 | pluie-record-date-sep=<small>17.9.1936</small>
+|pluie-record-oct=59.7 | pluie-record-date-oct=<small>9.10.2024</small>
+|pluie-record-nov=39 | pluie-record-date-nov=<small>7.11.1944</small>
+|pluie-record-dec=45.5 | pluie-record-date-dec=<small>5.12.1988</small>
+|pluie-record-ann=97.3 | pluie-record-date-ann=<small>1987</small>
+|pluie-jour+1mm-jan=11.5
+|pluie-jour+1mm-fev=10.4
+|pluie-jour+1mm-mar=10.0
+|pluie-jour+1mm-avr=8.9
+|pluie-jour+1mm-mai=9.6
+|pluie-jour+1mm-jui=8.7
+|pluie-jour+1mm-jul=7.9
+|pluie-jour+1mm-aou=8.8
+|pluie-jour+1mm-sep=8.1
+|pluie-jour+1mm-oct=10.1
+|pluie-jour+1mm-nov=11.3
+|pluie-jour+1mm-dec=12.8
+|pluie-jour+1mm-ann=118.0
+|pluie-jour+5mm-jan=3.9
+|pluie-jour+5mm-fev=3.4
+|pluie-jour+5mm-mar=3.9
+|pluie-jour+5mm-avr=3.5
+|pluie-jour+5mm-mai=4.4
+|pluie-jour+5mm-jui=4.1
+|pluie-jour+5mm-jul=4.1
+|pluie-jour+5mm-aou=3.9
+|pluie-jour+5mm-sep=3.8
+|pluie-jour+5mm-oct=4.0
+|pluie-jour+5mm-nov=4.1
+|pluie-jour+5mm-dec=5.4
+|pluie-jour+5mm-ann=48.4
+|pluie-jour+10mm-jan=1.1
+|pluie-jour+10mm-fev=1.1
+|pluie-jour+10mm-mar=0.9
+|pluie-jour+10mm-avr=1.3
+|pluie-jour+10mm-mai=2.0
+|pluie-jour+10mm-jui=1.9
+|pluie-jour+10mm-jul=2.0
+|pluie-jour+10mm-aou=1.8
+|pluie-jour+10mm-sep=1.4
+|pluie-jour+10mm-oct=1.5
+|pluie-jour+10mm-nov=1.5
+|pluie-jour+10mm-dec=2.1
+|pluie-jour+10mm-ann=18.7
+}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Villiers-sur-Marne est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref group=I name=meta-insee>{{Métadonnées Commune|94079|villiers-sur-marne|Villiers-sur-Marne}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref group=I name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Occupation des sols simplifiée ===
+Le territoire de la commune se compose en 2017 de 1,58 % d'espaces agricoles, forestiers et naturels, 12,55   % d'espaces ouverts artificialisés et 85,87 % d'espaces construits artificialisés<ref name="iau-idf">{{pdf}}[https://cartoviz.institutparisregion.fr/widgets/MOS2017Widget/pdf11/94079.pdf Fiche communale d'occupation des sols en 2017 (comparaison avec 2012) sur le site cartoviz.iau-idf.fr]</ref>
+
+=== Morphologie urbaine ===
+[[Fichier:Cottage Perroquets - Villiers-sur-Marne (FR94) - 2022-03-14 - 1.jpg|vignette|Le Cottage des Perroquets.]]
+
+Liste des quartiers :
+* Les Portes de Villiers (espace Commercial)
+* Les Hautes-Noues (quartier limitrophe de [[Noisy-le-Grand]])
+* Les Armoiries/Le Château (centre commercial des Armoiries)
+* Les Boutareines ([[Ikea]], ''[[Bricorama]]''), à proximité de [[Champigny-sur-Marne]]
+* Les Perroquets
+* Les Ponceaux
+* Les Luats
+* Le Bois de Gaumont
+* Les Fontaines Giroux (studios [[Société française de production|SFP]]/[[Institut national de l'audiovisuel|INA]]), près de [[Bry-sur-Marne]]
+* Centre (cinéma Le Casino, église catholique, mairie, bibliothèque, bureau de poste)
+* Les Morvrains
+* Les équipements sportifs (gymnase Yves-Querlier, piscine municipale L'Hippocampe, stade Octave-Lapize, gymnase Léo-Lagrange, gymnase Abel-Rospide, gymnase Géo-André, stade Jules-Rimet), à proximité du quartier des Richardets à [[Noisy-le-Grand]].
+
+=== Habitat et logement ===
+En 2020, le nombre total de [[logement]]s dans la commune était de {{formatnum:13288}}, alors qu'il était de {{formatnum:11554}} en 2015 et de {{formatnum:10995}} en 2010<ref name="LogCom" group="I"/>.
+
+Parmi ces logements, 94,5 % étaient des [[résidence principale|résidences principales]], 1,6 % des résidences secondaires et 3,9 % des logements vacants. Ces logements étaient pour 32,1 % d'entre eux des [[maison|maisons individuelles]] et pour 65,7 % des [[appartement]]s<ref name="LogT2" group="I">{{Lien web |titre=Chiffres-clés - Logement en 2020 à Villiers-sur-Marne - Section LOG T2 |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94079#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=28 novembre 2023}}.</ref>.
+
+Le tableau ci-dessous présente la typologie des logements à Villiers-sur-Marne en 2020 en comparaison avec celle du Val-de-Marne et de la France entière. Une caractéristique marquante du parc de logements est ainsi une proportion de [[résidence secondaire|résidences secondaires]] et logements occasionnels (1,6 %) inférieure à celle du département (1,9 %) et à celle de la France entière (9,7 %). Concernant le statut d'occupation de ces logements, 50,9 % des habitants de la commune sont propriétaires de leur logement (52,4 % en 2015), contre 44,8 % pour le Val-de-Marne et 57,5 pour la France entière<ref name="LogT7" group="I">{{Lien web |titre=Chiffres-clés - Logement en 2020 à Villiers-sur-Marne - Section LOG T7 |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94079#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=28 novembre 2023}}.</ref>.
+
+{| class="wikitable centre" style="text-align:center;"
+ |+ Le logement à Villiers-sur-Marne en 2020.
+ |-
+! scope="col" style="background: #DDFFDD; color:#000000;" | Typologie
+! scope="col" style="background: #DDFFDD; color:#000000;" | Villiers-sur-Marne<ref name="LogCom" group="I">{{Lien web |titre=Chiffres clés - Logement en 2020 à Villiers-sur-Marne |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94079#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=28 novembre 2023}}.</ref>
+! scope="col" style="background: #DDFFDD; color:#000000;" | Val-de-Marne<ref name="LogDep" group="I">{{Lien web |titre=Chiffres clés - Logement en 2020 dans le Val-de-Marne |url=https://web.archive.org/web/20241106214403/https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |site=[[Institut national de la statistique et des études économiques|Insee]] via [[Internet Archive]] |consulté le=28 novembre 2023 |archive-date=6 novembre 2024}}.</ref>
+! scope="col" style="background: #DDFFDD; color:#000000;" | France entière<ref name="LogFr" group="I">{{Lien web |titre=Chiffres clés - Logement en 2020 dans la France entière |url=https://www.insee.fr/fr/statistiques/2011101?geo=FE-1#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=28 novembre 2023}}.</ref>
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Résidences principales (en %)
+| style="background: #FFFFFF; color:#000000;"  |94,5
+| style="background: #FFFFFF; color:#000000;"  |92,3
+| style="background: #FFFFFF; color:#000000;"  |82,1
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Résidences secondaires et logements occasionnels (en %)
+| style="background: #FFFFFF; color:#000000;"  |1,6
+| style="background: #FFFFFF; color:#000000;"  |1,9
+| style="background: #FFFFFF; color:#000000;"  |9,7
+ |-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Logements vacants (en %)
+| style="background: #FFFFFF; color:#000000;"  |3,9
+| style="background: #FFFFFF; color:#000000;"  |5,8
+| style="background: #FFFFFF; color:#000000;"  |8,2
+ |-
+|}
+
+En 2020, la ville, tenue par l'article 55 de la [[loi SRU]] de disposer d'au moins 25 % du parc de ses résidences principales en [[logement social en France|logements sociaux]], respecte ses obligations<ref>{{Lien brisé |titre=Villiers-sur-Marne |url=https://www.ecologie.gouv.fr/sru/?id=1916 |série=Transparence Logement Social |site=ecologie.gouv.fr |consulté le=28 novembre 2023 |brisé le=22 septembre 2026 |note=HTTP 404}}.</ref>
+
+=== Voies de communication et transports ===
+==== Voies routières ====
+La commune est reliée à Paris par l'autoroute A4 (qui dessert le nord et l'ouest de la ville).
+
+===== Transports ferroviaires =====
+[[Fichier:Chantier Station Métro Ligne 15 Bry Villiers Champigny Villiers Marne 10.jpg|vignette|Chantier de la future station [[Villiers - Champigny - Bry (métro de Paris)|Villiers - Champigny - Bry]] de la [[ligne 15 du métro de Paris]], en 2020.]]
+La ville de Villiers-sur-Marne est desservie par une gare du [[Ligne E du RER d'Île-de-France|RER E]] sur les branches '''E3''' (''Villiers-sur-Marne - Le Plessis-Trévise'') et '''E4''' (''Tournan'') :
+* La [[gare de Villiers-sur-Marne - Le Plessis-Trévise]] (bordée par la place Pierre-Semard) est implantée dans la commune de Villiers-sur-Marne. Elle est desservie par le RER E qui permet de se rendre entre 18–{{nobr|22 minutes}} (Villiers-sur-Marne - [[Gare du Val de Fontenay|Val de Fontenay]] sans arrêt), 28–{{nobr|32 minutes}} (si arrêts entre Villiers-sur-Marne et Haussmann Saint-Lazare) à [[Paris]] ([[Gare Rosa-Parks|Gare Rosa Parks]], [[gare de Magenta]] et de [[Gare d'Haussmann - Saint-Lazare|gare d'Haussmann Saint-Lazare]]).
+* Les bus 206, 207 et 306 permettent de rejoindre le [[Ligne A du RER d'Île-de-France|RER A]] à [[Noisy-le-Grand]] qui se situe a 5–{{nobr|10 minutes}} du centre-ville et permet aux habitants de Villiers de se rendre à Paris en {{nobr|15 minutes}} ([[Gare de Nation|Nation]]).
+
+Dans le futur, la ville sera desservie par :
+* La future station de [[Villiers - Champigny - Bry (métro de Paris)|Villiers - Champigny - Bry]] sera desservie par la [[ligne 15 du métro de Paris]] et sera en correspondance avec le [[Ligne E du RER d'Île-de-France|RER E]] et la [[Ligne P du Transilien|ligne P]] dans [[Gare de Bry - Villiers - Champigny|la future gare du même nom]]. Elle sera implantée dans la commune de Villiers-sur-Marne dans le sud de [[Bry-sur-Marne]] et à proximité de [[Champigny-sur-Marne]].
+
+===== Bus =====
+La commune est desservie par :
+* les lignes [[Réseau de bus Bord de Marne#Ligne 106|106]], [[Réseau de bus Bord de Marne#Ligne 110|110]], [[Réseau de bus Bord de Marne#Ligne 120|120]], [[Réseau de bus Bord de Marne#Ligne 210|210]], [[Réseau de bus Bord de Marne#Ligne 306|306]] du [[réseau de bus Bord de Marne]] ;
+* les lignes [[Réseau de bus Marne et Brie#Ligne 206|206]], [[Réseau de bus Marne et Brie#Ligne 207|207]], [[Réseau de bus Marne et Brie#Ligne 209|209]] et [[Réseau de bus Marne et Brie#Ligne 310|310]] du [[réseau de bus Marne et Brie]] ;
+* la ligne [[Réseau de bus Pompadour#Ligne 308|308]] du [[réseau de bus RATP]] ;
+* et la nuit, par les lignes [[Lignes de bus Noctilien de N01 à N99#Ligne N33|N33]] et [[Lignes de bus Noctilien de N01 à N99#Ligne N35|N35]] et [[Lignes de bus Noctilien de N100 à N199#Ligne N130|N130]] du [[Noctilien]].
+
+== Toponymie ==
+[[Fichier:Panneau Entrée Villiers Marne Avenue Peupliers - Villiers-sur-Marne (FR94) - 2021-10-02 - 1.jpg|vignette|Panneau d'entrée dans la commune.]]
+
+''Villarium'' au {{s-|XIII}}, ''Villare ad Matronam'', ''Villaria versus Campiniacum''<ref>Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>.
+
+La ville compte aussi de nombreux autres espaces naturels (près de {{unité|14|ha}} au total), comme le Parc du Bois-St-Denis, ou le Bois-Saint-Martin, au sud-est de la commune, et partagé avec [[Noisy-le-Grand]], [[le Plessis-Trévise]], [[Émerainville]] et [[Pontault-Combault]].
+
+== Histoire ==
+{{...}} 
+Lors de la [[Guerre franco-allemande de 1870]], du {{Date|30 novembre}} au {{Date|2 décembre 1870}} se déroule sur le territoire communal, à l'emplacement du magasin Ikea, la [[Bataille de Champigny]], qui marque la principale tentative de sortie des armées du [[Gouvernement de la Défense nationale]], menée [[siège de Paris (1870-1871)|sous les murs de Paris assiégée]] après la capitulation de [[Napoléon III]]. Elle a lieu autour d'un château occupé par les Allemands que les {{Unité|80000 hommes}} envoyés sur le plateau briard par le [[Auguste-Alexandre Ducrot|général Ducrot]] auraient dû déloger afin de percer les lignes prussiennes. La bataille, menée dans des conditions épouvantables, par {{tmp|-10|°C}} avec un sol enneigé, voit la mort de {{Unité|9000 soldats}} français et de {{Unité|3000 soldats}} allemands<ref>{{Ouvrage|langue=francais|auteur1=claude Troquet|titre=La banlieue Est pendant le siège de Paris|passage=page 60 et suivante|lieu=|éditeur=C Troquet|date=1981|pages totales=|isbn=|lire en ligne=}}.</ref>{{,}}<ref>{{Article|auteur1=Corinne Nèves|titre=A Villiers-sur-Marne, il y a 150 ans, 9000 morts sur le site actuel d’Ikea|sous-titre=La bataille de Champigny qui opposa du 30 novembre au 2 décembre 1870 les troupes napoléonienne et prussienne est célébrée cette semaine. Cet épisode a laissé de nombreuses traces dans les communes de l’Est francilien|périodique=[[Le Parisien]], édition du Val-de-Marne|date=30/11/2020|lire en ligne=https://www.leparisien.fr/val-de-marne-94/a-villiers-sur-marne-il-y-a-150-ans-9-000-morts-sur-le-site-actuel-d-ikea-30-11-2020-8411452.php|consulté le=4/12/2020 }}.</ref>.
+
+Dans les [[années 1930]], de nombreux lotissements vont être construits (notamment au Bois de Gaumont), ce qui va transformer le village en petite ville de banlieue.
+
+Le développement de la ville nouvelle de [[Marne-la-Vallée]], à laquelle Villiers appartient (secteur 1), va également permettre, au cours des années 1960/1970, l'émergence de nombreux quartiers neufs (Portes de Villiers, Hautes Noues, Boutareines, Luats...), à la place d'anciens espaces vides ou agricoles, et l'essor économique de la ville (installation de nombreuses enseignes commerciales).
+
+En 2015, les Hautes-Noues devient un [[Quartier prioritaire de la politique de la ville|quartier prioritaire]] comptant presque {{nombre|7000}} habitants en 2020, près d'un quart de la population communale<ref>{{Lien web |titre=Commune : Villiers-sur-Marne |url=https://sig.ville.gouv.fr/territoire/94079 |site=sig.ville.gouv.fr |consulté le=}}.</ref>. En 2024, la ville célèbre son millénaire, ponctué de nombreuses manifestations et animations.
+
+== Politique et administration ==
+[[Fichier:Hôtel Ville - Villiers-sur-Marne (FR94) - 2022-03-13 - 5.jpg|vignette|La mairie.]]
+=== Rattachements administratifs et électoraux ===
+Jusqu’à la loi du {{date|10 juillet 1964}}<ref>[http://www.legifrance.gouv.fr/texteconsolide/MPEAA.htm Journal Officiel, Loi {{n°|64-707}} du 10 juillet 1964 portant sur la réorganisation de la région parisienne]</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. Le redécoupage des anciens départements de la [[Seine (département)|Seine]] et de [[Seine-et-Oise]] fait que la commune appartient désormais au [[Val-de-Marne]] à la suite d'un transfert administratif effectif le {{date|1|janvier|1968}}.
+
+Villiers-sur-Marne appartient, avec les communes de [[Bry-sur-Marne]] et [[Noisy-le-Grand]], au secteur I de la ''ville nouvelle'' de [[Marne-la-Vallée]], dénommé ''[[Porte de Paris (Marne-la-Vallée)|Porte de Paris]]''.
+
+Elle est depuis 1976 le [[bureau centralisateur]] du [[canton de Villiers-sur-Marne]], qui, dans le cadre du [[redécoupage cantonal de 2014 en France]], s'est étendu et regroupe désormais Villiers-sur-Marne, [[Bry-sur-Marne]] et [[Le Plessis-Trévise]].
+
+=== Intercommunalité ===
+[[Fichier:Arrêt Bus Ferdinand Buisson Boulevard Bishop's Stortford - Villiers-sur-Marne (FR94) - 2022-03-17 - 3.jpg|vignette|Hautes-Noues, [[quartier prioritaire de la politique de la ville]].]]
+Jusqu'en 2015, la commune n'était membre d'aucune intercommunalité à fiscalité propre.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), à laquelle la commune a été intégrée<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7|8|2015}} (loi NOTRe) prévoit également la création le {{date|1|1|2016}} d'[[Établissement public territorial|établissements publics territoriaux]] (EPT), qui regroupent l'ensemble des communes de la métropole à l'exception de Paris, et assurent des fonctions de proximité en matière de [[politique de la ville]], d'équipements culturels, socioculturels, socio-éducatifs et sportifs, d'eau et assainissement, de gestion des déchets ménagers et d'action sociale, et exerçant également les compétences que les communes avaient transférées aux intercommunalités supprimées.
+
+La commune fait donc également partie depuis le {{date|1|1|2016}} de l'[[établissement public territorial Paris-Est-Marne et Bois]]<ref>{{Article
+|auteur=C.N.
+|titre=Oubliez le T10, nommez-le Paris-Est-Marne et Bois
+|périodique=Le Parisien, édition du Val-de-Marne |lien périodique=Le Parisien |date=8/2/2016
+|url texte=http://www.leparisien.fr/val-de-marne-94/oubliez-le-t10-nommez-le-paris-est-marne-et-bois-08-02-2016-5527213.php
+|consulté le=9 février 2016
+}}.</ref> créé par un décret du {{date|11 décembre 2015}}<ref name="Périmètre">{{Légifrance|base=JORF|numéro=  RDFB1519867D|texte= Décret n° 2015-1663 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Champigny-sur-Marne}} sur [[Légifrance]]</ref>.
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|établissement public territorial Paris-Est-Marne et Bois}}
+
+=== Tendances politiques et résultats ===
+Au second tour des [[élections municipales de 2014 dans le Val-de-Marne]], la liste UMP-UDI menée par le maire sortant [[Jacques-Alain Bénisti]] obtient la [[majorité absolue]] des suffrages exprimés, avec {{nobr|4 605 voix}} (52,43 %, 27 conseillers municipaux élus), devançant très largement celles menées respectivement par<ref>[http://www.interieur.gouv.fr/Elections/Les-resultats/Municipales/elecresult__MN2014/(path)/MN2014/094/094079.html Résultats officiels pour la commune Villiers-sur-Marne]</ref> : <br/>
+- Simonne Abraham-Thisse (PS-PCF-EELV, {{nobr|2 966 voix}}, 33,76 %, 6 conseillers municipaux élus) ; <br/>
+- Gilles Parmentier 	(FN, {{nobr|1 212 voix}}, 13,79 %, 2 conseillers municipaux élus) ;<br/>
+lors d'un scrutin où 46,26 % des électeurs se sont abstenus.
+{{Article détaillé|Élections municipales de 2014 dans le Val-de-Marne}}
+
+Au second tour des [[élections municipales de 2020 dans le Val-de-Marne]], la liste LR-UDI menée par le maire sortant Jacques-Alain Bénisti obtient la majorité des suffrages exprimés, avec {{nobr|2 665 voix}} (46,02 %, 26 conseillers municipaux dont un métropolitain), devançant largement celles menées respectivement par<ref>{{Lien web
+|langue=
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales-2020/094/094079.php
+|titre=Val-de-Marne (94) - Villiers-sur-Marne
+|série=Élections municipales et communautaires 2020 |éditeur=Ministère de l'intérieur |consulté le=29 novembre 2023}}.</ref> : <br/>
+- Frédéric Massot 	PS-PRG-G.s-MRC-GRS-GE-PP-MDP, qui bénéficiait de la fusion des listes LREM et EELV du {{1er|tour}}, {{nobr|2 145 voix}}, 37,04 %, 6 conseillers municipaux élus) ;<br/>
+- Adel Amara (DVG-LFI, {{nobr|980 voix}}, 16,92 %, 3 conseillers municipaux élus);<br/>
+lors d'un scrutin marqué par la [[pandémie de Covid-19 en France]] où 63,45 % des électeurs se sont abstenus.
+
+{{Article détaillé|Élections municipales de 2020 dans le Val-de-Marne}}
+
+=== Liste des maires ===
+
+{{ÉluDébut |Titre= Liste des maires successifs<ref>{{Lien web |titre=Les maires de Villiers-sur-Marne |url=http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=1426 |site=francegenweb.org |consulté le=}}.</ref>{{,}}<ref>{{Lien web |titre=Les maires de Villiers-sur-Marne sur le site de la commune |url=http://www.mairie-villiers94.com/maires-villiers.html |site=Ville de Villiers-sur-Marne |consulté le=}}.</ref>}}
+{{Élu |Début= 1792 |Fin= 1793 |Identité= Claude Trotin |Parti= |Qualité= }}
+{{Élu |Début= 1793 |Fin= 1794 |Identité= François Malle |Parti= |Qualité= }}
+{{Élu |Début= 1794 |Fin= 1798 |Identité= Claude Pemez |Parti= |Qualité= }}
+{{Élu |Début= 1798 |Fin= 1799 |Identité= Louis Chaussée |Parti= |Qualité= }}
+{{Élu |Début= 1799 |Fin= 1800 |Identité= Pierre Boisseau |Parti= |Qualité= }}
+{{Élu |Début= 1800 |Fin= 1809 |Identité= Claude Trotin |Parti= |Qualité= }}
+{{Élu |Début= 1809 |Fin= 1815 |Identité= Henri de Saint-Martin |Parti= |Qualité= }}
+{{Élu |Début= 1815 |Fin= 1815 |Identité= [[Claude Pierre Jacmart]] |Parti= |Qualité= }}
+{{Élu |Début= 1815 |Fin= 1825 |Identité= Henri de Saint-Martin |Parti= |Qualité= }}
+{{Élu |Début= 1825 |Fin= 1830 |Identité= François Marie Lamanet de Navenne |Parti= |Qualité= }}
+{{Élu |Début= 1830 |Fin= 1835 |Identité= Achille Delamarre |Parti= |Qualité= }}
+{{Élu |Début= 1835 |Fin= 1842 |Identité= Pierre Chatard |Parti= |Qualité= }}
+{{Élu |Début= 1842 |Fin= 1843 |Identité= Pierre Barbot |Parti= |Qualité= }}
+{{Élu |Début= 1843 |Fin= 1848 |Identité= Hyacinthe Reine |Parti= |Qualité= }}
+{{Élu |Début= 1848 |Fin= 1848 |Identité= Joseph Pierson |Parti= |Qualité= }}
+{{Élu |Début= 1848 |Fin= 1856 |Identité= Octidi Theurlot |Parti= |Qualité= }}
+{{Élu |Début= 1856 |Fin= 1866 |Identité= Hyacinthe Reine |Parti= |Qualité= }}
+{{Élu |Début= 1866 |Fin= 1866 |Identité= Jean-Louis Maximilien Gallet |Parti= |Qualité= }}
+{{Élu |Début= 1866 |Fin= 1870 |Identité= Jules Poupinel |Parti= |Qualité= }}
+{{Élu |Début= 1870 |Fin= 1876 |Identité= [[Paul Remoiville]] |Parti= |Qualité= }}
+{{Élu |Début= 1876 |Fin= 1878 |Identité= Denis Guinegagne |Parti= |Qualité= }}
+{{Élu |Début= 1878 |Fin= 1881 |Identité= [[Paul Remoiville]] |Parti= |Qualité= }}
+{{Élu |Début= 1881 |Fin= 1888 |Identité= Alexis Quirin |Parti= |Qualité= }}
+{{Élu |Début= 1888 |Fin= 1892 |Identité= Victor Onfray |Parti= |Qualité= }}
+{{Élu |Début= 1892 |Fin= 1909 |Identité= Alexis Quirin |Parti= |Qualité= }}
+{{Élu |Début= 1909 |Fin= 1914 |Identité= Auguste Bernier |Parti= [[Parti républicain, radical et radical-socialiste|Rad.]] |Qualité= }}
+{{Élu |Début= 1914 |Fin= 1918 |Identité= Sulpice Guinegagne |Parti= |Qualité= }}
+{{Élu |Début= 1918 |Fin= 1924 |Identité= Auguste Bernier |Parti= [[Parti républicain, radical et radical-socialiste|Rad.]] |Qualité= [[Canton de Boissy-Saint-Léger|Conseiller général de Boissy-Saint-Léger]] (1919 → 1924)<br><small>Mort en fonction</small>}}
+{{Élu |Début= 1924 |Fin= 1925 |Identité= Louis Lhuillier |Parti= |Qualité= }}
+{{Élu |Début= 1925 |Fin= 1930 |Identité= Léon Dauer |Parti= |Qualité= }}
+{{Élu |Début= 1930 |Fin= 1935 |Identité= Alphonse Toury |Parti= |Qualité= }}
+{{Élu |Début= 1935 |Fin= 1936 |Identité= Jean Sarrasin |Parti= |Qualité= }}
+{{Élu |Début= 1936 |Fin= 1941 |Identité= Louis Marchal |Parti= |Qualité= }}
+{{Élu |Début= 1941 |Fin= 1944 |Identité= Philippe Lemercier |Parti= |Qualité= }}
+{{Élu |Début= 1944 |Fin= 1944 |Identité= Christian Lavallée |Parti= |Qualité= }}
+
+{{Élu |Début= 1944 |Fin= 1945 |Identité= Marcel Liaudon |Parti=|Qualité= }}
+
+{{Élu |Début= 1945 |Fin= octobre 1947 |Identité= André Rouy<ref name="rouy_maitron">{{Lien web |titre=Notice ROUY André par Claude Pennetier, version mise en ligne le 23 septembre 2009, dernière modification le 22 novembre 2022 |url=https://maitron.fr/spip.php?article74245 |site=maitron.fr |consulté le=}}.</ref>  |Parti= [[Section française de l'Internationale ouvrière|SFIO]] |Qualité= Représentant de commerce}}
+
+{{Élu |Début= octobre 1947 |Fin= mai 1953 |Identité= Marcel Liaudon |Parti= [[Rassemblement du peuple français|RPF]] |Qualité= }}
+
+{{Élu |Début= mai 1953 |Fin= mars 1977 |Identité= André Rouy<ref name="rouy_maitron"/>  |Parti= [[Section française de l'Internationale ouvrière|SFIO]] puis [[Parti socialiste (France)|PS]]<br>puis [[Divers gauche|DVG]] <small>([[Parti socialiste (France)|PS]] [[Apparenté|app.]])</small> |Qualité= Représentant de commerce<br>[[Canton de Chennevières-sur-Marne|Conseiller général de Chennevières]] <small>(1967 → 1970</small>)<br>[[Canton de Villiers-sur-Marne|Conseiller général de Villiers-sur-Marne]] <small>(1976 → 1982)</small> }}
+
+{{Élu |Début= mars 1977 |Fin= juin 1995 |Identité= Serge Delaporte |Parti= [[Parti socialiste (France)|PS]]  |Qualité= [[Canton de Villiers-sur-Marne|Conseiller général de Villiers-sur-Marne]] <small>(1988 → 1994)</small><br>[[Conseil régional d'Île-de-France|Conseiller régional d'Île-de-France]]}}
+
+{{Élu actuel |Début= juin 1995 |Fin=  |Identité= [[Jacques-Alain Bénisti]] |Parti= [[Union pour la démocratie française|UDF]]-[[Force démocrate (France)|FD]] puis<br>[[Union pour un mouvement populaire|UMP]] → [[Les Républicains|LR]]<ref>{{Article |auteur=C. Dubois
+ |titre=Jacques-Alain Bénisti désigné secrétaire national des Républicains
+ |sous-titre=Jacques-Alain Bénisti, député-maire LR de Villiers-sur-Marne, a été désigné secrétaire national par Nicolas Sarkozy, président du mouvement Les Républicains, ce mercredi 9 septembre, en même temps que cinq autres membres du parti
+ |périodique=94.citoyens.com | date=10/9/2015
+ |url texte=http://94.citoyens.com/2015/jacques-alain-benisti-designe-secretaire-national-des-republicains,10-09-2015.html
+ |consulté le=21 avril 2016}}.</ref>  
+|Qualité=Dirigeant d'une entreprise d'édition<br/>[[Liste des députés du Val-de-Marne|Député du Val-de-Marne]] ([[Quatrième circonscription du Val-de-Marne|{{4e}} circ.]]) <small>(2002 → 2017)</small><br/>[[Canton de Villiers-sur-Marne|Conseiller général puis départemental de Villiers-sur-Marne]] <small>(1994 → 2003 et 2021 → 2023<ref>{{Article |auteur1=
+ |titre=Pas assez de temps » : Jacques-Alain Bénisti démissionne du conseil départemental du Val-de-Marne
+ |sous-titre=Le maire (LR) de Villiers-sur-Marne, qui était en charge de l’attractivité, invoque une surcharge de fonctions avec « les nouvelles missions confiées à la métropole ». Son suppléant, Charles Aslangul, le remplace
+ |périodique=[[Le Parisien]] |date=27/11/2023  |accès url=payant
+ |lire en ligne=https://www.leparisien.fr/val-de-marne-94/pas-assez-de-temps-jacques-alain-benisti-demissionne-du-conseil-departemental-du-val-de-marne-27-11-2023-HZKDNQU6VFBHBPFSU2WN4T7GKU.php
+ |consulté le=28/11/2023}}.</ref>)</small><br/>Vice-président de l'[[Établissement public territorial Paris-Est-Marne et Bois|EPT Paris-Est-Marne et Bois]] <small>(2016 →)</small> 
+|Date à jour=7 avril 2026}}
+{{ÉluFin}}
+
+=== Politique environnementale ===
+{{…}}
+
+=== Jumelages ===
+{{Jumelages|zoom=3|titre=Villes jumelées ou en partenariat avec Villiers.}}
+
+De 1965 jusqu'à fin 2011, Villiers-sur-Marne était jumelée avec [[Bishop's Stortford]], ville britannique d'environ {{formatnum:35000}} habitants dans le [[Hertfordshire]] (est de l'Angleterre). En {{date|novembre 2011}}, le conseil municipal de Bishop's Stortford, dirigée par le [[Parti conservateur (Royaume-Uni)|Parti conservateur]], annonça sans explication la rupture de son jumelage avec Villiers-sur-Marne et Friedberg. S'adressant au journal ''[[The Guardian]]'', un conseiller municipal [[Démocrates libéraux (Royaume-Uni)|libéral-démocrate]] suggéra qu'il s'agissait d'une manifestation d'[[euroscepticisme]] conservateur. Les autorités municipales démentirent, affirmant début décembre qu'elles avaient mis fin au jumelage parce qu'il n'intéressait personne dans la ville et était dépourvu d'avantages pour la commune<ref>{{en}} [http://www.guardian.co.uk/uk/2011/dec/01/bishops-stortford-dumps-twin-towns/print "Bishop's Stortford dumps its twin towns in France and Germany"], ''The Guardian'', {{1er}} décembre 2011</ref>{{,}}<ref>{{en}} [http://www.france24.com/en/20111202-english-town-severs-links-with-its-french-german-twins-council "English town cuts links with French and German twins"], France 24, 9 décembre 2011</ref>.
+
+<gallery mode="packed">
+Fichier:Panneau Direction Villes Jumelées Place Hôtel Ville - Villiers-sur-Marne (FR94) - 2022-03-13 - 4.jpg|Panneau de direction des villes jumelées près de la mairie.
+Fichier:Plaque Boulevard Bishop's Stortford - Villiers-sur-Marne (FR94) - 2022-03-13 - 1.jpg|Plaque du boulevard de Bishop's Stortford (devenu boulevard Joséphine Baker en 2022).
+Fichier:Plaque Boulevard Friedberg - Villiers-sur-Marne (FR94) - 2022-03-13 - 1.jpg|Plaque du boulevard de Friedberg.
+Fichier:Plaque Rue Entroncamento - Villiers-sur-Marne (FR94) - 2022-03-13 - 1.jpg|Plaque de la rue Entroncamento.
+</gallery>
+
+== Équipements et services publics ==
+=== Enseignement ===
+[[Fichier:École Jules Ferry - Villiers-sur-Marne (FR94) - 2022-03-13 - 2.jpg|vignette|École élémentaire Jules Ferry.]]
+La commune compte sur son territoire :
+* {{nobr|8 écoles}} maternelles :
+** Jeanne et Maurice Dudragne 
+** Théophile Gautier
+** Édouard Herriot 
+** Jean Jaurès 
+** Charles Péguy
+** Charles Perrault
+** Monique et Jean Renon
+** Simone Veil
+* {{nobr|7 écoles}} élémentaires :
+** Albert Camus
+** Léon Dauer
+** Jeanne et Maurice Dudragne 
+** Jules Ferry 
+** Édouard Herriot 
+** Jean Jaurès 
+** Jean Renon
+* 2 collèges publics :
+** Collège Pierre et Marie Curie 
+** Collège les Prunais
+
+Il n'y a pas de lycée à Villiers-sur-Marne, les 3 lycées de secteur sont : 
+* Lycée Marx Dormoy et Lycée Langevin-Wallon tous les deux situés à [[Champigny-sur-Marne]] et le lycée Samuel-de-Champlain situé à Chennevières-sur-Marne.
+
+=== Santé ===
+Créé en 1891, le Centre de rééducation fonctionnelle de Villiers-sur-Marne, établissement à but non lucratif du groupe SOS, est spécialisé dans la prise en charge des pathologies et suites d'interventions chirurgicales orthopédiques chez l'enfant et l'adulte.
+== Population et société ==
+=== Démographie ===
+==== Évolution de la population ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+==== Pyramide des âges ====
+La population de la commune est relativement jeune. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 55,2 %, soit au-dessus de la moyenne départementale (53,5 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 14,2 % la même année, alors qu'il est de 15,4 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94079#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|15834|hommes}} pour {{Unité|17328|femmes}}, soit un taux de 52,25 % de femmes, supérieur au taux départemental (51,85 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94079#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Val-de-Marne
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=3.2 |f80=5.1
+ |h65=10.0 |f65=10.0
+ |h55=11.1 |f55=11.4
+ |h40=19.7 |f40=19.0
+ |h25=24.0 |f25=23.4
+ |h15=13.1 |f15=12.9
+ |h00=19.0 |f00=18.1
+}}
+==== Population active de 15 à 64 ans ====
+En 2022, la population âgée de 15 à 64 ans est de {{unité|21733|pesonnes}} dont {{unité|16516|actifs}}<ref name=doscom group=I>{{Lien web |langue=fr |auteur=[[INSEE|Insee]] |titre=Dossier complet de la commune |sous-titre=Villiers-sur-Marne (94079)|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94079|date=06/11/2025 |consulté le=2025-12-28}}</ref>.
+
+La répartition des actifs au sein de cette population et leurs catégories socio-professionnelles s'établissent comme suit:
+{{Type activite insee|act=68.4|cho=7.5|ret=4.1|ele=10.8|aut=9.1|annee=2022|float=left|ref=<ref name=doscom group=I />}}{{Groupe socioprofessionnel Insee||agr=2|art=669|cadr=4463|inter=3992|emplo=4882|ouvr=2276|annee=2022|ref=<ref name=doscom group=I />|float=}}
+==== Revenus de la population ====
+En 2022, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu median par unité de consommation]] s'établit à {{unité|24020|€}} sur la commune contre {{unité|24270|€}} au niveau départemental. Le taux de pauvreté est de {{unité|17|%}} contre {{unité|17,2|%}} sur l'ensemble du département<ref name=doscom group=I />{{,}}<ref name=dosdep group=I>{{Lien web |auteur=[[INSEE|Insee]] |titre= Dossier  complet − Département du Val-de-Marne (94) |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |date=06/11/2025 |consulté le=29/12/2025}}</ref>.
+
+{{Revenu median par communes|groupref=I}}
+
+=== Manifestations culturelles et festivités ===
+{{…}}
+
+=== Sports et loisirs ===
+La ville dispose de plusieurs installations sportives : les gymnases Géo André, Yves Querlier, Abel Rospide, Léo Lagrange ; les stades Octave Lapize, Jules Rimet; la piscine municipale « L'hippocampe ». La ville est labellisée "Terre de Jeux 2024" et retenue comme centre de préparation aux jeux en vue d'accueillir des délégations olympiques et paralympiques
+
+=== Cultes ===
+Trois lieux de culte sont présents dans la ville de Villiers sur Marne : une église catholique, située dans le centre-ville ainsi qu'une mosquée près du quartier des Hautes-Noues. Une synagogue proche de la Mairie est également présente.
+
+== Économie ==
+{{…}}
+
+== Culture locale et patrimoine ==
+[[Fichier:Musée Émile-Jean Villiers Marne 5.jpg|vignette|La maison au belvédère (musée municipal Émile-Jean).]]
+[[Fichier:Villiers-sur-Marne Saint-Jacques-Saint-Christophe 12020.JPG|vignette|redresse|L'église Saint-Jacques-Saint-Christophe.]]
+=== Lieux et monuments ===
+* L'[[Église Saint-Jacques-Saint-Christophe de Villiers-sur-Marne|église Saint-Jacques-Saint-Christophe]].
+* Le musée municipal Emile-Jean, fondé en 1973 par la société historique de Villiers.
+* La médiathèque Jean-Moulin.
+* Le conservatoire de musique et de danse Claude Debussy
+
+=== Patrimoine naturel ===
+De nombreux parcs sont présents à Villiers-sur-Marne : le parc du Bois-Saint-Denis, le [[bois Saint-Martin]], le parc Cézanne, le parc Gervaise...
+{{Article détaillé|Bois Saint-Martin}}
+
+=== Personnalités liées à la commune ===
+* [[Guillaume Budé]] (1467-1540), humaniste français.
+* Le général-baron [[Gabriel Neigre]] est mort à Villiers (où il possédait un pavillon de chasse à la place duquel a été construit, en [[1873]], l'actuelle mairie<ref>{{Lien web |titre=Mairie de Villiers-sur-Marne sur fr.topic-topos.com |url=https://web.archive.org/web/20160303194647/http://fr.topic-topos.com/mairie-villiers-sur-marne |site=topic-topos.com via [[Internet Archive]] |consulté le=6 mars 2010 |archive-date=3 mars 2016}}.</ref>).
+* [[Octave Lapize]] (1887-1917), coureur [[cyclisme|cycliste]], vainqueur du [[tour de France 1910]].
+* [[Louis de Funès]] a passé son enfance à Villiers, où il a fréquenté l'[[école]] [[Jules Ferry|Jules-Ferry]].
+* [[Simone Dat]] (1927-2018), artiste peintre, a passé son enfance à Villiers<ref>Éric Mercier, « Simone Dat », ''Années 50 - La Jeune Peinture'', tome 1 : ''L'Alternative figurative'', ArtAcatos, 2010, {{pp.|211-212}}.</ref>.
+* [[Claude Perraudin]], [[guitariste]] et [[compositeur]] qui a travaillé avec [[Jacques Dutronc]], [[Claude François]], [[Serge Lama]], a vécu à Villiers entre 1977 et [[1982]]. Deux titres de son album instrumental ''Mutation 24'' rendent hommage à la [[ville]] : ''Les brumes de Villiers'' et ''Le petit casino'' en référence à l'ancien cinéma de Villiers.
+* [[Alain Chapuis]], auteur, metteur en scène de [[théâtre]] et [[Acteur|comédien]] (''[[Toi zé moi]]'', ''[[Kaamelott]]'', ''[[Nos amis les Bobos]]'') réside à Villiers avec sa femme Marie Blanche-Chapuis, également [[actrice]]
+* [[Osvaldo Rodríguez]] (1946-2014), peintre, graveur et sculpteur né à [[Buenos Aires]], vécut à Villiers-sur-Marne et y est l'auteur de la sculpture monumentale en fibre de verre et acier ''Opéra de la vie et de la pensée'' située dans le quartier des Nangues.
+* [[Pierre Santini]], comédien, vécut aussi à Villiers-sur-Marne et s'y est marié.
+* Joanne McIver et [[Christophe Saunière]], musiciens (Duo McIver, [[Pierre Perret]], [[Sinclair (chanteur)|Sinclair]], [[Benjamin Biolay]], [[Orchestre de Paris]]...) habitent Villiers-sur-Marne.
+* Le rappeur [[Nessbeal]], qui vit encore à Villiers-sur-Marne.
+* [[Philippe Meyer (athlétisme)|Philipe Meyer]], né en 1950 à Villiers-sur-Marne, athlète français ayant battu le record de France du {{nobr|800 mètres}}, en 1972, en {{nobr|1 minute}} {{nobr|46 secondes}} 6 dixièmes (cf. notamment l'''Équipe Athlétisme Magazine'' {{n°|31}} du {{date|18 août 1971}}).
+* [[Vanessa Paradis]], chanteuse, née à [[Saint-Maur-des-Fossés]], et qui a passé toute son enfance et son [[adolescence]] à Villiers.
+*[[Fabien Onteniente]], réalisateur (Jet Set, Camping...) a passé toute son enfance à Villiers, où réside encore sa famille
+*[[Dany Synthé]], parolier, juré de la nouvelle star, a passé toute son enfance et sa jeunesse à Villiers. Il y a appris la musique au conservatoire
+*[[Georges van Parys]], auteur d'opérettes, compositeur de plus de 200 musiques de films a vécu et est enterré au [[cimetière de Villiers-sur-Marne]]
+*[[Mossi Traoré]], styliste à la tête de la marque Mossi, fonde une école de couture en hommage à [[Madame Grès]] nommée ''Les Ateliers d'Alix'' et basée à Villiers-sur-Marne. Les cours forment aux métiers de la [[Haute couture]] et sont ouverts au grand public.
+*[[Marwan Mohammed|Marwane Mohammed]], sociologue au CNRS, spécialiste de l’islamophobie, de la délinquance et des bandes de jeunes, y réside.
+*[[Philippe Martinez]], ancien secrétaire général de la [[Confédération générale du travail|CGT]], y réside<ref>{{Lien web|langue=fr|prénom=Samuel|nom=Ravier-Regnat|titre=Philippe Martinez, croire en ses grèves|url=https://www.liberation.fr/portraits/philippe-martinez-croire-en-ses-greves-20251130_ANMCBJTUMRE37KXLMREN5VB6VM/|site=Libération|consulté le=2025-12-01}}</ref>.
+
+=== Héraldique, logotype et devise ===
+[[Fichier:Logo Villiers-sur-Marne.svg|vignette|Logo de la ville jusqu'en mars 2021.]]
+{{Blason commune
+| image=Blason ville fr Villiers-sur-Marne (Val-de-Marne).svg
+| commune= Villiers-sur-Marne
+| blasonnement = D'argent au chevron de gueules accompagné de trois grappes de raisin d'azur tigées et feuillées de sinople.
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Villiers-sur-Marne| wiktionary= Villiers-sur-Marne}}
+
+=== Articles connexes ===
+<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes du Val-de-Marne]]
+
+=== Liens externes ===
+<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+* {{Lien web |titre=Site de la mairie |url=https://www.villiers94.fr/ |site=Ville de Villiers-sur-Marne |consulté le=}}
+* {{Lien web
+|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94079
+|titre=Dossier complet : Commune de Villiers-sur-Marne (94079)
+|série=Recensement général de la population de 2020
+|éditeur=[[Institut national de la statistique et des études économiques|INSEE]] |id=RGP
+|en ligne le=14/11//2023 |consulté le=23/11/2023}}.
+
+* {{Lien brisé |titre=Résumé statistique de Villiers-sur-Marne sur le site de l'Insee |url=http://www.insee.fr/fr/themes/comparateur.asp?codgeo=COM-94079 |brisé le=22 septembre 2026 |note=HTTP 400}}
+* {{Géoportail
+ | longitude                = 2.54472222222
+ | latitude                 = 48.8275
+|zoom=8
+|desc=Villiers-sur-Marne
+}}
+
+* {{Dictionnaires}}
+* {{Autorité}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Marne-la-Vallée|Villes du Val de Marne|Aire urbaine de Paris}}
+{{Portail|Val-de-Marne|communes de France}}
+
+[[Catégorie:Commune dans le Val-de-Marne]]
+[[Catégorie:Villiers-sur-Marne| ]]
+[[Catégorie:Porte de Paris (Marne-la-Vallée)]]
+[[Catégorie:Forum métropolitain du Grand Paris]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Commune de Marne-la-Vallée]]

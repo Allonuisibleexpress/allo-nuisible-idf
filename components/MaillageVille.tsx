@@ -57,6 +57,7 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
   return (
     <>
     {code === '92' && basePath !== '/punaises-de-lit' && <PunaisesPhares92 exclure={slug} fond="#0d0d0d" />}
+    {code === '94' && basePath !== '/punaises-de-lit' && <PunaisesPhares92 dep="94" exclure={slug} fond="#0d0d0d" />}
     <section className="py-14 md:py-16 px-4" style={{ background: '#0a0a0a' }}>
       <div className="max-w-5xl mx-auto text-center">
         <LienEcologique basePath={basePath} slug={slug} a={a} />

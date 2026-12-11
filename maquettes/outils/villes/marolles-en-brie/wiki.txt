@@ -1,0 +1,466 @@
+{{Voir homonymes|Marolles|Marolles-en-Brie (Seine-et-Marne)}}
+{{Infobox Commune de France
+ | nom                         = Marolles-en-Brie
+ | image                       = Marolles-en-Brie (Val-de-Marne) Saint Julien de Brioude 366.JPG
+ | légende                     = L'église Saint-Julien-de-Brioude.
+ | blason                      = 
+ | légende blason              = 
+ | drapeau                     = Logo Marolles-en-Brie 94.svg
+ | région                      = [[Île-de-France]]
+ | département                 = [[Val-de-Marne]]
+ | arrondissement              = [[Arrondissement de Créteil|Créteil]]
+ | canton                      = [[Canton du Plateau briard]]
+ | circonscription législative = {{Circonscription fr|3|Val-de-Marne}}
+ | insee                       = 94048
+ | cp                          = 94440
+ | maire                       = Alphonse Boye
+ | mandat maire                = [[Élections municipales de 2026 dans le Val-de-Marne|2026]]-2032
+ | intercomm                   = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]]
+ | longitude                   = 2.55083333333
+ | latitude                    = 48.7325
+ | alt mini                    = 57
+ | alt maxi                    = 102
+ | superficie                  = 4.59
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population                  = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                   = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération    = 5060
+ | gentilé                     = Marollais, Marollaises
+ | siteweb                     = http://www.mairie-marolles.fr/ 
+ | géoloc-département          = Val-de-Marne/Île-de-France
+}}
+
+'''Marolles-en-Brie''' est une [[commune (France)|commune française]] située dans le [[département français|département]] du [[Val-de-Marne]] en [[région française|région]] [[Île-de-France]].
+
+== Géographie ==
+=== Situation ===
+[[Fichier:VdM-Marolles-en-Brie.png|vignette|gauche|Localisation de Marolles-en-Brie dans le Val-de-Marne.]]
+
+La commune, [[périurbain]]e, est située à une vingtaine de kilomètres au sud-est de [[Paris]], à l’est du département du [[Val-de-Marne]], et a une dominante résidentielle et de forêt. Sa partie urbaine est enserrée dans un espace forestier: le domaine de Grosbois à l’ouest, la [[forêt de Notre-Dame]] au nord et à l’est. Au sud le territoire est fermé par la vallée du [[Réveillon (Yerres)|Réveillon]] qui reçoit un golf devenu 18 trous en 2015.
+
+La [[Route nationale 19 (France)|RN 19]] qui relie Paris à Troyes, est la desserte routière majeure de la commune.
+
+La commune fait partie du Plateau briard.
+
+Au nord de la commune se trouve le [[Forêt de Notre-Dame|bois Notre-Dame]] et elle est traversée par la rivière le [[Réveillon (Yerres)|Réveillon.]]
+
+Au sud, le territoire communal est bordé par la ligne TGV.
+
+Une modification du territoire a été engagée en 2016-2017, qui a attribué le ''chemin du Vieux-colombier'', qui ne dessert que des pavillons situés à Boissy-Saint-Léger, à cette dernière commune<ref>{{Lien web
+|format=pdf
+|url=http://www.val-de-marne.gouv.fr/content/download/10237/78833/file/Rapport%20CE%20Marolles%20En%20Brie%20d%C3%A9finitif.pdf
+|titre=Rapport et conclusions du commissaire-enquêteur de l'enquête publique « Modification de la limite communale entre les communes de Marolles-en-Brie et Boissy-Saint-Léger »
+|série=Modification de la limite territoriale entre les communes de Marolles-en-Brie et Boissy-Saint-Léger
+|auteur=Jean-Pierre Maillard
+|date=18/10/2016
+|éditeur=Préfecture du Val-de-Marne
+|consulté le=17 septembre 2019
+}}.</ref>{{,}}<ref>{{Lien web
+|format=pdf
+|url=http://www.val-de-marne.gouv.fr/content/download/12493/91443/file/arret%C3%A9%20sign%C3%A9.pdf
+|titre=Arrêté préfectoral du 28 novembre 2017 portant modification de la limite communale entre les communes de Marolles-en-Brie et Boissy-Saint-Léger
+|série=Modification de la limite territoriale entre les communes de Marolles-en-Brie et Boissy-Saint-Léger
+|éditeur=Préfecture du Val-de-Marne
+|consulté le=17 septembre 2019 }}.</ref>
+{{Clr|left}}
+
+=== Communes limitrophes ===
+{{Localisation ville
+|nord-ouest=
+|nord=[[Sucy-en-Brie]]
+|nord-est=
+|ouest=[[Boissy-Saint-Léger]]
+|ville=Marolles-en-Brie
+|est=[[Santeny]]
+|sud-ouest= 
+|sud=[[Villecresnes]]
+|sud-est=
+}}
+
+=== Hydrographie ===
+La commune est drainée par le [[Réveillon (Yerres)|Réveillon]], sous-[[affluent]] de la [[Seine]] par l'[[Yerres (rivière)|Yerres]].
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat du Val-de-Marne}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.3| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.2| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|675 mm}}, avec {{Unité|10.9|jours}} de précipitations en janvier et {{Unité|7.8|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Mandres-les-Roses]] à {{Unité|3|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Marolles-en-Brie,Val-de-Marne/mandres-les-roses,Val-de-Marne |titre=Orthodromie entre Marolles-en-Brie et Mandres-les-Roses |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.9| °C }} et le cumul annuel moyen de précipitations est de {{Unité|698.3|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_94047001.pdf|titre= Station Météo-France « Mandres » (commune de Mandres-les-Roses) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_94047001.pdf|titre= Station Météo-France « Mandres » (commune de Mandres-les-Roses) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |url=https://meteofrance.com/climadiag-commune|titre= Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité.|date =novembre 2022 |site=meteofrance.fr |consulté le=28 décembre 2023}}</ref>.
+
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 94047001.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station MANDRES (94)       {{abréviation discrète|- alt|- altitude}} : {{Unité|93|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=48.709167_N_2.549722_E_scale:300000 lat : 48°42'33"N, lon : 2°32'59"E]</span><br><small>Records établis sur la période du {{date|01-01-1988}} au {{date|31-12-2021}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_94047001.pdf|titre=Fiche 94047001|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=1.8
+|tmin-fev=1.6
+|tmin-mar=3.8
+|tmin-avr=5.8
+|tmin-mai=9.6
+|tmin-jui=12.7
+|tmin-jul=14.5
+|tmin-aou=14
+|tmin-sep=10.8
+|tmin-oct=8.2
+|tmin-nov=4.7
+|tmin-dec=2.4
+|tmin-ann=7.5
+|tmoy-jan=4.5
+|tmoy-fev=5
+|tmoy-mar=8.2
+|tmoy-avr=11
+|tmoy-mai=14.8
+|tmoy-jui=18.1
+|tmoy-jul=20.2
+|tmoy-aou=20
+|tmoy-sep=16.3
+|tmoy-oct=12.4
+|tmoy-nov=7.8
+|tmoy-dec=5
+|tmoy-ann=11.9
+|tmax-jan=7.2
+|tmax-fev=8.6
+|tmax-mar=12.7
+|tmax-avr=16.4
+|tmax-mai=19.9
+|tmax-jui=23.5
+|tmax-jul=25.9
+|tmax-aou=26.1
+|tmax-sep=21.8
+|tmax-oct=16.6
+|tmax-nov=10.9
+|tmax-dec=7.5
+|tmax-ann=16.4
+|prec-jan=57.2
+|prec-fev=50.9
+|prec-mar=49.8
+|prec-avr=50.6
+|prec-mai=67.4
+|prec-jui=58.6
+|prec-jul=60
+|prec-aou=61.1
+|prec-sep=52.4
+|prec-oct=58
+|prec-nov=61.8
+|prec-dec=70.5
+|prec-ann=698.3
+|tmax-record-jan=16.1 | tmax-record-date-jan=<small>27.1.2003</small>
+|tmax-record-fev=22 | tmax-record-date-fev=<small>27.2.2019</small>
+|tmax-record-mar=25 | tmax-record-date-mar=<small>31.3.2021</small>
+|tmax-record-avr=29 | tmax-record-date-avr=<small>20.4.2018</small>
+|tmax-record-mai=33 | tmax-record-date-mai=<small>28.5.2017</small>
+|tmax-record-jui=38 | tmax-record-date-jui=<small>22.6.2017</small>
+|tmax-record-jul=39.5 | tmax-record-date-jul=<small>31.7.2020</small>
+|tmax-record-aou=40.1 | tmax-record-date-aou=<small>6.8.2003</small>
+|tmax-record-sep=35 | tmax-record-date-sep=<small>15.9.2020</small>
+|tmax-record-oct=29.5 | tmax-record-date-oct=<small>1.10.2011</small>
+|tmax-record-nov=23 | tmax-record-date-nov=<small>8.11.2015</small>
+|tmax-record-dec=17.3 | tmax-record-date-dec=<small>16.12.1989</small>
+|tmax-record-ann=40.1 | tmax-record-date-ann=<small>2003</small>
+|tmin-record-jan=-16 | tmin-record-date-jan=<small>8.1.2010</small>
+|tmin-record-fev=-13 | tmin-record-date-fev=<small>7.2.1991</small>
+|tmin-record-mar=-10.5 | tmin-record-date-mar=<small>1.3.2005</small>
+|tmin-record-avr=-3 | tmin-record-date-avr=<small>7.4.2021</small>
+|tmin-record-mai=0.5 | tmin-record-date-mai=<small>7.5.1997</small>
+|tmin-record-jui=1.8 | tmin-record-date-jui=<small>4.6.1991</small>
+|tmin-record-jul=6.1 | tmin-record-date-jul=<small>4.7.1990</small>
+|tmin-record-aou=6 | tmin-record-date-aou=<small>28.8.1998</small>
+|tmin-record-sep=1 | tmin-record-date-sep=<small>30.9.2012</small>
+|tmin-record-oct=-3.8 | tmin-record-date-oct=<small>30.10.1997</small>
+|tmin-record-nov=-10.4 | tmin-record-date-nov=<small>24.11.1998</small>
+|tmin-record-dec=-10.3 | tmin-record-date-dec=<small>29.12.1996</small>
+|tmin-record-ann=-16 | tmin-record-date-ann=<small>2010</small>
+|pluie-record-jan=35 | pluie-record-date-jan=<small>21.1.1995</small>
+|pluie-record-fev=28 | pluie-record-date-fev=<small>15.2.2006</small>
+|pluie-record-mar=25 | pluie-record-date-mar=<small>20.3.2010</small>
+|pluie-record-avr=36.3 | pluie-record-date-avr=<small>14.4.1999</small>
+|pluie-record-mai=60 | pluie-record-date-mai=<small>10.5.2019</small>
+|pluie-record-jui=60 | pluie-record-date-jui=<small>3.6.2020</small>
+|pluie-record-jul=75 | pluie-record-date-jul=<small>13.7.2021</small>
+|pluie-record-aou=49 | pluie-record-date-aou=<small>7.8.2007</small>
+|pluie-record-sep=55.4 | pluie-record-date-sep=<small>23.9.2006</small>
+|pluie-record-oct=40 | pluie-record-date-oct=<small>20.10.2001</small>
+|pluie-record-nov=25 | pluie-record-date-nov=<small>20.11.2015</small>
+|pluie-record-dec=32 | pluie-record-date-dec=<small>15.12.2011</small>
+|pluie-record-ann=75 | pluie-record-date-ann=<small>2021</small>
+|pluie-jour+1mm-jan=11.6
+|pluie-jour+1mm-fev=10.7
+|pluie-jour+1mm-mar=9.8
+|pluie-jour+1mm-avr=9.0
+|pluie-jour+1mm-mai=9.7
+|pluie-jour+1mm-jui=8.9
+|pluie-jour+1mm-jul=8.2
+|pluie-jour+1mm-aou=8.2
+|pluie-jour+1mm-sep=8.0
+|pluie-jour+1mm-oct=10.0
+|pluie-jour+1mm-nov=11.4
+|pluie-jour+1mm-dec=13.0
+|pluie-jour+1mm-ann=118.4
+|pluie-jour+5mm-jan=4.2
+|pluie-jour+5mm-fev=3.8
+|pluie-jour+5mm-mar=3.5
+|pluie-jour+5mm-avr=3.4
+|pluie-jour+5mm-mai=4.4
+|pluie-jour+5mm-jui=3.8
+|pluie-jour+5mm-jul=3.5
+|pluie-jour+5mm-aou=4.1
+|pluie-jour+5mm-sep=3.6
+|pluie-jour+5mm-oct=4.2
+|pluie-jour+5mm-nov=4.5
+|pluie-jour+5mm-dec=5.5
+|pluie-jour+5mm-ann=48.5
+|pluie-jour+10mm-jan=1.4
+|pluie-jour+10mm-fev=1.1
+|pluie-jour+10mm-mar=1.0
+|pluie-jour+10mm-avr=1.4
+|pluie-jour+10mm-mai=2.0
+|pluie-jour+10mm-jui=1.8
+|pluie-jour+10mm-jul=1.9
+|pluie-jour+10mm-aou=1.9
+|pluie-jour+10mm-sep=1.6
+|pluie-jour+10mm-oct=1.9
+|pluie-jour+10mm-nov=1.8
+|pluie-jour+10mm-dec=2.0
+|pluie-jour+10mm-ann=19.7
+}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Marolles-en-Brie est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]|date=28 mai 2024 |consulté le= 30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |titre=Unité urbaine 2020 de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|94048|marolles-en-brie|Marolles-en-Brie}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris|titre=Liste des communes composant l'aire d'attraction de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>.
+
+== Toponymie ==
+Une mention ancienne de la localité est : ''Marrolas'' 1190<ref>NEGRE (E.) Toponymie générale de la France (1990), t. 1, p. 385.</ref>
+
+Soit d'origine gauloise / celtique, issu de ''mâros'' (grand) et de ''ialos'' (clairière, essart), « La grande clairière ».<br>
+Cette racine gauloise explique également de nombreux autres toponymes comme les {{page h'|Mareuil}} ou {{page h'|Merville}}<ref>{{Ouvrage|auteur1=Albert Dauzat|titre=Toponymie de la France|sous-titre=[compte-rendu] Auguste Vincent, Toponymie de la France|lieu=|éditeur=|collection=Journal des Savants|année=1940|volume=|tome=|passage=}}.</ref>.
+
+Soit d'origine latine, du [[latin]] ''materia'' (bois de construction), suivi du suffixe latin, de présence ''ola'', « endroit où il y a du bois de construction » selon [[René Lepelley]]<ref>René Lepelley : ''Dictionnaire étymologique des noms de communes de Normandie''.</ref>, ou un lieu d'exploitation forestière. Cette hypothèse est souvent mise en avant pour les communes proches de massifs forestiers, comme [[Marolles-en-Brie_(Seine-et-Marne)#Toponymie|Marolles-en-Brie (Seine-et-Marne)]] près de la [[Forêt de Notre-Dame]].
+
+== Histoire ==
+La terre seigneuriale appartenait, en 1088, à Dreux III de Mellot, [[archidiacre]] de l'église de Paris. Il la donna, en [[1097]] à des religieuses, et leur bâtit un prieuré qui existait encore à la [[Révolution française|Révolution]]{{Référence souhaitée|date=9 mars 2023}}.
+
+== Politique et administration ==
+[[Fichier:Mairie - Marolles-en-Brie (FR94) - 2022-05-22 - 5.jpg|vignette|Bâtiment de la mairie.]]
+=== Rattachements administratifs et électoraux ===
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°}}64-707 du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°}}162 du 12 juillet 1964, {{p.}}6204–6209, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département du [[Val-de-Marne]]  et son [[arrondissement de Créteil]], après un transfert administratif effectif au {{date|1|janvier|1968}}.
+
+Pour l'élection des députés, la commune fait partie depuis 1986 de la [[troisième circonscription du Val-de-Marne]].
+
+Elle faisait partie de 1801 à 1967 du [[canton de Boissy-Saint-Léger]] du département de Seine-et-Oise. Lors de la mise en place du Val-de-Marne, elle est rattachée en 1967 au [[canton de Villecresnes]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], la commune est désormais intégrée au [[canton du Plateau briard]].
+
+=== Intercommunalité ===
+La commune était, jusqu'en 2015, le siège de la [[communauté de communes du Plateau briard]] (CCPB), créée fin 2002.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Grand Paris Sud Est Avenir]], qui succède notamment à la communauté de communes du Plateau briard<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1519868D|texte= Décret n° 2015-1664 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Créteil}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Sud Est Avenir}}
+
+=== Tendances politiques et résultats ===
+{{Article détaillé|Élections municipales de 2014 dans le Val-de-Marne|Élections municipales de 2020 dans le Val-de-Marne}}
+
+=== Politique locale ===
+En 2014, Sylvie Gérinte (SE) succède à Alain Josse en l’emportant face à Emmanuel Bezançon (DVD) avec 57 % des suffrages<ref>{{Lien web |langue=fr-FR|titre=Résultats des élections municipales 2014 Marolles-en-Brie (94440)|url=https://www.leparisien.fr/elections/municipales/resultats/2014-marolles-en-brie-94440.php|site=leparisien.fr|consulté le=2021-03-17}}.</ref>.
+
+En 2020, trois listes sont en lice. C’est Alphonse Boye (SE) qui l’emporte au second tour avec 46 % des suffrages face à Martine Harbulot (30%) et la maire sortante, Sylvie Gérinte (23%)<ref>{{Lien web |langue=fr-FR|titre=Résultats des élections municipales à Marolles-en-Brie|url=https://94.citoyens.com/resultatsville|site=94 Citoyens|consulté le=2021-03-17}}.</ref>. Le nouveau maire, comme quelques-uns des membres de son équipe municipale appartenait à l’ancienne majorité menée depuis 2014 par Sylvie Gérinte, avec laquelle il s'est désolidarisé en cours de mandat<ref>{{Lien web |langue=fr-FR |prénom=Par La rédaction Le 24 novembre 2019 |nom=à 17h30 |prénom2=Modifié Le 24 Novembre 2019 |nom2=À 17h49|titre=Municipales 2020 : l’actualité du 24 novembre dans le Val-de-Marne|url=https://www.leparisien.fr/val-de-marne-94/municipales-2020-l-actualite-du-25-novembre-dans-le-val-de-marne-24-11-2019-8200680.php|site=leparisien.fr |date=2019-11-24|consulté le=2021-03-17}}.</ref>.
+
+En 2026, après un mandat guidé par l'apaisement et le dialogue avec les élus de la minorité, Alphonse BOYE (SE) se représente, sans adversaires, avec une liste de rassemblement composée notamment de plusieurs membres des anciennes oppositions<ref>{{Lien web |langue=fr-FR |titre="Si la paix vous intéresse, allez voter pour plébisciter cette paix !", la croisade d'un maire qui se présente sans adversaires politiques aux prochaines municipales |url=https://france3-regions.franceinfo.fr/paris-ile-de-france/val-de-marne/si-la-paix-vous-interesse-allez-voter-pour-plebisciter-cette-paix-la-croisade-d-un-maire-qui-se-presente-sans-adversaires-politiques-aux-prochaines-municipales-3289947.html |site=France 3 Paris Ile-de-France |date=2026-02-02 |consulté le=2026-07-07}}</ref>. Il est donc élu dès le 1er tour avec 100% des voix<ref>{{Lien web |langue=fr-FR |titre=Résultats des élections municipales 2026 à Marolles-en-Brie 94440 |url=https://www.lemonde.fr/resultats-municipales-2026/marolles-en-brie-94048/ |site=Le Monde.fr |consulté le=2026-07-07}}</ref>.
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs<ref>Extraits du livre de G. BLANC-CESAN : Les Maires du Val de Marne (1988), cité par {{Lien web
+|url=http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=1414
+|titre=Les maires de Marolles-en-Brie|site=francegenweb.org|consulté le=17 septembre 2019 |Charte=commune}}.</ref>}}
+{{Élu |Début=1800 |Fin=1807 |Identité=Pierre Guillot  |Parti= |Qualité= }}
+{{Élu |Début=1807 |Fin=1811 |Identité=André Vauguyon  |Parti= |Qualité= }}
+{{Élu |Début=1811 |Fin=1815 |Identité=Pierre Guillot  |Parti= |Qualité= }}
+{{Élu |Début= 1815  |Fin= 1820  |Identité=Pierre Duclos  |Parti=  |Qualité= }}
+{{Élu |Début= 1820  |Fin =1825 |Identité=Florian Guittard  |Parti=  |Qualité= }}
+{{Élu |Début= 1825  |Fin= 1827 |Identité=Claude Bontemps  |Parti=  |Qualité= }}
+{{Élu |Début= 1827 |Fin= 1832 |Identité=André Fournier  |Parti=  |Qualité= }}
+{{Élu |Début= 1832 |Fin= 1842 |Identité=Jean Guérin  |Parti=  |Qualité= }}
+{{Élu |Début= 1843  |Fin= 1853 |Identité=Louis Letourneur  |Parti=  |Qualité= }}
+{{Élu |Début= 1853  |Fin= 1871 |Identité=Pierre Duclos  |Parti=  |Qualité= }}
+{{Élu |Début= 1871  |Fin= 1873 |Identité=Charles Mazerot  |Parti=  |Qualité= }}
+{{Élu |Début= 1873  |Fin= 1884 |Identité=Pierre Duclos  |Parti=  |Qualité= }}
+{{Élu |Début= 1884  |Fin= 1892 |Identité=Magloire Coudray  |Parti=  |Qualité= }}
+{{Élu |Début= 1892  |Fin= 1900 |Identité=Edouard Sanglier  |Parti=  |Qualité= }}
+{{Élu |Début= 1901  |Fin= 1907 |Identité=Alfred Coudray  |Parti=  |Qualité= }}
+{{Élu |Début= 1907  |Fin= 1919 |Identité=Paul Bezançon  |Parti=  |Qualité= }}
+{{Élu |Début= 1919 |Fin= 1935 |Identité=Charles Boivin  |Parti=  |Qualité= }}
+{{Élu |Début= 1935 |Fin= 1959 |Identité=Pierre Bezançon  |Parti=  |Qualité= }}
+{{Élu |Début= 1959 |Fin= juin 1995  |Identité=Paul Redon  |Parti= [[Centre national des indépendants et paysans|CNIP]]<ref>[https://www.lemonde.fr/archives/article/1982/03/09/dans-la-region-parisienne-val-de-marne-au-dela-du-canton-la-conquete-du-pouvoir-communal_3105487_1819218.html]</ref> <small>puis</small> [[Divers droite|DVD]] <br/><small>puis</small> [[Union pour la démocratie française|UDF]] |Qualité=[[Canton de Boissy-Saint-Léger|Conseiller général de Boissy-Saint-Léger]] <small>(1964 → 1967)</small><br/> [[Canton de Villecresnes|Conseiller général de Villecresnes]] <small>(1967 → 1994)</small>}}
+
+{{Élu |Début=  juin 1995<ref>{{Article
+|titre=A Marolles, Alain Josse (SE) s'est mis au golf
+ |périodique=[[Le Parisien]], édition du Val-de-Marne |date=3/9/2014
+ |lire en ligne=http://www.leparisien.fr/val-de-marne-94/a-marolles-alain-josse-se-s-est-mis-au-golf-03-09-2014-4105273.php
+|consulté le=17 septembre 2019 }} {{Citation|Maire de Marolles-en-Brie depuis 1995, il avait décidé de ne pas se représenter et de céder la main. « A 74 ans, il était temps que je laisse la place ! », rit Alain Josse}}.</ref>  
+|Fin= [[Élections municipales françaises de 2014|mars 2014]] |Identité=Alain Josse<ref>{{Article
+ |auteur1=Bartolomé Simon|titre=Marolles-en-Brie : l’ancien maire Alain Josse est décédé
+ |sous-titre=Agé de 79 ans, ce passionné de hippisme et de littérature a été emporté par la maladie ce vendredi
+ |périodique=[[Le Parisien]], édition du Val-de-Marne |date=16/9/2019
+ |lire en ligne=http://www.leparisien.fr/val-de-marne-94/marolles-en-brie-l-ancien-maire-alain-josse-est-decede-16-09-2019-8153277.php
+|consulté le=17 septembre 2019 }} {{Citation|Alain Josse avait succédé à Paul Redon (DVD), maire de Marolles de 1959 à 1995. Il avait effectué trois mandats, de 1995 à 2014, avant de laisser sa place à l'actuelle maire Sylvie Gerinte (LR)}}.</ref>  
+|Parti= [[Sans étiquette|SE]] |Qualité= Cadre supérieur retraité<br>Président de la [[communauté de communes du Plateau briard|CC du Plateau Briard]] <small>(2002 → 2006 et 2012 → 2014)</small>}}
+
+{{Élu |Début= [[Élections municipales françaises de 2014|mars 2014]]<ref>{{Article
+|titre=A Marolles, Sylvie Gérinte veut succéder au maire sortant
+ |périodique=[[Le Parisien]], édition du Val-de-Marne |date=20/11/2013
+ |lire en ligne=http://www.leparisien.fr/val-de-marne-94/a-marolles-sylvie-gerinte-veut-succeder-au-maire-sortant-20-11-2013-3331555.php
+|consulté le=17 septembre 2019 }} {{Citation|Également adjointe au maire chargée de la solidarité depuis 2008, cette Marollaise depuis 24 ans, a par ailleurs obtenu l'investiture de l'UMP}}.</ref>{{,}}<ref>{{Lien web
+|url=https://christian-cambon.fr/2014/03/24/municipales-les-candidats-ump-elus-des-le-1er-tour/
+|titre=Municipales : les candidats UMP élus dès le {{1er|tour}} 
+ |sous-titre=9 UMP sortants ont été réélus dès le 1er tour dans le Val-de-Marne
+ |auteur=[[Christian Cambon]] |date=24/3/2014|site=christian-cambon.fr|consulté le=17 septembre 2019 }}.</ref> 
+|Fin=juillet 2020
+|Identité= Sylvie Gérinte 
+|Parti=[[Sans étiquette|SE]] <small>puis</small><br/> [[Union pour un mouvement populaire|UMP]] → [[Les Républicains|LR]] |Qualité=  }}
+
+{{Élu actuel  |Début=juillet 2020<ref>{{Article
+ |auteur1=Marine Legrand
+|titre=Municipales dans le Val-de-Marne : un vent de dégagisme souffle sur le Plateau briard
+ |sous-titre=Guille perd la mairie à Villecresnes, Gerinte est distancée à Marolles ; Perrault, Urlacher et Gendronneau passent la main à leurs poulains parfois avec difficulté.
+ |périodique=[[Le Parisien]], édition du Val-de-Marne  |date=16/3/2020
+ |lire en ligne=https://www.leparisien.fr/val-de-marne-94/municipales-dans-le-val-de-marne-un-vent-de-degagisme-souffle-sur-le-plateau-briard-16-03-2020-8281269.php
+|consulté le=8/7/2020 }} {{Citation|Le candidat est arrivé largement en tête avec 46,28 % des voix, devant Martine Harbulot (DVD), l'élue d'opposition, avec 30,10 %, et la maire de Marolles en dernière position avec 23,61 %}}.</ref>{{,}}<ref>{{Article
+ |auteur1=Marine Legrand
+|titre=Val-de-Marne : voici les cinq nouveaux maires du plateau briard
+ |sous-titre=Mandres-les-Roses, Marolles-en-Brie, Périgny-sur-Yerres, Santeny et Villecresnes ont élu de nouveaux maires. Mais le plateau briard conserve son ancrage de centre droit. Portraits de ces élus aux parcours parfois étonnants
+ |périodique=[[Le Parisien]], édition de l'Essonne  |date=6/7/2020
+ |lire en ligne=https://www.leparisien.fr/val-de-marne-94/val-de-marne-decouvrez-les-cinq-nouveaux-maires-du-plateau-briard-06-07-2020-8348361.php
+|consulté le=8/7/2020 }} {{Citation|Le 28 juin, il devient maire, élu avec plus de 46 % des voix dans une triangulaire}}.</ref>  
+ |Fin= |Identité=Alphonse BOYE |Parti=[[Sans étiquette|SE]] |Qualité=Ancien joueur international de handball<br/>Cadre supérieur, chef d'entreprise  |Date à jour= 7 juillet 2026}}
+{{ÉluFin }}
+
+=== Politique de développement durable ===
+{{Section à actualiser|2011}}
+La commune s’est engagée dans une politique de [[développement durable]] en lançant une démarche d'[[Agenda 21]] en 2011<ref>[http://www.agenda21france.org/agenda-21-de-territoire/fiche.html?r_id=1046&list FICHE | Agenda 21 de Territoires - Marolles-en-Brie], consultée le 14 novembre 2017</ref>.
+
+=== Distinctions et labels ===
+La ville, qui participe depuis plusieurs années au  [[concours des villes et villages fleuris]], possède en 2015 trois fleurs<ref>{{Article
+|titre=Cachan, {{4e|ville}} de Val-de-Marne à obtenir sa {{4e|fleur}}
+|sous-titre=Après Créteil, Maisons-Alfort et Rungis, Cachan vient d’obtenir sa {{4e|fleur}} dans le cadre du Concours national des villes et villages fleuris
+|périodique=94 citoyens.com |date=27/10/2015
+|lire en ligne=https://94.citoyens.com/2015/cachan-4e-ville-de-val-de-marne-a-obtenir-sa-4e-fleur,27-10-2015.html
+|consulté le=17 septembre 2019
+}}.</ref>.
+
+=== Jumelages ===
+La ville de Marolles en Brie n'est jumelée avec aucune commune.
+
+== Équipements et Services publics ==
+
+La commune est équipée d'un centre équestre, le Centre Equestre UCPA de Saint-Maur.
+
+== Population et société ==
+=== Démographie ===
+{{article connexe|Histoire du recensement de la population en France|Démographie de la France}}
+==== Évolution de la population ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 45,2 %, soit en dessous de la moyenne départementale (53,5 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 20,3 % la même année, alors qu'il est de 15,4 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94048#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|2292|hommes}} pour {{Unité|2489|femmes}}, soit un taux de 52,06 % de femmes, supérieur au taux départemental (51,85 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94048#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Val-de-Marne
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=3.3 |f80=3.0
+ |h65=16.3 |f65=17.9
+ |h55=13.8 |f55=13.7
+ |h40=20.5 |f40=21.1
+ |h25=13.4 |f25=13.4
+ |h15=13.0 |f15=11.7
+ |h00=19.7 |f00=19.3
+}}
+==== Population active de 15 à 64 ans ====
+En 2022, la population âgée de 15 à 64 ans est de {{unité|2828|pesonnes}} dont {{unité|2175|actifs}}<ref name=doscom group=I>{{Lien web |langue=fr |auteur=[[INSEE|Insee]] |titre=Dossier complet de la commune |sous-titre=Marolles-en-Brie (94048)|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94048|date=06/11/2025 |consulté le=2025-12-28}}</ref>.
+
+La répartition des actifs au sein de cette population et leurs catégories socio-professionnelles s'établissent comme suit:
+{{Type activite insee|act=71|cho=5.9|ret=5.7|ele=11.7|aut=5.7|annee=2022|float=left|ref=<ref name=doscom group=I />}}{{Groupe socioprofessionnel Insee||agr=0|art=132|cadr=752|inter=550|emplo=488|ouvr=217|annee=2022|ref=<ref name=doscom group=I />|float=}}
+==== Revenus de la population ====
+En 2022, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu median par unité de consommation]] s'établit à {{unité|32140|€}} sur la commune contre {{unité|24270|€}} au niveau départemental<ref name=doscom group=I />{{,}}<ref name=dosdep group=I>{{Lien web |auteur=[[INSEE|Insee]] |titre= Dossier  complet − Département du Val-de-Marne (94) |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |date=06/11/2025 |consulté le=29/12/2025}}</ref>.
+=== Enseignement ===
+Les élèves de Marolles-en-Brie sont rattachés à l'[[Académie de Créteil (éducation)|académie de Créteil]].
+
+La commune {{Quand|possède trois établissements scolaires}} : l'école maternelle des Buissons, l'école élémentaire des Buissons, et l'école maternelle et élémentaire de la Forêt.
+
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+La commune est riche culturellement : elle compte parmi ses bâtiments une des résidences secondaires des parents de l'[[Élisabeth de Wittelsbach|Impératrice Sissi]] (Élisabeth d'Autriche), épouse de [[François-Joseph Ier d'Autriche|François-Joseph]]). Elle compte également une très ancienne église, l'église Saint-Julien-de-Brioude, au prieuré Saint Arnould, construit au {{s-|XI}}<ref name="Parcours">{{Lien web
+|url=https://www.marollesenbrie.fr/2215-parcours-historique.htm
+|titre=Parcours historique
+|série=Histoire et patrimoine
+|site=marollesenbrie.fr
+|consulté le=18 septembre 2019}}.</ref>{{,}}<ref>{{Lien web
+|url=http://www2.culture.gouv.fr/documentation/memoire/HTML/IVR11/IA94000500/index.htm
+|titre=Présentation de la commune de Marolles-en-Brie
+|auteur=Marie-Agnès Ferault
+|éditeur=Inventaire général du patrimoine culturel d'Ile-de-France
+|consulté le=18 septembre 2019
+}}.</ref>.
+
+*  L'église Saint-Julien-de-Brioude 
+:L'[[église Saint-Julien-de-Brioude de Marolles-en-Brie|église Saint-Julien-de-Brioude]] a été construite dans la première moitié du {{s|XII}} sur l'emplacement d'une [[chapelle]] [[Carolingiens|carolingienne]] du {{s|IX}}. Certains de ses éléments architecturaux sont encore [[architecture romane|romans]] mais d'autres témoignent de l'apparition du [[architecture gothique|style gothique]]. Elle a été classée monument historique en 1909<ref>{{Base Mérimée|IA00028011|Eglise paroissiale Saint-Julien-de-Brioude}}.</ref>.
+{{Article détaillé|Église Saint-Julien-de-Brioude de Marolles-en-Brie}}
+
+* Presbytère, 1 rue Pierre-Bezançon, datant de 1771. Déclaré [[bien national]] pendant la [[Révolution française]], il sert de logement à l'instituteur vers 1820 et accueille la mairie en 1844<ref>{{Base Mérimée|IA00028015|Presbytère}}.</ref>.
+* Prieuré de bénédictins Saint-Julien-de-Brioude, 2 rue Pierre-Bezançon, fondé fin {{s mini|XI}} ou début du {{S-|XII}}. Vendu comme [[bien national]] à la Révolution, il devient château avec adjonctions aux extrémités et construction d'un canal et d'un abreuvoir avant 1810<ref>{{Base Mérimée|IA00028012|Prieuré de bénédictins Saint-Julien-de-Brioude}}.</ref>{{,}}<ref>{{Base Mérimée| PA00079891|Château du Prieuré}}.</ref>.
+* Grille d'honneur de l'ancien château du Buisson, 2-4 route de Santeny, de la fin du {{Sp-|XVII| et du |XVIII}}<ref>{{Base Mérimée| PA00079890|Château du Buisson (ancien)}}.</ref>, et le nouveau château. construit pour Simon Arnout, contrôleur général de la maison de Marie de Médicis, démoli, dont ne reste que deux pavillons<ref>{{Base Mérimée| IA00028014|Château du Buisson}}.</ref>.
+* Ferme de Combault, 19 rue Pierre-Bezançon, ayant appartenu au prieuré Saint-Julien de Brioude. Le logis comprend un escalier du début du {{S-|XVIII}}, et a été remanié au {{s-|XIX}}. La grange et l'étable sont antérieures à 1770<ref>{{Base Mérimée|IA00028017|Ferme de Combault}}.</ref>.
+* Ferme de Veaurichard, 7 rue Pierre-Bezançon, ayant également appartenu au prieuré de Saint-Julien de Brioude. Acquise par la commune, qui y construit une école à son emplacement. Certains de ses bâtiments sont encore en place rénovés et dénaturés<ref>{{Base Mérimée|IA00028016|Ferme de Veaurichard}}.</ref>.
+* La ''Belle Image'', 3 rue du Pressoir, demeure du début du {{s mini-|XVII}} et du début du {{S|XVIII}}, Acheté en 1813 par Berthier de Wagram qui l'annexe au [[Château de Grosbois|domaine de Grosbois]]. Son nom vient d’une chapelle dédiée à la Vierge, bâtie sur un rond-point devant l’entrée de la maison, et qui figure sur le plan établi par l’abbé Delagrive<ref>{{Base Mérimée| IA00028013 |Demeure la Belle Image}}.</ref>.
+* Monument aux morts, route de Santeny, érigé en 1922 par l'architecte Tillet et l'entreprise parisienne breton et Cie, à la mémoire des morts des guerres de 1914, 1918 et 1939, 1940<ref>{{Base Mérimée| IA00028018|Monument aux morts}}.</ref>.
+* Puits, 14 rue Pierre-Bezançon<ref>{{Base Mérimée|IA00028020| Puits}}.</ref>.
+
+=== Personnalités liées à la commune ===
+{{...}}
+
+== Voir aussi ==
+{{Autres projets| commons= Category:Marolles-en-Brie (Val-de-Marne)| commons titre= Marolles-en-Brie| | wiktionary= Marolles-en-Brie}}
+
+=== Articles connexes ===
+<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes du Val-de-Marne]]
+
+=== Liens externes ===
+<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+=== Références ===
+
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Aire urbaine de Paris|Villes du Val de Marne}}
+{{Portail|Val-de-Marne|communes de France}}
+
+[[Catégorie:Commune dans le Val-de-Marne]]
+[[Catégorie:Toponyme évoquant la Brie]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Marolles-en-Brie (Val-de-Marne)|*]]

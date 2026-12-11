@@ -1,0 +1,415 @@
+{{Infobox Commune de France
+ | nom                         = Noiseau
+ | image                       = Noiseau vu depuis la Queue-en-Brie.jpg
+ | légende                     = Noiseau vue depuis la route de La Queue-en-Brie.
+ | blason                      = Blason ville fr Noiseau (Val-de-Marne).svg
+ | légende blason              = #Héraldique, logotype et devise
+ | drapeau                     = Logo Noiseau.svg
+ | région                      = [[Île-de-France]]
+ | département                 = [[Val-de-Marne]]
+ | arrondissement              = [[Arrondissement de Créteil|Créteil]]
+ | canton                      = [[Canton du Plateau briard]]
+ | circonscription législative = [[Quatrième circonscription du Val-de-Marne|Quatrième circonscription]]
+ | insee                       = 94053
+ | cp                          = 94880
+ | maire                       = Christophe Milot
+ | mandat maire                = [[Élections municipales de 2020 dans le Val-de-Marne|2026]]-2032
+ | intercomm                   = [[Métropole du Grand Paris]]
+ | longitude                   = 2.54722222222
+ | latitude                    = 48.7769444444
+ | alt mini                    = 54
+ | alt maxi                    = 104
+ | superficie                  = 4.49
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population                  = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                   = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération    = 
+ | gentilé                     = Noiséens
+ | siteweb                     = [http://www.mairie-noiseau.fr mairie-noiseau.fr]
+ | géoloc-département          = Val-de-Marne/Île-de-France
+}}
+
+'''Noiseau''' est une [[Commune (France)|commune française]] située dans le [[département français|département]] du [[Val-de-Marne]], en [[région française|région]] [[Île-de-France]]. Ses habitants [[gentilé|sont appelés]] les ''Noiséens''.
+
+== Géographie ==
+=== Situation ===
+[[Fichier:VdM-Noiseau.png|vignette|Localisation de Noiseau dans le Val-de-Marne.]]
+Située au sud-est de Paris, Noiseau se trouve à l'est du département du Val-de-Marne. De [[Paris]] : {{unité|19|km}}, de [[Créteil]] (préfecture) : {{Unité|10|km}} et de [[Nogent-sur-Marne]] (sous-préfecture) : {{Unité|8|km}}.
+
+=== Communes limitrophes ===
+{{Localisation ville
+|nord=[[Ormesson-sur-Marne]]
+|est=[[La Queue-en-Brie]]
+|ville=Noiseau
+|sud=[[Sucy-en-Brie]]
+|ouest=[[Sucy-en-Brie]]}}
+
+La bordure Sud de la commune est en fait le [[Forêt de Notre-Dame|bois Notre-Dame]].
+
+=== Géologie et relief ===
+La superficie de la commune est de {{unité|449|hectares}} ; l'altitude varie entre 54 et {{unité|113|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>. L'altitude moyenne est de {{unité|93|m}}<ref>{{Lien web |langue=fr |titre=Carte topographique Noiseau, altitude, relief |url=https://fr-fr.topographic-map.com/maps/lr4/Noiseau/ |site=topographic-map.com |consulté le=2022-05-11}}.</ref>.
+
+Noiseau est situé sur le [[Plateau de la Brie|plateau Briard]]<ref>{{Lien web |titre=Canton du Plateau Briard {{!}} valdemarne.fr |url=https://www.valdemarne.fr/le-conseil-departemental/vos-elus/canton/canton-du-plateau-briard |site=valdemarne.fr |consulté le=2022-05-11}}.</ref>. Les zones habités sont situés entre 100 et {{unité|113|m}} sur le plateau. Le Ru de la Fontaine de Villiers (qui marque la limite entre [[Sucy-en-Brie]] et Noiseau) est quant à lui à environ {{unité|70|m}}. À l'ouest de la ville, le point où se touche Noiseau, [[Sucy-en-Brie]] et [[Ormesson-sur-Marne]] est beaucoup plus bas. La rue du Général De Gaulle est en descente et connecte la ferme à ledit point.
+
+=== Hydrographie ===
+La frontière avec la commune de [[Sucy-en-Brie]] est marqué à l'ouest par le Ru de La Fontaine de Villiers.
+
+=== Climat ===
+{{…}}
+
+=== Voies de communication et transports ===
+Seuls des [[autobus]] desservent Noiseau. La station ferroviaire la plus proche est à [[Sucy-en-Brie]] ([[gare de Sucy - Bonneuil]]).
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat du Val-de-Marne}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.3| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.2| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|668 mm}}, avec {{Unité|10.8|jours}} de précipitations en janvier et {{Unité|7.7|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Limeil-Brévannes]] à {{Unité|5|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Noiseau,Val-de-Marne/limeil-brevannes,Val-de-Marne |titre=Orthodromie entre Noiseau et Limeil-Brévannes |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|12.5| °C }} et le cumul annuel moyen de précipitations est de {{Unité|656.1|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_94044001.pdf|titre= Station Météo-France « Limeil » (commune de Limeil-Brévannes) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_94044001.pdf|titre= Station Météo-France « Limeil » (commune de Limeil-Brévannes) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |url=https://meteofrance.com/climadiag-commune|titre= Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité.|date =novembre 2022 |site=meteofrance.fr |consulté le=28 décembre 2023}}</ref>.
+
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 94044001.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station LIMEIL (94)       {{abréviation discrète|- alt|- altitude}} : {{Unité|45|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=48.751111_N_2.485556_E_scale:300000 lat : 48°45'04"N, lon : 2°29'08"E]</span><br><small>Records établis sur la période du {{date|01-01-1921}} au {{date|31-12-2021}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_94044001.pdf|titre=Fiche 94044001|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=2.2
+|tmin-fev=2.2
+|tmin-mar=4.3
+|tmin-avr=6.4
+|tmin-mai=10.1
+|tmin-jui=13.3
+|tmin-jul=15.3
+|tmin-aou=14.8
+|tmin-sep=11.5
+|tmin-oct=8.7
+|tmin-nov=5.1
+|tmin-dec=2.7
+|tmin-ann=8
+|tmoy-jan=4.9
+|tmoy-fev=5.7
+|tmoy-mar=8.8
+|tmoy-avr=11.7
+|tmoy-mai=15.4
+|tmoy-jui=18.7
+|tmoy-jul=20.8
+|tmoy-aou=20.6
+|tmoy-sep=16.8
+|tmoy-oct=12.8
+|tmoy-nov=8.2
+|tmoy-dec=5.3
+|tmoy-ann=12.5
+|tmax-jan=7.7
+|tmax-fev=9.2
+|tmax-mar=13.4
+|tmax-avr=16.8
+|tmax-mai=20.7
+|tmax-jui=24.1
+|tmax-jul=26.5
+|tmax-aou=26.4
+|tmax-sep=22.2
+|tmax-oct=17
+|tmax-nov=11.3
+|tmax-dec=8
+|tmax-ann=16.9
+|prec-jan=49.9
+|prec-fev=46.3
+|prec-mar=46.4
+|prec-avr=48.2
+|prec-mai=66.7
+|prec-jui=56.1
+|prec-jul=55.2
+|prec-aou=60
+|prec-sep=49.1
+|prec-oct=56.1
+|prec-nov=56.6
+|prec-dec=65.5
+|prec-ann=656.1
+|tmax-record-jan=16 | tmax-record-date-jan=<small>13.1.2004</small>
+|tmax-record-fev=22 | tmax-record-date-fev=<small>27.2.2019</small>
+|tmax-record-mar=26 | tmax-record-date-mar=<small>31.3.2021</small>
+|tmax-record-avr=28.5 | tmax-record-date-avr=<small>25.4.2007</small>
+|tmax-record-mai=32.5 | tmax-record-date-mai=<small>28.5.2017</small>
+|tmax-record-jui=37 | tmax-record-date-jui=<small>27.6.2011</small>
+|tmax-record-jul=40 | tmax-record-date-jul=<small>31.7.2020</small>
+|tmax-record-aou=41 | tmax-record-date-aou=<small>6.8.2003</small>
+|tmax-record-sep=33.5 | tmax-record-date-sep=<small>14.9.2020</small>
+|tmax-record-oct=29 | tmax-record-date-oct=<small>1.10.2011</small>
+|tmax-record-nov=22 | tmax-record-date-nov=<small>6.11.2018</small>
+|tmax-record-dec=18 | tmax-record-date-dec=<small>16.12.1989</small>
+|tmax-record-ann=41 | tmax-record-date-ann=<small>2003</small>
+|tmin-record-jan=-12 | tmin-record-date-jan=<small>8.1.2010</small>
+|tmin-record-fev=-11.6 | tmin-record-date-fev=<small>7.2.1991</small>
+|tmin-record-mar=-8 | tmin-record-date-mar=<small>1.3.2005</small>
+|tmin-record-avr=-3 | tmin-record-date-avr=<small>6.4.2021</small>
+|tmin-record-mai=0 | tmin-record-date-mai=<small>6.5.2019</small>
+|tmin-record-jui=4 | tmin-record-date-jui=<small>12.6.2005</small>
+|tmin-record-jul=7.5 | tmin-record-date-jul=<small>4.7.1990</small>
+|tmin-record-aou=7 | tmin-record-date-aou=<small>21.8.2014</small>
+|tmin-record-sep=3 | tmin-record-date-sep=<small>25.9.2002</small>
+|tmin-record-oct=-3.5 | tmin-record-date-oct=<small>30.10.1997</small>
+|tmin-record-nov=-9 | tmin-record-date-nov=<small>24.11.1998</small>
+|tmin-record-dec=-9.5 | tmin-record-date-dec=<small>29.12.1996</small>
+|tmin-record-ann=-12 | tmin-record-date-ann=<small>2010</small>
+|pluie-record-jan=30.4 | pluie-record-date-jan=<small>21.1.1995</small>
+|pluie-record-fev=37.4 | pluie-record-date-fev=<small>8.2.1941</small>
+|pluie-record-mar=27.6 | pluie-record-date-mar=<small>20.3.1978</small>
+|pluie-record-avr=42.8 | pluie-record-date-avr=<small>4.4.2000</small>
+|pluie-record-mai=59.5 | pluie-record-date-mai=<small>9.5.1927</small>
+|pluie-record-jui=58.8 | pluie-record-date-jui=<small>17.6.1986</small>
+|pluie-record-jul=55 | pluie-record-date-jul=<small>23.7.1988</small>
+|pluie-record-aou=85 | pluie-record-date-aou=<small>24.8.1987</small>
+|pluie-record-sep=78 | pluie-record-date-sep=<small>6.9.1952</small>
+|pluie-record-oct=48.2 | pluie-record-date-oct=<small>18.10.1939</small>
+|pluie-record-nov=34.8 | pluie-record-date-nov=<small>20.11.1965</small>
+|pluie-record-dec=37.2 | pluie-record-date-dec=<small>5.12.1988</small>
+|pluie-record-ann=85 | pluie-record-date-ann=<small>1987</small>
+|pluie-jour+1mm-jan=11.4
+|pluie-jour+1mm-fev=10.4
+|pluie-jour+1mm-mar=9.5
+|pluie-jour+1mm-avr=9.2
+|pluie-jour+1mm-mai=9.8
+|pluie-jour+1mm-jui=9.0
+|pluie-jour+1mm-jul=7.3
+|pluie-jour+1mm-aou=7.7
+|pluie-jour+1mm-sep=8.1
+|pluie-jour+1mm-oct=10.4
+|pluie-jour+1mm-nov=11.2
+|pluie-jour+1mm-dec=12.5
+|pluie-jour+1mm-ann=116.5
+|pluie-jour+5mm-jan=3.5
+|pluie-jour+5mm-fev=3.3
+|pluie-jour+5mm-mar=3.0
+|pluie-jour+5mm-avr=3.2
+|pluie-jour+5mm-mai=4.3
+|pluie-jour+5mm-jui=3.8
+|pluie-jour+5mm-jul=3.2
+|pluie-jour+5mm-aou=3.7
+|pluie-jour+5mm-sep=3.5
+|pluie-jour+5mm-oct=3.7
+|pluie-jour+5mm-nov=4.0
+|pluie-jour+5mm-dec=4.7
+|pluie-jour+5mm-ann=44.0
+|pluie-jour+10mm-jan=0.8
+|pluie-jour+10mm-fev=0.8
+|pluie-jour+10mm-mar=0.9
+|pluie-jour+10mm-avr=1.0
+|pluie-jour+10mm-mai=2.1
+|pluie-jour+10mm-jui=1.7
+|pluie-jour+10mm-jul=1.8
+|pluie-jour+10mm-aou=1.9
+|pluie-jour+10mm-sep=1.3
+|pluie-jour+10mm-oct=1.4
+|pluie-jour+10mm-nov=1.3
+|pluie-jour+10mm-dec=1.7
+|pluie-jour+10mm-ann=16.8
+}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Noiseau est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]|date=28 mai 2024 |consulté le= 30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |titre=Unité urbaine 2020 de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|94053|noiseau|Noiseau}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris|titre=Liste des communes composant l'aire d'attraction de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+Noiseau est une petite ville (elle compte moins de {{formatnum:5000}} habitants).
+
+=== Logement ===
+{{…}}
+
+=== Voies routières ===
+==== Transports en commun ====
+La plus proche station de transport en commun ferré est celle de la [[Ligne A du RER d'Île-de-France|ligne A]] du [[Réseau express régional d'Île-de-France|RER]] en [[gare de Sucy - Bonneuil]]. La commune est aussi desservie par les lignes 432, 433 et 442 du [[réseau de bus Marne et Seine]].
+
+==== Principaux axes ====
+La commune est traversée par la D136 appelé: Avenue Pierre Mendès-France.
+
+D'autres rues permettent le passage de Noiseau vers [[Ormesson-sur-Marne]] en passant dans le vieux village. Ce sont les rue Léon Bresset (où s'est organisé le vieux village), rue Alexandre Millard et rue du Général de Gaulle.
+
+=== Projets d'aménagement ===
+{{…}}
+
+== Toponymie ==
+La localité s'appelait autrefois ''Nocetus'' en 811<ref name="ReferenceA">{{Ouvrage|auteur1=[[Marianne Mulon]]|titre=Noms de lieux d’Île-de-France|lieu=Paris|éditeur=[[Éditions Bonneton|Bonneton]]|année=1997|pages totales=231|isbn=2862532207}}.</ref>, ''Noisellum'' au {{s-|XIII}}, ''Noisellum prope Sueciacum'', ''Nosellum'', ''Nacetus'', ''Noisieu les Ambouaile''<ref>Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>.
+
+''Nocetus'' en 811<ref name="ReferenceA"/>, du latin classique ''Nucetum'', du bas-latin ''nucarium'', est un lieu planté de noyers<ref name="ReferenceA"/>.
+
+"Noiseau" signifie littéralement « le petit Noisy »<ref>Jean-Marie Cassagne, Mariola Korsak,
+J.-M. Bordessoules, 2009, Origine des noms de lieux de Paris et grande couronne, page 249</ref>.
+
+== Histoire ==
+Cette terre seigneuriale appartenait, au seigneur Griveu au {{s-|XIII}}, à la maison des Bouteillers, de Senlis au {{s-|XV}}, à la famille des Viole au {{s-|XVI}}, dont Denis de Viole y bâtit un château; en [[1754]], puis Guillaume de Noiseau au {{s-|XVIII}}, ce lieu a connu beaucoup de seigneurs mais peu de bouleversements majeurs.
+
+La naissance de Noiseau remonte à l'aurore du {{s-|XIII}}, à l'an [[1228]] exactement.
+
+En 1706-1707, [[Henri François de Paule Lefèvre d'Ormesson]] acheta la seigneurie de Noiseau, pour agrandir son domaine. Il possèdait aussi les seigneuries voisines d'[[Amboile]], [[Ormesson-sur-Marne]] et [[La Queue-en-Brie]]<ref>{{Ouvrage|auteur1=Jean-François Solnon|titre=Les Ormesson au plaisir de l'Etat|lieu=Paris|éditeur=[[Librairie Arthème Fayard|Fayard]]|année=1992|pages totales=538|isbn=9782213028484}}</ref>.
+
+La terre fut achetée pendant la [[Révolution française|Révolution]], et le château démoli en 1801.
+
+Bien longtemps Noiseau est resté un petit village rural qui avait pour activité essentielle l'agriculture (culture du blé et de la betterave), à laquelle se sont ajoutées depuis la révolution industrielle du {{s-|XIX}}, quelques petites entreprises comme la distillerie, la briqueterie ou petits métiers comme la blanchisserie.
+
+Seuls témoins d'un passé révolu : la ferme briarde, toujours en activité et l'église, détruite puis reconstruite dans les années 1830 avec l’ancienne mairie et une salle d'école.
+
+== Politique et administration ==
+=== Rattachements administratifs et électoraux ===
+{{...}}
+
+=== Administration municipale ===
+[[Fichier:Mairie de Noiseau.jpg|vignette|Le bâtiment de la mairie.]]
+
+Le nombre d'habitants au dernier recensement étant compris entre {{formatnum:3500}} et {{formatnum:4999}}, le [[Élections municipales en France#Nombre et élection des conseillers municipaux|nombre de membres du conseil municipal]] est de 27<ref>{{Légifrance|base=CGCT|numéro=L2121-2|texte=Art L. 2121-2 du code général des collectivités territoriales}}.</ref>.
+{{clr|right}}
+
+=== Liste des maires ===
+{{Article détaillé|contenu=L'article [[histoire des maires de France]] retrace l'évolution des modalités d'élection ou de nomination des [[Maire (France)|maires]] de la commune.}}
+
+{{ÉluDébut |Titre= Liste des maires successifs |Charte= commune}}
+<!-- {{Élu |Début=  |Fin=  |Identité=  |Parti=  |Qualité= }} -->
+{{ÉluDonnées}}
+{{Élu |Début= 1944 |Fin= 1947 |Identité= Auguste Melin |Parti=  |Qualité= }}
+{{Élu |Début= 1947 |Fin= 1952 |Identité= René Guinot |Parti=  |Qualité= }}
+{{Élu |Début= 1952 |Fin= 1959 |Identité= Paul Hébert |Parti=  |Qualité= }}
+{{Élu |Début= mars 1959 |Fin= mars 1977 |Identité= Hélène Cuisinaud |Parti=[[Section française de l'Internationale ouvrière|SFIO]] puis [[Parti socialiste (France)|PS]] |Qualité= Institutrice et directrice d'école retraitée}}
+{{Élu |Début= mars 1977 |Fin= juillet 2009<ref name="noiseau0709">{{Article|titre=René Dessert cède son fauteuil de maire à Nicole Zoé |périodique= Le Parisien, édition du Val-de-Marne |lien périodique= Le Parisien |date= 04/07/2009 |lire en ligne= http://www.leparisien.fr/noiseau-94880/rene-dessert-cede-son-fauteuil-de-maire-a-nicole-zoe-04-07-2009-569398.php}}.</ref> |Identité= René Dessert |Parti= [[Parti socialiste (France)|PS]] |Qualité= {{1er}} vice-président de la [[Communauté d'agglomération du Haut Val-de-Marne|CA du Haut Val-de-Marne]] <small>(2001 → 2008)</small><br>Président de la [[Communauté d'agglomération du Haut Val-de-Marne|CA du Haut Val-de-Marne]] <small>(2008 → 2014)</small><ref>{{Article|titre=MOUVEMENTS René Dessert |périodique= Le Moniteur |lien périodique= Le Moniteur (France)|date= 24/04/2008 |lire en ligne= https://www.lemoniteur.fr/article/mouvements-rene-dessert.868034}}.</ref><br><small>Démissionnaire</small>}}
+{{Élu |Début= juillet 2009<ref name="noiseau0709"/> |Fin= mars 2014 |Identité= Nicole Zoé |Parti= [[Parti socialiste (France)|PS]] |Qualité= Infirmière puéricultrice retraitée}}
+{{Élu |Début= mars 2014 |Fin= mars 2026 |Identité= Yvan Femel |Parti= [[Union pour un mouvement populaire|UMP]]-[[Les Républicains|LR]] |Qualité= Ancien cadre de direction [[ERDF]]<br>{{7e}} vice-président de la [[Communauté d'agglomération du Haut Val-de-Marne|CA du Haut Val-de-Marne]] <small>(2014 → 2015)</small><br>Conseiller territorial délégué de l'[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]] <small>(2015 → 2026)</small>}}
+{{Élu actuel |Début= mars 2026 |Date à jour= 24 juin 2026 |Identité= Christophe Milot |Parti= [[Divers droite|DVD]] |Qualité= Cadre au ministère des Armées<br>{{11e}} vice-président de l'[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]] <small>(2026 → )</small>}}
+{{ÉluFin}}
+
+=== Tendances politiques et résultats ===
+{{Article détaillé|Politique dans le Val-de-Marne}}
+{{Article connexe|Élections municipales de 2020 dans le Val-de-Marne}}
+{{...}}
+
+=== Politique environnementale ===
+La commune a lancé un projet s'appelant "46000 fleurs" visant à planter 46000 bulbes de différentes fleurs à travers Noiseau pour l'embellir.
+
+=== Finances locales ===
+{{...}}
+
+=== Jumelages ===
+* {{Jumelage|Bucine|Italie}}.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution de la population ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+La population composée en majorité de laboureurs et de vignerons évolue peu, restant en moyenne de l'ordre de 150 habitants.
+Peu à peu, dans les années 1920, des lotissements sont créés le long du chemin départemental 136 : La Fontaine de Villiers, La Haute Borne et Les Jardins de Noiseau. Souvent les acquéreurs sont des provinciaux que le développement industriel ou la reconstruction, après la guerre de 1914-1918, ont amenés en région parisienne ou à Paris même. Encore très attachés à la campagne et au jardinage, ils font construire de modestes pied-à-terre qu'ils utilisent fréquemment comme résidence secondaire.
+
+Interrompu au cours de la période 1939-1945, le développement de ce village connaît à nouveau une phase active dans les années 1960-1975 : la population passe de {{nombre|1169|habitants}} en 1962 à {{formatnum:2479}} en 1976. Puis, à nouveau, Noiseau connaît une période stable jusqu'en 1990. Depuis les années 1990, la croissance reprend, comme dans l'ensemble du département du Val-de-Marne. Cette évolution s'explique par la concentration de l'emploi sur la capitale, accompagnée d'un dépeuplement de Paris en faveur de la banlieue.
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 45,2 %, soit en dessous de la moyenne départementale (53,5 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 18,8 % la même année, alors qu'il est de 15,4 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94053#tableau-POP_T1 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T1 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|2225|hommes}} pour {{Unité|2403|femmes}}, soit un taux de 51,92 % de femmes, supérieur au taux départemental (51,85 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94053#tableau-POP_T4 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T4 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Val-de-Marne
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=4.7 |f80=6.5
+ |h65=12.1 |f65=14.1
+ |h55=15.4 |f55=14.3
+ |h40=21.3 |f40=20.9
+ |h25=14.3 |f25=14.9
+ |h15=13.3 |f15=12.9
+ |h00=18.9 |f00=16.2
+}}
+==== Population active de 15 à 64 ans ====
+En 2022, la population âgée de 15 à 64 ans est de {{unité|2941|pesonnes}} dont {{unité|2304|actifs}}<ref name=doscom group=I>{{Lien web |langue=fr |auteur=[[INSEE|Insee]] |titre=Dossier complet de la commune |sous-titre=Noiseau (94053)|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94053|date=06/11/2025 |consulté le=2025-12-28}}</ref>.
+
+La répartition des actifs au sein de cette population et leurs catégories socio-professionnelles s'établissent comme suit:
+{{Type activite insee|act=71.4|cho=6.9|ret=5.1|ele=11.9|aut=4.7|annee=2022|float=left|ref=<ref name=doscom group=I />}}{{Groupe socioprofessionnel Insee||agr=5|art=100|cadr=767|inter=678|emplo=607|ouvr=249|annee=2022|ref=<ref name=doscom group=I />|float=}}
+==== Revenus de la population ====
+En 2022, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu median par unité de consommation]] s'établit à {{unité|28950|€}} sur la commune contre {{unité|24270|€}} au niveau départemental. Le taux de pauvreté est de {{unité|6|%}} contre {{unité|17,2|%}} sur l'ensemble du département<ref name=doscom group=I />{{,}}<ref name=dosdep group=I>{{Lien web |auteur=[[INSEE|Insee]] |titre= Dossier  complet − Département du Val-de-Marne (94) |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |date=06/11/2025 |consulté le=29/12/2025}}</ref>.
+=== Enseignement ===
+Les élèves de Noiseau sont rattachés à l'[[académie de Créteil]], qui fait partie de la zone C.
+
+Noiseau dispose d'une [[école maternelle]] et d'une [[École élémentaire en France|école élémentaire]] publiques.
+
+Collège de rattachement : collège du Parc à [[Sucy-en-Brie]].
+
+=== Manifestations culturelles et festivités ===
+{{Section vide ou incomplète}}
+
+=== Santé ===
+{{Section vide ou incomplète}}
+
+=== Sports ===
+En hommage à [[Pierre Trentin]], une salle de musculation porte le nom de l'ancien coureur cycliste ayant passé son enfance dans la ville.
+
+Il existe plusieurs gymnases et une nouvelle salle de tennis couverte a été construite.
+
+
+== Économie ==
+{{Section vide ou incomplète}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+[[Fichier:Noiseau (94) Église 01.JPG|vignette|L'église paroissiale de Noiseau.]]
+La commune possède des monuments répertoriés à l'[[inventaire général du patrimoine culturel|inventaire général du patrimoine culturel de la France]]<ref name="pres">{{Base Mérimée|IA94000492| Présentation de la commune de Noiseau}}.</ref> parmi lesquels :
+* le [[château d'Ormesson]], dont le bâtiment principal est à [[Ormesson-sur-Marne]] mais dont une partie du parc est à Noiseau<ref>{{Base Mérimée|PA00079926|Château d'Ormesson}}.</ref> ;
+* un calvaire du {{s-|XIX}}, située dans le cimetière<ref>{{Base Mérimée| IA00028175| Croix de cimetière}}.</ref> ;
+* le monument sépulcral de Désirée Duflot, dans le même cimetière<ref>{{Base Mérimée| IA00028176|Monument sépulcral de Désirée Duflot}}.</ref> ;
+* la mairie-école<ref>{{Base Mérimée| IA00028172|Mairie, école}}.</ref> ;
+* l'[[Église Saint-Jacques-le-Mineur-et Saint-Philippe de Noiseau|église Saint-Jacques-le-Mineur-et Saint-Philippe]], reconstruite vers 1840<ref>{{Base Mérimée| IA00028171|Eglise paroissiale Saint Jacques le Mineur, Saint Philippe}}.</ref>, elle contient une cloche datée de 1842<ref>{{Base Palissy| IM94000227|Cloche}}.</ref>.
+
+=== Personnalités liées à la commune ===
+{{…}}
+[[Pierre Trentin]] ancien coureur cycliste sur piste français, né le {{date|15 mai 1944}} à Créteil, et ayant passé son enfance à Noiseau. Par la suite, il servit dans la police.
+
+=== Héraldique, logotype et devise ===
+{{Blason-ville-fr
+| img1=Blason ville fr Noiseau (Val-de-Marne).svg
+| l1=100px
+| legende1= Blason Noiseau
+| texte= Les armes de Noiseau se [[blasonnement|blasonnent]] ainsi :
+
+''Parti : au premier d’azur au noyer arraché d’or, au second de gueules au bouquet de trois épis de blé feuillé d’or ; aux deux éclairs d’argent posées en chevron renversé se rejoignant sur le trait du parti, leurs pointes liées par trois ondes électromagnétiques circulaires de sable ; le tout sommé d’un chef ondé de sable soutenu d’une [[Liste de pièces héraldiques#Burelle|trangle]] ondée d’argent, chargé de trois chevrons fendus d’or.''
+
+Le noyer évoque l'étymologie de Noiseau, les trois épis de blé la culture locale, les éclairs et les ondes rappellent la station de télécommunication internationale ; le chef est aux armes de Denis de Viole, seigneur de Noiseau dès 1560.
+La [[Liste de pièces héraldiques#Burelle|divise]] ondée symbolise le [[Morbras]], ruisseau qui délimite la commune dans sa partie nord.}}
+
+== Voir aussi ==
+{{Autres projets| commons= Category:Noiseau| commons titre= Noiseau| | wiktionary= Noiseau}}
+=== Bibliographie ===
+{{…}}
+
+=== Articles connexes ===
+<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes du Val-de-Marne]]
+
+=== Liens externes ===
+<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Aire urbaine de Paris|Villes du Val de Marne}}
+{{Portail|Val-de-Marne|communes de France}}
+
+[[Catégorie:Commune dans le Val-de-Marne]]
+[[Catégorie:Noiseau| ]]
+[[Catégorie:Forum métropolitain du Grand Paris]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]

@@ -86,7 +86,9 @@ function villesTheme(cat: string, article: string) {
   if (cat !== 'Punaises de lit') return { ...t, liste }
   const phares = PHARES_92.map((s) => t.villes.find((v) => v.slug === s)).filter((v): v is { slug: string; nom: string } => !!v)
   const boulogne = phares.filter((v) => v.slug === BOULOGNE)
-  const fixes = [...boulogne, ...rotation(phares.filter((v) => v.slug !== BOULOGNE), article + '-phares', 3)]
+  // 11/12/2026 : et Créteil + 2 villes phares du 94 en rotation
+  const phares94 = PHARES_94.map((s) => t.villes.find((v) => v.slug === s)).filter((v): v is { slug: string; nom: string } => !!v)
+  const fixes = [...boulogne, ...rotation(phares.filter((v) => v.slug !== BOULOGNE), article + '-phares', 3), ...phares94.filter((v) => v.slug === CRETEIL), ...rotation(phares94.filter((v) => v.slug !== CRETEIL), article + '-phares94', 2)]
   return { ...t, liste: [...fixes, ...liste.filter((v) => !fixes.some((f) => f.slug === v.slug))] }
 }
 import IdentifierRongeur from '@/components/blog/IdentifierRongeur'
@@ -94,6 +96,7 @@ import EchelleCrottes from '@/components/blog/EchelleCrottes'
 import BruitsRongeurs from '@/components/blog/BruitsRongeurs'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { PHARES_92, BOULOGNE } from '@/lib/phares-92'
+import { PHARES_94, CRETEIL } from '@/lib/phares-94'
 
 // Maillage blog → pages dératisation par ville (12/11/2026) : sur chaque article rongeurs,
 // les départements et les villes où nos pages sont déjà vues par Google.

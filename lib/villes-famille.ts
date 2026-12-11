@@ -14,6 +14,7 @@ import { VILLES_FRELONS, frelonsIndexee } from './villes-frelons'
 import { CENTRES } from './centres-villes'
 import { POLE } from './pole-saint-maurice'
 import { PHARES_92, BOULOGNE } from './phares-92'
+import { PHARES_94, CRETEIL } from './phares-94'
 
 type V = { slug: string; nom: string; code: string }
 const simple = (l: { slug: string; nom: string; code: string }[]): V[] => l.map(({ slug, nom, code }) => ({ slug, nom, code }))
@@ -99,6 +100,15 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
       })()
     : []
   phares.forEach((v) => pris.add(v.slug))
+  // 11/12/2026 (demande de l'utilisateur, même travail pour le 94) : sur les pages punaises hors 94, Créteil toujours et
+  // 3 villes phares du 94 (bords de Marne, grandes villes) en rotation
+  const phares94 = basePath === '/punaises-de-lit' && code !== '94'
+    ? (() => {
+        const l = PHARES_94.map((s) => avecKm.find((v) => v.slug === s && !pris.has(s))).filter((v): v is V & { km: number } => !!v)
+        return [...l.filter((v) => v.slug === CRETEIL), ...tourner(l.filter((v) => v.slug !== CRETEIL), 'phares94' + slug, 3)]
+      })()
+    : []
+  phares94.forEach((v) => pris.add(v.slug))
   const du92 = code === '92' ? [] : [...phares, ...tourner(avecKm.filter((v) => v.code === '92' && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), slug + basePath, 4)]
   du92.forEach((v) => pris.add(v.slug))
   // 30/11/2026 : 2 villes du 93 en rotation (les villes du 93 étaient les moins liées de leurs familles)
@@ -109,7 +119,7 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
   du75.forEach((v) => pris.add(v.slug))
   // 01/12/2026 (bilan : grande couronne à 40-49 liens entrants contre 55-80 dans le 94) : 8 villes de grande couronne en rotation au lieu de 3
   const autres = tourner(avecKm.filter((v) => !['75', '92', '93', '94'].includes(v.code) && !pris.has(v.slug)).sort((a, b) => a.slug.localeCompare(b.slug)), basePath + slug, 8)
-  return [...proches, ...du92, ...du93, ...du75, ...autres]
+  return [...proches, ...phares94, ...du92, ...du93, ...du75, ...autres]
 }
 
 // 11/12/2026 (audit du maillage punaises 92) : les pages département ne liaient, hors de leur département, que les villes

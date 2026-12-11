@@ -6,6 +6,7 @@
 import type { Ville, VilleServiceConfig } from '@/components/VilleServicePage'
 import { ficheCafards } from '@/lib/fiche-nuisible'
 import { LOCAL_CAFARDS_75 } from '@/lib/local-cafards-75'
+import { nouvelles94, local94 } from '@/lib/nouvelles-94-cafards-puces'
 import { LOCAL_LILAS, LILAS_D93, LILAS_PROCHES } from '@/lib/local-les-lilas'
 
 export const GUIDES_CAFARDS: Record<string, string> = {
@@ -122,7 +123,7 @@ export const CONFIG_CAFARDS: VilleServiceConfig = {
   maj: '2026-10-31',
   certification: 'Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des insecticides professionnels.',
   autresTitre: 'Cafards dans d\'autres villes',
-  local: { ...LOCAL_CAFARDS_75, 'les-lilas': LOCAL_LILAS.cafards },
+  local: { ...LOCAL_CAFARDS_75, 'les-lilas': LOCAL_LILAS.cafards, ...local94('cafards') },
   localTitre: (a) => `Cafards ${a} : quartiers, immeubles et commerces`,
 }
 
@@ -573,6 +574,8 @@ export const VILLES_CAFARDS: VilleCafards[] = [
     'Nous traitons en 2 passages avec gel appât professionnel, insecticide ciblé, vapeur sèche ou cryogénie. Les commerces de la rue de Paris reçoivent une attestation et peuvent souscrire un suivi régulier.',
   ], LILAS_PROCHES,
   { q: 'Des cafards dans une maison des Lilas avec sous-sol : est-ce normal ?', a: 'C’est fréquent : la blatte orientale aime les sous-sols humides et remonte par les canalisations. Réparez les fuites, remplissez d’eau les siphons peu utilisés et faites traiter le sous-sol en même temps que la cuisine.' }, LILAS_D93),
+  // ── Val-de-Marne, nouvelles pages du 11/12/2026 (lib/nouvelles-94-cafards-puces.ts) ──
+  ...nouvelles94('cafards').map((n) => ville(n.nom, n.a, n.slug, n.contexte, n.proches, n.faq)),
 ]
 
 export function getVilleCafards(slug: string) {

@@ -5,6 +5,7 @@ import { VILLES_SOURIS } from '@/lib/villes-souris'
 import { fichePuces } from '@/lib/fiche-nuisible'
 import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
 import { LOCAL_PUCES_IDF } from '@/lib/local-puces-idf'
+import { nouvelles94, local94 } from '@/lib/nouvelles-94-cafards-puces'
 import type { Ville, VilleServiceConfig } from '@/components/VilleServicePage'
 import { PUCES_APPROFONDI } from './puces-approfondi'
 import { LOCAL_PUCES_GC } from './local-puces-gc'
@@ -60,7 +61,7 @@ export const CONFIG_PUCES: VilleServiceConfig = {
   maj: '2026-11-09',
   certification: 'Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des insecticides professionnels.',
   autresTitre: 'Puces dans d’autres villes',
-  local: { ...LOCAL_PUCES_IDF, ...LOCAL_PUCES_GC, 'les-lilas': LOCAL_LILAS.puces },
+  local: { ...LOCAL_PUCES_IDF, ...LOCAL_PUCES_GC, 'les-lilas': LOCAL_LILAS.puces, ...local94('puces') },
   localTitre: (a) => `Puces ${a} : piqûres, causes et solutions`,
   fiche: (v, vs) => fichePuces(v, vs, VILLES_DERATISATION.some((x) => x.slug === v.slug), VILLES_SOURIS.some((x) => x.slug === v.slug)),
   approfondi: PUCES_APPROFONDI,
@@ -515,6 +516,8 @@ export const VILLES_PUCES: VillePuces[] = [
     'Nous traitons le logement le même jour que votre animal est traité par le vétérinaire : sols, plinthes, fentes et textiles, avec les conseils pour les jours suivants.',
   ], LILAS_PROCHES,
   { q: 'J’emménage aux Lilas et je suis piqué aux chevilles : est-ce des puces ?', a: 'C’est probable si l’ancien occupant avait un animal : les cocons éclosent avec les vibrations des pas, parfois des semaines après. Un traitement du logement règle le problème, même sans animal chez vous.' }),
+  // ── Val-de-Marne, nouvelles pages du 11/12/2026 (lib/nouvelles-94-cafards-puces.ts) ──
+  ...nouvelles94('puces').map((n) => ville(n.nom, n.a, n.slug, '94', n.contexte, n.proches, n.faq, n.faqPlus)),
 ]
 
 export function getVillePuces(slug: string) {

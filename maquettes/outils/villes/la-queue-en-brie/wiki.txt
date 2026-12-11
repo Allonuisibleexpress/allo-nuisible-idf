@@ -1,0 +1,588 @@
+{{Infobox Commune de France
+ | nom                      = La Queue-en-Brie
+ | image                    = Église St Nicolas Queue Brie 3.jpg
+ | légende                  = L'église Saint-Nicolas.
+ | blason                   = Blason ville fr La Queue-en-Brie (Val-de-Marne).svg
+ | légende blason           = #Héraldique, logotype et devise
+ | drapeau                  = <!-- facultatif -->
+ | région                   = [[Île-de-France]]
+ | département              = [[Val-de-Marne]]
+ | arrondissement           = [[Arrondissement de Créteil|Créteil]]
+ | canton                   = [[Canton du Plateau briard]]
+ | circonscription législative = [[Quatrième circonscription du Val-de-Marne|Quatrième circonscription]]
+ | insee                    = 94060
+ | cp                       = 94510
+ | maire                    = Karine Bastier
+ | mandat maire             = 2026-2032
+ | intercomm                = [[Métropole du Grand Paris]]
+ | longitude                = 2.5775
+ | latitude                 = 48.79
+ | alt mini                 = 69
+ | alt maxi                 = 107
+ | superficie               = 9.16
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = <!-- 312 495 -->
+ | gentilé                  = Caudaciens
+ | siteweb                  = [http://www.laqueueenbrie.fr laqueueenbrie.fr]
+ | géoloc-département       = Val-de-Marne/Île-de-France
+}}
+
+'''La Queue-en-Brie''' ({{MSAPI|/kø.ɑ̃.bʁi/}}<ref group=Note>Prononciation en [[français standard]] retranscrite phonémiquement selon la norme [[Alphabet phonétique international|API]].</ref> {{Prononciation|Fr-Paris--La_Queue-en-Brie.ogg}}) est une [[Commune (France)|commune française]] située dans le [[département français|département]] du [[Val-de-Marne]], en région [[Île-de-France]].
+
+Ses habitants [[gentilé|sont appelés]] les ''Caudaciens''.
+== Géographie ==
+=== Situation ===
+[[Fichier:La Queue-en-Brie map.svg|vignette|200px|Localisation de La Queue-en-Brie dans la « petite couronne » de Paris.]]
+La Queue-en-Brie est située à {{unité|18|kilomètres}} à l'est-sud-est du centre de Paris, à vol d'oiseau (toutefois, une ancienne borne en pierre portait le chiffre 19). La commune est délimitée par Ormesson-sur-Marne, Chennevières-sur-Marne, Pontault-Combault, Noiseau, Sucy-en-Brie, Santeny, le Plessis-Trévise et Lésigny. Elle englobe une grande partie de la [[Forêt de Notre-Dame]].
+
+Elle est la commune située le plus à l'est du département du Val-de-Marne et, de ce fait, la commune la plus à l'est de la [[petite couronne|petite couronne de Paris]].
+
+En 1899 (loi du {{date|7 juillet}}), elle a perdu la partie nord de son territoire pour constituer la commune du [[Le Plessis-Trévise|Plessis-Trévise]].
+
+Le {{date|1|janvier|1968}}, en application de la [[Loi no 64-707 du 10 juillet 1964 portant réorganisation de la région parisienne|loi du 10 juillet 1964 portant réorganisation de la région parisienne]], le département de [[Seine-et-Oise]] est supprimé et La Queue-en-Brie rejoint l'actuel département du Val-de-Marne.
+
+=== Communes limitrophes ===
+{{Localisation ville
+|nord-ouest=[[Chennevières-sur-Marne]]
+|nord=[[Le Plessis-Trévise]]
+|nord-est=[[Pontault-Combault]]
+|ouest=[[Ormesson-sur-Marne]]
+|ville=La Queue-en-Brie
+|est=[[Pontault-Combault]]
+|sud-ouest=[[Noiseau]], [[Sucy-en-Brie]]
+|sud=[[Santeny]]
+|sud-est=[[Lésigny (Seine-et-Marne)|Lésigny]], [[Pontault-Combault]]
+}}
+
+=== Hydrographie ===
+On compte un seul cours d'eau dans le territoire communal, il s'agit du [[Morbras]], ruisseau affluent de la Marne de {{unité|17.3|km}} de long.
+
+La forêt domaniale de Notre-Dame au sud de la commune, abrite une vingtaine de mares abritant de nombreux [[Amphibia|batraciens]] et [[reptiles]].
+
+=== Voies de communication et transports ===
+==== Voies routières ====
+La [[Route nationale 4 (France métropolitaine)|route nationale 4]], devenue Route Départementale 4 est l'axe routier historique traversant la ville au sud.
+
+==== Pistes cyclables ====
+La Queue-en-Brie détient plusieurs kilomètres de pistes cyclables.
+
+==== Transports en commun ====
+Lignes de bus desservant la commune :
+* Lignes 432, 437 et 446 du [[réseau de bus Marne et Seine]] ;
+* Ligne 207 du [[réseau de bus Marne et Brie]].
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat du Val-de-Marne}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |titre=Zonages climatiques en France métropolitaine. |url=http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html |site=pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.3| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.2| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|677 mm}}, avec {{Unité|10.8|jours}} de précipitations en janvier et {{Unité|7.9|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Neuilly-sur-Marne]] à {{Unité|8|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/La-Queue-en-Brie,Val-de-Marne/neuilly-sur-marne,Seine-Saint-Denis |titre=Orthodromie entre La Queue-en-Brie et Neuilly-sur-Marne |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|12.3| °C }} et le cumul annuel moyen de précipitations est de {{Unité|721.2|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_93050001.pdf|titre= Station Météo-France « Neuilly-sur-M. » (commune de Neuilly-sur-Marne) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_93050001.pdf|titre= Station Météo-France « Neuilly-sur-M. » (commune de Neuilly-sur-Marne) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}</ref>.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, La Queue-en-Brie est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|94060|la-queue-en-brie|La Queue-en-Brie}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Quartiers, lieux-dits et écarts ===
+[[Fichier:Hotel de ville de La Queue-en-Brie.jpg|vignette|L'hôtel de ville, plus haut bâtiment de la commune, construit en 1975.]]
+Comme la plupart des villes médiévales, La Queue-en-Brie s'est développée en absorbant au fil du temps les écarts avoisinants le vieux-village.
+
+<center>
+{|class=wikitable
+|-
+<!--
+|colspan=4 align=center|'''Les quartiers de la Queue-en-Brie'''
+|-
+-->
+| '''Le vieux-village'''<ref name="vieux_village">{{Lien web |titre=Le Vieux Village |url=https://www.laqueueenbrie.fr/article/articleview/834/1/129/ |site=Ville de La Queue-en-Brie |éditeur=laqueuenbrie.fr |consulté le={{date|10|novembre|2010}}}}.</ref> || Situé au sud de la commune, le quartier traversé par le [[Morbras]] représente le centre historique de La Queue-en-Brie. On y trouve donc naturellement l'essentiel du patrimoine historique et religieux caudacien.
+|-
+| '''La Pierre Lais'''<ref name="pierre_lais">{{Lien web |titre=La Pierre Lais |url=https://www.laqueueenbrie.fr/article/articleview/835/1/129/ |site=Ville de La Queue-en-Brie |éditeur=laqueuenbrie.fr |consulté le={{date|10|novembre|2010}}}}.</ref> || Ancien lieu-dit, son [[toponyme]] est révélateur de la potentielle existence d'un [[monolithe]] aujourd'hui disparu.
+|-
+| '''Les Marnières'''<ref name="marnieres_valfleuri">{{Lien web |titre=Les Marnières et le Val Fleuri |url=https://www.laqueueenbrie.fr/article/articleview/836/1/129/ |site=Ville de La Queue-en-Brie |éditeur=laqueuenbrie.fr |consulté le={{date|10|novembre|2010}}}}.</ref> || Le lieu-dit des Marnières, accueillant depuis les années [[1960]] la résidence des Marnières, est un lieu avéré d'occupation gallo-romaine ; en témoigne l'abondance de [[Scorie (métallurgie)|scorie]]s retrouvées pendant des fouilles archéologiques.
+|-
+| '''Le centre-ville'''<ref name="centre_ville">{{Lien web |titre=Le centre ville |url=https://www.laqueueenbrie.fr/article/articleview/833/1/129/ |site=Ville de La Queue-en-Brie |éditeur=laqueuenbrie.fr |consulté le={{date|10|novembre|2010}}}}.</ref> || C'est le nouveau centre-ville de la commune depuis le déplacement de la mairie en [[1975]].
+|-
+| '''Les Bordes'''<ref name="bordes">{{Lien web |titre=Les Bordes |url=https://www.laqueueenbrie.fr/article/articleview/837/1/129/ |site=Ville de La Queue-en-Brie |éditeur=laqueuenbrie.fr |consulté le={{date|10|novembre|2010}}}}.</ref> || C'est un quartier résidentiel construit sur d'anciennes zones agricoles.
+|-
+| '''Le bois des Friches'''<ref name="bois_des_friches">{{Lien web |titre=Le Bois des friches |url=https://www.laqueueenbrie.fr/article/articleview/838/1/129/ |site=Ville de La Queue-en-Brie |éditeur=laqueuenbrie.fr |consulté le={{date|10|novembre|2010}}}}.</ref> || C'est un quartier résidentiel boisé et traversé par le Morbras dont les premières constructions ont été achevées au mois de juin [[1975]]<ref name="historique_asl_bdf">{{lien web | url=http://boisdesfriches.org/asl/articles_datas/documents/Historique_ASL.pdf | titre=Historique de l'Association Syndicale Libre du Bois des Friches| éditeur=boisdesfriches.org | consulté le={{date|10|novembre|2010}}}}.</ref>.
+|-
+| '''Les Ormoies'''<ref name="bordes"/> || C'est un ensemble de trois quartiers résidentiels situés entre le bois des Friches et l'actuel centre-ville.
+|-
+| '''Le Val Fleuri'''<ref name="marnieres_valfleuri" /> || C'est un quartier résidentiel construit entre le quartier des Marnières et le bois Lacroix.
+|-
+| '''Les violettes''' || C'est un quartier construit en [[2001]] sur un terrain vague et non constructible jouxtant la halle des Violettes et la vallée du Morbras.
+|-
+| '''Le Chemin Vert''' || Le Chemin Vert est un quartier se situant au nord-est de la commune, c'est le quartier le plus aisé de La Queue-en-Brie avec de nombreuses propriétés et manoirs. Elle est entourée par le Bois-Lacroix et le Champ-Garni.
+|}
+</center>
+
+=== Logement ===
+D'après l'INSEE, 68 % des ménages de La Queue-en-Brie sont propriétaires de leur résidence principale{{Référence nécessaire}}.
+== Toponymie ==
+Attestée Cauda en 1147<ref>Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>, ''Cauda'' est le nom du château ''castro quod dicitur Cauda'' en 1151-1157<ref>DEPOIN (Joseph) Recueil des chartes et documents de l’abbaye de Saint-Martin des Champs, monastère parisien (1913), t. 2, p. 257.</ref>, ''Caudam'' en 1185<ref name="Nègre">Par Ernest Nègre, Toponymie générale de la France, Volume 2, page 1335</ref>.
+
+De la langue d'oïl signifiant « queue » (« extrémité d'un pré ou d'un étang »)<ref name="Nègre" />. On disait autrefois « la queue du bois, la queue de l’étang ». 
+
+La « queue » est le nom donné à un bois de forme très allongée et étroite.
+
+== Histoire ==
+{{Article détaillé|Chronologie de La Queue-en-Brie}}
+=== Les origines ===
+La Queue-en-Brie se situe en bordure du [[massif forestier de l'Arc Boisé]], haut lieu d'occupation préhistorique en Île-de-France.
+
+Les différentes fouilles [[archéologie|archéologiques]] menées lors de travaux de construction ont mis en évidence une occupation humaine importante dans la vallée du Morbras au cours du [[néolithique]]. Des terrasses ont pu être aménagées en bordure du Morbras, comme l'attestent les nombreux sites découverts sur le territoire communal ; ce qui indique l'occupation [[protohistoire|protohistorique]] des lieux.
+
+Des indices d'occupation [[Gaule romaine|gallo-romaine]] ont été trouvés au sud du domaine des Marmousets ([[meule à grains|meule]] du {{s-|III}}<ref name="meule_IIIe">[https://web.archive.org/web/0/http://fr.topic-topos.com/meule-gallo-romaine-la-queue-en-brie Meule du {{s-|III}}]</ref>), et des foyers ayant servi à la réduction de [[minerai de fer]] ont été mis en évidence aux Marnières.
+
+La découverte d'une amulette en plomb à l'effigie d'une vierge allaitant l'enfant [[Jésus de Nazareth|Jésus]] datée du<ref name="amulette_plomb">{{Lien web |titre=Amulette en plomb |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Ffr.topic-topos.com%2Famulette-la-queue-en-brie |site=topic-topos.com via [[Wikiwix]] |consulté le= |archive-date=15 mai 2014}}.</ref> ??
+
+=== Le Moyen Âge ===
+{{Article détaillé|Chronologie de La Queue-en-Brie#Moyen Âge}}En [[1182]], une Adèle, Dame de la Queue-en-Brie (veuve du comte [[Mathieu II de Beaumont-sur-Oise]]) épouse [[Amaury Ier de Meulan|Amaury {{Ier}} de Meulan]] (1150-†1196), Seigneur de Beaumont et de [[Gournay-sur-Marne|Gournay s/Marne]]. Les châtellenies de Gournay et La Queue resteront longtemps dans la famille de Meulan. Le château est achevé vers 1200.
+
+Il reste un vestige de l'époque du Moyen Âge : la tour de La-Queue-en-Brie. Elle fut construite entre le {{XIIe|s}} et le {{s-|XIII}}. Mesurant plus de trente-trois mètres à l'origine, cette tour servait à défendre la route de Paris. Abîmée durant la guerre de Cent Ans, puis écroulée en 1866, il n'en reste plus que la base mesurant aujourd'hui cinq mètres<ref>{{Lien web |langue=fr |auteur=La Queue en Brie |titre=La tour médiévale |url=https://www.laqueueenbrie.fr/decouvrir-la-ville/histoire-et-patrimoine/la-tour-medievale/ |site=laqueueenbrie.fr |consulté le=21 Mars 2021}}.</ref>.
+
+En 1269, la Queue-en-Brie passe à [[Alix de Bretagne (1243-1288)|Alix de Bretagne]], fille du duc [[Jean Ier de Bretagne|Jean I<sup>er</sup>]], et épouse du comte de Blois et de Chartres ([[Jean Ier de Châtillon|Jean {{Ier}} de Châtillon]]). Elle fait fortifier la place. La seigneurie entre alors dans l'entourage royal : sa fille [[Jeanne de Blois-Châtillon|Jeanne]] épouse en 1277 un fils de saint Louis, [[Pierre Ier d'Alençon|Pierre {{Ier}} d'Alençon]], frère du roi Philippe le Hardi ; mais ils n'ont pas d'enfant survivant. Lui succède (1327) la reine [[Jeanne d'Évreux]], dernière et très jeune épouse de [[Charles IV  le Bel]] (+ 1328), qui ne lui donnera que des filles. La seigneurie dépend alors de [[Brie-Comte-Robert]] (où elle mourra). En 1343, on trouve encore la reine [[Jeanne de Bourgogne (v. 1293-1349)|Jeanne de Bourgogne]], fille du duc [[Robert II de Bourgogne|Robert II]], et épouse de [[Philippe VI de Valois|Philippe de Valois]], devenu le successeur de Charles IV (Philippe VI , + 1350, époque de la [[Peste noire|grande peste]]).
+
+Durant ce temps, les Meulan (dont Jean de Meulan (1353-1363) évêque de Meaux, Noyon, puis de Paris) sont toujours seigneurs en partie.
+
+En [[1364]], Pierre Blanchet, secrétaire du Roi, reçoit de [[Charles V le Sage|Charles V]] la seigneurie de la Queue-en-Brie avec quatorze terres attenantes. Elles sont rapidement dispersées entre ses héritiers. En 1408, un arrêt du parlement de Paris entérine le partage de la seigneurie (lot par devers l’Hôpital et lot devers le Moustier). De 1408 à 1436, la ville est sous domination anglaise. En 1429, La Queue est brièvement libérée par les Français, puis reprise et détruite par Suffolk l'année suivante. C'est vers 1460, après le retrait des Anglais, sous les Reilhac (héritiers par alliance des Blanchet par les Chanteprime), que la châtellenie porte pour le première fois le titre de baronnie. Les Reilhac et leurs co-héritiers les Picot (de Santeny) gardent des parts de la seigneurie jusqu'au début du XVIIe siècle.
+
+=== L'époque moderne ===
+{{Article détaillé|Chronologie de La Queue-en-Brie#Époque moderne}}En [[1563]], Huguenots et Allemands pillent et brûlent le village.
+
+En 1578, la dame Corneille de Reilhac est co-seigneur avec le chancelier [[René de Birague]] (qui a acquis sa part des Picot). Elle épouse Claude des Chapelles, et leur fille Anne épouse Charles de Lameth en 1620. Suivent leur fils Augustin (hommage de 1649), puis sa fille Catherine de Lameth (héritière par transaction en 1691) qui épouse Armand de Béthune, marquis de Charost.
+
+En [[1652]], les Frondeurs du [[Charles IV de Lorraine|duc de Lorraine]] commettent de terribles exactions.
+
+{{date|17 août 1706}} : Armand de Béthune vend son domaine (le moitié de la Queue, avec les Bordes et Montlavée) à [[Henri François de Paule Lefèvre d'Ormesson|Henry-François de Paule Lefèvre d’Ormesson]] (1681-1756).
+
+Octobre 1758 : Des lettres patentes de Louis XV accordent à son fils, Marie François de Paule le Fèvre d’Ormesson (1710-1775), conseiller d'État, la création d'un marquisat englobant Amboile (qui prend le nom d'[[Ormesson-sur-Marne|Ormesson]]), La Queue-en-Brie (en partie), les Bordes et Montlevée, avec [[Noiseau]] et [[Chennevières-sur-Marne|Chennevières]]. L'autre moitié appartient à des personnes éminentes, le prince de Dombes ([[Louis-Auguste de Bourbon (1670-1736)|Louis Auguste de Bourbon]]), le comte (de la Forest) d'Armaillé, et finalement le comte d'Eu ([[Louis-Charles de Bourbon (1701-1775)|Louis-Charles de Bourbon]]), qui l'acquiert en 1767, puis c'est son cousin le riche duc de Penthièvre ([[Louis-Jean-Marie de Bourbon]]), qui en hérite (1775).
+
+=== L'époque contemporaine ===
+{{Article détaillé|Chronologie de La Queue-en-Brie#Époque contemporaine}}
+
+== Politique et administration ==
+[[Fichier:École Musique Lionel André Queue Brie 4.jpg|vignette|Ancienne mairie.]]
+
+=== Jumelage ===
+La ville de La-Queue-en-Brie est jumelé avec :
+
+* [[Pataias]] (Portugal) depuis le {{date|3 décembre 2016}}
+
+=== Rattachements administratifs et électoraux ===
+Jusqu’à la loi du {{date|10 juillet 1964}}<ref>[http://www.legifrance.gouv.fr/texteconsolide/MPEAA.htm Journal Officiel, Loi n°64-707 du 10 juillet 1964 portant sur la réorganisation de la région parisienne]</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. Le redécoupage des anciens départements de la [[Seine (département)|Seine]] et de [[Seine-et-Oise]] fait que la commune appartient désormais au [[Val-de-Marne]] et à son [[arrondissement de Nogent-sur-Marne]] après un transfert administratif effectif le {{date|1|janvier|1968}}.
+
+Pour l'élection des députés, la commune fait partie depuis 1896 de la [[quatrième circonscription du Val-de-Marne]].
+
+La commune faisait partie de 1801 à 1964 du [[canton de Boissy-Saint-Léger]]. Ce canton est scindé en 1984 et la commune intègre le [[Chennevières-sur-Marne]] de Seine-et-Oise. Dans le cadre du [[redécoupage cantonal de 2014 en France]], la commune fait désormais partie du [[canton du Plateau briard]].
+
+=== Intercommunalité ===
+La commune faisait partie de la [[communauté d'agglomération du Haut Val-de-Marne]] créée en 2001.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Grand Paris Sud Est Avenir]], qui succède notamment à la communauté d'agglomération du Haut Val-de-Marne<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1519868D|texte= Décret n° 2015-1664 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Créteil}} sur [[Légifrance]].</ref>.
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Sud Est Avenir}} .
+
+=== Tendances politiques et résultats ===
+Lors du premier tour des [[Élections municipales de 2014 dans le Val-de-Marne|élections municipales de 2014]], la liste menée par Jean-Jacques Darves (PCF) a obtenu 43,88 % des suffrages exprimés, celle de Jean-Paul Faure-Soulet (LR) 39,35 % et celle de Danielle Molinier-Verchère (DVG) 16,76%.
+
+Au second tour, les mêmes listes étaient en lice, celle de Jean-Paul Faure-Soulet (LR) a obtenu 45,37 % des suffrages exprimés, menant avec 8 voix d'avance celle de Jean-Jacques Darves (PCF) et 45,18% et enfin celle de Danielle Molinier-Verchère (DVG) avec 9,44%.
+{{Article détaillé|Élections municipales de 2014 dans le Val-de-Marne}}
+
+=== Liste des maires ===
+{{Article détaillé|Liste des maires de La Queue-en-Brie}}
+
+{{ÉluDébut |Titre= Liste des maires successifs depuis la [[Libération de la France]]<ref>{{Lien web |titre= Les maires de La Queue-en-Brie depuis 1791 |url= https://www.laqueueenbrie.fr/decouvrir-la-ville/histoire-et-patrimoine/les-differents-maires-de-la-queue/ |site= laqueueenbrie.fr}}</ref> |Charte= commune}}
+{{Élu |Début= 1944 |Fin= mai 1945 |Identité= Jacques Morel d’Arleux |Parti=  |Qualité= Agriculteur}}
+{{Élu |Début= mai 1945 |Fin= octobre 1947 |Identité= Edmond Forestier<ref>{{Lien web |titre=Notice FORESTIER Edmond par Emmanuel Hagen, version mise en ligne le 31 octobre 2009, dernière modification le 19 octobre 2020 |url=https://maitron.fr/spip.php?article75051 |site=maitron.fr |consulté le=}}.</ref> |Parti= [[Section française de l'Internationale ouvrière|SFIO]] |Qualité= Employé de la [[RATP]]}}
+{{Élu |Début= 31 octobre 1947 |Fin= 21 mars 1959 |Identité= Jacques Morel d’Arleux|Parti=  |Qualité= Agriculteur<br><small>Réélu en {{Abréviation discrète|1953|9 mai 1953}}</small>}}
+{{Élu |Début= mars 1959 |Fin= mars 1965 |Identité= Raymond Martin |Parti=  |Qualité= Médecin}}
+{{Élu |Début= mars 1965 |Fin= mars 1977 |Identité= Roger Fontanille |Parti= [[Union pour la nouvelle République|UNR]] <small>puis</small> [[Union des démocrates pour la République|UDR]]<br><small>puis</small> [[Rassemblement pour la République|RPR]] |Qualité= Chef d'entreprise<br><small>Réélu en {{Abréviation discrète|1971|20 mars 1971}}</small>}}
+
+{{Élu |Début= mars 1977 |Fin= septembre 1983 |Identité= Claude Roméo |Parti= [[Parti communiste français|PCF]] |Qualité= Employé<br>[[Canton de Chennevières-sur-Marne|Conseiller général de Chennevières-sur-Marne]] <small>(1976 → 1978)</small><br><small>Réélu en {{Abréviation discrète|1983|20 mars 1983}}</small><ref>Par un arrêt rendu le 14 septembre 1983, le [[Conseil d'État (France)|Conseil d'État]] inverse les résultats de l'élection municipale de 1983 et la liste de l'opposition emmenée par le [[Rassemblement pour la République|RPR]] Roger Fontanille est proclamée élue. [https://www.lemonde.fr/archives/article/1983/09/16/le-conseil-d-etat-confirme-trois-annulations-et-decide-l-inversion-des-resultats-a-la-queue-en-brie_2831301_1819218.html]</ref>}}
+
+{{Élu |Début= septembre 1983<ref>{{Article
+ |auteur= F. G.
+ |titre= {{M.}} Fontanille (R.P.R.) est élu maire de la Queue-en-Brie
+ |périodique= [[Le Monde]] |date= 27/09/1983
+ |lire en ligne= https://www.lemonde.fr/archives/article/1983/09/27/m-fontanille-r-p-r-est-elu-maire-de-la-queue-en-brie_2830374_1819218.html}} {{citation|À la suite de l'arrêt du Conseil d'État inversant les résultats du scrutin de la Queue-en-Brie (Val-de-Marne) et proclamant élue la liste d'opposition conduite par M. Roger Fontanille (R.P.R.), le nouveau conseil municipal s'est réuni le samedi 24 septembre. {{M.}} Fontanille a été élu par vingt-deux voix contre sept à {{M.}} Claude Roméo (P.C.), ancien maire, et un bulletin blanc. Cette réunion, suivie par un très nombreux public, a été placée sous le signe de la passion.}}</ref> |Fin= juin 1995 |Identité= Roger Fontanille |Parti= [[Rassemblement pour la République|RPR]] |Qualité= Chef d'entreprise<br>[[Liste des conseillers régionaux du Val-de-Marne|Conseiller régional d'Île-de-France]] <small>(1992 → 1998)</small><br><small>Réélu en 1989</small>}}
+
+{{Élu |Début= juin 1995 |Fin= mars 2001 |Identité= Jacques Aubry<ref>[https://www.lesbiographies.com/#/Biographie/AUBRY-Jacques,97031 Extrait de la fiche de M. Jacques AUBRY], sur ''lesbiographies.com''</ref> |Parti= [[Union pour la démocratie française|UDF]]-[[Force démocrate (France)|FD]] |Qualité= Chef d'entreprise<br>[[Liste des conseillers régionaux du Val-de-Marne|Conseiller régional d'Île-de-France]] <small>(1998 → 2010)</small><br>{{4e}} vice-président de la [[Communauté d'agglomération du Haut Val-de-Marne|CA du Haut Val-de-Marne]] <small>(2001)</small>}}
+
+{{Élu |Début= mars 2001<ref>{{Article
+ |auteur= Hélène Bréault
+ |titre= Le PCF gagne La Queue-en-Brie...
+ |périodique= Le Parisien, édition du Val-de-Marne |lien périodique= Le Parisien |date= 20/03/2001
+ |lire en ligne= }}.</ref> |Fin= 5 avril 2014<ref>{{Article
+ |auteur= Fabienne Huger
+ |titre= L'ancien maire (PCF) de La Queue-en-Brie arrête la politique
+ |périodique= Le Parisien, édition du Val-de-Marne |lien périodique= Le Parisien |date= 17/07/2015
+ |lire en ligne= http://www.leparisien.fr/val-de-marne-94/l-ancien-maire-pcf-de-la-queue-en-brie-arrete-la-politique-17-07-2015-4952531.php
+ |consulté le= 5 mars 2020}} {{Citation|Jean-Jacques Darves (PCF), ancien maire de La Queue-en-Brie, battu en mars 2014, a récemment mis un terme à sa carrière politique. Une carrière entamée en 1983, d'abord dans l'opposition, avant qu'il n'emporte la mairie en mars 2001. Un poste gardé deux mandats}}.</ref> |Identité= Jean-Jacques Darves |Parti= [[Parti communiste français|PCF]] |Qualité= Cadre<br>{{4e}} vice-président de la [[Communauté d'agglomération du Haut Val-de-Marne|CA du Haut Val-de-Marne]] {{quand}}<br><small>Réélu en 2008</small>}}
+
+{{Élu |Début= 5 avril 2014 |Fin= 28 mars 2026 |Identité= Jean-Paul Faure-Soulet |Parti= [[Union pour un mouvement populaire|UMP]] <small>puis</small> [[Les Républicains|LR]] |Qualité= Cadre supérieur de l'industrie pharmaceutique<br>[[Conseil régional d'Île-de-France|Conseiller régional d'Île-de-France]] <small>(2010 → 2015)</small><br>{{10e}} vice-président de l'[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]] <small>( → 2026)</small><br><small>Réélu pour le mandat 2020-2026</small>}}
+
+{{Élu actuel |Début= 28 mars 2026 |Date à jour= 27 juillet 2026 |Identité= Karine Bastier<ref>{{Lien web |langue= fr |titre= Le maire |site= laqueueenbrie.fr |date= 2026-04-09 |url= https://www.laqueueenbrie.fr/membre_conseil/karine-bastier/ |consulté le= 1 décembre 2026}}.</ref> |Parti= [[Les Républicains|LR]] |Qualité= Cadre de la fonction publique<br>[[Adjoint au maire|Adjointe au maire]] <small>(2014 → 2026)</small><br>[[Canton du Plateau briard|Conseillère départementale du Plateau briard]] <small>(2015 → )</small><br>{{7e}} vice-présidente de l'[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]] <small>(2026 → )</small>}}
+{{ÉluFin}}
+
+=== Politique environnementale ===
+{{…}}En 2022,la ville de la Queue en Brie a été récompensée d'une {{2e|fleur}} au concours des villes et villages fleuris.
+
+=== Distinctions et labels ===
+{{Section à actualiser|2005}}
+En 2005, la commune de La Queue-en-Brie a été récompensée par le [[Label de qualité|label]] « Ville Internet @ »<ref>{{Lien web |titre=La Queue-en-Brie, Ville Internet @ 2005. |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.villes-internet.net%2FLA-QUEUE-EN-BRIE%2Fv%2F723%2F |site=villes-internet.net via [[Wikiwix]] |consulté le=23 août 2010 |archive-date=24 février 2011}}.</ref>.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+
+En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 52,3 %, soit en dessous de la moyenne départementale (53,5 %). De même, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 14,0 % la même année, alors qu'il est de 15,4 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94060#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|5956|hommes}} pour {{Unité|6285|femmes}}, soit un taux de 51,34 % de femmes, inférieur au taux départemental (51,85 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94060#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Val-de-Marne
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=2.9 |f80=4.2
+ |h65=9.9 |f65=10.9
+ |h55=11.0 |f55=11.9
+ |h40=22.0 |f40=22.4
+ |h25=17.0 |f25=18.6
+ |h15=14.8 |f15=12.6
+ |h00=22.4 |f00=19.4
+}}
+==== Population active de 15 à 64 ans ====
+En 2022, la population âgée de 15 à 64 ans est de {{unité|7770|pesonnes}} dont {{unité|5977|actifs}}<ref name=doscom group=I>{{Lien web |langue=fr |auteur=[[INSEE|Insee]] |titre=Dossier complet de la commune |sous-titre=La Queue-en-Brie (94060)|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94060|date=06/11/2025 |consulté le=2025-12-28}}</ref>.
+
+La répartition des actifs au sein de cette population et leurs catégories socio-professionnelles s'établissent comme suit:
+{{Type activite insee|act=70.3|cho=6.6|ret=3.9|ele=11.7|aut=7.4|annee=2022|float=left|ref=<ref name=doscom group=I />}}{{Groupe socioprofessionnel Insee||agr=0|art=272|cadr=1038|inter=1491|emplo=1986|ouvr=1015|annee=2022|ref=<ref name=doscom group=I />|float=}}
+==== Revenus de la population ====
+En 2022, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu median par unité de consommation]] s'établit à {{unité|25520|€}} sur la commune contre {{unité|24270|€}} au niveau départemental. Le taux de pauvreté est de {{unité|11|%}} contre {{unité|17,2|%}} sur l'ensemble du département<ref name=doscom group=I />{{,}}<ref name=dosdep group=I>{{Lien web |auteur=[[INSEE|Insee]] |titre= Dossier  complet − Département du Val-de-Marne (94) |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |date=06/11/2025 |consulté le=29/12/2025}}</ref>.
+
+=== Enseignement ===
+[[Fichier:Collège Jean Moulin de La Queue-en-Brie.jpg|vignette|Collège Jean-Moulin.]]
+* École maternelle [[Pauline Kergomard|Pauline-Kergomard]]
+* École maternelle [[Jean Zay|Jean-Zay]]
+* École maternelle Gournay
+* École maternelle [[Alphonse de Lamartine|Lamartine]] 1
+* École maternelle [[Alphonse de Lamartine|Lamartine]] 2
+* École élémentaire [[Pauline Kergomard|Pauline-Kergomard]]
+* École élémentaire [[Alphonse de Lamartine|Lamartine]]
+* École élémentaire [[Jean Zay|Jean-Zay]]
+* École élémentaire [[Jean Jaurès|Jean-Jaurès]]
+* École élémentaire [[Louis Pasteur|Louis-Pasteur]]
+* Collège [[Jean Moulin|Jean-Moulin]]
+
+=== Manifestations culturelles et festivités ===
+{{…}}
+
+=== Santé ===
+La commune abrite le centre hospitalier Les Murets<ref name="les_murets">{{Lien web |titre=Centre hospitalier Les Murets |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.laqueueenbrie.fr%2Farticle%2Farchive%2F89%2F |site=laqueueenbrie.fr via [[Wikiwix]] |consulté le=}}.</ref>.
+
+Cet établissement qui a vu ses portes s'ouvrir à partir de [[1963]]<ref name="murets_environnement">{{Lien web |titre=Les Murets - Environnement |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.ch-les-murets.com%2Fweb%2Fprghis.html |site=ch-les-murets.com via [[Wikiwix]] |consulté le= |archive-date=20 février 2008}}.</ref>, a été implanté sur un domaine boisé de {{unité|17|[[hectares]]}}, où un château a été construit à la fin du {{s-|XIX}}<ref name="environnement_murets">{{Lien web |titre=Centre Hospitalier « Les Murets » - Environnement |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.laqueueenbrie.fr%2Farticle%2Farchive%2F89%2F |site=laqueueenbrie.fr via [[Wikiwix]] |consulté le=}}.</ref>.
+Il propose notamment des services de psychiatrie, d'assistance aux personnes âgées dépendantes et de formation en soins infirmiers<ref name="les_murets" />.
+
+=== Sports ===
+==== Installations sportives ====
+[[Fichier:Stage Robert Barrant.jpg|vignette|Stade [[Robert Barran|Robert-Barran]].]]
+'''Le stade [[Robert Barran|Robert-Barran]]''' — nommé en l'honneur du célèbre joueur de [[rugby à XIII]] et [[rugby à XV]] qui s'illustra notamment en championnat et coupe de France entre [[1944]] et [[1947]] — propose les équipements suivants :
+* un terrain de football et football américain
+* une piste d'athlétisme, [[saut en longueur]] et de [[saut en hauteur]],
+* quatre courts de [[tennis]],
+* un terrain de [[pétanque]],
+* un parcours santé.
+Il peut accueillir jusqu'à {{formatnum:2300}} personnes, dont 300 dans ses tribunes.
+
+'''Le stade [[Léo Lagrange|Léo-Lagrange]]''' — nommé en l'honneur d'un homme politique français — propose un terrain de football ainsi qu'un terrain de basket-ball.
+
+'''Le stade annexe''' situé près de la résidence des Marnières est un lieu ouvert au public, où s'entraînent différentes équipes de la commune, ainsi que les élèves des écoles élémentaires et du collège [[Jean Moulin|Jean-Moulin]].
+C'est aussi un lieu de rendez-vous, notamment le {{date+|14 juillet}} de chaque année, puisque c'est ici qu'est tiré le feu d'artifice célébrant la [[fête nationale]].
+
+'''La halle des Violettes''' est une salle polyvalente accompagnée de vestiaires et d'un parking de 15 places.
+
+'''Le gymnase [[Pierre de Coubertin|Pierre-de-Coubertin]]''' — nommé en l'honneur d'un [[historien]] et [[pédagogue]] français mais aussi car il est le créateur des [[Jeux olympiques|jeux olympiques modernes]] — est situé entre les écoles Lamartine et Pasteur, et propose les équipements suivants :
+* le [[dojo]] [[Cathy Fleury|Cathy-Fleury]]
+* une salle de football, [[handball]], basket-ball
+* une salle de gymnastique, [[volley-ball]]
+
+'''La plaine de jeu du [[Liquidambar]]''' est un terrain aménagé dans le centre-ville qui propose un petit terrain de sports collectifs (football, basket-ball) ainsi que de nombreux équipements de loisir ([[balançoire]]s, [[Toboggan (glissoire)|toboggans]], etc.).
+
+'''Le centre départemental de modélisme des Marmousets''', géré par l'[[association loi de 1901]] ''club Modélisme Des Marmousets'' (ou c2m)<ref name="c2m">{{Lien brisé |titre=Site du c2m, Club Modélisme Des Marmousets |url=http://www.c2m.ze.tc/ |brisé le=24 septembre 2026}}.</ref> est un site de 12 hectares consacré au [[modélisme]] sous toutes ses formes : pilotage à distance de véhicules terrestres, avions, hélicoptères, etc.
+
+==== Équipes et associations sportives ====
+L'association ''Entente Sportive Caudacienne'', fondée le {{date|28|février|1968}} propose 16 sections sportives<ref name="esc_lqb">{{Lien web |titre=Entente Sportive de La Queue-en-Brie |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.laqueueenbrie.fr%2Farticle%2Farchive%2F77%2F |site=laqueueenbrie.fr via [[Wikiwix]] |consulté le=}}.</ref> : le [[taekwondo]], l'[[athlétisme]], le [[badminton]], la [[boxe française]], le [[football]], le [[football américain]], le [[Football en salle|futsal]], la [[Fédération française d'éducation physique et de gymnastique volontaire|gymnastique volontaire]], le [[handball]], le [[judo]], le [[karaté]], la [[lutte]], le [[pancrace]], le [[tennis]], le [[tir à l'arc]] et le [[volley-ball]].[[Fichier:Gladiateurs logo.png|vignette]]
+
+L'équipe de football américain les ''Gladiateurs de la Queue-en-Brie'' — créée en 2001 — s'entraîne régulièrement au stade annexe et au stade Robert-Barran, en compagnie de ses [[pom-pom girl]]s. Le club évolue pour la première fois de son histoire en deuxième division de [[Casque d'or de football américain|casque d'or]] pour la [[Saison 2011 du casque d'or|saison 2011]].
+
+Le club de tennis est un club dynamique. La présidente œuvre au quotidien sans ménagement pour le développement de sa section en proposant de nombreuses animations tout au long de l'année à ses adhérents.
+Deux nouveaux courts couverts ont été installés en 2015.
+
+L'Entente Sportive Caudacienne de Football (ES Caudacienne)<ref name="ES_Caudacienne_Football">{{Lien web |titre=Site de l'ES Caudacienne de Football |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fescaudacienne.footeo.com%2F |site=footeo.com via [[Wikiwix]] |consulté le= |archive-date=15 janvier 2008}}.</ref>, s'entraîne au stade Léo-Lagrange et moins souvent au stade Robert-Barran.
+
+L'Entente Sportive Caudacienne Athlétisme, est une section en pleine expansion depuis ces dernières années, passant d'une trentaine de licenciés à plus de 160 en 2016. Les efforts ont été récompensés par un titre de champion du Val-de-Marne par équipe en 2015, pour sa troisième participation seulement aux interclubs. De nombreux créneaux d'entraînements sont proposés, allant du BABY ATHLE (de 3 à 6 ans), aux Adultes Loisirs, en passant par toutes les catégories d'âges, ainsi qu'un groupe compétition. Le tout, animé par une équipe d'encadrant motivés et sympathiques, sous la houlette technique de Yves CONGARD, l'entraîneur historique du club, membre l'AEIFA (Association des Entraîneurs d'Ile de France d'Athlétisme).
+
+=== Médias ===
+'''''Le Petit Voltaire''','' est un journal d'actualités à opinion, créé le {{date|16 février 2014}}.
+
+'''Port Saint Nicolas'''<ref>[http://www.portstnicolas.org Port Saint Nicolas - Site Web, page d'accueil]</ref> est un [[site web]] réalisé à l'origine ({{date|6 décembre 1995}}<ref>[https://www.portstnicolas.org/Petite-histoire-des-debuts-du-port.html Petite histoire des débuts du port]</ref>) par des paroissiens de La Queue-en-Brie comme premier site Web catholique francophone<ref>[http://www.erf-clr.org/archives.php?rub=5&id=60&tag=2330 Église réformée de France]</ref>. Depuis 1998, il n'y a plus de lien direct entre le site et La Queue-en-Brie. Selon le journal ''[[La Croix]],'' ce site est « une référence de l'Internet catholique francophone »<ref>Guillaume Barou, [http://www.la-croix.com/article/index.jsp?docId=2252856&rubId=4078 « Port-Saint-Nicolas.org fête ses dix ans »], [[La Croix]], 26 décembre 2005</ref>.
+
+'''''Vivre ensemble''''', le magazine municipal d'information édité plusieurs fois par an par la mairie, présente aux caudaciens un discours du maire, des informations sur le service public et l'administration, les travaux en cours de réalisation ou à venir et l'actualité de la commune<ref name="vivre_ensemble">[http://www.laqueueenbrie.fr/magazine_municipal Vivre ensemble, le magazine municipal d'information]</ref>.
+
+'''La Queue en Brie - ACEP'''<ref name="acep_lqb">[http://www.laqueueenbrie-acep.com]</ref> est un [[site web]] créé par l'association caudacienne d'étude des patrimoines (sigle ACEP) dont l'objet est la recherche et la sauvegarde des patrimoines sur tout ce qui concerne l’histoire, la culture et l'archéologie de la Queue-en-Brie et de sa région ; ainsi que l'étude et mise en valeur, voire la protection des patrimoines dans leur contexte naturel et leur évolution en rapport avec les activités humaines. Ce site internet est constitué :
+* d'une page d'accueil (le mot du président de l'ACEP)<ref name="Accueil_lqp">[http://www.laqueueenbrie-acep.com/index.htm.htm]</ref> ;
+* d'une page sur les patrimoines (église, zones naturelles, agricoles et forestières)<ref name="Patrimoines_lqp">[http://www.laqueueenbrie-acep.com/patrimoines.htm]</ref> ;
+* d'une page sur l'archéologie (notamment sur la collection d'objets)<ref name="Archéologie_lqb">[http://www.laqueueenbrie-acep.com/archeologie.htm]</ref> ;
+* d'une page sur l'histoire (du Moyen Âge à nos jours)<ref name="Histoire_lqb">[http://www.laqueueenbrie-acep.com/histoire.htm]</ref> ;
+* d'une page sur l'activité de l'association (réunions, sorties, publications, participation dans le Val-de-Marne)<ref name="Activités_lqb">[http://www.laqueueenbrie-acep.com/activités.htm]</ref> et
+* d'une page de contact (formulaire en ligne)<ref name="contact_lqb">[http://www.laqueueenbrie-acep.com/contact.php]</ref>.
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+D'après l'Insee, La Queue-en-Brie est l'une des communes françaises où la [[richesse]] moyenne par habitant est l'une des plus élevées : en 2011, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de {{euro|30012}}, ce qui plaçait la commune au {{2e}} rang parmi les {{nombre|36717|communes}} de plus de {{nombre|39|ménages}} en métropole.
+
+=== Emploi ===
+<center>
+'''Emploi au lieu de travail La Queue-en-Brie en 2007'''
+{| class="wikitable" style="font-size:90%;width:90%;border:0px;text-align:center;line-height:120%;"
+! colspan=2 style="background: #F5F5F5; color: black" | Secteur d’emploi
+! style="background: #F5F5F5; color: black;" | Nombre
+! style="background: #F5F5F5; color: black;" | %
+! style="background: #F5F5F5; color: black;" | dont femmes en %
+! style="background: #F5F5F5; color: black;" | dont hommes en %
+! style="background: #F5F5F5; color: black;" | dont salariés en %
+|-
+! style="background: #D5F5D5; color: black;" |<small>Primaire</small>
+| style="background: #D5F5D5; color: black;" |<small>Agriculture</small>
+| style="background: #D5F5D5; color: black;" | 14
+| style="background: #D5F5D5; color: black;" | 0,5
+| style="background: #D5F5D5; color: black;" | 25,5
+| style="background: #D5F5D5; color: black;" | 74,5
+| style="background: #D5F5D5; color: black;" | 74,5
+|-
+! rowspan=2 style="background: #F5D5D5; color: black;" |<small>Secondaire</small>
+| style="background: #F5D5D5; color: black;" |<small>Industrie</small>
+| style="background: #F5D5D5; color: black;" | 220
+| style="background: #F5D5D5; color: black;" | 7,8
+| style="background: #F5D5D5; color: black;" | 25,4
+| style="background: #F5D5D5; color: black;" | 74,6
+| style="background: #F5D5D5; color: black;" | 92,6
+|-
+! style="background: #F5D5D5; color: black;" |<small>Construction</small>
+| style="background: #F5D5D5; color: black;" | 269
+| style="background: #F5D5D5; color: black;" | 9,5
+| style="background: #F5D5D5; color: black;" | 6,9
+| style="background: #F5D5D5; color: black;" | 93,1
+| style="background: #F5D5D5; color: black;" | 71,4
+|-
+! rowspan=2 style="background: #D5D5F5; color: black;" |<small>Tertiaire</small>
+| style="background: #D5D5F5; color: black;" |<small>Commerce, transports, services divers</small>
+| style="background: #D5D5F5; color: black;" | {{formatnum:1015}}
+| style="background: #D5D5F5; color: black;" | 35,8
+| style="background: #D5D5F5; color: black;" | 40,6
+| style="background: #D5D5F5; color: black;" | 59,4
+| style="background: #D5D5F5; color: black;" | 89,1
+|-
+! style="background: #D5D5F5; color: black;" |<small>Administration publique, enseignement, santé, action sociale</small>
+| style="background: #D5D5F5; color: black;" | {{formatnum:1317}}
+| style="background: #D5D5F5; color: black;" | 46,5
+| style="background: #D5D5F5; color: black;" | 74,6
+| style="background: #D5D5F5; color: black;" | 25,4
+| style="background: #D5D5F5; color: black;" | 97,4
+|-
+! colspan=2 style="background: #F5F5F5; color: black;" |<small>Total</small>
+| style="background: #F5F5F5; color: black;" | {{formatnum:2835}}
+| style="background: #F5F5F5; color: black;" | 100,0
+| style="background: #F5F5F5; color: black;" | 51,9
+| style="background: #F5F5F5; color: black;" | 48,1
+| style="background: #F5F5F5; color: black;" | 91,3
+|-
+| colspan="7" style="text-align:center;font-size:90%;"|Sources des données : <small>Insee</small><ref>{{Lien web|url=http://www.recensement.insee.fr/chiffresCles.action?zoneSearchField=94060&codeZone=94060-COM&idTheme=2&rechercher=Rechercher|titre=Recensement de la population 2007, thème : Emploi - Population active | auteur=INSEE |année=2007|site=recensement.insee.fr|consulté le={{date|4|novembre|2010}}}}.</ref>
+|}
+</center>
+
+=== Entreprises et commerces ===
+L'activité économique de la commune est répartie sur plusieurs zones d'activités :
+* La zone industrielle de la Croix Saint-Nicolas.
+* La zone d'activités de la [[Route nationale 4 (France métropolitaine)|RN 4]].
+* La zone du Chemin de la Montagne.
+* Le centre commercial Pince-Vent.
+* Le centre commercial du Morbras au centre-ville.
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+==== Patrimoine civil ====
+===== Le vieux-village =====
+De type [[Brie (région)|briard]], il est le principal témoin de l'histoire de La Queue-en-Brie.
+
+'''Le lavoir du vieux-village''' (ou le ''lavoir d'été'')
+
+[[Fichier:Ancien lavoir de la queue en brie.jpg|vignette|Lavoir « d'été », vieux-village.]]
+
+Construit au {{s-|XIX}}, il n'a été doté de sa toiture qu'en [[1843]]<ref>ROBLIN (J.), 1994, {{p.|134}}.</ref>.
+
+Restauré en [[1969]] par la municipalité et le ''groupe nature caudacien''<ref name="lavoir_ete">[https://web.archive.org/web/0/http://fr.topic-topos.com/lavoir-dete-la-queue-en-brie Le lavoir d'été de La Queue-en-Brie]</ref>, ce lavoir a été construit sur le Morbras, quelques mètres en aval d'un abreuvoir.
+
+De par la dureté et la fraîcheur de l'eau du Morbras, il était plutôt utilisé en été, d'où son surnom de « lavoir d'été ».
+
+'''L'abreuvoir du vieux-village'''
+
+Construit au {{s-|XIX}}, il permettait aux Caudaciens d'abreuver leurs bêtes.
+
+'''L'école de musique Lionel-André'''
+
+Bâtie en [[1860]], l'ancienne mairie et école de la commune se dresse au centre du vieux-village, à côté de l'église Saint-Nicolas.
+
+L'école fut transférée en [[1938]] vers l'actuelle école Jean-Jaurès, et la mairie resta en fonction jusqu'en [[1975]], où elle fut transférée vers l'actuel centre-ville.
+
+'''La borne royale {{n°|19}}'''
+
+Brisée pendant son déplacement, la borne royale numéro 19 qui jouxtait l'actuelle route nationale 4 était à l'origine ornée d'une fleur de lys, symbole de la monarchie française. Ce bas-relief fut martelé à la Révolution pour être transformé en [[bonnet phrygien]]<ref name="borne_royale_19">[https://web.archive.org/web/0/http://fr.topic-topos.com/borne-royale-la-queue-en-brie La borne royale 19]</ref>.
+
+Son origine est estimée entre les {{s mini-|XVII}} et {{s-|XVIII}}s, et elle se tient actuellement dans le vieux-village, devant les vestiges de l'ancienne tour féodale.
+
+Le chiffre gravé sur cette [[borne milliaire]] indique la distance par rapport à Paris, qui est de dix-neuf kilomètres. Il a évidemment été modifié à l'époque de la Révolution.
+
+===== La pierre Lais =====
+
+[[Fichier:Fontaine de la Pierre Lais à la Queue-en-Brie.jpg|vignette|Fontaine du lavoir « d'hiver », pierre Lais.]]
+
+'''La fontaine et le lavoir de la pierre Lais''' (ou le ''lavoir d'hiver'')
+
+Construite en [[1873]] (la date y est gravée) sur le lieu-dit de ''la pierre Lais'', cette fontaine tire son eau d'une source profonde.
+
+Gravée des initiales de son concepteur — N.H (H pour Hérault) —, la fontaine de forme hémisphérique se déverse dans le bassin d'un ancien lavoir.
+
+L'eau y étant moins froide que celle du Morbras situé à {{unité|300|mètres}} de là, il était principalement utilisé par les lavandières en hiver, d'où son surnom de « lavoir d'hiver ».
+
+===== Le domaine des Marmousets =====
+Au début du {{XIXe siècle}}, le domaine devient propriété de [[Jean-Baptiste Nompère de Champagny]] (1756-1834), [[duc de Cadore]], [[ministre de Napoléon Ier|ministre de Napoléon {{Ier}}]]<ref>{{Lien web
+|url=https://www.flickr.com/photos/73553452@N00/4050226253/
+|titre=Chateau des Marmousets
+}}.</ref>.
+
+[[Fichier:Château des Marmousets 2013-09-26 18-43-23.jpg|vignette|Château des Marmousets.]]
+; Le château des Marmousets : Vraisemblablement édifié à la fin du {{s-|XVIII}}, la tradition indique pourtant qu'il fut construit par le général Hulin en [[1828]]. L'ancienne appellation de « Maisoncelle » semble devoir indiquer ici la présence fort ancienne d'une « maison seule », voire d'une cellule monacale, isolée dans la forêt briarde, le terme de « Marmouzet » n'apparaissant qu'à partir d'un acte daté de 1520 dans les archives d'Ormesson. Le domaine de Maisoncelle fut propriété à la fin du {{s-|XVII}} du peintre miniaturiste et émailleur Jean Petitot le Jeune (1653-1702), protestant, qui fit comme son père, carrière en Angleterre, où il est nommé peintre du roi Charles II. Retourné en France à la fin de sa vie, il meurt au château en 1702. On hésite encore sur la date de construction du château actuel, la tradition voulant qu'il fût édifié en 1828, par le général Hulin, mais de plus récentes analyses tendent à le considérer comme de la fin du {{s-|XVIII}}.
+; La glacière des Marmousets : construite au {{s-|XVIII}}, elle était principalement utilisée pour la conservation de la viande<ref name="glaciere_marmousets">[https://web.archive.org/web/0/http://fr.topic-topos.com/glaciere-des-marmousets-la-queue-en-brie La glacière des Marmousets]</ref>.
+
+===== Le domaine de l'Hermitage =====
+'''Le château de l'Hermitage'''
+
+Construit au {{s-|XVII}}, ce pavillon d'angle constitue l'unique vestige de l'ancien château de l'Hermitage<ref name="chateau_hermitage">[https://web.archive.org/web/0/http://fr.topic-topos.com/chateau-de-lhermitage-pavillon-dangle-la-queue-en-brie Le château de l'hermitage]</ref>.
+À la suite du morcellement de la seigneurie caudacienne en 1408, le fief de l'Hermitage est propriété de la famille Blanchet, sous la domination du seigneur de Berchères. Le fief comporte, outre les terres actuelles de l'Hermitage, le château désormais disparu dont les communs devinrent propriété de Rouart au {{s-|XIX}}. En 1576, le fief est tenu par [[Marc Miron]], conseiller et premier médecin du roi Henri III. Ce sont probablement ses descendants qui font édifier un nouveau château au {{s-|XVII}}, vaste quadrilatère flanqué de pavillons talutés aux quatre angles. Au {{s-|XVIII}}, les nouveaux seigneurs de la Queue font partie de la famille royale des Bourbons : tout d'abord le prince de Dombes, puis le comte d'Eu, et enfin le duc de Penthièvre, tous trois petits-fils de Louis XIV et de {{Mme}} de Montespan. En 1759, le château de l'Hermitage est incorporé au tout nouveau marquisat d'Ormesson par son premier tenant, le marquis Marie-François de Paule d'Ormesson (1710-1775), membre du Conseil royal des finances du roi Louis XV. Progressivement, le domaine est transformé en ferme. Ne demeure du château que ce pavillon d'angle sur le Morbras, incorporé au logis de maître construit au {{s-|XIX}}.
+
+'''La maison Rouart'''
+
+Ancienne demeure d'Alexis et Henri Rouart, il s'agit d'un vestige des communs de l'ancien château de l'Hermitage<ref name="maison_rouart">[https://web.archive.org/web/0/http://fr.topic-topos.com/demeure-dite-maison-rouart-la-queue-en-brie Maison Rouart de la Queue-en-Brie]</ref>.
+
+'''La glacière Rouart''' ({{s-|XVII}})
+
+Anciennement aménagée dans les caves d'une partie aujourd'hui démolie du château de l'Hermitage, la glacière était destinée à conserver les denrées périssables<ref name="glaciere_rouart">[https://web.archive.org/web/0/http://fr.topic-topos.com/glaciere-rouart-la-queue-en-brie Glacière Rouart]</ref>.
+
+'''Le château des Mûrets'''
+
+Construit sous le règne de Napoléon III, ce château fut le lieu d'habitation d'un des ministres de l'Empereur. Actuellement, il est le centre administratif de l'hôpital des Mûrets.
+
+==== Patrimoine religieux ====
+* [[Église Saint-Nicolas de La Queue-en-Brie|Église Saint-Nicolas]] du {{XIe siècle}} - {{XIIe siècle}}
+* Monument sépulcral des curés de La Queue-en-Brie<ref name="sepulture_cures">[https://web.archive.org/web/0/http://fr.topic-topos.com/monument-sepulcral-des-cures-de-la-queue-en-brie-la-queue-en-brie Monument Sépulcral des curés de la Queue-en-Brie]</ref>
+* [[Église Saint-Jean de La Queue-en-Brie|Église Saint-Jean]], bâtie en 1974.
+
+==== Patrimoine militaire ====
+[[Fichier:Restes de la tour médievale de la queue en brie.jpg|vignette|Vestiges de l'ancienne tour féodale, vieux-village.]]
+
+Les vestiges de l'ancienne tour féodale, appelée à tort « le donjon », qui aurait été construite au début du {{s-|XII}}, sont visibles place de la Tour, dans le vieux-village<ref name="tour_feodale">[https://web.archive.org/web/0/http://fr.topic-topos.com/vestiges-du-donjon-la-queue-en-brie Vestiges de la tour féodale]</ref>.
+
+==== Patrimoine environnemental ====
+[[Fichier:La Vallée du Morbras a La Queue-en-Brie.jpg|vignette|La vallée du Morbras.]]
+
+La Queue-en-Brie bénéficie du label « ville fleurie » avec une fleur attribuée par le ''Conseil national des villes et villages fleuris de France'' au [[concours des villes et villages fleuris]]<ref name="ville_fleurie">{{lien brisé|url=http://www.cnvvf.fr/site/index.php?page=1&idpt=94|titre=Palmarès 2009 du concours des Villes et Villages Fleuris }}.</ref>.
+
+La [[forêt de Notre-Dame]], l'une des plus grandes forêts de l'est francilien, se trouve en partie sur le territoire de la commune.
+
+=== Équipements culturels ===
+* Maison pour tous [[Henri Rouart|Henri-Rouart]] : Lieu d'expositions, de concert, de représentations diverses. Il s'agit de la seule salle à proprement parler capable d'accueillir du public pour des évènements culturels,
+* La bibliothèque municipale [[George Sand|George-Sand]]<ref name="bibliotheque">[https://www.laqueueenbrie.fr/article/articleview/121/1/68/ Bibliothèque municipale George Sand, sur www.laqueueenbrie.fr]</ref>,
+* Des expositions ont régulièrement lieu dans le hall de la mairie.
+
+=== La Queue-en-Brie dans la culture populaire ===
+L'écrivain [[Victor Hugo]], dans son roman [[Notre-Dame de Paris (Hugo)|Notre-Dame de Paris]] envoie le capitaine [[Phœbus de Châteaupers|Phœbus]] se reposer à la Queue-en-Brie pour se remettre de ses blessures.
+
+Le peintre [[André Dunoyer de Segonzac]] a immortalisé en 1931 l'allée de Tilleuls de l'actuelle rue Jean-Jaurès dans son aquarelle « ''Grande rue du village'' », qui se trouve maintenant à l'[[Ambassade de France aux États-Unis|ambassade de France à Washington]]<ref name="RogerFontanille">{{lien web | url=http://www.rogerfontanille.fr/ | titre=Le site de Roger Fontanille | auteur=Roger Fontanille | consulté le={{date|23|septembre|2010}}}}.</ref>.
+Une rue de la commune porte d'ailleurs son nom<ref name="ecoles_maternelles">{{lien web | url=http://www.laqueueenbrie.fr/article/archive/47 | titre=Écoles maternelles de La Queue-en-Brie | éditeur=laqueuenbrie.fr | consulté le={{date|23|septembre|2010}} }}.</ref>.
+
+=== Personnalités liées à la commune ===
+* [[Jean-Louis Petitot]]
+* Le [[Adolphe Édouard Casimir Joseph Mortier|maréchal Mortier]], de son vrai nom Adolphe Édouard Casimir Joseph Mortier, a été maire de la commune entre 1822 et 1830.
+* [[Stanislas-Henri Rouart|Henri Rouart]], [[ingénieur]], [[industriel]], [[artiste-peintre]] et [[collectionneur]] français, fut maire de la commune entre 1891 et 1912.
+* [[Edgar Degas]], le peintre ami d'Alexis Rouart vient souvent en séjour dans la famille Rouart
+* Le [[Pierre-Augustin Hulin|général Hulin]], de son vrai nom Pierre-Augustin Hulin, est un soldat de l'armée française ayant joué un rôle important lors de la [[prise de la Bastille]]. Il a vécu dans la retraite à la Queue-en-Brie.
+* [[Catherine Fleury-Vachon|Cathy Fleury]], [[judoka]]te, de son vrai nom Catherine Fleury-Vachon, a résidé à la Queue-en-Brie<ref name="cathyfleuryvachon_lqb">[https://www.humanite.fr/1992-07-04_Articles_-LES-ATHLETES Liste des athlètes du Val-de-Marne présents aux JO de Barcelone 1992.]</ref>. Le [[dojo]] du gymnase Pierre-de-Coubertin porte son nom. Celui-ci est situé près du quartier des Marnières, où se trouve son ancienne résidence.
+* [[Philippe Rombi]], [[pianiste]], [[compositeur]] français, a résidé à la Queue-en-Brie de 2001 à mi-{{date|janvier 2003}}<ref name="philipperombi_lqb">[http://www.tourisme-valdemarne.com/fr/espace-presse/les-personnages-celebres.html Les personnages célèbres du Val de Marne.]</ref>. L'école municipale de musique (rebaptisée Lionel-André<ref name="ecolemusique_lqb">[https://www.laqueueenbrie.fr/article/articleview/137/1/66/ L'école municipale de musique, sur le site de la mairie.]</ref> en 2005) a porté son nom. Elle est située dans l'avenue Jean-Jaurès, où se trouve également la salle [[Claude Debussy|Claude-Debussy]].
+
+=== Héraldique, logotype et devise ===
+{{Article général|Armorial des communes du Val-de-Marne}}
+{{Blason commune
+ |commune       = La Queue-en-Brie
+ | image        = Blason ville fr La Queue-en-Brie (Val-de-Marne).svg
+ | devise       = « de Brie toujours fidèle à la France ».
+ | ornements    = 
+ | blasonnement = D'[[Argent (héraldique)|argent]] à la rivière du champ en fasce (ou : à la jumelle ondée d'azur en fasce), à la tour de [[gueules]] maçonnée de [[Sable (héraldique)|sable]] [[Emplacement des figures héraldiques#Brochant|brochante]], au chef d'azur chargé de trois fleurs de lys d'or<ref>{{Lien web|url=https://armorialdefrance.fr/page_blason.php?ville=11880 |titre= L'Armorial des Villes et des Villages de France - La Queue-en-Brie, Val-de-Marne}}.</ref>.
+ |explications = 
+ |statut       = Création Jean Roblin, 1969.
+}}
+
+== Voir aussi ==
+{{Autres projets| commons= Category:La Queue-en-Brie| commons titre= La Queue-en-Brie| | wiktionary= La Queue-en-Brie}}
+=== Bibliographie ===
+* J. Roblin, La-Queue-en-Brie. ''Nouvelle chronique caudacienne'', Manchecourt, 1994, 187 p. {{ISBN|978-2-9508908-0-1}}
+
+=== Articles connexes ===
+<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Chronologie de La Queue-en-Brie|Chronologie historique de La Queue-en-Brie]]
+* [[Forêt de Notre-Dame|Forêt domaniale Notre-Dame]]
+* [[Liste des communes du Val-de-Marne]]
+
+=== Liens externes ===
+<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Aire urbaine de Paris|Villes du Val de Marne}}
+{{Portail|Val-de-Marne|communes de France}}
+
+{{DEFAULTSORT:Queue-en-Brie, La}}
+[[Catégorie:Commune dans le Val-de-Marne]]
+[[Catégorie:Forum métropolitain du Grand Paris]]
+[[Catégorie:Commune ayant porté un nom révolutionnaire dans le Val-de-Marne]]
+[[Catégorie:Toponyme évoquant la Brie]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:La Queue-en-Brie|*]]

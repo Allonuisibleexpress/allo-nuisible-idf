@@ -1,0 +1,466 @@
+{{Voir homonymes|Périgny}}
+{{Infobox Commune de France
+ | nom                      = Périgny
+ | image                    = Mairie - Périgny (FR94) - 2022-05-22 - 1.jpg
+ | légende                  = La mairie.
+ | blason                   = <!-- facultatif -->
+ | légende blason           = #Héraldique
+ | drapeau                  = Logo Périgny-sur-Yerres - 2022.svg
+ | région                   = [[Île-de-France]]
+ | département              = [[Val-de-Marne]]
+ | arrondissement           = [[Arrondissement de Créteil|Créteil]]
+ | canton                   = [[Canton du Plateau briard]]
+ | circonscription législative = {{Circonscription fr|3|Val-de-Marne}}
+ | insee                    = 94056
+ | cp                       = 94520
+ | maire                    = Arnaud Védie ([[DVD|Divers droite]])
+ | mandat maire             = [[Élections municipales françaises de 2026|2026]]-2032
+ | intercomm                = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]]
+ | longitude                = 2.55166666667
+ | latitude                 = 48.6952777778
+ | alt mini                 = 42
+ | alt maxi                 = 97
+ | superficie               = 2.78
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = <!-- facultatif -->
+ | gentilé                  = Pérignons
+ | siteweb                  = http://www.perigny-sur-yerres.fr
+ | géoloc-département       = Val-de-Marne/Île-de-France
+}}
+
+'''Périgny''', aussi appelée '''Périgny-sur-Yerres''', est une [[Commune (France)|commune française]] située dans le [[département français|département]] du [[Val-de-Marne]], en [[région française|région]] [[Île-de-France]].
+
+== Géographie ==
+=== Situation ===
+[[Fichier:VdM-Perigny.png|200px|vignette|left|Localisation de Périgny dans le Val-de-Marne.]]
+
+Périgny est une petite ville [[périurbain]]e française située à environ 30 kilomètres au sud-est de [[Paris]], dans le [[Val-de-Marne]]. Sa population est d'environ 2 500 habitants.
+{{Clr|left}}
+
+=== Communes limitrophes ===
+{{Section communes limitrophes d'article de commune de France
+ | commune     = Périgny 
+ | nord        = [[Mandres-les-Roses]]
+ | nord-est    = [[Servon (Seine-et-Marne)|Servon]]<br><small>(''[[Seine-et-Marne]]'')</small>
+ | est         = [[Brie-Comte-Robert]]<br><small>(''[[Seine-et-Marne]]'')</small>
+ | sud-est     = 
+ | sud         = [[Varennes-Jarcy]]<br><small>(''[[Essonne (département)|Essonne]]'')</small>
+ | sud-ouest   = 
+ | ouest       = [[Boussy-Saint-Antoine]]<br><small>(''[[Essonne (département)|Essonne]]'')</small>
+ | nord-ouest  = 
+ | description = 
+}}
+
+=== Hydrographie ===
+La commune, qui est limitée à l'est par un [[méandre]] de l'[[Yerres (rivière)|Yerres]] ([[affluent]] de la rive droite de la [[Seine]]), est également drainée par la Rigaude.
+
+=== Géologie et relief ===
+La commune de Périgny domine une boucle de l'[[Yerres (rivière)|Yerres]] et s’étend modestement sur le plateau de Brie : elle jouxte les départements de l’Essonne au sud et de la Seine-et-Marne à l’est.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat du Val-de-Marne}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1| Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.3| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.3| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|665 mm}}, avec {{Unité|10.5|jours}} de précipitations en janvier et {{Unité|7.7|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Mandres-les-Roses]] à {{Unité|1|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Périgny,Val-de-Marne/mandres-les-roses,Val-de-Marne |titre=Orthodromie entre Périgny et Mandres-les-Roses |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.9| °C }} et le cumul annuel moyen de précipitations est de {{Unité|698.3|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_94047001.pdf|titre= Station Météo-France « Mandres » (commune de Mandres-les-Roses) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_94047001.pdf|titre= Station Météo-France « Mandres » (commune de Mandres-les-Roses) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}</ref>.
+
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 94047001.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station MANDRES (94)       {{abréviation discrète|- alt|- altitude}} : {{Unité|93|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=48.709167_N_2.549722_E_scale:300000 lat : 48°42'33"N, lon : 2°32'59"E]</span><br><small>Records établis sur la période du {{date|01-01-1988}} au {{date|31-12-2021}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_94047001.pdf|titre=Fiche 94047001|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=1.8
+|tmin-fev=1.6
+|tmin-mar=3.8
+|tmin-avr=5.8
+|tmin-mai=9.6
+|tmin-jui=12.7
+|tmin-jul=14.5
+|tmin-aou=14
+|tmin-sep=10.8
+|tmin-oct=8.2
+|tmin-nov=4.7
+|tmin-dec=2.4
+|tmin-ann=7.5
+|tmoy-jan=4.5
+|tmoy-fev=5
+|tmoy-mar=8.2
+|tmoy-avr=11
+|tmoy-mai=14.8
+|tmoy-jui=18.1
+|tmoy-jul=20.2
+|tmoy-aou=20
+|tmoy-sep=16.3
+|tmoy-oct=12.4
+|tmoy-nov=7.8
+|tmoy-dec=5
+|tmoy-ann=11.9
+|tmax-jan=7.2
+|tmax-fev=8.6
+|tmax-mar=12.7
+|tmax-avr=16.4
+|tmax-mai=19.9
+|tmax-jui=23.5
+|tmax-jul=25.9
+|tmax-aou=26.1
+|tmax-sep=21.8
+|tmax-oct=16.6
+|tmax-nov=10.9
+|tmax-dec=7.5
+|tmax-ann=16.4
+|prec-jan=57.2
+|prec-fev=50.9
+|prec-mar=49.8
+|prec-avr=50.6
+|prec-mai=67.4
+|prec-jui=58.6
+|prec-jul=60
+|prec-aou=61.1
+|prec-sep=52.4
+|prec-oct=58
+|prec-nov=61.8
+|prec-dec=70.5
+|prec-ann=698.3
+|tmax-record-jan=16.1 | tmax-record-date-jan=<small>27.1.2003</small>
+|tmax-record-fev=22 | tmax-record-date-fev=<small>27.2.2019</small>
+|tmax-record-mar=25 | tmax-record-date-mar=<small>31.3.2021</small>
+|tmax-record-avr=29 | tmax-record-date-avr=<small>20.4.2018</small>
+|tmax-record-mai=33 | tmax-record-date-mai=<small>28.5.2017</small>
+|tmax-record-jui=38 | tmax-record-date-jui=<small>22.6.2017</small>
+|tmax-record-jul=39.5 | tmax-record-date-jul=<small>31.7.2020</small>
+|tmax-record-aou=40.1 | tmax-record-date-aou=<small>6.8.2003</small>
+|tmax-record-sep=35 | tmax-record-date-sep=<small>15.9.2020</small>
+|tmax-record-oct=29.5 | tmax-record-date-oct=<small>1.10.2011</small>
+|tmax-record-nov=23 | tmax-record-date-nov=<small>8.11.2015</small>
+|tmax-record-dec=17.3 | tmax-record-date-dec=<small>16.12.1989</small>
+|tmax-record-ann=40.1 | tmax-record-date-ann=<small>2003</small>
+|tmin-record-jan=-16 | tmin-record-date-jan=<small>8.1.2010</small>
+|tmin-record-fev=-13 | tmin-record-date-fev=<small>7.2.1991</small>
+|tmin-record-mar=-10.5 | tmin-record-date-mar=<small>1.3.2005</small>
+|tmin-record-avr=-3 | tmin-record-date-avr=<small>7.4.2021</small>
+|tmin-record-mai=0.5 | tmin-record-date-mai=<small>7.5.1997</small>
+|tmin-record-jui=1.8 | tmin-record-date-jui=<small>4.6.1991</small>
+|tmin-record-jul=6.1 | tmin-record-date-jul=<small>4.7.1990</small>
+|tmin-record-aou=6 | tmin-record-date-aou=<small>28.8.1998</small>
+|tmin-record-sep=1 | tmin-record-date-sep=<small>30.9.2012</small>
+|tmin-record-oct=-3.8 | tmin-record-date-oct=<small>30.10.1997</small>
+|tmin-record-nov=-10.4 | tmin-record-date-nov=<small>24.11.1998</small>
+|tmin-record-dec=-10.3 | tmin-record-date-dec=<small>29.12.1996</small>
+|tmin-record-ann=-16 | tmin-record-date-ann=<small>2010</small>
+|pluie-record-jan=35 | pluie-record-date-jan=<small>21.1.1995</small>
+|pluie-record-fev=28 | pluie-record-date-fev=<small>15.2.2006</small>
+|pluie-record-mar=25 | pluie-record-date-mar=<small>20.3.2010</small>
+|pluie-record-avr=36.3 | pluie-record-date-avr=<small>14.4.1999</small>
+|pluie-record-mai=60 | pluie-record-date-mai=<small>10.5.2019</small>
+|pluie-record-jui=60 | pluie-record-date-jui=<small>3.6.2020</small>
+|pluie-record-jul=75 | pluie-record-date-jul=<small>13.7.2021</small>
+|pluie-record-aou=49 | pluie-record-date-aou=<small>7.8.2007</small>
+|pluie-record-sep=55.4 | pluie-record-date-sep=<small>23.9.2006</small>
+|pluie-record-oct=40 | pluie-record-date-oct=<small>20.10.2001</small>
+|pluie-record-nov=25 | pluie-record-date-nov=<small>20.11.2015</small>
+|pluie-record-dec=32 | pluie-record-date-dec=<small>15.12.2011</small>
+|pluie-record-ann=75 | pluie-record-date-ann=<small>2021</small>
+|pluie-jour+1mm-jan=11.6
+|pluie-jour+1mm-fev=10.7
+|pluie-jour+1mm-mar=9.8
+|pluie-jour+1mm-avr=9.0
+|pluie-jour+1mm-mai=9.7
+|pluie-jour+1mm-jui=8.9
+|pluie-jour+1mm-jul=8.2
+|pluie-jour+1mm-aou=8.2
+|pluie-jour+1mm-sep=8.0
+|pluie-jour+1mm-oct=10.0
+|pluie-jour+1mm-nov=11.4
+|pluie-jour+1mm-dec=13.0
+|pluie-jour+1mm-ann=118.4
+|pluie-jour+5mm-jan=4.2
+|pluie-jour+5mm-fev=3.8
+|pluie-jour+5mm-mar=3.5
+|pluie-jour+5mm-avr=3.4
+|pluie-jour+5mm-mai=4.4
+|pluie-jour+5mm-jui=3.8
+|pluie-jour+5mm-jul=3.5
+|pluie-jour+5mm-aou=4.1
+|pluie-jour+5mm-sep=3.6
+|pluie-jour+5mm-oct=4.2
+|pluie-jour+5mm-nov=4.5
+|pluie-jour+5mm-dec=5.5
+|pluie-jour+5mm-ann=48.5
+|pluie-jour+10mm-jan=1.4
+|pluie-jour+10mm-fev=1.1
+|pluie-jour+10mm-mar=1.0
+|pluie-jour+10mm-avr=1.4
+|pluie-jour+10mm-mai=2.0
+|pluie-jour+10mm-jui=1.8
+|pluie-jour+10mm-jul=1.9
+|pluie-jour+10mm-aou=1.9
+|pluie-jour+10mm-sep=1.6
+|pluie-jour+10mm-oct=1.9
+|pluie-jour+10mm-nov=1.8
+|pluie-jour+10mm-dec=2.0
+|pluie-jour+10mm-ann=19.7
+}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Périgny est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie. </ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|94056|perigny|Périgny}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+Contrairement à bon nombre de communes proches, Périgny a su garder le cadre champêtre d'antan tout en gardant l'avantage d'être située à proximité de la capitale.
+
+=== Habitat ===
+Le parc de logements de la commune, principalement pavillonnaire, est en croissance soutenue, passant de 171 logements en 1968 à 1064 en 2017, et a augmenté d'un quart entre 2007 et 2017<ref>Tableau LOG T1, Recensement général de la population 2017, [[#RGP|document mentionné en liens externes]].</ref>.
+{| class="wikitable"
+|-
+! Logements<ref>Tableaux LOG T2 et LOG T7, Recensement général de la population 2017, [[#RGP|document mentionné en liens externes]].</ref> !! Nombre en 2007 !! % en 2007 !! nombre en 2012 !! % en 2012!! nombre en 2017 !! % en 2017
+|-
+| Total ||align="right" |851 || align="right" |100 % ||align="right" |970  || align="right" |100 % ||align="right" | 1064 || align="right" |100 %  
+|-
+| Résidences principales || align="right" |820 || align="right" |96,3 % || align="right" |935 || align="right" |96,4 % || align="right" |{{formatnum:1002}} || align="right" |94,2 %
+|-
+| → Dont HLM ||align="right" |1 ||align="right" |0,1 % ||align="right" | 27 || align="right" |2,8 % || align="right" |64 || align="right" |6,4 %
+|-
+| Résidences secondaires et <br/>logements occasionnels ||align="right" | 7 || align="right" |0,8 % || align="right" |4 ||align="right" | 0,4 % || align="right" |11 || align="right" |1,0 %
+|-
+| Logements vacants<ref group="Note">Les logements vacants comprennent notamment les logements neufs qui ne sont pas encore habités, ceux que leurs propriétaires laissent libres ou dans lesquels ils font réaliser des travaux, ou ceux qui sont libres entre deux ventes ou deux locations</ref> ||align="right" | 24 || align="right" |2,8 % || align="right" |31 || align="right" |3,2 % || align="right" |51 || align="right" |4,8 %
+|-
+| Dont : 
+|-
+| → maisons || align="right" |732 || align="right" |86,1 % ||align="right" | 797 ||align="right" | 82,2 % || align="right" |852 || align="right" |80,1 %
+|-
+| → appartements || align="right" |115 || align="right" |13,5 % || align="right" |169 || align="right" |17,4 % || align="right" |209 || align="right" |19,7%
+|}
+
+La commune, qui ne respecte pas les obligations prévues à l'article 55 de la [[loi relative à la solidarité et au renouvellement urbains]] (Loi SRU) qui prescrit qu'elle doit atteindre 25 % de son parc de résidences principales en [[logement social en France|logements sociaux]], a engagé un effort de mise en conformité depuis 2007 et a signé avec l'État un ''contrat de [[Mixité sociale en France|mixité sociale]]'' afin d'atteindre environ 17 % de logements sociaux en 2030<ref name="LP02032020"/>.
+
+== Toponymie ==
+[[Fichier:Panneau Entrée Périgny Yerres Rue Châtaigniers - Périgny (FR94) - 2022-05-21 - 1.jpg|vignette|Panneau à l'entrée de la commune où le complément ''sur-Yerres'' est indiqué.]]
+''Parriniacum'' en 1200<ref>Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>, ''Parrigniacum'' en 1177, ''Perrigniacum'' en 1352, ''Perigny'' en 1370<ref name="Nègre">Ernest Nègre, Toponymie générale de la France, Page 578</ref>.
+
+Du patronyme romain ''*Patrinius'' dérivé du latin ''Patrinus'' « qui vient du père » + ''-acum''<ref name="Nègre" />.
+
+== Histoire ==
+=== Préhistoire ===
+Les éléments concernant cette période sont à peu près inexistants. En effet, un [[menhir]] aurait existé sur le territoire de la commune mais cette information n’a pu encore être confirmée.
+
+=== Périodes historiques ===
+Des trois petits fiefs groupés autour de l’[[Église Saint-Leu-et-Saint-Gilles de Périgny-sur-Yerres|église Saint-Leu-et-Saint-Gilles]], Périgny-le-Grand et Montigny ne sont perceptibles qu’au début de l’époque moderne et seul Périgny-le-Petit apparaît, semble-t-il, sur des documents médiévaux. Sur le plan archéologique, des canalisations anciennes sont mentionnées dans le domaine de Périgny-le-Petit.
+
+S’il risque fort d’être d’origine plus ancienne, le moulin sur l’Yerres n’est attesté qu’à l’époque moderne.
+
+Le toponyme Pont Fêtu, déplacé sur les plans actuels mais situé en limite de plateau au {{s-|XVIII}}, déformation probable du latin Pons vetus, vieux pont, se rapporte peut-être au ponceau de la Chaussée de Varennes. Ce dernier permet encore à la Chaussée de Varennes de franchir un ru descendant vers l’Yerres : il semble figuré sur le plan cadastral de 1810.
+
+L’église, reconstruite au {{s-|XVIII}}, est mentionnée au {{s-|XIII}} : l’ancien cimetière qui devait l’entourer présente donc de fortes potentialités médiévales.
+
+=== Indices périphériques ===
+Ils sont rares faute de connaître les découvertes dans les départements limitrophes : à noter toutefois la fouille d’un domaine de la fin de l’Antiquité et du [[Haut Moyen Âge]] à Servon.
+
+Dans le département, ont été révélées des potentialités préhistoriques et antiques au sud de la commune de Santeny, à peu de distance de Périgny.
+
+La commune voisine de [[Mandres-les-Roses]] a été un important [[fief]] médiéval.
+
+Il est vraisemblable qu’une ancienne voirie venant de [[Villecresnes]] passe par Périgny, mais aucune hypothèse ne peut actuellement être avancée sur son tracé.
+
+=== Histoire contemporaine ===
+C'est à Périgny-sur-Yerres qu'a été fondée la [[Quatrième Internationale|{{IVe}} Internationale]] par [[Léon Trotski]] en {{date|septembre 1938}}, dans une grange prêtée par [[Alfred Rosmer]].
+
+== Politique et administration ==
+=== Rattachements administratifs et électoraux ===
+; Rattachements administratifs 
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°}}64-707 du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°}}162 du 12 juillet 1964, {{p.}}6204–6209, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département du [[Val-de-Marne]] et à son [[arrondissement de Créteil]] après un transfert administratif effectif au {{date|1|janvier|1968}}.
+
+Elle faisait partie depuis 1801 du [[canton de Boissy-Saint-Léger]] de Seine-et-Oise. Lors de la mise en place du Val-de-Marne, elle intègre en 1967 le [[canton de Villecresnes]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], cette circonscription administrative territoriale a disparu, et le canton n'est plus qu'une circonscription électorale.
+
+; Rattachements électoraux 
+Pour les [[élections départementales en France|élections départementales]], la commune fait partie [[redécoupage cantonal de 2014 en France|depuis 2014]] du [[canton du Plateau briard]].
+{{Article détaillé|Liste des cantons du Val-de-Marne |Conseil départemental du Val-de-Marne |Liste des conseillers départementaux du Val-de-Marne }}
+Pour l'[[élections législatives en France|élection des députés]], elle fait partie de la [[troisième circonscription du Val-de-Marne]].
+{{Article détaillé|Liste des circonscriptions législatives du Val-de-Marne |Liste des députés du Val-de-Marne }}
+
+=== Intercommunalité ===
+La commune était, jusqu'en 2015, le siège de la [[communauté de communes du Plateau briard]] (CCPB), créée fin 2002.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Grand Paris Sud Est Avenir]], qui succède notamment à la communauté de communes du Plateau briard<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1519868D|texte= Décret n° 2015-1664 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Créteil}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Sud Est Avenir}}
+
+=== Tendances politiques et résultats ===
+Lors des [[élections municipales de 2014 dans le Val-de-Marne]], la liste UMP du maire sortant Georges Urlacher est la seule candidate et obtient donc la totalité des 725 suffrages exprimés au premier tour. Les 19 colistiers sont donc élus conseillers municipaux, dont 4 conseillers communautaires.<br/>Lors de ce scrutin, 50,49 % des électeurs se sont abstenus, et 15,80 % ont voté blanc ou nul<ref>[http://www.interieur.gouv.fr/Elections/Les-resultats/Municipales/elecresult__MN2014/(path)/MN2014/094/094056.html Résultats officiels pour la commune Périgny-sur-Yerres]</ref>.
+
+{{Article connexe|Élections municipales de 2014 dans le Val-de-Marne}}
+
+Lors des [[élections municipales de 2020 dans le Val-de-Marne]], la liste DVD menée par Arnaud Védié {{Incise|qui avait le soutien du maire sortant Georges Urlacher}} est la seule candidate et obtient donc la totalité des 455 suffrages exprimés au premier tour. Les 23 colistiers sont donc élus conseillers municipaux, dont 1 conseiller à la [[métropole du Grand Paris]].<br/>Lors de ce scrutin marqué par la [[pandémie de Covid-19 en France]], 70,009 % des électeurs se sont abstenus, et 3,00 % ont voté blanc ou nul<ref>{{Lien web
+|langue=
+|url=https://mobile.interieur.gouv.fr/Elections/Les-resultats/Municipales/elecresult__municipales-2020/(path)/municipales-2020/094/094056.html
+|titre=Val-de-Marne (94) - Périgny-sur-Yerres
+|série=Résultats des élections municipales et communautaires 2020
+|éditeur=Ministère de l'intérieur |consulté le=19 juin 2022 }}.</ref>.
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs<ref>{{Lien web |titre=Un peu d'histoire sur Périgny |url=http://www.perigny-sur-yerres.fr/Un-peu-d-histoire-sur-Perigny.html#.WtCNK7SFjfY |site=perigny-sur-yerres.fr |brisé le=25 octobre 2026 |archive-url=https://web.archive.org/web/20210124054725/http://www.perigny-sur-yerres.fr/Un-peu-d-histoire-sur-Perigny.html |archive-date=24 janvier 2021}}.</ref>}}
+{{ÉluDonnées}}
+{{Élu|Début=1800|Fin=1803|Identité=Cantien Dumesnil|Parti=|Qualité= Cultivateur<br>Maire de [[Mandres-les-Roses]] <small>(1789 → 1791)</small>}}
+{{Élu|Début=1803|Fin=1816|Identité=Jean-Baptiste Joseph Gautier|Parti=|Qualité=}}
+{{Élu|Début=1816|Fin=1820|Identité=Pierre Michel Gautier|Parti=|Qualité=}}
+{{Élu|Début=1820|Fin=1831|Identité=René Pierre Valentin Chéron|Parti=|Qualité=}}
+{{Élu|Début=1831|Fin=1836|Identité=Jean-Baptiste Thibault Huré|Parti=|Qualité=}}
+{{Élu|Début=1836|Fin=1869|Identité=Louis Pierre Chertemps|Parti=|Qualité=}}
+{{Élu|Début=1869|Fin=1903|Identité=André Ambroise Gautier|Parti=|Qualité=}}
+{{Élu|Début=1903|Fin=1922|Identité=Jules Marie Gautier|Parti=|Qualité=}}
+{{Élu|Début=1922|Fin=1929|Identité=Georges Ferdinand Boullet|Parti=|Qualité=}}
+{{Élu|Début=1929|Fin=1944|Identité=Eugène Lavillette|Parti=|Qualité=}}
+{{Élu|Début=1944|Fin=1945|Identité=Armand Eugène Gautier|Parti=|Qualité=}}
+{{Élu|Début=1945|Fin=1951|Identité=Eugène Gonot|Parti=|Qualité=}}
+{{Élu|Début=1951|Fin=1956|Identité=Marcel Dormoy|Parti=|Qualité=}}
+{{Élu|Début=1956|Fin=1965|Identité=Henri Alfred Martinet|Parti=|Qualité=}}
+{{Élu|Début=1965|Fin=1967<br><small>(démission)</small>|Identité=Raymond Gautier|Parti=|Qualité=}}
+{{Élu|Début=1967|Fin=juin 1995|Identité=Michel Lucas|Parti= [[Centre démocratie et progrès|CDP]] → [[Union pour la démocratie française|UDF]]|Qualité=Ingénieur, maire honoraire}}
+{{Élu |Début=juin 1995 |Fin=mai 2020<ref name="LP02032020">{{Article
+ |auteur1=Marine Legrand
+|titre=Municipales : à Périgny-sur-Yerres, Arnaud Védie seul face aux électeurs
+ |sous-titre=Il est le seul candidat en lice pour prendre la suite du maire sortant, Georges Urlacher (LR), qui soutient sa liste. Une situation unique dans le département du Val-de-Marne
+ |périodique=[[Le Parisien]], édition du Val-de-Marne |date=2/3/2020
+ |lire en ligne=https://www.leparisien.fr/val-de-marne-94/municipales-a-perigny-sur-yerres-arnaud-vedie-seul-face-aux-electeurs-02-03-2020-8270643.php
+|consulté le=8/7/2020 }} {{Citation|C'est la ville la moins peuplée du département et la {{2e|moins}} peuplée du [[Métropole du Grand Paris|Grand Paris]]. Périgny-sur-Yerres est un joli village du plateau briard composé à 60 % de champs. Georges Urlacher (LR), le maire depuis 25 ans, a décidé de raccrocher les crampons et de passer le flambeau lors des élections municipales de mars}}.</ref> |Identité=Georges Urlacher|Parti=[[Union pour un mouvement populaire|UMP]] → [[Les Républicains|LR]] |Qualité=Retraité, maire honoraire}}
+
+{{Élu actuel  |Début=mai 2020<ref>{{Article
+ |auteur1=Marine Legrand
+|titre=Val-de-Marne : voici les cinq nouveaux maires du plateau briard
+ |sous-titre=Mandres-les-Roses, Marolles-en-Brie, Périgny-sur-Yerres, Santeny et Villecresnes ont élu de nouveaux maires. Mais le plateau briard conserve son ancrage de centre droit. Portraits de ces élus aux parcours parfois étonnants
+ |périodique=[[Le Parisien]], édition de l'Essonne  |date=6/7/2020
+ |lire en ligne=https://www.leparisien.fr/val-de-marne-94/val-de-marne-decouvrez-les-cinq-nouveaux-maires-du-plateau-briard-06-07-2020-8348361.php
+|consulté le=8/7/2020 }} {{Citation|Seul candidat, il est élu avec 100 % des suffrages le 15 mars}}.</ref> 
+ |Fin= |Identité=Arnaud Védie |Parti=[[Divers droite|DVD]] |Qualité= Collaborateur d'élus<br/>Ancien élu UMP d'opposition à [[Valenton]] <small>(2014 → ?)</small> |Date à jour= 21 mars 2026}}
+{{ÉluFin }}
+
+=== Jumelages ===
+Périgny est jumelée avec {{Jumelage|Teana|Italie|https://perigny-sur-yerres.fr/perigny-et-ses-jumelages/
+}} depuis 1974 et {{Jumelage|Boécourt|Suisse|https://perigny-sur-yerres.fr/perigny-et-ses-jumelages/
+}} depuis 1990.
+
+== Équipements et services publics ==
+=== Enseignement ===
+Les écoles de Périgny sont rattachés à l'[[académie de Créteil]].
+
+{{Quand|La commune possède deux établissements scolaires}} : l'école maternelle Suzanne-Heinrich et l'école élémentaire Georges-Huré.
+
+=== Santé ===
+{{Quand|Périgny dispose d'une pharmacie}}.
+
+== Population et société ==
+=== Démographie ===
+{{article connexe|Histoire du recensement de la population en France|Démographie de la France}}	
+==== Évolution de la population ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Section démographie d'article de commune de France}} -->
+{{Population de France/section}}
+==== Pyramide des âges ====
+En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 49,4 %, soit en dessous de la moyenne départementale (53,5 %). De même, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 14,1 % la même année, alors qu'il est de 15,4 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94056#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|1353|hommes}} pour {{Unité|1371|femmes}}, soit un taux de 50,33 % de femmes, inférieur au taux départemental (51,85 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94056#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Val-de-Marne
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=2.5 |f80=2.7
+ |h65=11.2 |f65=11.6
+ |h55=12.4 |f55=13.5
+ |h40=22.9 |f40=24.2
+ |h25=15.6 |f25=16.7
+ |h15=14.6 |f15=11.8
+ |h00=20.8 |f00=19.4
+}}
+==== Population active de 15 à 64 ans ====
+En 2022, la population âgée de 15 à 64 ans est de {{unité|1805|pesonnes}} dont {{unité|1426|actifs}}<ref name=doscom group=I>{{Lien web |langue=fr |auteur=[[INSEE|Insee]] |titre=Dossier complet de la commune |sous-titre=Périgny (94056)|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94056|date=06/11/2025 |consulté le=2025-12-28}}</ref>.
+
+La répartition des actifs au sein de cette population et leurs catégories socio-professionnelles s'établissent comme suit:
+{{Type activite insee|act=74|cho=5|ret=4.9|ele=11.6|aut=4.5|annee=2022|float=left|ref=<ref name=doscom group=I />}}{{Groupe socioprofessionnel Insee||agr=0|art=165|cadr=330|inter=506|emplo=376|ouvr=110|annee=2022|ref=<ref name=doscom group=I />|float=}}
+==== Revenus de la population ====
+En 2022, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu median par unité de consommation]] s'établit à {{unité|29480|€}} sur la commune contre {{unité|24270|€}} au niveau départemental<ref name=doscom group=I />{{,}}<ref name="dosdep" group="I">{{Lien web |auteur=[[INSEE|Insee]] |titre=Dossier  complet − Département du Val-de-Marne (94) |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |date=06/11/2025 |consulté le=29/12/2025}}</ref>.
+
+== Économie ==
+{{…}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+[[Fichier:Église de Périgny - panoramio.jpg|vignette|redresse|L'église de Périgny.]]
+* Le château de Périgny-le-Petit - {{s-|XVII}}.
+* L'[[Église Saint-Leu-et-Saint-Gilles de Périgny-sur-Yerres|église Saint-Leu-et-Saint-Gilles]], reconstruite au {{s-|XVI}}.
+
+=== Personnalités liées à la commune ===
+* [[Gustave Cariot]] (1872-1950), peintre paysagiste français, y a vécu et a peint de nombreuses vues de la campagne avoisinante ;
+* [[Paul Valayer]] (1874-1955), directeur de banque, journaliste et essayiste pacifiste, y est décédé ;
+* [[Jean Dubuffet]] (1901 - 1985) acheta un terrain à Périgny pour y créer son œuvre, [[Closerie Falbala|''La Closerie'']], dans le cadre de son travail à la Fondation Dubuffet ;
+* [[Mika Etchebéhère]] (1902 - 1992), militante [[anarchiste]] puis [[communiste libertaire|marxiste libertaire]], combattante du [[Parti ouvrier d'unification marxiste|POUM]] pendant la [[révolution sociale espagnole de 1936]], y a vécu ;
+* [[Francesco Marino Di Teana|Marino di Teana]] (1920 - 2012), sculpteur, y avait son atelier, et y est décédé ;
+* [[Juan Carlos Caceres]] (1936 - 2015), musicien, y a vécu et y est décédé.
+
+== Pour approfondir ==
+[[Fichier:Logo Périgny-sur-Yerres.svg|alt=Logo de Périgny-sur-Yerres entre 1967 à 2020|vignette|Logo de Périgny-sur-Yerres entre 1967 à 2020.]]
+[[Fichier:Logo Périgny-sur-Yerres - 2022.svg|alt=Logo officiel de Périgny-sur-Yerres depuis 2020|vignette|Logo officiel de Périgny-sur-Yerres depuis 2020.]]
+
+=== Bibliographie ===
+* Michel Lucas, ''Périgny ou les aventures d'un maire. (Période 1967-1995).''
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes du Val-de-Marne]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Autres projets| commons= Category:Périgny (Val-de-Marne)| commons titre= Périgny| | wiktionary= Périgny}}
+* {{Lien web |titre=Site de la mairie |url=http://www.perigny-sur-yerres.fr/ |site=Mairie de Périgny-sur-Yerres |date=05-08-2019}}
+* {{Lien web
+|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94056
+|titre=Dossier complet : Commune de Périgny (94056)
+|série=Recensement général de la population de 2016
+|éditeur=[[Institut national de la statistique et des études économiques|INSEE]] |id=RGP
+|en ligne le=29/6/2020|consulté le=8/7/2020}}.
+
+* {{Lien web
+|url=https://www.cohesion-territoires.gouv.fr/perigny/94056
+|titre=Périgny
+|série=Ma commune
+|éditeur=Ministère de la cohésion des territoires et des relations avec les collectivités territoriales
+|consulté le=8/7/2020|brisé le = 2023-12-01}}.
+
+* {{Géoportail
+ | longitude                = 2.55166666667
+ | latitude                 = 48.6952777778
+|zoom=8
+|desc=Périgny
+}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+=== Références ===
+
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Aire urbaine de Paris|Villes du Val de Marne}}
+{{Portail|Val-de-Marne|communes de France}}
+
+[[Catégorie:Commune dans le Val-de-Marne]]
+[[Catégorie:Périgny (Val-de-Marne)| ]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Forum métropolitain du Grand Paris]]

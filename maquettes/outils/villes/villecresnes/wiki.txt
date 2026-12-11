@@ -1,0 +1,679 @@
+{{Infobox Commune de France
+ | nom                      = Villecresnes
+ | image                    = Église Notre Dame - Villecresnes (FR94) - 2022-05-22 - 3.jpg
+ | légende                  = L'[[Église Notre-Dame-de-l'Assomption de Villecresnes|église Notre-Dame-de-l'Assomption]],<br>inscrite aux monuments historiques.
+ | blason                   = Blason Villecresnes 94.svg
+ | légende blason           = #Héraldique, logotype et devise
+ | drapeau                  =
+ | région                   = [[Île-de-France]]
+ | département              = [[Val-de-Marne]]
+ | arrondissement           = [[Arrondissement de Créteil|Créteil]]
+ | canton                   = [[Canton du Plateau briard]]
+ | circonscription législative = {{Circonscription fr|3|Val-de-Marne}}
+ | insee                    = 94075
+ | cp                       = 94440
+ | maire                    = Stéphane Rabany
+ | mandat maire             = [[Élections municipales françaises de 2026|2026]]-2032
+ | intercomm                = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Grand Paris Sud Est Avenir|EPT Grand Paris Sud Est Avenir]]
+ | longitude                = 2.53416666667
+ | latitude                 = 48.7213888889
+ | alt mini                 = 50
+ | alt maxi                 = 111
+ | superficie               = 5.62
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = <!-- facultatif -->
+ | gentilé                  = Villecresnois
+ | siteweb                  = http://www.villecresnes.fr
+ | géoloc-département       = Val-de-Marne/Île-de-France
+}}
+
+'''Villecresnes''' est une [[Commune (France)|commune française]] située dans le sud-est du [[département français|département]] du [[Val-de-Marne]], en [[région française|région]] [[Île-de-France]].
+
+Ses habitants sont appelés les ''Villecresnois''.
+== Géographie ==
+[[Fichier:VdM-Villecresnes.png|left|200px|Localisation de Villecresnes dans le Val-de-Marne]]
+=== Localisation ===
+La commune se situe au sud-est du [[Val-de-Marne]]. Elle fait partie de plateau briard qui est une section de la plaine de [[Brie (région)|Brie]].
+
+=== Communes limitrophes ===
+Situé au sud du [[Val-de-Marne]], la ville est cernée par les communes de [[Limeil-Brévannes]] et [[Boissy-Saint-Léger]] au nord, [[Marolles-en-Brie (Val-de-Marne)|Marolles-en-Brie]] et [[Santeny]] à l'est, [[Mandres-les-Roses]] au sud et [[Brunoy]] et [[Yerres]] à l'ouest.
+
+{{Localisation ville
+|nord-ouest=[[Limeil-Brévannes]]
+|nord=[[Boissy-Saint-Léger]]
+|nord-est=[[Boissy-Saint-Léger]]
+|ouest=[[Yerres]]
+|ville=Villecresnes
+|est=[[Marolles-en-Brie (Val-de-Marne)|Marolles-en-Brie]]
+|sud-ouest=[[Brunoy]]
+|sud=[[Mandres-les-Roses]]
+|sud-est=[[Santeny]]
+}}
+
+=== Relief et géologie ===
+L'altitude maximale de la commune est de {{unité|111|mètres}} elle se situe au centre de l'étoile de Bellevue située dans le bois Prie-Dieu. Son altitude minimale est de {{unité|50|mètres}} qui se situe à la sortie du [[Réveillon (Yerres)|Réveillon]] au niveau de la commune d'[[Yerres]].
+
+=== Hydrographie ===
+Elle est traversée par le ruisseau du [[Réveillon (Yerres)|Réveillon]], affluent de l'[[Yerres (rivière)|Yerres]].
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat du Val-de-Marne}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue=fr |auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky |titre=Les types de climats en France, une construction spatiale |périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |éditeur=CNRS-UMR Géographie-cités 8504 |numéro=501 |date=18 juin 2010 |issn=1278-3366 |lire en ligne=http://journals.openedition.org/cybergeo/23155 |consulté le=28 décembre 2023 |doi=10.4000/cybergeo.23155}}.</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}.</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.6| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.3| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|668 mm}}, avec {{Unité|10.6|jours}} de précipitations en janvier et {{Unité|7.7|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Mandres-les-Roses]] à {{Unité|2|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Villecresnes,Val-de-Marne/mandres-les-roses,Val-de-Marne |titre=Orthodromie entre Villecresnes et Mandres-les-Roses |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.9| °C }} et le cumul annuel moyen de précipitations est de {{Unité|698.3|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_94047001.pdf|titre= Station Météo-France « Mandres » (commune de Mandres-les-Roses) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_94047001.pdf|titre= Station Météo-France « Mandres » (commune de Mandres-les-Roses) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}.</ref>.
+
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 94047001.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station MANDRES (94)       {{abréviation discrète|- alt|- altitude}} : {{Unité|93|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=48.709167_N_2.549722_E_scale:300000 lat : 48°42'33"N, lon : 2°32'59"E]</span><br><small>Records établis sur la période du {{date|01-01-1988}} au {{date|31-12-2021}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_94047001.pdf|titre=Fiche 94047001|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=1.8
+|tmin-fev=1.6
+|tmin-mar=3.8
+|tmin-avr=5.8
+|tmin-mai=9.6
+|tmin-jui=12.7
+|tmin-jul=14.5
+|tmin-aou=14
+|tmin-sep=10.8
+|tmin-oct=8.2
+|tmin-nov=4.7
+|tmin-dec=2.4
+|tmin-ann=7.5
+|tmoy-jan=4.5
+|tmoy-fev=5
+|tmoy-mar=8.2
+|tmoy-avr=11
+|tmoy-mai=14.8
+|tmoy-jui=18.1
+|tmoy-jul=20.2
+|tmoy-aou=20
+|tmoy-sep=16.3
+|tmoy-oct=12.4
+|tmoy-nov=7.8
+|tmoy-dec=5
+|tmoy-ann=11.9
+|tmax-jan=7.2
+|tmax-fev=8.6
+|tmax-mar=12.7
+|tmax-avr=16.4
+|tmax-mai=19.9
+|tmax-jui=23.5
+|tmax-jul=25.9
+|tmax-aou=26.1
+|tmax-sep=21.8
+|tmax-oct=16.6
+|tmax-nov=10.9
+|tmax-dec=7.5
+|tmax-ann=16.4
+|prec-jan=57.2
+|prec-fev=50.9
+|prec-mar=49.8
+|prec-avr=50.6
+|prec-mai=67.4
+|prec-jui=58.6
+|prec-jul=60
+|prec-aou=61.1
+|prec-sep=52.4
+|prec-oct=58
+|prec-nov=61.8
+|prec-dec=70.5
+|prec-ann=698.3
+|tmax-record-jan=16.1 | tmax-record-date-jan=<small>27.1.2003</small>
+|tmax-record-fev=22 | tmax-record-date-fev=<small>27.2.2019</small>
+|tmax-record-mar=25 | tmax-record-date-mar=<small>31.3.2021</small>
+|tmax-record-avr=29 | tmax-record-date-avr=<small>20.4.2018</small>
+|tmax-record-mai=33 | tmax-record-date-mai=<small>28.5.2017</small>
+|tmax-record-jui=38 | tmax-record-date-jui=<small>22.6.2017</small>
+|tmax-record-jul=39.5 | tmax-record-date-jul=<small>31.7.2020</small>
+|tmax-record-aou=40.1 | tmax-record-date-aou=<small>6.8.2003</small>
+|tmax-record-sep=35 | tmax-record-date-sep=<small>15.9.2020</small>
+|tmax-record-oct=29.5 | tmax-record-date-oct=<small>1.10.2011</small>
+|tmax-record-nov=23 | tmax-record-date-nov=<small>8.11.2015</small>
+|tmax-record-dec=17.3 | tmax-record-date-dec=<small>16.12.1989</small>
+|tmax-record-ann=40.1 | tmax-record-date-ann=<small>2003</small>
+|tmin-record-jan=-16 | tmin-record-date-jan=<small>8.1.2010</small>
+|tmin-record-fev=-13 | tmin-record-date-fev=<small>7.2.1991</small>
+|tmin-record-mar=-10.5 | tmin-record-date-mar=<small>1.3.2005</small>
+|tmin-record-avr=-3 | tmin-record-date-avr=<small>7.4.2021</small>
+|tmin-record-mai=0.5 | tmin-record-date-mai=<small>7.5.1997</small>
+|tmin-record-jui=1.8 | tmin-record-date-jui=<small>4.6.1991</small>
+|tmin-record-jul=6.1 | tmin-record-date-jul=<small>4.7.1990</small>
+|tmin-record-aou=6 | tmin-record-date-aou=<small>28.8.1998</small>
+|tmin-record-sep=1 | tmin-record-date-sep=<small>30.9.2012</small>
+|tmin-record-oct=-3.8 | tmin-record-date-oct=<small>30.10.1997</small>
+|tmin-record-nov=-10.4 | tmin-record-date-nov=<small>24.11.1998</small>
+|tmin-record-dec=-10.3 | tmin-record-date-dec=<small>29.12.1996</small>
+|tmin-record-ann=-16 | tmin-record-date-ann=<small>2010</small>
+|pluie-record-jan=35 | pluie-record-date-jan=<small>21.1.1995</small>
+|pluie-record-fev=28 | pluie-record-date-fev=<small>15.2.2006</small>
+|pluie-record-mar=25 | pluie-record-date-mar=<small>20.3.2010</small>
+|pluie-record-avr=36.3 | pluie-record-date-avr=<small>14.4.1999</small>
+|pluie-record-mai=60 | pluie-record-date-mai=<small>10.5.2019</small>
+|pluie-record-jui=60 | pluie-record-date-jui=<small>3.6.2020</small>
+|pluie-record-jul=75 | pluie-record-date-jul=<small>13.7.2021</small>
+|pluie-record-aou=49 | pluie-record-date-aou=<small>7.8.2007</small>
+|pluie-record-sep=55.4 | pluie-record-date-sep=<small>23.9.2006</small>
+|pluie-record-oct=40 | pluie-record-date-oct=<small>20.10.2001</small>
+|pluie-record-nov=25 | pluie-record-date-nov=<small>20.11.2015</small>
+|pluie-record-dec=32 | pluie-record-date-dec=<small>15.12.2011</small>
+|pluie-record-ann=75 | pluie-record-date-ann=<small>2021</small>
+|pluie-jour+1mm-jan=11.6
+|pluie-jour+1mm-fev=10.7
+|pluie-jour+1mm-mar=9.8
+|pluie-jour+1mm-avr=9.0
+|pluie-jour+1mm-mai=9.7
+|pluie-jour+1mm-jui=8.9
+|pluie-jour+1mm-jul=8.2
+|pluie-jour+1mm-aou=8.2
+|pluie-jour+1mm-sep=8.0
+|pluie-jour+1mm-oct=10.0
+|pluie-jour+1mm-nov=11.4
+|pluie-jour+1mm-dec=13.0
+|pluie-jour+1mm-ann=118.4
+|pluie-jour+5mm-jan=4.2
+|pluie-jour+5mm-fev=3.8
+|pluie-jour+5mm-mar=3.5
+|pluie-jour+5mm-avr=3.4
+|pluie-jour+5mm-mai=4.4
+|pluie-jour+5mm-jui=3.8
+|pluie-jour+5mm-jul=3.5
+|pluie-jour+5mm-aou=4.1
+|pluie-jour+5mm-sep=3.6
+|pluie-jour+5mm-oct=4.2
+|pluie-jour+5mm-nov=4.5
+|pluie-jour+5mm-dec=5.5
+|pluie-jour+5mm-ann=48.5
+|pluie-jour+10mm-jan=1.4
+|pluie-jour+10mm-fev=1.1
+|pluie-jour+10mm-mar=1.0
+|pluie-jour+10mm-avr=1.4
+|pluie-jour+10mm-mai=2.0
+|pluie-jour+10mm-jui=1.8
+|pluie-jour+10mm-jul=1.9
+|pluie-jour+10mm-aou=1.9
+|pluie-jour+10mm-sep=1.6
+|pluie-jour+10mm-oct=1.9
+|pluie-jour+10mm-nov=1.8
+|pluie-jour+10mm-dec=2.0
+|pluie-jour+10mm-ann=19.7
+}}
+
+=== Voies de communication et transports ===
+La commune se situe à {{unité|21|km}} du centre de [[Paris]], le long de la [[Route nationale 19 (France)|RN 19]] et près de la N 104 [[Francilienne]].
+
+==== Voies routières ====
+Villecresnes est traversée par la [[Route nationale 19 (France)|Route nationale 19]] (RN19) et par la Départementale 253 (D253).
+
+==== Pistes cyclables ====
+Cette commune est traversée par une grande piste cyclable, appelée « Coulée verte ».
+
+==== Transports en commun ====
+La commune ne possède aucune station sur son propre territoire, en revanche voici les 3 stations les plus proches du centre-ville de Villecresnes :
+* {{RER/correspondances avec intitulé|A}} ''[[Boissy-Saint-Léger]]'' ;
+* {{RER/correspondances avec intitulé|D}} ''[[Yerres (Essonne)|Yerres]]'' ;
+* {{RER/correspondances avec intitulé|D}} ''[[Brunoy]]''.
+
+La ville est traversée par sept lignes de bus : 
+* Les lignes 449 et 451 du [[réseau de bus Marne et Seine]] ;
+* Les lignes 4121, 423 du réseau [[Réseau de bus Pays Briard|Pays Briard]] ;
+* Les lignes 4110, 4111 et 4132 du [[réseau de bus Val d'Yerres Val de Seine]].
+
+La ville était desservie jusqu’en 1953 par la [[gare de Villecresnes]]. Elle fut fermée en même temps que le tronçon Boissy-Saint-Léger - Brie-Comte-Robert de la [[ligne de Paris-Bastille à Marles-en-Brie]] (dite « de Vincennes »), avant d’être détruite en [[1984]] en prévision de la construction du [[raccordement d’interconnexion nord-sud des LGV]] sur l’emprise de la ligne.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Villecresnes est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|94075|villecresnes|Villecresnes}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+{| class="wikitable droite"
+|+'''Occupation des sols en 2008.'''
+|-
+! style="background: #ddffdd; color:#000000;" | Type d'occupation
+! style="background: #ddffdd; color:#000000;" | Pourcentage
+! style="background: #ddffdd; color:#000000;" | Superficie<br /> <small>(en hectares)</small>
+|-
+| align="left" |Espace urbain construit
+| align="right" |35,00 %
+| align="right" |196,77
+|-
+| align="left" |Espace urbain non construit
+| align="right" |16,80 %
+| align="right" |94,63
+|-
+| align="left" |Espace rural
+| align="right" |48,11 %
+| align="right" |270,22
+|-
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/webapps/cartes/ficomos/classes/FicoMos.php?fct=mapping&target=mos_2008_11_none&idx=815 Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 3/10/2010.</ref>
+|}
+
+=== Lieux-dits, quartiers et écarts ===
+Il existe deux lieux-dits, ''Cerçay'' et ''Bois d'Auteuil''. Depuis les années 2000, la ville s'est dotée de quartiers distincts : ''Justice'', ''Cerçay'', ''Gros Bois'', ''Réveillon et Gare'' et ''Centre''.
+
+=== Logement ===
+{{…}}
+
+=== Projets d'aménagements ===
+
+La commune va se doter d'un [[écoquartier]] : le quartier du Bois d'Auteuil, du nom du bois adjacent. [[La Poste (entreprise française)|La Poste]] était propriétaire d'un vaste terrain de 24 hectares, que la ville a souhaité racheter entre 2006 et 2012 à la suite du désengagement du groupe postal français. Les structures sportives (stade, terrains de football, piscine, tennis) ont été conservées. Les courts de tennis ont fait l'objet d'un réaménagement qui ont amené le club de tennis à venir s'installer sur le site. Le centre de loisirs a également été racheté par la commune en {{date|septembre 2012}} et en partie rénové.
+
+Les travaux vont permettre de détruire les bâtiments inutilisés, de construire 350 nouveaux logements (dont 100 logements sociaux), une zone d'activités, ainsi qu'un groupe scolaire de 17 classes destiné à remplacer l'école d'Atilly. Ce dernier sera construit juste à côté du stade, derrière la tribune, sur l'actuel terrain de football en gazon.
+
+Le nouveau quartier devrait accueillir ses premiers habitants en 2016.
+À l'issue du concours organisé par le Centrale de Création Urbaine, les promoteurs immobiliers retenus sont [[Vinci Immobilier]], le [[Groupe Pichet]] et Perspective Habitat.
+
+== Toponymie ==
+Le nom de la localité est attesté sous les formes ''Villa Creana'' en 1097 (acte de donation en faveur de l'abbaye de Saint-Martin-des-Champs)<ref name="Cocheris">Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref> ; ''Villa cranea'' en 1159<ref name="Cocheris"/> ; ''Villa Cranea'' au {{s-|XII}}<ref name="Dauzat">{{Ouvrage |langue=fr |nom1=[[Albert Dauzat]] |nom2=[[Charles Rostaing]] |titre=Dictionnaire étymologique des noms de lieu en France |lieu=Paris |éditeur=Librairie Guénégaud |année=1979 |passage=720a|isbn=2-85023-076-6}}.</ref> ; ''Villa crana'' 1235<ref name="Cocheris"/> ; ''Villecrêne'', puis ''Villecresne'' et enfin Villecresnes<ref>Charles FEVRE, VILLECRESNES.</ref>.
+
+D'un ancien ''*Ville escrenne'' « ferme, village de la chaumière, de la masure », basé sur l'[[ancien français]] ''escrenne'' « chaumière, masure »<ref name="Dauzat"/>, aussi « hutte » (variantes ''escriene'', ''escreigne'', etc. puis ''ecrenne'')<ref>[[Frédéric Godefroy]], ''Dictionnaire de l’ancienne langue française et de tous ses dialectes du {{sp-|IX|au|XV}}'', édition de F. Vieweg, Paris, 1881–1902, p. 440ab (lire en ligne) [https://micmap.org/dicfro/search/dictionnaire-godefroy/escriene]</ref>.
+
+Remarque : il n'y a aucune trace d'un élément ''(E)s-'' à l'initiale de ''Creana''.
+
+== Histoire ==
+C'est dans une donation faite, en [[1097]], à [[Corbeil-Essonnes|Corbeil]], en faveur de l'abbaye de Saint-Martin-des-Champs, qu'il est, pour la première fois, question d'un certain Waldricus, habitant de la ''{{langue|la|Villa Crana}}''; il n'y a pas de doute que les premières habitations de Villecresnes aient été construites dans les bois ou leur lisière{{refnec}}. Des armes en silex poli trouvées en [[1894]] par un cultivateur dans son champ, attestent que les hommes préhistoriques ont foulé le sol de Villecresnes.
+
+Avant et pendant la [[guerre de Cent Ans]], son histoire est liée à celle de l'abbaye d'[[Yerres (Essonne)|Yerres]] et à celle de [[Brunoy]]. À la suite du [[traité de Troyes]] qui livrait la [[France]] aux [[Angleterre|Anglais]], le silence tombe sur cette région.
+
+Jusqu'en [[1640]], l'église de Villecresnes était commune à [[Marolles-en-Brie (Val-de-Marne)|Marolles]] et à [[Mandres-les-Roses|Mandres]] ; à partir de cette date, elle devient uniquement consacrée à Villecresnes ; seul son clocher du {{XIIIe siècle}} reste comme témoin du passé. Le territoire de Villecresnes comprenait huit fiefs. Le plus ancien était celui de ''l'Hôtel des Jardins'', propriété des seigneurs de Villecresnes.
+
+C'est, en [[1777]], que [[Louis XVIII de France|Monsieur, comte de Provence]], frère du Roi [[Louis XVI de France|Louis XVI]], rassembla ces fiefs en devenant Seigneur de Villecresnes, de Cerçay et du Bois d'Auteuil. Pendant la Révolution le pouvoir de maire ne durait même pas un an. Ce n'est qu'en [[1848]] que Villecresnes et Cercay eurent leur ''Arbre de la Liberté''.
+[[Fichier:INCONNU - VILLECRESNES - La Gare.jpg|vignette|La [[gare de Villecresnes]], sur la [[ligne de Vincennes]], vers 1907.]]
+[[Fichier:Coulée verte LGV Interconnexion Est - Villecresnes.jpg|right|vignette|La coulée verte en dessous de laquelle passe la ligne à grande vitesse.]]
+Selon la ''[[Physiologie du goût]]'', c’est ici que [[Jean Anthelme Brillat-Savarin|Brillat Savarin]] inventa la [[cuisson à la vapeur]]<ref name="D">Dictionnaire historique des environs de Paris du docteur Ermete Pierotti</ref>.
+
+La commune a commencé à s'agrandir avec l'arrivée du [[chemin de fer]] de la [[ligne de Vincennes]] en [[1875]] ce qui entraîne l'ouverture de la première école publique ''les Merles'' durant l'année [[1907]]. Après la [[Seconde Guerre mondiale]], elle a subi la forte demande logements qu'a engendré le [[baby-boom]] et la ville s'est urbanisée en lieu et place des zones agricoles d'avant-guerre. En [[1953]], la [[gare de Villecresnes]] fut fermée (et détruite en [[1994]]).
+
+Durant les années 1980, une grande bataille eut lieu entre la municipalité et l'État au sujet de la création de la [[LGV Interconnexion Est|ligne TGV]] sur le tracé de l'ancienne ligne de Vincennes. La municipalité vit ses revendications suivies et un tunnel de {{unité|2500|mètres}}, au lieu de des {{unité|200|mètres}} prévus à l'origine, fut construit car à Villecresnes le train passait dans une vallée encaissée (comme actuellement à [[Vincennes]]) sauf au niveau de l'ancienne [[gare de Villecresnes|gare]], ce qui permit de créer une coulée verte entre le bois de la Grange et le mont Ézard.
+
+== Politique et administration ==
+[[Fichier:Mairie - Villecresnes (FR94) - 2022-05-22 - 1.jpg|vignette|Bâtiment de la mairie.]]
+=== Rattachements administratifs et électoraux ===
+Jusqu’à la loi du {{date|10 juillet 1964}}<ref>[http://www.legifrance.gouv.fr/texteconsolide/MPEAA.htm Journal Officiel, Loi n°64-707 du 10 juillet 1964 portant sur la réorganisation de la région parisienne]</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. Le redécoupage des anciens départements de la [[Seine (département)|Seine]] et de [[Seine-et-Oise]] fait que la commune appartient désormais au [[Val-de-Marne]], à la suite d'un transfert administratif effectif le {{date|1|janvier|1968}}. Elle fait également partie de l'[[arrondissement de Créteil]], et, pour l'élection des députés, de la [[troisième circonscription du Val-de-Marne]].
+
+Villecresnes dépendait depuis 1801 du [[canton de Boissy-Saint-Léger]] de Seine-et-Marne. Lors de la création du Val-de-Marne, la commune est devenue en 1967 le [[chef-lieu]] du [[canton de Villecresnes]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], elle est désormais intégrée au [[canton du Plateau briard]], dont le [[bureau centralisateur]] est à [[Boissy-Saint-Léger]]<ref name="Décret2014">{{Légifrance|url=http://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000028626311 |texte=Décret {{n°|2014}}-171 du 17 février 2014}} portant délimitation des cantons dans le département du Val-de-Marne.</ref>.
+
+=== Intercommunalité ===
+La commune était membre de la [[communauté de communes du Plateau Briard]] (CCPB), créée au {{date|1|1|2003}}.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Grand Paris Sud Est Avenir]], qui succède notamment à la CCPB<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1519868D|texte= Décret n° 2015-1664 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Créteil}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Sud Est Avenir}}
+
+=== Tendances politiques et résultats ===
+;Élections présidentielles, résultats des deuxièmes tours :
+{{Section à actualiser|avril 2007}}
+* [[Élection présidentielle française de 2002|Élection présidentielle de 2002]]<ref>[http://www.interieur.gouv.fr/a_votre_service/resultats-elections/PR2002/011/094/94075.html Résultats de l'élection présidentielle 2002 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 83,10 % pour [[Jacques Chirac]] ([[Rassemblement pour la République|RPR]]), 16,90 % pour [[Jean-Marie Le Pen]] ([[Rassemblement national|FN]]), 84,09 % de participation.
+* [[Élection présidentielle française de 2007|Élection présidentielle de 2007]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/PR2007/011/094/94075.html Résultats de l'élection présidentielle 2007 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 60,68 % pour [[Nicolas Sarkozy]] ([[Union pour un mouvement populaire|UMP]]), 39,32 % pour [[Ségolène Royal]] ([[Parti socialiste (France)|PS]]), 87,43 % de participation.
+
+; Élections législatives, résultats des deuxièmes tours :
+{{Section à actualiser|avril 2007}}
+* [[Élections législatives françaises de 2002|Élections législatives de 2002]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/LG2002/094/09407503.html Résultats de l'élection législative 2002 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 60,64 % pour Michelle Bataille ([[Union pour un mouvement populaire|UMP]]), 39,36 % pour [[Roger-Gérard Schwartzenberg]] ([[Parti radical de gauche|PRG]]), 63,08 % de participation.
+* [[Élections législatives françaises de 2007|Élections législatives de 2007]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/LG2007/094/09407503.html Résultats de l'élection législative 2007 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 57,21 % pour [[Didier Gonzales]] ([[Union pour un mouvement populaire|UMP]]), 42,79 % pour [[Roger-Gérard Schwartzenberg]] ([[Parti radical de gauche|PRG]]), 59,61 % de participation.
+
+;Élections européennes, résultats des deux meilleurs scores :
+{{Section à actualiser|2009}}
+* [[Élections européennes de 2004 en France|Élections européennes de 2004]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/eur2004/007/094/94075.html Résultats de l'élection européenne 2004 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 24,71 % pour [[Harlem Désir]] ([[Parti socialiste (France)|PS]]), 17,99 % pour [[Patrick Gaubert]] ([[Union pour un mouvement populaire|UMP]]), 45,96 % de participation.
+* [[Élections européennes de 2009 en France|Élections européennes de 2009]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/ER2009/07/011/094/094075.html Résultats de l'élection européenne 2009 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 31,51 % pour [[Michel Barnier]] ([[Union pour un mouvement populaire|UMP]]), 17,02 % pour [[Daniel Cohn-Bendit]] ([[Europe Écologie]]), 41,96 % de participation.
+
+; Élections régionales, résultats des deux meilleurs scores :
+{{Section à actualiser|2010}}
+* [[Élections régionales françaises de 2004|Élections régionales de 2004]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/reg2004/011/094/094075.html Résultats de l'élection régionale 2004 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 45,63 % pour [[Jean-François Copé]] ([[Union pour un mouvement populaire|UMP]]), 42,00 % pour [[Jean-Paul Huchon]] ([[Parti socialiste (France)|PS]]), 12,37 % pour [[Marine Le Pen]] ([[Rassemblement national|FN]]), 67,87 % de participation.
+* [[Élections régionales françaises de 2010|Élections régionales de 2010]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/RG2010/011/094/094075.html Résultats de l'élection régionale 2010 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 50,74 % pour [[Valérie Pécresse]] ([[Union pour un mouvement populaire|UMP]]), 49,26 % pour [[Jean-Paul Huchon]] ([[Parti socialiste (France)|PS]]), 51,61 % de participation.
+
+;Élections cantonales et départementales, résultats des deuxièmes tours :
+{{Section à actualiser|2008}}
+* [[Élections cantonales françaises de 2001|Élections cantonales de 2001]] données manquantes.
+* [[Élections cantonales françaises de 2008|Élections cantonales de 2008]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/CN2008/094/09426075.html Résultats de l'élection cantonale 2008 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 38,75 % pour Pierre-Jean Gravelle ([[Union pour un mouvement populaire|UMP]]), 22,52 % pour Didier Giard ([[divers droite|DVD]]), 62,12 % de participation.
+Le {{date|18 septembre 2008}}, le tribunal administratif de Melun annule le vote des 9 et {{date|16 mars 2008}} : de nombreuses enveloppes électorales envoyées aux votants avant l'élection ne contenaient ni la profession de foi, ni le bulletin de vote de l'un des candidats. Le {{date|25 janvier}} et le {{date|1 février 2009}} eurent lieu des élections cantonales partielles pour élire le conseiller général du [[canton de Villecresnes]].
+
+;Élections municipales, résultats des deuxièmes tours :
+* [[Élections municipales françaises de 2001|Élections municipales de 2001]] : données manquantes.
+* [[Élections municipales françaises de 2008|Élections municipales de 2008]]<ref>[http://elections.leparisien.fr/elections-municipales-2008/resultats-municipales-cantonales-2008/villecresnes-94440/ Résultats de l'élection municipale 2008 sur le site du Parisien.] Consulté le 09/04/2011.</ref>: 57,6 % pour Daniel Wappler ([[sans étiquette|SE]]), 42,4 % pour Pierre-Jean Gravelle ([[Union pour un mouvement populaire|UMP]]), 64,4 % de participation.
+* [[Élections municipales françaises de 2014|Élections municipales de 2014]]<ref>{{Lien web|titre = SECOND TOUR: Résultats élections municipales 2014 - Villecresnes|url = https://www.lemonde.fr/resultats-elections-municipales/villecresnes,94440/|site = lemonde.fr}}.</ref>: 54,2 % pour Gérard Guille ([[Union pour un mouvement populaire|UMP]]), 45,8 % pour Daniel Wappler ([[Divers droite]]), 60,1 % de participation.
+* [[Élections municipales de 2014 dans le Val-de-Marne|Élections municipales de 2020]]<ref>{{Article
+|auteur1=Marine Legrand
+|titre=Municipales 2020 : duel sans pitié à Villecresnes
+|sous-titre=Le maire Gérard Guille et son opposition sont à couteaux tirés en vue des élections de mars prochain
+|périodique=[[Le Parisien]], édition du Val-de-Marne |date=18/2/2020
+|lire en ligne=http://www.leparisien.fr/val-de-marne-94/municipales-2020-duel-sans-pitie-a-villecresnes-18-02-2020-8261901.php
+|consulté le=24 mai 2020}}.</ref> : 62,12 % pour Patrick Farcy (sans étiquette, soutenu par LREM, EELV et l'UDI), 39,87 % pour Gérard Guille (LR), maire sortant. 42,71 % de participation<ref>{{Lien web
+|url=http://www.leparisien.fr/val-de-marne-94/villecresnes-94440/municipales-les-resultats-du-premier-tour-a-villecresnes-16-03-2020-FMIJF3DXGVEXDCXHXNYVXPOSWA.php
+|titre=Municipales : les résultats du premier tour à Villecresnes
+|auteur=Henry Dugros de Boisseguin
+|site=leparisien.fr
+|consulté le=24 mai 2020}}.</ref>.
+* [[Élections municipales de 2026 dans le Val-de-Marne]]<ref>{{Lien web |langue=fr-FR |prénom=Par Le Parisien Le 15 mars 2026 |nom=à 23h19 |prénom2=Modifié Le 17 Mars 2026 |nom2=À 12h48 |titre=Premier tour des municipales 2026 à Villecresnes : les résultats sont publiés |url=https://www.leparisien.fr/elections/municipales/premier-tour-des-municipales-2026-a-villecresnes-les-resultats-sont-publies-15-03-2026-SLAQPZBTXJCIXLNN64QAKBHOFU.php |site=leparisien.fr |date=2026-03-15 |consulté le=2026-03-22}}</ref> : 64,53 % pour Stéphane Rabany (Divers droite), 35,47 % pour Patrick Farcy (UDI), maire sortant. 57,42 % de participation.
+
+{{Article détaillé|Élections municipales de 2014 dans le Val-de-Marne|Élections municipales de 2020 dans le Val-de-Marne}}
+
+; Élections référendaires :
+* [[Référendum sur le quinquennat présidentiel|Référendum de 2000 relatif au quinquennat présidentiel]]<ref>{{Lien web |titre=Résultats du référendum 2000 sur le |url=http://www.politiquemania.com/referendums-2000-commune-val-de-marne-94075.html |site=politiquemania.com |consulté le=3 octobre 2010}}.</ref>: 72,75 % pour le Oui, 27,25 % pour le Non, 33,91 % de participation.
+* [[Référendum français sur le traité établissant une Constitution pour l'Europe|Référendum de 2005 relatif au traité établissant une Constitution pour l'Europe]]<ref>[http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/rf2005/011/094/94075.html Résultats du référendum 2005 sur le site du ministère de l'Intérieur.] Consulté le 03/10/2010.</ref>: 50,82 % pour le Oui, 49,18 % pour le Non, 72,78 % de participation.
+
+=== Liste des maires ===
+{{article détaillé|Liste des maires de Villecresnes}}
+
+Dix maires se sont succédé depuis la [[Libération de la France]] :
+{{ÉluDébut|Titre=Liste des maires successifs}}
+{{Élu |Début=1945 |Fin=1946 |Identité=Robert Dobigny|Parti= |Qualité= }}
+
+{{Élu|Début= 1946|Fin= mars 1971|Identité=Jean-Philippe Bertrand<br><small>(1898-1974)</small>|Parti=|Qualité=Médecin}}
+
+{{Élu|Début= mars 1971 |Fin= mars 1977 |Identité=Léon Constantin<br><small>(1919-2009)</small>|Parti= [[Sans étiquette|SE]]|Qualité=}}
+
+{{Élu|Début= mars 1977 |Fin= mars 2001 
+|Identité=Pierre Gravelle<ref>{{Article|titre=L'ancien maire, Pierre Gravelle, est décédé |périodique=Le Parisien, édition du Val-de-Marne |lien périodique=Le Parisien |date=5 mars 2010 |url texte=http://www.leparisien.fr/saint-maurice-94410/l-ancien-maire-pierre-gravelle-est-decede-05-03-2010-836504.php|consulté le=3 mai 2015 }}.</ref>
+|Parti= [[Union pour la démocratie française|UDF]]-[[Parti républicain (France)|PR]]|Qualité= Directeur du service après-vente à la [[SFENA]]<br/>[[Canton de Villecresnes|Conseiller général de Villecresnes]] <small>(1994 → 2001)</small><br/>[[Conseil régional d'Île-de-France|Conseiller régional]] <small>(1986 → 1992)</small>}}
+
+{{Élu|Début= mars 2001
+|Fin= juillet 2003<ref>{{Article|titre=Xavier Pozzo di Borgo : un mandat de deux ans |périodique=Le Parisien, édition du Val-de-Marne |lien périodique=Le Parisien |date=25 juin 2003 |url texte=http://www.leparisien.fr/val-de-marne/xavier-pozzo-di-borgo-un-mandat-de-deux-ans-25-06-2003-2004196666.php|consulté le=3 mai 2015 }}.</ref>
+|Identité=Xavier Pozzo di Borgo<ref>{{Article
+|titre=Villecresnes : disparition de l’ancien maire
+ |périodique=Le Parisien, édition du Val-de-Marne |lien périodique=Le Parisien |date=24/4/2017
+ |url texte=http://www.leparisien.fr/villecresnes-94440/villecresnes-disparition-de-l-ancien-maire-24-04-2017-6885318.php|consulté le=25 avril 2017}}.</ref><br><small>(1941-2017)</small> 
+|Parti= [[Démocratie libérale (parti politique)|DL]]|Qualité= [[Maire (France)#Adjoint au maire|Adjoint au maire]] <small>(1989 → 2001)</small><br><small>Démissionnaire pour raisons personnelles</small>}}
+
+{{Élu|Début= juillet 2003<ref>{{Article |auteur=Fabienne Huger 
+|titre=Pierre-Jean Gravelle dans le fauteuil du maire 
+ |périodique=[[Le Parisien]], édition du Val-de-Marne  |date=2 juillet 2003 
+ |url texte=http://www.leparisien.fr/val-de-marne/pierre-jean-gravelle-dans-le-fauteuil-du-maire-02-07-2003-2004217505.php|consulté le=3 mai 2015 }}.</ref>
+|Fin= mars 2008 |Identité=Pierre-Jean Gravelle<br><small>(1951- )</small>|Parti= [[Union pour un mouvement populaire|UMP]]
+|Qualité= Commercial<br/>[[Canton de Villecresnes|Conseiller général de Villecresnes]] <small>(2001 → 2015)</small><br/>[[Canton du Plateau briard|Conseiller départemental du Plateau briard]] <small>(2015 → 2021)</small><br/><small>Fils de Pierre Gravelle</small>}}
+
+{{Élu|Début= mars 2008
+|Fin= mars 2014<ref>{{Article 
+|titre=Daniel Wappler (SE) raccroche les crampons à Villecresnes 
+ |périodique=[[Le Parisien]], édition du Val-de-Marne  |date=25 mars 2014 
+ |url texte=http://www.leparisien.fr/espace-premium/val-de-marne-94/daniel-wappler-se-raccroche-les-crampons-25-03-2014-3705971.php|consulté le=3 mai 2015 }}.</ref>
+|Identité=Daniel Wappler|Parti=[[Sans étiquette|SE]]|Qualité=Ancien [[Directeur des ressources humaines|DRH]] du [[Saint-Gobain|groupe Saint-Gobain]], [[Maire (France)#Adjoint au maire|adjoint au maire]] <small>(2003 → 2008)</small><br>Ancien président de la [[Communauté de communes du Plateau Briard|CC du Plateau Briard]] <small>(2006 → 2006)</small><br><small>[[Ordre national du Mérite (France)|Ordre national du Mérite]] : chevalier (1995) puis officier (2004)</small>}}
+
+{{Élu  |Début= mars 2014<ref>{{Article
+|titre=Promesse tenue ! », pérore Gérard Guille, nouveau maire (UMP) de Villecresnes, dans sa dernière lettre adressée aux habitants. L'édile se félicite d'avoir fait baisser la part de logements sociaux dans le futur projet du quartier du Bois d'Auteuil, passant de 140 à 100 logements sociaux, sur les 350 que compte le projet
+ |périodique=[[Le Parisien]], édition du Val-de-Marne |date=2 juillet 2014
+ |url texte=http://www.leparisien.fr/espace-premium/val-de-marne-94/a-villecresnes-moins-de-logements-sociaux-que-prevu-au-bois-d-auteuil-02-07-2014-3971781.php|consulté le=3 mai 2015}}.</ref> 
+|Fin=mai 2020  |Identité= Gérard Guille<br><small>(1945- )</small> |Parti= [[Union pour un mouvement populaire|UMP]] → [[Les Républicains|LR]] |Qualité= Ingénieur }}
+
+{{Élu|début=mai 2020<ref name="LP23052020">{{Article
+|auteur1=Corinne Nèves
+|titre=Val-de-Marne : Patrick Farcy élu maire de Villecresnes parmi les siens
+|sous-titre=Le conseil municipal d’installation de ce samedi s’est tenu sans les membres de l’opposition
+|périodique=[[Le Parisien]], édition du Val-deMarne |date=23/5/2020
+|lire en ligne=http://www.leparisien.fr/info-paris-ile-de-france-oise/villecresnes-patrick-farcy-elu-maire-parmi-les-siens-23-05-2020-8322195.php
+|consulté le=24 mai 2020
+}} {{Citation|Élu au premier tour avec 60,12% des suffrages}}.</ref>|fin=mars 2026|identité=Patrick Farcy<br><small>(1955- )</small>|parti=[[Divers centre|DVC]]-[[Union des démocrates et indépendants|UDI]]|qualité=Directeur des magasins Orange en Ile-de-France retraité <br>Conseiller départemental depuis 2021}}
+
+{{Élu actuel|début=mars 2026<ref>{{Article
+|titre=Municipales. Enfant du pays et M. Vide-greniers : qui est Stéphane Rabany, le nouveau maire de Villecresnes
+ |périodique=[[Actu.fr]], édition du Val-de-Marne |date=19 mars 2026
+ |url texte=https://actu.fr/ile-de-france/villecresnes_94075/municipales-enfant-du-pays-et-m-vide-greniers-qui-est-stephane-rabany-le-nouveau-maire-de-villecresnes_64006330.html|consulté le=22 mars 2026}}.</ref>|date à jour=22 mars 2026|identité=Stéphane Rabany<br><small>(1971- )</small>|parti=[[Union des démocrates et indépendants|UDI]]<ref>{{Article
+|titre=Villecresnes : un nouvel élu entre au conseil municipal |périodique=[[Le Parisien]], édition du Val-de-Marne |date=25 novembre 2015
+ |url texte=https://www.leparisien.fr/val-de-marne-94/villecresnes-94440/villecresnes-un-nouvel-elu-entre-au-conseil-municipal-25-11-2015-5311909.php|consulté le=22 mars 2026}}.</ref> → [[Divers droite|DVD]]|qualité=Ingénieur}} 
+{{ÉluFin}}
+
+=== Politique environnementale ===
+La ville bénéficie{{quand}} de deux fleurs au [[concours des villes et villages fleuris]]<ref>{{Lien web |langue=fr |titre=Les communes labellisées Site officiel du label Villes et Villages Fleuris |url=https://www.villes-et-villages-fleuris.com/les-communes-labelisees |site=villes-et-villages-fleuris.com |consulté le=2023-11-26}}.</ref>.
+
+=== Sécurité ===
+La commune dépend du commissariat de Boissy-Saint-Léger. Depuis {{date|avril 2012}}, elle dispose d'une police municipale<ref>{{Lien web|url=http://www.villecresnes.fr/blog/2012/04/03/creation-dune-police-municipale-a-villecresnes/|titre=Création d’une police municipale à Villecresnes|site=villecresnes.fr|en ligne le =3 avril 2012|consulté le=12 avril 2012}}.</ref>.
+
+=== Jumelages ===
+La commune de Villecresnes a développé deux associations de [[jumelage]], officialisées en 2011:
+* {{jumelage|Zibido San Giacomo|Italie|année=2010}} ;
+* {{jumelage|Weißenhorn|Allemagne|année=2010}}.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 48,3 %, soit en dessous de la moyenne départementale (53,5 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 19,2 % la même année, alors qu'il est de 15,4 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94075#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|5556|hommes}} pour {{Unité|6091|femmes}}, soit un taux de 52,30 % de femmes, supérieur au taux départemental (51,85 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94075#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Val-de-Marne
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=4.0 |f80=7.4
+ |h65=13.0 |f65=13.9
+ |h55=11.9 |f55=12.4
+ |h40=21.4 |f40=19.4
+ |h25=15.2 |f25=16.4
+ |h15=13.0 |f15=11.6
+ |h00=21.5 |f00=18.9
+}}
+==== Population active de 15 à 64 ans ====
+En 2022, la population âgée de 15 à 64 ans est de {{unité|7017|pesonnes}} dont {{unité|5493|actifs}}<ref name=doscom group=I>{{Lien web |langue=fr |auteur=[[INSEE|Insee]] |titre=Dossier complet de la commune |sous-titre=Villecresnes (94075)|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-94075|date=06/11/2025 |consulté le=2025-12-28}}</ref>.
+
+La répartition des actifs au sein de cette population et leurs catégories socio-professionnelles s'établissent comme suit:
+{{Type activite insee|act=72.2|cho=6.1|ret=5|ele=10.8|aut=5.9|annee=2022|float=left|ref=<ref name=doscom group=I />}}{{Groupe socioprofessionnel Insee||agr=5|art=413|cadr=1235|inter=1740|emplo=1394|ouvr=719|annee=2022|ref=<ref name=doscom group=I />|float=}}
+==== Revenus de la population ====
+En 2022, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu median par unité de consommation]] s'établit à {{unité|27830|€}} sur la commune contre {{unité|24270|€}} au niveau départemental. Le taux de pauvreté est de {{unité|8|%}} contre {{unité|17,2|%}} sur l'ensemble du département<ref name=doscom group=I />{{,}}<ref name=dosdep group=I>{{Lien web |auteur=[[INSEE|Insee]] |titre= Dossier  complet − Département du Val-de-Marne (94) |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-94 |date=06/11/2025 |consulté le=29/12/2025}}</ref>.
+
+=== Enseignement ===
+Les élèves de Villecresnes sont rattachés à l'[[Académie de Créteil (éducation)|académie de Créteil]]. Ils disposent d'une halte-garderie, trois maternelles publiques (Château, Fleurs et Réveillon) et une privée (Le Petit cours), deux écoles primaires (Merles et Mélanie Bonis) et un collège (La Guinette). Une école élémentaire sera construite au Bois d'Auteuil dans le cadre de l'aménagement du nouveau quartier, en remplacement de l'école d'Atilly.
+
+Le collège Simone-Veil à [[Mandres-les-Roses]] accueille les élèves du quartier de Cerçay, le temps que la Guinette soit refait.
+
+Il n'y a pas de lycée à Villecresnes. Il faut donc aller dans les communes limitrophes : d'après la carte scolaire, Guillaume-Budé à [[Limeil-Brévannes]] et Christophe-Colomb<ref>[http://ent.christophe-colomb.ac-creteil.fr/36392593/0/fiche___pagelibre/&RH=234&RF=ACCUEIL Christophe Colomb]</ref> à [[Sucy-en-Brie]] suivant les options choisies à l'entrée au lycée.
+
+=== Manifestations culturelles et festivités ===
+* La Fête du sport de la [[Communauté de communes du Plateau Briard|CCPB]] (30 samedi mai)
+* La Fête de Villecresnes (dernier week-end de juin)
+* Le forum des associations ({{1er|samedi}} de septembre)
+* La brocante - Le vide-greniers<ref>{{Lien web|titre=Vide-greniers Villecresnes|url=http://vide-greniers.acsfv.fr/home|site=vide-greniers.acsfv.fr|consulté le=2020-07-21|brisé le = 2024-02-15}}.</ref> (1er dimanche de septembre)
+* Le Salon d'Automne de Villecresnes avec plus de 90 exposants : artisans, artistes créateurs, peintres, sculpteurs, gastronomie (dernier week-end de novembre).
+* Les Rencontres Artistiques de Villecresnes<ref>{{Lien web|titre=Concours des Rencontres Artistiques 2020 - Concours et Rencontres Artistiques de Villecresnes|url=https://sites.google.com/site/concoursvillecresnes/concours-des-rencontres-artistiques-2020|site=sites.google.com|consulté le=2020-07-21}}.</ref> qui rassemblent chaque année des peintres, des sculpteurs et des photographes autour de six grands concours.
+
+=== Santé ===
+Une clinique spécialisée dans le traitement des pathologies liées au surpoids se trouve dans la ville.
+
+=== Sports ===
+Trois centres sportifs sont ancrés dans la ville : l'ancien complexe ASPTT (stade avec piste d'athlétisme, 3 terrains de football, piscine, 8 courts de tennis), le stade Gilbert-Vandar (2 terrains de football), et le gymnase Didier-Pironi (gymnase, dojo, terrain de rugby).
+* Ancien complexe ASPTT Paris :
+** Football
+** Natation
+** Tennis
+** Athlétisme
+** Fitness
+* Rugby Club du Plateau Briard
+* Football
+* Volley-ball
+* Handball
+* Basket
+* Pétanque
+* Équitation
+* Dressage de chiens
+* Bridge
+* Tarot
+* Tir à l'arc
+* Foulée villecrenoise :
+** Marche à pied
+** Course à pied
+* Tennis de Table
+* Gymnastique
+* Trampoline
+* Danse
+* Judo, jujitsu, lutte, remise en forme, yoga
+* Vélo sportif villecresnois
+* Badminton
+
+Un centre naturiste, le club gymnique de France (CGF), est implanté depuis 1930 sur la commune dans un espace boisé clôturé.
+
+Il existe également un club de danse, le VAC, proposant :
+* Flamenco
+* Aérobic
+* Danse Classique
+* Modern Jazz
+* Danse Bout d'chous (pour les plus petits)
+
+=== Lieux de culte ===
+L'[[Église Notre-Dame de Villecresnes|Église Notre-Dame]] fut construite au {{s-|XI}}, en partie refaite au {{s-|XVIII}} et le clocher fut refait en [[2004]]. La Maison de Retraite Saint-Pierre accueille une chapelle.
+
+=== Médias ===
+L'[[hebdomadaire]] ''[[Le Parisien]]'' relate les informations locales. La commune est en outre dans le bassin d'émission des [[Chaîne de télévision|chaînes de télévision]] [[France 3 Paris Île-de-France Centre]] et [[IDF1]].
+
+Le journal mensuel de la commune s'appelle ''Villecresnes le Mag, ''et résume toutes les nouveautés concernant la ville :
+* Economiques,
+* Sportives
+* Culturelles, etc.
+
+== Économie ==
+Du [[Moyen Âge]] au début du {{XVIIIe siècle}}, l'activité principale fut l'agriculture pour alimenter [[Paris]] en produits frais. Au cours du {{XIXe siècle}}, l'activité principale fut le vignoble mais déclina avant l'arrivée du [[Ligne de Vincennes|train]] à cause du [[phylloxéra]]. Les deux activités qui ont remplacé le vin sont la production de bois de chauffage pour Paris et la production de roses qui donna une importance à la commune et aujourd'hui les communes limitrophes et Villecresnes sont le troisième producteur de roses en [[France]]. Avec le [[baby-boom]], la forte demande en logements a fait reculer l'activité agricole (il ne reste plus que 20 ha de culture sur les 300 ha d'avant guerre) et au {{XXe siècle}} l'économie principale est le tertiaire comme le centre de la Poste entre Villecresnes et [[Mandres-les-Roses]] ou les ateliers Beaumont près d'[[Yerres (Essonne)|Yerres]].
+
+=== Emplois, revenus et niveau de vie ===
+<center>
+{| class="wikitable" style="font-size:90%;width:90%;border:0px;text-align:center;line-height:100%;"
+| colspan="9" style="text-align:center;font-size:110%;"|'''Répartition des emplois par [[Professions et catégories socioprofessionnelles en France|catégories socioprofessionnelles]] en 2007.'''
+|-
+! style="background: #ddffdd; color:#000000;" width="100" |&nbsp;
+! style="background: #ddffdd; color:#000000;" |Agriculteurs
+! style="background: #ddffdd; color:#000000;" |Artisans, commerçants,<br />chefs d'entreprise
+! style="background: #ddffdd; color:#000000;" |Cadres et professions<br />intellectuelles supérieures
+! style="background: #ddffdd; color:#000000;" |Professions<br />intermédiaires
+! style="background: #ddffdd; color:#000000;" |Employés
+! style="background: #ddffdd; color:#000000;" |Ouvriers
+! style="background: #ddffdd; color:#000000;" |Retraités
+! style="background: #ddffdd; color:#000000;" |Sans activité professionnelle
+|-
+! style="background: #ddffdd; color:#000000;" |Villecresnes
+| style="background: color:#000000;" | 0,1 %
+| style="background: color:#000000;" | 4,0 %
+| style="background: color:#000000;" | 12,6 %
+| style="background: color:#000000;" | 18,6 %
+| style="background: color:#000000;" | 18,3 %
+| style="background: color:#000000;" | 7,8 %
+| style="background: color:#000000;" | 24,2 %
+| style="background: color:#000000;" | 14,4 %
+|-
+! style="background: #ddffdd; color:#000000;" |Val-de-Marne
+| style="background: color:#000000;" | 0,0 %
+| style="background: color:#000000;" | 2,9 %
+| style="background: color:#000000;" | 13,8 %
+| style="background: color:#000000;" | 16,8 %
+| style="background: color:#000000;" | 19,3 %
+| style="background: color:#000000;" | 9,9 %
+| style="background: color:#000000;" | 19,8 %
+| style="background: color:#000000;" | 17,6 %
+|-
+! style="background: #ddffdd; color:#000000;" height="16;" |Moyenne nationale
+| style="background: color: black;" | 1,1 %
+| style="background: color: black;" | 3,2 %
+| style="background: color: black;" | 8,3 %
+| style="background: color: black;" | 13,6 %
+| style="background: color: black;" | 16,7 %
+| style="background: color: black;" | 13,8 %
+| style="background: color: black;" | 25,3 %
+| style="background: color: black;" | 17,9 %
+|-
+| colspan="9" style="text-align:center;font-size:90%;"|Sources : [[Insee]]<ref>[http://www.recensement.insee.fr/chiffresCles.action?codeMessage=5&zoneSearchField=VILLECRESNES&codeZone=94075-COM&idTheme=3&rechercher=Rechercher Rapport statistique communal sur le site de l'Insee.] Consulté le 03/10/2010.</ref>{{,}}<ref>[http://www.recensement.insee.fr/chiffresCles.action?codeMessage=5&zoneSearchField=VAL+DE+MARNE&codeZone=94-DEP&idTheme=3&rechercher=Rechercher Rapport statistique du Val-de-Marne sur le site de l'Insee.] Consulté le 03/10/2010.</ref>{{,}}<ref>{{lien brisé|url=http://www.recensement.insee.fr/chiffresCles.action?codeMessage=5&zoneSearchField=FRANCE&codeZone=1-FE&idTheme=3&rechercher=Rechercher|titre=Rapport statistique national sur le site de l'Insee. }} Consulté le 03/10/2009.</ref>
+|}
+</center>
+{{…}}
+
+== Culture locale et patrimoine ==
+=== Patrimoine environnemental ===
+Les espaces verts autour et dans Villecresnes ainsi que les passages des anciennes grandes propriétés permettent une visite de la commune dans son ensemble.
+
+=== Patrimoine architectural ===
+Les lieux touristiques sont la mairie ({{XVIIIe siècle}}), l'auvent de l'école des Merles ([[1907]]), le château de Villecresnes autrefois Hôtel des Jardins, puis Château Richerand ({{s2|XVII|XVIII}}) qui accueille le Club Arc en Ciel et les Ateliers du Réveillon, le Fief, ancien Hôtel Desmarais ([[1880]]) qui accueille le conservatoire de musique et Château-Gaillard ({{XVIIIe siècle}}) qui accueille la bibliothèque. Il ne reste plus que le pigeonnier de l'ancien château de Cerçay ({{s2|XVIII|XIX}}) ainsi que les écuries. Le tombeau de [[Gustave Larroumet]] et les halles du marché (jeudi et dimanche matin) sont les autres lieux touristiques.
+
+=== Équipements culturels ===
+La ville est équipée d'une bibliothèque, située dans le Château Gaillard. Elle possède aussi un ludothèque municipale, installée dans le quartier du bois d'Auteuil, proposant près de 2000 jeux qui peuvent être empruntés sous réserve d'adhésion. La ludothèque propose aussi des animations thématiques<ref>{{lien web |titre=Ludothèque |url=https://www.villecresnes.fr/culture-sports-loisirs/ludotheque/ |site=Ville de Villecresnes / Villecresnes est une commune de 10 516 habitants située à la frontière des départements du Val-de-Marne, de la Seine-et-Marne et de l’Essonne en Ile-de-France. |date=15-12-2011 |consulté le=09-04-2023|brisé le = 2024-02-15}}.</ref>.
+Le conservatoire de Villecresnes enseigne musique et théâtre.
+
+Le centre culturel Le Fief, l'Orangerie du Château ainsi que la Salle polyvalente accueillent des expositions, des spectacles et des concerts. La mairie dispose également d'une salle polyvalente dans laquelle sont organisés divers événements.
+
+Le terrain de rugby, les différents terrains de football et les stades. Le gymnase Didier Pironi ou se passe divers événements (carnaval rencontre sportives...) et le stade de l'ASPTT qui accueille le feu d'artifice des concerts entre autres.
+
+En Septembre 2022, le site de la commune référençait près de 60 associations dans divers secteurs d'activité (sport, patrimoine, solidarité, vie scolaire{{etc.}})<ref>{{lien web |titre=Toutes les associations |url=https://www.villecresnes.fr/blog/associations/toutes/ |site=villecresnes.fr |consulté le=09-04-2023|brisé le = 2024-02-15}}.</ref>
+
+=== Personnalités liées à la commune ===
+<!-- liste par ordre chronologique d'année de naissance -->
+Différents [[Personnage public|personnages publics]] sont nés, morts ou ont vécu à Villecresnes :
+* [[Alexandre Pierre Julienne de Bélair]] (1747-1819), [[militaire]] [[France|français]] du {{XVIIIe siècle}}.
+*[[François-Nicolas-Vincent Campenon]] (1772-1843), inhumé à Villecresnes. Poète et traducteur français. Premier membre guadeloupéen de l'Académie française.
+* [[Anthelme Richerand]] (1779-1840), inhumé à Villecresnes où il avait acquis une propriété. Professeur à l'[[École de médecine de Paris]], [[chirurgien]] en chef à l'[[Hôpital Saint Louis]] de Paris, membre de l'[[Académie nationale de médecine|Académie de médecine]], chirurgien consultant des rois [[Louis XVIII]] et [[Charles X]] qui lui conféra pour services rendus à la science le titre de [[Baron (noblesse)|baron]] en 1829. Son deuxième fils (Magloire) fut maire de Villecresnes comme indiqué de 1871 à 1912. Un boulevard et une impasse de la commune portent le nom de Richerand.
+* [[Eugène Rouher]] (1814-1844), ministre sous [[Napoléon III]], il est l'un des propriétaires du Château de Cerçay.
+* [[Alphonse-Alexandre Arson]] (1822-1895), sculpteur français mort dans la commune.
+* [[Gustave Larroumet]] (1852-1903), inhumé à Villecresnes, directeur des Beaux-Arts.
+* [[Basile Lemeunier]] (1852-1922), peintre portraitiste né à Antoigny (Orne) inscrit à l'École des Beaux-Arts de Paris ami d'[[Édouard Detaille]], a vécu et est inhumé à Villecresnes{{Référence nécessaire}}.
+* [[James Marson]] (1926-2017), homme politique français,
+* [[Pierre Vassiliu]]  (1937-2014), chanteur français.
+* [[Didier Pironi]], né en 1952, pilote de F1, mort au cours d'une course de bateaux [[offshore]] en [[Angleterre]] en 1987. Le gymnase et le stade de [[rugby à XV|rugby]] portent son nom depuis 1989.
+* [[Frédéric Pietruszka]], né en 1954 à Villecresnes, escrimeur, médaillé olympique.
+* [[Alexandra Lamy]], née en 1971 à Villecresnes, comédienne française.
+* [[Séverine de la Croix]] (1985-...), écrivain, auteur de littérature jeunesse, scénariste de bande dessinée.
+* [[Nina Roberts]], née le 8 septembre 1981, ancienne actrice française.
+
+=== Héraldique, logotype et devise ===
+{{Blason commune
+|commune             = Villecresnes
+|image               = Blason Villecresnes 94.svg
+|blasonnement        = De gueules aux trois huttes de gaulois d'argent, chaussé parti d'azur semé d'abeilles d'or et d'azur semé de rose d'or.
+|explications        = {{armes fautives|gueules sur azur}}<br/>
+Les huttes parce que l'emplacement était occupé par des [[Peuples gaulois|Gaulois]], les abeilles pour le [[Louis-Alexandre Berthier|maréchal d'Empire Berthier]] (qui a possédé le [[Château de Grosbois|domaine de Grosbois]]), les roses qui étaient la principale culture du village.
+|alias_image         = LOGO Villecresnes 1989 2009.jpg
+|alias_blasonnement = Logotype.
+|alias_taille_image  = 150
+|alias_explications  = Le logo, réalisé en [[1989]], présente une image d'avenir par rapport au blason créé en [[1974]]. Il présente une image d'avenir, plus dynamique, volontaire, reconnue, afin que son empreinte marque les esprits, consciemment ou non, en l'associant à une entreprise, celle pour laquelle vous avé élu votre conseil municipal : ''Garder à Villecresnes son caractère champêtre dans un cadre où il fait bon vivre''.
+* Le grand "V" bleu de France, solidement planté dans le sol, évoque la pérennité de la commune tout au long des siècles, ouverte sur l'avenir.
+* L'ombre verte du grand "V" suggère le passé agricole de Villecresnes et son cadre naturel actuel.
+* En point d'orgue, la présence apaisante d'une onde bleue rappelle le passage sur les terres de la commune du merveilleux ruisseau si plaisant nommé "Réveillon" et son environnement calme.
+}}
+
+== Pour approfondir ==
+=== Bibliographie ===
+* "Histoire d'un village Villecresnes" (1903) Monographie de François Boëte, instituteur à Villecresnes (Ed. Res Universis Paris - 1993).
+{{…}}
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes du Val-de-Marne]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Autres projets| commons= Category:Villecresnes| commons titre= Villecresnes| | wiktionary= Villecresnes}}
+{{liens}}
+* {{Lien web |titre=Site de la mairie de Villecresnes |url=http://www.villecresnes.fr |site=Mairie de Villecresnes |date=22-01-2014}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Aire urbaine de Paris|Villes du Val de Marne}}
+{{Portail|Val-de-Marne|communes de France}}
+
+[[Catégorie:Villecresnes|*]]
+[[Catégorie:Commune dans le Val-de-Marne]]
+[[Catégorie:Forum métropolitain du Grand Paris]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
