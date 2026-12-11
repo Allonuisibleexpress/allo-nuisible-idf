@@ -1,0 +1,894 @@
+{{Voir homonyme|Sèvre}}
+{{Infobox Commune de France
+ | nom                      = Sèvres
+ | image                    = Hôtel Ville - Sèvres (FR92) - 2021-02-21 - 2.jpg
+ | légende                  = La mairie.
+ | blason                   = Blason Sèvres 92.svg
+ | légende blason           = Sèvres#Héraldique, logotype et devise
+ | drapeau                  = Logo Sèvres.svg
+ | région                   = [[Île-de-France]]
+ | département              = [[Hauts-de-Seine]]
+ | arrondissement           = [[Arrondissement de Boulogne-Billancourt|Boulogne-Billancourt]]
+ | canton                   = [[Canton de Boulogne-Billancourt-2]]
+ | circonscription législative = [[Huitième circonscription des Hauts-de-Seine|Huitième circonscription]]
+ | insee                    = 92072
+ | cp                       = 92310
+ | maire                    = Grégoire de La Roncière 
+ | mandat maire             = [[Élections municipales de 2020 dans les Hauts-de-Seine|2020]]-2026
+ | intercomm                = [[Métropole du Grand Paris]]<br>[[Établissement public territorial Grand Paris Seine Ouest|EPT Grand Paris Seine Ouest]]
+ | longitude                = 2.21166666667
+ | latitude                 = 48.8238888889
+ | alt mini                 = 27
+ | alt maxi                 = 171
+ | superficie               = 3.91
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | gentilé                  = Sévrien, Sévrienne
+ | siteweb                  = [https://www.sevres.fr/ sevres.fr]
+ | géoloc-département       = Hauts-de-Seine/Île-de-France
+}}
+
+'''Sèvres''' (<small>prononciation :</small> {{API|/sɛvʁ/}} {{Prononciation|Fr-Paris--Sèvres.ogg}}) est une [[commune (France)|commune française]] du [[département français|département]] des [[Hauts-de-Seine]] en [[Région française|région]] [[Île-de-France]]. Elle est limitrophe des communes de [[Chaville]], [[Boulogne-Billancourt]] (dont elle est séparée par la Seine), [[Meudon]], [[Ville-d'Avray]] et [[Saint-Cloud]]. Elle est située en bordure et sur la rive gauche de la [[Seine]]. La commune de Sèvres résulte d'un peuplement progressif au fil des siècles mais prend forme surtout à partir de la fondation du [[château de Versailles]], qui ouvre un axe Versailles-Paris profitable à la commune.
+== Géographie ==
+{{Carte communes limitrophes|zoom=11}}
+{{images
+ | image1=Sèvres map.svg
+ | légende1={{centrer|Vue de la commune de '''Sèvres''' en rouge sur la carte de Paris et de la Petite Couronne.}}
+ | image2=Sèvres limite communale.jpg
+ | légende2={{centrer|Carte de la commune de '''Sèvres''' dans son environnement géographique.}}
+ | position                    =centre
+|hauteur=200
+}}
+=== Localisation ===
+[[Fichier:SEVRES - L'Embarcadaire.jpg|vignette|gauche|Berges de la [[Seine]] au début du {{s-|XX}}. À cette époque, le fleuve était un axe de transport important, et des [[Voguéo|navettes fluviales]], dont on voit ici l'embarcadère, assuraient le transport des passagers vers [[Paris]].]]
+Sèvres est une commune de la banlieue ouest de [[Paris]] sur la rive gauche de la Seine, située à {{nobr|12 kilomètres}} à l'ouest de la [[cathédrale Notre-Dame de Paris]], [[point zéro des routes de France]].
+
+Elle est localisée à {{nobr|10 kilomètres}} au sud de [[Nanterre]], préfecture des [[Hauts-de-Seine]], à {{nobr|2 kilomètres}} au sud-ouest de [[Boulogne-Billancourt]] la sous-préfecture et à {{nobr|5 kilomètres}} à l'ouest du [[quai d'Issy-les-Moulineaux]] ([[15e arrondissement de Paris]]).
+
+{{Localisation ville
+| ville = Sèvres
+|nord = [[Saint-Cloud]], ''[[parc de Saint-Cloud]]''
+|nord-est = ''[[Seine]]'', [[Boulogne-Billancourt]]
+|est = [[Meudon]]
+|sud-est = [[Meudon]], ''[[forêt de Meudon]]''
+|sud = [[Chaville]]
+|sud-ouest = ''[[forêt de Fausses-Reposes]]''
+|ouest = [[Ville-d'Avray]]
+|nord-ouest = [[Ville-d'Avray]], [[Saint-Cloud]]
+}}
+
+=== Géologie et relief ===
+La superficie de la commune est de {{nobr|391 hectares}} ; l'altitude varie de {{unité|27|à=171|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>.
+
+Des travaux effectués à Sèvres, notamment pour la construction de la voie express, ont permis de mettre au jour dans différentes couches géologiques des fossiles très intéressants. Par exemple, dans la craie, on trouva des sortes d'oursins, des rostres de bélemnites, des rhynchonelles, des huîtres ; dans le calcaire grossier, des nautiles<ref name="DEC76" />.
+
+=== Hydrographie ===
+* La [[Seine]] ;
+* Le [[ru de Marivel]] qui se jette dans la Seine à {{unité|80|m}} en amont de l’ancien [[pont de Sèvres]] et {{unité|10|m}} à l’amont de l’actuel pont<ref>{{Lien web |titre=Histoire du ru de Marivel |url=http://www.etaso.fr/page1.php?id_chapitre=41 |site=etaso.fr |brisé le=30 octobre 2026 |archive-url=https://web.archive.org/web/20160610013850/http://www.etaso.fr:80/page1.php?id_chapitre=41 |archive-date=10 juin 2016}}.</ref>.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue=fr |auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky |titre=Les types de climats en France, une construction spatiale |périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |éditeur=CNRS-UMR Géographie-cités 8504 |numéro=501 |date=18 juin 2010 |issn=1278-3366 |lire en ligne=http://journals.openedition.org/cybergeo/23155 |consulté le=28 décembre 2023 |doi=10.4000/cybergeo.23155}}.</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.5| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|14.8| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|655 mm}}, avec {{Unité|11.2|jours}} de précipitations en janvier et {{Unité|7.9|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Toussus-le-Noble]] à {{Unité|11|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Sèvres,Hauts-de-Seine/toussus-le-noble,Yvelines |titre=Orthodromie entre Sèvres et Toussus-le-Noble |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.5| °C }} et le cumul annuel moyen de précipitations est de {{Unité|677.0|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}</ref>.
+
+=== Voies de communication et transports ===
+[[Fichier:EM_4039_-_SEVRES_-_La_Grande_Rue.JPG|vignette|La RN 10 à Sèvres, au début du {{s-|xx}}.]]
+==== Voies routières ====
+Sèvres est traversée de part en part par la RD 910 (ancienne [[Route nationale 10 (France métropolitaine)|RN 10]], avenue de l'Europe, [[Grande-Rue (Sèvres)|Grande Rue]]), axe structurant reliant la commune à [[Boulogne-Billancourt]] au nord et à [[Chaville]] au sud.<br>
+La commune constitue également le point de départ de la [[route nationale 118|RN 118]], au niveau du [[Pont de Sèvres]]. Cette voie rapide assure les liaisons vers les autoroutes [[Autoroute A10 (France)|A10]], [[Autoroute A86 (France)|A86]], la [[vallée de Chevreuse]] ainsi que les pôles d'activités de [[Vélizy-Villacoublay]] et [[Paris-Saclay]].<br>
+Sèvres est enfin longée par la RD 7, qui longe la [[Seine]] sur sa [[rive gauche (Paris)|rive gauche]].
+
+==== Transports en commun ====
+===== Desserte ferroviaire =====
+Sèvres bénéficie d'une desserte ferroviaire et lourde diversifiée, rare à l'échelle communale :
+* la [[ligne N du Transilien]] ([[ligne de Paris-Montparnasse à Brest]]) via la [[gare de Sèvres-Rive-Gauche]], reliant [[Paris-Montparnasse]] et l'ouest francilien ;
+* les [[ligne L du Transilien|lignes L]] et [[ligne U du Transilien|U du Transilien]] ([[ligne de Paris-Saint-Lazare à Versailles-Rive-Droite]]) via la [[gare de Sèvres - Ville-d'Avray]], offrant des liaisons directes vers [[Paris-Saint-Lazare]], [[La Défense]] et [[Versailles]] ainsi que [[Saint-Quentin-en-Yvelines]] ;
+* le [[ligne 2 du tramway d'Île-de-France|ligne 2 du tramway]], longeant la Seine et desservant les stations [[Gare de Bellevue-Funiculaire|Brimborion]] et [[Gare du Pont de Sèvres|Musée de Sèvres]], reliant la [[Porte de Versailles (métro de Paris)|Porte de Versailles]] au [[Pont de Bezons]] ;
+* la [[ligne 9 du métro de Paris]], dont le terminus [[Pont de Sèvres (métro de Paris)|Pont de Sèvres]] est situé sur la rive opposée de la Seine à Boulogne-Billancourt, future station de correspondance avec la [[ligne 15 du métro de Paris|ligne 15 du métro]] du [[Grand Paris Express]].
+<gallery mode="packed">
+Sèvres-Rive-Gauche_-_quais_01.jpg|Sèvres-Rive-Gauche, réseau Montparnasse.
+Gare_de_Sèvres_-_Ville-d'Avray_03.jpg|Sèvres - Ville-d'Avray, réseau Saint-Lazare.
+Station_Musée_de_Sèvres_IMG_9807.jpg|Musée de Sèvres, tram T2.
+</gallery>
+
+===== Bus =====
+La commune est desservie par plusieurs réseaux de bus :
+* deux lignes du [[réseau de bus Rive Gauche]] (169 et 171), reliant notamment le pont de Sèvres, [[Versailles]], [[Meudon]] et [[Clamart]];
+* une ligne du [[réseau de bus La Défense - Saint Cloud]] (426), reliant le pont de Sèvres à la [[Gare de La Celle-Saint-Cloud]] ;
+* une ligne du [[réseau de bus Croix du Sud]] (179), reliant le pont de Sèvres à la [[gare de Robinson]] ;
+* deux lignes intercommunales du [[Lignes de bus Grand Paris Seine Ouest|réseau de bus Grand Paris Seine Ouest]] (GPSO et 469) ;
+La desserte nocturne est assurée par les lignes [[Noctilien]] (N61 et N161).
+Un service de transport à la demande, « L'Autre Bus », est proposé aux personnes à mobilité réduite.
+
+==== Circulations douces ====
+La structure viaire de Sèvres concentre le trafic de transit sur un axe principal, permettant de préserver les voies secondaires à vocation résidentielle. Dès 2007<ref>
+{{Lien web|url=http://www.ville-sevres.fr/e_upload/pdf/PADD2007.pdf|titre=PADD, {{p.|23}}|date={{date|10|mai|2007}}|site=site de la mairie de Sèvres|consulté le=8 septembre 2009|brisé le = 2023-12-03}}.</ref>, la commune a engagé une réflexion visant à améliorer le partage de l'espace public en faveur des déplacements doux et des transports en commun.
+
+Depuis les années 2010, la commune a poursuivi et renforcé sa politique en faveur du vélo. Elle a progressivement développé les aménagements cyclables, notamment par la généralisation des doubles sens cyclables, l'installation de nombreux arceaux de stationnement, la création de [[sas vélo]]s aux carrefours à feux et la mise en place d'équipements dédiés (stations de gonflage, goulottes dans les escaliers). La ville dispose également de stations [[Vélib']] et d'un parking vélo sécurisé Véligo à la gare de Sèvres – Ville-d'Avray, et a soutenu l'acquisition de vélos à assistance électrique par des aides financières municipales<ref>{{Lien web |titre= Vélo à Sèvres |url=https://www.sevres.fr/dossiers/le-velo-a-sevres/ |site=www.sevres.fr |consulté le=2026-01-19}}</ref>.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Sèvres est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|92072|sevres|Sèvres}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+L’[[Institut national de la statistique et des études économiques|Insee]] découpe la commune en dix [[îlots regroupés pour l'information statistique]]<ref>
+{{Lien web|url=https://www.insee.fr/fr/methodes/zonages/iris/cartes/carte_iris_92072.pdf|titre=Plan d'assemblage Grands Quartiers - IRIS 2000 – Sèvres|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]|consulté le= 28 février 2011}}.</ref>.
+
+La commune de Sèvres comprend 16 quartiers, dont les intitulés sont<ref>{{Lien web |titre=Les quartiers de Sèvres |url=http://www.ville-sevres.fr/ewb_pages/q/quartiers_sevres.php?page41_int=1#result |site=site de la mairie de Sèvres |consulté le=8 septembre 2009 |brisé le=2023-12-03 |archive-url=https://web.archive.org/web/20140803005501/http://www.ville-sevres.fr/ewb_pages/q/quartiers_sevres.php?page41_int=1 |archive-date=3 août 2014}}.</ref> :
+* 1 - Bruyères - Acacias - Fonceaux
+* 2 - Bruyères - Postillons - Jaurès
+* 3 - Val des Bruyères - Allard
+* 4 - Ernest-Renan
+* 5 - Châtaigneraie
+* 6 - Beau Site - Pommerets
+* 7 - Binelles
+* 8 - Manufacture - Brimborion
+* 9 - SEL - Division-Leclerc
+* 10 - Europe - Pierre-Midrin
+* 11 - Médiathèque - 11-Novembre
+* 12 - Danton - Gabriel-Péri
+* 13 - Monesse
+* 14 - Croix-Bosset
+* 15 - Brancas - Fontenelles
+* 16 - Brancas - Beauregard
+
+{| class="wikitable centre"
+|+'''Occupation des sols en 2003'''
+|-----
+! Type d'occupation
+! Pourcentage
+! Superficie<br /> <small>(en hectares)</small>
+|-----
+| align="left" |Espace urbain construit
+| align="right" |62,70 %
+| align="right" |243,19
+|-----
+| align="left" |Espace urbain non construit
+| align="right" |13,46 %
+| align="right" |52,21
+|-----
+| align="left" |Espace rural
+| align="right" |23,83 %
+| align="right" |92,44
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/amfphp/services/visiaurif/scripts/lite.php?idx=687&layer=ficheCommunale&function=drawMos11_2003 Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 8 septembre 2009</ref>
+|}
+
+=== Logement ===
+Dans le projet d’aménagement et de développement durable (PADD) approuvé le {{date|10 mai 2007}}<ref>
+{{Lien web|url=http://www.ville-sevres.fr/e_upload/pdf/PADD2007.pdf|titre=PADD, {{p.}}6|date={{date|10|mai|2007}}|site=site de la mairie de Sèvres|consulté le=8 septembre 2009|brisé le = 2023-12-03}}.</ref>, la commune affiche l’ambition de maintenir sa population aux environs de sa situation de début 2005. Il s’agit d’une volonté d’offrir à chaque ménage habitant la commune, l’opportunité de vivre et évoluer à Sèvres, et d’un enjeu de préservation de son tissu d’équipements et de commerces locaux. Les études menées dans le cadre du P.L.H. montrent qu’à l’horizon 2015, ceci impliquerait la construction d’environ 40 logements par an (en tenant compte de la transformation du parc ancien, de la réduction de la vacance et du desserrement de la taille des ménages) pour maintenir la population communale.
+
+En 2005, la commune comptait 24,5 % de logements sociaux. Ces logements sont en grande partie implantés le long de la RD 910, autour du centre-ville. La commune affiche la volonté de préserver cette [[Mixité sociale en France|mixité sociale]] en garantissant une diversité des statuts de logements dans le cadre des opérations futures de construction. À ce titre, elle affiche la volonté de maintenir son parc de logement social autour de 25 % du parc total de résidences principales. Par ailleurs, le parc locatif privé a connu une baisse entre 1990 et 1999. Un effort en faveur de ce type de logements sera recherché toujours dans l’optique de maintenir la diversité des profils d’habitants. Certains secteurs de la ville étant faiblement pourvus en logements sociaux, le développement de ce type de logement devra permettre un meilleur équilibre à l’échelle de la commune<ref>{{Lien web|url=http://www.ville-sevres.fr/e_upload/pdf/PADD2007.pdf|titre=PADD, {{p.}}7 |date= {{date|10|mai|2007}}|site=site de la mairie de Sèvres|consulté le= 8 septembre 2009 |brisé le = 2023-12-03}}.</ref>.
+
+=== Projets d'aménagements ===
+Les principaux projets d'aménagements concernent :
+* la reconstruction de l'école Croix-Bosset<ref>{{Lien web |titre=Urbanisme |url=http://www.ville-sevres.fr/ewb_pages/u/urbanisme.php |site=site de la mairie de Sèvres |consulté le=8 septembre 2009 |brisé le=2023-12-03 |archive-url=https://web.archive.org/web/20071223115946/http://www.ville-sevres.fr:80/ewb_pages/u/urbanisme.php |archive-date=23 décembre 2007}}.</ref> (achevée en 2011) ;
+* le développement des liens entre les berges de Seine, la ville et les parcs boisés par des ouvertures piétonnes destinées à développer une trame de liaisons douces est/ouest (liaisons parc de Saint-Cloud/île Monsieur, entre le parc de Brimborion et la station de tramway Brimborion, le long de la Seine, projet d’aménagement de l’entrée de Sèvres et des abords du musée de la Manufacture par la création d’un cheminement piéton/vélos le long de la [[Grande-Rue (Sèvres)|Grande-Rue]], derrière le mur d’enceinte du musée)<ref name="sevres-PADD2007-16" />.
+* Aménagement de l'Ile Monsieur pour l'accès de la future gare de la ligne 15 du Grand Paris.
+
+== Toponymie ==
+Le nom de la localité est attesté sous la forme ''Savara''<ref name="Dauzat">[[Albert Dauzat]], ''Les noms de lieux'', Paris, 1926, {{p.|197}}.</ref> au {{s-|VI}}<ref name="Cocheris">Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>. Puis sous les formes ''Villa Savara'' au {{s-|VI}}<ref name="Roblin p273" />, ''Saura'' ou  ''Savra'' en 873<ref name=":0" />, ''Saure''{{quand}}, ''Saevara'' au {{s-|XI}}<ref name="Roblin p273">[[Michel Roblin]], ''Le terroir de Paris aux époques gallo-romaine et franque. Peuplement et défrichement dans la Civitas des Parisii (Seine, Seine-et-Oise)'', Picard, 1971 (seconde édition), p. 273</ref>, ''Sevra'' en 1182<ref name=":0" />, ''Severa'', ''Sepera'' et ''Separa'' au {{s-|XIII}}<ref name="Cocheris" />, ''Sièvre''{{quand}}, ''Saives''{{quand}}, ''Sèvre-en-France-lez-Paris'' à partir du {{S-|XIV}}, avant ''Sèvres''{{quand}}<ref name="DEC76">Jean-Michel Dechambre, ''Découvrir les Hauts-de-Seine'', éditions Horvath, 1980, {{p.}}76</ref>.
+
+Sèvres a pris le nom de la rivière qui la traversait<ref name="Dauzat"/>, il s'agit d'un type de transfert d'un [[Hydronymie|hydronyme]] à un toponyme relativement fréquent. C'était plus précisément le nom du ruisseau qui suivait la vallée de [[Viroflay]], [[Chaville]], Sèvres<ref name="Roblin p273"/>.
+
+[[Albert Dauzat]] considère cet hydronyme comme pré-celtique<ref name="Dauzat"/>, c'est-à-dire de langue et de signification inconnue. Sèvres comprend les radicaux ''sav-, sab-'', pour [[Ernest Nègre]], *Sab signifie ''liquide, suc, jus et sève''<ref name=":0" /> ou  ''sam-''. Ces radicaux sont souvent utilisés en hydronymie<ref name="Roblin p273" />.
+
+La racine est la même pour la [[Sèvre Nantaise]] et la [[Sèvre niortaise|Sèvre Niortaise]] qui ont donné son nom au département des [[Deux-Sèvres]]<ref name=":0">{{Ouvrage|langue=fr|prénom1=Ernest|nom1=Nègre|titre=Toponymie générale de la France|éditeur=Librairie Droz|date=1990|isbn=978-2-600-02883-7|lire en ligne=https://books.google.fr/books?id=rsNpi7IVulEC&newbks=1&newbks_redir=0&lpg=PA42&dq=s%C3%A8vre%20Toponymie%20g%C3%A9n%C3%A9rale%20de%20la%20France&hl=fr&pg=PA42#v=onepage&q=s%C3%A8vre%20Toponymie%20g%C3%A9n%C3%A9rale%20de%20la%20France&f=false|page=42, notice 1064|consulté le=2023-08-26}}</ref>.
+
+La [[rue de Sèvres]], importante artère de la rive gauche parisienne, est dénommée ainsi car elle mène à la commune depuis le centre de Paris.
+
+== Histoire ==
+{{article détaillé|Histoire des Hauts-de-Seine|Histoire de l'Île-de-France}}
+[[Fichier:P.S. à D. Erika 735 - SEVRES - Eglise, construite sur pilotis en 675.JPG|vignette|L'[[Église Saint-Romain de Sèvres|église Saint-Romain-de-Blaye]], au début du {{s-|XX}}.]]
+[[Fichier:P.S. à D. Erika 734a - SEVRES - Vue générale prise de la Brasserie de la Meuse - Ecole normale supérieure de Jeunes Filles.JPG|vignette|L'ancienne [[École normale supérieure de jeunes filles|École normale supérieure de Sèvres]], au début du {{s-|XX}}.]]
+[[Fichier:ELD_2_-_SEVRES_-_L'Eglise.jpg|vignette|La [[Grande-Rue (Sèvres)|Grande-Rue]] au début du {{s-|XX}}.]]
+C'est en 558 que figure la première mention écrite de Sèvres, dans l’acte de fondation par [[Childebert Ier|Childebert]] de l’abbaye de Saint-Germain-des-Près « dont les limites s’étendaient jusqu’au ruisseau de Savara ». En 560, existent une église et un petit village. Détruite et reconstruite au cours des siècles d’invasions et de guerres, l’[[Église Saint-Romain de Sèvres|église actuelle]], dédiée à Saint-Romain, patron des mariniers, a conservé la base du clocher du {{s-|XII}} et des travées du {{s-|XIII}}<ref name=":1">{{Lien web |langue=fr-FR |titre=Histoire de Sèvres |url=https://www.sevres.fr/histoire-de-sevres/ |site=SEVRES.FR |consulté le=2024-04-10}}</ref>.
+
+En 1756, [[madame de Pompadour]] fit transférer la [[manufacture de porcelaine de Vincennes]] à Sèvres ; c'est le début de la [[Manufacture nationale de Sèvres|manufacture de Sèvres]]. On l'installa à l'emplacement de la Guyarde, l'ancienne villégiature de [[Jean-Baptiste Lully|Lully]].{{Article détaillé|Manufacture nationale de Sèvres}}En 1760, [[Louis XV]] rachète la manufacture qui devient donc « royale ».
+
+Le premier [[pont de Sèvres]], est construit en bois en 1684. Devenu vétuste, Napoléon ordonne la construction d’un nouveau pont de pierre dont les travaux commencent en 1808. Endommagé en 1815 lors des affrontements contre les Prussiens, le pont sera finalement ouvert en 1820<ref name=":1" />.
+
+{{refnec|En 1815, les habitants de Sèvres, unis à quelques soldats, essayèrent de résister aux Prussiens, qui occupaient Sèvres et le pillaient malgré la capitulation signée à Saint-Cloud.}}
+
+{{refnec|{{date|20|mai|1875}} : après la signature à [[Paris]] de la [[convention du Mètre]], qui décida notamment de la construction d'un nouveau prototype de [[mètre étalon]] en [[platine iridié]], celui-ci est déposé au [[bureau international des poids et mesures]] (BIPM<ref>[http://www.bipm.org/ bipm.org, BIMP, Bureau international des poids et mesures]</ref>) dans l'enceinte du [[Pavillon de Breteuil]] situé dans le [[parc de Saint-Cloud]]. Le gouvernement français « offrit ce bâtiment » au BIPM. Le pavillon principal était, alors, dans un état proche de la ruine, à la suite des bombardements prussiens de la [[Guerre franco-allemande de 1870|guerre de 1870]]. La rénovation fut donc prise en charge par le bureau international des poids et mesures.|date=janvier 2026}}
+
+Pendant la [[répression de janvier et février 1894]], la police y effectue des perquisitions visant les [[Anarchisme|anarchistes]] qui y résident, sans réel succès<ref name=":22">{{Article|langue=fr|titre=Les anarchistes|périodique=La Dépêche|pages=2|date=3 janvier 1894}}</ref>{{,}}<ref name=":4">{{Article|langue=fr|titre=Deux mille perquisitions|périodique=L'Estafette|pages=2|date=2 janvier 1894}}</ref>{{,}}<ref name=":3">{{Article|titre=Une série générale de perquisitions : résultat négatif des recherches|périodique=L'Éclair|date=3 janvier 1894}}</ref>. Elle y perquisitionne notamment [[Élisée Reclus]], ce qui provoque les protestations du monde intellectuel français<ref name=":22" />.
+
+Durant la [[crue de la Seine de 1910]], Sèvres est inondée comme les villes voisines situées le long du fleuve. Le {{date|27 janvier}}, le quotidien ''[[Le Journal]]'' écrit : {{Citation|À Sèvres, un affaissement général s'est produit au rez-de-chaussée de la Manufacture nationale. Le personnel est licencié}}<ref>{{Lien web|url=https://www.hauts-de-seine.fr/fileadmin/user_upload/Mon_departement/01_Missions_et_actions/01.6_Eau/01.6.4_Crues_de_la_Seine/panneauxexpocrue.pdf|titre=Exposition : la grande crue de 1910|date=2010|consulté le=8 avril 2020|site=hauts-de-seine.fr|brisé le = 2023-12-03}}.</ref>.
+
+Après la [[Première Guerre mondiale]], les troupes victorieuses décident à Sèvres du sort de l'[[Empire ottoman]]. Le [[traité de Sèvres]] signera la mort de l'Empire ottoman sans s'imposer dans la durée. Les concessions accordées aux puissances victorieuses dans la zone, notamment la [[Grèce]], entraînent rapidement le début de [[Guerre gréco-turque (1919-1922)|nouveaux conflits]].
+
+Lors de la [[Seconde Guerre mondiale]], la ville de Sèvres voit un certain nombre d'actions de résistance sur son territoire, un peu plus d'une dizaine. Les plus notables sont l'explosion d'un train militaire par le [[détachement Valmy]], le {{date|1er septembre 1942}} ; l'assassinat d'un collaborateur par [[Gilbert Médéric-Védy|Gilbert Médéric-Vedy]] le {{date|18 avril 1943}}, avenue de Bellevue ; et enfin, le {{date|15 août 1943}}, une attaque à main armée contre le centre de rationnement disposé aux Bruyères échoue, [[Louis Chapiro]], Pierre Lorgnet, Emile Reaubourg, Jean Camus sont pris, Roland Vachette meurt dans l'action<ref>{{Lien web |titre=Musée de la résistance en ligne |url=https://museedelaresistanceenligne.org/evenement.php?page=1#eventsTable |site=museedelaresistanceenligne.org |consulté le=2022-08-09}}.</ref>.
+
+Les [[protocoles de Sèvres]] (parfois nommés « accords ») sont un accord secret en sept points consignant par écrit une entente tripartite entre [[Israël]], la [[France]] et la [[Grande-Bretagne]] en réaction à la nationalisation du [[canal de Suez]] par le dirigeant [[Égypte|égyptien]] [[Gamal Abdel Nasser|Nasser]].
+
+La rénovation du centre-ville ancien, insalubre, accompagné de la déviation de la [[Route nationale 10 (France)|RN 10]], est engagée en 1961 par la municipalité du {{Dr}} Odic, qui prévoyait la destruction de {{unité|1500|logements}} et la construction de {{formatnum:1600}} nouveaux, {{unité|42000|mètres carrés}} de bureaux ou de locaux commerciaux<ref>{{Article
+|auteur=Jean-Marc Hérald
+|titre=L'« opération-tiroir » de Sèvres
+|périodique=Le Monde |lien périodique=Le Monde |date=9 novembre 1966
+|url texte=https://abonnes.lemonde.fr/archives/article/1966/11/09/l-operation-tiroir-de-sevres_2686341_1819218.html
+|consulté le=22 mai 2015
+}}.</ref>{{,}}<ref>{{Article
+|auteur=François Rollin
+|titre=Vie locale et bulletins de vote : Sèvres a les yeux de Chimène pour son maire communiste
+|périodique=Le Monde |lien périodique=Le Monde |date=19 mai 1981
+|url texte=https://www.lemonde.fr/archives/article/1981/05/19/vie-locale-et-bulletins-de-vote-sevres-a-les-yeux-de-chimene-pour-son-maire-communiste_3042579_1819218.html#ToZA7uOZcaMpsws7.99
+|consulté le=22 mai 2015
+}}.</ref>. La municipalité de Jean Caillonneau réoriente l'urbanisation à la fin des années 1980 afin de favoriser la création de bureaux afin de « refaire de Sèvres une ville dynamique et industrieuse<ref>{{Article
+|titre=La course aux bureaux dans l'Ouest parisien
+|sous-titre=Sèvres en chantier
+|périodique=Le Monde |lien périodique=Le Monde |date=25 août 1988
+|url texte=https://www.lemonde.fr/archives/article/1988/08/25/la-course-aux-bureaux-dans-l-ouest-parisien-sevres-en-chantier_4084763_1819218.html#sy87mZcU7JrGeo3A.99
+|consulté le=22 mai 2015
+}}.</ref> ».
+
+== Politique et administration ==
+=== Rattachements administratifs et électoraux ===
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°|64-707}} du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°|162}} du 12 juillet 1964, {{p.}}6204–6209, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département des [[Hauts-de-Seine]] et à son [[arrondissement de Boulogne-Billancourt]] après un transfert administratif effectif au {{date|1|janvier|1968}}.
+
+Elle était depuis 1793 le [[chef-lieu]] du [[canton de Sèvres]] du département de Seine-et-Oise puis du Val-d'Oise<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], Sèvres est désormais rattaché au [[canton de Boulogne-Billancourt-2]].
+
+Sèvres est dans le ressort du [[tribunal d'instance]]<ref>
+{{Lien web
+|url=http://www.ca-versailles.justice.fr/art_pix/listedescommunesetcantonsdeboulognebillancourt.pdf
+|titre=Tribunal d'instance de Boulogne-Billancourt
+|site=cour d'Appel de Versailles
+|consulté le= 11 septembre 2009
+}}.</ref> ainsi que dans celui du tribunal de police de [[Boulogne-Billancourt]]<ref>
+{{Lien web |titre=Tribunal de Boulogne-Billancourt |url=http://www.ca-versailles.justice.fr/index.php?rubrique=10868&ssrubrique=10943 |site=cour d'Appel de Versailles |consulté le=11 septembre 2009 |{{Date|27|mai|2008}}}}.</ref>.
+
+=== Intercommunalité ===
+[[Fichier:Logo_EPT_Grand_Paris_Seine_Ouest_2016.svg|vignette|EPT Grand Paris Seine Ouest.]]
+[[Boulogne-Billancourt]] et Sèvres ont créé le {{date|1|1|2004}} la [[communauté d'agglomération Val de Seine]] en raison de divergences avec les communes voisines, dont le périmètre aurait été plus pertinent.
+
+Passées les divergences qui avaient empêché les deux agglomérations de n'en faire qu'une à leur création respective en 2003 et 2004, la [[communauté d'agglomération Arc de Seine]] et la communauté d'agglomération Val de Seine fusionnent le {{date|1|janvier|2010}} sous le nom de [[communauté d'agglomération Grand Paris Seine Ouest]]<ref>{{Article
+|titre=Issy et Boulogne vont se marier
+|sous-titre=Jusqu'alors séparées, les deux communautés d'Issy et de Boulogne vont fusionner et fédérer quelque 235 000 habitants.
+|périodique=Le Parisien, édition des Hauts-de-Seine |lien périodique=Le Parisien |date=14/11/2008
+|url texte=https://www.leparisien.fr/hauts-de-seine-92/issy-et-boulogne-vont-se-marier-14-11-2008-309104.php
+|consulté le=8 janvier 2016
+}}.</ref>{{,}}<ref>{{Lien web |titre=Création de GPSO |url=http://www.agglo-gpso.fr/creation_de_gpso.html |série=Vie institutionnelle et citoyenne |site=agglo-gpso.fr |consulté le=8 janvier 2016 |brisé le=30 octobre 2026 |archive-url=https://web.archive.org/web/20150907200012/http://www.agglo-gpso.fr/creation_de_gpso.html |archive-date=7 septembre 2015}}.</ref>.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret {{n°|2015-1212}} du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{formatnum:300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Grand Paris Seine Ouest]], qui succède à la communauté d'agglomération éponyme<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1516952D|texte= Décret {{n°|2015-1656}} du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Meudon}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Seine Ouest{{!}}Grand Paris Seine Ouest}}
+
+=== Tendances politiques et résultats ===
+Depuis les échéances électorales de 2007, Sèvres fait partie des communes<ref>{{Lien web |titre=La liste des 82 communes équipées de machines à voter |url=https://www.zdnet.fr/actualites/informatique/0,39040745,39368609,00.htm |site=ZDNET |date=11-04-2007}}.</ref>{{,}}<ref>{{Lien web |titre=Liste des communes équipée de machines de vote électronique dans le 92 |url=http://www.hauts-de-seine.pref.gouv.fr/textimg.php?id=992&pg=1659 |site=hauts-de-seine.pref.gouv.fr |brisé le=30 octobre 2026 |archive-url=https://web.archive.org/web/20081208012352/http://www.hauts-de-seine.pref.gouv.fr:80/textimg.php?id=992&pg=1659 |archive-date=8 décembre 2008}}.</ref> de plus de {{nombre|3500|habitants}} utilisant les [[vote électronique|machines à voter]].
+
+==== Élections présidentielles ====
+Résultats des deuxièmes tours :
+
+* [[Élection présidentielle française de 2002|Élection présidentielle de 2002]]<ref>{{Lien web
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle_2002/011/092/92072.php
+|titre=DIMANCHE 5 MAI 2002 - HAUTS DE SEINE (92) -- Sèvres (résultats officiels) 
+|éditeur=Ministère de l'intérieur |consulté le=27 août 2024}}.</ref> : 90,22 % pour [[Jacques Chirac]] ([[Union pour un mouvement populaire|UMP]]), 9,78 % pour [[Jean-Marie Le Pen]] ([[Rassemblement national|FN]]). Le taux de participation était de 87,06 %.
+
+* [[Élection présidentielle française de 2007|Élection présidentielle de 2007]]<ref>{{Lien web |titre=Résultat de l'élection présidentielle 2007 à Sèvres |url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle_2007/011/092/92072.php |site=le site du ministère de l'Intérieur}}</ref> : 56,40 % pour [[Nicolas Sarkozy]] ([[Union pour un mouvement populaire|UMP]]), 43,60 % pour [[Ségolène Royal]] ([[Parti socialiste (France)|PS]]). Le taux de participation était de 83,92 %.
+* [[Élection présidentielle française de 2012|Élection présidentielle de 2012]]<ref>{{Lien web |titre=Résultat de l'élection présidentielle 2012 à Sèvres |url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/PR2012/011/092/092072.php |site=le site du ministère de l'intérieur}}</ref> : 51,82 % pour [[Nicolas Sarkozy]] ([[Union pour un mouvement populaire|UMP]]), 48,18 % pour [[François Hollande]] ([[Parti socialiste (France)|PS]]). Le taux de participation était de 84,13 %.
+* [[Élection présidentielle française de 2017|Élection présidentielle de 2017]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2017 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Presidentielles/elecresult__presidentielle-2017/(path)/presidentielle-2017/011/092/092072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 88,00 % pour [[Emmanuel Macron]] ([[Renaissance (parti)|REM]]), 12,00 % pour [[Marine Le Pen]] ([[Rassemblement national|FN]]). Le taux de participation était de 80,38 %.
+* [[Élection présidentielle française de 2022|Élection présidentielle de 2022]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2022 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Presidentielles/elecresult__presidentielle-2022/(path)/presidentielle-2022/011/092/092072.htmldate=}}.</ref> : 82,81 % pour [[Emmanuel Macron]] ([[Renaissance (parti)|LREM]]), 17,19 % pour [[Marine Le Pen]] ([[Rassemblement national|RN]]). Le taux de participation était de 77,99 %.
+
+==== Élections législatives ====
+{{Article connexe|Huitième circonscription des Hauts-de-Seine}}
+Résultats des deuxièmes tours :
+* [[Élections législatives françaises de 2012|Élections législatives de 2012]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2012 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Legislatives/elecresult__LG2012/(path)/LG2012/092/09208072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 50,16 % pour [[Jean-Jacques Guillet]] ([[Union pour un mouvement populaire|UMP]]), 49,84 % pour Catherine Lime-Biffe ([[Parti socialiste (France)|PS]]). Le taux de participation était de 61,07 %.
+* [[Élections législatives françaises de 2017|Élections législatives de 2017]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2017 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Legislatives/elecresult__legislatives-2017/(path)/legislatives-2017/092/09208072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 64,78 % pour [[Jacques Maire (homme politique)|Jacques Maire]] ([[Renaissance (parti)|LREM]]), 35,22 % pour [[Gilles Boyer]] ([[Les Républicains|LR]]). Le taux de participation était de 48,57 %.
+* [[Élections législatives françaises de 2022|Élections législatives de 2022]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2022 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Legislatives/elecresult__legislatives-2022/(path)/legislatives-2022/092/09208072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 65,29 % pour [[Prisca Thevenot]] ([[Ensemble (coalition française)|Ensemble]]), 34,71 % pour Annie Larroque-Comoy ([[Nouvelle Union populaire écologique et sociale|NUPES]]). Le taux de participation était de 55,09 %.
+* [[Élections législatives françaises de 2024|Élections législatives de 2024]]<ref>{{Lien web |auteur=Ministère de l'Intérieur |titre=Législatives 2024 - Résultats tour 2 Sèvres (92072) |url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives2024/ensemble_geographique/11/92/9208/92072/index.php |consulté le=21 septembre 2025}}</ref>: 60,99% pour [[Prisca Thevenot]] ([[Ensemble pour la République (France)|Ensemble]]), 39,01% pour Salomé Nicolas-Chavance ([[Nouveau Front populaire|NFP]]). Le taux de participation était de 69,36 %.
+
+==== Élections européennes ====
+Résultats des deux meilleurs scores :
+* [[Élections européennes de 2014 en France|Élections européennes de 2014]]<ref>{{Lien web|titre=Résultat de l'élection européenne de 2014 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Europeennes/elecresult__ER2014/(path)/ER2014/07/011/092/092072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 22,55 % pour [[Alain Lamassoure]] ([[Union pour un mouvement populaire|UMP]]), 17,11 % pour [[Marielle de Sarnez]] ([[Mouvement démocrate (France)|MoDem]]). Le taux de participation était de 53,26 %.
+* [[Élections européennes de 2019 en France|Élections européennes de 2019]]<ref>{{Lien web|titre=Résultat de l'élection européenne de 2019 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Europeennes/elecresult__europeennes-2019/(path)/europeennes-2019/011/092/092072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 38,33 % pour [[Nathalie Loiseau]] ([[Renaissance (parti)|LREM]]), 17,94 % pour [[Yannick Jadot]] ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 60,17 %.
+* [[Élections européennes de 2024 en France|Élections européennes de 2024]]<ref>{{Lien web |titre=Sèvres (92072) - Elections Européennes 2024 - Publication des résultats des élections en France |url=https://www.resultats-elections.interieur.gouv.fr/europeennes2024/ensemble_geographique/11/92/92072/index.html |site=www.resultats-elections.interieur.gouv.fr |consulté le=2024-06-13}}</ref>: 23,49% pour [[Valérie Hayer]] ([[Renaissance (parti)|RE]]), 19,95 pour [[Raphaël Glucksmann]] ([[Parti socialiste (France)|PS]]-[[Place publique (parti politique)|PP]]). Le taux de participation était de 61,95%.
+
+==== Élections régionales ====
+Résultats des deux meilleurs scores :
+* [[Élections régionales françaises de 2015|Élections régionales de 2015]]<ref>{{Lien web|titre=Résultat de l'élection régionale de 2015 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Regionales/elecresult__regionales-2015/(path)/regionales-2015/11/1192/1192072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 52,83 % pour [[Valérie Pécresse]] ([[Union pour un mouvement populaire|UMP]]), 40,18 % pour [[Claude Bartolone]] ([[Parti socialiste (France)|PS]]). Le taux de participation était de 59,77 %.
+* [[Élections régionales françaises de 2021|Élections régionales de 2021]]<ref>{{Lien web|titre=Résultat de l'élection régionale de 2021 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Regionales/elecresult__regionales-2021/(path)/regionales-2021/11/1192/119292072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 52,34 % pour [[Valérie Pécresse]] ([[Soyons libres|DVD]]), 29,52 % pour [[Julien Bayou]] ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 40,93 %.
+
+==== Élections départementales ====
+{{Article connexe|Canton de Boulogne-Billancourt-2}}
+Résultats des deux meilleurs scores :
+* [[Élections départementales françaises de 2015|Élections départementales de 2015]]<ref>{{Lien web|titre=Résultat de l'élection départementale de 2015 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Departementales/elecresult__departementales-2015/(path)/departementales-2015/092/09205072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 65,35 % pour Grégoire de la Roncière et Marie-Laure Godin ([[Divers droite|DVD]]), 34,65 % pour Nathalie Cyrot et Nicolas Gaborit ([[Parti socialiste (France)|PS]]). Le taux de participation était de 44,31 %.
+* [[Élections départementales françaises de 2021|Élections départementales de 2021]]<ref>{{Lien web|titre=Résultat de l'élection départementale de 2015 à Sèvres|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Departementales/elecresult__departementales-2021/(path)/departementales-2021/092/0929205072.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 62,92 % pour Grégoire de la Roncière et Marie-Laure Godin ([[Divers droite|DVD]]), 37,08 % pour Philippe Audoin et Pauline Rapilly-Ferniot ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 40,92 %.
+
+==== Élections municipales ====
+Résultats des deuxièmes tours ou du premier tour si dépassement de 50 % :
+* [[Élections municipales françaises de 2014|Élections municipales de 2014]]<ref>{{Lien web|titre=Résultat de l'élection municipale de 2014 à Sèvres|url=https://www.lemonde.fr/resultats-elections/sevres-92072/|site=le Monde|date=}}.</ref> : 37,48 % pour Grégoire de la Roncière ([[Divers droite|DVD]]), 37,46 % pour Laurence Roux-Fouillet ([[Divers droite|DVD]]). Le taux de participation était de 59,23 %.
+* [[Élections municipales françaises de 2020|Élections municipales de 2020]]<ref>{{Lien web|titre=Résultat de l'élection municipale de 2020 à Sèvres|url=https://www.lemonde.fr/resultats-elections/sevres-92072/|site=le Monde|date=}}.</ref> : 57,63 % pour Grégoire de la Roncière ([[Divers centre|DVC]]), 27,70 % pour Catherine Candelier ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 40,74 %.
+
+=== Liste des maires ===
+{{Article détaillé|Liste des maires de Sèvres}}
+
+{{ÉluDébut |Titre= Liste des maires de Sèvres depuis la [[Libération de la France]]<ref>
+{{Lien web
+|titre=Les maires de Sèvres
+|url=https://www.francegenweb.org/mairesgenweb/resultcommune.php?id=16391
+|site=le site de l'association FranceGenWeb
+|consulté le=20 août 2014
+}}.</ref> |Charte=commune}}
+{{Élu |Début=1944 |Fin=1945 |Identité=Émile Greif |Parti= |Qualité= }}
+{{Élu |Début=1945 |Fin=1945 |Identité=Maurice Vacle |Parti= |Qualité= }}
+{{Élu |Début=1945 |Fin=1947 |Identité=Georges Lenormand<ref name="Maitron-Lenormand"/> |Parti=[[Parti communiste français|PCF]] |Qualité=Résistant, menuisier à la [[Dalkia Wastenergy|TIRU]] <br/>(Traitement industriel des résidus urbains)<br/>syndicaliste [[Confédération générale du travail unitaire|CGTU]] puis [[Confédération générale du travail|CGT]] }}
+{{Élu |Début=1947 |Fin=1971 |Identité=Charles Jean Odic<ref>{{Lien web
+|url=https://data.bnf.fr/10808439/charles_jean_odic/
+|titre=Charles Jean Odic (1894-19..)
+|site=data.bnf.fr
+|consulté le=15 juillet 2019}}.</ref> |Parti=[[Mouvement républicain populaire|MRP]] |Qualité=Résistant, déporté à [[Buchenwald]] }}
+{{Élu |Début=1971 |Fin=1978 |Identité=Georges Lenormand<ref name="Maitron-Lenormand">{{Lien web
+|url=https://maitron.fr/spip.php?article149561
+|titre=Lenormand Georges, Clément, François
+|éditeur=Le Maitron en ligne
+|consulté le=15 juillet 2019
+}}.</ref> |Parti=PCF |Qualité=Menuisier à la TIRU<br/> d’[[Issy-les-Moulineaux]]<br/>[[Canton de Sèvres|Conseiller général de Sèvres]] <small>(1967 → 1970 et 1976 → 1982)</small><br/><small>Démissionnaire pour raison de santé</small>}}
+
+{{Élu |Début=juin 1978<ref>{{Article
+ |auteur=François Rollin
+|titre=Sèvres : le " cas " Fajnzylberg
+ |périodique=[[Le Monde]] |date=6 décembre 1982
+ |url texte=https://www.lemonde.fr/archives/article/1982/12/06/sevres-le-cas-fajnzylberg_2907617_1819218.html#eki5yfWuptZ9z7i2.99
+|consulté le=22 mai 2015
+}}.</ref>
+|Fin= mars 1983<ref>{{Article
+|titre=Le P.S. soutient M. Fajnzylberg à Sèvres
+ |périodique=[[Le Monde]] |date=6 janvier 1983
+ |url texte=https://www.lemonde.fr/archives/article/1983/01/06/le-p-s-soutient-m-fajnzylberg-a-sevres_2838131_1819218.html#6XzHVx2eHT7AQVos.99
+|consulté le=22 mai 2015
+}}.</ref>{{,}}<ref>{{Article
+ |auteur=François Rollin
+|titre=M. Fajnzylberg ne veut être l'otage de personne
+ |périodique=[[Le Monde]] |date=10 février 1983
+ |url texte=https://www.lemonde.fr/archives/article/1983/02/10/m-fajnzylberg-ne-veut-etre-l-otage-de-personne_2843087_1819218.html#27dFc12YOuOv0YeR.99
+|consulté le=22 mai 2015
+}}.</ref>{{,}}<ref>{{Article
+ |auteur=François Rollin
+|titre=À Sèvres : les communistes " orthodoxes " se rallient au dissident
+ |périodique=[[Le Monde]] |date=10 mars 1983
+ |url texte=https://www.lemonde.fr/archives/article/1983/03/10/a-sevres-les-communistes-orthodoxes-se-rallient-au-dissident_2841453_1819218.html#jhiQzZKQ3QSrYwQO.99
+|consulté le=22 mai 2015
+}}.</ref>{{,}}<ref>{{Article
+ |auteur=François Rollin
+|titre=M. Fajnzylberg : la gauche aurait pu gagner si le P.C. avait joué le jeu honnêtement
+ |périodique=[[Le Monde]] |date=18 mars 1983
+ |url texte=https://www.lemonde.fr/archives/article/1983/03/18/m-fajnzylberg-la-gauche-aurait-pu-gagner-si-le-p-c-avait-joue-le-jeu-honnetement_2841938_1819218.html#0qftyHqy7Wk6csvK.99
+|consulté le=22 mai 2015
+}}.</ref> |Identité= [[Roger Fajnzylberg]]<ref>{{Lien web
+|url=https://www.ex-pcf.com/index.php/liste-alpha/239-fajnzylberg-roger
+|titre=Fajnzylberg Roger
+|éditeur=Les ex-PCF
+|consulté le=15 juillet 2019}}.</ref> |Parti= PCF<br/><small>(jusqu'en 1981)</small>|Qualité=Économiste<ref>{{lien web |titre=Roger Fajnzylberg |url=https://rogerfajnzylberg.typepad.com/about.html |site=typepad.com |consulté le=10-04-2023}}.</ref>}}
+
+{{Élu |Début= mars 1983|Fin= juin 1995|Identité= Jean Caillonneau<ref>{{Article
+|titre=Décès de l'élu UDF Jean Caillonneau
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=12/11/2005
+|lire en ligne=https://www.leparisien.fr/hauts-de-seine/deces-de-l-elu-udf-jean-caillonneau-fondation-elahi-le-maire-precise-12-11-2005-2006465334.php
+|consulté le=23 avril 2019
+}}.</ref> |Parti= [[Union pour la démocratie française|UDF]]-[[Centre des démocrates sociaux|CDS]] |Qualité=Cadre du secteur des assurances<br/>Conseiller général de Sèvres <small>(1982 → 2005)</small> }}
+
+{{Élu |Début= juin 1995<ref>{{Article
+|auteur1=Philippe Lançon
+|titre=A Sèvres, l'encombrant monsieur Guillet. Le député RPR semble tapi dans l'ombre du candidat de la droite locale à la mairie
+|périodique=[[Libération (journal)|Libération]] |date=10/6/1995
+|lire en ligne=https://www.liberation.fr/libe-3-metro/1995/06/10/a-sevres-l-encombrant-monsieur-guillet-le-depute-rpr-semble-tapi-dans-l-ombre-du-candidat-de-la-droi_135049
+|consulté le=23 avril 2019
+}}.</ref>|Fin= avril 2014|Identité= [[François Kosciusko-Morizet]]<ref>{{Article
+|titre=Emotion à Sèvres après la mort de François Kosciusko-Morizet
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=4/8/2015
+|lire en ligne=https://www.leparisien.fr/sevres-92310/emotion-a-sevres-apres-la-mort-de-francois-kosciusko-morizet-04-08-2015-4990211.php
+|consulté le=23 avril 2019
+}} {{Citation|Très émue, Laurence-Roux-Fouillet, son ancienne adjointe, se souvient : « J'ai travaillé 13 ans à ses côtés, il avait une grande rigueur, une véritable intégrité morale. C'était un maire qui avait une vision à long terme, il ne faisait pas de clientélisme comme on le fait aujourd'hui », soupire l'héritière désignée qui s'est vue souffler la mairie en 2014 par le dissident Grégoire de La Roncière}}.</ref>{{,}}<ref>{{Article
+|auteur institutionnel=[[Agence France-Presse|AFP]]
+|titre=L’ancien maire de Sèvres François Kosciusko-Morizet est mort
+|sous-titre=L’ex-conseiller général (UMP) des Hauts-de-Seine François Kosciusko-Morizet, père de Nathalie Kosciusko-Morizet, avait été victime d’un accident vasculaire cérébral en 2013
+|périodique=[[Le Monde]] |date=4/8/2015
+|lire en ligne=https://www.lemonde.fr/disparitions/article/2015/08/04/l-ex-maire-de-sevres-francois-kosciusko-morizet-est-mort_4711488_3382.html
+|consulté le=23 avril 2019
+}}.</ref> |Parti= [[Apparenté|app.]] [[Rassemblement pour la République|RPR]] <br/><small>puis</small> [[Union pour un mouvement populaire|UMP]] |Qualité=Ingénieur général des ponts et chaussées<br>Conseiller général de Sèvres <small>(2006 → 2015)</small><br />Vice-président du Conseil général }}
+
+{{Élu actuel|Début= avril 2014<ref>{{Article
+|auteur1=Pascale Autran
+|titre=Municipales à Sèvres : le dissident de droite élu avec 2 voix d'avance
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=30/3/2014
+|lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/muncipales-a-sevres-le-dissident-de-droite-elu-avec-2-voix-d-avance-30-03-2014-3724211.php
+|consulté le=23 avril 2019
+}}.</ref>| Fin= |Identité= Grégoire de La Roncière|Parti= [[Divers droite|DVD]]<br><small>puis</small> [[Les Républicains|LR]]<br><small>puis</small> [[La République en marche|LREM]]<br><small>puis</small> [[Divers droite|DVD]]<ref>{{Article
+|auteur1=Estelle Dautry
+|titre=Sèvres : Grégoire de la Roncière rejoint la République en marche
+|sous-titre=Le maire a annoncé son ralliement au parti présidentiel. Lui qui a été élu maire sans étiquette en 2014
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine| date=4/7/2019
+|lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/sevres-gregoire-de-la-ronciere-rejoint-la-republique-en-marche-04-07-2019-8109618.php
+|consulté le=15 juillet 2019
+}}.</ref> |Qualité= Vice-président de [[Établissement public territorial Grand Paris Seine Ouest|Grand Paris Seine Ouest]] <small>(2014<ref>{{Lien web
+ | format      =pdf
+ | url         = http://www.agglo-gpso.fr/CP_Conseilcommunautaire090414.pdf
+ | titre       = Élection du Bureau de Grand Paris Seine Ouest
+ | série       = Communiqués de presse
+ | date= 9 avril 2014
+ | site        = agglo-gpso.fr
+ | consulté le = 13 juillet 2014
+}}.</ref> → )</small><br/>[[Canton de Boulogne-Billancourt-2|Conseiller départemental de Boulogne-Billancourt-2]] <small>(2015 → )</small> |Date à jour= 27 mars 2026}}
+{{ÉluFin}}
+
+=== Politique environnementale ===
+La commune désire valoriser sa richesse environnementale (forêts, berges de la Seine, patrimoine bâti, topographie…) qui constitue un atout en termes d’image pour la ville et de qualité de cadre de vie pour ses habitants : {{citation bloc|Il convient de préserver ces éléments qui sont des maillons d’un chapelet de parcs et jardins qui participent également à de grandes continuités paysagères, de possibilités de balades et de circuits touristiques à une échelle intercommunale<ref name="sevres-PADD2007-16">{{Lien web|url=http://www.ville-sevres.fr/e_upload/pdf/PADD2007.pdf|titre=PADD, {{p.}}16 |date= {{date|10|mai|2007}}|site=site de la mairie de Sèvres|consulté le= 8 septembre 2009 |brisé le = 2023-12-03}}.</ref>.}}
+
+=== Démocratie participative ===
+Sèvres a mis en place un conseil communal des jeunes, de façon à faire participer les plus jeunes à la vie de la commune<ref>
+{{Lien web
+|url=http://www.ville-sevres.fr/ewb_pages/c/conseil_communal_jeunes.php
+|titre=Conseil communal des jeunes
+|site=site de la mairie de Sèvres
+|consulté le= 8 septembre 2009
+|brisé le = 2023-12-03}}.</ref>.
+
+=== Jumelages ===
+[[Fichier:Sèvres - Plaque de jumelage -WP 20190320 12 40 52 Rich.jpg|vignette|Plaque commémorative du jumelage avec Wolfenbüttel.]]
+
+{{Jumelages|zoom=1|titre=Villes jumelées avec Sèvres.}}
+
+La ville est jumelée depuis 1958 avec la ville allemande de [[Wolfenbüttel]]<ref name=":2">{{Lien web |titre=Relations internationales de la commune de Sèvres |url=https://www.sevres.fr/jumelages/ |site=le site de la ville de Sèvres}}</ref> ([[Basse-Saxe]]) et la ville nord-américaine de [[Mount Prospect]] ([[Illinois]]) depuis {{date|mai 2000}}<ref name=":2" />.
+
+Par ailleurs, la commune de Sèvres a signé en 1991 un accord de coopération décentralisée avec la commune de [[Mărăcineni (Buzău)|Mărăcineni]] en [[Roumanie]]<ref name="pastel.diplomatie.gouv.fr">
+{{Lien web
+ | url=https://pastel.diplomatie.gouv.fr/cncdext/dyn/public/atlas/rechercheAtlasFrance.html
+ | titre=Atlas français de la coopération décentralisée et des autres actions extérieures
+ | site=le site du ministère des Affaires étrangères
+ |consulté le= 30 juin 2016
+}}.</ref>.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 46,4 %, soit en dessous de la moyenne départementale (52,9 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 18,6 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92072#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|10508|hommes}} pour {{Unité|11795|femmes}}, soit un taux de 52,89 % de femmes, supérieur au taux départemental (52,28 %)<ref name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92072#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref name="POP T4 C" />
+ |d-ref=<ref name="POP T4 D" />
+ |h80=5.1 |f80=7.7
+ |h65=10.5 |f65=13.7
+ |h55=12.9 |f55=12.9
+ |h40=21.9 |f40=22.2
+ |h25=19.2 |f25=16.4
+ |h15=13.0 |f15=10.9
+ |h00=17.4 |f00=16.3
+}}
+
+=== Enseignement ===
+
+==== Établissements scolaires ====
+[[Fichier:Sèvres - Groupe scolaire des Bruyères.JPG|vignette|Le groupe scolaire des Bruyères.]]
+[[Fichier:Sèvres - Parvis du Collège de Sèvres (sections internationales) - WP 20190320 12 40 51 Rich.jpg|vignette|Le collège de Sèvres et son parvis.]]
+Sèvres est située dans l'académie de [[Versailles]].
+* La ville administre six [[école maternelle en France|écoles maternelles]] et cinq [[école élémentaire en France|écoles élémentaires]] communales<ref>{{Lien web|url=http://www.ville-sevres.fr/ewb_pages/e/ecoles_maternelles.php|titre=Les établissements scolaires|site=site de la mairie de Sèvres|consulté le= 8 septembre 2009 |brisé le = 2023-12-03}}.</ref>.
+* Le département gère un [[collège en France|collège]] et la région [[Île-de-France]] un [[lycée en France|lycée]] du nom de « [[lycée Jean-Pierre-Vernant]] » en souvenir<ref>{{Lien web|url=http://lyceedesevres.com/actualites/index.php?Jean-pierre-vernant|titre=Jean-Pierre Vernant, un Compagnon de la Libération |date= {{date|19|octobre|2007}}|site=site du lycée Jean-Pierre-Vernant|consulté le= 8 septembre 2009 }}.</ref> du [[Compagnon de la Libération]] et historien. Ce lycée, comme le collège, accueille les [[Sections internationales de Sèvres]] (bilingues français/anglais et français/allemand) à l'excellence reconnue. Le lycée prépare au baccalauréat français et OIB (option internationale du Baccalauréat).
+* Sèvres dispose par ailleurs d'un établissement privé (école et collège) : l'école Jeanne-d'Arc.
+* L'[[École supérieure de fonderie et de forge]], une école d'ingénieurs privée est également installée sur le territoire de la commune, au siège de [[CTIF]] ([[CTIF|Centre technique des industries de la fonderie]]).
+* [[Strate École de Design]], un établissement d’enseignement supérieur privé forme des professionnels du design industriel, du modelage 3D et des chefs de projets innovants.
+* Le [[Centre international d'études pédagogiques]], reconnu en France et à l'étranger pour ses compétences en matière d'expertise, de formation, d'évaluation et de gestion de projets internationaux.
+
+==== Historique ====
+La [[Maison d'enfants de Sèvres]]<ref>{{Lien web|url=http://www.lamaisondesevres.org/|titre=Page d'accueil |date= {{date|23|juin|2009}}|site=site de la Maison de Sèvres|consulté le=7 septembre 2009 }}.</ref> a fonctionné de septembre [[1941]], sous la direction d'[[Yvonne Hagnauer]] (Goéland), jusqu'en novembre [[1958]] au 14, rue Croix-Bosset. Elle emménagea ensuite au château de Bussières, sur l'autre rive de la Seine. En [[1991]] elle devint le collège Jean-Marie-Guyot.
+
+L'[[École normale supérieure de jeunes filles]] a été créée à Sèvres en 1881. Elle occupait les anciens bâtiments de la [[Sèvres - Manufacture et Musée nationaux|manufacture de porcelaine]], qui abritent aujourd'hui le [[Centre international d'études pédagogiques]]. L'école a ensuite déménagé [[boulevard Jourdan]], à Paris, avant de fusionner avec l'[[École normale supérieure (Paris)|École normale supérieure]], en 1985<ref>{{Lien web|url=http://www.ciep.fr/|titre=Page d'accueil|site=site du Centre international d'études pédagogiques|consulté le=7 septembre 2009 }}.</ref>.
+
+=== Culture ===
+[[Fichier:Fête de la musique - Place Gabriel Péri - Sèvres.jpg|vignette|Concert pour la fête de la Musique 2014, place Gabriel-Péri à Sèvres.]]
+[[Fichier:Halles_Espace_Loisirs_-_Sèvres_(FR92)_-_2021-02-21_-_4.jpg|vignette|Le Sel.]]
+==== Manifestations culturelles ====
+* En mars, « La dictée de Sèvres » est un concours de dictées organisé depuis 2007{{secsou|date=février 2023}}.
+* Tous les deux ans en alternance, ont lieu Le Marché d'Art de Sèvres et « Terres de Sèvres, le Marché de Céramique ».
+* Depuis 2014, le festival « Des Images et des Mots » ou le mois de l'illustration est organisé pendant tout le mois de mars.
+
+==== Équipements culturels ====
+* La commune abrite plusieurs établissements culturels, notamment :
+** le conservatoire de musique et de danse
+** la médiathèque
+** le [[musée national de Céramique]]
+** la [[Maison des Jardies]], musée et demeure de [[Léon Gambetta]]
+** le [[Sèvres Espace Loisirs]] (le ''Sel''), salle de spectacle, théâtre, cinéma et salle d'expositions
+** Mezzanine, une galerie d'arts située dans l'hôtel de ville.
+
+=== Santé ===
+* Sèvres accueille un des sites du '''Centre hospitalier des 4-Villes'''. Ce centre regroupe le centre hospitalier intercommunal ''Jean-Rostand'' (qui regroupait déjà Chaville, Sèvres et Ville-d'Avray) et le ''centre hospitalier de Saint-Cloud''. Le site de Sèvres est spécialisé en hospitalisation et en consultation dans les services maternité/gynécologie/fertilité et médecine.
+
+=== Sports ===
+[[Fichier:Tour de France 2012 - Sèvres (2).jpg|vignette|Passage du Tour de France dans la [[Grande-Rue (Sèvres)|Grande-Rue]] lors de la {{20e|étape}} du Tour de France 2012 le 22 juillet 2012.]]
+* Sèvres est la ville dans laquelle la France Sport Blowgun Association est implantée depuis 2004{{secsou|date=février 2023}}.
+* L'équipe seniors du '''Sèvres Football Club''' est {{quand|actuellement}} entraînée par Alexandre Matejic, ancien footballeur professionnel vainqueur de la [[coupe Gambardella 2004-2005]] avec le [[Toulouse Football Club|Toulouse FC]]. {{pertinence contestée|Évoluant dans les divisions départementales, le club sévrien a par ailleurs failli réaliser un exploit à l'occasion du {{4e|tour}} de la Coupe de France 2008-2009. En effet, opposé au [[Red Star Football Club|Red Star]] (alors en CFA) au stade des Fontaines, le Sèvres FC ouvre le score à la {{7e|minute}} par l'intermédiaire de Thomas Millet. Le score reste à 1-0 pour les locaux durant soixante-quinze minutes, jusqu'à l'égalisation du Red Star. Les Sévriens s'effondrent en prolongation et encaissent quatre buts pour un résultat final de 5-1 pour les « Verts »}}.
+* La commune abrite des équipements sportifs :
+** la [[Île Monsieur|base nautique de l'île Monsieur]], qui accueille des activités d'aviron, canoë-kayak et voile ;
+** les stades des Fontaines, Jean-Wagner, de la Fosse-Renaut et de la Mare-Adam ;
+** les terrains de sports du domaine de Brimborion (dont le poney-club), du square Danton et du square Carrier-Belleuse ;
+** les gymnases des Cent-Gardes, des Postillons et Eiffel ;
+** le tennis club de Sèvres ;
+** la piscine municipale.
+
+=== Médias ===
+{{Référence nécessaire|Sèvres accueille le groupe de webradios [[Goom Radio]] depuis 2007.}}
+
+{{Référence nécessaire|C'est également à Sèvres que la série française de ''[[Fais pas ci, fais pas ça]]'' se déroule. Une partie des scènes est filmée dans une maison meulière ainsi que dans les rues de la ville. La maison des Bouley se situe au 20 rue du Guet. Des scènes ont également été réalisés dans des bâtiments municipaux tels que l'école primaire de Eugénie Cotton dans le quartier des bruyères et le collège de Sèvres. Egalement dans des commerces du centre ville, tel que les cafés : Les Jardies - Maison Pignol et la Sévrienne. L'[[Église Saint-Romain de Sèvres|église Saint-Romain]] a aussi accueilli des scènes de tournage.}}
+
+=== Cultes ===
+<gallery mode="packed" caption="Les églises catholiques de Sèvres">
+Fichier:Sèvres - Saint-Romain - WP 20190320 12 40 49 Rich.jpg|Façade de l'[[Église Saint-Romain de Sèvres|église Saint-Romain]].
+Fichier:Sèvres - église Saint-Romain (7).JPG|Nef de Saint-Romain.
+Fichier:Sèvres - église Notre-Dame des Bruyères (1).JPG|Façade de l'[[Église Notre-Dame-des-Bruyères de Sèvres|église Notre-Dame-des-Bruyères]].
+Fichier:Sèvres - église Notre-Dame des Bruyères (4).JPG|Intérieur de Notre-Dame-des-Bruyères.
+</gallery>
+* '''Catholique''' : l'[[Église Saint-Romain de Sèvres|église Saint-Romain]] et l'[[Église Notre-Dame-des-Bruyères de Sèvres|église Notre-Dame-des-Bruyères]] sont deux paroisses sèvriennes qui font partie du doyenné des Collines, l'un des neuf [[Doyenné (christianisme)|doyenné]]s du [[diocèse de Nanterre]]<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010
+|titre=Carte des doyennés janvier 2010
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+ }}.</ref>.
+* '''Israélite''' : une synagogue, ''Beth Loubavitch Sèvres'', est implantée sur le territoire communal.
+* '''Musulman''' : l'association des musulmans de Sèvres gère la mosquée de Sèvres.
+* '''Protestant''' : la maison paroissiale de Séquoïa abrite l'[[Église protestante unie de France]].
+* '''Bouddhique''' : la [[pagode Tinh Tam]], temple chan est située dans le centre de Sèvres.
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+Selon l'Insee, en 2021, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de 33 680 €.
+
+=== Emploi ===
+En 2020, le taux de chômage parmi les actifs était de 8,3%<ref>{{Lien web |titre=Dossier sur Sèvres |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92072#chiffre-cle-5}}</ref>.
+
+Commune en partie résidentielle mais abritant un nombre important de sociétés, Sèvres se situe en outre à proximité de plusieurs bassins d'emplois, notamment à [[Boulogne-Billancourt]], [[Vélizy-Villacoublay]], [[Paris-Saclay]] et [[Issy-les-Moulineaux]]. Le quartier d'affaires de [[La Défense]] est localisé à {{nobr|8 kilomètres}} au nord de Sèvres et, par le train, le métro et le tramway, l'ensemble du bassin de l'[[aire urbaine de Paris]] est aisément accessible.
+
+=== Entreprises et commerces ===
+* La [[Grande-Rue (Sèvres)|Grande-Rue]] abrite la plupart des commerces de la commune, dont le '''marché Saint-Romain'''.
+* La commune abrite en outre plusieurs entreprises d'importances diverses, dont beaucoup d'immeubles de bureaux situés à proximité du [[Pont de Sèvres]].
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+La commune comprend de nombreux monuments répertoriés à l'[[inventaire général du patrimoine culturel|inventaire général du patrimoine culturel de la France]]<ref>{{base Mérimée|champ=INSEE|92072|Sèvres}}.</ref>.
+
+{| class="wikitable centre"
+|+'''Monuments et sites, inventaire au {{date|31 décembre 2005}}'''
+|-----
+! Intitulé
+! Ensemble classé
+! Ensemble inscrit
+|-----
+| align="left" |Centre international pédagogique
+| align="center" |
+| align="center" |x
+|-----
+|-----
+! Intitulé
+! Monument classé
+! Monument inscrit
+|-----
+| align="left" |Manufacture nationale de porcelaine, 4 Grand-Rue : les six fours
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |[[Sèvres Espace Loisirs]], 47 Grand-Rue : anciennes halles
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |Maison des Jardies et mémorial à Gambetta (musée)
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |École nationale de céramique
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Immeuble et portail, 17 [[Grande-Rue (Sèvres)|Grande-Rue]]
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Immeuble situé 16, [[Rue Troyon (Sèvres)|rue Troyon]]
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Façades, toitures, portail, 14 rue Ville-d'Avray
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Église
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Ancien hôtel, 164 Grande-Rue : corps principal, première travée des deux ailes, clôture sur rue, sol de la cour, et décor intérieur de la chapelle, 33 rue
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Collège Arménien
+| align="center" |
+| align="center" |x
+|-----
+|-----
+! Intitulé
+! Site classé
+! Site inscrit
+|-----
+| align="left" |Bois de Fausses-Reposes
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Bois de Meudon et Viroflay
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Bords de Seine
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Domaine de Saint-Cloud avec le parc de Villeneuve-l'Etang
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |Domaine de Brimborion
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |Île Monsieur
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |Rives de la Seine
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Etangs et leurs abords
+| align="center" |
+| align="center" |x
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/amfphp/services/visiaurif/requetes/scripts/main.php?layer=communes_fiche&function=site&insee=92064 Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 8 septembre 2009</ref>
+|}
+
+==== L'église Saint-Romain-de-Blaye ====
+[[Fichier:Sèvres - église Saint-Romain (5).JPG|vignette|gauche|redresse|L'église Saint-Romain (extérieur).]]
+[[Fichier:Sèvres - église Saint-Romain (7).JPG|vignette|redresse|L'église Saint-Romain (intérieur).]]
+L'église<ref>Saint Romain de Blaye est la basilique située au bord de la Gironde où Charlemagne ensevelit son neveu Roland dans la ''Chanson de Roland''. Y vécut un célèbre ermite nommé Romain.</ref> offre un amalgame d'un gothique remanié et abîmé par le {{s-|XVII}} : l'extérieur, qui a une tour à claire-voie a été défiguré. Le vaisseau ogival a été conservé en grande partie, mais il est d'une grande nudité. Le chemin de Croix, peint sur porcelaine, provient de la manufacture de Sèvres, ainsi que les vitraux, plus anciens d'un siècle<ref>''Paris et ses environs'', éditions Larousse, 1925</ref>. Cette église a été inaugurée plusieurs fois<ref>{{lien archive|horodatage archive=0|url=http://fr.topic-topos.com/eglise-saint-romain-sevres|titre=Église Saint-Romain|site=topic-topos.com|consulté le= 8 septembre 2009 }}.</ref>.
+
+Fondée par le roi mérovingien [[Dagobert II]] au {{s-|VII}}, puis détruite par les [[Normands]], l'église est rebâtie vers 1200. Il subsiste de cet édifice plusieurs voûtes et la base du clocher roman. Celui-ci est agrandi vers l'ouest au début du {{s-|XVI}} par trois travées, puis vers l'est au {{s-|XVIII}} par un [[Chœur (architecture)|chœur]] semi-circulaire dont l'axe n'est pas dans l'alignement de la [[nef]].
+
+L'église est [[paroisse]] royale sous [[Marie Leszczynska]]. La première assemblée municipale, créée par l'Édit de 1787, comporte deux membres de droit : le seigneur, en l'occurrence le roi [[Louis XVI]], et le curé ainsi que 9 membres élus. Cette assemblée se réunissait dans l'église à l'issue des [[vêpres]] ou de la grand-[[messe]]<ref>{{Lien web|url=http://www.ville-sevres.fr/ewb_pages/d/decouvrir_sevres.php|titre=Découvrir Sèvres |éditeur= Ville de Sèvres|consulté le= 29 septembre 2009 |brisé le = 2023-12-03}}.</ref>.
+
+Cette église a été classée à l'inventaire des monuments historiques en 1937<ref>{{Base Mérimée|IA00048602}}.</ref>.
+
+Une de ses cloches, baptisée ''Annette'', qui sonne le ''fa'', a été bénie en 1760 et classée à l'inventaire des monuments historiques le {{date|27 avril 1944}}<ref>{{Base Mérimée|IM92000805}}.</ref>, les deux autres sont ''Albertine'' et ''Pierrette'', baptisées en 1937 sonnent le ''sol'' et le ''la''. Les [[fonts baptismaux]] en [[bronze]] doré du {{s-|XVIII}} sont surmontés d'un tableau peint par [[Paul-Hippolyte Flandrin]] en 1901, « Jeanne d'Arc priant dans l'église de Sèvres »<ref>Panneau explicatif placé devant l'église.</ref>.
+
+Le presbytère a été construit entre 1744 et 1786<ref>{{Base Mérimée|IA00048517}}.</ref>.
+
+==== L'église Notre-Dame-des-Bruyères ====
+[[Fichier:Sèvres - église Notre-Dame des Bruyères (4).JPG|vignette|L'église Notre-Dame-des-Bruyères (intérieur).]]
+Cette chapelle a été édifiée en 1930, en bordure de la rue des Bruyères. Érigée en paroisse en 1962, détruite en 1971, elle a été reconstruite au 25 rue du Docteur-Roux en 1968<ref>{{Base Mérimée|IA00048493}}.</ref>.
+
+==== Le Collège arménien ====
+[[Fichier:Sèvres - Le collège arménien (2).JPG|vignette|Le Collège arménien.]]
+Ce bâtiment, situé 26 rue Troyon, a été donné à {{pas clair|la Pompadour pour école de jeunes filles}}. Il a été reconstruit pour le général [[Louis Albert Guislain Bacler d'Albe|Bacler d'Albe]] entre 1816 (cadastre) et 1824 (mort du général). Occupé en 1898 par une maison de convalescence pour soldats coloniaux, c'est actuellement le collège arménien Samuel-Moorat, mais il est actuellement menacé, compte tenu de son état<ref>{{Base Mérimée|PA92000011}}.</ref>.
+
+==== La manufacture des cristaux de la Reine ====
+Le bâtiment de cette manufacture, situé 16 rue Troyon, construit en 1744, a été classé à l'inventaire des monuments historiques le {{date|1 décembre 1986}}<ref>{{Base Mérimée|PA00088149}}.</ref>.
+
+==== La manufacture nationale de porcelaine ====
+{{Article détaillé|Manufacture nationale de Sèvres}}
+[[Fichier:Ancienne_Manufacture_Nationale_Sèvres_-_Sèvres_%28FR92%29_-_2021-02-21_-_2.jpg|vignette|Ancienne manufacture.]]
+Le bâtiment actuel date de 1876. Ce bâtiment a été classé à l'inventaire des monuments historiques le {{date|30 octobre 1935}}<ref>{{Base Mérimée|PA00088155}}.</ref>.
+
+==== La maison des Jardies ====
+{{Article détaillé|maison des Jardies}}
+[[Fichier:Maison-gambetta.JPG|vignette|La [[Maison des Jardies]], où est mort Gambetta à Sèvres.]]
+C'est la maison de [[Honoré de Balzac|Balzac]], de [[Jean-Baptiste Camille Corot|Corot]] et de [[Léon Gambetta|Gambetta]] qui y mourut le {{date|31|décembre|1882}}<ref>{{Lien web|url=http://www.ville-sevres.fr/ewb_pages/m/maison-des-jardies-presentation.php|titre=Maison des jardies - Présentation|site=site de la ville de Sèvres|consulté le=7 septembre 2009 |brisé le = 2023-12-03}}.</ref>.
+
+Cette maison, située 14 [[Avenue Gambetta (Sèvres et Ville d'Avray)|avenue Gambetta]], avait été achetée par Balzac qui l'occupa de 1837 à 1840, puis louée par Gambetta en 1878<ref>{{Base Mérimée|IA00048519}}.</ref>.
+
+==== Musée national de céramique ====
+{{Article détaillé|Musée national de Céramique}}
+[[Fichier:Musée_céramique_Sèvres.jpg|vignette|Musée de la céramique.]]
+Fondé en 1824 par [[Alexandre Brongniart]], directeur de la [[Manufacture nationale de Sèvres|manufacture impériale de porcelaine de Sèvres]], sous le nom de Musée Céramique et Vitrique. Soucieux de présenter l'histoire des techniques de la céramique et des matières vitreuses, à travers le monde et les époques, ce dernier a constitué l'une des collections de céramiques des plus variées. le musée réunit un choix exceptionnel de poteries, faïences et porcelaines<ref>{{Lien web|url=http://www.museums-of-paris.com/musee_fr.php?code=295|titre=Musée national de céramique de Sèvres |date= {{date|10|août|2006}}|site=museums-of-paris.com|consulté le=7 septembre 2009 }}.</ref>.
+
+==== Le pavillon de Breteuil ====
+{{Article détaillé|Pavillon de Breteuil}}
+{{Article détaillé|Bureau international des poids et mesures}}
+==== Le cimetière des Bruyères ====
+{{Article détaillé|Cimetière des Bruyères (Sèvres)}}
+
+==== Le temple bouddhiste de Thin Tam ====
+[[Fichier:Pagode Chua Tinh Tam.jpg|vignette|La pagode de Sèvres.]]
+Le magnifique temple bouddhiste ou [[pagode Tinh Tam]] est l'un des plus fréquentés en France<ref name="DEC76" />.
+
+==== La villa ''Castel Henriette'' ====
+La villa ''Castel Henriette''<ref>{{Lien web|url=https://lartnouveau.com/artistes/guimard/documents/castel_henriette.htm|titre=Le Castel Henriette - Sèvres (Hauts de Seine) - Hector Guimard architecte 1899 - 1903|site=lartnouveau.com|consulté le= 12 septembre 2009 }}.</ref>{{,}}<ref>{{Lien web|url=https://souslecieldeparisetdeversailles.blogspot.com/2009/06/lart-nouveau-villa-castel-henriette-h.html|titre=L'ART NOUVEAU "Villa Castel Henriette " A SEVRES. H. Guimard |date= {{date|12|juin|2009}}|site=souslecieldeparisetdeversailles|consulté le= 12 septembre 2009 }}.</ref>{{,}}<ref>{{Lien web|titre=Hector Guimard - Castel Henriette vers 1900|url=http://www.musee-orsay.fr/fr/collections/catalogue-des-oeuvres/notice.html?no_cache=1&nnumid=99040|site=site du musée d'Orsay|date=2006|consulté le=12 septembre 2009}}.</ref>{{,}}<ref>{{Lien web|langue=en|url=http://www.stanries.com/gallery/guimard.html|titre=Guimard|site=stanries.com|consulté le= 12 septembre 2009 |brisé le = 2023-12-03}}.</ref>, construite en 1899, chef-d'œuvre absolu d'[[Hector Guimard]], fut démolie en 1969]<ref>{{Lien web|url=http://magikantik.forumculture.net/histoire-de-l-art-f16/hector-guimard-t276.htm|titre=Hector Guimard |date= {{date|5|novembre|2006}}|site=magikantik.forumculture.net|consulté le=7 septembre 2009 }}.</ref>{{,}}<ref>{{Lien web|url=http://www.lecercleguimard.com/maj/catalogue.htm|titre=INVENTAIRE DE L'ŒUVRE BÂTI D'HECTOR GUIMARD|site=lecercleguimard.com|consulté le=7 septembre 2009 }}.</ref>.
+
+Cette maison, située 46 rue des Binelles, à l'angle de la rue des Gérideaux, a été construite et décorée en 1899 par Hector Guimard, au sommet d'un terrain en pente limité sur trois côtés par des rues. Elle a été détruite en {{date|avril 1969}}<ref>{{Base Mérimée|IA00048520}}.</ref>.
+
+==== Carrières de pierre ====
+Ces carrières de pierre ont été creusées dans le coteau, puis aménagées en entrepôt de vin en 1740, divisées en 30 galeries dont l'une appelée Galerie royale ; transformées en brasserie en 1840, incendiées en 1880 et reconstruites en 1898<ref>{{Base Mérimée|IA00048557}}.</ref>.
+
+==== Instituts religieux ====
+* Pensionnat des [[Ordre des Prêcheurs|dominicaines]] : La présence de religieuses enseignantes à Sèvres remonte à [[1788]] date où un acte établit quatre sœurs de Charité pour l'éducation de jeunes filles pauvres<ref>[https://www.culture.gouv.fr/documentation/memoire/HTML/IVR11/IA00048494/index.htm Source Base Mérimée]</ref>. À Sèvres, rue [[Gabriel Péri|Gabriel-Péri]] se trouvaient autrefois le couvent, l'école et le pensionnat des [[Ordre des Prêcheurs|dominicaines]] enseignantes du Très-Saint-Rosaire de Sèvres, œuvre encouragée par le saint [[Jean-Marie Vianney|curé d'Ars]], fondée par sœur [[Marie-Rose du Sacré-Cœur]] O.P. à la fin du {{S-|XIX}}, avec le P. Codant, en [[1858]], dont les novices portèrent aussi le nom de servantes du [[Sacré-Cœur de Jésus|Sacré-Cœur]] et qui eut plusieurs fondations, à [[Sanremo|San Remo]] par exemple lors de l'exil de France en [[1903]], et aussi un orphelinat, rue Troyon (elles rentrèrent en France en [[1913]] et demandèrent ou gouvernement la permission de rouvrir un [[noviciat]]). Pendant la guerre une ambulance et infirmerie pour les soldats blessés fut installée dans le couvent<ref>Les ''Règles et Constitutions de la Congrégation des Dominicaines du Très-Saint-Rosaire de Sèvres'', datant de [[1867]]  se trouvent conservées à la BNF (Tilbiac)8- LD95- 6</ref>.
+* Noviciat des [[assomptionnistes]] : Sur certaines cartes postales anciennes<ref>[http://lamaisondesevres.org/gas/index.html Cartes postales anciennes de la chapelle de l'Assomption à Sèvres]</ref>, on peut admirer la chapelle des [[Assomptionnistes]], située 14 rue de la Croix-Bosset, dans le quartier de la Croix Bosset. Cette propriété acquise le {{date|30 avril 1874}} fut offerte aux religieux de l'Assomption à la fin de l'année 1877 pour devenir le noviciat de Paris hors de la ville. Les [[oblat]]es de l'[[Assomptionnistes|Assomption]] s'installèrent aussi à Sèvres puis une communauté de sœurs assomptionnistes. Enfin, les religieux de la province de Paris ont entre 1946 et 1964, animé le centre de [[mission ouvrière]] Saint-Étienne à Sèvres, [[Avenue de la Division-Leclerc (Sèvres)|avenue de la Division-Leclerc]], communauté baptisée ''La Cloche'', à proximité des usines [[Renault]]<ref>{{Lien web|url=http://www.assomption.org/Alzon/SurPasAlzon/GuideVisiteParis/CommunautesAssomptionnistes.htm|titre=Lieux de mémoire (communautés assomptionnistes parisiennes au {{s-|XIX}})|site=site des augustins de l'Assomption|consulté le= 29 septembre 2009 |brisé le = 2023-12-03}}.</ref>.
+
+=== Patrimoine culturel ===
+==== Sèvres et la peinture ====
+
+Sèvres, proche de Paris, mais très champêtre attira certains des plus grands peintres<ref name="DEC77">''Découvrir les Hauts-de-Seine'', {{p.}}77, Jean-Michel Dechambre, éditions Horvath, 1980</ref> :
+* [[Samuel William Reynolds]] y peignit ''Saint-Cloud et le pont de Sèvres'' ([[musée Condé]], [[Chantilly]]) ;
+* le [[Henri Rousseau|Douanier Rousseau]] peignit en 1908 une ''Vue du pont de Sèvres'' (musée d'État des Beaux-Arts Pouchkine) ;
+* [[Alfred Sisley|Sisley]], qui habitait Grand-Rue, peignit l'ancienne manufacture, le pont, les bords de la Seine, des chemins ;
+* [[Jean-Baptiste Camille Corot|Corot]] y peignit son célèbre ''Chemin de Sèvres'' (musée du Louvre, volé en 1998) et ''La Maison blanche de Sèvres'' ([[Musée d'art de Cincinnati]]) ;
+* [[Paul Huet]] y peignit des vues savoureuses et campagnardes au possible ([[Musée du Domaine départemental de Sceaux|musée de l'Île-de-France]], [[Sceaux (Hauts-de-Seine)|Sceaux]]) ;
+* [[Marie Bracquemond]], épouse de [[Félix Bracquemond]] (''le Chemin des Coutures à Sèvres'', Galerie Nationale du Canada) lié au groupe des impressionnistes et employé à la manufacture, y peignit Sèvres. Son œuvre la plus célèbre : ''Sur la terrasse de Sèvres avec [[Henri Fantin-Latour|Fantin-Latour]]'' (legs [[Gustave Caillebotte|Caillebotte]]) ;
+* [[Constant Troyon]], né à Sèvres en [[1810]], premier peintre de l'[[École de Barbizon]], y peignit un ''Chemin de forêt'' et la ''Maison Colas'', la ''prise de la culée du pont de Sèvres''. Les parents de Constant Troyon travaillaient à la manufacture de Sèvres, son père comme peintre décorateur, sa mère comme brunisseuse. Il fut encouragé dans le domaine des arts par [[Denis Désiré Riocreux]], conservateur du Musée céramique de Sèvres et peintre floral, son parrain. Il vécut avec sa mère à la Manufacture jusque l'âge de vingt-trois ans. Il expose pour la première fois trois toiles au Salon de [[1833]], dont la ''Vue de la Maison Colas'' et la ''Vue de la Fête de Sèvres''<ref>{{Lien web|url=https://www.universalis.fr/encyclopedie/T324295/TROYON_C.htm|titre=CONSTANT TROYON|site=Encyclopédie Universalis|consulté le= 29 septembre 2009 }}.</ref> ;
+* [[Vassily Kandinsky]] vécut un an à Sèvres, en [[1906]]-[[1907]], rue des Ursulines puis petite rue des Binelles, devenue rue Théodore-Deck. Il y peint ''La Vie Mélangée'' ;
+* Alain Azémar, peintre sévrien, habitant de la rue des Caves — rue qui fut le théâtre de nombreux « squats » de protestation<ref>Voir « Histoires de la rue des Caves », revue [[Recherches (revue)|Recherches]], {{n°|19}}], septembre 1975.</ref> — a peint des scènes sèvriennes à de nombreuses reprises. Plusieurs de ses aquarelles ont été commandées et sont exposées par la mairie.
+
+<gallery style="text-align:center" mode="packed" heights="200" caption="Sèvres dans la peinture">
+Fichier:Jean-Baptiste-Camille Corot 051.jpg|{{centrer|[[Jean-Baptiste Camille Corot|Corot]]<br>''Chemin de Sèvres'', 1855-1865<br>[[Musée du Louvre]], volé en 1998.}}
+Fichier:'The Maison Blanche de Sevres' by Corot, Cincinnati Art Museum.JPG|{{centrer|[[Jean-Baptiste Camille Corot|Camille Corot]]<br>''La Maison blanche de Sèvres'', 1872<br>[[Musée d'art de Cincinnati]].}}
+Fichier:Sisley-A ponte em Sèvres.jpg|{{centrer|[[Alfred Sisley|Sisley]]<br>''Le Pont de Sèvres'', 1877<br>[[Galerie nationale de Prague]].}}
+Fichier:Auf der Terrasse in Sèvres.jpg|{{centrer|''[[Marie Bracquemond]]<br>''Sur la terrasse de Sèvres'',1880<br>[[Petit Palais]].''}}
+Fichier:Henri Rousseau 002.jpg|{{centrer|[[Henri Rousseau|Douanier Rousseau]]<br>''Vue du pont de Sèvres'', 1908<br>[[Musée des Beaux-Arts Pouchkine|Musée Pouchkine]], [[Moscou]].}}
+</gallery>
+
+==== Sèvres et la musique ====
+* Sèvres a été le lieu de villégiature et de vie du compositeur [[Jean-Baptiste Lully]].
+* La commune de Sèvres est mentionnée à de nombreuses reprises dans l'album ''[[Mauvais Œil (album)|Mauvais Œil]]'' de [[Lunatic]]<ref>{{Ouvrage|titre=Lunatic – Si tu kiffes pas...|lire en ligne=https://genius.com/Lunatic-si-tu-kiffes-pas-lyrics|consulté le=2022-08-09}}</ref>, considéré par beaucoup de critiques et d'amateurs comme l'un des albums les plus importants du rap francophone<ref>{{Lien web |langue=fr |nom=Genono |titre=Lunatic : 20 ans après, retour sur le classique "Mauvais Oeil" |url=https://www.radiofrance.fr/mouv/lunatic-20-ans-apres-retour-sur-le-classique-mauvais-oeil-3277048 |site=Mouv' |date=2020-09-28 |consulté le=2022-08-09}}.</ref>.
+
+==== Sèvres et la philatélie ====
+La Poste française a mis plusieurs fois Sèvres à l'honneur :
+* le {{date|25 mars 1957}}, un timbre-poste d'une valeur de {{unité|30.00|F}} honorant la manufacture nationale de Sèvres, dessiné et gravé par Pierre Munier a été émis<ref>
+{{Lien web
+|url=https://www.phil-ouest.com/Timbre.php?Nom_timbre=Sevres_57
+|titre=Faïence de Quimper, exposée au Musée de Sèvres
+ |date= {{date|13|février|2009}}
+|site=phil-ouest.com
+|consulté le= 7 septembre 2009
+ }}.</ref> ;
+* le {{date|1er juin 1975}}, un timbre-poste d'une valeur de {{unité|1.00|F}} représentant le Bureau international des poids et mesures, dessiné et gravé par Claude Haley a été émis<ref>
+{{Lien web
+|url=https://www.phil-ouest.com/Timbre.php?Nom_timbre=Metre_1975
+|titre=Bureau international des poids et mesures de Sèvres - La convention du mètre
+ |date= {{date|15|août|2007}}
+|site=phil-ouest.com
+|consulté le= 7 septembre 2009
+ }}.</ref> ;
+* le {{date|10 janvier 2009}}, un timbre-poste d'une valeur de {{unité|0.55|€}} représentant un plat ovale en faïence de Quimper, exposé au Musée de Sèvres a été émis<ref>
+{{Lien web
+|url=https://www.phil-ouest.com/Timbre.php?Nom_timbre=Metiers_Faience_2009
+|titre=plat ovale en faïence de Quimper, exposé au Musée de Sèvres
+ |date= {{date|6|février|2009}}
+|site=phil-ouest.com
+|consulté le= 7 septembre 2009
+}}.</ref>.
+
+==== Sèvres et le cinéma ====
+
+La présence du Bureau international des poids et mesures et, au pavillon de Breteuil, d'une barre de platine ayant servi de mètre-étalon depuis la fin du {{s-|XIX}} exposée a inspiré à [[Michel Audiard]] ce fragment de dialogue dans ''[[Le cave se rebiffe]]'' :
+
+:« Ça court les rues, les grands cons !
+:- Ouais ! Mais celui-là c'est un gabarit exceptionnel ! Si la connerie se mesurait, il servirait de mètre étalon ! Il serait à Sèvres ! »
+
+==== Sèvres et la télévision ====
+La ville de Sèvres est le lieu de tournage de la série française ''[[Fais pas ci, fais pas ça]]''.
+
+=== Patrimoine naturel ===
+[[Fichier:Parc_brimboriom2.jpg|vignette|Parc de Brimborion.]]
+La commune abrite plusieurs espaces verts, notamment :
+* le '''[[parc de Brimborion]]''', espace vert de {{unité|4.5|hectares}} situé sur un coteau dominant la Seine ;
+* la '''base nautique''' de l'[[île Monsieur]], qui abrite une zone naturelle sensible, un chemin de halage et un espace vert de promenade ;
+* 11 squares communaux, répartis sur l'ensemble de la ville.
+
+La commune est également entourée par plusieurs ensembles forestiers, au nord par le [[parc de Saint-Cloud]], au sud par la [[forêt de Meudon]] et à l'ouest par la [[forêt de Fausses-Reposes]].
+
+=== Personnalités liées à la commune ===
+{{article détaillé|Liste de personnalités liées à Sèvres}}
+* [[Jean-Baptiste Lully]] (1632-1687), compositeur et violoniste
+* [[Jean d'Arcet]] (1724-1801), chimiste et homme politique
+* [[Charles Julien Brianchon]] (1783-1864), mathématicien et artilleur
+* [[Thomas Moore (poète)|Thomas Moore]] (1779-1852), poète irlandais
+* [[Honoré de Balzac]] (1799-1850), écrivain
+* [[Paul Huet]] (1803-1836), peintre et graveur
+* [[Constant Troyon]] (1810-1865), peintre
+* [[Pierre-Jules Hetzel]] (1814-1886), éditeur, traducteur et homme politique
+* [[Léon Gambetta]] (1838-1882), homme d'État et avocat
+* [[Alfred Sisley]] (1839-1899), peintre et graveur britannique
+* [[Henri Duveyrier]] (1840-1892), voyageur et géographe
+* [[Marie Bracquemond]] (1840-1916), peintre et céramiste
+* [[Philippe Berthelot]] (1866-1967), diplomate
+* [[Eugénie Cotton]] (1881-1934), physicienne
+* [[Louis Thomas (écrivain)|Louis Thomas]], (1885-1962) écrivain
+* [[Claire Bertrand]] (1890-1969), peintre et dessinatrice
+* [[Yvonne Hagnauer]] (1898-1985), résistante, pédagogue, féministe et militante
+* [[Georges Hilbert]] (1900-1982), sculpteur animalier
+* [[Raymond Triboulet]] (1906-2006), résistant et homme politique
+* [[Jean-Pierre Vernant]] (1914-2007), historien, résistant et anthropologue
+* [[Jean Carmet]] (1920-1994), acteur et scénariste
+* [[Bernard Conte]] (1931-1995), peintre
+* [[François Kosciusko-Morizet]] (1940-2015), homme politique, ingénieur, ancien maire (1995-2014)
+* [[Jacques Weber]] (1949), acteur et scénariste
+* [[Claude Sempère]] (1964-2019), journaliste et grand reporter
+* [[Maïtena Biraben]] (1967), animatrice et productrice de télévision franco-suisse
+* [[Nathalie Kosciusko-Morizet]] (1973), femme politique
+* [[Ludivine Sagnier]] (1979), actrice
+* [[Hugo Travers]] (1997), vidéaste et journaliste franco-britannique
+* [[Joan-Benjamin Gaba]] (2001), judoka français.
+
+=== Héraldique, logotype et devise ===
+{{Blason-ville-fr
+| img1=Blason_Sèvres_92.svg
+| legende1= Armes de Sèvres
+| texte=Elles peuvent se [[blasonnement|blasonner]] ainsi aujourd’hui :
+''D'azur au pont de bois de deux piles d'or posé sur des ondes d'argent mouvant de la pointe, surmonté d'un huchet contourné d'or virolé et enguiché de sable, au chef d'or chargé d'une branche de laurier et d'une palme passées en double sautoir de sable, accostées de deux vases d'azur surchargés chacun d'une fleur de lys d'or''.
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Sèvres| commons titre= Sèvres | | wiktionary= Sèvres}}
+[[Fichier:ELD 2 - SEVRES - L'Eglise.jpg|vignette|L'un des tout premiers [[tramway]]s français fut le [[tramway de Sèvres à Versailles]], vu ici devant l'église paroissiale au tout début du {{s-|XX}}.]]
+=== Bibliographie ===
+* ''Sèvres'', éditions Alan Sutton, {{coll.|Mémoire en images}}, 2000, {{ISBN|2842534794}}.
+* Pierre Mercier, ''Sèvres en cartes postales anciennes'', préface de Georges Lenormand (maire de Sèvres), Bibliothèque européenne - Zaltbommel, Pays-Bas, 1975,
+* John Whitehead, ''Sèvres sous Louis XV 1740 - 1770'', éditions Courtes-Longues, {{ISBN|2352900603}}.
+* [https://gallica.bnf.fr/Search?q=+jardies&p=1&lang=fr&ArianeWireRechercheHaut=palette Gallica propose des documents sur les Jardies, Gambetta et Balzac.]
+* Jean-Paul Midant, ''Sèvres, la manufacture au {{s-|XX}}'', éd. Michel Aveline, 1992.
+* Henri Moreau, ''Sèvres, rues et lieux-dits'', archives de Sèvres, 1989.
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes des Hauts-de-Seine]]
+* [[Porcelaine]]
+* [[Pavillon de Breteuil]]
+* [[Traité de Sèvres]]
+* [[Tramway de Sèvres à Versailles]], [[Alphonse Loubat]]
+* [[Strate École de design]]
+* [[Rencontres de l'Imaginaire]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+* {{Lien web
+|url=https://www.cohesion-territoires.gouv.fr/sevres/92072
+|titre=FSèvres
+|série=Ma commune
+|éditeur=Ministère de la cohésion des territoires et des relations avec les collectivités territoriales
+|consulté le=16/4/2020|brisé le = 2023-12-03}}.
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail| Hauts-de-Seine|communes de France}}
+
+[[Catégorie:Sèvres|*]]
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Commune dans les Hauts-de-Seine membre du forum métropolitain du Grand Paris]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Ville-étape du Tour de France dans les Hauts-de-Seine]]
+[[Catégorie:Commune desservie par le tramway d'Île-de-France]]
+[[Catégorie:Commune sur la Seine]]

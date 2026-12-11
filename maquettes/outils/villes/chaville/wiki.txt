@@ -1,0 +1,653 @@
+{{Infobox Commune de France
+ | nom                      = Chaville
+ | image                    = Hôtel Ville - Chaville (FR92) - 2023-02-18 - 7.jpg
+ | légende                  = Hôtel de ville de Chaville.
+ | blason                   = Blason ville fr Chaville (Hauts-de-Seine).svg
+ | légende blason           = Chaville#Héraldique
+ | drapeau                  = Logo Chaville.svg
+ | région                   = [[Île-de-France]]
+ | département              = [[Hauts-de-Seine]]
+ | arrondissement           = [[Arrondissement de Boulogne-Billancourt|Boulogne-Billancourt]]
+ | canton                   = [[Canton de Meudon]]
+ | circonscription législative = {{Circonscription fr|8|Hauts-de-Seine}}
+ | insee                    = 92022
+ | cp                       = 92370
+ | maire                    = Thierry Besançon
+ | mandat maire             = [[Élections municipales de 2026 dans les Hauts-de-Seine|2026]]-2032
+ | intercomm                = [[Métropole du Grand Paris]]<br>[[Établissement public territorial Grand Paris Seine Ouest|EPT Grand Paris Seine Ouest]]
+ | longitude                = 2.18861111111
+ | latitude                 = 48.8086111111
+ | alt mini                 = 63
+ | alt maxi                 = 173
+ | superficie               = 3.57
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | gentilé                  = Chavillois, Chavilloise
+ | siteweb                  = https://www.ville-chaville.fr/
+ | géoloc-département       = Hauts-de-Seine/Île-de-France
+}}
+
+'''Chaville''' est une [[commune (France)|commune française]] située dans le [[Département français|département]] des [[Hauts-de-Seine]] en [[Région française|région]] [[Île-de-France]], le long de l'axe majeur entre le sud-ouest de [[Paris]] et [[Versailles]].
+
+Chaville, situé en [[banlieue]] ouest de [[Paris]] sur la route de [[Versailles]], dispose d'un patrimoine forestier remarquable : la moitié de son territoire est occupé par la [[forêt de Meudon]] et la [[forêt de Fausses-Reposes]], héritage des chasses des rois de France.
+
+== Géographie ==
+{{Article connexe|Géographie des Hauts-de-Seine}}
+=== Localisation ===
+Chaville est une commune de la [[banlieue]] ouest de [[Paris]], le long de l'ancienne route royale constituée par l'ancienne [[route nationale 10 (France métropolitaine)|route nationale 10]] reliant Paris à [[Versailles]], à {{nobr|13 km}} à vol d'oiseau du sud-ouest de la [[cathédrale Notre-Dame de Paris]], [[point zéro des routes de France]].
+
+Chaville est située à {{unité|5|kilomètres}} à l'est du [[château de Versailles]], à {{unité|4,5|kilomètres}} à l'ouest du [[pont de Sèvres]] ([[Boulogne-Billancourt]]) et à {{unité|8|kilomètres}} de la [[Porte de Sèvres]] ([[15e arrondissement de Paris|Paris {{15e}}]]) par la [[Pavé des Gardes|route du Pavé des Gardes]].
+
+Elle se trouve donc dans l'[[aire urbaine de Paris]], dans son [[unité urbaine de Paris|unité urbaine]], dans sa [[zone d'emploi]] et dans son [[bassin de vie]]<ref name="meta-insee" group="I"/>.
+
+=== Communes limitrophes ===
+La commune est limitrophe de [[Meudon]] au sud-est, de [[Viroflay]] ([[Yvelines]]) à l'ouest, de [[Vélizy-Villacoublay]] [[Yvelines]]) au sud-ouest, de [[Ville-d'Avray]] au nord-ouest et de [[Sèvres]] au nord et à l'est.
+
+{{Carte communes limitrophes |opacité_limitrophe=0.2 |taille_bordure=4 |texte={{centrer|Le territoire de la commune dans son environnement et ses communes limitrophes<ref group=Note>Accès au lien de l'article Wikipédia de la commune limitrophe en cliquant sur celle-ci.</ref>.}} |zoom=11 |hauteur=400 |largeur=600 }}
+
+{{clr|left}}
+{{Communes limitrophes
+|commune = ''Chaville''
+|nord-ouest = [[Ville-d'Avray]] 
+|nord = ''[[Forêt de Fausses-Reposes]]''
+|nord-est = [[Sèvres]]
+|ouest = [[Viroflay]] (''[[Yvelines]]'')
+|est = [[Meudon]]
+|sud-est = ''[[Forêt de Meudon]]''
+|sud = [[Vélizy-Villacoublay]] (''[[Yvelines]]'')
+}}
+
+=== Géologie et relief ===
+La superficie de la commune est de {{unité|355|hectares}} ; l'altitude varie de {{unité/2|63|à=173|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>.
+
+La commune est située à l'est de la [[plaine de Versailles]], au sud-ouest de la vallée de la [[Seine]].
+
+Le relief de la ville est formé d'une "cuvette". Le passage par une pente à 14 % est même nécessaire si l'on veut rejoindre Chaville à la sortie de la [[Route nationale 118|RN 118]] (rue du Pavé-des-Gardes).
+
+Elle occupe une partie de la vallée du [[ru de Marivel]], aujourd'hui entièrement recouvert et qui servait aux blanchisseurs du quartier de Doisu.
+Le coteau exposé au sud (Fausses-Reposes) est nettement plus ensoleillé que le coteau exposé au nord (forêt de Meudon). À ces deux types d'ensoleillement correspondent deux types de végétation bien distincts.
+
+Le « bois de Chaville » de la chanson de [[Pierre Destailles]] en 1953<ref>''Tout ça parce qu'au bois d'Chaville'', 1953, paroles de [[Pierre Destailles]], musique de [[Claude Rolland]], interprétée entre autres par [[Jacques Pills]] et [https://www.youtube.com/watch?v=BcqIIhzYpKI Pierre Destailles]</ref> n'est donc pas un lieu géographique en tant que tel, ce qui n'a pas empêché la Fête du muguet de se tenir de 1956 à [[1968]]<ref>[http://www.musee-imaginaire.fr/muguet.htm Les Fêtes du Muguet] qui se tenaient chaque {{1er}} mai, se terminaient par l'élection d'une Reine du Muguet.</ref>.
+
+=== Hydrographie ===
+[[File:92022-Chaville-Hydro.jpeg|vignette|redresse=1.4|Carte hydrographique de la commune.]]
+
+Depuis que le [[Ru de Marivel]], qui prend sa source sans le quartier de [[Porchefontaine]] à [[Versailles]] et se jette dans la [[Seine]] près du [[Pont de Sèvres]], a été busé et enterré, aucun cours d'eau naturel ne draine la commune.
+
+D'autres petits ruisseaux tels que le ru de la Ferme et le ru de Morval ont également été couverts<ref>{{Lien web
+|format=pdf
+|url=https://www.ville-chaville.fr/fileadmin/documents/2.Ville_et_territoire/4.La_mairie/5._Les_conseil_consultatifs/2.Le_CC2D/CC2D_Compte-rendu_21.09.2013.pdf
+|titre=Conseil communal de développement durable - Compte-rendu de la séance du samedi 21 septembre 2013
+|éditeur=https://www.ville-chaville.fr
+|consulté le=27 novembre 2025}}.</ref>.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |titre=Zonages climatiques en France métropolitaine. |url=http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html |site=pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.2| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|667 mm}}, avec {{Unité|11.1|jours}} de précipitations en janvier et {{Unité|8.1|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Toussus-le-Noble]] à {{Unité|9|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Chaville,Hauts-de-Seine/toussus-le-noble,Yvelines |titre=Orthodromie entre Chaville et Toussus-le-Noble |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.5| °C }} et le cumul annuel moyen de précipitations est de {{Unité|677.0|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en novembre 2022<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}</ref>.
+
+=== Milieux naturels et biodiversité ===
+[[Fichier:Chaville étang d'Ursine.JPG|vignette|Crépuscule sur l'étang d'Ursine.]]
+[[File:Forêt_Fausses_Reposes_-_Chaville_(FR92)_-_2023-02-18_-_3.jpg|vignette|Forêt de Fausses Reposes.]]
+Chaville est bordée au nord-ouest par la [[forêt de Fausses-Reposes]] et au sud-est par la [[forêt de Meudon]]. Bien qu'il soit situé près de Paris, le territoire de Chaville est couvert à 44 % de forêts, ce qui en fait l'une des communes les plus boisées de la proche banlieue.
+
+Gérées par l'[[Office national des forêts]], la [[forêt de Fausses-Reposes]] et la [[forêt de Meudon]] couvrent une grande partie du territoire communal. Celle de Meudon abrite également l'étang de l'Ursine et le parc forestier de la Mare-Adam, co-géré avec la commune.
+
+La commune a également en charge deux parcs forestiers (La Mare-Adam et La Martinière), cinq jardins (Allée des Chênes, François-Mitterrand, Hôtel de Ville, Simone-Veil, Victor-Usher) et sept squares et parvis<ref>{{Lien web |langue=fr |titre=Parcs, jardins et squares |url=http://www.ville-chaville.fr/la-ville-durable/nature-en-ville/les-parcs-jardins-et-squares-1230.html |site=Site Internet du/de la Ville de Chaville}}.</ref>.
+
+{| class="wikitable"
+|+'''Inventaire au 31 décembre 2005'''
+|-----
+! scope="col"| Intitulé
+! scope="col"| Ensemble classé
+! scope="col"| Ensemble inscrit
+|-----
+| align="left" |Bois de Meudon et Viroflay et leurs abords
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Étang d'Ursine et ses berges
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Bois de Fausses-Reposes
+| align="center" |
+| align="center" |x
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/amfphp/services/visiaurif/requetes/scripts/main.php?layer=communes_fiche&function=site&insee=92022 Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 2 juillet 2010</ref>
+|}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Chaville est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref group=I name=meta-insee>{{Métadonnées Commune|92022|chaville|Chaville}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref group=I name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+{| class="wikitable left"
+|+'''Occupation des sols en 2021'''
+|-----
+! scope="col"| Type d'occupation
+! scope="col"| Pourcentage
+! scope="col"| Superficie<br /> <small>(en hectares)</small>
+|-----
+| align="left" |Bois et forêts, Autres espaces naturels
+| align="right" |46 %
+| align="right" |162,6
+|-----
+| align="left" |Habitats individuels et collectifs, espaces ouverts artificialisés
+| align="right" |43 %
+| align="right" |154,3
+|-----
+| align="left" |Activités, Equipements, Transport et Carrières
+| align="right" |11 %
+| align="right" |40,2
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Institut Paris Région]]-MOS 2021''<ref>[https://geoweb.iau-idf.fr/ressources/cartoviz/mos2021/communes/92022.pdf Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 27 novembre 2025</ref>
+|}
+[[Fichier:92022-Chaville-Sols.png|vignette|redresse=1.4|Carte de l'occupation des sols.]]
+{{clr|right}}
+
+=== Habitat et logement ===
+En 2022, le nombre total de [[logement]]s dans la commune était de {{formatnum:10406}}, alors qu'il était de {{formatnum:9648}} en 2016 et de {{formatnum:8927}} en 2011<ref group=I>{{lienweb|titre=Chiffres-clés - Logement en 2022 à Chaville - Section LOG T1|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92022#ancre-LOG_T1 |consulté le=26 novembre 2025}}.</ref>.
+
+Parmi ces logements, 91,5 % étaient des [[résidence principale|résidences principales]], 2,4 % des résidences secondaires et 6,1 % des logements vacants. Ces logements étaient pour 21,2 % d'entre eux des [[maison|maisons individuelles]] et pour 76,1 % des [[appartement]]s<ref name=LOGT1 group=I/>.
+
+Le tableau ci-dessous présente la typologie des logements à Chaville en 2022 en comparaison avec celle des Hauts-de-Seine et de la France entière. Une caractéristique marquante du parc de logements est ainsi la faible proportion des [[résidence secondaire|résidences secondaires]] et logements occasionnels (2,4 %) par rapport au département (4 %) et à la France entière (9,7 %).
+
+{| class="wikitable centre" style="text-align:center;font-size:90%;"
+ |+ Le logement à Chaville en 2022.
+ |-
+! scope="col" style="background: #DDFFDD; color:#000000;" | Typologie
+! scope="col" style="background: #DDFFDD; color:#000000;" | Chaville<ref name=LOGT1 group=I>{{lienweb|titre=Chiffres-clés - Logement en 2022 à Chaville - Section LOG T1 bis|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92022#ancre-LOG_T1bis |consulté le=26 novembre 2025}}.</ref> 
+! scope="col" style="background: #DDFFDD; color:#000000;" | Hauts-de-Seine<ref group=I>{{lienweb|titre=Chiffres-clés - Logement en 2022 dans les Hauts-de-Seine - Section LOG T1bis|url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#ancre-LOG_T1bis |consulté le=26 novembre 2025}}.</ref> 
+! scope="col" style="background: #DDFFDD; color:#000000;" | France entière<ref group=I>{{lienweb|titre=Chiffres-clés - Logement en 2022 dans la France entière  - Section LOG T2|url=https://www.insee.fr/fr/statistiques/2011101?geo=FE-1#ancre-LOG_T1bis |consulté le=26 novembre 2025}}.</ref> 
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Résidences principales (en %)
+| style="background: #FFFFFF; color:#000000;"  |91,5
+| style="background: #FFFFFF; color:#000000;"  |89,4
+| style="background: #FFFFFF; color:#000000;"  |82,3
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Résidences secondaires et logements occasionnels (en %)
+| style="background: #FFFFFF; color:#000000;"  |2,4
+| style="background: #FFFFFF; color:#000000;"  |4
+| style="background: #FFFFFF; color:#000000;"  |9,7
+ |-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Logements vacants (en %)
+| style="background: #FFFFFF; color:#000000;"  |6,1
+| style="background: #FFFFFF; color:#000000;"  |6,6
+| style="background: #FFFFFF; color:#000000;"  |8
+ |-
+|}
+=== Projets d'aménagements ===
+En 2015, la Ville a achevé de rénover le centre-ville, avec la création de près d’un hectare de nouveaux espaces publics arborés et plantés<ref>{{Lien web |titre=Le Cœur de ville |url=https://www.ville-chaville.fr/ville-territoire/bienvenue-a-chaville/le-coeur-de-ville-498.html |site=Site Internet du/de la Ville de Chaville |consulté le=}}.</ref> : la place du Marché, le square des Coteaux, le parvis des Écoles, la rue des Fontaines-Marivel, l’allée de la Forêt, ainsi que le square et le parvis de l’église Notre-Dame de Lourdes en 2018. Intitulé Cœur de ville, ce projet permet de relier la ville et la forêt, entre l’avenue Roger-Salengro et la route du Pavé-des-Gardes. Il comprend la MJC-25 de la Vallée, un bâtiment à l’architecture remarquée dans toutes les revues internationales spécialisées<ref>[http://www.leparisien.fr/hauts-de-seine-92/boulogne-billancourt-92100/chaville-la-nouvelle-mjc-inauguree-et-deja-primee-25-09-2015-5126887.php].</ref>, basse consommation, parfaitement isolé, tant sur le plan énergétique que sur le plan acoustique, ainsi qu’une halle du marché de {{Unité|350|m|2}} ouverte sur l’extérieur et surmontée de deux étages de bureaux.
+
+Entre 2018 et 2020, la requalification des quartiers de la ville s’est poursuivie pour donner vie à deux pôles secondaires de vie et d’animation : 
+* Le secteur de la gare Chaville Rive gauche, avec le remplacement, route des Huit-Bouteilles, de l’ancienne guinguette "Au Petit Robinson" par le jardin Simone-Veil, limitrophe du parc forestier de la Mare Adam où s’est installé un parcours accrobranche remarquable.
+* Le Carré Atrium, avec la mise en place d’un espace public traversant doté de deux placettes se répondant de part et d’autre d’une avenue Roger Salengro redessinée, ainsi qu’une résidence avec des commerces en pied d’immeuble.
+
+Deux nouveaux pôles sont par ailleurs en cours de réaménagement : 
+* Le secteur de la gare Chaville Rive droite, avec l’édification de projets immobiliers dotés de commerces en pied d’immeuble<ref>[http://www.lemoniteur.fr/article/hauts-de-seine-chaville-engage-deux-projets-de-reamenagement-autour-de-la-gare-et-de-la-rue-de-la-fontaine-henri-iv.2346184].</ref>.
+* Le secteur de la gare Chaville Vélizy, et notamment la rue de Jouy où des projets d’urbanisme commercial seront implantés.
+
+=== Voies de communication et transports ===
+[[File:Carte_postale_-_Chaville_-_La_Gare_de_Chaville-Vélizy.jpg|thumb|Gare de Chaville Vélizy.]]
+==== Voies routières ====
+Chaville est traversée par l'ancienne [[Route nationale 10 (France)|RN 10]], aujourd'hui RD 910, qui constitue l'artère principale de la commune. Cet axe, reliant [[Paris]] à [[Versailles]], traverse la ville d'est en ouest sous le nom d'[[Avenue Roger-Salengro (Chaville)|avenue Roger-Salengro]] et concentre une grande partie des équipements publics, commerces et services municipaux.
+
+Parmi les autres axes structurants figurent le [[Pavé des Gardes]] (RD 181), reliant la Pointe de Chaville aux hauteurs de [[Sèvres]] et [[Meudon]] ainsi qu'à la [[route nationale 118]] ({{sortie|2}}), à travers la [[forêt de Meudon]], et la [[Rue Anatole-France (Chaville)|rue Anatole-France]], prolongée par la [[Rue de Jouy (Chaville et Viroflay)|rue de Jouy]], permettant de rejoindre [[Vélizy-Villacoublay]] et l'[[Autoroute A86 (France)|autoroute A86]] par l'RD 53. 
+
+Ces axes constituent l'essentiel du réseau départemental de la commune. Le reste de la voirie est composé de voies communales, majoritairement limitées à {{Unité|30|km/h}}, voire {{Unité|20|km/h}} dans les zones résidentielles.
+
+==== Desserte ferroviaire ====
+Fait notable pour une commune de cette taille, Chaville est desservie par trois gares ferroviaires :
+* la [[gare de Chaville-Rive-Droite]], desservie par les [[ligne L du Transilien|lignes L]] et [[ligne U du Transilien|U du Transilien]] ([[ligne de Paris-Saint-Lazare à Versailles-Rive-Droite]]), reliant notamment [[gare de Paris-Saint-Lazare|Paris-Saint-Lazare]], [[gare de la Défense|La Défense]] et [[gare de Versailles-Rive-Droite|Versailles-Rive-Droite]], ainsi que [[Gare de Saint-Quentin-en-Yvelines - Montigny-le-Bretonneux|Saint-Quentin-en-Yvelines - Montigny-le-Bretonneux]] via [[gare de Versailles-Chantiers|Versailles-Chantiers]] ''([[Raccordement de Viroflay|Viaduc de Viroflay]])'' ;
+* la [[gare de Chaville-Rive-Gauche]], desservie par la [[ligne N du Transilien]] ([[ligne de Paris-Montparnasse à Brest]]), reliant [[gare de Paris-Montparnasse|Paris-Montparnasse]] à l'ouest de la région (au département des [[Yvelines]]) ;
+* la [[gare de Chaville - Vélizy]], desservie par la [[ligne C du RER d'Île-de-France|ligne C du RER]] ([[ligne des Invalides à Versailles-Rive-Gauche]]), reliant le sud et l'ouest de la région via [[gare de Javel|Javel]] et [[gare de Paris-Austerlitz|Paris-Austerlitz]], et située sur la commune de [[Viroflay]] mais à proximité immédiate de Chaville.
+Cette desserte ferroviaire assure une excellente accessibilité de la commune vers les principaux pôles de l'ouest parisien.
+<gallery mode="packed" caption="Les gares de Chaville">
+File:Chaville - Vélizy RER C 2022 56.jpg|La gare de Chaville - Vélizy.
+File:Gare_Chaville_Rive_Droite_-_Chaville_(FR92)_-_2023-02-18_-_5.jpg|La gare de Chaville-Rive-Droite.
+File:Gare_Chaville_Rive_Gauche_-_Chaville_(FR92)_-_2023-08-20_-_2.jpg|La gare de Chaville-Rive-Gauche.
+</gallery>
+
+==== Transports en commun routiers ====
+Chaville est traversée par la ligne [[Réseau de bus Rive Gauche#Ligne 171|171]] du [[réseau de bus Rive Gauche]], reliant [[Pont de Sèvres (métro de Paris)|Pont de Sèvres]] au [[Château de Versailles]]. Cette ligne constitue l'axe principal de desserte en bus de la commune et est l'héritière de l'[[Ligne de tramway 1 (Paris)|ancienne ligne de tramway Boulogne - Versailles]].
+
+La commune est également desservie par plusieurs lignes des réseaux [[Réseau de bus de Vélizy Vallées|Vélizy Vallées]] (6132, 6133 et 6134) et [[Lignes de bus Grand Paris Seine Ouest|Grand Paris Seine Ouest]] (GPSO Bus, Chavilbus et 469), assurant les liaisons locales et intercommunales. 
+
+La desserte nocturne est assurée par les lignes du réseau [[Noctilien]] ([[Lignes de bus Noctilien de N01 à N99#Ligne N66|N66]], [[Lignes de bus Noctilien de N100 à N199#Ligne N160|N160]] et [[Lignes de bus Noctilien de N100 à N199#Ligne N161|N161]]).
+
+==== Pistes cyclables ====
+La commune dispose de plusieurs aménagements cyclables, notamment en lisière et à l'intérieur des espaces boisés. Le réseau cyclable local s'inscrit dans les continuités existantes à l'échelle intercommunale, en lien avec les communes voisines.
+
+== Toponymie ==
+Le nom de la localité est attesté sous les formes ''Inchadi villa'' vers l'an 800<ref>Bulletin philologique et historique (jusqu'à 1610) du Comité des travaux historiques et scientifiques; page 214.</ref>, ''Cativilla'' en 1129, ''Chavilla'' en 1459, ''Calida Villa'', ''Ville chat''<ref>[[Hippolyte Cocheris]], ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>.
+
+Chaville remonte sans doute à ''*Inchad villa'', par aphérèse de l'élément ''In-'' compris sans doute comme l'article indéfini ''un'' ou le préfixe négatif ''in-'', avec en même temps un amuïssement du ''d'' de ''Inchad(us)'', [[anthroponyme]] de type germanique. Le sens global est donc celui de « domaine d’''Inchadus'' »<ref>[[Michel Roblin]], ''Le terroir de Paris aux époques gallo-romaine et franque'', {{p.|274}}.</ref>.
+
+Il existe une ''allée de Chaville'' à [[Vélizy-Villacoublay]] et plusieurs communes du [[Québec]] au [[Canada]] ont une ''rue de Chaville'', notamment à [[Gatineau]] et à [[Laval (Québec)|Laval]].
+
+== Histoire ==
+{{article détaillé|Histoire des Hauts-de-Seine|Histoire de l'Île-de-France}}
+
+=== Moyen Âge ===
+Entre 811 et 831, l'[[Liste des évêques puis archevêques de Paris|évêque de Paris]], Ichad ou [[Inchadus]], crée un hameau appelé '''Inchadivilla''' pour la convalescence des patients de l'[[Hôtel-Dieu de Paris|Hôtel-Dieu]]<ref name="Chaville et son histoire">{{Lien web |titre=Chaville et son histoire |url=http://www.ville-chaville.fr/culture-patrimoine/le-patrimoine-historique/chaville-et-son-histoire-437.html |site=Mairie de Chaville |consulté le=novembre 2025}}.</ref>.
+
+=== Temps modernes ===
+En 1654, le [[secrétaire du roi]] [[chancelier de France]] [[Michel Le Tellier (1603-1685)|Michel Le Tellier]] était [[seigneur]] de Chaville et de Viroflay. Son fils, [[François Michel Le Tellier de Louvois|Louvois]], [[ministère de la Guerre (France)|ministre de la guerre]] sous [[Louis XIV]] fit construire le [[Château de Chaville]], inspiré du Versailles de Louis XIII. Il remplace l'un des trois anciens châteaux féodaux. L'immense domaine avec bassins, jets d'eau, communs, étangs, forêt débordait sur l'actuelle commune de Viroflay, où se pratiquait l'élevage (dans le « parc aux vaches » qui deviendra « haras royal » puis quartier du Haras).
+
+Le {{date-|21|janvier|1696}}, le roi [[Louis XIV]] achète cette terre pour son fils aîné, le [[Louis de France (1661-1711)|Grand Dauphin]]<ref>{{Lien web |titre=Chaville historique |url=http://www.histoire-locale.fr/livre/CHAVILLE-0605.html |site=Histoire locale |consulté le=novembre 2025}}.</ref>.
+{{Article détaillé|Château de Chaville}}
+
+<gallery mode="packed" caption="Le château de Chaville">
+Fichier:Chateau_Chaville_plan_initial_1660_AD78_A_149_1.jpg|Plan initial du Château de Chaville.
+Fichier:Chateau_de_chaville_vers_1700.jpg|Vue cavalière du Château de Chaville.
+</gallery>
+
+==== La Grande Route au fil des siècles ====
+[[File:Carte_postale_-_Chaville_-_Grande_Rue_-_9FI-CHA_282.jpg|vignette|redresse|La Grande Rue.]]
+[[Fichier:Pavé_des_Gardes.jpg|vignette|redresse|La Route du Pavé-des-Gardes.]]
+À partir du moment de l'[[Histoire de Versailles|installation de la Cour Royale à Versailles]], Chaville, située stratégiquement entre Paris et le [[château de Versailles]] via la [[Route nationale 10 (France)|Grande Route principale]] et la [[Pavé des Gardes|route du Pavé des Gardes]], prend son essor avec le développement de nouvelles activités (notamment des [[relais de poste]])<ref>{{Lien web |titre=Paris-Versailles |url=http://nationale10.e-monsite.com/pages/decouvrir-la-nationale-10-historique/paris-versailles.html |site=Nationale 10 Paris Versailles |consulté le=novembre 2025}}.</ref>.
+
+Peu à peu, le centre ville s'est déplacé vers la Grande-Route, devenue aujourd'hui l'avenue Roger-Salengro. Un certain nombre d'édifices comme le groupe scolaire Paul-Bert, la mairie, l'église ou le marché ont été implantés le long de cet axe, qui a aussi servi d'appui au développement des quartiers du Petit Viroflay, du Bas Chaville, du Doisu et de la Pointe de Chaville.
+
+Cette grande route a également permis aux Chavillois de prendre part à de nombreux événements nationaux, notamment : 
+* les [[journées des 5 et 6 octobre 1789]] (marche révolutionnaire des Parisiens sur Versailles et retour de la famille royale à Paris),
+* le [[Siège de Paris (1870-1871)|siège de Paris par les Prussiens pendant la guerre de 1870-1871]],
+* le [[Libération de Paris|passage de la deuxième division blindée en route pour libérer la capitale de l'occupation allemande le 24 août 1944]] 
+* et les [[Jeux olympiques d'été de 2024]].
+
+=== Révolution française et Empire ===
+Lors de la [[Révolution française]], le château est vendu comme [[bien national]] à un entrepreneur qui le détruit et en vend les pierres. Certaines servent à construire la maison du maire Frémin, devenue aujourd'hui l'actuelle mairie.
+
+=== Époque contemporaine ===
+[[File:Carte_postale_-_Chaville_-_Pavé_des_Gardes_-_Restaurant_des_Sapins.jpg|thumb|Restaurant des Sapins à Chaville.]]
+Après la Révolution française, la ville poursuit son développement entre le développement des villas situées à proximité des forêts, l'arrivée du chemin de fer et le développement de nombreuses activités le long de la grande route<ref name="Chaville et son histoire" />.
+
+Vers 1823, le peintre [[Jean-Baptiste Camille Corot|Camille Corot]] dont les parents avaient acquis une propriété à [[Ville-d'Avray]] en 1817<ref>{{Lien web |langue=en |titre=Petit Chaville |url=https://artuk.org/discover/artworks/le-petit-chaville-near-ville-davray-141868 |site=artuk.org|consulté le=21 avril 2021}}.</ref>, a réalisé un tableau intitulé ''Le Petit Chaville''. C'est une huile sur papier, marouflé sur toile, aujourd'hui conservé à l'[[Ashmolean Museum]] à [[Oxford]]<ref>{{Lien web |langue=en |titre=Petit Chaville de Corot |url=https://collections.ashmolean.org/collection/browse-9148/per_page/25/offset/0/sort_by/random/category/paintings/object/47287 |site=ashmolean.org |consulté le=}}.</ref>.
+
+Quelques industries comme une brasserie, une usine métallurgique, des fours à chaux et surtout des carrières de calcaire ont pris un certain essor. Cependant, comme dans la plupart des villes du sud et de l'ouest de Paris, la [[blanchisserie]] a représenté l'activité la plus répandue depuis l'installation de la cour de Louis XIV à Versailles. En 1900, un tiers des Chavillois est occupé à laver, sécher et repasser le linge de la capitale.
+
+Avec la construction de trois lignes de chemins de fer entre 1840 et 1902, ainsi que de la ligne du [[tramway de Sèvres à Versailles]] reliant Paris à Versailles au début du {{s-|XX|e}}, Chaville a vu son tourisme dominical se développer et a attiré de nombreux Parisiens dans ses forêts, ses restaurants et ses guinguettes<ref>{{Lien web|url=http://www.ville-chaville.fr/fileadmin/documents/4.Culture_et_Patrimoine/3.Le_patrimoine_historique/Bornes_historiques/Borne_etang_ursine_6.pdf
+|titre=Temps des guinguettes|site=Mairie de Chaville|consulté le=novembre 2025}}.</ref>.
+
+<gallery mode="packed">
+Carte du chemin de fer de Paris Versailles.jpg|Carte du chemin de fer de Paris à Versailles, en 1839.
+Marmuse 2 - CHAVILLE - Station des Tramways et Bas....JPG|Le [[tramway de Sèvres à Versailles]] à la station de Chaville, au tout début du {{s|XX}}.
+</gallery>
+
+Au {{s-|XIX|e}}, la population a augmenté, pour atteindre {{nombre|3600|habitants}} en 1900.
+
+Ses forêts donnèrent à Chaville une certaine renommée. Dans les années 1950, le bois et son muguet sont rendus célèbres par la chanson de [[Pierre Destailles]] ''Tout ça parc' qu'au bois d'Chaville''. Chaque {{1er}} mai de 1956 à 1968, les fêtes du Muguet, qui se déroulaient sur une quinzaine de jours, attiraient de nombreux badauds. Les visiteurs pouvaient y croiser de nombreuses vedettes ([[Jean Carmet]] ou [[Annie Cordy]]), suivre le défilé de chars fleuris menés par la reine du muguet ou assister à diverses manifestations (défilés de mode, courses de moto-cross, corridas, match de football ou de catch)<ref>{{Lien brisé |titre=Musée imaginaire de Chaville : Fêtes du Muguet |url=http://www.musee-imaginaire.fr/muguet.htm |brisé le=30 septembre 2026}}.</ref>.
+
+Au cours du {{s-|XX|e}}, quelques nouvelles industries et entreprises tertiaires s'installent à Chaville. La vocation résidentielle de la ville, dont l'origine remonte à la mise en vente par lots des grands domaines ([[lotissement]] du parc Fourchon, le Clos de la Source en 1923), se renforce. Villas atypiques, maisons en meulière, architecture néoclassique, pavillons style années 1930, maisons ouvrières fleurissent alors.
+
+== Politique et administration ==
+=== Rattachements administratifs et électoraux ===
+==== Rattachements administratifs ====
+Jusqu’à la loi du 10 juillet 1964<ref>[http://www.legifrance.gouv.fr/texteconsolide/MPEAA.htm Journal Officiel, Loi {{n°|64-707}} du 10 juillet 1964 portant sur la réorganisation de la région parisienne]</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. Le redécoupage des anciens départements de la [[Seine (département)|Seine]] et de [[Seine-et-Oise]] place désormais la commune dans le département des [[Hauts-de-Seine]] et son [[arrondissement de Boulogne-Billancourt]]<ref group="I" name="meta-insee"/>, à la suite d'un transfert administratif effectif le {{date-|1|janvier|1968}}.
+
+Elle faisait partie depuis 1793 du [[canton de Sèvres]] de Seine-et-Oise. Lors de la mise en place des Hauts-de-Seine, la commune devient en 1967 le [[chef-lieu]] du [[canton de Chaville]]. Dans le cadre du [[redécoupage cantonal de 2014 en France]], cette circonscription administrative territoriale a disparu, et le canton n'est plus qu'une circonscription électorale.
+
+==== Rattachements électoraux ====
+Pour les [[élections départementales en France|élections départementales]], la commune fait partie [[redécoupage cantonal de 2014 en France|depuis 2014]] du [[canton de Meudon]]<ref group="I" name="meta-insee"/>. Les conseilles départementaux de ce canton sont depuis 2015 Denis Larghero et Armelle Tilly ([[Union des démocrates et indépendants|UDI]] / [[Les Républicains|LR]]).
+{{Article connexe |Liste des cantons des Hauts-de-Seine |Conseil départemental des Hauts-de-Seine |Liste des conseillers départementaux des Hauts-de-Seine }}
+Pour l'[[élections législatives en France|élection des députés]], elle fait partie depuis 1988 à la [[huitième circonscription des Hauts-de-Seine]]. La députée de cette circonscription est depuis 2022 [[Prisca Thevenot]] ([[Groupe Ensemble pour la République|Groupe EPR]]).
+{{Article connexe|Liste des circonscriptions législatives des Hauts-de-Seine |Liste des députés des Hauts-de-Seine }}
+
+=== Intercommunalité ===
+[[Fichier:Logo_EPT_Grand_Paris_Seine_Ouest_2016.svg|vignette|redresse=0.5|Grand Paris Seine Ouest.]]
+La commune était membre depuis le {{date-|1|1|2004}} de la [[Communauté d'agglomération Arc de Seine]]. Celle-ci a décidé de s'unir avec l'intercommunalité voisine [[communauté d'agglomération Val de Seine]] pour former, le {{date-|1|1|2010}}, à la [[Établissement public territorial Grand Paris Seine Ouest|communauté d'agglomération Grand Paris Seine Ouest]].
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date-|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>. La [[loi portant nouvelle organisation territoriale de la République]] du {{date-|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000 habitants}}, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc été intégrée le {{date-|1|1|2016}} à l'[[Établissement public territorial Grand Paris Seine Ouest]]<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1516952D|texte= Décret {{n°|2015-1656}} du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Meudon}} sur [[Légifrance]].</ref>.
+
+L'EPT G.P.S.O. regroupe 8 communes pour un total de {{nombre|318815|habitants}} (données 2020) et une superficie de 32,38&nbsp;km². Les communes sont [[Boulogne-Billancourt]], Chaville, [[Issy-les-Moulineaux]], [[Marnes-la-Coquette]], [[Meudon]], [[Sèvres]], [[Vanves]] et [[Ville-d'Avray]].
+
+Le siège de l'intercommunalité est situé à [[Meudon]], [[route de Vaugirard]]. Elle est présidée depuis 2010 par [[Pierre-Christophe Baguet]], également maire de [[Boulogne-Billancourt]].
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Seine Ouest|Liste des intercommunalités des Hauts-de-Seine}}
+
+=== Élections municipales et métropolitaines ===
+==== Résultats des derniers scrutins ====
+{{Article connexe|Élections municipales de 2014 dans les Hauts-de-Seine|Élections municipales de 2020 dans les Hauts-de-Seine|Élections municipales de 2026 dans les Hauts-de-Seine}}
+
+[[Jean-Jacques Guillet]] ([[Union pour un mouvement populaire|UMP]], [[Les Républicains|LR]] puis [[Divers droite|DVD]]) est le maire de Chaville de {{date-|16 |mars|2008}} au 29 mars 2026. Il a succédé à Jean Levain, maire [[Parti radical de gauche|PRG]] de 1995 à 2008.
+
+Au premier tour des [[élections municipales de 2014 dans les Hauts-de-Seine]], la liste UMP-UDI 	menée par le maire sortant [[Jean-Jacques Guillet ]]] obtient la [[majorité absolue]] des suffrages exprimés, avec {{nobr|4 053 voix}} (53,49 %, 26 conseillers municipaux élus dont 6 communautaires), devançant très largement les listes menées respectivement par<ref>[https://www.archives-resultats-elections.interieur.gouv.fr/resultats/MN2014/092/092022.php Résultats officiels pour la commune Chaville], sur ''[[Ministère de l'Intérieur (France)]]''</ref> : Thierry Besançon (DVG, {{nobr|1 609 voix}}, 21,23 %, ; Catherine Lime-Biffe (PS, {{nobr|1 495 voix}}, 19,73 % ; Monique Couteaux (FG, 420 voix, 5,54 %). Lors de ce scrutin, 39,15 % des électeurs se sont abstenus.
+
+Au second tour des [[élections municipales de 2020 dans les Hauts-de-Seine]]<ref>{{Article |auteur1=  Ariane Riou 
+ |titre= Municipales à Chaville : des opposants ambitieux face au maire sortant
+ |périodique=  [[Le Parisien]], édition des Hauts-de-Seine |date= 3/3/2020
+ |lire en ligne= https://www.leparisien.fr/hauts-de-seine-92/municipales-a-chaville-des-opposants-ambitieux-face-au-maire-sortant-03-03-2020-8271513.php
+ |consulté le=26/11/2025}} {{Citation|Jean-Jacques Guillet, qui a lâché son étiquette LR, vise un troisième mandat. Ses deux opposants de gauche et écologistes espèrent tirer leur épingle du jeu dans une campagne plus ouverte que prévu}}.</ref>, la liste DVD-LREM-UDI-MoDem-LR<ref>{{Article |auteur1= F.H. 
+ |titre= Municipales dans les Hauts-de-Seine : les Républicains ont fait leur choix dans les petites villes
+ |périodique=  [[Le Parisien]], édition des Hauts-de-Seine |date=9/10/2019
+ |lire en ligne= https://www.leparisien.fr/hauts-de-seine-92/municipales-les-republicains-ont-fait-leur-choix-dans-les-petites-villes-09-10-2019-8169630.php
+ |consulté le=26/11/2025}} {{Citation|Le maire de Chaville, Jean-Jacques Guillet (DVD), avait suivi avec ce pronostic : « Les Républicains n'ont plus d'avenir selon moi ». Visiblement, ils ne lui en tiennent pas rigueur…}}.</ref>-SL menée par le maire sortant  [[Jean-Jacques Guillet]] {{incise|bénéficiant de la fusion de la liste EELV du premier tour menée par David Ernest<ref>{{Article
+ |auteur1= Anissa Hammadi 
+ |titre= Municipales à Chaville : les écologistes fusionnent avec le maire sortant de droite
+ |périodique=  [[Le Parisien]], édition des Hauts-de-Seine |date= 2/6/2020|accès url=payant
+ |lire en ligne= https://www.leparisien.fr/hauts-de-seine-92/municipales-a-chaville-les-ecologistes-fusionnent-avec-le-maire-sortant-de-droite-02-06-2020-8328471.php?ts=1764180276157
+ |consulté le=26/11/2025}} {{Citation|Jean-Jacques Guillet (ex-LR) s’est allié avec David Ernest, la tête de liste écologiste, pour le second tour des élections. Ce dernier n’a pas le soutien de son parti, EELV}}.</ref>}} obtient la [[majorité absolue]] des suffrages exprimés, avec {{nobr|2 882 voix}} (50,89 %, 27 conseillers municipaux élus dont 1 métropolitain), devançant de {{nobr|101 voix}} celle DVG menée par Thierry Besançon, qui a obtenu {{nobr|2 781 voix}} 	(49,11 %, 8 conseillers municipaux élus). Lors de ce scrutin marqué par la [[pandémie de Covid-19 en France]], 56,84 % des électeurs se sont abstenus<ref>{{Lien web
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales-2020/092/092022.php
+|titre=Hauts-de-Seine (92) - Chaville
+|série=Accueil Municipales 2020 > Hauts-de-Seine (92) > C 
+|éditeur=Ministère de l'intérieur
+|consulté le=26 novembre 2025}}.</ref>.
+
+En 2026, Jean-Jacques Guillet est défait par son opposant de gauche Thierry Besançon par 50,81 % contre 49,19 %<ref>{{Lien web|url=https://www.lemonde.fr/resultats-municipales-2026/chaville-92022/ |titre=Résultats des élections municipales 2026 à Chaville - 92370 |éditeur=lemonde.fr  |date=22 mars 2026 |consulté le=31 mars 2026}}.</ref>.
+
+==== Administration municipale ====
+Le nombre d'habitants au dernier recensement étant compris entre {{formatnum:20000}} et {{formatnum:29999}}, le [[Élection municipale en France#Nombre et élection des conseillers municipaux|nombre de membres du conseil municipal]] est de 35<ref>{{Légifrance|base=CGCT|numéro=L2121-2|texte=art L. 2121-2 du code général des collectivités territoriales}}.</ref>.
+
+<center>
+'''Conseil municipal de Chaville 2020-2026'''<ref>{{Lien web |titre=Le Conseil municipal |url=https://www.ville-chaville.fr/ville-territoire/la-mairie/le-conseil-municipal-245.html |site=Site Internet du/de la Ville de Chaville |consulté le=}}.</ref>{{,}}<ref>[http://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales-2020/092/092022.php Résultats Municipales 2020 à Chaville]</ref>.
+
+{| class="toccolours"
+! !! width="15" |  !! width="150" | Groupe !! width="150" |Effectif !! width="150" | Liste
+|-  ALIGN="center"
+| || bgcolor="#3c77bf" |  || | [[Divers Droite|DVD]] || 27|| « Unis pour l'avenir de Chaville / Aimer Chaville - Chaville Ecologistes »
+|-  ALIGN="center"
+| || bgcolor="#ff8080" |  || [[Divers Gauche|DVG]] || 8|| « Vivons Chaville »
+|}
+</center>
+
+==== Liste des maires ====
+{{Article détaillé|Liste des maires de Chaville}}
+
+Depuis la [[libération de la France|Libération]], six maires se sont succédé à Chaville :
+
+{{ÉluDébut |Titre= Liste des maires successifs<ref>{{Lien web |titre= Les maires de Chaville |url= http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=13830 |site= francegenweb.org |consulté le= 20 août 2014}}.</ref> |Charte= commune}}
+{{Élu |Début= 1944 |Fin= 1947 |Identité= Henri Berland<ref>[https://maitron.fr/spip.php?article99354 Notice {{Citation|BERLAND Henri}}, ''Le Maitron en ligne''](maire de Chaville et non de Chatou, cf détail de la notice).</ref><br><small>(1899-1994)</small> |Parti= [[Parti communiste français|PCF]] |Qualité= Ouvrier tailleur, résistant<br>[[Canton de Sèvres|Ancien conseiller d’arrondissement]] <small>(1937 → 1940)</small>}}
+
+{{Élu |Début= 1947 |Fin= 1955 |Identité= Eugène Huttepain |Parti= [[Rassemblement du peuple français|RPF]] |Qualité= Ancien colonel, administrateur colonial<br><small>Démissionnaire</small>}}
+
+{{Élu |Début= 1955 |Fin= 14 mars 1971 |Identité= Gabriel Ausserré<br><small>(1906-1995)</small> |Parti= [[Section française de l'Internationale ouvrière|SFIO]]<br>puis [[Parti socialiste (France)|PS]] |Qualité= Employé de la [[RATP]] (ex-[[Société des transports en commun de la région parisienne|STCRP]])<br>[[Canton de Chaville|Conseiller général de Chaville]] <small>(1967→ 1973)</small>}}
+
+{{Élu |Début= 14 mars 1971 |Fin= juin 1995<ref>{{Article|auteur= Carine Dauger|titre= Le maire de Chaville raccroche. Isolé, l'UDF Marcel Houlier ne briguera pas de cinquième mandat|périodique= [[Libération (journal)|Libération]] |date= 22/5/1995|url texte= http://www.liberation.fr/libe-3-metro/1995/05/22/le-maire-de-chaville-raccrocheisole-l-udf-marcel-houlier-ne-briguera-pas-de-cinquieme-mandat_132678|consulté le=9 janvier 2016}}.</ref>
+|Identité= Marcel Houlier<ref>{{Article|titre= Chaville : Décès de Marcel Houlier|périodique= [[Le Parisien]], édition des Hauts-de-Seine |date= 16/10/2007|url texte= http://www.leparisien.fr/hauts-de-seine/24-heures-16-10-2007-3291318645.php |consulté le= 9 janvier 2016}}.</ref><br><small>(1923-2007)</small>
+|Parti= [[Centre démocrate (France)|CD]] puis<br>[[Union pour la démocratie française|UDF]]-[[Centre des démocrates sociaux|CDS]] |Qualité= Ingénieur électronicien<br>[[Conseil régional d'Île-de-France|Conseiller régional d'Île-de-France]]<br>[[Canton de Chaville|Conseiller général de Chaville]] <small>(1982 → 1996)</small><br>Vice-président du [[Conseil général des Hauts-de-Seine|conseil général]]}}
+
+{{Élu |Début= juin 1995 |Fin= 16 mars 2008<ref>{{Article|auteur= Marisa Faion|titre= Jean Levain candidat à sa propre succession|périodique= Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 4/10/2007|url texte= http://www.leparisien.fr/hauts-de-seine/jean-levain-candidat-a-sa-propre-succession-04-10-2007-2008437585.php |consulté le= 9 janvier 2016}}.</ref>{{,}}<ref name="LP21032008" /> |Identité= Jean Levain<br><small>(1945- )</small> |Parti= [[Parti radical de gauche|PRG]] |Qualité= Cadre d'une banque internationale<br>[[Conseil régional d'Île-de-France|Conseiller régional d’Île-de-France]] <small>(2006 → 2010)</small><br>{{1er}} vice-président d'[[Communauté d'agglomération Arc de Seine|Arc de Seine]] <small>(2003 → 2008)</small>}}
+
+{{Élu |Début= 16 mars 2008<ref name="LP21032008">{{Lien web|titre= Sept maires élus dès vendredi|périodique= [[Le Parisien]] |date= 21 mars 2008|url= http://elections.leparisien.fr/elections-municipales-2008/hauts-de-seine-92-municipales/6716-sept-maires-elus-des-aujourdhui.php |consulté le= 21 août 2014}}.</ref> |Fin= 27 mars 2026 |Identité= [[Jean-Jacques Guillet]] |Parti= [[Union pour un mouvement populaire|UMP]] → [[Les Républicains|LR]]<br/> <small>puis</small> [[Divers droite|DVD]]<ref>{{Article|auteur= Anne-Sophie Damecour|titre= Plusieurs maires des Hauts-de-Seine claquent la porte des Républicains|sous-titre= Plusieurs élus doivent annoncer ce lundi soir lors d’un bureau politique exceptionnel de la fédération, à Neuilly, qu’ils quittent le parti dirigé jusqu’à dimanche soir par Laurent Wauquiez|périodique= [[Le Parisien]], édition des Hauts-de-Seine |date=2/6/2019|lire en ligne= http://www.leparisien.fr/hauts-de-seine-92/plusieurs-maires-des-hauts-de-seine-claquent-la-porte-des-republicains-02-06-2019-8084649.php|consulté le= 18 juillet 2019}} {{Citation|Jean-Jacques Guillet, maire de Chaville, a lui d'ores et déjà annoncé son départ, ce dimanche sur Twitter. « C'est une décision qui a mûri au cours des dernières années, explique l'intéressé, qui évoque l'échec de 2017 à la présidentielle. Je n'ai pas voulu, vis-à-vis de certains collègues et des militants, quitter le parti plus tôt. Mais Les Républicains n'ont plus d'avenir selon moi}}.</ref> |Qualité= Ancien chef d'entreprise<br/>[[Liste des députés des Hauts-de-Seine|Député des Hauts-de-Seine]] ([[Huitième circonscription des Hauts-de-Seine|{{8e}} circ.]]) <small>(1993 → 2017)</small><br/>[[Canton de Chaville|Conseiller général de Chaville]] <small>(2004 → 2008)</small><br/>Vice-président de l'[[Établissement public territorial Grand Paris Seine Ouest|EPT Grand Paris Seine Ouest]] <small>(2016 → 2026)</small><br/>Président du [[Syndicat intercommunal pour le gaz et l'électricité en Île-de-France|SIGEIF]] <small>(1983 → 2026)</small><br/><small>Réélu pour le mandat 2014-2020</small><ref>{{Article|auteur1=Jérôme Bernatas|titre=Municipales : trois candidats pour un fauteuil à Chaville|sous-titre=Député-maire sortant, l’UMP Jean-Jacques Guillet va croiser le fer avec la socialiste Catherine Lime-Biffe et le radical de gauche Thierry Besançon.|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=5/2/2014|lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/trois-candidats-pour-un-fauteuil-05-02-2014-3560385.php|consulté le=3 mars 2020}}.</ref>{{,}}<ref>{{Lien web|url=http://www.ville-chaville.fr/50/78/le-maire.html|titre=Le maire |série=Vie municipale et services municipaux|site=ville-chaville.fr |année=2014|consulté le=9 janvier 2016}}.</ref><br/><small>Réélu pour le mandat 2020-2026</small><!-- <ref name="LP03032020">{{Article|auteur1=Ariane Riou|titre=Municipales à Chaville : des opposants ambitieux face au maire sortant|sous-titre=Jean-Jacques Guillet, qui a lâché son étiquette LR, vise un troisième mandat. Ses deux opposants de gauche et écologistes espèrent tirer leur épingle du jeu dans une campagne plus ouverte que prévu.|périodique=[[Le Parisien]], édition desw Hauts-de-Seine |date=3/3/2020|lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/municipales-a-chaville-des-opposants-ambitieux-face-au-maire-sortant-03-03-2020-8271513.php|consulté le=3 mars 2020 }} {{Citation|L'élu, qui a fait basculer Chaville à droite en 2008, a tout de même obtenu le soutien de cette frange politique, centre inclus, de l'UDI au MoDem, en passant par Libres!, LREM et LR (…) Têtes de listes : Jean-Jacques Guillet (DVD) ; Thierry Besançon (DVG) ; David Ernest (EELV)}}.</ref> -->}}
+
+{{Élu actuel |Début= 27 mars 2026 |Fin=  |Identité= Thierry Besançon |Parti= [[Parti socialiste (France)|PS]] |Qualité= Consultant en système d'information et cybersécurité<br/>Vice-président de l'[[Établissement public territorial Grand Paris Seine Ouest|EPT Grand Paris Seine Ouest]] <small>(2026 → )</small>}}
+{{ÉluFin}}
+
+=== Autres élections ===
+==== Élections présidentielles ====
+Résultats des deuxièmes tours :
+* [[Élection présidentielle française de 2012|Élection présidentielle de 2012]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2012 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Presidentielles/elecresult__PR2012/(path)/PR2012/011/092/092022.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 50,52 % pour [[Nicolas Sarkozy]] ([[Union pour un mouvement populaire|UMP]]), 49,48 % pour [[François Hollande]] ([[Parti socialiste (France)|PS]]). Le taux de participation était de 83,94 %.
+
+* [[Élection présidentielle française de 2017|Élection présidentielle de 2017]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2017 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Presidentielles/elecresult__presidentielle-2017/(path)/presidentielle-2017/011/092/092022.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 85,67 % pour [[Emmanuel Macron]] ([[Renaissance (parti)|REM]]), 14,33 % pour [[Marine Le Pen]] ([[Rassemblement national|FN]]). Le taux de participation était de 80,18 %.
+* [[Élection présidentielle française de 2022|Élection présidentielle de 2022]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2022 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Presidentielles/elecresult__presidentielle-2022/(path)/presidentielle-2022/011/092/092022.html|site=le site du Ministère de l'Intérieur|date=}}.</ref> : 80,90 % pour [[Emmanuel Macron]] ([[Renaissance (parti)|LREM]]), 19,10 % pour [[Marine Le Pen]] ([[Rassemblement national|RN]]). Le taux de participation était de 79,15 %.
+
+==== Élections législatives ====
+{{Article connexe|Huitième circonscription des Hauts-de-Seine}}
+Résultats des deuxièmes tours :
+* [[Élections législatives françaises de 2017|Élections législatives de 2017]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2017 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Legislatives/elecresult__legislatives-2017/(path)/legislatives-2017/092/09208022.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 64,40 % pour [[Jacques Maire (homme politique)|Jacques Maire]] ([[Renaissance (parti)|LREM]]), 35,60 % pour [[Gilles Boyer]] ([[Les Républicains (France)|LR]]). Le taux de participation était de 51,08 %.
+* [[Élections législatives françaises de 2022|Élections législatives de 2022]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2022 à Chaville|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives-2022/092/09208022.php|site=le site du ministère de l’intérieur|date=}}.</ref> : 61,89 % pour [[Prisca Thévenot]] ([[Ensemble (coalition française)|Ensemble]]), 38,11 % pour Annie Larroque Comoy ([[Nouvelle Union populaire écologique et sociale|NUPES]]). Le taux de participation était de 58,71 %.
+* [[Élections législatives françaises de 2024|Élections législatives de 2024]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2024 à Chaville|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives2024/ensemble_geographique/11/92/9208/92022/index.php|site=le site du ministère de l’intérieur|date=}}.</ref> : 58,77 % pour [[Prisca Thévenot]] ([[Ensemble (coalition française)|Ensemble]]), 41,23 % pour Salomé Nicolas-Chavance ([[Nouveau Front populaire|NFP]]). Le taux de participation était de 71,24 %.
+
+==== Élections européennes ====
+Résultats des deux meilleurs scores :
+* [[Élections européennes de 2019 en France|Élections européennes de 2019]]<ref>{{Lien web|titre=Résultat de l'élection européenne de 2019 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Europeennes/elecresult__europeennes-2019/(path)/europeennes-2019/011/092/092022.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 33,85 % pour [[Nathalie Loiseau]] ([[Renaissance (parti)|LREM]]), 18,72 % pour [[Yannick Jadot]] ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 61,82 %.
+* [[Élections européennes de 2024 en France|Élections européennes de 2024]]<ref>{{Lien web|titre=Résultat de l'élection européenne de 2024 à Chaville|url=http://www.lemonde.fr/resultats-europeennes-2024/chaville-92022/|site=Le Monde|date=}}.</ref> : 21,19 % pour [[Valérie Hayer]] ([[Renaissance (parti)|Renaissance]]), 19,18 % pour [[Raphaël Glucksmann]] ([[Place publique (parti politique)|Place publique]]). Le taux de participation était de 62,96 %.
+
+==== Élections régionales ====
+Résultats des deux meilleurs scores :
+* [[Élections régionales françaises de 2015|Élections régionales de 2015]]<ref>{{Lien web|titre=Résultat de l'élection régionale de 2015 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Regionales/elecresult__regionales-2015/(path)/regionales-2015/11/1192/1192022.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 51,96 % pour [[Valérie Pécresse]] ([[Union pour un mouvement populaire|UMP]]), 39,28 % pour [[Claude Bartolone]] ([[Parti socialiste (France)|PS]]). Le taux de participation était de 60,92 %.
+* [[Élections régionales françaises de 2021|Élections régionales de 2021]]<ref>{{Lien web|titre=Résultat de l'élection régionale de 2021 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Regionales/elecresult__regionales-2021/(path)/regionales-2021/11/1192/119292022.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 50,25 % pour [[Valérie Pécresse]] ([[Soyons libres|DVD]]), 30,84 % pour [[Julien Bayou]] ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 43,34 %.
+
+==== Élections départementales ====
+{{Article connexe|Canton de Meudon}}
+Résultats des deux meilleurs scores :
+* [[Élections départementales françaises de 2015|Élections départementales de 2015]]<ref>{{Lien web|titre=Résultat de l'élection départementale de 2015 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Departementales/elecresult__departementales-2015/(path)/departementales-2015/092/09217022.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 59,63 % pour Denis Larghero et Armelle Tilly ([[Union de la droite|DVD]]), 40,37 % pour Cécile Ardans-Vilain et Denis Maréchal ([[Parti socialiste (France)|PS]]). Le taux de participation était de 47,53 %.
+* [[Élections départementales françaises de 2021|Élections départementales de 2021]]<ref>{{Lien web|titre=Résultat de l'élection départementale de 2021 à Chaville|url=http://mobile.interieur.gouv.fr/Elections/Les-resultats/Departementales/elecresult__departementales-2021/(path)/departementales-2021/092/0929217022.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 59,22 % pour Denis Larghero et Armelle Tilly ([[Centre droit|DVD]]), 40,78 % pour Monique Couteaux et Moumene Hadji ([[Divers gauche|DVG]]). Le taux de participation était de 43,27 %.
+
+=== Jumelages ===
+{{Jumelages|zoom=4|titre=Villes jumelées avec Chaville}}
+
+Chaville est également jumelée avec les villes suivantes : 
+* {{jumelage|Thanh Hóa|Vietnam}}, depuis 1977<ref>{{lien web |langue=fr|titre=Jumelages|url=http://www.ville-chaville.fr/ville-territoire/bienvenue-a-chaville/les-jumelages-493.html |site=@Le Parisien |consulté le=21-12-2023}}.</ref>
+* {{jumelage|Korioukivka|Ukraine}}, depuis 2023<ref>{{lien web |langue=fr|titre=Koryukovka |url=http://www.leparisien.fr/val-de-marne-94/ile-de-france-six-nouvelles-villes-jumelees-avec-des-communes-ukrainiennes-06-12-2023-2SUF3RQKS5AXBFJKANWJCYV5OQ.php?ts=1703168088550 |site=@Le Parisien |consulté le=21-12-2023}}.</ref>
+
+== Équipements et services publics ==
+=== Espaces publics ===
+Chaville a obtenu le niveau « trois fleurs » en 2025 au [[concours des villes et villages fleuris]]<ref name="ville fleurie">[http://villes-et-villages-fleuris.com/les-communes-labelisees Toutes les communes fleuries].</ref>{{,}}<ref>[https://www.ville-chaville.fr/culture-patrimoine/le-patrimoine-naturel/le-fleurissement-429.html Le Fleurissement - Ville de Chaville]</ref>.
+
+=== Enseignement ===
+La commune relève de l'[[Académie (éducation)|académie]] de [[Versailles]]. Les écoles sont gérées par l’inspection générale de l'[[Ministère de l'Éducation nationale (France)|inspection départementale de l’Éducation nationale]] de Nanterre. La circonscription fait partie du bassin d'éducation et de formation de Boulogne-Billancourt.
+
+En 2025, la ville administre 5 [[école maternelle en France|écoles maternelles]] : ''Les Iris'', ''Les Jacinthes'', ''Le Muguet'', ''Les Myosotis'' et ''Les Pâquerettes'' ; et trois [[école élémentaire en France|écoles élémentaires]] communales : ''[[Anatole France]]'', ''[[Paul Bert]]'' et ''[[Ferdinand Buisson]]''<ref>[http://www.ville-chaville.fr/famille-education/vie-scolaire/etablissements-scolaires-649.html].</ref>.
+
+Le Département gère un [[collège en France|collège]], le collège ''[[Jean Moulin|Jean-Moulin]]''.
+
+Le lycée de secteur est le [[Lycée de Sèvres|lycée Jean-Pierre-Vernant de Sèvres]], qui accueille également des [[Sections internationales de Sèvres|sections internationales]] anglais et allemand<ref>[http://lyc-vernant-sevres.ac-versailles.fr/].</ref>.
+
+
+Les établissements universitaires sont situés à [[Paris]], sur le [[Université Paris-Saclay|plateau de Saclay]], à [[Université de Versailles-Saint-Quentin-en-Yvelines|Versailles Saint-Quentin-en-Yvelines]] et sur le campus de l'[[Université Paris-Nanterre|université Paris-Ouest Nanterre La Défense]].
+
+À cela, il faut ajouter un établissement privé, l'Institut Saint-[[Thomas de Villeneuve|Thomas-de-Villeneuve]], présent de la maternelle au lycée.
+
+=== Équipements culturels ===
+* '''L'Atrium''', situé sur le parvis Robert-Schuman, abrite une salle de spectacles et un cinéma<ref>{{Lien web|langue=fr|titre=Atrium de Chaville|url=http://www.atrium-chaville.fr/|date=}}.</ref>.
+
+* Sur le même parvis se trouve la '''médiathèque'''<ref>{{Lien web|langue=fr|titre=Médiathèque de Chaville|url=http://www.bm-chaville.fr/|date=}}.</ref> et le '''conservatoire'''<ref>{{Lien web|langue=fr|titre=Conservatoire de Chaville|url=http://www.ville-chaville.fr/culture-patrimoine/la-vie-culturelle/le-conservatoire-445.html
+/|date=}}.</ref> de Chaville.
+* À proximité de la place du Marché se trouve la '''Maison des Jeunes et de la Culture de la Vallée'''<ref>{{Lien web|langue=fr|titre=MJC-25|url=http://www.mjcdelavallee.fr/home/|date=}}.</ref>.
+
+=== Équipements sportifs ===
+Chaville compte de nombreuses associations sportives ([https://www.golfeurs-chaville.fr/ dont une dédiée au golf]) et a de nombreuses installations sportives<ref>{{Lien web|langue=fr|titre=Equipements sportifs de Chaville|url=http://www.ville-chaville.fr/jeunesse-sport/sport/equipements-sportifs-670.html/|date=}}.</ref> :
+* ''Le Centre sportif Jean-Jaurès'' comporte deux gymnases (Colette-Besson et Léo-Lagrange), un terrain de [[football]], une piste d’[[athlétisme]] à cinq couloirs, un [[dojo]] ainsi qu’un mur d’[[escalade]], un mur de [[tir à l'arc|tir à l’arc]] et un mur de [[pelote basque]] ;
+* le ''Centre sportif Alphonse-Halimi'' est composé d’un gymnase, d’un dojo et d’une salle de boxe ;
+* le ''Centre Val-Brisemiche'' est constitué de sept courts de [[tennis]] et de courts de [[squash]] ;
+* à proximité de la forêt de Meudon se situe le [[centre équestre]] du Val Saint Olaf
+* il y a également un autre dojo dans le bas de Chaville et un terrain de tir à l’arc (Jardin d'Arc).
+* les trois écoles primaires ainsi que le collège ont leur propre gymnase.
+
+=== Santé ===
+La ville regroupe de nombreux professionnels de santé<ref>[http://www.ville-chaville.fr/annuaire-de-la-ville-701/centre-medical-640.html?cHash=c964aeaf6cdc76162c9ad1b9da4d6268]</ref>.
+
+Le ''Centre Hospitalier des Quatre-Villes'', éclaté sur deux sites situés à Sèvres et Saint-Cloud, est le plus proche en temps et en kilomètres. Les [[Urgences|urgences médicales]] sont localisées sur le site de Saint-Cloud<ref>[http://www.ch4v.fr/]</ref>.
+
+Des établissements hospitaliers sont également situés au [[Hôpital André Mignot|Chesnay-Rocquencourt]], à [[Hôpital Ambroise-Paré (Boulogne-Billancourt)|Boulogne-Billancourt]], à [[Hôpital Antoine-Béclère|Clamart]], à [[Hôpital Raymond-Poincaré|Garches]], à [[Hôpital Foch|Suresnes]] et dans le [[Hôpital européen Georges-Pompidou|{{15e}} arrondissement de Paris]].
+
+=== Sécurité ===
+[[File:Véhicule_Police_Municipale_Parking_Hôtel_Ville_-_Chaville_%28FR92%29_-_2023-02-18_-_1.jpg|vignette|Police municipale de Chaville.]]
+Chaville possède une police municipale<ref>[http://www.ville-chaville.fr/espace-public-securite/securite/que-faire-qui-contacter-en-cas-de-probleme-609.html]</ref>. La commune dépend par ailleurs du [[Police nationale (France)|commissariat de police]] de [[Sèvres]].
+
+Des casernes de la [[Brigade de sapeurs-pompiers de Paris]] sont implantées à [[Boulogne-Billancourt]], [[Meudon]] et [[Saint-Cloud]]<ref>[http://www.ville-chaville.fr/annuaire-de-la-ville-701/pompiers-253.html?cHash=da68e3333cb860436c786ca1185378e8]</ref>. Elles font partie de la {{16e|compagnie}} de sapeurs-pompiers, dépendant du {{3e|groupement}} d'incendie, basé à [[Courbevoie]].
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+{{article connexe|Histoire du recensement de la population en France|Démographie de la France}}
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 52,5 %, soit en dessous de la moyenne départementale (52,9 %). De même, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 14,7 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92022#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|9913|hommes}} pour {{Unité|10681|femmes}}, soit un taux de 51,86 % de femmes, inférieur au taux départemental (52,28 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92022#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=3.5 |f80=5.8
+ |h65=8.8 |f65=11.2
+ |h55=10.4 |f55=11.0
+ |h40=22.6 |f40=21.6
+ |h25=23.8 |f25=22.1
+ |h15=12.6 |f15=12.3
+ |h00=18.3 |f00=16.1
+}}
+
+=== Sports et loisirs ===
+[[File:Épreuve_Marathon_Masculin_Jeux_Olympiques_2024_Route_Pavé_Gardes_-_Chaville_(FR92)_-_2024-08-10_-_16.jpg|thumb|Marathon masculin aux JO 2024.]]
+Il existe à Chaville un grand nombre d’associations sportives.
+
+Chaque année, la [[course Paris-Versailles]] traverse la commune le dernier dimanche de septembre. Elle se déroule sur un parcours de {{unité|16|km}}, du pied de la [[Tour Eiffel]] jusqu'au [[château de Versailles]], via [[Paris 15e|Paris {{15e}}]], [[Issy-les-Moulineaux]], [[Meudon]], Chaville, [[Vélizy-Villacoublay]], [[Viroflay]] et traverse la [[forêt de Meudon]] sur {{unité|6|km}}<ref name="parcours">{{fr}} {{Lien web|url=http://www.parisversailles.com/lgc_parcours.php|titre=Parcours|site=Paris Versailles}}</ref>.
+
+Au printemps, l'[[Éco-Trail de Paris Île-de-France]] traverse la commune par la [[forêt de Meudon]].
+
+Lors des [[Jeux olympiques d'été de 2024]], les épreuves du [[Marathon masculin aux Jeux olympiques d'été de 2024|marathon masculin]] et du [[Marathon féminin aux Jeux olympiques d'été de 2024|marathon féminin]] traversent la commune. La dernière nuit des Jeux olympiques est par ailleurs marquée par une épreuve innovante : le « Marathon pour tous », qui réunit des dizaines de milliers de participants sur le parcours précédemment emprunté par les concurrents en compétition. La commune voit également passer lors de ces Jeux Olympiques de 2024 les épreuves de [[Cyclisme sur route aux Jeux olympiques d'été de 2024|cyclisme sur route]].
+
+=== Cultes ===
+Les Chavillois disposent de lieux de culte [[catholicisme|catholique]], [[islam|musulman]], [[christianisme orthodoxe|orthodoxe]] et [[protestantisme|protestant]].
+
+* Les fidèles catholiques de Chaville font partie du doyenné des Collines, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>{{Lien web|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010|titre=Carte des doyennés janvier 2010|site=catholique-nanterre.cef.fr|consulté le=18 septembre 2011}}.</ref>.. Au sein de ce doyenné, les deux lieux de culte catholique (l'[[Église Notre-Dame-de-Lourdes de Chaville|église Notre-Dame-de-Lourdes]] et l'[[Église Sainte-Bernadette de Chaville|église Sainte-Bernadette]]) relèvent respectivement des deux [[paroisse]]s de Chaville<ref>{{Lien web|url=http://catholique-nanterre.cef.fr/-Les-paroisses-#126|titre=Liste des paroisses des Hauts-de-Seine|site=catholique-nanterre.cef.fr|consulté le=18 septembre 2011}}.</ref>{{,}}<ref>{{Lien web|url=http://paroissechaville.com/|titre=Page d'accueil|site=paroissechaville.com|consulté le=18 septembre 2011}}.</ref>. L'[[ancienne église Notre-Dame de Chaville]] a été détruite en 1966.
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+
+* L'[[Église apostolique arménienne Saint-Grégoire-l'Illuminateur de Chaville|église Grégoire {{Ier}} l'Illuminateur]]<ref>{{Lien web|url=http://www.acam-france.org/contacts/contact_eglise.php?cle=178|titre=Église apostolique arménienne Saint-Grégoire-l’Illuminateur|site=site de l'association culturelle arménienne de Marne-la-Vallée (France)|consulté le= 27 décembre 2009}}.</ref> regroupe la communauté de l'[[Église apostolique arménienne]], Église orientale orthodoxe.
+* La paroisse [[Notre-Dame Souveraine Derjavnaïa|Notre-Dame souveraine]]<ref>{{Lien web|url=http://www.ndsouveraine.fr/|titre=Page d'accueil|site=site de la paroisse Notre-Dame souveraine à Chaville|consulté le= 27 décembre 2009}}.</ref>, dépendant de l'[[archevêché des Églises orthodoxes russes en Europe occidentale]] ([[exarchat]] du patriarcat œcuménique) regroupe également en 2009 la communauté russe orthodoxe.
+* La communauté musulmane dispose d'un lieu de culte rue de la Passerelle<ref>{{Lien web|url=http://www.guidemusulman.com/mosquee/1271/92370-mosquee-de-chaville|titre=Mosquée de Chaville|site =guidemusulman.com|consulté le=19 octobre 2017}}.</ref>.
+* Une [[Bouddhisme en France|pagode bouddhiste]], la ''[[Pagode Tinh Tam|Tinh Tam]]'', est située à [[Sèvres]].
+
+<gallery mode="packed" caption="Quelques lieux de culte à Chaville">
+File:Église_Sainte-Bernadette_de_Chaville.jpg|<small>Église Sainte-Bernadette.</small>
+Fichier:Église_apostolique_arménienne_Saint-Grégoire-l'Illuminateur_de_Chaville.jpg|<small>Église apostolique arménienne.</small>
+Fichier:Chaville - église Notre-Dame de Lourdes (3).JPG|<small>Église Notre-Dame de Lourdes.</small>
+</gallery>
+
+== Économie ==
+[[File:Halle_Marché_-_Chaville_(FR92)_-_2023-02-18_-_1.jpg|thumb|Marché de Chaville.]]
+Commune en majorité résidentielle, Chaville compte de nombreux commerces, la plupart concentrés sur l'[[avenue Roger-Salengro (Chaville)|avenue Roger-Salengro]]. La commune abrite notamment le siège social de [[La Poste Mobile]].
+
+La commune se situe à proximité de plusieurs bassins d'emplois, notamment dans les secteurs de [[Versailles]], [[Vélizy-Villacoublay]], [[Saint-Quentin-en-Yvelines]], [[La Défense]], dans le [[Val de Seine|quartier d'affaires du Val de Seine]] et sur [[Paris-Saclay|le plateau de Saclay]].
+
+Par le train, le bassin de l'[[aire urbaine de Paris]] est aisément accessible, tout comme les [[Quartier central des affaires|principaux quartiers d'affaires parisiens]].
+
+=== Revenus de la population et fiscalité ===
+En 2021, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de {{euro|32290}}<ref>{{Lien web|url=http://www.observatoire-des-territoires.gouv.fr/mediane-du-revenu-disponible-par-uc
+|titre=1Médiane du revenu disponible par UC|site=Observatoire des Territoires|consulté le= novembre 2025}}.</ref>. Cela place la commune dans la moyenne de l'ouest parisien et du département des Hauts-de-Seine ({{euro|29720}})<ref>{{Lien web|url=http://www.insee.fr/fr/statistiques/2011101?geo=DEP-92|titre=1Dossier Département 92|site=INSEE|consulté le= novembre 2025}}.</ref>.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+[[Fichier:Eglise_ND_Lourdes_Chaville.png|vignette|L'église Notre-Dame-de-Lourdes]]
+* L'[[église Notre-Dame-de-Lourdes de Chaville]]<br>Cette église<ref>{{Base Mérimée|IA00051374}}.</ref> a été construite de 1911 à 1926 par l'architecte Alphonse Augustin Richardière, le projet initial voulait imiter la [[basilique de l'Immaculée-Conception de Lourdes]]. Elle a été achevée en 1935 par l'érection du clocher. Le presbytère qui lui est accolé a été construit en 1952 et les salles paroissiales datent quant à elles de 1983. Cette église contient des vitraux dus à [[Albert Gsell]].
+
+* Le « rendez-vous de chasse », aujourd'hui la mairie de Chaville <br>Ce pavillon de chasse<ref>{{Base Mérimée|IA00051372}}.</ref> a été construit en 1814 pour le [[Charles X de France|comte d'Artois, futur Charles X]]. Chaville en a fait sa mairie en 1910. Des salles annexes ont été ajoutées en 1938 à l'arrière et du côté ouest, puis en 1981 du côté est pour faire une salle de conseil.
+* L'école des sœurs de Saint-Thomas de Villeneuve <br>Ce couvent<ref>{{Base Mérimée|IA00051373}}.</ref> a été construit sur un terrain qui abrita une brasserie jusqu'en 1804 exploitée par Santerre pendant la Révolution, pour les sœurs de Saint-Thomas de Villeneuve, arrivées à Chaville en 1861. De ce couvent quasiment entièrement détruit, ne subsiste aujourd'hui que la chapelle construite en 1863.
+* Statue de Notre-Dame du Bon Repos <br>Une statue dédiée à [[Marie (mère de Jésus)|Notre-Dame]] du Bon Repos est située au bas de la côte des Gardes, dans la forêt. C’est une œuvre du sculpteur chavillois Fernand Pointeau<ref>{{Lien web|langue=fr|titre=Notre-Dame du Bon Repos|url=http://paroissechaville.com/Notre-Dame-du-Bon-Repos-a-Chaville|site=paroissechaville.com|date=|consulté le=16 août 2017}}.</ref>.
+
+=== Chaville dans les arts et la culture ===
+Le peintre [[Camille Corot]]  (1796–1875) a représenté la ville dans plusieurs tableaux.
+
+<gallery mode="packed"  caption="Le Chaville de Corot" widths="200px" heights="160px">
+Corot - Le Petit Chaville, near Ville-d'Avray, c. 1823.jpg|''Le Petit Chaville'', vers 1823, collection de l'[[Ashmolean Museum]]
+Corot aupetitChaville-sheffield.jpg|''Le Petit Chaville''. entre 1835 et 1840, collections des musées de [[Sheffield]].
+Corot_-_CHAVILLE,_LE_MATIN_AU_PRINTEMPS,_R1473.jpg| ''Chaville, le matin au printemps'', collection particulière.
+</gallery>
+
+La série télévisée ''[[Irresponsable]]'' lancée le 22 juin 2016 sur les écrans français avec [[Sébastien Chassagne]] et [[Théo Fernandez]] a été tournée à Chaville, ville dans laquelle se déroule l'intrigue<ref>{{lien web|titre=Irresponsable, une série de Frédéric Rosset, saison 1 : Critique|url=https://www.lemagducine.fr/critiques-series/irresponsable-une-serie-de-frederic-rosset-saison-1-critique-62140/|site=LeMagduCine |date=21-05-2016|consulté le=21-09-2020}}.</ref>.
+
+=== Personnalités liées à la commune ===
+{{Article connexe|Cimetière de Chaville}}
+==== Figures historiques et politiques ====
+* [[Jean Bureau]] (1390-1463), grand-maître de l'[[artillerie]] du roi [[Charles VII (roi de France)|Charles VII]].
+* [[Michel Le Tellier (homme d'État)|Michel Le Tellier]] (1603-1685), marquis de Barbezieux et seigneur de Chaville, homme d'État, chancelier de France, à l'origine de la reconstruction du [[château de Chaville]].
+* [[François Michel Le Tellier de Louvois]] (1641-1691), ministre de Louis XIV, fils du précédent.
+* [[Louis Conneau]] (1856-1930), général de division, mort à Chaville.
+
+==== Artistes et écrivains ====
+* [[Jean-Léon Le Prévost]] (1803-1874), religieux catholique et fondateur des Religieux de Saint Vincent de Paul, a vécu à Chaville.
+* [[Paul Huet]] (1803-1869), peintre, a vécu à Chaville entre 1863 et sa mort.
+* [[Marguerite Turner]] (1863-1936), [[Peinture française|peintre]], morte à Chaville.
+* [[Marcel Schwob]] (1867-1905), écrivain, né à Chaville.
+* [[Lucien d'Eaubonne]] (1870-1914), peintre, sculpteur et médailleur, né à Chaville.
+* [[Pauline Carton]] (1884-1974), comédienne, a vécu [[Avenue de la Résistance (Chaville)|avenue de la Résistance]].
+* [[André Dunoyer de Segonzac]] (1884-1974), peintre, a vécu avenue Sainte-Marie.
+* [[Marcel Riffard]] (1886-1981), ingénieur industriel, mort à Chaville.
+* [[Pierre Albarran]] (1893-1960), joueur de tennis et de bridge, écrivain, né à Chaville.
+* [[Philippe Soupault]] (1897-1990), écrivain, né à Chaville.
+* [[Claude Bouscau]] (1909-1985), graveur-sculpteur, a dirigé l'Académie des Beaux-Arts de Chaville.
+* Christian Wouters (1919-2003), graveur-sculpteur, réalisa un buste du général de Gaulle<ref>{{Lien web|url=https://arche-chaville.fr/wordpress/wp-content/uploads/2020/09/pdf_arche25.pdf|titre=Dès l'arrivée des beaux jours, nos pas vont nous mener tout naturellement|site=arche-chaville.fr|consulté=16 janvier 2026}}.</ref>.
+* [[Albert Ducrocq]] (1921-2001), scientifique, journaliste et écrivain, mort et inhumé à Chaville.
+* [[Brigitte Sabouraud]] (1922-2002), auteure-compositrice-interprète, inhumée au [[cimetière de Chaville]].
+* [[Peter Handke]] (né en 1942), écrivain et [[Prix Nobel de littérature|Prix Nobel de Littérature 2019]], installé à Chaville depuis 1991<ref>{{Lien web|langue = fr|url = http://www.bibliomonde.com/auteur/peter-handke-367.html|titre = Bibliomonde Peter Handke|date = 16/07/2014}}.</ref>.
+* [[Patrick Poivey]] (1948-2020), comédien de [[doublage]], mort à Chaville.
+
+==== Musiciens et groupes ====
+* [[Victor Le Masne]] (né en 1982), musicien et compositeur, notamment des musiques des [[Jeux olympiques d'été de 2024|Jeux Olympiques de Paris 2024]].
+* [[Housse de Racket]], groupe de musique électronique fondé en 2005 par deux chavillois, Victor Le Masne et Pierre Leroux.
+
+==== Sportifs ====
+* [[Jean-Baptiste Mendy]] (1963-2020), boxeur.
+* [[Pieter de Villiers]] (né en 1972), joueur de rugby et entraîneur, double nationalité française et sud-africaine.
+* [[Rayane Messi]] (né en 2007), footballeur.
+
+==== Autres personnalités médiatiques ====
+* [[Audouin Dollfus]] (1924-2010), astronome et aéronaute, a vécu à Chaville de 1963 à sa mort.
+* [[Philippe Castelli]] (1925-2006), comédien et homme de télévision, né à Chaville.
+* [[Michel Aupetit]] (né en 1951), médecin et archevêque de Paris, a grandi à Chaville.
+* [[Mylène Farmer]] (née en 1961), auteure-compositrice-interprète franco-canadienne, a passé son enfance et adolescence à Chaville.
+* [[Arnaud Ramsay]] (né en 1972), journaliste sportif.
+* [[Hapsatou Sy]] (née en 1981), entrepreneuse et animatrice de télévision.
+* [[Paul de Saint Sernin]] (né en 1991), humoriste, comédien et chroniqueur.
+
+=== Héraldique ===
+{{Blason commune
+| image=Blason ville fr Chaville (Hauts-de-Seine).svg
+| commune=Chaville
+| explications=Il s'agit des armes de la [[famille]] [[Famille Le Tellier de Louvois|Le Tellier]], adoptées pendant le règne d'[[Henri IV de France]]<ref name="PLT"/>. 
+|blasonnement=D'azur à trois lézards d'argent posés en pal, rangés en fasces au chef de gueules chargé (ou au chef cousu de gueules) de trois étoiles d'or<ref name="PLT">Pierre Levi-Topal, « Contribution à l'étude des armoiries de la famille Le Tellier », [http://www.arche-chaville.org/pdf/arche15.pdf Arche'Echos N°15], Décembre 2007, Bulletin de l'association pour la recherche sur Chaville, son histoire et ses environs, {{ISSN|1146-075X}}, consulté le 30 juillet 2088</ref>
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Chaville| commons titre= Chaville| | wiktionary= Chaville}}
+
+=== Bibliographie ===
+* Joseph Dasse, ''Chaville historique'', 1897 ; réédité en 1991 par Res Universis
+* Henri Lacoste, ''Chaville'', 1968, publié sous les auspices de la ville de Chaville
+* Pierre Lescot, ''Chaville des origines à 1596'', 1986
+* Pierre Lescot, ''Chaville chronique des communautés chrétiennes'', 1989
+* Pierre Lescot, ''Chaville'', Édition Alan Sutton, {{coll|Mémoire en images}}, 1999
+* Collectif (Association de Recherche sur Chaville, son Histoire et ses Environs), ''Chaville au fil des rues'', Édition Maury, 1995
+* François Schlumberger, ''Chaville et Viroflay - Mille ans d'histoire'', 1997
+* Joseph Kessel, ''L'armée des ombres'' dans : ''notes de Philippe Gerbier'' {{p.|153}} de l'édition Pocket
+
+=== Articles connexes ===<!--Liens vers des pages internes à l'encyclopédie fr.wikipedia-->
+* [[Liste des communes des Hauts-de-Seine]]
+* [[Château de Chaville]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens|site officiel=-}}
+* {{Lien web |titre=Site de la mairie |url=https://www.ville-chaville.fr/ |site=Site Internet du/de la Ville de Chaville |consulté le=}}
+* {{Lien web|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92022|titre=Dossier complet : Commune de Chaville (92022)|série=Recensement général de la population de 2016|éditeur=[[Institut national de la statistique et des études économiques|INSEE]] |id=RGP|en ligne le=25/6/2019|consulté le=18/7/2019 }}.
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|Hauts-de-Seine|communes de France}}
+
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Commune dans les Hauts-de-Seine membre du forum métropolitain du Grand Paris]]
+[[Catégorie:Chaville]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]

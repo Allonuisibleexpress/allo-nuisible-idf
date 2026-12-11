@@ -1,0 +1,1133 @@
+{{Voir homonymes|Saint-Cloud (homonymie)}}
+{{Infobox Commune de France
+ | nom                      = Saint-Cloud
+ | image                    = Saint-Cloud @ Quai du Quatre-Septembre.jpg
+ | légende                  = Saint-Cloud vu du [[Seine|quai du Quatre-Septembre]] à [[Boulogne-Billancourt]] à l'est, avec l'[[Église Saint-Clodoald de Saint-Cloud|église Saint-Clodoald]] et le [[viaduc de Saint-Cloud]].
+ | blason                   = Blason ville fr Saint-Cloud (Hauts-de-Seine).svg
+ | légende blason           = Saint-Cloud#Héraldique, logotype et devise
+ | drapeau                  = Logo Saint-Cloud.svg
+ | légende drapeau          = Saint-Cloud#Politique et administration
+ | région                   = [[Île-de-France]]
+ | département              = [[Hauts-de-Seine]]
+ | arrondissement           = [[Arrondissement de Nanterre|Nanterre]]<ref>[http://www.prefectures-regions.gouv.fr/ile-de-france/content/download/29228/200217/file/recueil-idf-001-2017-01-recueil-des-actes-administratifs-special%20du%2002%2001%202017.pdf], consulté le 8 février 2017.</ref>
+ | canton                   = [[Canton de Saint-Cloud|Saint-Cloud]]<br><small>([[bureau centralisateur]])</small>
+ | insee                    = 92064
+ | cp                       = 92210
+ | maire                    = [[Éric Berdoati]] ([[Divers droite|DVD]])
+ | mandat maire             = [[Élections municipales de 2020 dans les Hauts-de-Seine|2020]]-2026
+ | intercomm                = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Paris Ouest La Défense|EPT Paris Ouest La Défense]]
+ | longitude                = 2.219082
+ | latitude                 = 48.843838
+ | alt mini                 = 28
+ | alt maxi                 = 164
+ | superficie               = 7.56
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | gentilé                  = Clodoaldien, Clodoaldienne
+ | siteweb                  = {{URL|http://www.saintcloud.fr/}}
+ | géoloc-département       = Hauts-de-Seine
+}}
+
+'''Saint-Cloud''' ({{MSAPI|[sɛ̃klu]}} {{Prononciation|Fr-Paris--Saint-Cloud.ogg}}) est une [[Commune (France)|commune]] [[France|française]] située dans le [[Département français|département]] des [[Hauts-de-Seine]], en [[Région française|région]] [[Île-de-France]]. C'est une ville résidentielle aisée de la banlieue parisienne, en bordure et sur la rive gauche de la [[Seine]]. Elle est principalement connue pour le [[parc de Saint-Cloud]] qu'elle abrite.
+
+== Géographie ==
+=== Localisation ===
+{{images
+|image1=Saint-Cloud limite communale.jpg
+|légende1={{centrer|Carte de la commune de '''Saint-Cloud''' dans son environnement géographique.}}
+|image2=Saint-Cloud map.svg
+|légende2={{centrer|Vue de la commune de '''Saint-Cloud''' en rouge sur la carte de Paris et de la Petite Couronne.}}
+|position=centre
+|hauteur=220
+}}
+
+Saint-Cloud est une commune située à vol d'oiseau à {{nobr|9,9 kilomètres}} à l'ouest de la [[cathédrale Notre-Dame de Paris]], point zéro des routes de France<ref>
+{{Lien web
+|url=http://www.lion1906.com/Php/Resultats/Resultat_orthodromie.php?Insee1=92064&Insee2=75056
+|titre=Calcul de l'orthodromie entre Saint-Cloud et Paris
+|site=le site lion1906.com de Lionel Delvarre
+|consulté le= 3 juillet 2012
+}}.</ref>. Elle s'étend sur les pentes qui dominent la rive gauche de la [[Seine]] en face du [[bois de Boulogne]].
+
+La ville est localisée à trois kilomètres de la [[porte de Saint-Cloud]] et de la [[porte d'Auteuil]] ([[16e arrondissement de Paris|Paris {{16e}}]]), et à neuf kilomètres du [[quai d'Issy-les-Moulineaux]] ([[15e arrondissement de Paris|Paris {{15e}}]]).
+
+=== Communes limitrophes ===
+{{Article connexe|Géographie des Hauts-de-Seine}}
+
+{| class="wikitable"
+|+
+| {{Communes limitrophes
+| commune    = Saint-Cloud
+| nord       = [[Suresnes]]
+| nord-est   = ''[[Bois de Boulogne]]'' ([[16e arrondissement de Paris|Paris {{16e}}]])<br>''Seine''
+| est        = ''[[Seine]]''
+| sud-est    = [[Boulogne-Billancourt]]<br>''Seine''
+| sud        = [[Sèvres]]
+| sud-ouest  = [[Marnes-la-Coquette]]<br>[[Ville-d'Avray]]
+| ouest      = ''[[Domaine national de Saint-Cloud]]''
+| nord-ouest = [[Rueil-Malmaison]]<br>[[Garches]]}}
+| {{Carte communes limitrophes|zoom=11}}
+|}
+
+La commune est bordée au nord par [[Suresnes]], à l'ouest par [[Rueil-Malmaison]], [[Garches]] et [[Marnes-la-Coquette]] et au sud par [[Sèvres]] et [[Ville-d'Avray]]. Sa limite orientale est matérialisée par la [[Seine]], qui la sépare des communes de [[Boulogne-Billancourt]] et de [[Paris]] ([[bois de Boulogne]]).
+
+Elle se trouve donc dans l'[[aire urbaine de Paris]], dans son [[unité urbaine de Paris|unité urbaine]], dans sa [[zone d'emploi]] et dans son [[bassin de vie]]<ref name="meta-insee" group="I"/>.
+
+=== Géologie et relief ===
+[[Fichier:Abeille 38 - SAINT-CLOUD - Panorama pris de Bellevue - La Boucle de la Seine - Le Pont de SSèvres - Boulogne - Saunt-Cloud - Le Fort du Mont-Valérien.JPG|vignette|gauche|redresse=1|Au début du {{s-|XX}}, vue depuis [[Bellevue (quartier de Meudon)|Bellevue]] ([[Meudon]]) vers la boucle de la Seine.]]
+[[Fichier:StCloud - Escalier et le clocher de St Clodoald.jpg|vignette|redresse|Escalier en centre-ville.]]
+[[Fichier:StCloud - Escalier et escalator.JPG|vignette|gauche|Escalier et escalier mécanique se rencontrent souvent en ville.]]
+
+La superficie de la commune est de {{nobr|756 hectares}} ; l'altitude varie de {{nobr|28 à 164 mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]] (IGN), {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>.
+
+Saint-Cloud est construite sur une colline. De nombreux escaliers et même des [[escalier mécanique|escaliers mécaniques]] parcourent la ville.
+{{clr}}
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+
+Plusieurs études ont été menées afin de caractériser les types climatiques auxquels est exposé le territoire national. Les zonages obtenus diffèrent selon les méthodes utilisées, la nature et le nombre des paramètres pris en compte, le maillage territorial des données et la période de référence. En 2010, le climat de la commune était ainsi de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[Centre national de la recherche scientifique]] (CNRS) s'appuyant sur une méthode combinant données climatiques et facteurs de milieu (topographie, occupation des sols{{etc.}}) et des données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr |auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky |titre=Les types de climats en France, une construction spatiale |périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501 |date=18 juin 2010 |doi=10.4000/cybergeo.23155 }}.</ref>. En 2020, le climat prédominant est classé Cfb, selon la [[classification de Köppen|classification de Köppen-Geiger]], pour la période 1988-2017, à savoir un climat tempéré à été frais sans saison sèche<ref>{{Article |langue= fr |auteur1=Vincent Dubreuil |titre=Le changement climatique en France illustré par la classification de Köppen |périodique=La Météorologie |numéro=116 |date=février 2022 |doi= 10.37053/lameteorologie-2022-0012 |consulté le=3 novembre 2025}}.</ref>. Par ailleurs [[Météo-France]] publie en 2020 une nouvelle typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]]<ref>{{Lien web |titre=Le climat en France hexagonale et Corse. |url=https://meteofrance.com/comprendre-climat/france/le-climat-en-france-metropolitaine |site =meteofrance.com |consulté le=3 novembre 2025}}.</ref> et est dans la région climatique [[Climat de la France#MF-R1| Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fpluiesextremes.meteo.fr%2Ffrance-metropole%2FUn-peu-de-geographie.html#federation=archive.wikiwix.com&tab=url|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=3 novembre 2025}}.</ref>. Elle est en outre dans la [[Climat de la France#Zonage climatique 2020, support de la RE 2020|zone H1a]] au titre de la [[réglementation environnementale 2020]] des constructions neuves<ref>{{Lien web|titre=Réglementation environnementale RE2020 |url=https://www.ecologie.gouv.fr/politiques-publiques/reglementation-environnementale-re2020 |site=ecologie.gouv.fr |date=18 novembre 2020 |consulté le=5 octobre 2025}}.</ref>{{,}}<ref>{{Lien web|titre=Répartition des départements par zone climatique |url=https://www.ecologie.gouv.fr/sites/default/files/documents/La%20r%C3%A9partition%20des%20d%C3%A9partements%20par%20zone%20climatique.pdf |format=pdf |site=ecologie.gouv.fr |consulté le=3 novembre 2025}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.1| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|14.9| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|669 mm}}, avec {{nobr|11,1 jours}} de précipitations en janvier et {{nobr|8,2 jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la [[station météorologique]] de [[Météo-France]] la plus proche, sur la commune de [[Toussus-le-Noble]] à {{nobr|7 km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Viroflay,Yvelines/Toussus-le-Noble,Yvelines |titre=Orthodromie entre Viroflay et Toussus-le-Noble |site=fr.distance.to |consulté le=3 novembre 2025}}.</ref>, est de {{tmp|11.5| °C }} et le cumul annuel moyen de précipitations est de {{Unité|677.0|mm}}<ref>{{Lien web |url=https://object.files.data.gouv.fr/meteofrance/data/synchro_ftp/REF_STATION/FICHECLIM_78620001.pdf |titre= Station Météo-France « Toussus Le Noble », sur la commune de Toussus-le-Noble - fiche climatologique - période 1991-2020.|site=object.files.data.gouv.fr/meteofrance/|consulté le=3 novembre 2025}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_78620001.pdf|titre= Station Météo-France « Toussus Le Noble », sur la commune de Toussus-le-Noble - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=3 novembre 2025}}.</ref>. {{StationMétéo|78620001}}.<!-- Un tableau météorologique est affiché pour toutes les communes :
+* disposant sur leur territoire d'une station météorologique en activité ;
+* de plus de 2000 habitants et dont une station météorologique est située dans une commune à moins de 5 km (les distances étant mesurées de chef-lieu à chef-lieu et non de chef-lieu à station météo) ;
+* de statut préfecture ou sous-préfecture ou de plus de 5000 habitants et dont une station météorologique est située dans une commune à moins de 10 km. -->
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 78620001.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station TOUSSUS LE NOBLE (78)       {{abréviation discrète|- alt|- altitude}} : {{Unité|154|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=48.750556_N_2.113333_E_scale:300000 lat : 48°45'02"N, lon : 2°06'48"E]</span><br><small>Records établis sur la période du {{date|01-12-1964}} au {{date|20-09-2026}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_78620001.pdf|titre=Fiche 78620001|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=1.6
+|tmin-fev=1.4
+|tmin-mar=3.5
+|tmin-avr=5.5
+|tmin-mai=8.9
+|tmin-jui=12.1
+|tmin-jul=13.9
+|tmin-aou=13.6
+|tmin-sep=10.6
+|tmin-oct=8
+|tmin-nov=4.5
+|tmin-dec=2.1
+|tmin-ann=7.1
+|tmoy-jan=4.2
+|tmoy-fev=4.7
+|tmoy-mar=7.8
+|tmoy-avr=10.6
+|tmoy-mai=14.1
+|tmoy-jui=17.4
+|tmoy-jul=19.6
+|tmoy-aou=19.4
+|tmoy-sep=15.8
+|tmoy-oct=11.9
+|tmoy-nov=7.4
+|tmoy-dec=4.6
+|tmoy-ann=11.5
+|tmax-jan=6.7
+|tmax-fev=8
+|tmax-mar=12.1
+|tmax-avr=15.8
+|tmax-mai=19.3
+|tmax-jui=22.8
+|tmax-jul=25.2
+|tmax-aou=25.2
+|tmax-sep=21
+|tmax-oct=15.9
+|tmax-nov=10.4
+|tmax-dec=7.1
+|tmax-ann=15.8
+|prec-jan=55.3
+|prec-fev=46.9
+|prec-mar=49.5
+|prec-avr=49.6
+|prec-mai=68.2
+|prec-jui=55.4
+|prec-jul=53.3
+|prec-aou=58.2
+|prec-sep=52.1
+|prec-oct=61.3
+|prec-nov=60.8
+|prec-dec=66.4
+|prec-ann=677
+|tmax-record-jan=15.1 | tmax-record-date-jan=<small>28.1.2002</small>
+|tmax-record-fev=21.1 | tmax-record-date-fev=<small>27.2.2019</small>
+|tmax-record-mar=25.1 | tmax-record-date-mar=<small>31.3.2021</small>
+|tmax-record-avr=28.3 | tmax-record-date-avr=<small>20.4.2018</small>
+|tmax-record-mai=33.8 | tmax-record-date-mai=<small>30.5.2026</small>
+|tmax-record-jui=40 | tmax-record-date-jui=<small>24.6.2026</small>
+|tmax-record-jul=40.8 | tmax-record-date-jul=<small>25.7.2019</small>
+|tmax-record-aou=39.9 | tmax-record-date-aou=<small>14.8.2026</small>
+|tmax-record-sep=35.1 | tmax-record-date-sep=<small>9.9.2023</small>
+|tmax-record-oct=29.8 | tmax-record-date-oct=<small>1.10.1985</small>
+|tmax-record-nov=20.7 | tmax-record-date-nov=<small>1.11.2014</small>
+|tmax-record-dec=16.7 | tmax-record-date-dec=<small>7.12.2000</small>
+|tmax-record-ann=40.8 | tmax-record-date-ann=<small>2019</small>
+|tmin-record-jan=-17.4 | tmin-record-date-jan=<small>17.1.1985</small>
+|tmin-record-fev=-12.8 | tmin-record-date-fev=<small>7.2.1991</small>
+|tmin-record-mar=-10.2 | tmin-record-date-mar=<small>13.3.2013</small>
+|tmin-record-avr=-5.1 | tmin-record-date-avr=<small>12.4.1986</small>
+|tmin-record-mai=-2 | tmin-record-date-mai=<small>3.5.1967</small>
+|tmin-record-jui=1.6 | tmin-record-date-jui=<small>4.6.1991</small>
+|tmin-record-jul=4.9 | tmin-record-date-jul=<small>9.7.1965</small>
+|tmin-record-aou=4.7 | tmin-record-date-aou=<small>21.8.2014</small>
+|tmin-record-sep=1.1 | tmin-record-date-sep=<small>30.9.1995</small>
+|tmin-record-oct=-4.2 | tmin-record-date-oct=<small>30.10.1985</small>
+|tmin-record-nov=-11.3 | tmin-record-date-nov=<small>30.11.1969</small>
+|tmin-record-dec=-14 | tmin-record-date-dec=<small>31.12.1970</small>
+|tmin-record-ann=-17.4 | tmin-record-date-ann=<small>1985</small>
+|pluie-record-jan=52.2 | pluie-record-date-jan=<small>21.1.1995</small>
+|pluie-record-fev=39.2 | pluie-record-date-fev=<small>25.2.1997</small>
+|pluie-record-mar=35.4 | pluie-record-date-mar=<small>7.3.1989</small>
+|pluie-record-avr=81.4 | pluie-record-date-avr=<small>29.4.2007</small>
+|pluie-record-mai=67.5 | pluie-record-date-mai=<small>9.5.2020</small>
+|pluie-record-jui=64.8 | pluie-record-date-jui=<small>17.6.1970</small>
+|pluie-record-jul=84.2 | pluie-record-date-jul=<small>21.7.1982</small>
+|pluie-record-aou=66.6 | pluie-record-date-aou=<small>24.8.1987</small>
+|pluie-record-sep=44.3 | pluie-record-date-sep=<small>17.9.1975</small>
+|pluie-record-oct=69.6 | pluie-record-date-oct=<small>9.10.2024</small>
+|pluie-record-nov=32.2 | pluie-record-date-nov=<small>20.11.1965</small>
+|pluie-record-dec=27.4 | pluie-record-date-dec=<small>5.12.1988</small>
+|pluie-record-ann=84.2 | pluie-record-date-ann=<small>1982</small>
+|pluie-jour+1mm-jan=10.7
+|pluie-jour+1mm-fev=9.7
+|pluie-jour+1mm-mar=9.7
+|pluie-jour+1mm-avr=8.9
+|pluie-jour+1mm-mai=9.9
+|pluie-jour+1mm-jui=8.6
+|pluie-jour+1mm-jul=7.9
+|pluie-jour+1mm-aou=8.1
+|pluie-jour+1mm-sep=7.9
+|pluie-jour+1mm-oct=10.8
+|pluie-jour+1mm-nov=11.3
+|pluie-jour+1mm-dec=11.6
+|pluie-jour+1mm-ann=115.2
+|pluie-jour+5mm-jan=3.6
+|pluie-jour+5mm-fev=3.2
+|pluie-jour+5mm-mar=3.3
+|pluie-jour+5mm-avr=3.4
+|pluie-jour+5mm-mai=4.1
+|pluie-jour+5mm-jui=3.9
+|pluie-jour+5mm-jul=3.3
+|pluie-jour+5mm-aou=3.9
+|pluie-jour+5mm-sep=3.4
+|pluie-jour+5mm-oct=4.0
+|pluie-jour+5mm-nov=3.9
+|pluie-jour+5mm-dec=4.9
+|pluie-jour+5mm-ann=44.9
+|pluie-jour+10mm-jan=1.3
+|pluie-jour+10mm-fev=0.8
+|pluie-jour+10mm-mar=1.1
+|pluie-jour+10mm-avr=1.3
+|pluie-jour+10mm-mai=1.9
+|pluie-jour+10mm-jui=1.4
+|pluie-jour+10mm-jul=1.6
+|pluie-jour+10mm-aou=1.8
+|pluie-jour+10mm-sep=1.6
+|pluie-jour+10mm-oct=1.6
+|pluie-jour+10mm-nov=1.5
+|pluie-jour+10mm-dec=1.9
+|pluie-jour+10mm-ann=17.8
+}}
+
+=== Voies de communication et transports ===
+==== Voies routières ====
+[[Fichier:Viaduc_de_Saint-Cloud_@_Pont_de_Saint-Cloud.jpg|thumb|Viaduc de Saint-Cloud]]
+===== Autoroute =====
+La commune de Saint-Cloud est connue des automobilistes pour être le point de départ de la première autoroute française : l'actuelle [[Autoroute A13 (France)|A13]], qui permet de rejoindre la [[Normandie]] et le nord de la [[Bretagne]] en traversant les [[Yvelines]].
+
+Les premières études furent lancées en 1927 pour créer l'''autoroute de l'Ouest,'' qui devait relier la capitale à la Normandie. Retardé par le caractère historique du [[parc de Saint-Cloud]], le projet fut déclaré d'utilité publique le {{date|4 mai 1935}} et s'accompagna de la reconstruction du [[pont de Saint-Cloud]]. Le [[tunnel de Saint-Cloud]] fut utilisé par les Allemands comme dépôt d'explosifs de presque {{nobr|10 tonnes}} de munitions, en particulier de torpilles de la Kriegsmarine<ref>Piégé avant le départ des occupants, le dépôt n'a pas sauté.</ref>. La façade du tunnel d'origine (actuel sens Paris → province) a été entièrement refaite lors du percement du deuxième tube (actuellement province → Paris). Ce tunnel d'origine, à double sens, était équipé d'un système de feux rouges horizontaux pour les sens de circulation. Ces deux tubes ont des longueurs de {{unité|832|et=900|mètres}}. Jusqu'en 1974 l'A13 s'arrêtait au niveau du pont de Saint-Cloud. Depuis, elle est reliée au [[Boulevard périphérique de Paris|périphérique parisien]] par le [[viaduc de Saint-Cloud]] qui surplombe la [[Seine]], et par un tunnel sous le nord de [[Boulogne-Billancourt]].
+
+===== Routes départementales =====
+La ville est également parcourue par les routes départementales suivantes :
+* La [[Route nationale 187|RD 7]], reliant le [[Quai du Président-Roosevelt]] d'[[Issy-les-Moulineaux]] à la limite de Paris à [[Villeneuve-la-Garenne]], la portion traversant Saint-Cloud se situant de l'intersection du [[quai Marcel-Dassault]] et la rue Louis-Blériot (en limite de Suresnes), à la rue de Saint-Cloud, située en amont du [[Sèvres - Manufacture et Musée nationaux|musée de la Céramique de Sèvres]] et jouxtant également l'[[île Monsieur]] ;
+* La RD 39, reliant la [[Gare de Rueil-Malmaison|gare RER de Rueil-Malmaison]], près du [[pont de Chatou]], au complexe hospitalier de Saint-Cloud. La portion traversant la commune commence à partir du [[carrefour de la Croix-du-Roy]] (à cheval avec Suresnes) ;
+* La RD 180 parcourt Saint-Cloud sur une courte distance, longeant le côte sud de l'[[Hippodrome de Saint-Cloud|hippodrome éponyme]], en limite de Garches. Le tracé bascule ensuite sur Rueil-Malmaison ;
+* La [[Route nationale 307|RD 907]] joint le pont de Saint-Cloud à l'intersection avec la RD 173, située à [[Vaucresson]]. La section clodoaldienne se termine juste avant la [[Gare de Garches - Marnes-la-Coquette|gare SNCF de Garches - Marnes-La Coquette]] ;
+* La [[Route nationale 185|RD 985]] maille le [[pont de Suresnes]] au carrefour de [[Forêt de Fausses-Reposes|Fausses-Reposes]], situé à [[Versailles]], marquant la séparation entre les départements des Hauts-de-Seine et des [[Yvelines]]. Le segment traversant Saint-Cloud débute à l'intersection avec la RD 39 et se termine à [[Ville-d'Avray]], à l'extrémité sud du Domaine national.
+
+==== Pistes cyclables ====
+En 2013 Saint-Cloud est doté de quelques pistes cyclables<ref>[http://sigr.iau-idf.fr/webapps/visiau/ « Institut d'aménagement et d'urbanisme : Mobilités et transport/réseau cyclable/aménagements cyclables »].</ref> :
+
+L'une d'elles se situe tout le long de la [[Rue Pasteur (Saint-Cloud)|rue Pasteur]], sur une longueur d'un peu plus d'{{unité|1|km}}, dans les deux sens, en partie droite de la chaussée. Elle prolonge ainsi la piste cyclable du [[Boulevard du Général-de-Gaulle (Garches)|boulevard du Général-de-Gaulle]] à Garches. Une extension sur le trottoir de l'[[Avenue du Général-Leclerc (Saint-Cloud)|avenue du Général-Leclerc]]<ref>[https://www.google.fr/maps/place/Avenue+du+G%C3%A9n%C3%A9ral+Leclerc,+92210+Saint-Cloud/@48.8412365,2.2049669,17z/data=!3m1!4b1!4m5!3m4!1s0x47e67b405fb82783:0xd8148d3bfe38c3c9!8m2!3d48.841233!4d2.2071556 "Google maps: avenue du général Leclerc, Saint Cloud"].</ref> permet de rejoindre l'entrée « Grille d'Orléans » du parc de Saint-Cloud, située rue du Commandant-Lareinty. Le projet du prolongement de cette dernière piste à destination de [[Ville-d'Avray]], sur le trajet de la D 985, n'a toutefois pas été retenu dans le schéma d'aménagement communal. La vigilance s'impose sur le tronçon de la rue Pasteur en raison du stationnement des voitures à droite et des ouvertures de portières.
+
+Une autre piste cyclable est constituée d'une emprise sur le trottoir de la rue de Suresnes et de la rue de la Porte-Jaune, approximativement entre la rue de Verdun et l'avenue du Maréchal-Foch. Bien que séparées de la chaussée, ces voies sont également à emprunter avec prudence : elles sont en principe à sens unique et des piétons s'y trouvent fréquemment, notamment avec des poussettes d'enfant.
+
+Enfin, un tronçon situé sur le trottoir sud du pont de Saint-Cloud permet de relier, dans les deux sens, Boulogne à l'entrée du parc de Saint-Cloud et à la [[Rue Dailly (Saint-Cloud)|rue Dailly]]. Ces voies permettent aux vélos un passage nettement plus aisé. Leur tracé est toutefois complexe côté Saint-Cloud et coupe des voies de circulation importantes, même s'il est protégé par des feux de circulation. Attention, ceux-ci ne fonctionnent pas toujours bien et les voitures peuvent arriver assez vite à ces endroits.
+
+==== Transports en commun ====
+[[Fichier:Gare_de_Saint-Cloud_02.jpg|vignette|les quais de la [[gare de Saint-Cloud]].]]
+[[Fichier:Gare-des-Coteaux-2015-12-a.jpg|vignette|La station ''Les Coteaux'' sur la [[ligne 2 du tramway d'Île-de-France]].]]
+
+===== Desserte ferroviaire =====
+La commune est desservie par deux gares de la [[ligne de Paris-Saint-Lazare à Versailles-Rive-Droite]] :
+* la '''[[gare de Saint-Cloud]]''' sur la [[ligne L du Transilien]] et la [[ligne U du Transilien]], et qui a pour destinations [[Gare de Paris-Saint-Lazare|Paris Saint-Lazare]], [[Gare de Versailles-Rive-Droite|Versailles Rive-Droite]], [[Gare de Saint-Nom-la-Bretèche - Forêt de Marly|Saint-Nom-la-Bretèche]], [[gare de La Verrière|La Verrière]] et [[Gare de la Défense|La Défense]].
+* la '''[[gare du Val d'Or]]''' sur la [[ligne L du Transilien]], et qui a pour destinations [[Gare de Paris-Saint-Lazare|Paris Saint-Lazare]], [[Gare de Versailles-Rive-Droite|Versailles Rive-Droite]] et [[Gare de Saint-Nom-la-Bretèche - Forêt de Marly|Saint-Nom-la-Bretèche]].
+
+===== Tramway =====
+La commune est desservie par quatre stations de la [[ligne 2 du tramway d'Île-de-France|ligne T2]], qui sont du nord au sud :
+* '''[[Gare des Coteaux|Les Coteaux]]''' ;
+* '''Les Milons''' ;
+* '''[[Gare du Pont de Saint-Cloud|Parc de Saint-Cloud]]''' ;
+* et '''[[Gare du Pont de Sèvres|Musée de Sèvres]]''', station située à la limite des communes de Saint-Cloud et Sèvres.
+Cette ligne du T2 relie [[Pont de Bezons]] à [[Porte de Versailles (métro de Paris)|Porte de Versailles]] via [[Gare de la Défense|La Défense]].
+
+===== Métropolitain =====
+Saint-Cloud est indirectement desservie par deux stations de métro, situées à [[Boulogne-Billancourt]] mais à proximité immédiate de la commune :
+* '''[[Pont de Sèvres (métro de Paris)|Pont de Sèvres]]''', sur la [[Ligne 9 du métro de Paris|ligne 9]] ;
+* '''[[Boulogne - Pont de Saint-Cloud (métro de Paris)|Boulogne - Pont de Saint-Cloud]]''', sur la [[Ligne 10 du métro de Paris|ligne 10]]
+
+Saint-Cloud sera par ailleurs située sur la [[Ligne 15 du métro de Paris|ligne 15]] du métro automatique [[Grand Paris Express]], dont la mise en service est prévue fin 2031.
+
+===== Bus =====
+De nombreuses lignes de bus relient Saint-Cloud à Paris et aux communes limitrophes, ''via'' les réseaux de bus de l'Île-de-France :
+* par les lignes 52, 72, 144, 160, 244, 360, 459, 467, 471 du [[réseau de bus La Défense - Saint Cloud]] ;
+* par la ligne 126 du [[réseau de bus Rive Gauche]] ;
+* par la ligne [[réseau de bus Boucles Nord de Seine#Ligne 175|175]] du [[réseau de bus Boucles Nord de Seine]] : 
+* par la ligne [[réseau de bus Argenteuil - Boucles de Seine#Ligne 40|40 (future 6452)]] du [[réseau de bus Argenteuil - Boucles de Seine]] ;
+* par la ligne [[Réseau de bus Grand Versailles#Ligne 6246|6246]] du [[réseau de bus Grand Versailles]] ;
+* par la ligne 7815 du [[réseau de bus Île-de-France Ouest]] ;
+
+La nuit, le [[Noctilien]] [[Lignes de bus Noctilien de N01 à N99#Ligne N53|N53]] dessert le nord de Saint-Cloud depuis et vers la [[gare de Paris-Saint-Lazare]]. A proximité de Saint-Cloud, le [[Lignes de bus Noctilien de N01 à N99#Ligne N12|N12]] a pour terminus le [[Pont de Sèvres (métro de Paris)|Pont de Sèvres]] depuis et vers la [[gare de Paris-Montparnasse]].
+
+La ville met également à disposition gratuitement un minibus, le « Clodoald » qui effectue, au départ de la mairie, deux circuits à travers la ville<ref name="INDISp26">
+{{Lien web|url=http://www.saintcloud.fr/recherche?field_search=minibus&search=get&check_global=1&submit=OK|titre=Le Clodoald|site=le site de la ville de Saint-Cloud|consulté le= 3 juillet 2012}}.</ref>.
+
+==== À pied ====
+Le territoire de Saint-Cloud est traversé par le [[sentier de grande randonnée 1|GR1]] (chemin de grande randonnée), entre Paris à l'est et Marnes-la-Coquette à l'ouest.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Saint-Cloud est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]|date=28 mai 2024 |consulté le= 30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |titre=Unité urbaine 2020 de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|92064|saint-cloud|Saint-Cloud}}.</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris|titre=Liste des communes composant l'aire d'attraction de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+Le tableau ci-dessous présente l'occupation des sols de la commune en 2018, telle qu'elle ressort de la base de données européenne d’occupation biophysique des sols [[Corine Land Cover]] (CLC).
+
+{| class="wikitable centre "
+|+'''Occupation des sols en 2018'''
+|-
+! style="background: #ddffdd; color:#000000;" | Type d’occupation
+! style="background: #ddffdd; color:#000000;" | Pourcentage
+! style="background: #ddffdd; color:#000000;" | Superficie<br /> <small>(en hectares)</small>
+|-
+| align="left" |Tissu urbain discontinu
+| align="right" | 47,8 %
+| align="right" |359
+|-
+| align="left" |Espaces verts urbains
+| align="right" | 43,8 %
+| align="right" |329
+|-
+| align="left" |Équipements sportifs et de loisirs
+| align="right" | 5,1 %
+| align="right" |38
+|-
+| align="left" |Cours et voies d'eau
+| align="right" | 3,3 %
+| align="right" |25
+|-
+| colspan="3" style="font-size:90%;text-align:center" |''Source : [[Corine Land Cover]]''<ref>{{Lien web
+ |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0
+ |titre= Données statistiques sur les communes de Métropole ; Répartition des superficies en 44 postes d'occupation des sols (métropole)
+ |date= 2018
+ |site= CORINE Land Cover
+ |consulté le= 19 avril 2021}}.</ref>
+|}
+
+=== Morphologie urbaine ===
+L’[[Institut national de la statistique et des études économiques|Insee]] découpe la commune en douze [[îlots regroupés pour l'information statistique]]<ref>
+{{Lien web
+|url=http://www.insee.fr/fr/methodes/zonages/iris/cartes/carte_iris_92064.pdf
+|titre=Plan d'assemblage Grands Quartiers - IRIS 2000 – Saint-Cloud
+|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]
+|consulté le= 28 février 2011}}.</ref>.
+[[Fichier:Saint-Cloud la nuit.jpg|vignette|Saint-Cloud, la nuit, depuis le pont de Saint-Cloud.]]
+La commune est divisée en cinq quartiers : Coteaux/Bords-de-Seine, Fouilleuse/Val d’Or, Montretout/Coutureau, Pasteur/Magenta, Centre<ref name="INDISp51">Ville de Saint-Cloud, ''Plan des quartiers'', {{lire en ligne|lien=http://www.saintcloud.fr/files/site/principal/documents/lamairie/plan_des_quartiers.pdf}}.</ref>.
+
+Le {{Date|28 janvier 1871}}, deux jours après la signature de la convention d’[[armistice]] du [[Siège de Paris (1870)|Siège de Paris]], un incendie dévaste la ville<ref name="GB1921">''Environs de Paris'', collection ''Les Guides bleus'', éditions Hachette, 1921.</ref>. La ville est alors rebâtie à la fin du {{s-|XIX}} et prend un caractère de plus en plus résidentiel. Elle forme une agglomération serrée, dominée à mi-côte par la flèche de pierre de son église, et sillonnée par de petites rues si escarpées qu'il a fallu sur plusieurs points établir des escaliers. La municipalité développe peu à peu une culture tournée vers le tourisme et la fête. De nombreux artistes et écrivains choisissent de s’installer à Saint-Cloud. À la sortie de la [[Seconde Guerre mondiale]], l’urbanisation de la ville s’accélère. Mais rapidement naît la volonté de stabiliser la population, notamment par une réglementation plus restrictive en matière de construction. L’accent est mis sur la conservation du cadre de vie<ref name="INDISp9" />.
+
+=== Habitat ===
+Saint-Cloud se place comme l'une des villes de banlieue les plus aisées de France : le prix du {{m2}} y est presque aussi élevé que dans les autres communes les plus « huppées » des [[Hauts-de-Seine]]. Début 2019 le prix moyen des appartements anciens s'élevait à {{Unité|6974|€/m²}}, en croissance de 1,1 % sur un an et 4,8 % sur 5 ans<ref>{{Article
+|titre=Hauts-de-Seine : les prix par communes
+|périodique=[[Le Parisien]], supplément ''Immobilier printemps 2019 - notre baromètre des prix'' |date=23 mai 2019 |pages=7|consulté le=30 mai 2019}}.</ref>.
+
+{| class="wikitable"
+|-
+! Logements<ref>{{Lien web |titre=Dossier complet − Commune de Saint-Cloud (92064) |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92064#chiffre-cle-3 |site=www.insee.fr |consulté le=2024-08-20}}.</ref> !! Nombre en 2015 !! % en 2015 !! nombre en 2010 !! % en 2010
+|-
+! scope="row" | Total || 14190 || 100 % || 14013|| 100 %
+|-
+| Résidences principales || align="right" |12.738 || align="right" |89,8 % || align="right" |12.757 || align="right" |91,1 %
+|-
+|* Dont HLM ||align="right" |1.905 ||align="right" |15,0 % || align="right" |1.431 || align="right" |11,2 %
+|-
+| Résidences secondaires et <br/>logements occasionnels || align="right" |470 || align="right" |3,3 % || align="right" |405 || align="right" |2,9 %
+|-
+| Logements vacants<ref group="Note">Les logements vacants comprennent notamment les logements neufs qui ne sont pas encore habités, ceux que leurs propriétaires laissent libres ou dans lesquels ils font réaliser des travaux, ou ceux qui sont libres entre deux ventes ou deux locations</ref> || align="right" |982 || align="right" |6,9 % || align="right" |850 ||align="right" | 6,1 %
+|-
+| Dont :
+|-
+|* maisons || align="right" |2.064 || align="right" |14,5 % || align="right" |2.167 || align="right" |15,5 %
+|-
+|* appartements || align="right" |11.449 || align="right" |80,7 % || align="right" |11.659 || align="right" |83,2 %
+|}
+
+La commune ne respecte pas ses obligations concernant le parc de [[logement social en France|logements sociaux]] prévu par l'article 55 de la [[Loi SRU]] et, en 2017-2019, a été déclarée en état de carence par le préfet, ce qui implique que les permis de construire sont délivrés par le préfet, qui exerce le droit de préemption urbain<ref>{{Article
+|auteur1=Estelle Dautry
+|titre=Logement social : Saint-Cloud bâtit sa sortie de carence sur le terrain judiciaire
+|sous-titre=L’arrêté de carence pris par la préfecture des Hauts-de-Seine en décembre 2017 a été suspendu par le tribunal administratif de Cergy-Pontoise. Il expose notamment la ville à des pénalités financières
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=27/3/2019
+|lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/logement-social-saint-cloud-batit-sa-sortie-de-carence-sur-le-terrain-judiciaire-27-03-2019-8041089.php
+|consulté le=30 mai 2019}} {{Citation|L’ordonnance du tribunal administratif de Cergy-Pontoise reconnaît que « l’arrêté compromet la politique de logement » et que ce « gel de la construction des logements à un impact direct sur sa population, affecte les finances communales et le dynamisme de la commune}}.</ref>{{,}}<ref>{{Article
+|auteur1=Charles-Edouard Ama Koffi
+|titre=Saint-Cloud : la ville de nouveau en carence de logements sociaux
+|sous-titre=Alors qu’elle était sortie de ce statut contraignant après un recours, une ordonnance de référé donne finalement raison à l’Etat et place à nouveau la ville en carence de logements sociaux. Le maire annonce son pourvoi en cassation
+|périodique=[[Le Parisien]], édition du Val-d'Oise |date=29/5/2019
+|lire en ligne=http://m.leparisien.fr/hauts-de-seine-92/saint-cloud-la-ville-de-nouveau-en-carence-de-logements-sociaux-29-05-2019-8082492.php
+|consulté le=30 mai 2019}}.</ref>.
+
+=== Projets d'aménagements ===
+Depuis 2005 l'aménagement de la ZAC Bords de Seine représente un très gros projet qui vise l’aménagement de {{nobr|1,1 hectare}} cédé à la ville par Dassault Aviation, terrain situé dans le quartier des Coteaux entre l’[[Avenue de Longchamp (Saint-Cloud)|avenue de Longchamp]] au sud, l’avenue Bernard-Palissy à l’ouest, la rue Charles-Blum au nord et le [[quai Marcel-Dassault]] à l’est<ref>{{Lien web|url=http://www.saintcloud.fr/site10/index.php?idSite=10&idMenuPrimaire=57|titre=La Zac Bords de Seine |site=Site de la ville de Saint-Cloud|consulté le= 10 septembre 2009}}.</ref>.
+
+== Toponymie ==
+Les mentions anciennes de la localité sont ''Niovicentovicum''<ref name="Cocheris">Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>, ''Noviintovico'' sur une pièce de monnaie mérovingienne<ref name="Cocheris" />, ''Nogianis''<ref name="Cocheris" />, ''Novientum villa'' en 692<ref name="Cocheris" />, ''Novigentum'' en 765<ref name="Cocheris" />. Puis ''Sanctus Clhodoaldus'' en 811<ref name="Nègre">Ernest Nègre, Toponymie générale de la France, Tome 3, page 1536</ref>, Saint Floud<ref name="LEB" /> 841, ''Sanctus Clodoaldus'' en 1222<ref name="Cocheris" />, ''Sanctus Cloaldus''<ref name="Cocheris" />, ''Saint Clout [Juxta Parisius]'' en 1332<ref name="Nègre" />, ''Saint Clout''<ref name="Cocheris" />.
+
+En 1792, la commune fut renommée ''La Montagne-Chérie'' et de ''Pont-la-Montagne''<ref name=Cassini/>{{,}}<ref name="INDISp9">{{Lien web|url=http://www.saintcloud.fr/uploads/files/indispensable_2008.pdf|titre=L'indispensable - Guide de la ville ({{p.|9}}) |date=2008 |site=site de la ville de Saint-Cloud|consulté le=5 septembre 2009}}.</ref>.
+
+L'étymologie de ''Novigentum'' indique un mot gaulois composé de ''noviio'' « nouveau » + suffixe -''entum''<ref>Xavier Delamarre, ''Dictionnaire de la langue Gauloise, Errance, Paris, 2003, p.236.</ref>{{,}}<ref>[[Auguste Longnon]], ''Noms de lieux'', {{p.|62}} et Dauzat, op. cit., {{p.|107}}{{refnec}}.</ref>. Le toponyme peut se traduire par « nouvel habitat »<ref name="DER">Louis Deroy et [[Marianne Mulon]], ''Dictionnaire des Noms de Lieux'', 1992, p.420.</ref>.
+
+L'[[Avenue de Saint-Cloud (Paris)|avenue de Saint-Cloud]] et la [[Porte de Saint-Cloud]], d'après le nom de la commune, sont situées dans le [[quartier d'Auteuil]] à [[16e arrondissement de Paris|Paris {{16e}}]].
+
+Plusieurs villes des [[États-Unis]] portent également ce nom, notamment [[Saint Cloud (Minnesota)]] et [[St. Cloud (Floride)]].
+
+== Histoire ==
+{{article détaillé|Histoire des Hauts-de-Seine|Histoire de l'Île-de-France}}
+[[Fichier:Braun, Adolphe (1811-1877) - Paris, 1871 - Ruines du château of St Cloud 6.jpg|vignette|redresse=1|Ruines du [[château de Saint-Cloud]] après la [[guerre franco-allemande de 1870|guerre de 1870]].]]
+
+=== Les origines ===
+Le lieu était occupé à l'[[Gaule romaine|époque gallo-romaine]] par des locuteurs gaulois depuis peu comme l'atteste le mot ''Noviocentum'', « Nouvel habitat »<ref name="DER" />.
+
+Au {{s|VI}}, l'ermite [[Clodoald]], petit-fils de [[Clovis Ier|Clovis]] et fils de [[Clodomir|{{noble-|Clodomir Ier}}]], roi d'Orléans, s'éloigna des querelles de pouvoir menées par ses oncles, en s’installant à ''Novigentum'', sur les bords de Seine, un hameau alors peuplé de bûcherons et de pêcheurs. Il y fonda un ermitage où il mourut en 560<ref name="LEB">LEBEUF [[Histoire de la ville et de tout le diocèse de Paris]], (1757), t. 7, doyenné de Château-Fort, p. 29, 30.</ref>. Disciple de l'ermite [[Séverin de Paris]], il y fait construire un [[monastère]], dont il reste encore un mur (place du ''Moustier''). Ce ''Moutier'' était dédié à saint [[Martin de Tours]]<ref name="DEC68">''Découvrir les Hauts-de-Seine'', {{p.|68}}, Jean-Michel Dechambre, éditions Horvath, 1980</ref>. Après sa mort en 560, des miracles furent rapportés autour de son tombeau et il est canonisé au cours du {{S-|VII}}. Le village prend alors le nom de ''Sanctus Clodoaldus'' qui donna ''Saint-Floud'', puis ''Saint-Cloot'' et enfin ''Saint-Cloud''<ref name="DEC68" />. Le saint a légué aux évêques de Paris ses droits seigneuriaux : ceux-ci seront jusqu'en 1839, ducs de Saint-Cloud et pairs de France<ref name="GV">''Île-de-France'', collection ''Guide vert'', éditions Michelin, 1998</ref>.
+
+Une abbaye se développa en ce lieu. Le premier abbé de Saint-Cloud connu est ''Johannes abbas de sancto Flodoaldo'' (Jean, abbé de Saint-Cloud) en 765, il signe en troisième position, juste après l'[[Liste des abbés de Saint-Denis|abbé de Saint-Denis]] et celui de [[Abbaye de Saint-Germain-des-Prés|Saint-Germain-des-Prés]]<ref>MIGNE (Jacques Paul) Sanctorum Hildefonsi, Leodegarii, Juliani... sæeculi VIII... (1851), p. 1516C Pippini capitularia.</ref>. L'église de Saint-Cloud devint collégiale avec neuf chanoines par la bulle du pape Alexandre III en l'an 1165<ref>FYOT de la MARCHE (Claude) Histoire de l'église abbatiale et collégiale de Saint Estienne de Dijon,(1696), p. 87.</ref>.
+
+Les rassemblements à l’occasion des pèlerinages vers la ville du saint sont à l’origine de l’actuelle fête de Saint-Cloud, l'une des plus anciennes fêtes foraines de France. En effet, cette fête n'est que la suite des divertissements profanes qui accompagnaient, dès le Moyen Âge, les solennités religieuses de la fête patronale, célébrée à la date anniversaire de la mort de Clodoald, le {{Date|7 septembre 560}}<ref name="GB">''Île-de-France'', Collection ''Les guides bleus'', Hachette, 1963''</ref>.
+
+=== Le Moyen Âge ===
+Saint-Cloud connut les invasions normandes de [[Siège de Paris (845)|845]], [[Siège de Paris (856-857)|856-857]], [[Siège de Paris (861)|861]] et [[Siège de Paris (885-887)|885]] qui venaient pour piller Paris.
+
+Pendant la [[guerre de Cent Ans]], lors de la [[Chevauchée d'Édouard III (1346)|chevauchée d'Édouard III]], le {{date|6 août 1346}}, le village est brûlé par les troupes anglaises<ref>{{Ouvrage |auteur1=André Plaisse |titre=La grande chevauchée guerrière d'Édouard III en 1346 |lieu=Cherbourg |éditeur=Éditions Isoète |année=1994 |pages totales=111 |passage=67 |isbn=2-905385-58-8}}.</ref>. En 1358 les Anglais prennent le village, le brûlent et massacrent les habitants.
+
+Saint-Cloud fut incendiée en 1411 lors des combats entre Armagnacs et Bourguignons<ref name="DEC68"/>. En 1433, les habitants furent écrasés par des réquisitions<ref name="D">Dictionnaire historique des environs de Paris du docteur Ermete Pierotti</ref>.
+
+En 1556, {{noble|Henri II (roi de France)}} fit construire le pont de pierre de Saint-Cloud, et {{noble|Henri III (roi de France)}} autorisa les habitants à s'entourer de murailles et de fossés. La seigneurie appartenait à l'[[Liste des évêques puis archevêques de Paris|évêque de Paris]]. Dans la plus belle maison de Saint-Cloud, vendue à [[Catherine de Médicis]], qui la donna à [[Famille de Gondi#Branche française de Codun|Jérôme de Gondi]] en 1577.
+
+=== Les temps modernes ===
+[[Fichier:Abeille 46 - SAINT-CLOUD - Le Pont - Vue générale.JPG|vignette|Le [[pont de Saint-Cloud]], dans sa version ordonnée par Napoléon en 1808.]]
+[[Fichier:Paul Huet - L&#039;inondation de Saint-Cloud.JPG|vignette|{{centrer|''L'Inondation de Saint-Cloud'', [[Paul Huet]], 1855, [[musée du Louvre]].}}]]
+[[Fichier:Les ruines de Saint-Cloud.jpg|vignette|gauche|Les ruines de Saint-Cloud en 1870.]]
+[[Fichier:KuwassegSaintCloud.jpg|vignette|[[Charles Euphrasie Kuwasseg]], ''La rue Royale à Saint-Cloud après l'incendie'', 1871.]]
+[[Fichier:GI 315 - St-CLOUD - Le Quai.JPG|vignette|Dès 1901, les [[Tramways mécaniques des environs de Paris]] faisaient circuler une ligne de [[tramway]] sur les [[Quai de Seine|quais de Seine]], du [[pont de Saint-Cloud]] à [[Pierrefitte-sur-Seine]].]]
+
+En 1589 {{Henri III}}, qui s'était installé dans le [[château de Saint-Cloud]] édifié par [[famille de Gondi|Jérôme de Gondi]] pour conduire le [[sièges de Paris (1588-1594)|siège de Paris]], tenu par les Ligueurs, y est assassiné par le moine [[Jacques Clément]]. {{noble|Henri IV (roi de France)}} y est reconnu roi.
+
+À proximité de Paris et sur la route de [[Versailles]]<ref name="L'Express">Mylène Sultan, [https://www.lexpress.fr/informations/les-metamorphoses-de-deux-villes_725596.html « Les métamorphoses de deux villes »], lexpress.fr, 13 novembre 2008.</ref>, le [[château de Saint-Cloud]] est acheté par {{noble|Louis XIV}} et donné à son frère le duc [[Philippe d'Orléans (1640-1701)|Philippe d'Orléans]]. Il crée son parc à partir de 1658. En 1674, Louis XIV fait ériger en [[Duc de Saint-Cloud|duché pairie]] pour les archevêques de Paris. En 1717, le [[tsar]] [[Pierre Ier le Grand|Pierre le Grand]] visite Saint-Cloud. {{noble|Louis XVI}} en fait l'acquisition en 1785 pour l'offrir à sa femme [[Marie-Antoinette d'Autriche|Marie-Antoinette]]. Puis le château comme le parc jouent un rôle important dans l'histoire de France tout au long du {{s-|XIX}}.
+
+[[Napoléon Ier|Napoléon Bonaparte]] y réalise son [[Coup d'État du 18 Brumaire|coup d'État du 18 brumaire an VIII]] ({{date|9 novembre 1799}}) et en fait sa résidence favorite. Il emploie {{unité|3141000 francs}} à restaurer le château, où s'étalent les magnificences de la cour impériale de {{noble-|Napoléon Ier}}<ref name="D"/>. Le mariage civil de Napoléon et de Marie-Louise y est célébré en 1810. En 1814, Saint-Cloud est occupé par le [[Alexandre Andrault de Langeron|général russe comte de Langeron]], qui respectera le château et les habitants. En 1815, à la fin de l'épopée napoléonienne, le maréchal prussien [[Gebhard Leberecht von Blücher]] s'installe au château. Ivre de vengeance, il lacère les soieries et les tentures, dévaste la chambre et la bibliothèque<ref name="GV"/>. Dès 1817, le palais devient résidence royale, et la montagne de [[#Montretout|Montretout]] fut convertie par la suite en un jardin réservé au [[Henri d'Artois|duc de Bordeaux]]. {{noble|Louis XVIII}} y commença des casernes et des bâtiments achevés par {{noble|Charles X (roi de France)}} qui, le {{date|30 juillet 1830}}, quitta le château pour toujours. {{Charles X}} signe à Saint-Cloud les [[Ordonnances de Saint-Cloud|ordonnances]] de {{date|juillet 1830}} qui abolissent la Charte et provoquent sa chute. C'est de là qu'il part pour l'exil. {{Napoléon III}} y fut proclamé empereur le {{Date|1er décembre 1852}}.
+
+En 1855 le peintre [[Romantisme|romantique]] [[Paul Huet]] peint ''[[L'Inondation de Saint-Cloud]]'', tableau salué avec enthousiasme par [[Eugène Delacroix]] : {{citation|Votre ''Grande inondation'' est un chef-d'œuvre, elle pulvérise la recherche des petits effets à la mode !}}, lui écrit-il le {{date|21 avril}} et il lui obtient une médaille supplémentaire à l'[[Expositions universelles de Paris|exposition universelle de Paris]]<ref name="Miquel p122">[[Pierre Miquel (historien de l'art)|Pierre et Rolande Miquel]] avec la collaboration du professeur [[Gérard Bonin]] et de [[Narcisse Díaz de la Peña|Michael Tazi Klaa]], ''De l'aube romantique à l'aube impressionniste'', [[Somogy Éditions d'art]], 2011, p. 122.</ref>.
+
+Le {{date|31 mai 1868}} c'est à Saint-Cloud qu'eut lieu la première [[cyclisme|course cycliste]] en France<ref group="Note">plaque commémorative sur la grille du parc en bordure de Seine</ref>.
+
+Le {{date|15 juillet 1870}} commence la [[guerre franco-allemande de 1870]], déclarée à la Prusse dans un conseil tenu au château<ref name="GV"/>. Après la défaite française, le {{date|13 octobre 1870}}, le château, jusque-là occupé par les [[Prusse|Prussiens]] durant le [[Siège de Paris (1870)|siège de Paris]] fut incendié, selon la version allemande, par un obus tiré par les Français depuis la [[forteresse du Mont-Valérien]]. Les Prussiens, qui n'avaient aucun intérêt à défendre un édifice français détruit par les Français eux-mêmes, ne firent rien pour empêcher l'incendie et laissèrent le château brûler. Cependant, les Français affirmèrent avoir retrouvé dans les ruines plusieurs traces de pétrole<ref name="DEC72">''Découvrir les Hauts-de-Seine'', {{p.|72}}, Jean-Michel Dechambre, Éditions Horvath, 1980</ref>. Il s'agirait cependant d'une légende, la responsabilité de l'incendie étant vraisemblablement française<ref name="L'Express"/>. Fort heureusement, l'impératrice-régente [[Eugénie de Montijo|Eugénie]] avait ordonné le déménagement des œuvres d'art les plus précieuses vers le garde-meubles. Quoi qu'il en soit, la ville sort presque totalement détruite de la guerre ; seules 21 maisons restent debout. Il fallut alors la reconstruire<ref name="L'Express"/>.
+
+Au début du {{s-|XX}}, le tout récent quartier des Coteaux passe à la postérité grâce aux exploits retentissants des aérostiers de l'[[Aéro-Club de France]], parmi lesquels [[Alberto Santos-Dumont]]<ref name="INDISp9"/>. De 1882 à 1987, la commune hébergeait une des deux [[école normale supérieure (France)|écoles normales supérieures]], devenue aujourd'hui l'[[école normale supérieure de Fontenay-Saint-Cloud]] (ENS LSH, installée à Lyon).
+
+=== Le {{s-|XX}} ===
+{{Article détaillé|Viaduc de Saint-Cloud}}
+Plusieurs aménagements contemporains dégradent radicalement la physionomie de la ville, faisant disparaître petits commerces, [[guinguette]]s et restaurants, notamment autour de la place Georges-Clemenceau, porte d'entrée de Saint-Cloud depuis Paris. En 1974 un viaduc automobile est achevé, longeant le centre-ville pour permettre de rejoindre le [[tunnel de Saint-Cloud]], lequel voit passer en 2008 {{Unité|100000|voitures}} par jour. En 1971 Francis Chaveton perd la mairie, notamment à cause du mécontentement de la population face à la construction des bureaux de la Colline, dessinés par l'architecte [[Noël Le Maresquier]], des immeubles aux façades en verre fumé qui accueillent {{nobr|132 entreprises}} sur {{unité|162562|m|2}}. Le nouvel édile, [[Jean-Pierre Fourcade]], entame une rénovation du centre-ville, 570 des 700 logements y étant alors considérés comme vétustes<ref name="L'Express"/>.
+
+En 1967, après sa reconnaissance par l'[[Organisation des Nations unies|ONU]], [[Interpol]] installe son quartier général à Saint-Cloud, 20 rue Armengaud ; cette [[organisation internationale]] déménage en 1989 à [[Lyon]] dans le quartier de la [[Cité internationale (Lyon)|Cité internationale]].
+
+En 1995 l'entreprise [[Dassault Aviation|Dassault]] libère un espace de {{unité|1.1|ha}}, la [[zone d'aménagement concerté|ZAC]] Rives-de-Seine, qui est ensuite aménagée pour accueillir {{unité|4500|m|2}} de bureaux, une centaine de logements et des équipements publics<ref name="L'Express"/>.
+
+=== Le {{s-|XXI}} ===
+
+De {{date|septembre 2022}} à {{date|juin 2023}}, à l'occasion des 1500 ans de la naissance (vers 522) de [[Clodoald|saint Cloud]], petit-fils de [[Clovis]], a eu lieu une [[année jubilaire]], organisée par la [[paroisse]] de Saint-Cloud. Le [[pape François]] a accordé à la paroisse l'érection d'une [[Porte Sainte]] dans l'[[#Églises|église Saint-Clodoald]] pour la durée de l'année jubilaire, qui fut ouverte par [[Matthieu Rougé]], [[évêque de Nanterre]], le dimanche {{date|11 septembre}}, dimanche le plus proche de la fête de Saint-Cloud, le {{date|7 septembre}}. Les fidèles purent y obtenir l'[[indulgence plénière]]. Les 11 et {{date|12 novembre 2022}} eut lieu un [[pèlerinage]] paroissial à [[Tours]], où Clodoald passa plusieurs années de son enfance après avoir échappé au glaive de ses oncles meurtriers<ref>{{Lien web |langue=fr-FR |prénom=Sonia |nom=Ramos |titre=« Une année sous le signe de la sainteté » - 30.12.2022 |url=https://diocese92.fr/30-12-2022/ |site=Diocèse de Nanterre |date=2022-12-30 |consulté le=2025-05-05}}</ref>.
+
+== Politique et administration ==
+[[Fichier:Panneau Entrée Saint Cloud Place Georges Clemenceau - Saint-Cloud (FR92) - 2023-09-02 - 1.jpg|thumb|Entrée de Saint-Coud.]]
+=== Rattachements administratifs et électoraux ===
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°|64-707}} du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°|162}} du 12 juillet 1964, {{p.|6204–6209}}, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département des [[Hauts-de-Seine]] après un transfert administratif effectif au {{date|1|janvier|1968}}. Initialement intégrée à l'[[arrondissement de Boulogne-Billancourt]] de ce département, Saint-Cloud a été rattachée à l'[[arrondissement de Nanterre]] le {{date|1 janvier 2017}} afin d'adapter les limites des arrondissements à la structuration des intercommunalités du département<ref>{{Article
+|format=pdf
+|titre=Arrêté du 30 décembre 2016 du préfet de la région d'Île-de-France portant modification des limites territoriales des arrondissements du département de l'Essonne
+|périodique=Recueil des actes administratifs de la préfecture d'Île-de-France
+|numéro=spécial IDF-001-2017-01
+|date=2 janvier 2017
+|pages=29-31
+|lire en ligne=http://www.prefectures-regions.gouv.fr/ile-de-france/content/download/29228/200217/file/recueil-idf-001-2017-01-recueil-des-actes-administratifs-special%20du%2002%2001%202017.pdf
+|consulté le=30 mai 2019}}.</ref>.
+
+Pour l'élection des députés, la ville fait partie de la [[septième circonscription des Hauts-de-Seine]]
+
+Elle faisait partie de 1793 à 1964 du [[canton de Sèvres]], année où elle devient le [[chef-lieu]] du [[canton de Saint-Cloud]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], ce canton, dont la commune est désormais le [[bureau centralisateur]], est modifié, passant de une à cinq communes.
+
+La commune relève du [[tribunal d'instance]]<ref>
+{{Lien web
+|url=http://www.ca-versailles.justice.fr/art_pix/listedescommunesetcantonsdeboulognebillancourt.pdf
+|titre=Tribunal d'instance de Boulogne-Billancourt
+|site=cour d'Appel de Versailles
+|consulté le= 11 septembre 2009}}.</ref> ainsi que du [[tribunal de police (France)|tribunal de police]] de Boulogne-Billancourt<ref>
+{{Lien web
+|url=http://www.ca-versailles.justice.fr/index.php?rubrique=10868&ssrubrique=10943
+|titre=Tribunal de Boulogne-Billancourt
+ |{{Date|27|mai|2008}}
+|site=Cour d'appel de Versailles
+|consulté le= 11 septembre 2009}}.</ref> et de la [[Cour d'appel (France)|cour d'appel]] de Versailles.
+
+=== Intercommunalité ===
+[[Fichier:Logo_POLD.svg|vignette|redresse=1.0|L'EPT POLD.]]
+Avec [[Garches]] et [[Vaucresson]], Saint-Cloud faisait partie de la [[communauté d'agglomération Cœur de Seine]], créée le {{date|1 janvier 2005}}.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret {{n°|2015-1212}} du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance.</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000|habitants}}, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1 janvier 2016}} à l'[[établissement public territorial Paris Ouest La Défense]], qui succède à la communauté d'agglomération Cœur de Seine<ref name="Périmètre">{{Légifrance|base=JORF|numéro=RDFB1519860D|texte= Décret {{n°|2015-1658}} du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Nanterre}} sur [[Légifrance]].</ref>.
+
+L'EPT P.O.L.D. regroupe regroupe 11 communes pour un total de {{nombre|567546|habitants}} (données 2022) et une superficie de 59,4&nbsp;km². Les communes sont [[Courbevoie]], [[Garches]], [[La Garenne-Colombes]], [[Levallois-Perret]], [[Nanterre]], [[Neuilly-sur-Seine]], [[Puteaux]], [[Rueil-Malmaison]], Saint-Cloud, [[Suresnes]] et [[Vaucresson]].
+
+Le siège de l'intercommunalité est situé à [[Puteaux]]. Elle est présidée depuis 2025 par [[Éric Berdoati]], également maire de Saint-Cloud.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|établissement public territorial Paris Ouest La Défense}}
+
+=== Tendances politiques et résultats ===
+==== Élections présidentielles ====
+{{Article connexe|Président de la République française}}
+Résultats des deuxièmes tours :
+* [[Élection présidentielle française de 2017|Élection présidentielle de 2017]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2017 à St Cloud|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle-2017/011/092/092064.php|site=interieur.gouv.fr|date=}}.</ref> : 85,38 % pour [[Emmanuel Macron]] ([[Renaissance (parti)|REM]]), 14,62 % pour [[Marine Le Pen]] ([[Rassemblement national|FN]]). Le taux de participation était de 79,51 %.
+* [[Élection présidentielle française de 2022|Élection présidentielle de 2022]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2022 à St Cloud|url=http://www.issy.com/presidentielle2022_resultats_t2|site=issy.com|date=}}.</ref> : 79,53 % pour [[Emmanuel Macron]] ([[Renaissance (parti)|LREM]]), 20,47 % pour [[Marine Le Pen]] ([[Rassemblement national|RN]]). Le taux de participation était de 79,43 %.
+
+==== Élections législatives ====
+{{Article connexe|Septième circonscription des Hauts-de-Seine}}
+{{Article connexe|XVIIe législature de la Cinquième République française}}
+Résultats des deuxièmes tours :
+* [[Élections législatives françaises de 2017|Élections législatives de 2017]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2017 à St Cloud|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives-2017/092/09207064.php|site=interieur.gouv.fr|date=}}.</ref> : 50,42 % pour [[Jacques Marilossian]] ([[Renaissance (parti)|LREM]]), 49,58 % pour [[Éric Berdoati]] ([[Les Républicains|LR]]). Le taux de participation était de 54,88 %.
+* [[Élections législatives françaises de 2022|Élections législatives de 2022]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2022 à St Cloud|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives-2022/092/09207064.php|site=resultats-elections.interieur.gouv.fr|date=}}.</ref> : 78,23 % pour [[Pierre Cazeneuve]] ([[Ensemble (coalition française)|Ensemble]]), 21,77 % pour Sandro Rato ([[Nouvelle Union populaire écologique et sociale|NUPES]]). Le taux de participation était de 54,00 %.
+* [[Élections législatives françaises de 2024|Élections législatives de 2024]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2024 à St Cloud|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives2024/ensemble_geographique/11/92/9207/92064/index.php|site=resultats-elections.interieur.gouv.fr|date=}}.</ref> : 57,88 % pour [[Pierre Cazeneuve]] ([[Ensemble (coalition française)|Ensemble]]), 20,07 % pour Christine Pastor ([[Rassemblement national|RN]]). Le taux de participation était de 76,62 %.
+
+==== Élections européennes ====
+{{Article connexe|Parlement européen}}
+Résultats des deux meilleurs scores :
+* [[Élections européennes de 2019 en France|Élections européennes de 2019]]<ref>{{Lien web|titre=Résultat de l'élection européenne de 2019 à St Cloud|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/europeennes-2019/011/092/092064.php|site=interieur.gouv.fr|date=}}.</ref> : 42,45 % pour [[Nathalie Loiseau]] ([[Renaissance (parti)|LREM]]), 17,47 % pour [[François-Xavier Bellamy]] ([[Les Républicains|LR]]). Le taux de participation était de 62,68 %.
+* [[Élections européennes de 2024 en France|Élections européennes de 2024]]<ref>{{Lien web|titre=Résultat de l'élection européenne de 2024 à St Cloud|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/europeennes2024/ensemble_geographique/11/92/92064/index.php|site=Ministère de l'Intérieur|date=}}.</ref> : 25,81 % pour [[Valérie Hayer]] ([[Renaissance (parti)|Renaissance]]), 19,62 % pour [[François-Xavier Bellamy]] ([[Les Républicains|LR]]). Le taux de participation était de 64,96 %.
+
+==== Élections régionales ====
+{{Article connexe|Conseil régional d'Île-de-France}}
+Résultats des deux meilleurs scores :
+* [[Élections régionales françaises de 2021|Élections régionales de 2021]]<ref>{{Lien web|titre=Résultat de l'élection régionale de 2021 à St Cloud|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/regionales-2021/11/1192/119292064.php|site=interieur.gouv.fr|date=}}.</ref> : 61,90 % pour [[Valérie Pécresse]] ([[Soyons libres|DVD]]), 16,31 % pour [[Julien Bayou]] ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 42,81 %.
+
+==== Élections départementales ====
+{{Article connexe|Canton de Saint-Cloud}}
+{{Article connexe|Conseil départemental des Hauts-de-Seine}}
+Résultats des deux meilleurs scores :
+* [[Élections départementales françaises de 2021|Élections départementales de 2021]]<ref>{{Lien web|titre=Résultat de l'élection départementale de 2021 à St Cloud|url=http://www.interieur.gouv.fr/Elections/Les-resultats/Departementales/elecresult__departementales-2021/(path)/departementales-2021/092/0929215040.html|site=le site du ministère de l’intérieur|date=}}.</ref> : 67,38 % pour Jeanne Becart et [[Éric Berdoati]] ([[Les Républicains|LR]]) ([[Union des démocrates et indépendants|UDI]]), 32,62 % pour Julien Boulanger et Audrey Fournier ([[Renaissance (parti)|LREM]]). Le taux de participation était de 42,75 %.
+
+==== Élections municipales ====
+Résultats des deuxièmes tours ou du premier tour si dépassement de 50 % :
+* [[Élections municipales françaises de 2020|Élections municipales de 2020]]<ref>{{Lien web|titre=Résultat de l'élection municipale de 2020 à St Cloud|url=http://www.lemonde.fr/resultats-legislatives-2024/saint-cloud-92064/|site=lemonde.fr|date=}}.</ref> : 56,69 % pour [[Éric Berdoati]] ([[Les Républicains|LR]]), 30,36 % pour Pierre Bosche ([[Renaissance (parti)|LREM]]). Le taux de participation était de 41,82 %.
+
+=== Administration municipale ===
+[[Fichier:Saint-Cloud Town Hall 002.JPG|vignette|redresse=1.0|L'hôtel de ville.]]
+Le nombre d'habitants au dernier recensement étant compris entre {{formatnum:20000}} et {{formatnum:29999}}, le [[Élection municipale en France#Nombre et élection des conseillers municipaux|nombre de membres du conseil municipal]] est de 35<ref>{{Légifrance|base=CGCT|numéro=L2121-2|texte=art L. 2121-2 du code général des collectivités territoriales}}.</ref>.
+
+<center>
+'''Conseil municipal de Saint-Cloud 2020-2026'''<ref>[http://www.saintcloud.fr/conseil-municipal]</ref>.
+
+{| class="toccolours"
+! !! width="15" |  !! width="150" | Groupe !! width="150" |Effectif !! width="150" | Liste
+|-  ALIGN="center"
+| || bgcolor="#3c77bf" |  || | [[Divers Droite|DVD]] || 28|| « Mon parti c'est Saint-Cloud »
+|-  ALIGN="center"
+| || bgcolor="#ffff00 |  || | [[Divers centre|DVC]] || 4|| « Saint-Cloud 2020 ! »
+|-  ALIGN="center"
+| || bgcolor="#ff8080" |  || [[Divers Gauche|DVG]] || 2|| « Saint-Cloud Rive Gauche »
+|-  ALIGN="center"
+| || bgcolor="#AAAAAA" |  || [[Indépendant (politique)|SE]] || 1|| «»
+|}
+</center>
+
+=== Liste des maires ===
+{{Article détaillé|Liste des maires de Saint-Cloud}}
+
+Depuis la [[Libération de la France|Libération]], quatre maires se sont succédé à Saint-Cloud :
+{{ÉluDébut |Titre= Liste des maires successifs<ref>{{Lien web
+ |titre = Les maires de Saint-Cloud depuis 1945|url=http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=1383|site=francegenweb.org|consulté le=20 août 2014}}.</ref>|Charte=commune}}
+
+{{Élu |Début={{date|1er juillet 1945}} |Fin= 21 mars 1971 |Identité=Francis Chaveton |Parti= [[Mouvement républicain populaire|MRP]]<br><small>puis</small> [[Centre démocrate (France)|CD]] |Qualité=[[Canton de Saint-Cloud|Conseiller général de Saint-Cloud]] <small>(1964 → 1973)</small>}}
+
+{{Élu |Début= 21 mars 1971<ref>{{Article
+|citation=SAINT-CLOUD (Hauts-de-Seine). - M. Jean-Pierre Fourcade (rép. ind.), inspecteur des finances, élu à l'unanimité. Il succède à M. Francis Chaveton (centre dém.), conseiller général, dont la liste a été battue au second tour de scrutin
+|titre=Élections des maires - BOULOGNE-BILLANCOURT : M. Georges Gorse (U.D.R.)
+|périodique=Le Monde |lien périodique=Le Monde |date=31 mars 1971
+|url texte=https://www.lemonde.fr/archives/article/1971/03/31/bull-boulogne-billancourt-m-georges-gorse-u-d-r_2470738_1819218.html#vCl5EuFCIMOjLiSa.99
+|consulté le=4 juin 2015
+}}.</ref> |Fin= 16 avril 1992 |Identité= [[Jean-Pierre Fourcade]]<ref>
+{{Lien web
+|url=http://www.lexpress.fr/region/jean-pierre-fourcade-au-scanner_477458.html
+|titre=Jean-Pierre Fourcade au scanner
+ |auteur=Pierre-Yves Lautrou
+ |date=18 janvier 2007
+ |éditeur=[[L'Express]]
+|consulté le=3 juin 2015
+}}.</ref> |Parti= [[Fédération nationale des républicains indépendants|RI]] <small>puis</small><br>[[Union pour la démocratie française|UDF]]-[[Parti républicain (France)|PR]] |Qualité= Inspecteur des finances,<br/>Ministre <small>(1974 → 1977)</small>,<br />[[Liste des sénateurs des Hauts-de-Seine|Sénateur des Hauts-de-Seine]]<ref>{{Lien web
+|url=http://www.senat.fr/senateur/fourcade_jean_pierre77019e.html
+|titre=Fourcade Jean-Pierre
+|sous-titre=Ancien sénateur des Hauts-de-Seine
+|série=Anciens sénateurs de la {{Ve}} République
+|date=3 juin 2015
+|site=senat.fr
+|consulté le=3 juin 2015
+}}.</ref> <small>(1977 → 2011)</small>,<br/>[[Canton de Saint-Cloud|Conseiller général de Saint-Cloud]] <small>(1973 → 1989)</small><br><small>Démissionnaire</small>}}
+
+{{Élu |Début= 16 avril 1992<ref>{{Article
+|titre=M. Bertrand Cuny élu maire de Saint-Cloud
+|périodique=Le Monde |lien périodique=Le Monde |date=18/4/1992
+|url texte=https://www.lemonde.fr/archives/article/1992/04/18/m-bertrand-cuny-elu-maire-de-saint-cloud_3910934_1819218.html
+|consulté le=31 janvier 2016
+}}.</ref> |Fin= 13 juin 2005{{note|Bertrand Cuny, maire, démissionne en juin 2005<ref>{{Article | auteur1 = Sylvain Merle | titre = Les prétendants à la mairie sortent du bois | périodique= Le Parisien, édition des Hauts-de-Seine | lien périodique= Le Parisien | date = 24 mars 2005 | lire en ligne = http://www.leparisien.fr/hauts-de-seine/les-pretendants-a-la-mairie-sortent-du-bois-24-03-2005-2005805724.php | consulté le = 22 août 2014}}.</ref>.|group="Note"}}|Identité= Bertrand Cuny |Parti= [[Union pour la démocratie française|UDF]] <small>puis</small><br>[[Union pour un mouvement populaire|UMP]] |Qualité=Ancien élève de l’[[École polytechnique (France)|École polytechnique]], ingénieur général de <br>l'armement, chef d'entreprise<br/>Directeur à la [[Délégation interministérielle à l'aménagement du territoire et à l'attractivité régionale|DATAR]] <small>(1976 → 1981)</small><br/>Président de la [[Communauté d'agglomération Cœur de Seine|CA Cœur de Seine]] <small>(? → ?)</small><br><small>Démissionnaire</small>}}
+
+{{Élu actuel |Début= 13 juin 2005<ref name="LP13062005">{{Article
+ |auteur      = Sylvain Merle
+ |titre       = Éric Berdoati tout près du siège de maire
+ |périodique  = Le Parisien, édition des Hauts-de-Seine | lien périodique= Le Parisien | date =13/6/2005
+ |url         = http://www.leparisien.fr/hauts-de-seine/eric-berdoati-tout-pres-du-siege-de-maire-13-06-2005-2006034367.php
+ |consulté le = 31 janvier 2016}}.</ref>{{,}}<ref>{{Article
+ |auteur      = Sylvain Merle
+ |titre       = Éric Berdoati élu maire
+ |périodique  = Le Parisien, édition des Hauts-de-Seine |lien périodique = Le Parisien |date= 14/6/2005
+ |url         = http://www.leparisien.fr/hauts-de-seine/eric-berdoati-elu-maire-14-06-2005-2006038725.php
+ |consulté le = 31 janvier 2016}}.</ref> |Fin=  |Identité= [[Éric Berdoati]] |Parti= [[Union pour un mouvement populaire|UMP]]-[[Les Républicains|LR]]<br><small>puis</small> [[Divers droite|DVD]] |Qualité= Escrimeur, chef d'entreprise<br>[[Liste des députés des Hauts-de-Seine|Député des Hauts-de-Seine]] <small>(2010<ref>{{Article
+ |titre       = Éric Berdoati entre à l'Assemblée
+ |périodique  = Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 14 décembre 2010
+ |url         = http://www.leparisien.fr/boulogne-billancourt-92100/eric-berdoati-entre-a-l-assemblee-14-12-2010-1190255.php
+ |consulté le = 22 août 2014}}.</ref> → 2012)</small><br>[[Canton de Saint-Cloud|Conseiller général puis départemental de Saint-Cloud]] <small>(2011 →)</small><br/>Président de la [[Communauté d'agglomération Cœur de Seine|CA Cœur de Seine]] <small>(? → 2015)</small><br/>Vice-président de l'[[Établissement public territorial Paris Ouest La Défense|EPT Paris Ouest La Défense]] <small>(2016 →)</small><br/><small>Réélu en 2008, 2014</small><ref>
+{{Lien web
+ |format      = pdf
+ |titre       = Liste des maires des Hauts-de-Seine
+ |éditeur     = le site de la préfecture des Hauts-de-Seine |date= 8 août 2014
+ |url         = http://www.hauts-de-seine.gouv.fr/content/download/5946/44211/file/Maires%20du%2092.pdf
+ |consulté le = 20 août 2014}}.</ref>{{,}}<ref>{{Article
+ |titre       = Éric Berdoati demande des comptes au mouvement Nous citoyens
+ |périodique  = Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 03/11/2014
+ |url         = http://www.leparisien.fr/espace-premium/hauts-de-seine-92/eric-berdoati-demande-des-comptes-au-mouvement-nous-citoyens-03-11-2014-4260285.php
+ |consulté le = 31 janvier 2016}}.</ref><small>, 2020 et 2026</small> |Date à jour= 15 avril 2026}}
+{{ÉluFin}}
+
+=== Politique environnementale ===
+Compte tenu de l'ensemble des vingt-trois squares et jardins publics et du parc, la ville offre un ratio (espaces verts par habitant) très important pour une commune si proche de Paris : {{unité|166|m|2}} d'espaces verts par Clodoaldien<ref name="VIVRE" />.
+
+Après les grandes réalisations de bétonnage (bureaux de la Colline, Z.A.C. Val de Seine entre autres) la ville est en voie de grande transformation en raison de la construction de la ligne 15 du « Grand Paris express ». Celle ci a induit en particulier la démolition de villas de la fin du {{XIXe}} et du début du {{s-|XX}} au dessus de la gare SNCF. La nouvelle ligne reliera ainsi Saint-Cloud à Nanterre et Saint-Denis.
+
+La ville a défini une politique environnementale liée au [[développement durable]], en s'appuyant sur la mise en place d’un [[agenda 21 local]], dans cinq directions majeures :
+* la lutte contre le [[réchauffement climatique]] ;
+* la préservation des ressources et la [[biodiversité]] ;
+* la solidarité dans l’espace et dans le temps ;
+* l’épanouissement de l’être humain ;
+* une économie responsable, tant d’un point de vue social qu’environnemental<ref name="INDISp45">{{Lien web|url=http://www.saintcloud.fr/uploads/files/indispensable_2008.pdf|titre=L'indispensable - Guide de la ville ({{p.|45}}) |date=2008|site=site de la ville de Saint-Cloud|consulté le=5 septembre 2009}}.</ref>.
+
+=== Jumelages ===
+La commune est jumelée avec<ref>[http://www.saintcloud.fr/les-villes-jumelles-soeurs-et-filleule#anchor_title_0], Mairie de Saint Cloud, septembre 2025</ref> :
+
+* {{Jumelage|Bad Godesberg|Allemagne|ville=Bad Godesberg, arrondissement de Bonn}}
+* {{Jumelage|Boadilla del Monte|Espagne}}
+* {{Jumelage|Courtrai|Belgique}}
+* {{Jumelage|Frascati|Italie}}
+* {{Jumelage|Maidenhead|UK}}
+
+
+La commune a également noué des partenariats avec les villes sœurs de :  
+* {{Jumelage|Saint Cloud (Minnesota)|USA|ville=Saint Cloud, Etat du Minnesota}}
+* {{Jumelage|St. Cloud (Floride)|USA|ville=St. Cloud, Etat de Floride}}
+
+
+Enfin, Saint-Cloud a conclu un partenariat de ville filleule avec : 
+* {{Jumelage|Predeal|Roumanie}}.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 48,5 %, soit en dessous de la moyenne départementale (52,9 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 18,9 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92064#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|14178|hommes}} pour {{Unité|15677|femmes}}, soit un taux de 52,51 % de femmes, supérieur au taux départemental (52,28 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92064#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=4.7 |f80=8.6
+ |h65=11.2 |f65=13.0
+ |h55=11.1 |f55=11.6
+ |h40=21.6 |f40=20.8
+ |h25=18.8 |f25=17.6
+ |h15=12.6 |f15=11.2
+ |h00=20.0 |f00=17.2
+}}
+
+=== Enseignement ===
+La commune relève de l'[[Académie (éducation)|académie]] de [[Versailles]]. Les écoles sont gérées par l’inspection générale de l'[[Ministère de l'Éducation nationale (France)|inspection départementale de l’Éducation nationale]] de Nanterre. La circonscription fait partie du bassin d'éducation et de formation de Boulogne-Billancourt.
+
+==== Établissements scolaires ====
+[[Fichier:Saint-Cloud - Rue Pasteur, 18.jpg |vignette|École allemande internationale de Paris.]]
+* La ville administre 11 [[école maternelle en France|écoles maternelles]] et [[école élémentaire en France|écoles élémentaires]] communales<ref name="VIVRE">{{Lien web|url=http://www.saintcloud.fr/index.php?idSite=1&idMenuPrimaire=7|titre=Vivre à Saint-Cloud|site=site de la ville de Saint-Cloud|consulté le=5 septembre 2009}}.</ref>.
+
+* Le département gère deux collèges : le collège ''[[Charles Gounod]]'' qui accueille chaque année environ 400 élèves<ref>{{Lien web|url=http://www.clg-gounod-st-cloud.ac-versailles.fr/_backup/historique0.htm|titre=Historique|site=site du lycée Gounod|consulté le=5 septembre 2009}}.</ref> et le collège ''[[Émile Verhaeren]]'' qui compte environ {{nobr|700 élèves}} par an.
+* La région [[Île-de-France]] deux lycées : le ''[[lycée Alexandre-Dumas (Saint-Cloud)|lycée Alexandre-Dumas]]'' (anciennement [[Florent Schmitt|Florent-Schmitt]])<ref>{{Lien web|url=http://www.lyc-dumas-st-cloud.ac-versailles.fr/index.htm|titre=page d'accueil|site=site du lycée Alexandre-Dumas|consulté le=5 septembre 2009}}.</ref> et le lycée ''[[Santos-Dumont]]'' (lycée des métiers de l'hôtellerie et de la gestion des entreprises)<ref>{{Lien web|url=http://www.lyc-santosdumont-st-cloud.ac-versailles.fr/|titre=Page d'accueil|site=site du lycée Santos-Dumont|consulté le=5 septembre 2009}}.</ref>.
+
+
+* Saint-Cloud compte également quatre écoles maternelles et élémentaires privées<ref name="VIVRE" />, dont l'école Montessori bilingue<ref>{{Lien web|url=http://embcci.club.fr|titre=Page d'accueil|site=site de l'école Montessori bilingue|consulté le=5 septembre 2009}}.</ref> et l'école-collège-lycée privé « Institution Saint-Pie-X » (pour filles en ce qui concerne la partie secondaire) des dominicaines du Saint-Esprit<ref>
+{{Lien web
+|url=http://www.dominicaines-du-saint-esprit.fr
+|titre=Page d'accueil
+|site=site des dominicaines du Saint-Esprit
+|consulté le=5 septembre 2009}}.</ref>
+
+
+La commune abrite également deux établissements internationaux :
+* {{drapeau|Allemagne}} l'[[École allemande internationale]] (''Internationale Deutsche Schule Paris'')<ref>{{Lien web|url=http://www.deutscheschuleparis.com/
+|titre=Page d'accueil|site=site de l'école allemande Deutsche Schule Paris|consulté le=5 septembre 2009}}.</ref>
+* {{drapeau|Etats-Unis}} l'[[American School of Paris]]<ref>
+{{Lien web|url=http://www.asparis.org/|titre=Page d'accueil|site=site de l'école américaine American School of Paris|consulté le=5 septembre 2009}}.</ref>.
+
+==== Vie universitaire ====
+À Saint-Cloud est installé le pôle « métiers du livre » de l'[[université Paris-Nanterre]]. Ce pôle regroupe depuis 1999 les formations dans les domaines suivants : métiers du livre, édition, librairie, bibliothèques, documentation, image, audiovisuel, multimédia<ref>{{Lien web|url=http://www.u-paris10.fr/34243499/0/fiche___pagelibre/|titre=Page d'accueil|site=site du Pôle Métiers du Livre de Saint-Cloud|consulté le=5 septembre 2009}}.</ref>.
+
+Les autres établissements universitaires sont situés à [[Paris]], à l'[[université Paris-Nanterre]], sur le [[Université Paris-Saclay|plateau de Saclay]] et à [[Université de Versailles-Saint-Quentin-en-Yvelines|Versailles Saint-Quentin-en-Yvelines]].
+
+=== Manifestations culturelles et festivités ===
+La [[foire de Saint-Cloud]], [[fête foraine]] a lieu chaque année début septembre. Elle tire son origine des pèlerinages du Moyen Âge. Elle était autrefois très célèbre et réputée pour son [[pain d'épices]] et ses [[Mirliton (musique)|mirlitons]]. [[Pierre Giffard]] écrit vers 1878 : « La foire de Saint-Cloud, la [[Fête à Neu-Neu|fête de Neuilly]], sont les deux solennités suburbaines qui font réellement courir tout Paris<ref>Pierre Giffard, [https://gallica.bnf.fr/ark:/12148/bpt6k5802396g.image.f277.tableDesMatieres ''Le Sieur de Va-Partout, souvenirs d'un reporter''], Paris, Maurice Dreyfous éditeur, In-18, 336 p., {{chap.|XXV}}, {{p.|270–275}}. Sans date, mais on y mentionne la [[guerre russo-turque de 1877-1878]] comme un événement d'actualité.</ref>. » Cette fête a peu à peu perdu son importance, et est aujourd'hui une simple fête foraine locale.
+
+Le festival [[Rock en Seine]] a lieu dans le parc de Saint-Cloud, propriété du conseil départemental.
+
+Depuis 2024, l'association Unifive Production organise un festival de courts-métrages dans la commune. La dernière édition ayant eu lieu le {{date|28 juin 2025}} au cinéma-théâtre municipal [[Les 3 Pierrots]]<ref>{{Lien web |langue=fr |titre=L'Officiel n°236 |url=https://www.calameo.com/read/005288035a39fbd0fcd40 |site=calameo.com |consulté le=2025-08-21}}</ref>{{,}}<ref>{{Lien web |langue=fr |titre=L'Officiel n°243 |url=https://www.calameo.com/read/005288035e64a3a14587c |site=calameo.com |consulté le=2025-08-21}}</ref>.
+
+Chaque année au printemps, l'[[Éco-Trail de Paris Île-de-France]] traverse la commune par le [[parc de Saint-Cloud]].
+
+=== Santé ===
+Saint-Cloud abrite une caserne de la [[Brigade de sapeurs-pompiers de Paris]]<ref>[http://www.saintcloud.fr/agenda/portes-ouvertes-du-centre-de-secours-de-saint-cloud]</ref>. Elle fait partie de la {{16e|compagnie}} de sapeurs-pompiers dont le commandement est basé à [[Boulogne-Billancourt]], lui-même dépendant du {{3e|groupement}} d'incendie, basé à [[Courbevoie]].
+
+Le '''Centre Hospitalier des Quatre-Villes''', éclaté sur deux sites situés à Sèvres et Saint-Cloud, est le plus proche en temps et en kilomètres. Les [[Urgences|urgences médicales]] sont localisées sur le site de Saint-Cloud, à proximité de la gare<ref>[http://www.ch4v.fr/]</ref>.
+
+La commune abrite également : 
+* le [[Hôpital René Huguenin|centre René-Huguenin de lutte contre le cancer]], et la maison des patients qui accueille toute personne malade et son entourage<ref>{{Lien web|url=http://www.maisondespatients.fr|titre=Page d'accueil|site=site de la Maison des patients et des proches|consulté le=6 septembre 2009}}.</ref>.
+* un des sites de l'[[institut Curie]], qui englobe le centre René-Huguenin.
+* la clinique chirurgicale du Val d'Or.
+* la maison de retraite Lelégard, inaugurée le {{date|5 avril 1888}} à la suite de deux legs de deux Clodoaldiennes.
+
+
+Des établissements hospitaliers sont également situés à [[Hôpital Ambroise-Paré (Boulogne-Billancourt)|Boulogne-Billancourt]], à [[Hôpital Antoine-Béclère|Clamart]], à [[Hôpital Raymond-Poincaré|Garches]], à [[Hôpital Foch|Suresnes]] et dans le [[Hôpital européen Georges-Pompidou|{{15e}} arrondissement de Paris]].
+
+=== Sécurité ===
+La ville dispose d'une police municipale<ref>[http://www.saintcloud.fr/la-securite]</ref>. Un commissariat de la [[Police nationale (France)|Police nationale]] est également localisé à Saint-Cloud.
+
+=== Sports ===
+La commune dispose de nombreux équipements sportifs<ref>{{Lien web |langue=fr-FR |titre=Les équipements |url=http://www.saintcloud.fr/les-equipements|consulté le=2025}}</ref>.
+
+* Saint-Cloud abrite 9 gymnases multi-sports, dont 4 sont implantés dans des établissements scolaires.
+* Elle gère également deux stades (''Martine Tacconi'' et ''Les Coteaux'').
+* Saint-Cloud accueille également un skate-parc, un terrain de beach-volley et un boulodrome.
+* La commune abrite la '''piscine municipale des Tourneroches'''<ref>{{Lien web|url=http://www.saintcloud.fr/la-piscine-des-tourneroches|titre=La piscine des Tourneroches|site=site de la ville de Saint-Cloud|consulté le= 1 février 2025}}.</ref>.
+
+Enfin, il existe plusieurs équipements non gérés par la commune, notamment l'[[hippodrome de Saint-Cloud]] et un golf.
+
+=== Médias ===
+Saint-Cloud héberge sur les quais de Seine les studios Franay de [[France Télévisions]] ainsi qu'une partie des locaux de [[NRJ Group]].
+
+=== Cultes ===
+Les Clodoaldiens disposent de lieux de culte [[catholicisme|catholique]], [[judaïsme|israélite]] et [[protestantisme|protestant]].
+[[Fichier:Église Saint Clodoald - Saint-Cloud (FR92) - 2023-09-02 - 4.jpg|vignette|Église Saint-Clodoald]]
+
+==== Culte catholique ====
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+La commune de Saint-Cloud fait partie du doyenné des Collines, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010
+|titre=Carte des doyennés janvier 2010
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+}}.</ref>.
+
+Au sein de ce doyenné, les lieux de culte catholique relèvent de la [[paroisse]] de Saint-Cloud<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/-Les-paroisses-#148
+|titre=Liste des paroisses des Hauts-de-Seine
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+}}.</ref>{{,}}<ref>
+{{Lien web
+|url=http://p.sc.free.fr/
+|titre=Page d'accueil
+ |site =le site de la paroisse de Saint-Cloud
+|consulté le=18 septembre 2011
+}}.</ref> : l'[[Église Notre-Dame-des-Airs de Saint-Cloud|église Notre-Dame-des-Airs]] (dans le quartier Val d’Or - Fouilleuse), l'[[Église Saint-Clodoald de Saint-Cloud|église Saint-Clodoald]] (dans le centre), l'[[Église Stella-Matutina de Saint-Cloud|église Stella-Matutina]] (dans le quartier Montretout-Coutureau), l'[[Église Saint-Joseph Artisan de Saint-Cloud|église Saint-Joseph-Artisan]] (dans le quartier Coteaux - 18-Juin).
+
+==== Culte israélite ====
+Le culte israélite se pratique à l'association juive clodoaldienne<ref>
+{{Lien web
+|url=http://www1.feujworld.com/index.php?page=/viejuive/adresses_new/rechercher.php?departement=no&nom=juive&regions=no&trier=nom
+|titre=adresses feujes
+|site=www1.feujworld.com
+|consulté le= 8 septembre 2009
+}}.</ref>.
+
+==== Culte protestant ====
+Le culte [[Églises réformées|réformé]] se pratique au temple protestant de Saint-Cloud de l'[[Église protestante unie de France]]<ref>{{Lien web |prénom=Eglise protestante unie de |nom=France |titre=Eglise protestante unie de France |url=https://www.eglise-protestante-unie.fr/saint-cloud-et-la-celle-saint-cloud-p71716 |site=Eglise protestante unie de France |consulté le=2021-11-19}}.</ref>.
+
+==== Autres cultes ====
+Le culte [[Islam en France|musulman]] peut se pratiquer à [[Boulogne-Billancourt]] et une [[Bouddhisme en France|pagode bouddhiste]], la ''[[Pagode Tinh Tam|Tinh Tam]]'', est située à [[Sèvres]].
+
+== Économie ==
+[[Fichier:Siège_social_de_Dassault_Aviation.jpg|thumb|Siège social de Dassault Aviation]]
+=== Revenus de la population et fiscalité ===
+En 2021, le [[Revenu fiscal par ménage en France#Revenu médian par unité de consommation|revenu médian  disponible par unité de consommation]] s'établit à Saint-Cloud à {{Unité|39760|€}}<ref>{{Lien web|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92064|titre=1Dossier Commune de St Cloud|site=INSEE|consulté le= février 2026}}.</ref>.
+Cela place la commune au-dessus de la moyenne de l'ouest parisien et du département des Hauts-de-Seine ({{euro|29720}})<ref>{{Lien web|url=http://www.insee.fr/fr/statistiques/2011101?geo=DEP-92|titre=1Dossier Département 92|site=INSEE|consulté le= février 2026}}.</ref>.
+=== Emploi ===
+Commune en partie résidentielle et commerciale, Saint-Cloud compte un très grand nombre d'entreprises parmi lesquelles beaucoup de sièges sociaux et de commerces. Cette activité dense génère près de {{unité|20000|emplois}} sur le territoire et les actifs proviennent de toute la région. Le tertiaire représente la part la plus importante des activités, mais une grande variété de secteurs est représentée : l'aéronautique, la communication et le cinéma, l'informatique et ses services, les secteurs technologiques de pointe, la construction et les équipements du bâtiment, la sécurité, la gestion financière et administrative.
+
+Plusieurs grandes entreprises ont leur siège social dans la commune :
+
+* [[Dassault Aviation]], société d'aviation, premier employeur de Saint-Cloud ;
+* [[Moody's Analytics]], logiciel de gestion des risques ;
+* [[Skiset]], vente et location de matériels de sport d'hiver ;
+* [[B. Braun]], laboratoire pharmaceutique ;
+* [[M2i Life Sciences]], spécialisée dans les technologies durables pour l’agriculture et la santé ;
+* Fidelia Assistance, société d'assistance, avec son principal centre d'activités ;
+* et la [[Fédération française de bridge]] (FFB).
+
+Saint-Cloud se situe en outre à proximité de plusieurs bassins d'emplois, notamment à [[Versailles]], [[Saint-Quentin-en-Yvelines]], [[La Défense]] et dans le [[Val de Seine|quartier d'affaires du Val de Seine]] . Par le train et les transports en commun, le bassin de l'[[aire urbaine de Paris]] est aisément accessible, tout comme les [[Quartier central des affaires|principaux quartiers d'affaires parisiens]].
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+La commune comprend de nombreux monuments répertoriés à l'[[Inventaire général du patrimoine culturel]]<ref>{{base POP Mérimée|champ=INSEE|92064|Saint-Cloud}}.</ref>.
+
+[[Fichier:Jardin_Stern_JCN_Forestier_Saint-Cloud.jpg|vignette|Le jardin Stern, œuvre de Jean Claude Nicolas Forestier, inscrit au titre des monuments historiques en 2006.]]
+À noter parmi les constructions de l'architecte décorateur [[Louis Süe]], la villa de [[Jeanne Paquin]] en 1912 au 33 rue du Mont-Valérien et la villa de [[Jane Renouardt]] au 2 rue de Buzenval qu'il réalisa de 1924 à 1925 (non inscrite) en compagnie des artistes peintres [[André Mare]] et [[Jean Claude Nicolas Forestier]] et la Compagnie des Arts français.
+
+On trouve également au 22 rue Armengaud une villa (privée, non inscrite) construite en 1902 par l'architecte [[Édouard Arnaud]], dont on peut voir un autre immeuble au {{n°|1}} [[Rue Danton (Paris)|rue Danton]] (Paris {{6e}}), immeuble appliquant le principe de construction en [[béton]], y compris les décorations de façades, de style [[Art déco]], ainsi qu'un troisième au {{n°|16}} [[Rue Octave-Feuillet (Paris)|rue Octave-Feuillet]] (Paris {{16e}}), primé à l'occasion du [[concours de façades de la ville de Paris]] en 1900.
+
+{| class="wikitable centre"
+|+'''Monuments et sites, inventaire au {{date|31 décembre 2005}}'''
+|-----
+! Intitulé
+! Ensemble classé
+! Ensemble inscrit
+|-----
+| align="left" |Hôtel, galerie extérieure, jardin, fontaine, 7 et 9 rue d'Orléans
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Domaine national de Saint-Cloud
+| align="center" |x
+| align="center" |
+|-----
+|-----
+! Intitulé
+! Monument classé
+! Monument inscrit
+|-----
+| align="left" |Bâtiments situés dans l'hippodrome
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |La villa ''Mirande'' 3, rue de Montesquiou par l'architecte [[Louis Süe]]
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Chapelle de l'ancien hôpital de la Reine
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |Église du Centre ou [[Église Saint-Clodoald de Saint-Cloud|Saint-Clodoald]], 14 place Charles-de-Gaulle
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Bâtiment dit Double du Grand Livre, 38 rue d'Orléans
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |Cascade et bassin du Grand Jet
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |Immeuble 11, place de la Libération
+| align="center" |
+| align="center" |x
+|-----
+|-----
+! Intitulé
+! Site classé
+! Site inscrit
+|-----
+| align="left" |Restes du château de Béarn et parc qui les entoure
+| align="center" |
+| align="center" |
+|-----
+| align="left" |Bords de Seine
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Rives de la Seine
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Quartiers anciens
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Hippodrome de Saint-Cloud
+| align="center" |x
+| align="center" |
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/amfphp/services/visiaurif/requetes/scripts/main.php?layer=communes_fiche&function=site&insee=92064 Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 8 septembre 2009.</ref>
+|}
+{{Clr}}
+
+À cette liste s'est rajouté le jardin Stern, avenue Pozzo-di-Borgo<ref>[http://www.jardinstern.com Site du jardin Stern], consulté le 2 juin 2013.</ref> : créé en 1927 par [[Jean Claude Nicolas Forestier]], ce jardin en terrasses enjambant la voie de chemin de fer a été inscrit au titre des monuments historiques en 2006<ref>{{Base POP Mérimée|PA92000017}}.</ref>. En {{date|avril 2020}} le hall de la [[Villa Eugénie (Saint-Cloud)|Villa Eugénie]] est aussi inscrit notamment pour son vitrail art déco signé [[Raphaël Lardeur]].
+Le [[château de Pélican]] est aussi un monument de la ville, bien qu'il ne soit pas protégé au titre des [[Monument historique|monuments historiques]].
+
+==== Domaine national de Saint-Cloud ====
+[[Fichier:Saint-Cloud - L'entrée du Pré Saint-Jean.jpg|vignette|redresse=1.0|L'entrée du Pré Saint-Jean.]]
+{{Article détaillé|Parc de Saint-Cloud}}
+C'est dans le domaine national de Saint-Cloud, également appelé parc de Saint-Cloud, que se trouvait le château, résidence de villégiature de plusieurs souverains français. Les jardins à la française, dessinés par [[André Le Nôtre|Le Nôtre]], ont été conservés.
+
+Le parc a été classé à l'inventaire des monuments historiques dès 1900<ref>{{Base Mérimée|PA00088141}}, {{Base POP Mérimée|IA92000284}}.</ref>.
+
+La superficie du domaine est de {{unité|460|hectares}}, se trouvant pour la plus grande partie dans la commune de Saint-Cloud. Le « pavillon de Breteuil », siège du [[Bureau international des poids et mesures]], n'est pas établi à [[Sèvres]], mais à Saint-Cloud<ref>[http://www.geoportail.gouv.fr/accueil?c=2.194872118431509,48.834309679124125&z=0.00007922641749938564&l=ORTHOIMAGERY.ORTHOPHOTOS$GEOPORTAIL:OGC:WMTS(1)&l=GEOGRAPHICALGRIDSYSTEMS.MAPS.3D$GEOPORTAIL:OGC:WMTS@aggregate(1)&l=ADMINISTRATIVEUNITS.BOUNDARIES$GEOPORTAIL:OGC:WMTS(1)&permalink=yes Extrait de la carte IGN au 1:25000, avec limite en jaune entre les communes, montrant la localisation du « pavillon de Breteuil », sur le territoire de Saint-Cloud].</ref> (son adresse postale a été toutefois rattachée à Sèvres).
+
+Le parc appartient à l'Etat, à l'exception du « Pré Saint-Jean » qui appartient au [[conseil général des Hauts-de-Seine]]. C'est dans le « Pré Saint-Jean » que chaque dernier week-end de septembre est organisé le Famillathlon dans le cadre de la [[Rendez-vous « Sport, Santé Bien-être »|fête du « Week-end du sport en famille »]].
+
+<gallery mode="packed" caption="Le parc de Saint-Cloud">
+File:Parc_de_Saint-Cloud_avec_vue_sur_la_Tour_Montparnasse.jpg|Allée du parc vers Paris.
+File:Parc saint-cloud (rework).jpg|Vue du parc.
+File:Jardintrocadero.jpg|Jardin du Trocadéro.
+</gallery>
+
+==== Jardin des Tourneroches ====
+[[Fichier:Jardin des Tourneroches Saint-Cloud 005.JPG|vignette|Vue sur Paris depuis le jardin des Tourneroches.]]
+{{Article détaillé|Jardin des Tourneroches (Saint-Cloud)}}
+Ce jardin<ref>{{Lien web|url=http://www.saintcloud.fr/uploads/files/les-tourneroches.pdf|titre=Les Tourneroches|site=site de la ville de Saint-Cloud|consulté le=5 septembre 2009}}.</ref> offre l’une des vues panoramiques les plus saisissantes du département, centrée sur la [[tour Eiffel]], embrassant le [[bois de Boulogne]] et Paris depuis le balcon naturel des coteaux. Ces terrains ont appartenu depuis 1860 à la puissante famille de [[Famille Goyeneche|Goyeneche]], Grands d'Espagne et ducs de Gamio. Pendant ces années la propriété s'appelait ''Castel Gamio''.
+
+La maison, dite villa des Tourneroches a été construite dans les années 1930. Le docteur Débat achète la propriété située de part et d'autre de la rue du Mont-Valérien ; ce domaine porte déjà une maison, des communs et un jardin aménagé au début du siècle ; il fait raser la maison et bâtir sa demeure, une maison de gardien ainsi qu'une maison proche de la gare ; il conserve le parc, les communs et le pigeonnier préexistants<ref>{{Base Mérimée|IA92000340}}.</ref>.
+
+==== Églises ====
+* [[Église Saint-Clodoald de Saint-Cloud|Église Saint-Clodoald]]
+Cette église néo-médiévale domine le centre de la vieille ville. Elle a été rebâtie sous le Second Empire par l'architecte [[Pierre-Félix Delarue]], entre {{date|avril 1861}} (pose de la première pierre) et {{date|mai 1863}} (bénédiction), à la place de l'ancienne collégiale qui abritait la crypte renfermant le tombeau peut-être apocryphe de saint [[Clodoald]]<ref name="IA0278">{{Base Mérimée|IA92000278}}.</ref>. À l'intérieur de l'église, sous l'autel de la chapelle dédiée à saint Cloud, une [[châsse]] contient ses [[reliques]]. Dans la nef se trouve une belle chaire en chêne sculptée par Guilbert en 1900<ref name="GB1921" />. Cette église repose sur les soubassements de l'église précédente, construite en 1778<ref name="IA0278"/>. Elle a été classée à l'inventaire des monuments historiques le {{date|16 février 1995}}<ref>{{Base Mérimée|PA00135376}}.</ref>{{,}}<ref>{{Base Mérimée|IA92000279}}.</ref>. Cette église, élevée dans le [[style gothique]] a été décorée par les soins de l'[[impératrice Eugénie]] qui offrit l'[[Autel (christianisme)|autel]] en marbre blanc.
+<gallery caption="L'église Saint-Clodoald">
+Fichier:StCloud - église St Clodoald (extérieur 4).JPG|Côté gauche de l'église Saint-Clodoald.
+Fichier:Saint-Cloud Église Saint-Clodoald 002.JPG|Façade de l'église Saint-Clodoald.
+Fichier:Saint-Cloud Église Saint-Clodoald 001.JPG|Clocher de l'église.
+</gallery>
+* Stella-Matutina
+
+Cette église a été consacrée en 1965<ref>{{Base POP Mérimée|IA92000314}}.</ref>{{,}}<ref>{{Lien web|url=http://www.saintcloud.fr/uploads/files/stella.pdf|titre=Stella Matutina|site=Ville de Saint-Cloud|consulté le=5 septembre 2009}}.</ref>.
+
+Les architectes [[Alain Bourbonnais]], Thierry Bouts et Raoul Vergez lui ont donné la forme d'une immense tente circulaire en bois, métal et verre, reposant en neuf points sur un socle de béton, le vaisseau est précédé par un auvent en forme de proue. « Par leurs lignes convergentes, la toiture de cuivre et la charpente de sapin procurent une saisissante impression d'envolée et de perspective, accentuée par la disposition concentrique des bancs autour de l'autel »<ref name="GV" />.
+* Saint-Joseph-Artisan
+<gallery>
+Fichier:StCloud - St Joseph artisan (1).JPG|L'église Saint Joseph-Artisan.
+Fichier:StCloud - St Joseph artisan (2).JPG|L'église est située rue du 18-Juin et se reflète dans le monument commémoratif.
+</gallery>
+* Notre-Dame-des-Airs
+L'église Notre-Dame-des-Airs, construite en 1919, doit son vocable au souvenir de la fréquentation du lotissement par des pionniers de l'aviation tels que Santos-Dumont<ref>{{Base Mérimée|IA92000334}}.</ref>{{,}}<ref>{{Lien web|url=http://www.saintcloud.fr/uploads/files/notre-dame-des-airs.pdf|titre=Notre-Dame des Airs|site=site de la ville de Saint-Cloud|consulté le=5 septembre 2009}}.</ref>.
+* L'ancienne chapelle de l'hospice
+Cette chapelle de style Louis XVI faisait partie de l'hospice fondé en 1787 par [[Marie-Antoinette d'Autriche|Marie-Antoinette]]<ref name="GB" />. Cette chapelle est la seule partie encore existante de cet hospice. Elle a été classée à l'inventaire des monuments historiques le {{date|28 décembre 1979}}<ref>{{Base Mérimée|IA92000282}}, {{Base Mérimée|PA00088143}}.</ref>.
+
+==== Le bâtiment de la mairie ====
+[[Fichier:Saint-Cloud Town Hall 001.JPG|vignette|redresse=1.2|La mairie de Saint-Cloud.]]
+La construction de la mairie, commencée en {{date|février 1870}} sur les plans de l'architecte voyer communal J. Berault, fut suspendue par décision du conseil municipal du {{date|20 août 1870}}. Les travaux ayant repris en {{date|avril 1873}}, la mairie entre en fonction au début de 1874. Agrandi en 1924 par l'architecte communal Henri Renard, le bâtiment est surélevé et augmenté en 1966 selon les plans de l'architecte Maurice Benezech<ref>{{Base POP Mérimée|IA92000280}}.</ref>.
+
+==== Hippodrome de Saint-Cloud ====
+L'[[hippodrome de Saint-Cloud]] se situe au nord-ouest de Saint-Cloud. Il fut inauguré le {{Date|15 mars 1901}}. C'est aujourd'hui un [[hippodrome]] de galop, avec une piste de {{unité|2300|mètres}} en herbe avec corde à gauche, qui s'étend sur {{nobr|75 hectares}}.
+<gallery>
+Fichier:StCloud - L'hippodrome (15).JPG|Vue prise des tribunes.
+Fichier:StCloud - L'hippodrome (13).JPG|L'hippodrome.
+</gallery>
+{{Clr}}
+
+==== Pont de Saint-Cloud ====
+[[Fichier:Framed_with_ImageFramer_3_(6821306929).jpg|vignette|Le pont reliant Saint-Cloud et Boulogne-Billancourt.]]
+Le premier [[pont de Saint-Cloud]] apparaît dans l'histoire en 841 lors d'un conflit entre Charles le Chauve et {{noble-|Lothaire Ier}}<ref>{{Base POP Mérimée|IA92000308}}.</ref>. La Seine peut donc être franchie à cet endroit depuis douze siècles et la tradition voulait qu'aucun roi de France ne le traversât, sous peine de mort subite : les souverains passaient donc la Seine en barque. {{noble-|François Ier}} étant mort à [[Rambouillet]], on fit défiler son convoi sur le pont et la gênante tradition se trouva rompue sans risque, le roi étant déjà mort<ref name="GV" />. Le pont de bois fut alors démoli et en 1556, son fils {{noble|Henri II (roi de France)}} fit construire un magnifique pont constitué de onze arches de pierre de taille. Ce pont a lui-même été démoli durant la seconde Fronde et remplacé par un pont aux arches de bois. Napoléon ordonna sa réfection en 1808, il avait alors une largeur de {{Unité|12.8|m}}. Il fut ensuite reconstruit en 1940 et élargi à {{nobr|30 mètres}}, pour une longueur de {{nobr|186 mètres}}. Le tablier métallique à parements de cuivre de Sube passe la Seine d'un seul jet, simplement posé sur six rangées de colonnes de béton armé<ref name="GB" />. De façon à permettre la circulation le long des quais, des passages souterrains ont été aménagés sur les deux rives.
+
+==== Les réservoirs de l'Avre ====
+Ces quatre réservoirs construits entre 1891 et 1938, permettent le stockage de l'eau avant son acheminement vers Paris. Cette eau est acheminée depuis le département d'Eure-et-Loir grâce à un aqueduc de {{nobr|102 kilomètres}} de long<ref>{{Lien web|url=http://www.saintcloud.fr/uploads/files/reservoirs-avre.pdf|titre=Les réservoirs de l'Avre|site=site de la ville de Saint-Cloud|consulté le=5 septembre 2009}}.</ref>, passant par la [[passerelle de l'Avre]].
+
+==== Montretout ====
+{{Article détaillé|Montretout}}
+
+==== Caserne Sully ====
+{{Article détaillé|Caserne Sully}}
+
+==== Monument à Santos-Dumont ====
+[[Fichier:"Ícaro" em Saint-Cloud - Monumento em homenagem a Santos Dumont - 1-13666-0000-0000, Acervo do Museu Paulista da USP.jpg|gauche|vignette|Santos Dumont posant sur la statue en son honneur en 1913.]]
+Avenue de Longchamp, à Saint-Cloud, une statue de bronze commandée par l'Airclub de France représente le personnage de la mythologie grecque Icare, en l'honneur de Santos Dumont. Le monument est situé ''place Santos-Dumont'', près du parc d'aérostation des Coteaux de Saint-Cloud (''parc d'aérostation de l'aéro-club de France''), où Santos-Dumont a effectué ses expériences avec le « plus lourd que l'air », et a été inauguré le {{date|19 octobre 1913}}.
+
+=== Patrimoine culturel ===
+==== Musée des Avelines ====
+[[Fichier:Saint-Cloud Musée des Avelines 003.JPG|vignette|redresse=1|Le musée des Avelines.]]
+Le [[musée des Avelines]]<ref>{{Lien web|url=http://www.saintcloud.fr/uploads/files/les-avelines.pdf|titre=Les Avelines|site=site de la ville de Saint-Cloud|consulté le=5 septembre 2009}}.</ref> est installé dans l'ancienne propriété construite en 1936 par un riche industriel pharmaceutique, Daniel Brunet, amateur d'architecture antique. En 1979, le conseil municipal achète le domaine pour en faire un pôle culturel. Le musée des Avelines ouvre ses portes au public en 1988<ref>{{Lien web|url=http://www.saintcloud.fr/site10/index.php?idSite=10&idMenuPrimaire=58&doc=4331#4331|titre=Le musée des Avelines |site=site de la ville de Saint-Cloud|consulté le= 10 septembre 2009}}.</ref>.
+
+==== Saint-Cloud et la littérature ====
+En 1748, [[Louis-Balthazar Néel]] publie ''[[Voyage de Paris à St-Cloud par mer et retour par terre]]'', une micro-aventure d'un voyageur qui va de Paris à Saint-Cloud<ref>{{Article | auteur = Solenn Cordroc’h |titre =Enlarge Your Paris - « Voyage de Paris à Saint-Cloud par mer », une microaventure littéraire au siècle des Lumières - Libération.fr |périodique= Libération |date=16 mai 2020 |url texte=http://enlargeyourparis.blogs.liberation.fr/2020/05/16/voyage-de-paris-saint-cloud-par-mer-une-microaventure-litteraire-au-siecle-des-lumieres/}}.</ref>.
+
+Dans sa nouvelle ''[[Au printemps (Maupassant)|Au Printemps]]'' (1881), [[Guy de Maupassant]] mentionne les [[Voguéo|navettes fluviales de la région parisienne]] : {{Citation|Je filai, je gagnai la Seine. Il faisait un temps comme aujourd'hui ; et je pris la ''Mouche'' pour faire un tour à Saint-Cloud}}<ref>Guy de Maupassant, ''Une partie de campagne'', in ''La maison Tellier'', Le Livre de poche, n°760, 1983, p. 164.</ref>.
+
+En 1929, [[Jean Cocteau]] entre pour la seconde fois à la clinique de Saint-Cloud pour tenter de se désintoxiquer de l'opium. Il en profite pour écrire ''[[Les Enfants terribles (roman)|Les Enfants terribles]]'' en 17 jours<ref name="DEC72" /> !
+
+==== Saint-Cloud et le cinéma ====
+Plusieurs films et téléfilms ont été tournés à Saint-Cloud<ref>{{Lien web|url=https://www.imdb.com/List?endings=on&&locations=Saint-Cloud,+Hauts-de-Seine,+France|titre=Films tournés à Saint-Cloud |site=site de l'IMdB (The Internet Movie Database)|consulté le= 14 septembre 2009}}.</ref>, notamment :
+* ''[[Zéro de conduite (film)|Zéro de conduite]]'' (1932) de [[Jean Vigo]], film tourné dans le collège où Jean Vigo passa une partie de sa scolarité ;
+* ''[[L'inspecteur aime la bagarre]]'' (1955-56) de [[Jean Devaivre]], à la fois dans le tunnel de Saint Cloud, sur la Seine pour les scènes en hélicoptère, et avenue Romand, dans Saint-Cloud même.
+* ''[[Elena et les Hommes]]'' (1956) de [[Jean Renoir]], au bois de Saint-Cloud ;
+
+* ''[[Le Grand Restaurant (film, 1966)|Le Grand Restaurant]]'' (1966) de [[Jacques Besnard]] avec [[Louis de Funès]], avec une scène dans le [[parc de Saint-Cloud]] ;
+* ''[[Tendre Poulet]]'' (1966) de [[Philippe de Broca]] avec [[Philippe Noiret]] et [[Annie Girardot]] avec une scène à l'endroit où se trouve actuellement le centre culturel Les Trois Pierrots ;
+* ''[[L'Amour par terre]]'' de [[Jacques Rivette]] (1984) ;
+* ''[[Oui, mais…]]'' (2001) d'[[Yves Lavandier]] ;
+* ''[[Vatel (film)|Vatel]]'' (2000) de [[Roland Joffé]] ;
+*  la série franco-américaine ''[[The Walking Dead: Daryl Dixon]]'' (2023) ;
+* une partie des séries ''[[Emily in Paris]]'' et ''[[Berlin (série télévisée)|Berlin]]''.
+
+==== Saint-Cloud et la philatélie ====
+En 1970 l'émirat de [[Ras el Khaïmah (émirat)|Ras el Khaïmah]] a émis un timbre représentant le tableau de [[Georges Rouget]] ''Napoléon reçoit le sénatus-consulte qui le proclame empereur des Français, à Saint-Cloud, {{date|18 mai 1804}}''.
+
+En 1982, un timbre français sur les écoles normales supérieures a été émis (vente premier jour le {{date|16 octobre 1982}}), et mentionne l'ENS de Saint-Cloud.
+
+Le {{date|26 septembre}} [[Timbres de France 1994|1994]] un timbre postal d'une valeur de {{nobr|3,70 Francs}} représentant la grande cascade du [[parc de Saint-Cloud]], dessiné et gravé par [[Pierre Béquet]] a été émis<ref>{{Lien web|url=http://www.phil-ouest.com/Timbre.php?Nom_timbre=Cascade_St_Cloud_1994 |titre=Vente générale le {{date|26 septembre 1994}} |date=22 septembre 2008 |site=phil-ouest.com |consulté le=6 septembre 2009}}.</ref>.
+{{Clr}}
+
+Le {{date|9 juin 2012}} un feuillet de deux timbres, ainsi qu'un [[entier postal]], ont été émis avec pour sujet le [[Parc de Saint-Cloud|domaine national de Saint-Cloud]]<ref>{{Lien web|url=http://www.phil-ouest.com/Timbre.php?Nom_timbre=Jardins_France_BF_2012|titre=Premier jour le 9 juin 2012|date=|site=phil-ouest.com|consulté le=23 février 2013}}.</ref>
+
+=== Personnalités liées à la commune ===
+{{article détaillé|Liste de personnalités liées à Saint-Cloud}}
+{{article détaillé|Cimetière de Saint-Cloud}}
+
+* [[Henri III (roi de France)|Henri III]] (1551-1589), roi de France assassiné à Saint-Cloud.
+* [[Philippe d'Orléans (1640-1701)]] (''[[Monsieur (Ancien Régime)|Monsieur]]''), frère de Louis XIV, mort en 1701 dans son château de Saint-Cloud où il vivait depuis 1658.
+* [[Henriette d'Angleterre]] (1644-1670), fille du roi Charles {{Ier}} d'Angleterre et d'Écosse et de la reine Henriette de France, épouse de Philippe d'Orléans ; morte dans le château de Saint-Cloud.
+* [[Napoléon Ier|Napoléon Bonaparte]] (1769-1821), fit du château de Saint-Cloud sa résidence favorite et y réalisa le coup d’État du 18 brumaire an VIII ({{date|9 novembre 1799}}).
+* [[Antoine Sénard|Jules Sénard]] (1800-1885), avocat, homme politique français, député, maire de Saint-Cloud de 1871 à 1874.
+* [[Charles Zidler]] (né le {{date|29 décembre 1831}} à Saint-Cloud mort le {{date|10 novembre 1897}} à Saint-Cloud), impresario et homme de spectacle français, cofondateur du Moulin Rouge à Paris créateur de l'Hippodrome au pont de l'Alma, maître d’œuvre de deux cavalcades du Carnaval de Paris
+* [[Émile Verhaeren]] (1855-1916), poète belge flamand d'expression française, habitait Saint-Cloud. Un des deux collèges de la ville porte son nom.
+* [[Florent Schmitt]] (1870-1958), compositeur, habitait Saint-Cloud. Le lycée général et technologique de la ville a porté son nom, avant de prendre celui d'[[Alexandre Dumas]] à cause de ses prises de position anti-juives durant les années 1930.
+* [[Helena Rubinstein]] (1870-1965), industrielle et fondatrice de la société du même nom, fait construire à Saint-Cloud un laboratoire pour la fabrication industrielle de ses crèmes, jusqu'à sa transformation en usine au début des années 1930<ref>{{Lien web|titre=mahJ / "Helena Rubinstein. L'aventure de la beauté"|année=2019|url=https://www.culture.gouv.fr/Regions/Drac-Ile-de-France/Grand-angle/mahJ-Helena-Rubinstein.-L-aventure-de-la-beaute|site=culture.gouv.fr|consulté le= 17 mars 2020}}.</ref>.
+* [[Alberto Santos-Dumont]] (1873-1932), pionnier brésilien de l'aviation, en 1901, en s'élançant depuis les coteaux de Saint-Cloud, il remporta la compétition réservée aux dirigeables et consistant à couvrir en moins de 30 minutes la distance entre Saint-Cloud et la tour Eiffel. Un des deux lycées de la ville porte son nom.
+* [[Édmée Chandon]] (1885-1944), astronome française, enterrée au cimetière de Saint-Cloud.
+* [[Marcel Dassault]] (1892-1986), ingénieur, entrepreneur et homme politique français, installa ses usines à Saint-Cloud.
+* [[Jean Andrivet]] (1899-1976), [[judo]]ka [[France|français]], l’un des pionniers de cette discipline en France et {{1er|Président}} du [[Collège des Ceintures Noires]], a vécu à Saint-Cloud.
+* [[Fernand Gravey]] (1905-1970), acteur, repose au cimetière (carré B).
+* [[Maurice Allais]] (1911- 2010), prix Nobel d'économie, mort à Saint-Cloud.
+* [[Jean des Moutis]] (1911-1965), [[compagnon de la Libération]], né le {{date|10|août|1911}} à Saint-Cloud, lieutenant de vaisseau au [[1er régiment de fusiliers marins|{{1er}} BFM]]
+* [[Jean Devaivre]] (1912-2004), résistant, cinéaste français (Grand Prix de Locarno, Voile d'Or en 1949 pour la Ferme des 7 péchés) habitait Saint-Cloud entre 1949 et sa mort en 2004.
+* [[Lino Ventura]] (1919-1987), acteur italien du cinéma français, habitait Saint-Cloud (domaine de Montretout) où il est mort.
+* [[Lucien Olivier (médecin)|Lucien Olivier]] (1919-1994), médecin et archéologue, mort à Saint-Cloud où il habitait.
+* [[Jean-Michel Charlier]] (1924-1989), scénariste belge de bande dessinée
+* [[Jean-Marie Le Pen]] (1928-2025), homme politique, habitait à Saint-Cloud, dans le domaine de [[Montretout]].
+* [[Marcel Amont]] (1929-2023), chanteur et acteur
+* [[Jean-Pierre Fourcade]] (né en 1929), homme politique, ancien maire de Saint-Cloud de 1971 à 1992.
+* [[Guy Béart]] (1930-2015), auteur, compositeur, interprète et présentateur d'émissions télévisées.
+* [[Anicet Le Pors]] (né en 1931), homme politique, ancien sénateur des [[Hauts-de-Seine]].
+* [[Geneviève de Fontenay]] (1932-2023), ancienne présidente du [[Miss France|Comité Miss France]], morte à Saint-Cloud où elle habitait.
+* [[Annick Gendron]] (1939-2008), artiste peintre
+* [[Daniel Rodighiero]] (né en 1940), footballeur international français
+* [[Jean-Claude Killy]] (né en 1943), skieur alpin et coureur automobile, triple médaillé d'or aux Jeux Olympiques de Grenoble en 1968.
+* [[Mireille Audibert]] (1944-1993), comédienne, morte à Saint-Cloud.
+* [[Gérard Holtz]] (né en 1946), commentateur sportif et animateur de télévision
+* [[Jean-Pierre Perrinelle]] (1949-2014), athlète international spécialiste du 400 mètres haies et multiple champion de France, a longtemps couru sous les couleurs du club UAS Saint-Cloud tout en étant salarié chez Dassault.
+* [[Jean-Pierre Mignard]] (né en 1951), avocat, né à Saint-Cloud.
+* [[Hervé Guibert]] (1955-1991), écrivain, né à Saint-Cloud.
+* [[Mylène Farmer]] (née en 1961), auteure, compositrice, productrice, interprète, y vit<ref>{{Lien web |titre=Exit Paris ! Mylène Farmer s'offre une nouvelle vie... L'heure de la retraite ?|url=https://www.starmag.com/news-people/exit-paris-mylene-farmer-soffre-une-nouvelle-vie-lheure-de-la-retraite-425843.html|site=StarMag.com |date=2020-09-18|consulté le=2021-01-03}}.</ref>.
+* [[Fanny Reyre-Ménard]] (née en 1964), luthière.
+* [[Éric Berdoati]] (né en 1964), homme politique, maire de Saint-Cloud depuis 2005.
+* [[Marine Le Pen]] (née en 1968), femme politique
+* [[Jean Dujardin]] (né en 1972), acteur, scénariste, réalisateur et producteur français, habite à Saint-Cloud dans le domaine de [[Montretout]]<ref>{{Lien web |nom=Purepeople |titre=Installé à Saint-Cloud dans un quartier privé, Jean Dujardin se mobilise pour sa ville huppée qui s'embellit |url=https://www.purepeople.com/article/installe-a-saint-cloud-dans-un-quartier-prive-jean-dujardin-se-mobilise-pour-sa-ville-huppee-qui-s-embellit_a528347/1 |site=www.purepeople.com |date=2024-10-06 |consulté le=2025-08-19}}</ref>.
+* [[Élodie Gossuin]] (née en 1980), Miss France et Miss Europe 2001
+* [[Paul Lasne]] (né en 1989), footballeur.
+* [[Marion Maréchal]] (née en 1989), femme politique, a longtemps vécu à Saint-Cloud.
+* [[Ingmar Lazar]] (né en 1993), pianiste.
+* [[Pierre Cazeneuve]] (né en 1995), homme politique, conseiller municipal de Saint-Cloud et député.
+* [[Bilal Coulibaly]] (2004-), joueur de basket aux [[Wizards de Washington|Washington Wizards]].
+
+=== Héraldique, logotype et devise ===
+{{Blason-ville-fr
+| img1=Blason ville fr Saint-Cloud (Hauts-de-Seine).svg
+| legende1= Armes de Saint-Cloud
+| texte=Elles peuvent se [[blasonnement|blasonner]] ainsi aujourd’hui :
+''D'azur à une fleur de lis d'or défaillante à senestre, accostée d'une crosse contournée du même''.
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Saint-Cloud| commons titre= Saint-Cloud | | wiktionary= Saint-Cloud}}
+=== Bibliographie ===
+* Georges Darney, ''Saint-Cloud'', Montluçon, 1903.
+* Christine Lahaussois, ''Comment reconnaître une porcelaine de Saint-Cloud ?'', éditions des Musées nationaux, {{date|novembre 2006}} {{ISBN|2711851877}}.
+* André Marie, ''Saint-Cloud, cité historique'', 1966.
+* André Marie, ''Saint-Cloud, 14 siècles d'Histoire'', Bourgades d'hier, villes d'aujourd'hui, Graphedis éditeur, 1979.
+* Michel et Gilles Martinez, ''Saint-Cloud : le château, le parc, la fête'', tome I, éditions A. Sutton, {{coll.|Mémoire en images}}, {{date|février 2005}} {{ISBN|2849101710}}.
+* Michel et Gilles Martinez, ''Saint-Cloud'', tome II, éditions A. Sutton, {{coll.|Mémoire en images}}, {{date|juillet 2006}} {{ISBN|2849104205}}.
+* Mariette Portet, ''Saint-Cloud, les Hauts-de-Seine'', 1966.
+* Hélène Sueur, ''Saint-Cloud, le domaine national'', éditions Monum, collection ''Itinéraires du patrimoine'', {{date|novembre 1998}} {{ISBN|2858222347}}.
+* André Schmitz et collectif, ''Histoire de la porcelaine de Saint-Cloud'', musée historique de Saint-Cloud, 1980.
+* Marius Vachon, ''Le château de Saint-Cloud, son incendie en 1870 : Inventaire des œuvres d'art détruites ou sauvées'', {{1re|édition}} en 1880, réédition BiblioLife, {{date|juillet 2009}} {{ISBN|111098510X}}.
+* Collectif, Caisse nationale des monuments historiques et des sites, ''Le domaine national de Saint-Cloud'', les monuments historiques de France.
+* Pierre Dumez, ''Mon vécu d'adolescent (A St Cloud) et l'Histoire 1938-1945'', Éditions Persée, 2018.
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes des Hauts-de-Seine]]
+* [[Aqueduc de l'Avre]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+=== Notes [[INSEE]] ===
+{{ références | groupe="I" | références=
+
+<ref name="meta-insee" group="I">{{Métadonnées Commune|92064|saint-cloud|Saint-Cloud}}.</ref>
+
+}}
+=== Autres références ===
+{{références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|Hauts-de-Seine|communes de France}}
+
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Commune ayant porté un nom révolutionnaire dans les Hauts-de-Seine]]
+[[Catégorie:Saint-Cloud|*]]
+[[Catégorie:Commune dans les Hauts-de-Seine labellisée Ville Internet]]
+[[Catégorie:Commune dans les Hauts-de-Seine membre du forum métropolitain du Grand Paris]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune desservie par le tramway d'Île-de-France]]
+[[Catégorie:Commune sur la Seine]]

@@ -237,6 +237,17 @@ export const CENTRES: Record<string, [number, number]> = {
   'domont': [49.0289, 2.3243],
   'montmagny': [48.9677, 2.3471],
   'saint-brice-sous-foret': [49.0034, 2.3453],
+  'saint-cloud': [48.844, 2.2032],
+  'bois-colombes': [48.9151, 2.2688],
+  'le-plessis-robinson': [48.7815, 2.2592],
+  'villeneuve-la-garenne': [48.9354, 2.3231],
+  'sevres': [48.8223, 2.2056],
+  'chaville': [48.8091, 2.191],
+  'garches': [48.8469, 2.1861],
+  'ville-d-avray': [48.8215, 2.1759],
+  'vaucresson': [48.8377, 2.1628],
+  'marnes-la-coquette': [48.8286, 2.1689],
+  'la-defense': [48.8919, 2.238],
 }
 
 export function km(a: [number, number], b: [number, number]) {

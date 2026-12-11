@@ -1,0 +1,669 @@
+{{Voir homophones|Garche}}
+{{Infobox Commune de France
+ | nom                      = Garches
+ | image                    = Garches - Town hall - 2.jpg
+ | légende                  = L'hôtel de ville, et le parc environnant.
+ | blason                   = Blason ville fr Garches (Hauts-de-Seine).svg
+ | légende blason           = Garches#Histoire
+ | drapeau                  = Logo Ville Garches.svg
+ | légende drapeau          = 
+ | région                   = [[Île-de-France]]
+ | département              = [[Hauts-de-Seine]]
+ | arrondissement           = [[Arrondissement de Nanterre|Nanterre]]
+ | canton                   = [[Canton de Saint-Cloud]]
+ | circonscription législative = {{Circonscription fr|7|Hauts-de-Seine}}
+ | insee                    = 92033
+ | cp                       = 92380
+ | maire                    = Jeanne Becart ([[Les Républicains|LR]])
+ | mandat maire             = [[Élections municipales de 2026 dans Île de France|2026]]-2032
+ | intercomm                = [[Métropole du Grand Paris]]<br>[[Établissement public territorial Paris Ouest La Défense|EPT Paris Ouest La Défense]]
+ | latitude                 = 48.8453
+ | longitude                = 2.1853
+ | alt mini                 = 98
+ | alt maxi                 = 164
+ | superficie               = 2.73
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | gentilé                  = Garchois
+ | géoloc-département       = Hauts-de-Seine/Île-de-France
+ | siteweb                  = [https://garches.fr/ garches.fr]
+}}
+
+'''Garches''' (prononcé {{MSAPI|ɡ|a|ʁ|ʃ}} ; {{Prononciation|Fr-Paris--Garches.ogg}}) est une [[Commune (France)|commune française]] du [[Département français|département]] des [[Hauts-de-Seine]] en [[région française|région]] [[Île-de-France]].
+
+La commune est bourgeoise et résidentielle, comprenant de nombreux pavillons.
+
+Garches se distingue par la réputation internationale de l'[[hôpital Raymond-Poincaré]], spécialisé en traumatologie, accidents de la route et en rééducation des personnes physiquement handicapées.
+
+== Géographie ==
+=== Localisation ===
+[[Fichier:Garches map.svg|vignette|gauche|redresse|Situation de Garches dans la Petite couronne parisienne.]]
+Garches est une commune de la banlieue ouest de [[Paris]] située sur les coteaux de la rive gauche de la [[Seine]], à l'orée du [[domaine national de Saint-Cloud]].
+
+Garches est distante à [[Orthodromie|vol d'oiseau]] de {{Unité|5,3|kilomètres}} de la [[porte d'Auteuil]]<ref>{{Lien web |titre=Orthodromie Garches - Porte d'Auteuil |url=https://fr.distance.to/Porte-d'Auteuil,2-Boulevard-Murat,75016,16e-Arrondissement,Paris,%C3%8Ele-de-France,FRA/Garches,Hauts-de-Seine,%C3%8Ele-de-France,FRA)}}</ref> et de la [[porte de Saint-Cloud]]<ref>{{Lien web |titre=Orthodromie Garches à Porte de Saint-Cloud |url=https://fr.distance.to/Porte-De-Saint-Cloud,5-Place-de-la-Porte-de-Saint-Cloud,75016,16e-Arrondissement,Paris,%C3%8Ele-de-France,FRA/Garches,Hauts-de-Seine,%C3%8Ele-de-France,FRA}}</ref> qui sont les deux portes parisiennes du [[16e arrondissement de Paris|{{16e| arrondissement}}]] les plus proches de la commune. Elle est également située à {{Unité|12,1|kilomètres}}<ref>{{Lien web |titre=Orthodromie Garches - Notre Dame de Paris |url=https://fr.distance.to/Notre-Dame-de-Paris,Paris,%C3%8Ele-de-France,FRA/Garches,Hauts-de-Seine,%C3%8Ele-de-France,FRA}}</ref> à l'ouest de la [[cathédrale Notre-Dame de Paris]].
+
+La ville de Garches est localisée au milieu de l'arc de cercle formé par le département des [[Hauts-de-Seine]]<ref>{{Lien web |titre=Carte interactive des communes du 92 |url=https://www.amd92.fr/carte-interactive-des-communes-du-92 |site=www.amd92.fr |consulté le=2025-01-25}}</ref>.
+
+La superficie communale de Garches est de {{conversion|273|ha|km2|2|abbr=on}}, ce qui en fait la neuvième plus petite commune du département des Hauts-de-Seine<ref>{{Lien web |titre=Comparateur de territoires − Commune de Garches (92033) {{!}} Insee |url=https://www.insee.fr/fr/statistiques/1405599?geo=COM-92033 |site=www.insee.fr |consulté le=2025-01-25}}</ref>.
+
+Garches est une commune enceinte d'espaces verts. Le [[domaine national de Saint-Cloud]] longe la ville sur toute sa longueur sud tandis qu'une partie nord de la ville est délimitée par les golfs de Saint-Cloud et de Paris. Garches est aussi située à proximité de la [[Bois de Saint-Cucufa|forêt domaniale de La Malmaison]] à l'ouest de la ville.
+ 
+La commune est également localisée à proximité de l'[[Autoroute A13 (France)|autoroute A13]], un axe majeur de communication entre [[Paris]] et la [[Normandie (région administrative)|Normandie]]. Cette autoroute sépare Garches du domaine de Saint-Cloud.
+
+=== Communes limitrophes ===
+
+Les communes limitrophes de Garches sont [[Marnes-la-Coquette]], [[Rueil-Malmaison]], [[Saint-Cloud]] et [[Vaucresson]]. Toutes ces communes sont situées dans le département des [[Hauts-de-Seine]].
+{{Carte communes limitrophes|zoom=11}}
+
+{{Communes limitrophes
+|align = center
+|élision=de
+|commune = Garches<ref>{{Géoportail
+ | latitude  = 48.841671
+ | longitude =  2.18333
+ | zoom      = 10
+ | couches   = Communes
+ | desc      = Communes limitrophes de Garches
+}}.</ref>
+|nord = [[Rueil-Malmaison]]
+|nord-est = [[Saint-Cloud]]
+|est = [[Saint-Cloud]]
+|sud-est = [[Saint-Cloud]] ([[Domaine national de Saint-Cloud|Domaine]])
+|sud = [[Saint-Cloud]] ([[Domaine national de Saint-Cloud|Domaine]])
+|sud-ouest = [[Marnes-la-Coquette]]
+|ouest = [[Vaucresson]]
+|nord-ouest = [[Rueil-Malmaison]]
+}}
+
+=== Géologie et relief ===
+La commune est située sur le versant d'un coteau, entre le [[Domaine national de Saint-Cloud|parc de Saint-Cloud]] et le [[bois de Saint-Cucufa]].
+
+L'altitude de Garches <ref>
+{{Lien web
+ |site = site de la ville de Garches
+|consulté le= 7 septembre 2009
+|url=http://www.ville-garches.fr/index.php?option=com_content&task=view&id=61&Itemid=91
+|titre=Notre ville
+}}.</ref> est de {{Unité|98|m}} pour le point le plus bas, à l'angle de la rue Porte-Jaune et CD 907 et {{Unité|162|m}} pour le point le plus élevé, cité Poincaré (allée de la Marche).
+
+=== Hydrographie ===
+[[Fichier:92033-Garches-Hydro.jpeg|vignette|redresse=1.4|Carte hydrographique de la commune.]]
+
+L'[[aqueduc de l'Avre]], qui alimente la ville de [[Paris]] en [[eau potable]], inauguré en 1893, traverse le territoire communal qui n'est drainé par aucun cours d'eau.
+
+{{article connexe|Liste des cours d'eau des Hauts-de-Seine |Liste de rivières de France|Liste des fleuves de France}}
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}.</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.3| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|652 mm}}, avec {{Unité|11.1|jours}} de précipitations en janvier et {{Unité|7.9|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Toussus-le-Noble]] à {{Unité|12|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Garches,Hauts-de-Seine/toussus-le-noble,Yvelines |titre=Orthodromie entre Garches et Toussus-le-Noble |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.5| °C }} et le cumul annuel moyen de précipitations est de {{Unité|677.0|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |url=https://meteofrance.com/climadiag-commune|titre= Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité.|date =novembre 2022 |site=meteofrance.fr |consulté le=28 décembre 2023}}.</ref>.
+
+== Urbanisme ==
+
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Garches est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]|date=28 mai 2024 |consulté le= 30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |titre=Unité urbaine 2020 de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref group=I name=meta-insee>{{Métadonnées Commune|92033|garches|Garches}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref group=I name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris|titre=Liste des communes composant l'aire d'attraction de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+[[Fichier:92033-Garches-Sols.png|vignette|redresse=1.4|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+La superficie de la commune est de {{unité|273|ha}}, occupés à 54,7 % par des espaces verts, soit une [[moyenne]] de {{unité|82|m|2}} par habitant{{référence nécessaire}}.
+
+{| class="wikitable centre"
+|+'''Occupation des sols en 2003'''
+|-----
+! Type d'occupation
+! Pourcentage
+! Superficie<br /> <small>(en hectares)</small>
+|-----
+| align="left" |Espace urbain construit
+| align="right" |85,63 %
+| align="right" |233,80
+|-----
+| align="left" |Espace urbain non construit
+| align="right" |14,37 %
+| align="right" |39,23
+|-----
+| align="left" |Espace rural
+| align="right" |0,00 %
+| align="right" |0,00
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/amfphp/services/visiaurif/scripts/lite.php?idx=644&layer=ficheCommunale&function=drawMos11_2003 Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 8 septembre 2009</ref>
+|}
+
+L’[[Institut national de la statistique et des études économiques|Insee]] découpe la commune en huit [[îlots regroupés pour l'information statistique]] (IRIS), soit Buzenval, La Verboise, Les Bures, Côte Saint-Louis, Mairie, Petit Garches, Porte-Jaune et Poincaré<ref>
+{{Lien web
+|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]
+|consulté le= 28 février 2011
+|url=http://www.insee.fr/fr/methodes/zonages/iris/cartes/carte_iris_92033.pdf
+|titre=Plan d'assemblage Grands Quartiers - IRIS 2000 – Garches
+}}.</ref>.
+{{Clr}}
+
+=== Habitat et logement ===
+En 2021, le nombre total de [[logement]]s dans la commune était de {{Formatnum|8513}}, alors qu'il était de {{Formatnum|8290}} en 2015 et de {{Formatnum|8233}} en 2010<ref name="LogCom" group="I">{{lien web |titre=Chiffres-clés - Logement en 2021 à Garches - Section LOG T1 |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92033#figure-3-1 |consulté le=29 août 2024}}.</ref>.
+
+Parmi ces logements, 92 % étaient des [[résidence principale|résidences principales]], 1,5 % des résidences secondaires et 6,5 % des logements vacants. Ces logements étaient pour 23,7 % d'entre eux des [[maison|maisons individuelles]] et pour 74,2 % des [[appartement]]s<ref name="LogT2" group="I">{{lien web |titre=Chiffres-clés - Logement en 2021 à Garches - Section LOG T2 |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92033#figure-3-2 |consulté le=29 août 2024}}.</ref>.
+
+Le tableau ci-dessous présente la typologie des logements à Garches en 2020 en comparaison avec celle des Hauts-de-Seine et de la France entière. Une caractéristique marquante du parc de logements est ainsi une proportion de [[résidence secondaire|résidences secondaires]] et logements occasionnels (1,5 %) inférieure à celle du département (3,9 %)<ref name="LogDep" group="I" /> et à celle de la France entière (9,7 %)<ref name="LogFr" group="I" />. Concernant le statut d'occupation de ces logements, 57,2 % des habitants de la commune sont propriétaires de leur logement (58,7 % en 2015)<ref name="LogT7" group="I">{{lien web |titre=Chiffres-clés - Logement en 2021 à Garches - Section LOG T7 |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92033#figure-3-10 |consulté le=29 aout 2024}}.</ref>, contre 43 % pour les Hauts-de-Seine<ref name="LogT7-92" group="I">{{Lien web |titre= Chiffres-clés - Logement en 2021 dans les Hauts-de-Seine - Section LOG T7 |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92figure-3-10 |consulté le=29 août 2024}}</ref> et 57,5 % pour la France entière<ref name="LogT7-FR" group="I">{{Lien web |titre= Chiffres-clés - Logement en 2021 en France - Section LOG T7 |url=https://www.insee.fr/fr/statistiques/2011101?geo=FE-1#figure-3-10 |consulté le=29 août 2024}}</ref>.
+
+{| class="wikitable centre" style="text-align:center;"
+ |+ Le logement à Garches en 2020.
+ |-
+! scope="col" style="background: #DDFFDD; color:#000000;" | Typologie
+! scope="col" style="background: #DDFFDD; color:#000000;" | Garches<ref name="LogT2" group="I" />
+! scope="col" style="background: #DDFFDD; color:#000000;" | Hauts-de-Seine<ref name="LogDep" group="I">{{lien web |titre=Chiffres-clés - Logement en 2021 dans les Hauts-de-Seine - Section LOG T2 |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#figure-3-2 |consulté le=29 août 2024}}.</ref>
+! scope="col" style="background: #DDFFDD; color:#000000;" | France entière<ref name="LogFr" group="I">{{lien web |titre=Chiffres-clés - Logement en 2021 en France - Section LOG T2 |url=https://www.insee.fr/fr/statistiques/2011101?geo=FE-1#figure-3-2 |consulté le=29 août 2024}}.</ref>
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Résidences principales (en %)
+| style="background: #FFFFFF; color:#000000;"  |92
+| style="background: #FFFFFF; color:#000000;"  |89,6
+| style="background: #FFFFFF; color:#000000;"  |82,2
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Résidences secondaires et logements occasionnels (en %)
+| style="background: #FFFFFF; color:#000000;"  |1,5
+| style="background: #FFFFFF; color:#000000;"  |3,9
+| style="background: #FFFFFF; color:#000000;"  |9,7
+ |-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Logements vacants (en %)
+| style="background: #FFFFFF; color:#000000;"  |6,5
+| style="background: #FFFFFF; color:#000000;"  |6,6
+| style="background: #FFFFFF; color:#000000;"  |8,1
+ |-
+|}
+
+En 2019, la commune ne respecte pas les obligations qui lui sont faites par l'article 55 de la [[loi SRU]] de 2000, qui lui font obligation de disposer d'au moins 25 % de [[Logement social en France|logements sociaux]] par rapport à son parc de résidences principales. Compte tenu de son taux de 22,56 % en 2019, sensiblement stable depuis 2008, la commune est astreinte au paiement en 2020 d'une pénalité financière de {{nobr|66 518,40 €}}<ref>{{Lien web
+|url=https://www.ecologie.gouv.fr/sru/?id=1073
+|titre=Garches 
+|série=Transparence logement social
+|éditeur=Ministère de la transition écologique
+|consulté le=1 avril 2024 }}.</ref>.
+
+=== Voies de communication et transports ===
+==== Voies routières ====
+La commune est traversée par plusieurs routes départementales, principalement les RD 180, RD 180A, RD 180B et RD 907.
+
+La RD 180 prend naissance au flanc sud-est de l'[[Hippodrome de Saint-Cloud]], au carrefour des rues de Buzenval, de la Porte-Jaune et du Camp-Canadien. Elle se dirige ensuite vers le sud-ouest et rejoint l'[[Avenue Napoléon-Bonaparte (Rueil-Malmaison)|avenue Napoléon-Bonaparte]] à [[Rueil-Malmaison]], à proximité de l'échangeur du [[Duplex A86]]. Sur le territoire de Garches, elle emprunte la rue de Buzenval, à cheval avec la commune de [[Saint-Cloud]], sur quelques centaines de mètres avant d'atteindre un rond-point où se détache la RD 180B.
+
+La RD 180A se détache de la RD 985 et se dirige vers le sud par la rue du Camp-Canadien, puis la rue de la Porte-Jaune, avant de rejoindre la RD 907 au sud de la commune.
+
+La RD 180B constitue une courte antenne empruntant la rue du Colonel-de-Rochebrune.
+
+Enfin, la RD 907 (ex-[[route nationale 307]]), reliant la porte de Saint-Cloud à l'extrémité sud-ouest de [[Vaucresson]], à la limite entre les départements des [[Hauts-de-Seine]] et des [[Yvelines]], traverse la partie sud de Garches d'est en ouest jusqu'au boulevard de la République, à proximité de l'[[hôpital Raymond-Poincaré]], avant de se poursuivre sur le territoire vaucressonnais.
+L'ensemble de ces axes assure la desserte locale et permet de relier directement ou indirectement la commune aux villes voisines, notamment [[Saint-Cloud]], [[Marnes-la-Coquette]], [[Ville-d'Avray]], [[Vaucresson]], [[Rueil-Malmaison]], [[Boulogne-Billancourt]] et [[Suresnes]].
+
+L'[[axe vert majeur]], qui vise à relier l'ensemble des communes du département par un réseau continu de pistes cyclables, traverse la commune. La portion située sur le territoire de Garches, notamment le long de la RD 907 entre la Rue Yves Cariou et l'Avenue Joffre, a été réalisée et intégrée aux aménagements cyclables communaux<ref>{{Lien web|titre=Démarche de concertation pour l'aménagement de la RD 907 entre Garches et Saint-Cloud|url=https://garches.fr/app/uploads/2023/10/2023.38.T.DM_RD907_Garches_Poincare_VF.pdf|site=garches.fr|consulté le=2026-01-19}}</ref>.
+
+==== Transports en commun ====
+[[Fichier:Gare Garches Marnes.JPG|vignette|redresse=1.0|La gare de Garches - Marnes-la-Coquette.]]
+Garches est reliée au réseau de transports francilien par :
+* la [[gare de Garches - Marnes-la-Coquette]], desservie par la [[ligne L du Transilien]] ;
+* les lignes 6209, 6246, 6280, 6284 et 6285 du [[réseau de bus du Grand Versailles]] ;
+* les lignes 360, 426, 459 et 467 du [[réseau de bus Défense et Saint-Cloud]] ;
+* la ligne 37 (future 6451) du [[réseau de bus Argenteuil - Boucles de Seine]].
+La commune met également à disposition des personnes à mobilité réduite un service de transport municipal assuré par un minibus, dénommé L'Autre Bus<ref>{{Lien web |langue=fr-FR |titre=Transports |url=https://garches.fr/deplacements-et-stationnement/transports/ |site=Ville de Garches |consulté le=2026-01-19}}</ref>.
+
+== Toponymie ==
+C'est dans un texte écrit en 1063 qu'apparaît pour la première fois la commune, sous le nom de ''Garziacus''<ref name="Cocheris">Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>, ''Gargiæ''<ref name="Cocheris" />. Dès le {{s-|XIV}}, on trouve la forme actuelle Garches.
+
+[[Ernest Nègre]]<ref>''Toponymie générale de la France'', Librairie Droz 1991.</ref> suggère le nom d'homme germanique ''Waracus'' suivi du suffixe -as. [[Albert Dauzat]] et [[Charles Rostaing]]<ref>''Dictionnaire étymologique des noms de lieux en France'', édition Larousse 1968.</ref> y voient une variante du bien connu {{page h'|La Guerche (homonymie)|Guerche}} issu du [[Vieux-francique (langue morte)|francique]] ''*werki'', ouvrage défensif.
+
+== Histoire ==
+{{article détaillé|Histoire des Hauts-de-Seine|Histoire de l'Île-de-France}}
+
+=== Préhistoire ===
+Des traces d'habitats préhistoriques des époques [[paléolithique]] et [[néolithique]] ont été relevées au début du {{s|XX}} dans une [[Extraction de sable|sablière]]<ref name="DEC40">''Découvrir les Hauts-de-Seine'', {{p.}}40, Jean-Michel Dechambre, éditions Horvath, 1980</ref>.
+
+=== Moyen Âge ===
+Première mention du village en 1170.
+
+L'église fondée par Robert de la Marche fut, en 1297, la première dédiée à [[Louis IX|saint Louis]] qui, un an auparavant, avait été canonisé<ref>Dictionnaire historique des environs de Paris du docteur Ermete Pierotti.</ref>.
+
+=== Temps modernes ===
+Le territoire de ''Villeneuve-l'Étang'', désormais appelé [[Marnes-la-Coquette]], est séparé de Garches en 1702.
+
+Accroissement du village au {{s-|XVIII}}, avec l'extension des vignobles.
+
+=== Époque contemporaine ===
+Durant la [[guerre franco-allemande de 1870]], le village est très endommagé lors du [[siège de Paris (1870)|siège de Paris en 1870]]. Le {{Date|19 janvier 1871}}, le général [[Louis Jules Trochu|Trochu]] et ses hommes livrent en vain les [[Bataille de Buzenval (1871)|batailles de Montretout-Garches-Buzenval]], ce qui anéantit une partie de la ville<ref name="DEC40" />{{,}}<ref>[https://www.ville-garches.fr/commemoration-de-la-bataille-de-buzenval/ « Commémoration de la Bataille de Buzenval »], garches.fr, 19 janvier 2021.</ref>.
+
+<gallery mode="packed" caption="Garches et la Guerre de 1870/71" widths="200px" heights="160px">
+Extérieur d'église, Garches. PH29033.jpg|Ruine de l'église.
+File:Barricade Prussienne au Pont de Garche, Paris Musées 20230516000831.jpg|Barricade prussienne au pont de Garche.
+Ferme du château de la comtesse de Craon, Garches. PH29037.jpg|Ruines de la ferme du château de la comtesse de Craon.
+Fortifications au haras Lupin, Garches. PH29039.jpg|Fortifications au haras Lupin.
+</gallery>
+
+Arrivée du chemin de fer en 1884 et percement de la rue menant de la gare à l'église.
+
+De nombreux [[lotissement]]s sont aménagés dans la période 1875-1925<ref>{{Base Mérimée|IA00048561|Garches : Inventaire général du patrimoine culturel|source=non}}.</ref>.
+
+<gallery mode="packed" caption="Garches au tout début du {{S-|XX}}">
+Carte postale - Garches - Panorama de Garches - 9FI-GAR 2.jpg|Panorama de la commune.
+Carte postale - Garches - Panorama de Garches - 9FI-GAR 3.jpg|Autre panorama de la commune.
+Carte postale - Garches - Vue générale - 9FI-GAR 4.jpg|Vue générale.
+Carte postale - Garches - Panorama - La Grande rue - 9FI-GAR 159.jpg|Panorama de la Grande-rue.
+FF 5 - GARCHES - Parc de Saint-Cloud - Pavillon rustique. Ancien rendez-vous de chasse de Charles X....jpg|Ancien relais de chasse de Charles X dans le [[parc de Saint-Cloud]].
+</gallery>
+
+== Politique et administration ==
+=== Rattachements administratifs et électoraux ===
+==== Rattachements administratifs ====
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°}}64-707 du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°}}162 du 12 juillet 1964, {{p.}}6204–6209, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département des [[Hauts-de-Seine]] et à son [[arrondissement de Nanterre]] après un transfert administratif effectif au {{date|1|janvier|1968}}.
+
+Elle faisait partie de 1793 à 1964 du [[canton de Sèvres]] de Seine-et-Oise. Lors de la mise en place des Hauts-de-Seine, la ville devient en 1967 le [[chef-lieu]] du  [[canton de Garches]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], cette circonscription administrative territoriale a disparu, et le canton n'est plus qu'une circonscription électorale.
+
+==== Rattachements électoraux ====
+Pour les [[élections départementales en France|élections départementales]], la commune est membre [[redécoupage cantonal de 2014 en France|depuis 2014]] du [[canton de Saint-Cloud]]
+{{Article détaillé|Liste des cantons des Hauts-de-Seine|Conseil départemental des Hauts-de-Seine|Liste des conseillers départementaux des Hauts-de-Seine}}
+Pour l'[[élections législatives en France|élection des députés]], elle fait partie de la [[septième circonscription des Hauts-de-Seine]].
+{{Article détaillé|Liste des circonscriptions législatives des Hauts-de-Seine|Liste des députés des Hauts-de-Seine}}
+
+=== Intercommunalité ===
+Avec [[Saint-Cloud]] et [[Vaucresson]], Garches était membre de la [[communauté d'agglomération Cœur de Seine]], un [[établissement public de coopération intercommunale]] (EPCI) à fiscalité propre créé en 2005 et auquel la commune avait transféré un certain nombre de ses compétences, dans les conditions déterminées par le [[code général des collectivités territoriales]].
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Paris Ouest La Défense]], qui succède à la communauté d'agglomération Cœur de Seine<ref name="Périmètre">{{Légifrance|base=JORF|numéro=  RDFB1519860D|texte= Décret n° 2015-1658 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Nanterre}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|établissement public territorial Paris Ouest La Défense}}
+
+=== Élections municipales et communautaires ===
+==== Élections les plus récentes ====
+Au premier tour des [[élections municipales de 2014 dans les Hauts-de-Seine]], la liste UMP menée par le maire sortant [[Jacques Gautier]] obtient la [[majorité absolue]] des suffrages exprimés, avec {{nobr|5 228 voix}} (82,35 %, 31 conseillers municipaux élus dont 13 communautaires), devançant très largement celle PS menée par Françoise Guyot, qui a recueilli {{nobr|1 120 voix}} (17,64 %, 2 conseillers municipaux élus dont 1 communautaire).<br>Lors de ce scrutin, 47,92 % des électeurs se sont abstenus<ref>{{Lien web
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/MN2014/092/092033.php
+|titre=Hauts-de-Seine (92) - Garches
+|série=Élections municipales de 2014
+|éditeur=Ministère de l'intérieur
+|consulté le=1 avril 2024}}.</ref>.
+{{article connexe|Élections municipales de 2014 dans les Hauts-de-Seine}}
+
+Lors du premier tour des [[élections municipales de 2020 dans les Hauts-de-Seine]]<ref>{{Article |auteur1=David Livois 
+ |titre=Municipales à Garches : l’héritier déchu rêve de revanche face à la maire sortante
+ |sous-titre=Jeanne Bécart, la maire sortante, et Yves Menel, se disputent les voix de droite face à la candidate de gauche Françoise Guyot. Le second se voyait déjà maire, il y a un an
+ |périodique= [[Le Parisien]], édition des Hauts-de-Seine  |date=21/2/2020 |accès url=
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/municipales-a-garches-l-heritier-dechu-jacques-menel-reve-de-revanche-face-a-la-maire-sortante-jeanne-becart-21-02-2020-8264292.php
+ |consulté le =1/4/2024}} {{Citation| Il y a de la revanche dans l'air à Garches. Moins d'un an après la succession rocambolesque du maire démissionnaire Jacques Gautier (LR), marquée par l'élection surprise de sa deuxième adjointe Jeanne Bécart (LR), le conseiller départemental Yves Menel (SE) rêve de laver l'affront. Car c'est à l'ancien premier adjoint au maire que le fauteuil semblait promis, en avril dernier (...) Têtes de liste : Jeanne Bécart (LR, soutien de LREM, UDI et MoDem) ; Yves Menel (DVD) ; Françoise Guyot (DVG, soutenue par EELV}}.</ref>, la liste LR-LREM-UDI-MoDem-AE de la maire sortante Jeanne Bécart {{incise|qui avait succédé en 2019 à [[Jacques Gautier]] après sa démission}} obtient la [[majorité absolue]] des suffrages exprimés, avec {{nobr|3 189 voix}} (59,57 %, 27 conseillers municipaux élus dont 1 métropolitain, devançant très largement celles menées respectivement par<ref>{{Lien web
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales-2020/092/092033.php
+|titre=Hauts-de-Seine (92) - Garches
+|série=Élections municipales de 2020
+|éditeur=Ministère de l'intérieur
+|consulté le=1 avril 2024}}.</ref> : 
+* Yves Menel (DVD-LR dissident, {{nobr|1 461 voix}}, 27,29 %, 4 conseillers municipaux élus) ;
+* Françoise Guyot (DVG-PS-EELV, {{nobr|703 voix}}, 13,13 %, 2 conseillers municipaux élus) ;
+lors d'un scrutin marqué par la [[pandémie de Covid-19 en France]] où 58,10 % des électeurs se sont abstenus.
+{{article connexe|Élections municipales de 2020 dans les Hauts-de-Seine}}
+
+Après des mois de tensions, de plaintes et des mouvements au sein du conseil municipal et la démission d'une partie des élus restant de la majorité municipale<ref>{{Article
+ |auteur1=Hendrik Delaire 
+ |titre=Garches : les élus de la majorité démissionnent, les électeurs retourneront aux urnes pour choisir un maire
+ |sous-titre=Les derniers conseillers fidèles à Jeanne Bécart (LR) ont présenté en bloc leur démission afin de déclencher une nouvelle élection municipale. La maire, qui a vu sa majorité voler en éclats le mois dernier sur fond de plaintes à l’encontre de la directrice générale des services pour harcèlement moral, entend ainsi reprendre la main et garder son fauteuil
+ |périodique= [[Le Parisien]]  |date=23/1/2024 |accès url=
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/garches-les-elus-de-la-majorite-demissionnent-les-electeurs-retourneront-aux-urnes-pour-choisir-un-maire-23-01-2024-MQUE3DIQXZCL7GRNGTP7YQYZLU.php
+ |consulté le =1/4/2024}} {{Citation|Ces derniers fidèles à la maire ont démissionné en bloc afin de provoquer ce scrutin anticipé, un peu plus d’un mois après la défection de cinq élus de sa majorité, dont son premier adjoint Bertrand Oliviero sur fond de plaintes contre la directrice générale des services (DGS) pour harcèlement moral et détournement présumés des images de vidéosurveillance à l’encontre d’au moins deux agents municipaux}}.</ref>, des élections municipales partielles sont organisées en {{date|mars 2024}}, et, au second tour<ref>{{Article |auteur1=Hendrik Delaire 
+ |titre=Municipale partielle à Garches : au premier tour, la maire sortante Jeanne Bécart devant… d’une courte tête
+ |sous-titre=Candidate à sa succession lors d’élections municipales provoquées par sa propre majorité, Jeanne Bécart (LR) ne devance son principal concurrent Yves Menel (DVD) que de 177 voix
+ |périodique= [[Le Parisien]]  |date=17/3/2024 |accès url=
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/municipale-partielle-a-garches-au-premier-tour-la-maire-sortante-jeanne-becart-devant-dune-courte-tete-17-03-2024-XKVRBVVNRVAKVI7FG23DWQTDVQ.php
+ |consulté le =1/4/2024}} {{Citation|Si la maire sortante candidate à sa propre réélection vire en tête avec 35 % des suffrages exprimés, elle n’a qu’une très courte avance sur son principal concurrent Yves Menel (DVD), qu’elle ne devance que de 177 voix et dont la liste « Unis pour Garches » totalise 32 % des voix, dans un scrutin marqué par une abstention de 57,73 %}}.</ref>, la liste LR menée par la maire sortante Jeanne Bécart obtient 46,20 % des suffrages exprimés, devançant de {{nobr|294 voix}} celle du DVD Yves Ménel, qui recueille 41,4 % des voix.<br>
+La troisième liste, PS, menée par Isabelle Le Madec, a obtenu 12,4 des voix loirs d'un scrutin où 54,6 % des électeurs se sont abstenus<ref>{{Article
+ |auteur1=Anne-Sophie Damecour 
+ |titre=Municipale partielle à Garches : Jeanne Bécart réélue après des semaines de tension
+ |sous-titre=Après un premier tour très serré le 17 mars entre la maire sortante (LR) et son opposant Yves Ménel (DVD), l’issue du scrutin a finalement penché du côté de la première, qui remporte ce dimanche la triangulaire avec 46,20 % des suffrages
+ |périodique= [[Le Parisien]]  |date=24/3/2014 |accès url=
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/municipale-partielle-a-garches-jeanne-becart-reelue-apres-des-semaines-de-tension-24-03-2024-42XNN2ACSBEWLDNTMCZZAN7GDY.php
+ |consulté le =1/4/2024}}.</ref>.
+
+==== Administration municipale ====
+Compte tenu de la population de la commune, son conseil municipal est composé de {{nobr|33 membres}} dont le maire et les maire-adjoints<ref>{{Légifrance |base=CGCT |numéro=L2121-2 |texte=Article L. 2121-2 du code général des collectivités territoriales}}, sur [[Légifrance]].</ref>.
+
+==== Liste des maires ====
+[[Fichier:Jacques Gautier - juin 2011.JPG|vignette|redresse=0.5|120px|Jacques Gautier, maire de Garches de 1989 à 2019.]]
+[[Fichier:Jeannebecart.mairedegarches.jpg|vignette|120px|Jeanne Bécart, maire de Garches depuis avril 2019.]]
+
+{{Article détaillé|Liste des maires de Garches}}
+
+{{ÉluDébut |Titre= Liste des maires de Garches depuis la [[Libération de la France]]<ref>{{Lien web|titre=Les maires de Garches|url=http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=20549|site=francegenweb.org|consulté le=20 août 2014}}.</ref> |Charte=commune}}
+{{Élu |Début= octobre 1944 |Fin= octobre 1945|Identité= Léon Emile Bouchet|Parti= |Qualité= }}
+{{Élu |Début=  octobre 1945 |Fin= octobre 1947|Identité= Jean-Pierre Isnard |Parti= |Qualité= }}
+{{Élu |Début= octobre 1947 |Fin=  mars 1959|Identité= Marcel Chappey |Parti= |Qualité= }}
+{{Élu |Début= mars 1959 |Fin=  mars 1971|Identité= Joseph Le Rallec |Parti= [[Parti radical (France)|Rad.]] |Qualité= }}
+{{Élu |Début=  mars 1971|Fin=  octobre 1973|Identité= Pierre Gauthier |Parti= |Qualité= Ingénieur des Arts et Métiers}}
+{{Élu |Début=  octobre 1973 |Fin=  mars 1989|Identité= Yves Bodin |Parti=[[Sans étiquette|SE]]<ref>{{Article
+|titre=Les maires élus ou réélus
+|périodique=Le Monde |lien périodique=Le Monde |date=21/3/1977
+|url texte=https://www.lemonde.fr/archives/article/1977/03/21/les-maires-elus-ou-reelus_2863140_1819218.html#y4FDs7BfMwuZM0g3.99
+|consulté le=2 février 2016
+}}.</ref><br/><small>puis </small> [[Union pour la démocratie française|UDF]] |Qualité= Avocat<br>[[Liste des conseillers régionaux des Hauts-de-Seine|Conseiller régional]] }}
+
+{{Élu |Début= mars 1989<ref>{{Article
+|titre=Élections municipales - Hauts-de-Seine
+|périodique=Le Monde |lien périodique=Le Monde |date=21/3/1989
+|url texte=https://www.lemonde.fr/archives/article/1989/03/21/hauts-de-seine_3544975_1819218.html
+|consulté le=2 février 2016
+}} {{Citation|Quatre mairies, sur les trente-six des Hauts-de-Seine, changent de maire à l'issue de ces élections : Garches, où M. Jacques Gauthier (RPR), déjà vainqueur des cantonales en 1988, ravit la mairie à son concurrent de droite, M. Yves Bodin (UDF), victime d'une mauvaise image personnelle}}.</ref>
+| Fin=avril 2019<ref>{{Article
+|auteur1=Estelle Dautry
+|titre=Municipales 2020: le maire (LR) de Garches Jacques Gautier démissionne après 30 ans de mandat
+|sous-titre=Il est heureux « comme Line Renaud », ne « regrette rien » mais estime qu’il a fait son temps : Jacques Gautier, élu maire de Garches depuis 1989, rend son écharpe
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=31/3/2019
+|lire en ligne=http://m.leparisien.fr/hauts-de-seine-92/municipales-2020-le-maire-lr-de-garches-jacques-gautier-demissionne-apres-30-ans-de-mandat-31-03-2019-8043597.php
+|consulté le=1 avril 2019}} {{Citation|L’un des plus anciens maires des Hauts-de-Seine, Jacques Gautier, pas encore 73 ans, a décidé de passer la main. En attendant samedi prochain la réunion du conseil municipal qui élira son successeur jusqu’en mars 2020, le premier magistrat de la petite ville de Garches (18 000 habitants) se livre en toute décontraction}}.</ref> |Identité= [[Jacques Gautier]]<ref>{{Article
+|titre=Élections sénatoriales : les biographies des élus
+|périodique=Le Monde |lien périodique=Le Monde |date=25/9/2011
+|url texte=https://www.lemonde.fr/politique/article/2011/09/25/elections-senatoriales-les-biographies-des-elus_1577623_823448.html
+|consulté le=2 février 2016
+}} {{Citation|Jacques Gautier, 65 ans, sénateur sortant, écarté de la liste UMP officielle, le maire de Garches mène une liste dissidente. Ce qui lui vaut d'avoir été suspendu de son parti. Entré au Sénat en 2007 en remplacement de Roger Karoutchi nommé au gouvernement, il a été élu conseiller général en 1993. Il en a été premier vice-président de 2004 à 2007. Il préside l'Association des maires des Hauts-de-Seine}}.</ref>{{,}}<ref>{{Article
+|titre=Démission du maire de Garches
+|périodique=Le Monde |lien périodique=Le Monde |date=6/7/1994
+|url texte=https://www.lemonde.fr/archives/article/1994/07/06/ile-de-france-reperes-hauts-de-seine-demission-du-maire-de-garches_3820307_1819218.html
+|consulté le=2 février 2016
+}} {{Citation|Ce " réaménagement technique " voulu par le maire de Garches va lui permettre de ne pas reconduire dans leur fonction trois de ses adjoints qui ont déjà perdu leur délégation, Isabelle du Saillant (UDF), sœur de Valéry Giscard d'Estaing, qui était chargée de la culture, Bernard Bornette (RPR), adjoint aux finances, et Guy de Murat, qui s'était vu confier le secteur du logement}}.</ref> |Parti=[[Rassemblement pour la République|RPR]],<br/><small>puis </small> <br/>[[Union pour un mouvement populaire|UMP]] →  [[Les Républicains|LR]] |Qualité=Conseiller d'entreprise<br/> [[Liste des sénateurs des Hauts-de-Seine|Sénateur des Hauts de Seine]] <small>(2011 → 2016)</small><br/>[[Canton de Garches|Conseiller général de Garches]] <small>(1988 → 2007)</small><br/>Président de l'[[Établissement public d'aménagement de La Défense|EPA de La Défense]] <small>(? →2007)</small><br/>Vice-président de l'[[Établissement public territorial Paris Ouest La Défense|EPT Paris Ouest La Défense]] <small>(2016 → 2019)</small><br/><small>Démissionnaire</small> }}
+
+{{Élu actuel |Début=avril 2019<ref>{{Article |auteur1=Anissa Hammadi
+ |titre=Jeanne Bécart élue maire de Garches à la surprise générale
+ |sous-titre=Lors de l’élection du nouveau maire samedi matin, le magistrat (LR) démissionnaire, Jacques Gautier, avait désigné son successeur, Yves Menel. Mais c’était sans compter la candidature de son adjointe à la culture
+ |périodique=[[Le Parisien]], édition des Hauts de Seine |date=6 avril 2019
+ |lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/jeanne-becart-elue-maire-de-garches-a-la-surprise-generale-06-04-2019-8047809.php
+ |consulté le=7 avril 2019}}.</ref> |Fin=
+|Identité=Jeanne Bécart |Parti= [[Les Républicains|LR]]
+|Qualité= Retraitée<br>[[Canton de Saint-Cloud|Conseillère départementale de Saint-Cloud]] <small>(2015 → )</small><br/>{{8e}} vice-présidente du [[Conseil départemental des Hauts-de-Seine|conseil départemental]] <small>(2021 → )</small><br/>Vice-présidente de l'[[Établissement public territorial Paris Ouest La Défense|EPT Paris Ouest La Défense]] <small>(2019<ref>{{Lien web
+|url=http://www.parisouestladefense.fr/pold/index.php?p=actu&ida=88
+|titre=Conseil territorial du 25 juin 
+|série=Actualités & news
+|date=25/6/2019
+|site=parisouestladefense.fr
+|consulté le=22 février 2020}}.</ref> → )</small> <br><small>Réélue en 2024 après la démission d'une partie du conseil municipal</small><ref>{{Article
+ |auteur1=Hendrik Delaire 
+ |titre=Garches : Jeanne Bécart retrouve son écharpe de maire après « une campagne d’une violence inédite »
+ |sous-titre=Après des mois de tension dans la petite commune huppée des Hauts-de-Seine, la maire sortante Jeanne Bécart (LR) a conservé son fauteuil à l’issue des municipales partielles. Sans surprise, le conseil municipal l’a investie officiellement ce vendredi
+ |périodique= [[Le Parisien]]  |date=29/3/204 |accès url=
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/garches-jeanne-becart-retrouve-son-echarpe-de-maire-apres-une-campagne-dune-violence-inedite-29-03-2024-GN452KS3XFDGPFZTT3GE2GJVDM.php
+ |consulté le =1/4/2024}} {{Citation|Ce vendredi 29 mars, la maire sortante de Garches (Hauts-de-Seine) a été réélue sans surprise à la majorité de 24 voix lors du conseil municipal d’installation et conservera son fauteuil pour deux années supplémentaires}}.</ref><br><small>Réélue pour le mandat 2026-2032</small>
+|Date à jour= 27 mars 2026}}
+{{ÉluFin}}
+
+=== Autres élections ===
+Au [[référendum]] sur le [[Référendum français sur le traité établissant une constitution pour l'Europe|traité constitutionnel pour l’Europe]] du {{date|29|mai|2005}}, les Garchois ont très majoritairement voté pour la Constitution européenne, avec 72,46 % de ''Oui'' contre 27,54 % de ''Non'' avec un taux d’abstention de 25,01 % (France entière : ''Non'' à 54,67 % - ''Oui'' à 45,33 %)<ref>
+{{lien web
+|site=ministère de l'intérieur
+|consulté le=10 septembre 2009
+|url=http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/rf2005/011/092/92033.html
+ |titre=Scrutin du 29 mai 2005 sur la constitution européenne - Antony
+  }}.</ref>.
+
+Lors du premier tour de l'[[élection présidentielle française de 2007]], les quatre premiers candidats choisis par les électeurs de la commune sont [[Nicolas Sarkozy]] (49,78 % des suffrages exprimés), [[François Bayrou]] (21,24 %), [[Ségolène Royal]] (16,79 %) et [[Jean-Marie Le Pen]] (5,41 %).<br>Au second tour, le candidat élu Nicolas Sarkozy obtient {{nobr|7 010 voix}} (70,02 %) et Ségolène Royal {{nobr|3 002 voix}} (29,98 %), lors d'un scrutin où 12,98 % des électeurs se sont abstenus<ref>{{Lien web
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle_2007/011/092/92033.php
+|titre=HAUTS DE SEINE (92) -- Garches (résultats officiels)
+|série=Élection présidentielle de 2007
+|éditeur=Ministère de l'intérieur |consulté le=1 avril 2024}}.</ref>.
+
+Lors du premier tour de l'[[élection présidentielle française de 2012]], les quatre premiers candidats choisis par les électeurs de la commune sont [[Nicolas Sarkozy]] (49,38 % des suffrages exprimés), [[François Hollande]] (21,51 %), [[François Bayrou]] (11,43 %) et [[Marine Le Pen]] (8,14 %).<br>Au second tour, Nicolas Sarkozy recueille {{nobr|6 574 voix}} (65,76 %) et le candidat élu François Hollande {{nobr|3 423 voix}} (34,24 %) lors d'un scrutin où 16,03 % des électeurs se sont abstenus<ref>{{Lien web
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/PR2012/011/092/092033.php
+|titre=HAUTS DE SEINE (92) -- Garches (résultats officiels)
+|série=Élection présidentielle de 2012
+|éditeur=Ministère de l'intérieur |consulté le=1 avril 2024}}.</ref>.
+
+Lors du premier tour de l'[[élection présidentielle française de 2017]], les quatre premiers candidats choisis par les électeurs de la commune sont  [[François Fillon]] (42,42 %) des suffrages exprimés), [[Emmanuel Macron]] (31,27 %), [[Jean-Luc Mélenchon]] (9,59 %) et [[Marine Le Pen]] 7,15 %. <br>Au second tour, le candidat élu Emmanuel Macron obtient {{nobr|7 770 voix}} (85,21 %) et Marine Le Pen {{nobr|1349 voix}} (14,79 %), lors d'un scrutin où 21,40 % des électeurs se sont abstenus<ref>{{Lien web
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle-2017/011/092/092033.php
+|titre=HAUTS DE SEINE (92) -- Garches (résultats officiels)
+|série=Élection présidentielle de 2017
+|éditeur=Ministère de l'intérieur |consulté le=1 avril 2024}}.</ref>.
+
+Lors du premier tour de l'[[élection présidentielle française de 2022]], les quatre premiers candidats choisis par les électeurs de la commune sont [[Emmanuel Macron]] (45,84 % des suffrages exprimés), [[Jean-Luc Mélenchon]] (12,95 %), [[Valérie Pécresse]] (11,24 %) et [[Marine Le Pen]] (9,56 %). <br>Au second tour, le candidat élu Emmanuel Macron obtient {{nobr|7 407 voix}} (79,55 %) et Marine Le Pen {{nobr|1 904 voix}} (20,45 %), lors d'un scrutin où 23,13 % des électeurs se sont abstenus<ref>{{Lien web
+|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle-2022/011/092/092033.php
+|titre=HAUTS DE SEINE (92) -- Garches (résultats officiels)
+|série=Élection présidentielle de 2022
+|éditeur=Ministère de l'intérieur |consulté le=1 avril 2024}}.</ref>.
+
+=== Jumelages ===
+Au {{date|1 juillet 2016}}, Garches est [[Jumelage|jumelée]] avec :
+* {{jumelage|Gröbenzell|Allemagne|année= 1994}}<ref name="JUMEL">{{Lien web|site=Ministère des affaires étrangères|consulté le= 11 janvier 2010|url=http://www.cncd.fr/frontoffice/bdd-recherche-resultat.asp?searchField=garches&x=0&y=0|titre=Atlas français de la coopération décentralisée et des autres actions extérieures }}.</ref>.
+
+La cérémonie officielle de jumelage avec cette ville allemande située à une vingtaine de kilomètres de Munich s'est déroulée le {{date|18 septembre 1994}}<ref>{{Lien web|site=site de la ville de Garches|consulté le=7 septembre 2009|url=http://www.ville-garches.fr/index.php?option=com_content&task=view&id=63&Itemid=93|titre=Le jumelage  }}.</ref>.
+
+== Équipements et services publics ==
+=== Enseignement ===
+Garches est située dans l'académie de [[Versailles]].
+==== Établissements scolaires ====
+La ville administre trois [[école maternelle en France|écoles maternelles]] : Pasteur-Maternelle, Saint-Exupéry ; ... et trois [[école élémentaire en France|écoles élémentaires]] communales : Pasteur-A, Pasteur-B, et Gaston-Ramon. Elle dispose par ailleurs d'une école privée catholique : l'école Jean-Paul-II. Le département gère un [[collège en France|collège]], le collège Henri-Bergson.
+
+=== Santé ===
+[[Fichier:Garches - Hôpital Raymond Poincaré.jpg|vignette|redresse=1.0|L’hôpital Raymond-Poincaré.]]
+{{Section à actualiser|2021 |date=avril 2024 |commentaire=Le COVID est passé, mais les équipements sanitaires et de santé sont toujours là, au premier chef l'hôpital de Garches...}}
+Le {{date|18 janvier 2021}}, la municipalité a obtenu l'accord de la [[préfecture des Hauts-de-Seine]] pour accueillir l'un des 12 centres de vaccination<ref>{{Lien web |langue=fr-FR |prénom=Par Anne-Sophie Damecour Le 13 janvier 2021 |nom=à 18h58 |prénom2=Modifié Le 14 janvier 2021 |nom2=À 15h14|titre=Hauts-de-Seine : où trouver les centres de vaccination pour les plus de 75 ans|url=https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-ou-trouver-les-centres-de-vaccination-pour-les-plus-de-75-ans-13-01-2021-8418930.php|site=leparisien.fr |date=2021-01-13|consulté le=2021-04-07}}.</ref> initialement prévus dans les villes du département, dans le cadre de la [[pandémie de Covid-19 en France|pandémie de Covid-19]]. Rapidement, de nombreux professionnels de santé (infirmières et médecins) se sont mobilisés pour assurer la vaccination du plus grand nombre, en partenariat avec les sections locales de la Croix-Rouge<ref>{{Lien web |langue=fr-FR|titre=Covid-19|url=https://hautsdeseine.croix-rouge.fr/covid/|site=Délégation territoriale des Hauts-de-Seine - Croix-Rouge française|consulté le=2021-04-07}}.</ref> et de la Protection civile.
+
+La ville a également été pilote<ref>{{Lien web |langue=fr-FR |prénom=Par Anne-Sophie Damecour Le 16 mars 2021 |nom=à 16h10|titre=Hauts-de-Seine : premières vaccinations à domicile avec le centre de Garches|url=https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-premieres-vaccinations-a-domicile-avec-le-centre-de-garches-16-03-2021-8428730.php|site=leparisien.fr |date=2021-03-16|consulté le=2021-04-07}}.</ref> pour la vaccination à domicile des personnes handicapées et / ou isolées qui se trouvaient dans l'incapacité de faire le déplacement jusqu'au centre de vaccination installé au sein de la médiathèque Jacques-Gautier<ref>{{Lien web |langue=fr-FR|titre=Centre de vaccination : Jeanne Bécart, Maire, vous présente les modalités d'inscription|url=https://www.ville-garches.fr/centre-de-vaccination-jeanne-becart-maire-vous-presente-les-modalites-dinscription/|site=Garches |date=2021-01-14|consulté le=2021-04-07}}.</ref>.
+
+* L’[[hôpital Raymond-Poincaré]], le centre national de traitement des séquelles de la polio.
+
+=== Justice, sécurité, secours et défense ===
+Elle dépend pour la [[Police nationale (France)|police nationale]], du commissariat de Saint-Cloud qui couvre les communes de Garches, Marnes-la-Coquette, Saint-Cloud et Vaucresson.
+
+Garches relève du [[tribunal d'instance]]<ref>
+{{Lien web
+|site=cour d'Appel de Versailles
+|consulté le= 11 septembre 2009
+|url=http://www.ca-versailles.justice.fr/art_pix/listedescommunesetcantonsdeboulognebillancourt.pdf
+|titre=Tribunal d'instance de Boulogne-Billancourt
+}}.</ref> ainsi que du [[tribunal de police (France)|tribunal de police]] de Boulogne-Billancourt<ref>
+{{Lien web
+|site=cour d'Appel de Versailles
+|consulté le= 11 septembre 2009
+|url=http://www.ca-versailles.justice.fr/index.php?rubrique=10868&ssrubrique=10943
+|titre=Tribunal de Boulogne-Bil
+lancourt
+}}.</ref>.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+{{article connexe|Histoire du recensement de la population en France|Démographie de la France}}	
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Section démographie d'article de commune de France}} -->
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 44,1 %, soit en dessous de la moyenne départementale (52,9 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 21,0 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92033#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|8416|hommes}} pour {{Unité|9327|femmes}}, soit un taux de 52,57 % de femmes, supérieur au taux départemental (52,28 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92033#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=6.4 |f80=9.4
+ |h65=11.4 |f65=14.4
+ |h55=13.0 |f55=11.9
+ |h40=22.6 |f40=22.3
+ |h25=14.8 |f25=15.3
+ |h15=13.6 |f15=11.3
+ |h00=18.1 |f00=15.4
+}}
+
+{{Passage à actualiser|Au {{date|1 juillet 2005}}, le nombre de ménages était de 17959, en augmentation de 363 par rapport à 1999. La part des ménages dont la personne de référence est active est de 71 %, et le nombre moyen de personnes par ménage était de 2,4<ref name="InseeLOG">{{Lien web|site=site de l’INSEE|consulté le= 9 septembre 2009 |date= {{date| |juin|2008}}|url=http://docs.google.com/gview?a=v&q=cache:mBmRt7szix4J:insee.fr/fr/ppp/bases-de-donnees/recensement/resultats/chiffres-cles/n2/n2_92033.pdf+garches&hl=fr|titre=Saint-Cloud Chiffres clés / Enquêtes annuelles de recensement de 2004 à 2007 }}.</ref>.}}
+
+=== Manifestations culturelles et festivités ===
+{{Section à actualiser|2021|date=avril 2024}}
+{{…}}
+
+==== JEMA 2021 ====
+En 2021, pour la première fois, la ville de Garches participe aux Journées européennes des métiers d'arts, les 10 et {{date|11 avril}}. Intitulé « Reprendre la main : de l’art à l’artisanat, la création en métiers », le projet de la ville permet au public de découvrir sur le site municipal et les réseaux sociaux le savoir-faire d’artisans d’art garchois (ébéniste, peintre en décoration, restauratrice de tableaux…) mais aussi le travail des élèves et des professeurs de cordonnerie / botterie de l'EREA Jean-Monnet, tout en s’informant des formations aux métiers de l’artisanat.
+
+==== Concours photo sur le patrimoine ====
+{{Section à actualiser|2014|date=avril 2024}}
+En 2014, le Collectif Coteaux de Seine associations qui regroupe {{nobr|11 associations}} des 5 communes : Garches mais aussi Marnes-la-Coquette, Saint-Cloud, Vaucresson et Ville-d'Avray organise un concours photo jusqu'au {{date|10 janvier 2015}} pour faire découvrir la richesse du patrimoine local ; patrimoine bâti et naturel
+
+=== Sports et loisirs ===
+{{Section à actualiser|2010|date=avril 2024}}
+En 2010, le club EPAM, par l'intermédiaire des patineurs Pierre Mériel et Prescillia Henneguelle, ramène des championnats d'Europe et du championnat du monde, en catégorie Junior, la première médaille d'or française en couple danse.
+
+La municipalité a mis en place des séances de sport gratuites et accessibles à tous sans inscription, les samedis matin. Initialement, ces séances se déroulaient dans le parc Jacques-Chirac, situé devant la mairie. Elles se déroulent désormais sur le stade Léo-Lagrange.
+
+=== Cultes ===
+Les Garchois disposent de lieux de culte catholique.
+
+Depuis {{date|janvier 2010}}, les fidèles catholiques de Garches relèvent du doyenné des Collines, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>
+{{Lien web
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010
+|titre=Carte des doyennés janvier 2010
+}}.</ref>.
+
+Au sein de ce doyenné, le lieu de culte catholique est l'église Saint-Louis qui relève de la [[paroisse]] Saint-Louis<ref>
+{{Lien web
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+|url=http://catholique-nanterre.cef.fr/-Les-paroisses-#132
+|titre=Liste des paroisses des Hauts-de-Seine
+}}.</ref>{{,}}<ref>
+{{Lien web
+ |site =le site de la paroisse Saint-Louis de Garches
+|consulté le=18 septembre 2011
+|url=http://saintlouisdegarches.paroisse.net/
+|titre=Page d'accueil
+}}.</ref>.
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+{{Section à actualiser|2010|date=avril 2024}}
+En 2010, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de {{euro|47599}}, ce qui plaçait Garches au {{490e|rang}} parmi les {{formatnum:31525}} communes de plus de 39 ménages en métropole<ref>
+{{Lien web
+|site=le site de l'Insee
+|consulté le= 11 novembre 2012
+|url=http://www.insee.fr/fr/ppp/bases-de-donnees/donnees-detaillees/structure-distrib-revenus/structure-distrib-revenus-2010/structure-distrib-revenus-com-2010.zip
+|titre=Fichier RFDM2010COM : Revenus fiscaux localisés des ménages - Année 2010
+}}.</ref>.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+La commune comprend de nombreux monuments répertoriés à l'[[inventaire général du patrimoine culturel]]<ref>{{base Mérimée|champ=INSEE|92033|Garches|source=non}}.</ref>.
+
+{| class="wikitable centre"
+|+Monuments et sites, inventaire au 31 décembre 2005
+|-----
+! Intitulé
+! Ensemble classé
+! Ensemble inscrit
+|-----
+| align="left" |Ancien [[hospice Brézin]] : ensemble des bâtiments et chapelle
+| align="center" |
+| align="center" |x
+|-----
+|-----
+! Intitulé
+! Monument classé
+! Monument inscrit
+|-----
+| align="left" |Villa de M. Nubar par A. Perret, 75 rue du 19-Janvier
+| align="center" |
+| align="center" |x
+|-----
+|-----
+! Intitulé
+! Site classé
+! Site inscrit
+|-----
+| align="left" |Jardins et laboratoires du Docteur-Debat
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Bois de Fausses-Reposes
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Domaine de Saint-Cloud avec le parc de Villeneuve-l'Etang
+| align="center" |x
+| align="center" |
+|-----
+| align="left" |Hippodrome de Saint-Cloud
+| align="center" |x
+| align="center" |
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/amfphp/services/visiaurif/requetes/scripts/main.php?layer=communes_fiche&function=site&insee=92033 Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 8 septembre 2009</ref>
+|}
+{{Clr}}
+
+* L'église Saint-Louis : <br>La construction de cette église a démarré dès la canonisation de saint Louis en 1298, comme en témoigne la [[plaque commémorative]] à l'entrée de l'église<ref>{{Base Palissy|IM92000978}}.</ref>. C’est la première église en France à être consacrée à saint Louis<ref>
+{{Lien web
+|site=site de la ville de Garches
+|consulté le=7 septembre 2009
+|url=http://www.ville-garches.fr/index.php?option=com_content&task=view&id=207&Itemid=236
+|titre=L'église Saint-Louis
+}}.</ref>. L'église d'origine, construite en 1209 a été partiellement détruite en 1871 lors de la bataille de Buzenval. Elle est reconstruite en 1876 par l'architecte Blondel et l'entrepreneur Tillet. Le cimetière qui lui était accolé fut déplacé en 1930. La restauration de l'église a débuté en 1980 par les vitraux du {{19e}} puis en 1983 par la restauration de l'orgue d'origine, totalement rénové et agrandi. La flèche a été reconstruite en 1988; la croix a été bénite en 1989, le tympan sculpté en 1990, la rénovation de l'intérieur en 1995 suivie de celle des façades<ref>{{Base Mérimée|IA00048601|source=non}}.</ref>. Une cloche, datée de 1787, a été classée à l'inventaire des monuments historiques le {{date|27 avril 1944}}<ref>{{Base Palissy|PM92000057}}.</ref>.
+{{Article détaillé|Église Saint-Louis de Garches}}
+
+* La maison de Louis Pasteur : <br>En 1884, [[Louis Pasteur]] utilisa une propriété de [[Marnes-la-Coquette|Villeneuve-l'Étang]] pour ses recherches. Aujourd'hui, cette propriété est une annexe de l'Institut Pasteur et se trouve sur le territoire voisin de la commune de [[Marnes-la-Coquette]].
+* Monument commémoratif des combats de 1871 : <br>Le nord de Garches a été marqué par les combats du {{date|19 janvier 1871}}, lorsque les Parisiens assiégés ont tenté de forcer le blocus allemand pour rejoindre les troupes françaises de Versailles. Des monuments commémorent cet évènement, rue du 19-Janvier et rue du Colonel-de-Rochebrune.
+* L'école l'école primaire Pasteur-B : <br>Ses bâtiments ont été construits en 1907 par L. Larlat, architecte communal et par Beaudoin, entrepreneur, et surélevés d'un étage en 1908 ; les préaux ont été supprimés en 1930<ref>{{Base Mérimée|IA00048565|source=non}}.</ref>.
+* L'ancien hospice Brézin : <br>Les bâtiments de l'école primaire Pasteur-B ont été construits en 1836. Les façades et toitures de l'ensemble des bâtiments ainsi que la chapelle ont été classées à l'inventaire des monuments historiques le {{date|28 septembre 1978}}<ref>{{Base Mérimée|PA00088109|source=non}}.</ref>.<br>Il convient de ne pas confondre ces bâtiments avec ceux de l'hospice de la Reconnaissance, construit entre 1837 et 1846 par Pierre Gauthier, prix de Rome, sur un terrain et avec des fonds légués à l'Assistance publique par Michel Brézin. L'hospice est transformé en hôpital et de 1932 à 1936 puis l'hôpital Raymond-Poincaré est construit à l'arrière et à l'est de l'hospice<ref>{{Base Mérimée|IA00048572|source=non}}.</ref>. Le nom du président de la République [[Raymond Poincaré]], président du {{date|18 février 1913}} au {{date|18 février 1920}} et président du Conseil des ministres après cette date, décédé le {{date|15 octobre 1934}} à Paris {{16e}} lui a été donné.
+* Le parc du domaine des Quatre-Vents : <br>Ce parc, situé 29 ''bis'' rue du 19-Janvier, présente des jardins remarquables<ref>{{Base Mérimée|IA92000460|source=non}}.</ref>.
+* Fondation Casimir Davaine : <br>Cette maison, situé 23 avenue de Brétigny, a été construite entre 1870 et 1880 pour Casimir Joseph Davaine (1812-1882), biologiste émérite, précurseur de Pasteur. Elle a été léguée en 1891 par la veuve de Davaine à l'Assistance publique pour y créer un centre de convalescence pour filles entre 4 et {{nobr|12 ans}} de toute religion<ref>{{Base Mérimée|IA00059442|source=non}}.</ref>.
+*  Cité ouvrière du Docteur-Debat : <br>Cette cité, située 151-153 rue de Buzenval, a été construite à proximité du laboratoire Debat de 1947 à 1956 par l'architecte [[René Crevel (décorateur)|René Crevel]]. Elle comprend sur deux hectares une salle des fêtes, une garderie d'enfants, un tennis et une vingtaine de maisons pour loger cinquante familles du personnel du laboratoire. Certaines maisons sont ornées de fresques exécutées en 1954 par [[Clément Serveau]]<ref>{{Base Mérimée|IA00048574|source=non}}.</ref>.
+* Cimetière de Garches 
+{{Article détaillé|Cimetière de Garches}}
+
+* [[L'Ange volant]], villa de style italien de [[Gio Ponti]].
+
+=== Personnalités liées à la commune ===
+{{Article détaillé|Liste de personnalités liées à Garches}}
+
+=== Héraldique, logotype et devise ===
+{{Blason commune
+| image=Blason ville fr Garches (Hauts-de-Seine).svg
+| commune= Garches
+| blasonnement=D'argent à la croix pattée de gueules cantonnée en chef à dextre d'une feuille de vigne de sable, en chef à senestre et en pointe à dextre d'un mur plein maçonné de sable, en pointe à senestre d'une feuille de chêne de sable, sur le tout d'azur à la fleur de lys d'or.
+|explications=L'azur à la fleur de lys d'or fait référence à [[Louis IX|saint Louis]], roi de France, et patron de la paroisse de Garches. La croix pattée de gueules est une référence aux croisades auxquelles il a participé. Les deux murs maçonnés de sable font référence aux deux briqueteries ayant été établies sur la ville. La feuille de vigne rappelle les nombreuses vignes présentes au {{s|XIX}} et la feuille de chêne rappelle les forêts des alentours.
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Garches| commons titre= Garches | | wiktionary= Garches}}
+
+=== Bibliographie ===
+* Catherine Sart, ''Garches, arrêt sur images'', 1999.
+* Collectif, ''Saint-Louis en toute confidence'', plaquette consacrée à l'église Saint-Louis, éditée par la société historique de Garches, {{date|janvier 2007}}, 100 pages<ref>{{Lien web|site=site de la ville de Garches|consulté le=7 septembre 2009 |date= {{date| |janvier|2007}}|url=http://www.ville-garches.fr/images/stories/hier/confidence2/confidence.pdf|titre=Saint-Louis en toute confidence }}.</ref>.
+
+=== Articles connexes ===
+* [[Liste des communes des Hauts-de-Seine]]
+
+=== Liens externes ===
+{{Liens}}
+* {{Géoportail
+ | latitude                    = 48.8453
+ | longitude                   = 2.1853
+|zoom=8
+|desc=Garches
+}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|communes de France|Hauts-de-Seine}}
+
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Commune dans les Hauts-de-Seine membre du forum métropolitain du Grand Paris]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Garches| ]]

@@ -1,0 +1,562 @@
+{{Voir homonymes|Villeneuve|Villeneuve-la-Garenne (Sisley)}}
+{{Infobox Commune de France
+ | nom                         = Villeneuve-la-Garenne
+ | image                       = Mairie de Villeneuve-la-Garenne (2).JPG
+ | légende                     = La mairie.
+ | blason                      = Blason ville fr Villeneuve-la-Garenne (Hauts-de-Seine).svg
+ | légende blason              = #Héraldique, logotype et devise
+ | drapeau                     = Logo Villeneuve-la-Garenne.svg
+ | taille drapeau              = 110
+ | région                      = [[Île-de-France]]
+ | département                 = [[Hauts-de-Seine]]
+ | arrondissement              = [[Arrondissement de Nanterre|Nanterre]]
+ | canton                      = [[Canton de Gennevilliers]]
+ | circonscription législative = {{Circonscription fr|1|Hauts-de-Seine}}
+ | insee                       = 92078
+ | cp                          = 92390
+ | maire                       = Pascal Pelain (UDI-[[LREM]])
+ | mandat maire                = [[Élections municipales françaises de 2020|2020]]-2026
+ | intercomm                   = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Boucle Nord de Seine|EPT  Boucle Nord de Seine]]
+ | longitude                   = 2.32777777778
+ | latitude                    = 48.9372222222
+ | alt mini                    = 22
+ | alt maxi                    = 31
+ | superficie                  = 3.2
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population                  = {{Population de France/dernière_pop}}<!-- Insertion automatique ne pas changer -->
+ | année_pop                   = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique ne pas changer -->
+ | population agglomération    = 
+ | gentilé                     = Villenogarennois
+ | siteweb                     = [http://www.villeneuve92.com villeneuve92.com]
+ | géoloc-département          = Hauts-de-Seine/Île-de-France
+}}
+
+'''Villeneuve-la-Garenne''' est une [[commune (France)|commune française]] située dans le [[département français|département]] des [[Hauts-de-Seine]] en [[Région française|région]] [[Île-de-France]].
+
+C'est la dernière commune créée dans le département de la [[Seine (département)|Seine]], le {{date|9 avril 1929}}, pendant l'[[Entre-deux-guerres]].
+== Géographie ==
+{{Carte communes limitrophes|intro=oui|zoom=11}}
+=== Localisation ===
+<gallery widths="200" heights="180" caption="Situation de Villeneuve-la-Garenne">
+Fichier:Map commune FR insee code 92078.png|<center>Carte de la commune.</center>
+Fichier:Villeneuve-la-Garenne map.svg|<center>Vue de la commune de '''Villeneuve-la-Garenne''' en rouge sur la carte de Paris et de la « Petite Couronne ».</center>
+</gallery>
+
+=== Communes limitrophes ===
+Villeneuve-la-Garenne se situe à l'extrême nord-est du département des Hauts-de-Seine, à la limite de la [[Seine-Saint-Denis]]. La commune est bordée par la rive gauche de la [[Seine]], face à [[l'Île-Saint-Denis]].
+
+{{Communes limitrophes
+|commune = ''Villeneuve-la-Garenne''
+|nord-ouest = [[Gennevilliers]]
+|nord = [[L'Île-Saint-Denis]]
+|nord-est = [[L'Île-Saint-Denis]]
+|ouest = [[Gennevilliers]]
+|est = [[L'Île-Saint-Denis]]
+|sud = [[L'Île-Saint-Denis]]<br />[[Gennevilliers]]
+|sud-ouest = [[Gennevilliers]]
+|sud-est = [[L'Île-Saint-Denis]]
+}}
+
+<gallery mode="packed" heights="250" caption="">
+Fichier:Map commune FR insee code 92078.png|<center>Carte de la commune.</center>
+Fichier:92078-Villeneuve-la-Garenne-Sols.png|<center>Occupation des sols</center>
+</gallery>
+
+=== Géologie et relief ===
+La superficie de la commune est de {{nobr|320 hectares}} ; l'altitude varie entre de {{unité/2|22|à=31|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>.
+
+Comme l'ensemble de la [[presqu’île de Gennevilliers]], la plaine est sablonneuse et plate. Située dans le lit majeur de la Seine, pendant des millénaires celle-ci a déposé dans ce méandre une épaisse couche de galets, graviers, et sables. L'essor des constructions en béton de ciment durant le {{s-|XX}}, très consommatrice de ces granulats, trouva dans cette plaine alluvionnaire, non bâtie et au cœur de l'agglomération parisienne, un gisement de matériaux idéal. Les carrières se multiplièrent rapidement et au fur et à mesure de l'exploitation les parties fouillées étaient remblayées. Les tombereaux tirés par des chevaux, puis rapidement des norias de camions automobiles, déversaient des gravats qui venaient parfois de loin (de Paris mais également de banlieues très éloignées), pendant que d'autres partaient livrer les chantiers de construction.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |titre=Zonages climatiques en France métropolitaine. |url=http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html |site=pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}.</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|12.2| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.4| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|640 mm}}, avec {{Unité|10.2|jours}} de précipitations en janvier et {{Unité|7.5|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Bonneuil-en-France]] à {{Unité|8|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Villeneuve-la-Garenne,Hauts-de-Seine/bonneuil-en-france,Val-d'Oise |titre=Orthodromie entre Villeneuve-la-Garenne et Bonneuil-en-France |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|12.1| °C }} et le cumul annuel moyen de précipitations est de {{Unité|616.3|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_95088001.pdf|titre= Station Météo-France « Le Bourget » (commune de Bonneuil-en-France) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_95088001.pdf|titre= Station Météo-France « Le Bourget » (commune de Bonneuil-en-France) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}.</ref>.
+
+=== Voies de communication et transports ===
+==== Infrastructures de transport ====
+Villeneuve-la-Garenne est située à proximité immédiate de deux axes autoroutiers majeurs de l'ouest francilien : l'[[Autoroute française A86|autoroute A86]], qui longe le sud de la commune, et l'[[Autoroute française A15|autoroute A15]], accessible à l'ouest du territoire communal.
+
+La [[Seine]] constitue par ailleurs la limite orientale de la commune et participe à la structuration de son territoire.
+
+==== Transports en commun ====
+[[Fichier:Station Mairie Villeneuve Garenne Tramway IdF Ligne 1 - Villeneuve-la-Garenne (FR92) - 2023-04-05 - 2.jpg|vignette|Station ''Mairie de Villeneuve-la-Garenne'' de la ligne 1 du tramway.]]
+Villeneuve-la-Garenne ne dispose pas de gare ferroviaire sur son territoire, mais bénéficie de la proximité de plusieurs pôles de transport majeurs. La commune se situe à proximité de la [[ligne C du RER d'Île-de-France|ligne C du RER]] via la [[gare de Gennevilliers]], ainsi que de la [[ligne D du RER d'Île-de-France|ligne D du RER]] à la [[gare de Saint-Denis]].
+
+La commune est également desservie par la [[ligne 1 du tramway d'Île-de-France|ligne 1 du tramway]], depuis son prolongement jusqu'au terminus ''[[Les Courtilles (métro de Paris)|Les Courtilles - Asnières-Gennevilliers]]'', en correspondance avec la [[ligne 13 du métro de Paris]]. Trois arrêts sont situés sur le territoire communal : ''Mairie de Villeneuve-la-Garenne'', ''La Noue'' et ''Chemin des Reniers''.
+
+Enfin, la desserte locale et intercommunale est complétée par plusieurs lignes du [[réseau de bus Boucles Nord de Seine]] (137 et 177), une ligne du [[réseau de bus Plaine Saint-Denis]] (261) ainsi que par une ligne du réseau nocturne [[Noctilien]] (N51).
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Villeneuve-la-Garenne est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|92078|villeneuve-la-garenne|Villeneuve-la-Garenne}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+L’[[Institut national de la statistique et des études économiques|Insee]] découpe la commune en dix [[îlots regroupés pour l'information statistique]]<ref>
+{{Lien web
+|url=http://www.insee.fr/fr/methodes/zonages/iris/cartes/carte_iris_92078.pdf
+|titre=Plan d'assemblage Grands Quartiers - IRIS 2000 – Villeneuve-la-Garenne
+|site=le site de l'[[Insee]]
+|consulté le= 28 février 2011
+}}.</ref>.
+
+=== Logement ===
+{{Section à sourcer|date=juin 2015}}
+La ville a connu un accroissement rapide de sa population à la suite des constructions massives de logements sociaux sur de grandes parcelles privées à la suite de l'[[s:Appel de l'abbé Pierre|appel de l'abbé Pierre]] en [[1954]] et au retour des [[rapatriés d'Algérie]] en [[1962]]<ref>{{Article
+|auteur=Jean-Marc Herald
+|titre=Villeneuve-la-Garenne a quadruplé sa population en neuf ans, mais attend des transports
+|périodique=Le Monde |lien périodique=Le Monde |date=8 mai 1968
+|sous-titre=Aux quarante maisons de 1764 ont succédé des immeubles de sept à quinze étages, des équipements sportifs sociaux et culturels. Aujourd'hui, la population s'élève à plus de 27 000 habitants. Au cours des neuf dernières années elle a quadruplé (7 200 en 1959)
+|url texte=https://www.lemonde.fr/archives/article/1968/05/08/villeneuve-la-garenne-a-quadruple-sa-population-en-neuf-ans-mais-attend-des-transports_2504018_1819218.html#owRVssf7CHx3GpJ2.99
+|consulté le=10 juin 2015
+}}.</ref> et en raison de présence de [[bidonville]]s dans les années 1960<ref>{{Article
+|auteur=Jean Benoit
+|titre="Ici, les casseurs construisent..."
+|périodique=Le Monde |lien périodique=Le Monde |date=25 mai 1970
+|url texte=http://abonnes.lemonde.fr/archives/article/1970/05/25/ici-les-casseurs-construisent_2665565_1819218.html
+|consulté le=10 juin 2015
+}}.</ref>{{,}}<ref>{{Article
+|auteur=Jean-Pierre Clerc
+|titre=Un bulldozer à la Fosse-aux-Astres
+|périodique=Le Monde |lien périodique=Le Monde |date=13 novembre 1970
+|url texte=http://abonnes.lemonde.fr/archives/article/1970/11/13/un-bulldozer-a-la-fosse-aux-astres_2657355_1819218.html
+|consulté le=10 juin 2015
+}}.</ref>.
+
+Le taux de [[Logement social en France|logements sociaux]] s'élève à 54,5 %, mais {{Pourquoi|il faut ajouter les logements non conventionnés}} de l'[[OGIF]] (Caravelle) et de la SEM de Villeneuve-la-Garenne (quartier Jean-Moulin) ce qui correspond donc à un taux de 72 %.
+* ''La Caravelle''<ref>{{Article
+|auteur=FCD
+|titre=Dix ans pour faire peau neuve
+|périodique=Villeneuve Infos |mois=octobre |année=2005 |numéro=51
+|pages=22-23
+|url texte=http://www.villeneuve92.com/fileadmin/user_upload/Pdf/decouvrir/dossiers_documentaires/AC092078_Villeneuve_Infos_200510_61_Carav.pdf
+|consulté le=10 juin 2015
+}}.</ref>, quartier comptant {{nombre|6000|habitants}} pour {{nombre|1850|logements}}. Un immeuble a eu la réputation d'être « la plus grande barre d'Europe » (ce qui était faux), mais la réhabilitation entreprise par [[Roland Castro (architecte)|Roland Castro]] a introduit des coupures urbaines à travers le quartier.
+* ''La Seine-Sablière'', quartier comptant {{nombre|4400|habitants}} pour {{nombre|1660|logements}}. Il fait l'objet actuellement d'une réhabilitation, entreprise dans le cadre du [[Grand projet de ville]]. Depuis 2015, il est réuni avec La Caravelle dans un [[Quartier prioritaire de la politique de la ville|grand quartier prioritaire]] dénommé « Aire 2029 »<ref>[https://sig.ville.gouv.fr/Territoire/QP092019 Quartier Prioritaire : AIRE 2029] sur ''sig.ville.gouv.fr''</ref>.
+Ces deux quartiers concentrent la moitié de la population villéno-garennoise.
+* Le nouveau quartier ''Villerenne'' a permis d'accueillir {{formatnum:3000}} nouveaux habitants.
+* La ''Banane'' ou ''Résidence Coopération et Famille'', bâtie en 1958 située dans un quartier des années 1960 en réhabilitation<ref>[http://www.leparisien.fr/villeneuve-la-garenne-92390/villeneuve-la-garenne-la-nouvelle-banane-un-palace-pour-les-habitants-01-10-2017-7299465.php Villeneuve-la-Garenne : la nouvelle Banane, un « palace » pour les habitants]</ref>.
+
+=== Projets d'aménagements ===
+En 2012, les principaux projets d'aménagement sont relatifs<ref>{{Lien web |titre=Grands projets |url=https://web.archive.org/web/20130620194857/http://www.villeneuve92.com:80/centre-commercial-de-la-bongarde,14914,fr.html |site=villeneuve92.com via [[Internet Archive]] |consulté le=22 novembre 2012 |archive-date=20 juin 2013}}.</ref> :
+* au centre commercial régional ''[[Qwartz (centre commercial)|Qwartz]]'', qui a ouvert ses portes le {{date|9 avril 2014}} ;
+* à l'extension de l'hôpital Nord 92, achevée en fin d'année 2013 ;
+* à la rénovation des quartiers sud ;
+* à la rénovation du square Jean-Moulin.
+
+== Toponymie ==
+[[Fichier:Panneau Michelin Entrée Villeneuve Garenne Boulevard Charles Gaulle - Villeneuve-la-Garenne (FR92) - 2024-04-04 - 3.jpg|vignette|Panneau à l'entrée de la commune.]]
+Le lieu est attesté sous la forme ''{{Langue|la|texte=apud Villam novam}}'' en 1183 par le toponymiste [[Ernest Nègre]]<ref>[[Ernest Nègre]], ''Toponymie générale de la France: Tome 3, Formations dialectales (suite) et françaises : étymologie de {{formatnum:35000}} noms de lieux'', {{VIe}} partie, {{p.|1427}}, Librairie Droz, 1990, 480{{nb p.}}.</ref>.
+
+== Histoire ==
+=== Origines ===
+À l’origine Villeneuve-la-Garenne est un [[hameau]] de pêcheurs qui s’étendait sur un kilomètre le long de la [[Seine]] (de part et d’autre de l’actuel pont de [[l'Île-Saint-Denis]]). Son nom apparaît déjà sur la [[carte de Cassini]] du {{s-|XVIII}} et sur les plans de la [[Bataille de Paris (1814)|bataille]] qui conduisit à la capitulation de [[Napoléon Ier|Napoléon]] en 1814.
+
+Ce quartier de [[Gennevilliers]] se développe, à partir de 1844, assez vite, avec la construction de deux ponts suspendus.
+
+Celui situé au centre du bourg dans le prolongement de l’avenue de [[Gennevilliers]] ([[Avenue de Verdun (Villeneuve-la-Garenne)|avenue de Verdun]] actuellement) est conçu par [[Marc Seguin]]. Il permet, depuis cette date, de relier Villeneuve d’abord à l’agglomération de [[Saint-Denis (Seine-Saint-Denis)|Saint-Denis]] (en traversant [[l'Île-Saint-Denis]]), puis à [[Paris]] puisque deux ans plus tard le [[Compagnie des chemins de fer du Nord|chemin de fer du Nord]] reliant [[Paris]] à [[Saint-Denis (Seine-Saint-Denis)|Saint-Denis]] est construit.
+
+Toutefois les habitants passent le pont moyennant un [[octroi]]. Ce pont suspendu utilisé jusqu’au début du {{s-|XX}} a inspiré beaucoup de peintres, notamment [[Alfred Sisley]].
+
+Lors de la [[guerre franco-allemande de 1870]], il existe à Villeneuve une batterie, une petite [[Redoute (militaire)|redoute]] qui n'a jamais été totalement terminée. Elle était située face à [[Épinay-sur-Seine]], actuellement avenue de la Redoute.
+
+Pendant la [[répression de janvier et février 1894]], la police y effectue des perquisitions visant les [[Anarchisme|anarchistes]] qui y résident, sans réel succès<ref name=":22">{{Article|langue=fr|titre=Les anarchistes|périodique=La Dépêche|pages=2|date=3 janvier 1894}}</ref>{{,}}<ref name=":4">{{Article|langue=fr|titre=Deux mille perquisitions|périodique=L'Estafette|pages=2|date=2 janvier 1894}}</ref>{{,}}<ref name=":3">{{Article|titre=Une série générale de perquisitions : résultat négatif des recherches|périodique=L'Éclair|date=3 janvier 1894}}</ref>.
+
+En 1903, un nouveau pont plus large (où il est interdit de trotter), remplace le pont suspendu. Cette modernisation contribue au développement du hameau.
+<gallery widths="200" heights="180">
+Fichier:Stanislas Lépine (1835-1892) - The Seine at La Garenne Saint-Denis - WA1937.77 - Ashmolean Museum.jpg|<center>''La Seine à La Garenne [[Saint-Denis (Seine-Saint-Denis)|Saint-Denis]]''<br>[[Stanislas Lépine]], vers 1870 <br>[[Ashmolean Museum]], [[Oxford]].</center>
+Fichier:'Drying Nets', oil on canvas painting by Alfred Sisley, 1872, Kimbell Art Museum.jpg|<center>''[[Pêcheurs étendant leurs filets]]'' par [[Alfred Sisley]], 1872, [[musée d'art Kimbell]].</center>
+Fichier:Alfred Sisley 008.jpg|<center>''[[Le pont de Villeneuve-la-Garenne]]'' 1872 par [[Alfred Sisley]], [[Metropolitan Museum of Art]].</center>
+Fichier:Alfred Sisley 023.jpg|<center>''[[Villeneuve-la-Garenne (Sisley)]]'' 1872 par [[Alfred Sisley]], [[Musée de l'Ermitage]].</center>
+</gallery>
+
+Le canotage, les guinguettes, cafés-restaurants et autres débits de boissons se multiplient (les 100 Kilos, la Belle Gabrielle, la Tête d’argent, la Tête d’or, le Cadran solaire, au picolo d’Auvergne...). En 1920, il y en a une trentaine environ. Les habitations du hameau sont, pour l’essentiel, concentrées le long des quais et de l’avenue de Gennevilliers ([[Avenue de Verdun (Villeneuve-la-Garenne)|avenue de Verdun]] actuelle) où de superbes maisons sont construites.
+
+Le bilan des [[Crue de la Seine de 1910|inondations de 1910]] est catastrophique. Malgré les digues, l’eau atteint {{unité|1.20|m}} dans beaucoup d’endroits. Les cultures sont ravagées, les maisons s’écroulent, beaucoup d’animaux périssent noyés. Dans le hameau de Villeneuve, on est vite obligé d’entrer dans les maisons par les fenêtres du {{1er|étage}} car le rez-de-chaussée est impraticable. Dès le {{date|21 janvier}}, les avenues de [[Gennevilliers]] (avenue de [[Bataille de Verdun (1916)|Verdun]]) et d’[[Asnières-sur-Seine|Asnières]] ([[Boulevard Gallieni (Gennevilliers et Villeneuve-La-Garenne)|boulevard Gallieni]]) sont submergées. Le {{date|26 janvier}}, les écoles sont évacuées. Dans la nuit du 27 au {{date|28 janvier}}, les digues sont submergées. Les familles les plus touchées sont évacuées en barques ou en embarcations de fortune. Le {{date|29 janvier}} l’inondation est générale. C’est seulement début février que la décrue s’amorce, mais il faudra plusieurs semaines pour nettoyer les boues et déblayer les rues des amas de ferrailles et de détritus de toutes sortes.
+
+=== Les premières écoles ===
+[[Fichier:Gymnase bois de Villeneuve-la-Garenne.jpg|vignette|Gymnase du collège Edouard-Manet, 2011.]]
+À l'exception d'une petite école privée installée en 1853, avant 1888, les écoles sont situées à {{unité|3|km}}, à [[Gennevilliers]] dont Villeneuve fait partie. Mais cette année-là, un groupe scolaire public voit le jour (dans l'actuelle rue des Anciennes-Écoles). La population augmentant, en 1910, le groupe scolaire s'agrandit et une école de garçons est construite. Dans les [[années 1950]], les bâtiments du groupe scolaire sont aménagés et surélevés pour devenir l'actuel groupe scolaire Édouard-Manet. D'autres établissements d'enseignement primaire et secondaire sont créés au fil du temps.
+
+=== Autonomie du hameau ===
+Après la [[Première Guerre mondiale]], le hameau souhaite devenir autonome. L’éloignement du centre de [[Gennevilliers]] est de plus en plus gênant. La vie économique et sociale s’organise, la population augmente, des entreprises nouvelles s’installent, créant des emplois et l’ouverture de plusieurs commerces. Au moment de la séparation en 1927, on recense 3 boulangeries, 3 boucheries, 1 charcuterie, 1 poissonnerie, 3 laitiers éleveurs, 12 épiciers, des horticulteurs, etc.
+
+Le premier maire de Villeneuve est M. Homère Robert.
+
+=== Histoire industrielle ===
+Les premiers chantiers navals sont les établissements Rasschaert fondés en [[1880]].
+* 1881, l'usine « Homberger et Allard », fabricant des articles pour meunerie, s'installe rue de la Fabrique (rue Dupont-du-Chambon). Elle a ses bureaux et son magasin à [[Paris]], 27-29 rue de Viarmes où l’on peut trouver tout le nécessaire pour la [[minoterie]].
+* 1891, le laboratoire de produits chimiques et pharmaceutiques « Pointet » s’installe rue de la Fabrique (rue Dupont-du-Chambon).
+* 1893, l’usine Pointet est agrandie et transférée à l’angle de l’avenue de [[Gennevilliers]] (avenue de [[Bataille de Verdun (1916)|Verdun]]) et du chemin des Reniers (avenue [[Jean Jaurès|Jean-Jaurès]]) et devient Pointet-Girard. Cette usine fabriquait des sels d'iode et de bismuth quinine. Au même endroit s'est implantée plus tard l’entreprise [[Rhône-Poulenc]].
+* 1898, les chantiers Van Den Bosch s'installent.
+* au début du {{s-|XX}}, Villeneuve est le fief des laboratoires ; Naline s'installe rue du Chemin-Vert, et devient établissements Mouneyrat (nom du médecin qui a mis au point plusieurs traitements, contre la [[syphilis]] et le [[paludisme]] entre autres). Ce laboratoire de pointe effectuait des recherches notamment sur l'hectine dérivé de l'[[arsenic]].
+* 1903, la construction automobile est en plein essor ; [[Charles Petiet]]  alors jeune ingénieur, crée la société des [[Ariès (automobiles)|automobiles Ariès]], nommée ainsi en raison de la force et de l’agilité du bélier. Son usine est située quai d’[[Argenteuil (Val-d'Oise)|Argenteuil]] (quai Sisley). Dès [[1906]], les usines fournissent des [[Bus à impériale|autobus londoniens]] à étage, des [[Transport à New York|taxis à New York]], des véhicules pour l’aéronautique [[Russie|russe]], des automotrices pour les chemins de fer. Elles alimentent des compagnies de transports dans le monde entier, sans oublier l’armée française. [[Charles Petiet]] participe à de nombreux concours automobiles. Plutôt que de s’affirmer dans le domaine sportif, [[Charles Petiet]] impose ses [[Ariès (automobiles)|modèles]] par leur qualité et leur robustesse et se spécialise dans les véhicules utilitaires avec des carrosseries adaptées à différentes activités (transport de voyageurs, livraison, armée, etc.). En [[1913]], l’[[Ariès R6]] mis à l’épreuve d’endurance est primé, il servira lors de la [[Première Guerre mondiale|Grande Guerre]]. Après la [[Première Guerre mondiale|guerre]], Ariès s'installe à [[Courbevoie]] où il subsiste jusqu’en 1938. Le "lycée de l'automobile", installé à Villeneuve-la-Garenne depuis 1972 (il était auparavant à Puteaux, sous le nom de "collège de la carrosserie"), prend le nom de [[lycée Charles Petiet|lycée Charles-Petiet]] en 1994.
+* 1905 : installation de la Société d’éclairage, chauffage et force motrice (ECFM) entre l'[[ancienne gare de Gennevilliers]] et la route départementale 9 (boulevard Dequevauvilliers sur la commune de [[Gennevilliers]] qui devient boulevard Charles-de-Gaulle sur la commune de Villeneuve-la-Garenne)<ref>{{Lien web |titre=Ville de Villeneuve-la-Garenne |url=http://www.villeneuve92.com/index.php?cmpref=3931&lang=fr&module=media&action=Display |site=villeneuve92.com |consulté le=22-04-2023}}.</ref>. Cette [[usine à gaz]] est alors l’une des plus puissantes d’Europe. Elle emploie dès le début environ {{nombre|2000|ouvriers}}. Rapidement son emprise s'étend jusqu'au bord de [[Seine]], le long de l'avenue Marcel-Paul et jusqu'au pont d'[[Épinay-sur-Seine]], la D 9 traversant le site. Elle occupe au plus fort {{nobr|58 hectares}} et possède un réseau ferré de {{unité|24|km}}. En 1929, la dissidence d'un hameau pour former la commune de Villeneuve-la-Garenne place la limite communale à l'intérieur de l'usine. Les squelettes métalliques des quatre immenses gazomètres à toit coulissant (dont deux de {{unité|225000|m|3}}), qui marquent pendant plusieurs décennies le paysage industriel de la zone en étant visibles de très loin, se retrouvent sur la nouvelle commune et les fours sur l'amputée. En [[1945]], la société est nationalisée puis transférée à [[Gaz de France]] l'année suivante. Mais le [[gisement de gaz de Lacq]], découvert en 1951, arrive dans les années 1960 par [[gazoduc]]s. GDF décide alors l'arrêt de la production en 1961<ref>http://olegk.free.fr/flux/Flux51/pdffl51/09courbe5183-88.pdf</ref> et l'usine commence rapidement à être démantelée. Dès la fin des années 1960, la partie nord du site commence à être occupée par de nouvelles entreprises. Au milieu des années 1970 le site est une friche industrielle où table rase a été faite. En 2015 le site n'est toujours pas entièrement réoccupé. À l'emplacement des 4 [[gazomètre]]s se trouvent aujourd'hui 2 entrepôts (celui d'un transporteur international et celui d'un groupe de la grande distribution).
+* 1919, c'est Walter Van Praet qui s'établit pour le compte des Chantiers navals franco-belges. En 1923, il acquiert un nouvel atelier situé quai d’[[Argenteuil (Val-d'Oise)|Argenteuil]] (quai [[Alfred Sisley|Sisley]]).
+* 1924, l’entreprise Davum (Dépôt et agence de vente de produits sidérurgiques) jusque-là installée à [[Paris]], va remplacer les établissements Salmon fondés en 1918. Installés le long de la [[Seine]] ([[quai du Moulin-de-Cage]]), les entrepôts couvrent environ {{unité|40000|m|2}}, abritant pour la vente de produits sidérurgiques, feuilles d’acier, tôles, feuillards, profilés, grillages, etc. Deux kilomètres de voies ferrées et trente-cinq mètres d’appontements faisaient de cette compagnie (qui existe encore) l’un des plus gros employeurs de la commune. Elle est bombardée le {{date|22|juin|1944}} et subit des gros dégâts.
+* 1926, les établissements « Georges Losfeld » (successeur depuis 1921 de la société franco-américaine de literie) sis boulevard d’[[Asnières-sur-Seine|Asnières]] (boulevard [[Joseph Gallieni|Gallieni]]) mettent au point un matelas en [[kapok]], duvet végétal léger qui sert à remplir les coussins et brassières de sauvetage. Ces matelas font l’objet de tests originaux sur l’eau.
+
+== Politique et administration ==
+[[Fichier:Mairie de Villeneuve-la-Garenne.JPG|vignette|La mairie.]]
+La commune a été créée en 1929, par détachement de celle de [[Gennevilliers]]<ref name="Cassini"/>{{,}}<ref name="LP22082018">{{Article
+|auteur1=Carole Sterlé
+|titre=Les 81 ans de Villeneuve-la-Garenne
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=22/8/2000
+|lire en ligne=http://www.leparisien.fr/hauts-de-seine/les-81-ans-de-villeneuve-la-garenne-22-08-2000-2001579631.php
+|consulté le=16 janvier 2019
+}}.</ref>.
+
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°}}64-707 du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°}}162 du 12 juillet 1964, {{p.}}6204–6209, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du département de la [[Seine (département)|Seine]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département des [[Hauts-de-Seine]] et son [[arrondissement de Nanterre]] après un transfert administratif effectif au {{date|1|janvier|1968}}. Pour l'élection des députés, la commune fait partie depuis 1968 de la [[première circonscription des Hauts-de-Seine]].
+
+La commune, a sa création, dépendait du [[canton d'Asnières-sur-Seine]]. Lors de la mise en place du département des Hauts-de-Seine, elle devient en 1967 le [[chef-lieu]] du [[canton de Villeneuve-la-Garenne]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], elle est désormais rattachée au [[canton de Gennevilliers]].
+
+=== Intercommunalité ===
+La ville n'était membre d'aucune intercommunalité à fiscalité propre jusqu'en 2016.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Boucle Nord de Seine]]<ref name="Périmètre">{{Légifrance|base=JORF|numéro=  RDFB1519862D|texte= Décret n° 2015-1658 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Gennevilliers}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|établissement public territorial Boucle Nord de Seine}}
+
+=== Tendances politiques et résultats ===
+{{article connexe|Élections municipales de 2014 dans les Hauts-de-Seine}}
+{{...}}
+Lors du second tour des [[Élections municipales de 2020 dans les Hauts-de-Seine|élections municipales de 2020]], où le maire sortant Alain Bortolameolli (LR) {{Incise|qui avait remplacé en cours de mandat Alain-Bernard Boulanger, maire depuis 20 ans}} ne se représentait pas, la liste conduite par Pascal Pelain ([[Union des démocrates et indépendants|UDI]]-[[LREM]] soutenue par le maire sortant a obtenu 49,11 % des suffrages exprimés, devançant largement les listes menées par Abdel Ait-Omar (SE, 38,56 %) et par Gabriel Massou (PCF, 12,32 %)<ref>{{Article  |auteur1=O. B.
+|titre=Municipales à Villeneuve-la-Garenne : Pascal Pelain transforme l’essai
+ |sous-titre=Arrivé en tête le 15 mars, le candidat UDI-LREM a nettement devancé ses deux concurrents au second tour, ce dimanche, avec 49,11 % des voix. Deuxième, Abdel Ait-Omar ne renonce pas, cependant
+ |périodique=[[Le Parisien]], édition des Hauts-de-Seine  |date=29/6/2020
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/municipales-a-villeneuve-la-garenne-pascal-pelain-transforme-l-essai-29-06-2020-8343882.php|consulté le=7/7/2020 }}.</ref>.
+
+Plusieurs membres de la liste « Villeneuve ville d'avenir » dirigée par Abdel Aït Omar (SE) forment un recours contre ces résultats, alléguant des manœuvres et pressions visant à altérer l'issue et la sincérité du scrutin. Le [[tribunal administratif (France)|tribunal administratif]] de Cergy a rejeté ces griefs le {{Date|4 mars 2021}}, confirmant les résultats des municipales 2020<ref>{{Article  |auteur1=D. L. 
+|titre=Municipales à Villeneuve-la-Garenne : l’élection de Pascal Pelain confirmée
+ |sous-titre=Le tribunal administratif a rejeté le recours porté par 18 membres de la liste « Villeneuve ville d’avenir »
+ |périodique=[[Le Parisien]] |date=5/3/2021
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/municipales-a-villeneuve-la-garenne-l-election-de-pascal-pelain-confirmee-05-03-2021-8427327.php
+|consulté le=8/3/2021 }}.</ref>.
+{{article connexe|Élections municipales de 2020 dans les Hauts-de-Seine}}
+
+=== Administration municipale ===
+Le nombre d'habitants de la commune étant compris entre {{formatnum:20000}} et {{formatnum:30000}}, le [[Élection municipale en France#Nombre et élection des conseillers municipaux|nombre de membres du conseil municipal]] est de 35 conseillers dont le maire, conformément à la législation en vigueur<ref>{{Légifrance|base=CGCT|numéro=L2121-2|texte=art L. 2121-2 du code général des collectivités territoriales}}.</ref>{{,}}<ref>35 dont le maire, et non pas de 34 comme l'indique le site de la mairie
+{{Lien web
+|url=http://www.villeneuve92.com/vos-elus,15336,fr.html
+|titre=Liste des conseillers municipaux
+|site=le site de la mairie de Villeneuve-la-Garenne
+|consulté le=22 novembre 2012
+|brisé le = 2024-02-15}}.</ref>.
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs depuis la création de la commune en 1929<ref>{{Lien web |titre=Les maires de Villeneuve-la-Garenne |url=http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=1386 |site=francegenweb.org |consulté le=20 août 2014}}.</ref>{{,}}<ref>{{pdf}} [https://www.villeneuve92.com/fileadmin/user_upload/Pdf/decouvrir/dossiers_documentaires/Dossier_doc_AnciensMaires_VLG.pdf Dossier documentaire : Les anciens maires], sur ''villeneuve92.com''</ref> |Charte= commune}}
+{{Élu |Début= 17 mai 1929<ref name="LP22082018"/> |Fin= 17 mai 1934 |Identité= Homère Robert<br><small>(1873-1934)</small> |Parti= |Qualité= Industriel<br>[[Canton d'Asnières-sur-Seine|Conseiller général d'Asnières-sur-Seine]] <small>(1929 → 1934)</small><br><small>Décédé en fonction</small>}}
+{{Élu |Début= 1934 |Fin= mai 1935 |Identité= Edmond-Achille Rarchaert<br><small>(1880-1943)</small> |Parti=  |Qualité= Dirigeant d'un chantier naval}}
+{{Élu |Début= mai 1935 |Fin= 4 mai 1945 |Identité= Fernand Schwartz<br><small>(1894-1975)</small> |Parti=  |Qualité= Résistant}}
+{{Élu |Début= 4 mai 1945 |Fin= octobre 1947 |Identité= Gaston Deleurence<ref>{{Lien web |titre=Notice DELEURENCE Gaston par Daniel Grason, version mise en ligne le 14 novembre 2022, dernière modification le 14 novembre 2022 |url=https://maitron.fr/spip.php?article22031 |site=maitron.fr |consulté le=}}.</ref><br><small>(1904-1981)</small> |Parti= [[Parti communiste français|PCF]] |Qualité=Ajusteur}}
+{{Élu |Début= octobre 1947 |Fin= mai 1953 |Identité= Lucien George<ref>{{Lien web |titre=Notice GEORGE Lucien, Edmond, version mise en ligne le 30 juin 2008, dernière modification le 28 octobre 2022 |url=https://maitron.fr/spip.php?article4290 |site=maitron.fr |consulté le=}}.</ref><br><small>(1890-1955)</small> |Parti= [[Section française de l'Internationale ouvrière|SFIO]] |Qualité=Employé de chemin de fer}}
+{{Élu |Début= mai 1953<ref name="LP22082018"/> |Fin= 6 octobre 1999 |Identité= Roger Prévot<br><small>(1914-1999)</small> |Parti= [[Mouvement républicain populaire|MRP]] <small>puis</small><br/>[[Divers droite|DVD]] <small>puis</small><br/>[[Union pour la démocratie française|UDF]]-[[Centre des démocrates sociaux|CDS]] |Qualité= Ingénieur-conseil retraité, résistant<br/>[[Canton de Villeneuve-la-Garenne|Conseiller général de Villeneuve-la-Garenne]] <small>(1967 → 1999)</small><br/>Vice-président du conseil général{{Quand}}<br/>Membre du [[conseil régional d'Île-de-France|conseil régional]] <small>(1976 → 1982 et 1985 → 1986)</small><br/>Membre du [[Conseil de l'Europe]]<ref>{{Article
+|auteur=Jean-Pierre Bourcier
+|titre=Les chausse-trappes de la prime au sortant
+|périodique=Les Échos |lien périodique=Les Échos |date=15 mai 1995
+|url texte=https://www.lesechos.fr/15/05/1995/LesEchos/16898-121-ECH_les-chausse-trappes-de-la-prime-au-sortant.htm
+|consulté le=10 juin 2015
+}}.</ref><br/><small>Décédé en fonction</small>}}
+
+{{Élu |Début= 17 octobre 1999 |Fin= 21 février 2019<ref>{{Article
+|auteur1=Olivier Bureau
+|titre=Alain-Bernard Boulanger, le maire de Villeneuve-la-Garenne, démissionne
+|sous-titre=Après 20 ans à la tête de la ville, Alain-Bernard Boulanger (LR) a annoncé qu’il quittait la mairie ce mardi soir à l’occasion de sa cérémonie des vœux aux personnalités
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=15/1/2019
+|lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/alain-bernard-boulanger-le-maire-de-villeneuve-la-garenne-demissionne-15-01-2019-7989474.php
+|consulté le=16 janvier 2019
+}} {{Citation|À 75 ans, il met ainsi un point final à 48 années de mandats municipal et départemental, dont vingt à la tête de la commune (...) La suite est réglée comme du papier à musique. Il adressera sa lettre de démission au préfet le 31 janvier. Si aucun imprévu ne vient gripper la procédure, un conseil municipal se tiendra le 21 février (...) Alain-Bernard Boulanger n’a pas intronisé de dauphin surprise. Ce sera donc son premier adjoint (LR) Alain Bortolameolli. C’est une évolution logique mais aussi une tradition : en 1999, Alain-Bernard Boulanger était le premier adjoint de l’UDF Roger Prévot, lui-même premier adjoint de Lucien Georges avant de devenir maire en 1953}}.</ref> |Identité=Alain-Bernard Boulanger<ref>{{Lien web
+|format=pdf
+|url=www.ville.gouv.fr/IMG/pdf/Alain_Bernard_BOULANGER-2.pdf
+|titre=Alain-Bernard Boulanger
+|éditeur=Ministère de la Ville
+|consulté le=19 janvier 2017}}.</ref>{{,}}<ref>Réélu pour le mandat 2014-2020 : {{Article
+|auteur=Olivier Bureau
+|titre=Municipales : à Villeneuve-la-Garenne, Alain-Bernard Boulanger vise encore le premier tour
+|périodique=Le Parisien, édition des Hauts-de-Seine |lien périodique=Le Parisien |date=3/2/2014
+|url texte=http://www.leparisien.fr/espace-premium/hauts-de-seine-92/alain-bernard-boulanger-vise-encore-le-premier-tour-03-02-2014-3553343.php
+|consulté le=19 janvier 2017
+}} {{Citation|Élu depuis 1971, maire depuis 1999, Alain-Bernard Boulanger n’a jamais disputé un second tour lors d’une élection municipale. Expert comptable, « il est un homme calme, poli, cultivé, prudent ». Un maire de droite qui règne pourtant sur une ville de gauche : aux élections nationales le PS y est largement majoritaire et en 2007 puis 2012, Royal puis Hollande y ont très largement devancé Sarkozy}}.</ref> |Parti= [[Divers droite|DVD]] <small>puis</small><br/> [[Union pour un mouvement populaire|UMP]] → [[Les Républicains|LR]] |Qualité=Expert comptable<br/>[[Canton de Villeneuve-la-Garenne|Conseiller général de Villeneuve-la-Garenne]] <small>(1999 → 2015)</small><br/>Vice-président du conseil général <small>(2011 → 2015)</small><br/>Président de l'[[Établissement public territorial Boucle Nord de Seine|EPT Boucle Nord de Seine]] <small>(2017 → 2017)</small><br/><small>Démissionnaire</small>}}
+
+{{Élu |Début= 21 février 2019<ref>{{Article |auteur1=Olivier Bureau
+|titre=Villeneuve-la-Garenne : le nouveau maire s’appelle Alain Bortolameolli
+ |sous-titre=Le premier adjoint d’Alain-Bernard Boulanger, maire (LR) démissionnaire, a été élu avec 19 voix contre 12 à son adversaire, Pascal Pelain (UDI)
+ |périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=21/2/2019
+ |lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/villeneuve-la-garenne-le-nouveau-maire-s-appelle-alain-bortolameolli-21-02-2019-8017521.php|consulté le=22 février 2019}} {{Citation|Alain-Bernard Boulanger est revenu brièvement sur les raisons médicales qui l’ont obligé à démissionner en cours de mandat. « Mais je reste conseiller municipal, je reste le chef de la majorité et je reste président de la société d’économie mixte », a-t-il prévenu}}.</ref> 
+|Fin= 5 juillet 2020<ref>{{Article |auteur1=Olivier Bureau
+|titre=Municipales à Villeneuve-la-Garenne : la défection du maire sème la zizanie
+ |sous-titre=Stupeur à Villeneuve-la-Garenne. Le maire sortant Alain Bortolameolli a annoncé qu’il ne se représente pas. Et en mars, il soutiendra son ancien rival centriste, Pascal Pelain.
+ |périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=24/2/2020
+ |lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/municipales-a-villeneuve-la-garenne-la-defection-du-maire-seme-la-zizanie-24-02-2020-8266221.php|consulté le=25 février 2020 }} {{Citation|A trois jours de la date limite du dépôt des listes, Alain Bortolameolli, maire (LR) de Villeneuve-la-Garenne, a annoncé, ce lundi, en début d'après-midi, qu'il n'était pas candidat aux municipales. Dans la foulée, il a officialisé son soutien à Pascal Pelain (UDI) (...) Le candidat de la gauche, Gabriel Massou (PCF), n'en revient pas. « On est en pleine combinazione!, se scandalise-t-il. Boulanger fait élire Bortolameolli maire contre Pelain, puis le largue et maintenant, Bortolameolli rejoint quelqu'un qui a dit pis que pendre sur son compte pendant un an}}.</ref>
+|Identité= Alain Bortolameolli |Parti= [[Les Républicains|LR]] |Qualité=Dirigeant de société<br/>Vice-président de l'[[Établissement public territorial Boucle Nord de Seine|EPT Boucle Nord de Seine]] <small>( ? → 2020)</small> }}
+
+{{Élu actuel |Début= 5 juillet 2020<ref>{{Article
+ |auteurs=Olivier Bureau et David Livois
+|titre=Villeneuve-la-Garenne : un marathonien en mairie
+ |sous-titre=Sans surprise, Pascal Pelain a été élu maire ce dimanche
+ |périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=5/7/2020
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/villeneuve-la-garenne-un-marathonien-en-mairie-05-07-2020-8347635.php
+|consulté le=8/3/2021 }} {{Citation|Actif dans le milieu associatif, encarté à l'UDI, il met un pied puis deux en politique en 2007 quand le maire de l'époque Alain-Bernard Boulanger (UMP) lui propose de rejoindre son équipe. « J'ai accepté. J'avais l'idée de me rendre utile au plus grand nombre, de rendre ce que l'on m'a donné », assure-t-il. Maire adjoint dès son premier mandat, à la vie des quartiers entre 2008 et 2014, il prend du galon et en 2014 récupère le logement, la vie associative et la démocratie locale}}.</ref>{{,}}<ref>{{Article  |auteurs=Olivier Bureau et David Livois
+|titre=Villeneuve-la-Garenne : un marathonien en mairie
+ |sous-titre=Sans surprise, Pascal Pelain a été élu maire ce dimanche
+ |périodique=[[Le Parisien]], édition des Hauts-de-Seine  |date=5/7/2020
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/villeneuve-la-garenne-un-marathonien-en-mairie-05-07-2020-8347635.php
+|consulté le=7/7/2020 }}.</ref>
+ |Fin= |Identité=Pascal Pelain |Parti=[[Union des démocrates et indépendants|UDI]] |Qualité= [[Liste des conseillers régionaux des Hauts-de-Seine|Conseiller régional d'Ile-de-France]] <small>(2021 → )</small><br>Vice-président de l'[[Établissement public territorial Boucle Nord de Seine|EPT Boucle Nord de Seine]] <small>(2020 → )</small> |Date à jour= 9 avril 2026}}
+{{ÉluFin }}
+
+=== Politique environnementale ===
+{{...}}
+
+=== Démocratie participative ===
+La commune a mis en place un [[conseil municipal des enfants de France|conseil municipal des jeunes]]<ref>{{Lien web |titre=Conseil municipal des jeunes |url=https://web.archive.org/web/20130624064624/http://www.villeneuve92.com:80/conseil-municipal-des-jeunes,38864,fr.html |site=villeneuve92.com via [[Internet Archive]] |consulté le=22 novembre 2012 |archive-date=24 juin 2013}}.</ref>.
+
+=== Jumelages ===
+Au {{date|1 janvier 2010}}, Villeneuve-la-Garenne est [[Jumelage|jumelée]] avec :
+* {{Jumelage|Hof-sur-Saale|ville=Hof-sur-Saale|Allemagne|année= 1980}}<ref name="JUMEL">{{Lien web|url=http://www.villeneuve92.com/decouvrir/carte-didentite/jumelage/#_|titre=Jumelage|site=villeneuve92.com|consulté le= 13 août 2017}}.</ref>.
+
+== Population et société ==
+=== Démographie ===
+Les habitants de la commune [[gentilé|sont appelés]] les ''Villénogarennois''<ref>
+{{Lien web
+|url=http://www.villeneuve92.com/naissance-d-une-ville-neuve,2715,fr.html
+|titre=Naissance d'une ville neuve
+|site=le site de la mairie de Villeneuve-la-Garenne
+|consulté le=22 novembre 2012
+|brisé le = 2024-02-15}}.</ref>.
+
+==== Évolution démographique ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+La population de la commune est relativement jeune. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 56,3 %, soit au-dessus de la moyenne départementale (52,9 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 13,7 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92078#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|12568|hommes}} pour {{Unité|13453|femmes}}, soit un taux de 51,70 % de femmes, inférieur au taux départemental (52,28 %)<ref name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92078#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref name="POP T4 C" />
+ |d-ref=<ref name="POP T4 D" />
+ |h80=3.3 |f80=3.9
+ |h65=9.2 |f65=10.8
+ |h55=10.0 |f55=10.5
+ |h40=20.1 |f40=19.5
+ |h25=18.5 |f25=20.3
+ |h15=15.6 |f15=13.1
+ |h00=23.4 |f00=21.9
+}}
+
+=== Enseignement ===
+==== Établissements scolaires ====
+La ville administre sept [[école maternelle en France|écoles maternelles]] et six [[école élémentaire en France|écoles élémentaires]] communales<ref>
+{{Lien web
+ |url = http://www.education.gouv.fr/pid24302/annuaire-resultat-recherche.html?ecole=1&lycee_name=&localisation=1&ville_name=villeneuve-la-garenne
+ |titre = Hauts-de-Seine (92), Villeneuve-la-Garenne, écoles
+ |site = le site du ministère de l'éducation nationale
+|consulté le= 22 novembre 2012
+|brisé le = 2024-02-15}}.</ref>
+Le département gère deux [[collège en France|collèges]] (collège Edouard-Manet et collège Georges-Pompidou)<ref>
+{{Lien web
+ |url = http://www.education.gouv.fr/pid24302/annuaire-resultat-recherche.html?college=2&lycee_name=&localisation=1&ville_name=villeneuve-la-garenne
+ |titre = Hauts-de-Seine (92), Villeneuve-la-Garenne, collèges
+ |site = le site du ministère de l'éducation nationale
+|consulté le= 22 novembre 2012
+|brisé le = 2024-02-15}}.</ref> et la région [[Île-de-France]] deux [[lycée en France|lycées]] ([[lycée Charles Petiet|lycée Charles-Petiet]] et lycée Michel-Ange)<ref>
+{{Lien web
+ |url = http://www.education.gouv.fr/pid24302/annuaire-resultat-recherche.html?lycee=3&lycee_name=&localisation=1&ville_name=villeneuve-la-garenne
+ |titre = Hauts-de-Seine (92), Villeneuve-la-Garenne, lycées
+ |site = le site du ministère de l'éducation nationale
+|consulté le= 22 novembre 2012
+|brisé le = 2024-02-15}}.</ref>.
+
+=== Manifestations culturelles et festivités ===
+{{...}}
+
+=== Santé ===
+L'hôpital Nord 92 est situé sur le territoire de la commune<ref>
+{{Lien web
+|url=http://www.villeneuve92.com/etablissements-de-sante,79572,fr.html
+|titre=Établissements de santé
+|site=le site de la mairie de Villeneuve-la-Garenne
+|consulté le=22 novembre 2012
+|brisé le = 2024-02-15}}.</ref>.
+
+=== Sports ===
+La commune met à disposition de nombreux équipements sportifs, dont un bassin olympique de {{unité|50|mètres}} avec 6 couloirs<ref>
+{{Lien web
+|url=http://www.villeneuve92.com/piscine-municipale,82400,fr.html
+|titre=La piscine municipale
+|site=le site de la mairie de Villeneuve-la-Garenne
+|consulté le=22 novembre 2012
+|brisé le = 2024-02-15}}.</ref>.
+=== Médias ===
+{{...}}
+
+=== Cultes ===
+Les Villénogarennois disposent de lieux de culte [[Catholicisme|catholique]], [[Islam|musulman]] et d'un lieu de culte juif.
+
+==== Culte catholique ====
+[[Fichier:Villeneuve-la-Garenne - Église.jpg |vignette|Église Saint-Joseph.]]
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+Jusqu'en 1966, Villeneuve-la-Garenne dépendait du [[diocèse de Paris]]. Elle est ensuite rattachée au [[diocèse de Nanterre]] lors de la création de ce dernier.
+
+Depuis {{date|janvier 2010}}, la commune de Villeneuve-la-Garenne fait partie du doyenné de la Boucle-Nord, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010
+|titre=Carte des doyennés janvier 2010
+ |site = le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+}}.</ref>.
+
+Au sein de ce doyenné, le lieu de culte catholique est l'[[église Saint-Joseph de Villeneuve-la-Garenne|église Saint-Joseph]]<ref>
+{{Lien web
+|url=http://paroisse.vlg.free.fr/
+|titre=Page d'accueil
+ |site = le site de la paroisse Saint-Joseph
+|consulté le=18 septembre 2011
+}}.</ref> qui relève de la [[paroisse]] Saint-Joseph<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/-Les-paroisses-#155
+|titre=Liste des paroisses des Hauts-de-Seine
+ |site = le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+}}.</ref>. Cette dernière est fondée le {{date|2 avril 1930}} par le cardinal [[Jean Verdier (cardinal)|Jean Verdier]] archevêque de Paris.
+
+==== Culte musulman ====
+L'association d'unification islamique de Villeneuve-la-Garenne administre une [[Mosquée de Villeneuve-la-Garenne|mosquée]]<ref>
+{{Lien web
+|url=http://www.guidemusulman.com/mosquee/390/92390-mosquee-a-villeneuve-la-garenne
+|titre=le site de l'annuaire musulman
+|consulté le=22 novembre 2012
+}}.</ref>, il existe par ailleurs une autre mosquée à Villeneuve-la-Garenne<ref>
+{{Lien web
+|url=http://www.guidemusulman.com/mosquee/389/92390-mosquee-a-villeneuve-la-garenne
+|titre=le site de l'annuaire musulman
+|consulté le=22 novembre 2012
+}}.</ref>.
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+En 2010, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de {{euro|32984}}, ce qui plaçait Villeneuve-la-Garenne au {{formatnum:9215}}{{e}} rang parmi les {{formatnum:31525}} communes de plus de 39 ménages en métropole<ref>
+{{Lien web
+|url=http://www.insee.fr/fr/ppp/bases-de-donnees/donnees-detaillees/structure-distrib-revenus/structure-distrib-revenus-2010/structure-distrib-revenus-com-2010.zip
+|titre=Fichier RFDM2010COM : Revenus fiscaux localisés des ménages - Année 2010
+|site=le site de l'Insee
+|consulté le= 22 novembre 2012.
+}}.</ref>.
+
+=== Emploi ===
+{{...}}
+
+=== Entreprises et commerces ===
+{{...}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+==== Monuments officiellement inventoriés ====
+La commune comprend de nombreux monuments répertoriés à l'[[inventaire général du patrimoine culturel|inventaire général du patrimoine culturel de la France]] (8 maisons, un jardin, le lotissement concerté dit Impasse Legendre, l'[[église Saint-Joseph de Villeneuve-la-Garenne|église paroissiale Saint-Joseph]], l'école primaire et maternelle dite groupe scolaire Gallieni actuellement groupe scolaire Édouard-Manet, un immeuble, le [[parc des Chanteraines]], un jardin en terrasse, l'usine de produits pharmaceutiques dite laboratoires Mouneyrat, un lotissement concerté, l'usine de produits chimiques dite laboratoires Pointet puis Pointet-Girard puis Rhône-Poulenc, la promenade des Chanteraines, l'usine de construction navale dite chantiers navals Vandenbossche et Rachaert, le pont routier dit pont de l'Ile-Saint-Denis, un groupe de maisons et immeubles)<ref>{{Base Mérimée|champ=INSEE|92078|Villeneuve-la-Garenne}}.</ref>.
+
+==== Autres monuments et lieux ====
+[[Fichier:Cimetière Ancien - Villeneuve-la-Garenne (FR92) - 2026-11-28 - 6.jpg|vignette|Ancien cimetière.]]
+* [[Chemin de fer des Chanteraines]]
+* [[Fosse aquatique de Villeneuve-la-Garenne]]
+* Hôtel particulier de {{Mlle}} Dupont de Chambon, construit au {{s-|XIX}}.
+* Actuelle École de Musique, construite au {{s-|XIX}}.
+* Bar des 100 Kilos : Le café-hôtel-restaurant des 100 Kilos était situé sur l’avenue de [[Gennevilliers]] (actuellement avenue de [[Verdun (Meuse)|Verdun]]) et rue Dupont-du-Chambon. C’était le nom d’une association créée en [[1885]] par le propriétaire du café monsieur Bernard Judas. L’adhésion à l’association était réservée aux personnes pesant un minimum de {{nobr|100 kilogrammes}}. Il existe encore un café portant le même nom mais situé sur le trottoir opposé (place [[André Malraux|André-Malraux]]).
+* L'[[Ancien cimetière de Villeneuve-la-Garenne|ancien cimetière]] et le [[Nouveau cimetière de Villeneuve-la-Garenne|nouveau cimetière]].
+
+=== Patrimoine culturel ===
+* Centre chorégraphique municipal Marie-Louise-Prévot
+* Bibliothèque municipale Aimé-Cesaire
+* École de musique
+* Cinéma André-Malraux
+* "L'Arbre de vie" - Mur-pignon céramique (Abinun)<ref>{{Article|langue=Francais|auteur1=|titre=L' avenir de villeneuve-la-garenne|périodique=Bulletin Municipal|date=31 Mars 1980|lire en ligne=|pages=couverture photo et dernière page texte d' Abinun}}.</ref>{{,}}<ref>{{Article|langue=Francais|auteur1=|titre=Villeneuve d' abord|périodique=Bulletin Municipal|date=1983|lire en ligne=|pages=33}}.</ref>{{,}}<ref>{{Lien web|titre=Google Maps|url=https://www.google.fr/maps/place/Restaurant+Dilok/@48.9353698,2.3320811,3a,75y,90t/data=!3m8!1e2!3m6!1s-ksdWge4i5m0%2FWMwjfhPk1aI%2FAAAAAAAAAA8%2F59hndWi_40InhIh-oBQB_JwfB4X0u040QCLIB!2e4!3e12!6s%2F%2Flh4.googleusercontent.com%2F-ksdWge4i5m0%2FWMwjfhPk1aI%2FAAAAAAAAAA8%2F59hndWi_40InhIh-oBQB_JwfB4X0u040QCLIB%2Fs294-k-no%2F!7i822!8i1191!4m12!1m6!3m5!1s0x0:0x3ad41615c629bf81!2sRestaurant+Dilok!8m2!3d48.9352184!4d2.332174!3m4!1s0x0:0x3ad41615c629bf81!8m2!3d48.9352184!4d2.332174!6m1!1e1|site=Google Maps|date=|consulté le=2017-03-17}}.</ref>
+* [[Megarama Villeneuve-la-Garenne|Cinéma Megarama]]
+* Centre culturel Max-Juclier
+* Maison des Jeunes et de la Culture
+* Le Nouveau Monde
+* Espace Pierre-Brossolette
+* [[Les Petits Bouffons de Paris]]
+
+=== Villeneuve-la-Garenne dans les arts ===
+[[Fichier:1879 Morisot Boote auf der Seine anagoria.jpg|vignette|[[Berthe Morisot]] : ''Bateaux sur la Seine'', 1879, [[Musée Wallraf Richartz]].]]
+La ville constitue le sujet de plusieurs tableaux d'[[Alfred Sisley]] :
+*''Le Pont à Villeneuve-la-Garenne'', 1872<ref>[http://www.metmuseum.org/collection/the-collection-online/search/437680?rpp=30&pg=1&ft=sisley&pos=1 Notice du tableau] sur le site du Metropolitan Museum of arts, New-York</ref> ;
+*''La petite ville Villeneuve-la-Garenne à la Seine'', 1872<ref>Musée Pouckine, Moscou</ref>.
+
+[[Berthe Morisot]] a également représenté le [[Pont de l'île Saint-Denis|pont de Villeneuve-la-Garenne]] en 1879.
+
+=== Personnalités liées à la commune ===
+* [[Alfred Sisley]] (1829-1899), peintre britannique du mouvement impressionniste, a séjourné plusieurs fois à Villeneuve.
+* Élisabeth Dupont du Chambon (?-1909), artiste lyrique, militante pour une commune indépendante. La maison qu'elle habitait sera la première mairie de Villeneuve.
+* [[Philippe Cattiau]] (1892-1962), escrimeur, ancien maire-adjoint.
+* [[Thierry Le Portier]], dresseur de fauves, a basé ses activités à Villeneuve-la-Garenne.
+* Jacques Abinun (1940), plasticien, a vécu à Villeneuve-la-Garenne<ref>{{Lien web|langue=fr-FR|titre=Jacques Abinun|url=http://www.abinun.com|site=abinun.com|date=|consulté le=2017-03-17}}.</ref>.
+* [[Jean-Pierre Savelli]] (1949), chanteur, auteur, compositeur, habitant de Villeneuve-la-Garenne.
+* [[Claudine Lebègue]] (1956), auteure-compositrice-interprète et comédienne est née et a grandi à Villeneuve-la-Garenne.
+* [[Didier Wampas]] (1962), chanteur du groupe [[Les Wampas]], qui "a grandi à Villeneuve-la-Garenne dans une famille communiste"<ref>{{Lien web|titre = La double vie de Didier Wampas|url = http://www.leparisien.fr/loisirs-et-spectacles/la-double-vie-de-didier-wampas-09-03-2006-2006805741.php|consulté le=2015-09-24}}.</ref>.
+* [[Thomas Sotto]] (1973), journaliste et animateur de radio et télévision a passé son enfance à Villeneuve-la-Garenne.
+* [[Christophe Botti]] (1974), auteur, scénariste et metteur en scène, est né et a grandi à Villeneuve-la-Garenne
+* [[William Gallas]] (1977), footballeur, a grandi à Villeneuve-la-Garenne.
+*[[Shirley Elliot]] (1988-), judokate, est née à Villeneuve-la-Garenne.
+*[[Soolking]] (1989), chanteur algérien basé à Villeneuve-la-Garenne depuis son installation en France.
+*[[Guizmo (rappeur)|Guizmo]] (1991), rappeur ex-membre de L'Entourage.
+*[[Heuss l'Enfoiré]] (1992), rappeur franco-algérien, a grandi à Villeneuve-la-Garenne.
+* [[Romain Habran]] (1994), footballeur français, est né à Villeneuve-la-Garenne.
+
+=== Héraldique, logotype et devise ===
+{{Article détaillé|Armorial des communes des Hauts-de-Seine}}
+{{Blason-ville-fr
+| img1=Blason ville fr Villeneuve-la-Garenne (Hauts-de-Seine).svg
+| l1=100px
+| legende1= Armes de Villeneuve-la-Garenne
+| texte= Les armes peuvent se [[blasonnement|blasonner]] ainsi :
+'' D'azur à la barque à l'antique d'argent naviguant sur une rivière du même mouvant de la pointe, au chef cousu de [[gueules]] chargé d'une arbalète en pal, accostée de deux dauphins, celui de dextre contourné, le tout d'argent.''
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Villeneuve-la-Garenne| commons titre= Villeneuve-la-Garenne | | wiktionary= Villeneuve-la-Garenne}}
+=== Bibliographie ===
+* Des grands projets pour remodeler la ville, ''Habitat et société'', (2002-03) {{numéro}}25, le quartier de la Caravelle {{p.|24-47}}.
+* Collectif, ''Villeneuve-la-Garenne, images du passé'', Les Amis de Villeneuve-la-Garenne, ville de Villeneuve-la-Garenne, 1985.
+* Marie-Charlotte Delmas-Prévot, ''Villeneuve-la-Garenne d'hier et d'aujourd'hui'', ville de Villeneuve-la-Garenne, 1985.
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes des Hauts-de-Seine]]
+* [[Parc des Chanteraines]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+{{Clr}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|Hauts-de-Seine|communes de France}}
+
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Villeneuve-la-Garenne| ]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de la Seine]]
+[[Catégorie:Commune desservie par le tramway d'Île-de-France]]
+[[Catégorie:Commune sur la Seine]]

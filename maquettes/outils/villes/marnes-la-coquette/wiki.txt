@@ -1,0 +1,513 @@
+{{Voir paronymes|Marne|Coquette}}
+{{Infobox Commune de France
+ | nom                         = Marnes-la-Coquette
+ | image                       = Marnes-la-Coquette mairie.jpg
+ | légende                     = La façade de la mairie.
+ | blason                      = Blason ville fr Marnes-la-Coquette (Hauts-de-Seine).svg
+ | légende blason              = #Héraldique, logotype et devise
+ | drapeau                     = 
+ | légende drapeau = 
+ | taille drapeau              = 70
+ | région                      = [[Île-de-France]]
+ | département                 = [[Hauts-de-Seine]]
+ | arrondissement              = [[Arrondissement de Boulogne-Billancourt|Boulogne-Billancourt]]
+ | canton                      = [[Canton de Saint-Cloud]]
+ | circonscription législative = [[Huitième circonscription des Hauts-de-Seine|Huitième circonscription]]
+ | insee                       = 92047
+ | cp                          = 92430
+ | maire                       = Christiane Barody-Weiss
+ | mandat maire                = [[Élections municipales de 2026 dans les Hauts-de-Seine|2026]]-2032
+ | intercomm                   = [[Métropole du Grand Paris]]<br>[[Établissement public territorial Grand Paris Seine Ouest|EPT Grand Paris Seine Ouest]]
+ | latitude                    = 48.8302777778
+ | longitude                   = 2.17722222222
+ | alt mini                    = 105
+ | alt maxi                    = 178
+ | superficie                  = 3.48
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population                  = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                   = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération    = 
+ | gentilé                     = Marnois
+ | géoloc-département          = Hauts-de-Seine/Île-de-France
+ | siteweb                     = [http://www.marnes-la-coquette.fr marnes-la-coquette.fr]
+}}
+
+'''Marnes-la-Coquette''' ([[Aide:Alphabet phonétique international|prononcé]] {{MSAPI|m|a|ʁ|.|n|(|ə|)| l|a| k|o|.|k|ɛ|t̪}} {{Prononciation|Fr-Paris--Marnes-la-Coquette.ogg}}) est une [[commune (France)|commune française]], la moins peuplée des [[Communes des Hauts-de-Seine|communes]] du [[département français|département]] des [[Hauts-de-Seine]] en [[Région française|région]] [[Île-de-France]]. Située à l'ouest de la [[banlieue]] de [[Paris]], entre [[Ville-d'Avray]], le [[parc de Saint-Cloud]] et la [[forêt de Fausses-Reposes]], cette commune très cossue et boisée s'est développée autour du domaine de Villeneuve-l'Étang ayant appartenu à [[Napoléon III]].
+
+== Géographie ==
+=== Localisation ===
+Elle est la commune la moins peuplée des [[Hauts-de-Seine]] avec {{unité|1673|habitants}} et aussi la moins dense avec {{unité|481|habitants/km|2}}.
+
+{{Carte communes limitrophes|zoom=11|largeur=500|hauteur=400}}
+
+=== Géologie et relief ===
+La superficie de la commune est de {{unité|348|hectares}} ; l'altitude varie de {{unité|105|à=178|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>.
+
+La commune se trouve entre deux collines boisées : d'un côté la forêt de Fausses-Reposes, de l'autre le coteau portant le parc de Saint-Cloud. Une partie du sol est [[Marne (géologie)|marneux]], d'où le nom. C'est l'une des communes les plus boisées de la région parisienne.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155 |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.1| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.1| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|673 mm}}, avec {{Unité|11|jours}} de précipitations en janvier et {{Unité|7.9|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Toussus-le-Noble]] à {{Unité|10|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Marnes-la-Coquette,Hauts-de-Seine/toussus-le-noble,Yvelines |titre=Orthodromie entre Marnes-la-Coquette et Toussus-le-Noble |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.5| °C }} et le cumul annuel moyen de précipitations est de {{Unité|677.0|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}</ref>.
+
+=== Voies de communication et transports ===
+==== Voies routières ====
+Marnes-la-Coquette est traversée par l'[[Autoroute A13 (France)|autoroute A13]] (dite autoroute de l'Ouest), accessible depuis la commune par la sortie {{sortie|5}}. La section concernée a été achevée en 1941 et ouverte à la circulation en 1946. Cette infrastructure constitue depuis les années 1930 une coupure majeure du territoire communal, parallèle à la [[Ligne de Saint-Cloud à Saint-Nom-la-Bretèche - Forêt-de-Marly|ligne ferroviaire de Saint-Cloud à Saint-Nom-la-Bretèche]].
+
+Le bourg est desservi par la RD 907 (ex-[[Route nationale 307]]), qui emprunte notamment les anciennes rues de Vaucresson, du Domaine-de-la-Marche et de Garches. L'accès à la commune s'effectue également depuis la commune voisine de Garches, à hauteur de l'[[hôpital Raymond-Poincaré]] (ancien hospice Brézin), par la RD 407 (ancienne [[route nationale 307a]] puis N 407), qui suit la rue Yves-Cariou puis la [[rue Georges-et-Xavier-Schlumberger]] et assure une liaison avec la commune voisine de [[Ville-d'Avray]].
+
+Le territoire communal est bordé par le [[parc de Saint-Cloud]] et la [[forêt de Fausses-Reposes]]. À travers cette forêt, la route de l'Impératrice, voie forestière gérée par l'[[Office national des forêts]], relie Marnes-la-Coquette à [[Versailles]] (l'ancienne porte de l'octroi de Versailles dite Porte Verte), en longeant les [[haras de Jardy]].
+
+==== Transports en commun ====
+La commune est desservie :
+* '''Train''' :
+** par la [[ligne L du Transilien]], sur la branche reliant [[gare de Paris-Saint-Lazare|Paris-Saint-Lazare]] à [[gare de Saint-Nom-la-Bretèche - Forêt de Marly|Saint-Nom-la-Bretèche]], via la [[gare de Garches - Marnes-la-Coquette]], située sur le territoire de la commune de Garches ;
+* '''Bus''' :
+** par la ligne 37 (future 6451) du [[réseau de bus Argenteuil - Boucles de Seine]] ;
+** par les lignes de bus 360 et 426 du [[réseau de bus Défense et Saint-Cloud]] ;
+** par les lignes 6210, 6246 et 6284 du [[réseau de bus Grand Versailles]].
+
+==== Chemins piétons et randonnées ====
+Le territoire de Marnes-la-Coquette est traversé par le [[sentier de grande randonnée 1|GR 1]], itinéraire de grande randonnée ceinturant l'agglomération parisienne, reliant [[Saint-Cloud]] à l'est et Vaucresson à l'ouest.
+
+==== Pistes cyclables ====
+{{…}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Marnes-la-Coquette est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407 communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|92047|marnes-la-coquette|Marnes-la-Coquette}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+{| class="wikitable centre"
+|+'''Occupation des sols en 2003'''
+|-----
+! Type d'occupation
+! Pourcentage
+! Superficie<br /> <small>(en hectares)</small>
+|-----
+| align="left" |Espace urbain construit
+| align="right" |32,26 %
+| align="right" |112,16
+|-----
+| align="left" |Espace urbain non construit
+| align="right" |19,68 %
+| align="right" |68,44
+|-----
+| align="left" |Espace rural
+| align="right" |48,06 %
+| align="right" |167,09
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/amfphp/services/visiaurif/scripts/lite.php?idx=681&layer=ficheCommunale&function=drawMos11_2003 Fiche communale d'occupation des sols sur le site de l'Iaurif.] Consulté le 8 septembre 2009.</ref>
+|}
+{{Clr}}
+
+=== Logement ===
+{{…}}
+
+=== Projets d'aménagements ===
+{{…}}
+
+== Toponymie ==
+Le nom de la localité est attesté sous les formes '' Marna'', ''Materna'' en 1626<ref>Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>.
+
+C'est l'empereur [[Napoléon III]] qui, en 1859, autorisa par décret la petite ville de Marnes à prendre le nom de Marnes-la-Coquette. On ne parlait alors que de ''Marnes-lès-Saint-Cloud''. Pendant longtemps en effet, l'endroit dépendit de Saint-Cloud. Tout commença quand [[Odon de Sully]] entreprit de créer un village au milieu d'une forêt qui lui appartenait. Le nom même de ''Marnes'' vient de la [[Marne (géologie)|marne]], roche composée de [[calcaire]] et d'[[argile]] que l'on trouve dans son sous-sol<ref name="DEC48">Jean-Michel Dechambre, ''Découvrir les Hauts-de-Seine'', éditions Horvath, 1980, {{p.}}48.</ref>{{,}}<ref>{{Base Mérimée|IA00051394}}.</ref>.
+
+== Histoire ==
+[[Fichier:Henri BIVA, ca 1905-06, Matin à Villeneuve, Salon 1906 postcard - original painting, oil on canvas, 151.1 x 125.1 cm, private collection.jpeg|vignette|redresse=1.0|left|[[Henri Biva]], vers 1905-1906, ''[[Matin à Villeneuve|Matin à Villeneuve-l’Étang]]'', huile sur toile, {{Dunité|151.1|125.1|cm}}.]]
+{{Article détaillé|Histoire des Hauts-de-Seine|Histoire de l'Île-de-France}}
+
+Au tournant des {{s2-|XVII|XVIII}}, le [[Château de l'Étang (Marnes-la-Coquette)|domaine de l'Étang]] appartient à [[Louis-François-Marie Le Tellier de Barbezieux]], secrétaire d'État du roi [[Louis XIV]], puis à [[Michel Chamillart]], contrôleur général des Finances et secrétaire d'État à la Guerre du même Louis XIV.
+
+À partir de 1710, le [[Château de l'Étang (Marnes-la-Coquette)|château de l'Étang]] est démoli et son domaine, composé notamment du                                         [[Château de la Marche (Marnes-la-Coquette)|château de La Marche]] et de [[Château de Villeneuve-l'Étang|Villeneuve]], est démantelé. Villeneuve deviendra le [[château de Villeneuve-l'Étang]].
+
+[[Fichier:Marnes-la-Coquette - Park.jpg|vignette|redresse=1.0|Le buste de Louis Pasteur, sur la place de la Mairie, dans le square Pasteur, à l'entrée du parc de Saint-Cloud.]]
+
+En [[1852]], [[Napoléon III|Louis Napoléon Bonaparte]], alors président de la République, achète le [[Château de Villeneuve-l'Étang|domaine de Villeneuve-l’Étang]]. Ce domaine avait appartenu au [[Nicolas Jean-de-Dieu Soult|maréchal Soult]] pendant le [[Premier Empire]] puis à la duchesse d'Angoulême, [[Marie-Thérèse de France (1778-1851)|Marie-Thérèse]] dauphine de France, qui porta le titre de comtesse de Marnes. Une fois devenu empereur, il y fait construire le pavillon des [[Escadron des cent-gardes|Cent-Gardes]] destiné à accueillir sa garde rapprochée lorsqu'il réside au [[château de Saint-Cloud]]. En [[1859]]-[[1860]] il fait construire l'[[Église Sainte-Eugénie de Marnes-la-Coquette|église Sainte-Eugénie]]<ref name="mériméepa00125467">{{Base Mérimée|PA00125467}}.</ref>{{,}}<ref name="mériméeia00051399">{{Base Mérimée|IA00051399}}.</ref> au centre du bourg en l'honneur de son épouse [[Eugénie de Montijo|Eugénie]] qui appréciait l'endroit<ref name=" L'Express">« Marnes La Coquette », ''[[L'Express]]'', 28 juin 2007.</ref>.
+
+En [[1878]], le domaine devient public. Le château est détruit dans les années 1880. Le domaine est affecté au ministère de l'Instruction publique et des beaux-arts.
+
+Une partie du domaine est concédée à [[Louis Pasteur]] pour qu'il poursuive ses recherches après sa découverte du vaccin contre la rage. Les expériences nécessitent de nombreux lapins et chiens et l'animalerie [[rue d'Ulm]] est saturée et gêne le voisinage. Pasteur installe alors son laboratoire dans le pavillon des Cent-Gardes. Il envisage d'y installer son [[Institut Pasteur|institut]] mais le succès de sa souscription internationale lui permet d'acquérir un terrain [[rue Dutot]] à Paris et d'y faire construire le site principal et siège de l'Institut Pasteur, inauguré en 1888, celui de Marnes-la-Coquette étant conservé pour une partie des activités.
+
+Villeneuve-l'Étang devient alors une annexe où Pasteur s'installe souvent l'été. Il y meurt le {{date|28|septembre|1895}} à {{heure|16|40}}. Sa chambre y est toujours conservée.
+
+== Politique et administration ==
+=== Rattachements administratifs et électoraux ===
+Jusqu’à la loi du {{date|10 juillet 1964}}<ref>[http://www.legifrance.gouv.fr/texteconsolide/MPEAA.htm Journal Officiel, Loi {{n°|64-707}} du 10 juillet 1964 portant sur la réorganisation de la région parisienne]</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. Le redécoupage des anciens départements de la [[Seine (département)|Seine]] et de [[Seine-et-Oise]] fait que la commune appartient désormais aux [[Hauts-de-Seine]] à la suite d'un transfert administratif effectif le {{date|1|janvier|1968}}, dans l'[[arrondissement de Boulogne-Billancourt]].
+
+La commune était membre, depuis la création du département des [[Hauts-de-Seine]], du [[canton de Chaville]]. Dans le cadre du [[redécoupage cantonal de 2014 en France]], la commune fait désormais partie du [[canton de Saint-Cloud]].
+
+Marnes-la-Coquette relève du [[tribunal de grande instance (France)|tribunal de grande instance]] de [[Nanterre]], du [[Tribunal d'instance (France)|tribunal d'instance]]<ref>
+{{pdf}} {{Lien web
+|url=http://www.ca-versailles.justice.fr/art_pix/listedescommunesetcantonsdeboulognebillancourt.pdf
+|titre=« Tribunal d'instance de Boulogne-Billancourt »
+|site=site de la cour d'appel de Versailles
+|consulté le= 11 septembre 2009
+}}.</ref> ainsi que du tribunal de police de [[Boulogne-Billancourt]]<ref>
+{{Lien web |titre=« Tribunal de Boulogne-Billancourt » |url=http://www.ca-versailles.justice.fr/index.php?rubrique=10868&ssrubrique=10943 |site=site de la cour d'appel de Versailles |date=27 mai 2008 |consulté le=11 septembre 2009}}.</ref>.
+
+Enfin, Marnes-la-Coquette se situe dans la zone d'intervention du commissariat de Saint-Cloud.
+
+=== Intercommunalité ===
+La commune est devenue membre le {{date|1|1|2014}} de la ''communauté d'agglomération Grand Paris Seine Ouest''.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Grand Paris Seine Ouest]], qui succède à la communauté d'agglomération éponyme<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1516952D|texte= Décret n° 2015-1656 du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Meudon}} sur [[Légifrance]].</ref>.
+
+La commune est également membre du [[syndicat mixte des Coteaux et du Val de Seine]].
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Seine Ouest{{!}}Grand Paris Seine Ouest}}
+
+=== Tendances politiques et résultats ===
+Au [[référendum]] sur le [[Résultats du référendum français du 29 mai 2005 sur la Constitution européenne|traité constitutionnel pour l’Europe]] du {{date|29|mai|2005}}, les Marnois ont très majoritairement voté pour la Constitution européenne, avec 82,04 % de oui contre 17,96 % de non avec un taux d’abstention de 22 % (France entière : non à 54,67 % - oui à 45,33 %)<ref>
+{{lien web
+|url=http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/rf2005/011/092/92047.html
+|titre=« Scrutin du 29 mai 2005 (sur la constitution européenne) - Marnes-la-Coquette »
+|site=site du ministère de l'Intérieur
+ |consulté le =10 septembre 2009
+}}.</ref>.
+
+À l’[[élection présidentielle française de 2007]]<ref name="pres2007">
+{{Lien web |titre=Résultats électoraux du premier tour et du second tour |url=http://elections.lefigaro.fr/resultats/elections-presidentielles-2007/2eme-tour/hauts-de-seine/92430/marnes-la-coquette/ |site=journal [[Le Figaro]] |consulté le=10 septembre 2009}}.</ref>, le premier tour a vu arriver en tête [[Nicolas Sarkozy]] avec 59,33 % soit {{nombre|566|voix}}, suivi de [[François Bayrou]] avec 16,88 % soit {{nombre|161|voix}}, puis de [[Ségolène Royal]] avec 12,37 % soit {{nombre|118|voix}}, et enfin de [[Jean-Marie Le Pen]] avec 5,03 % soit {{nombre|48|voix}}, aucun autre candidat ne dépassant le seuil des 5 %. Au second tour, les électeurs ont voté à 79,10 % soit {{nombre|742|voix}} pour Nicolas Sarkozy contre 20,90 % soit {{nombre|196|voix}} pour Ségolène Royal, résultat beaucoup plus tranché que la moyenne nationale<ref>
+{{Lien web
+|url=http://www.interieur.gouv.fr/sections/a_votre_service/resultats-elections/PR2007/FE.html
+|titre=Résultats électoraux indexés
+|site=ministère de l'intérieur
+|consulté le= 22 novembre 2008
+}}.</ref> qui fut, au second tour, de 53,06 % pour Nicolas Sarkozy et 46,94 % pour Ségolène Royal. Pour cette élection présidentielle, le taux de participation a été très élevé. On compte {{nombre|1054|inscrits}} sur les listes électorales marnoises, 90,99 % soit {{nombre|959|voix}} ont participé aux votes, le taux d’abstention fut de 9,01 % soit {{nombre|95|voix}}, 2,19 % soit {{nombre|21|voix}} ont effectué un vote blanc ou nul et enfin 97,81 % soit {{nombre|938|voix}} se sont exprimées<ref name="pres2007"/>.
+
+{{Article connexe|Élections municipales de 2020 dans les Hauts-de-Seine}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs<ref>{{Lien web |titre=Les Maires de Marnes-la-Coquette |url=https://www.marnes-la-coquette.fr/un-patrimoine-a-explorer/le-patrimoine-historique/les-maires-de-marnes/ |site=marnes-la-coquette.fr |date=12 mai 2021 |consulté le=3 février 2022}}.</ref>|Charte=commune}}
+{{Élu |Début= 1790 |Fin= 1792 |Identité= {{M.}} Defer |Parti=  |Qualité= }}
+
+{{Élu |Début= 1792 |Fin= 1794 |Identité= [[Simon-Nicolas-Henri Linguet]]<br><small>(1736-1794)</small> |Parti=  |Qualité= [[Avocat (métier)|Avocat]], [[Écrivain|homme de lettres]] et [[propriétaire terrien]]}}
+{{Élu |Début= 1794 |Fin= 1800 |Identité= {{M.}} Domain |Parti=  |Qualité= }}
+{{Élu |Début= 1800 |Fin= 1802 |Identité= {{M.}} Carrié Saint Clément |Parti=  |Qualité= }}
+{{Élu |Début= 1802 |Fin= 1811 |Identité= {{M.}} Brionne |Parti=  |Qualité= }}
+{{Élu |Début= 1811 |Fin= 1811 |Identité= {{M.}} Desbrieux |Parti=  |Qualité= }}
+{{Élu |Début= 1811 |Fin= 1823 |Identité= {{M.}} Laurent |Parti=  |Qualité= }}
+
+{{Élu |Début= 1823 |Fin= 1827 |Identité= Auguste-François d'Allemagne |Parti=  |Qualité= Brodeur du roi}}
+{{Élu |Début= 1827 |Fin= 1834 |Identité= {{M.}} Mazeleyre |Parti=  |Qualité= }}
+{{Élu |Début= 1834 |Fin= 1844 |Identité= {{M.}} Collignon |Parti=  |Qualité= }}
+{{Élu |Début= 1844 |Fin= 1845 |Identité= {{M.}} Pihan |Parti=  |Qualité= }}
+{{Élu |Début= 1845 |Fin= 1848 |Identité= A.-R. d'Allemagne |Parti=  |Qualité= }}
+{{Élu |Début= 1848 |Fin= 1870 |Identité= {{M.}} Dubois |Parti=  |Qualité= }}
+{{Élu |Début= 1870 |Fin= 1875 |Identité= {{M.}} Pannier |Parti=  |Qualité= }}
+{{Élu |Début= 1875 |Fin= 1878 |Identité= {{M.}} Laubanie |Parti=  |Qualité= }}
+{{Élu |Début= 1878 |Fin= 1884 |Identité= {{M.}} Auburtin |Parti=  |Qualité= }}
+{{Élu |Début= 1884 |Fin= 1885 |Identité= [[Henri Duparc (compositeur)|Henri Fouques-Duparc]]<ref>{{Lien web |titre=Henri Duparc |url=http://www.marnes-la-coquette.fr/la-decouverte-de-notre-village/ils-ont-vecus-marnes/henri-duparc/ |série=Ils ont vécu à Marnes |site=marnes-la-coquette.fr |consulté le=19 mai 2016 |brisé le=24 novembre 2023 |archive-url=https://web.archive.org/web/20170912043728/http://www.marnes-la-coquette.fr:80/la-decouverte-de-notre-village/ils-ont-vecus-marnes/henri-duparc/ |archive-date=12 septembre 2017}}.</ref> |Parti= [[Sans étiquette|SE]] |Qualité= Compositeur de musique}}
+{{Élu |Début= 1885 |Fin= 1908 |Identité= {{M.}} Duparquet |Parti=  |Qualité= }}
+{{Élu |Début= 1908 |Fin= 1945 |Identité= J. Laborderie |Parti=  |Qualité= }}
+{{Élu |Début= 1945 |Fin= 1961 |Identité= Jean Minaud |Parti=  |Qualité= }}
+{{Élu |Début= 1961 |Fin= 1983 |Identité= René Puydebois |Parti=  |Qualité= }}
+{{Élu |Début= 1983 |Fin= mars 2001<ref>{{Article
+|titre= Le scrutin complexe de Marnes
+|périodique= Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 13/3/2001
+|url texte= http://www.leparisien.fr/hauts-de-seine/le-scrutin-complexe-de-marnes-13-03-2001-2002025971.php
+|consulté le= 19 mai 2016
+}}.</ref>{{,}}<ref>{{Article
+|titre= François Boucher serein
+|périodique= Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 17/9/2001
+|url texte= http://www.leparisien.fr/hauts-de-seine/francois-boucher-serein-17-09-2001-2002443592.php
+|consulté le= 19 mai 2016
+}}.</ref> |Identité= François Boucher-Laborderie |Parti= [[Divers droite|DVD]] |Qualité= Banquier retraité}}
+{{Élu actuel |Début= 18 mars 2001<ref>{{Article
+|auteur= Guillaume Doyen
+|titre= Marnes et Vaucresson au féminin Christiane Barody-Weiss à Marnes-la-Coquette
+|périodique= Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 20/3/2001
+|url texte= http://www.leparisien.fr/hauts-de-seine/marnes-et-vaucresson-au-feminin-christiane-barody-weiss-a-marnes-la-coquette-20-03-2001-2002043945.php
+|consulté le= 19 mai 2016
+}}.</ref> |Date à jour= 31 août 2021 |Identité= Christiane Barody-Weiss |Parti= [[Divers droite|DVD]] et [[Union pour un mouvement populaire|UMP]] |Qualité= Directrice de l'université américaine de Paris<br>[[Canton de Chaville|Conseillère générale de Chaville]] <small>(2008 → 2015)</small><br>Députée suppléante <small>(2007<ref>{{Lien web
+|url= http://ump9208.typepad.fr/ump9208/2007/05/christiane_baro.html
+|titre= Christiane Barody-Weiss, suppléante de Jean Jacques Guillet
+|date= 16/5/2007
+|éditeur= Journal de la 8ème
+|consulté le= 19 mai 2016
+}}.</ref> → 2012)</small><br>Vice-présidente de [[Établissement public territorial Grand Paris Seine Ouest|GPSO]] <small>(2014<ref>{{Article
+|titre= Des super-maires à la tête des agglomérations
+|périodique= Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 11/4/2014
+|url texte= http://www.leparisien.fr/espace-premium/hauts-de-seine-92/des-super-maires-a-la-tete-des-agglomerations-11-04-2014-3758475.php
+|consulté le= 19 mai 2016
+}}.</ref> →)</small><br><small>Réélue pour le mandat 2014-2020</small><ref>{{Article
+|titre= La maire de Marnes (SE) candidate à sa succession
+|périodique= Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 7/1/2014
+|url texte= http://www.leparisien.fr/espace-premium/hauts-de-seine-92/la-maire-de-marnes-se-candidate-a-sa-succession-07-01-2014-3468323.php
+|consulté le= 19 mai 2016
+}}.</ref>{{,}}<ref>
+{{Lien web
+ |format=pdf
+|url=http://www.hauts-de-seine.gouv.fr/content/download/7722/59214/file/Maires%20du%2092%20déc.%202015.pdf
+|titre=Liste des maires des Hauts-de-Seine
+ |date=17 décembre 2015
+ |éditeur=le site de la préfecture des Hauts-de-Seine
+|consulté le= 1er février 2015
+}}.</ref>}}
+{{ÉluFin}}
+
+=== Politique environnementale ===
+Depuis {{date+|mars 2016}}, la commune de Marnes-la-Coquette aidée par ses habitants met en place des « éco-relais » : un habitant ayant un intérêt particulier pour l'[[écologie]] et l'[[environnement]], surnommé « eco-relais », est identifié dans chaque quartier de Marnes-la-Coquette et cet habitant se tient à la disposition des autres habitants du quartier pour répondre à leurs questions concernant l'écologie et l'environnement et leur conseillant de se lancer dans le [[tri des déchets]] et dans le [[compostage (biologie)|compostage]] des déchets organiques<ref>{{Lien web|langue=français|titre=Marnes-la-Coquette : des «éco-relais» pour un village plus vert|url=http://www.leparisien.fr/informations/marnes-la-coquette-des-eco-relais-pour-un-village-plus-vert-06-03-2016-5603009.php|site=leparisien.fr|date=6 mars 2016|consulté le=7 mars 2016}}.</ref>.
+
+=== Jumelages ===
+Au {{date|1 janvier 2010}}, la commune de Marnes-la-Coquette n'est [[Jumelage|jumelée]] avec aucune autre commune<ref>{{Lien web |titre=« Atlas français de la coopération décentralisée et des autres actions extérieures » |url=http://www.cncd.fr/frontoffice/bdd-recherche-resultat.asp?searchField=Marnes-la-Coquette&x=78&y=10 |site=le site du ministère des Affaires étrangères |consulté le=14 janvier 2010. |brisé le=9 novembre 2026 |archive-url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.cncd.fr%2Ffrontoffice%2Fbdd-recherche-resultat.asp%3FsearchField%3DMarnes-la-Coquette%26x%3D78%26y%3D10 |archive-date=26 août 2021}}.</ref>.
+
+== Population et société ==
+=== Démographie ===
+Marnes-la-Coquette est la commune la moins peuplée des Hauts-de-Seine mais aussi la moins peuplée de la petite couronne parisienne ([[Coubron]], la ville la moins peuplée de la Seine-Saint-Denis compte 5175 habitants et [[Périgny (Val-de-Marne)|Perrigny]] la plus petite ville du Val-de-Marne compte 2724 habitants)<ref>{{Lien web |auteur1=Olivia Kouassi |titre=Site actu.fr, article "Quelle est la plus petite commune des Hauts-de-Seine ?" |url=https://actu.fr/ile-de-france/vanves_92075/quelle-est-la-plus-petite-commune-des-hauts-de-seine_46073931.html |site=actu.fr |date=2 novembre 2021}}.</ref>{{,}}<ref>[https://sudestavenir.fr/wp-content/uploads/2025/01/Pop_legales_2022.pdf Site sudestavenir.fr, page "Les populations légales de Grand Paris Sud Est Avenir"].</ref>.
+
+==== Évolution démographique ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 44,9 %, soit en dessous de la moyenne départementale (52,9 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 17,8 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92047#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{nobr|851 hommes}} pour {{nobr|901 femmes}}, soit un taux de 51,43 % de femmes, inférieur au taux départemental (52,28 %)<ref name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92047#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref name="POP T4 C" />
+ |d-ref=<ref name="POP T4 D" />
+ |h80=4.6 |f80=4.7
+ |h65=12.3 |f65=14.0
+ |h55=13.2 |f55=13.4
+ |h40=24.2 |f40=23.8
+ |h25=11.1 |f25=13.3
+ |h15=14.3 |f15=12.6
+ |h00=20.3 |f00=18.2
+}}
+
+Une étude de l'INSEE parue en {{date|février 2023}} a montré c'est que la commune d'Île-de-France « où l’on trouve le plus d’entre-soi social », quasi seulement entre riches, très loin de la [[Mixité sociale en France|mixité sociale]]<ref>{{Article |auteur1=Aude Lorriaux |titre=Grand Paris : Le Kremlin-Bicêtre, championne de la mixité sociale |périodique=[[20 Minutes (France)|20 minutes]] |date=15 février 2023 |lire en ligne=https://www.20minutes.fr/paris/4023867-20230215-grand-paris-kremlin-bicetre-championne-mixite-sociale |consulté le=8 avril 2023}}.</ref>.
+
+=== Enseignement ===
+Marnes-la-Coquette est située dans l'[[Académie de Versailles (éducation)|académie de Versailles]].
+==== Établissements scolaires ====
+La ville administre le groupe scolaire Chevalier - la Marche, implanté sur deux sites. Il regroupe les classes [[école maternelle en France|maternelles]] et [[école élémentaire en France|élémentaires]]<ref>{{Lien web |titre=« Les écoles » |url=http://www.marnes-la-coquette.fr/marnes_la_coquette/menu_haut/nos_enfants/les_ecoles |site=site de la ville de Marnes-la-Coquette |consulté le=12 septembre 2009 |brisé le=24 novembre 2023 |archive-url=https://web.archive.org/web/20140724160553/http://www.marnes-la-coquette.fr/marnes_la_coquette/menu_haut/nos_enfants/les_ecoles |archive-date=24 juillet 2014}}.</ref>.
+
+Il n'y a ni [[collège en France|collège]] ni [[lycée en France|lycée]] à Marnes-la-Coquette. Les collégiens sont sectorisés sur le collège Yves-du-Manoir à Vaucresson ou au collège La-Fontaine-du-Roy à [[Ville-d'Avray]]. Pour ce qui est des lycées, la commune est rattachée aux établissements [[Lycée Alexandre-Dumas (Saint-Cloud)|Alexandre-Dumas]] à [[Saint-Cloud]] et Pierre-Corneille à [[La Celle-Saint-Cloud]].
+
+==== Vie universitaire ====
+Il n'y a aucun établissement universitaire au sein de la ville, l'établissement supérieur le plus proche est l'[[université de Versailles-Saint-Quentin-en-Yvelines]] (université de Versailles, [[IUT de Vélizy-Villacoublay]], etc.).
+
+=== Manifestations culturelles et festivités ===
+Traditionnellement, la fête de la Saint-Jean d'été est fêtée au square Pasteur.
+
+=== Santé ===
+{{…}}
+
+=== Sports ===
+Peu de sports sont proposés au sein même de Marnes : football, tennis, marche active, équitation, judo, danse et danse gymnastique.
+
+La commune a signé un accord avec le groupe de tennis et de football Forest Hill.
+
+La plupart des autres sports sont pratiqués à [[Saint-Cloud]], [[Ville-d'Avray]], [[Vaucresson]] et [[Garches]].
+
+=== Médias ===
+{{…}}
+
+=== Cultes ===
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+
+Depuis {{date|janvier 2010}}, la commune de Marnes-la-Coquette fait partie du doyenné des Collines, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>{{Lien web |titre=Carte des doyennés janvier 2010 |url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010 |site=le site du diocèse de Nanterre |consulté le=18 septembre 2011 |brisé le=9 novembre 2026 |archive-url=https://web.archive.org/web/20120219195422/http://catholique-nanterre.cef.fr:80/Carte-des-Doyennes-Janvier-2010 |archive-date=19 février 2012}}.</ref>.
+
+Au sein de ce doyenné, le lieu de culte catholique est l'[[Église Sainte-Eugénie de Marnes-la-Coquette|église Sainte-Eugénie]] qui relève de la [[paroisse]] Sainte-Eugénie<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/-Les-paroisses-#138
+|titre=Liste des paroisses des Hauts-de-Seine
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+}}.</ref>{{,}}<ref name="Paroisses de Marnes la Coquette et Vaucresson">
+{{Lien web
+|url=http://www.catho92-vaucressonmarnes.cef.fr/Accueillir.html
+|titre=Page d'accueil
+ |site =le site des paroisses de Marnes et de Vauvresson
+|consulté le=18 septembre 2011
+}}.</ref>.
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+En 2010, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de {{euro|74029}}, ce qui plaçait Marnes-la-Coquette au {{4e|rang}} des communes les plus riches parmi les {{unité|31525|communes}} de plus de {{unité|39|ménages}} en métropole<ref>
+{{Lien web
+|url=http://www.insee.fr/fr/ppp/bases-de-donnees/donnees-detaillees/structure-distrib-revenus/structure-distrib-revenus-2010/structure-distrib-revenus-com-2010.zip
+|titre=Fichier RFDM2010COM : Revenus fiscaux localisés des ménages - Année 2010
+|site=le site de l'Insee
+|consulté le= 11 novembre 2012
+}}.</ref>.
+
+=== Emploi ===
+{{…}}
+
+=== Entreprises et commerces ===
+* [[La Poste (entreprise française)|La Poste]].
+* Brasserie, restaurant L’Hirondelle.
+* Restaurant La Tête noire.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+La commune comprend de nombreux monuments répertoriés à l'[[inventaire général du patrimoine culturel|inventaire général du patrimoine culturel de la France]]<ref>{{base Mérimée|champ=INSEE|92047|Marnes-la Coquette}}.</ref>.
+
+{| class="wikitable centre"
+|+'''Monuments et sites, inventaire au {{date|31 décembre 2005}}'''
+|-----
+! Intitulé
+! Monument classé
+! Monument inscrit
+|-----
+| align="left" |Église paroissiale Sainte-Eugénie, 1, place de la Mairie
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Mairie, 3, place de la Mairie
+| align="center" |
+| align="center" |x
+|-----
+|-----
+! Intitulé
+! Site classé
+! Site inscrit
+|-----
+| align="left" |Forêt de Fausses-Reposes
+| align="center" |
+| align="center" |x
+|-----
+| align="left" |Domaine de Saint-Cloud avec le parc de Villeneuve-l'Etang
+| align="center" |x
+| align="center" |
+|-----
+|colspan="3" style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>[http://sigr.iau-idf.fr/amfphp/services/visiaurif/requetes/scripts/main.php?layer=communes_fiche&function=site&insee=92047 Fiche communale des sites et monuments sur le site de l'Iaurif.] Consulté le 8 septembre 2009.</ref>
+|}
+{{Clr}}
+
+==== Église Sainte-Eugénie ====
+{{Article détaillé|Église Sainte-Eugénie de Marnes-la-Coquette }}
+[[Fichier:Marnes-la-Coquette - Church.jpg|vignette|redresse=1.0|L'église Sainte-Eugénie.]]
+
+Cette église a été construite en 1859-1860 aux frais de Napoléon III. Elle a été inscrite à l'inventaire des monuments historiques le {{date|21 décembre 1993}}<ref name="mériméepa00125467"/>{{,}}<ref name="mériméeia00051399"/>.
+
+==== Mémorial de l'Escadrille La Fayette ====
+Le [[Mémorial de l'Escadrille La Fayette]] a été inauguré le {{date|4 juillet 1928}}. Érigé en mémoire des aviateurs français et américains, tous volontaires de l'[[Escadrille La Fayette]] engagés durant la [[Première Guerre mondiale]], dont un des As, le major Raoul Gervais Lufbery (1885-1918), comptant 17 victoires homologuées.
+
+Une crypte souterraine contient les restes de la plupart de ces aviateurs tués au combat. Le mémorial se trouve dans le parc jouxtant le musée des applications de la recherche Louis-Pasteur. Ce monument, situé 5, boulevard Raymond-Poincaré, est constitué d'un « arc monumental »<ref>{{Base Mérimée|IA00051397}}.</ref>.
+
+==== Haras de Jardy ====
+[[Fichier:Jardy - Cour des 49.jpg|vignette|redresse=1.0|Le haras de Jardy.]]
+
+Marnes-la-Coquette héberge le plus grand centre équestre de France, le [[haras de Jardy]]<ref>{{Base Mérimée|IA00051648}}.</ref>. Il est la propriété du [[conseil général des Hauts-de-Seine]] et a été créé en 1891 par [[Edmond Blanc]], le plus grand propriétaire-éleveur de chevaux de course de la [[Belle Époque]]. [[Marcel Boussac]] racheta ce haras et perpétua la réputation internationale des chevaux de course issus de cet élevage.
+
+==== Musée des applications de la recherche ====
+Le Musée des applications de la recherche, installé depuis 1986 dans le Pavillon des Cent-Gardes<ref>{{coord|48.837188|2.180563}}.</ref>, retrace la lutte contre les maladies infectieuses à l'aide de photographies, de documents originaux, de matériels venant des collections du musée Pasteur, enrichies d'un don important de la famille de [[Gaston Ramon]]. Le musée est ouvert au public au 3, boulevard Raymond-Poincaré et au 3, avenue Pasteur.
+
+Les bâtiments du domaine sont construits entre 1852 et 1930<ref>{{Base Mérimée|IA00051396}}.</ref>.
+
+==== Mairie ====
+Le bâtiment qui abrite la mairie, construit en 1849 et agrandi en 1888, a été inscrit à l'[[monument historique (France)|inventaire des monuments historiques]] le {{date|21 décembre 1993}}<ref>{{Base Mérimée|PA00125468}}.</ref>{{,}}<ref>{{Base Mérimée|IA00051400}}.</ref>.
+
+==== Château de la Marche ====
+{{Article détaillé|Château de la Marche (Marnes-la-Coquette)}}
+
+Aujourd'hui détruit, le château de La Marche fut, à la fin du {{s-|XVII}} et au début du {{s-|XVIII}}, une composante du [[Château de l'Étang (Marnes-la-Coquette)|domaine de l'Étang]]. Après le démantèlement de ce domaine, en 1710, il a appartenu au financier [[John Law de Lauriston|John Law]] puis à la reine [[Marie-Antoinette d'Autriche|Marie-Antoinette]].
+
+=== Patrimoine social ===
+La commune de Marnes-la-Coquette s'investit en faveur des handicapés. Elle accueille plusieurs infrastructures afin d’accueillir ces personnes. On note La Gentilhommière, située à côté de l'école maternelle ou encore l'ESAT « les Ateliers de la Gentilhommière » à quelques dizaines de mètres. Également, [[La Poste (entreprise française)|La Poste]] de Marnes a été sauvée de la fermeture par l'association Cap devant : « Les {{nombre|1500|habitants}} peuvent de nouveau acheter des timbres, expédier paquets et recommandés dans le nouveau relais postal installé à l’entrée de l’Esat [...] »<ref>{{Lien web|langue=fr|titre=Les travailleurs handicapés sauvent le bureau de Poste de Marnes-la-Coquette - Vidéo dailymotion|url=https://www.dailymotion.com/video/x4yzk6o|site=Dailymotion|consulté le=2019-04-19}}.</ref>.
+
+=== Patrimoine culturel ===
+==== Marnes-la-Coquette et la littérature ====
+L'académicien [[Thierry Maulnier]] a donné sur Marnes-la-Coquette un article où il dit tout son attachement et son admiration pour un cadre aussi authentique : « Marnes est —&nbsp;qui l'ignore dans ce département ?&nbsp;— une sorte de petit miracle, un village du {{S-|XIX}}, un village pour amoureux de [[Raymond Peynet|Peynet]] presque entièrement préservé à moins de deux lieues de promenade de la [[porte de Saint-Cloud]]. Il fut un des lieux de promenade de l'impératrice Eugénie. Les metteurs en scène de cinéma y viennent volontiers pour leurs extérieurs sur l'adorable place centrale, bordée d'une église miniature et d'une mairie jouet. La rue principale est une vraie rue campagnarde que, par le fait, la circulation automobile n'a pas encore réussi à submerger et ne doit pas submerger »<ref name="DEC49">Jean-Michel Dechambre, ''Découvrir les Hauts-de-Seine'', {{opcit}}, {{p.}}49.</ref>.
+
+==== Marnes-la-Coquette et la chanson ====
+C'est à Marnes-la-Coquette qu'habite, de 1952 à 1972, [[Maurice Chevalier]] dans sa très belle propriété La Louque<ref name="DEC49" />. Cette maison présente des jardins remarquables<ref>{{Base Mérimée|IA92000484}}.</ref>.
+
+[[Johnny Hallyday]] et [[Hugues Aufray]] possédaient chacun une villa dans le parc de Marnes<ref name="émir">{{Lien web|langue = français|date = 8 septembre 2015|titre = Marnes-la-Coquette : à vendre, maison d'émir, 100 M€|url = http://www.leparisien.fr/marnes-la-coquette-92430/marnes-la-coquette-a-vendre-maison-d-emir-100-meur-08-09-2015-5073349.php|site = leparisien.fr|consulté le=2 février 2016}}.</ref>{{,}}<ref name="riche">{{Lien web|langue = français|date = |titre = La commune la plus riche en France|url = http://leplus.info/riche-ville|site = leplus.info|consulté le=2 février 2016}}.</ref>{{,}}<ref name="début" />. [[Johnny Hallyday]] s'éteint à La Savannah, sa villa à Marnes-la-Coquette le {{date|5 décembre 2017}}. Pendant plusieurs jours, journalistes et fans s'interposeront devant la porte du parc de Marnes pour célébrer le chanteur, l'accès à la demeure étant interdit. [[Hugues Aufray]] a vendu sa maison pour s'installer à [[Marly-le-Roi]]<ref>{{Lien web |langue=fr |titre=Hugues Aufray : "Je suis un déraciné qui a planté plein de petits arbres en France" - ici |url=https://www.francebleu.fr/culture/musique/hugues-aufray-je-suis-un-deracine-qui-a-plante-plein-de-petits-arbres-en-france-1644415172 |site=ici, le média de la vie locale |date=2022-02-11 |consulté le=2025-11-03}}</ref>.
+
+==== Marnes-la-Coquette et le cinéma ====
+* 1951 : '' [[La Poison ]]'' de [[Sacha Guitry]].
+* 1953 : ''[[Suivez cet homme (film)|Suivez cet homme]]'' de [[Georges Lampin]]. Les deux scènes du début de la fin du film sont tournées à Marnes-la-Coquette : on y voit notamment la gare SNCF et l'école communale.
+* 1980 : ''[[La Boum]]'' de [[Claude Pinoteau]]. Poupette, la grand-mère, se marie à la mairie de Marnes-la-Coquette.
+* 1990 : ''[[Il y a des jours... et des lunes]]'' de [[Claude Lelouch]]. Plusieurs scènes (dont celle qui clôt le film) se passent à Marnes-la-Coquette<ref>http://www.lesfilms13.com/cinema/lelouchaz/lettre-j.htm Il y a des jours et des lunes</ref>.
+* 2017 : ''[[À bras ouverts (film)|À bras ouverts]]'', de [[Philippe de Chauveron]]. Bien qu'aucune scène n'ait été tournée à Marnes-la-Coquette, l'intrigue est censée s'y dérouler.
+
+=== Personnalités liées à la commune ===
+* [[Louis-François-Marie Le Tellier de Barbezieux|Louis François Marie Le Tellier de Barbezieux]], secrétaire d'État du roi [[Louis XIV]], fait construire par l'architecte [[Jacques Hardouin-Mansart de Sagonne]], de 1695 à 1701, le [[Château de l'Étang (Marnes-la-Coquette)|château de l'Étang]], à Marnes-la-Coquette ;
+* [[Michel Chamillart]], ministre des Finances et de la Guerre du roi [[Louis XIV]], succède au [[Louis-François-Marie Le Tellier de Barbezieux|marquis de Barbezieux]] comme propriétaire du [[Château de l'Étang (Marnes-la-Coquette)|château de l'Étang]] et de son domaine ;
+* [[Simon-Nicolas-Henri Linguet]] (1736-1794) habita le château de Marnes-les-Saint-Cloud, et fut maire de la commune en 1791<ref>[https://www.marnes-la-coquette.fr/la-decouverte-de-notre-village/ils-ont-vecu-marnes/simon-nicolas-henri-linguet ''Notice''] sur le site ''Marnes-la-coquette.fr''.</ref>.
+* [[Edme Joachim Bourdois de La Motte]] (1754-1835), médecin, y avait un château.
+* [[Louis de France (1775-1844)|Louis-Antoine de France]] (1775-1844), dernier dauphin de France, porta à partir de 1830 le titre de courtoisie de comte de Marnes, et devint en 1836 prétendant aux trônes de France et de Navarre.
+* [[Marie-Thérèse de France (1778-1851)|Marie-Thérèse de France]] (1778-1851), dernière dauphine de France, épouse du précédent, porta à partir de 1830 le titre de courtoisie de comtesse de Marnes. Elle possédait depuis 1821 le [[château de Villeneuve-l'Étang]], situé à Marnes-la-Coquette.
+* [[Louis Pasteur]] (1822-1895), scientifique, y est mort. Il avait installé son laboratoire de recherche dans le pavillon des Cent-Gardes, au sein de l'ancien domaine impérial de Villeneuve-l'Étang.{{référence nécessaire}}
+* [[Gustave Le Bon]] (1841-1931), médecin, anthropologue, psychologue social, sociologue, y est mort.
+* [[Henri Duparc (compositeur)|Henri Duparc]] (1848-1933), compositeur. Il est élu maire en 1884 mais pour un an seulement, son état de santé ne lui permettant plus de poursuivre sa fonction.
+* [[Paul Lehugeur]] (1854-1933), historien.
+* [[Albert Willemetz]] (1887-1964), librettiste, lyriciste et scénariste. Il y habitait, y est mort et y est inhumé<ref name="cimet"/>.
+* [[Maurice Chevalier]] (1888-1972), chanteur et acteur. Il habitait au parc privé de Marnes ; il est inhumé au cimetière communal<ref name="cimet">{{Lien web|titre=MARNES-LA-COQUETTE (92) : cimetière|url=http://www.landrucimetieres.fr/spip/spip.php?article1619|site=landrucimetieres.fr|date={{date||février|1999}}|consulté le=15 septembre 2009}}.</ref>.
+* [[Dwight David Eisenhower]] (1890-1969), {{34e|président}} des États-Unis d'Amérique. Il a résidé une année au parc privé de Marnes à la « Villa Saint-Pierre »<ref name="riche"/>.
+* [[Jean de Létraz]] (1897-1954), auteur de théâtre, y est inhumé<ref name="cimet"/>.
+* [[Thierry Maulnier]] (1909-1988), journaliste, écrivain de droite, essayiste, critique littéraire et auteur dramatique. Il y est mort et inhumé<ref name="cimet"/> auprès de son épouse Marcelle Tassencourt.
+* [[Porfirio Rubirosa]] (1909-1965), diplomate dominicain et playboy, y est inhumé<ref name="cimet"/>.
+* [[Jean Marais]] (1913-1998), acteur. De 1954 à 1971, il habitait 10 ''bis'', rue Schlumberger où il fit construire sa maison qui existe toujours. Il y hébergea régulièrement son ami, le cinéaste et dramaturge [[Jean Cocteau]] (1889-1963)<ref>Carole Weisweiller et Patrick Renaudot, ''Jean Marais, le bien-aimé'', éditions de La Maule – 2013 {{ISBN|978-2-87623-317-1}}.</ref>.
+* [[Marcelle Tassencourt]] (1914-2001), actrice et metteur en scène, épouse de [[Thierry Maulnier]]. Elle habitait à Marnes.{{référence nécessaire}}
+* [[Danielle Darrieux]] (1917-2017), comédienne, a longtemps vécu dans la maison occupée aujourd'hui par la journaliste [[Tina Kieffer]].{{référence nécessaire}} Elle est inhumée au cimetière communal<ref>[https://www.landrucimetieres.fr/spip/spip.php?article1619]</ref>.
+* [[Pierre Schwed]] (1923-2006), résistant et géostratège. Il a résidé au parc privé de Marnes à la « Villa Saint-Pierre ». Il est inhumé au cimetière communal<ref name="cimet"/>.
+* [[Hugues Aufray]] (1929), auteur-compositeur-interprète et guitariste, y a habité de nombreuses années<ref>Anne-Sophie Beauvais, ''Le Ghetto'', Kero.</ref>{{,}}<ref name="émir"/>{{,}}<ref name="riche"/>.
+* [[Jacques Séguéla]] (1934), publicitaire, y habite<ref name="riche"/>.
+* [[Johnny Hallyday]] (1943-2017), chanteur, possédait une villa (« La Savannah ») au parc privé de Marnes, où il est mort<ref name="début">[http://www.telerama.fr/musique/johnny-hallyday-c-etait-les-debuts-du-rock-n-roll-en-france-c-est-tout,118421.php Interview de Johnny Hallyday].</ref>{{,}}<ref name="riche"/>{{,}}<ref name="émir"/>.
+* [[Hamad bin Khalifa Al Thani]] (1952), ex-émir du [[Qatar]], y possédait une immense propriété au parc privé de Marnes, elle a été mise en vente en 2015<ref name="riche"/>{{,}}<ref name="émir"/>.
+* [[Tina Kieffer]] (1959), journaliste, y habite<ref name="riche"/>.
+* [[Roland Marchisio]] (1960), acteur français, y habite{{référence nécessaire}}.
+*[[Daft Punk]], un groupe de musique électronique actif depuis 1993 a installé ses studios à Marnes-la-Coquette<ref>{{Lien web|langue=fr-FR|titre=Non, Daft Punk n'est pas de Versailles|url=https://actu.fr/ile-de-france/versailles_78646/non-daft-punk-nest-pas-de-versailles_12395157.html|site=actu.fr|consulté le=2019-04-19}}.</ref>.
+
+=== Héraldique, logotype et devise ===
+{{Blason-ville-fr
+| img1=Blason ville fr Marnes-la-Coquette (Hauts-de-Seine).svg
+| l1=120px
+| legende1= Armes de Marnes-la-Coquette
+| texte=Elles peuvent se [[blasonnement|blasonner]] ainsi :
+''De gueules à la tête arrachée de chien enragé d'or lampassée et allumée d'argent, accompagnée de trois prismes de cristal du même, deux en chef, un en pointe, au chef d'azur chargé d'une aigle impériale française d'or, la tête contournée, empiétant des foudres du même (Second Empire)''.<br /><br />En principe, le blason repose toujours sur un châtaignier fruité d'argent flanqué de deux chênes arrachés englantés d'or.
+}}
+
+La tête de chien enragé symbolise l'œuvre de Pasteur qui mourut à Marnes le {{date|28 septembre 1895}}. L'aigle impériale est en souvenir de Napoléon III et de l'impératrice, qui par décret donnèrent le qualificatif de « la Coquette » à Marnes. Le châtaignier et les deux chênes sur lequel est posé l'écu symbolisent la [[forêt de Fausses-Reposes]] qui entoure la commune<ref>{{Lien web|url=http://www.marnes-la-coquette.fr/marnes_la_coquette/menu_haut/a_la_decouverte_de_notre_village/historique|titre=« Historique – Le blason de Marnes »|site=site de la mairie de Marnes-la-Coquette|consulté le=2 septembre 2009 |brisé le = 2023-11-24}}.</ref>.
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Marnes-la-Coquette| commons titre= Marnes-la-Coquette | | wiktionary= Marnes-la-Coquette}}
+=== Bibliographie ===
+* Pierre-Henri Machard, ''Essai historique sur Marnes-la-Coquette'', 1932 ; réédité en 1999 (éditions Le livre d'histoire) {{ISBN|284435050X}}.
+* {{Ouvrage |langue=fr |auteur1=[[Anne-Sophie Beauvais]] |titre=Le Ghetto |lieu=Paris |éditeur=Kero |année=2021 |pages totales=230 |isbn=978-2-7021-6831-8 |présentation en ligne=https://www.gala.fr/l_actu/news_de_stars/marnes-la-coquette-un-village-de-stars-un-ghetto-de-riches-mis-en-lumiere-par-johnny_467083 |consulté le=19 avril 2021}}.
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes des Hauts-de-Seine]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+{{Clr}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|Hauts-de-Seine|communes de France}}
+
+[[Catégorie:Marnes-la-Coquette| ]]
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Commune dans les Hauts-de-Seine membre du forum métropolitain du Grand Paris]]

@@ -1,0 +1,660 @@
+{{Voir homonymes|Robinson|Le Plessis}}
+{{Infobox Commune de France
+ | nom                         = Le Plessis-Robinson
+ | image                       = 04-PlessPano01-2.jpg
+ | légende                     = Vue générale.
+ | blason                      = Blason Plessis-Robinson 92.svg
+ | légende blason              = Le Plessis-Robinson#Héraldique
+ | drapeau                     = Logo Le Plessis-Robinson.svg
+ | région                      = [[Île-de-France]]
+ | département                 = [[Hauts-de-Seine]]
+ | arrondissement              = [[Arrondissement d'Antony|Antony]]
+ | canton                      = [[Canton de Châtenay-Malabry]]
+ | circonscription législative = {{Circonscription fr|12|Hauts-de-Seine}}
+ | insee                       = 92060
+ | cp                          = 92350
+ | maire                       = [[Philippe Pemezec]]
+ | mandat maire                = 2026-2032
+ | intercomm                   = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Vallée Sud Grand Paris|EPT Vallée Sud Grand Paris]]
+ | longitude                   = 2.2605014
+ | latitude                    = 48.7812073
+ | alt mini                    = 86
+ | alt maxi                    = 172
+ | superficie                  = 3.43
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population                  = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                   = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération    = 
+ | gentilé                     = Robinsonnais
+ | siteweb                     = https://www.plessis-robinson.com/ 
+ | géoloc-département          = Hauts-de-Seine/Île-de-France
+}}
+
+'''Le Plessis-Robinson''' est une [[commune (France)|commune française]] du [[département français|département]] des [[Hauts-de-Seine]] en [[région française|région]] [[Île-de-France]], dans l'[[arrondissement d'Antony]], au sud-ouest de [[Paris]].
+
+== Géographie ==
+{{Carte communes limitrophes|zoom=11}}
+=== Localisation ===
+[[Fichier:Le Plessis-Robinson map.svg|vignette|gauche|Vue de la commune du Plessis-Robinson en rouge sur la carte de la « Petite Couronne » d'Île-de-France.]]
+Le Plessis-Robinson est une ville de la banlieue sud-ouest de [[Paris]], située à {{unité|6|km}} des portes de la capitale.
+
+Constituée à l’ouest par un plateau adossé à celui de [[Châtillon (Hauts-de-Seine)|Châtillon]] et à l’est par des coteaux escarpés et boisés, son point culminant {{unité|178|mètres}}, est l’un des plus élevés du département qui couvre la haute vallée de la Bièvre.
+{{clr|left}}
+[[Fichier:Le Plessis-Robinson panorama.jpg|vignette|redresse=2|centre|Le Plessis-Robinson, vue depuis le chemin du Panorama.]]
+
+=== Communes limitrophes ===
+Le territoire communal est limitrophe de ceux de quatre communes : [[Clamart]], [[Fontenay-aux-Roses]], [[Sceaux (Hauts-de-Seine)|Sceaux]], [[Châtenay-Malabry]].
+{{Carte communes limitrophes|zoom=11}}
+
+=== Hydrographie ===
+La commune est traversée par le ru d'Aulnay et par le ru de la Fontaine du moulin (appelé parfois ru des Blagis) qui reçoit le trop plein de l'[[étang Colbert]].
+
+=== Géologie et relief ===
+La superficie de la commune est de {{unité|343|hectares}} ; l'altitude varie de {{unité/2|86|à=172|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |titre=Zonages climatiques en France métropolitaine. |url=http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html |site=pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.2| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.2| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|685 mm}}, avec {{Unité|11.1|jours}} de précipitations en janvier et {{Unité|8.1|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Choisy-le-Roi]] à {{Unité|11|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Le-Plessis-Robinson,Hauts-de-Seine/choisy-le-roi,Val-de-Marne |titre=Orthodromie entre Le Plessis-Robinson et Choisy-le-Roi |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|12.7| °C }} et le cumul annuel moyen de précipitations est de {{Unité|607.2|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_94022001.pdf|titre= Station Météo-France « Choisy-le-Roi » (commune de Choisy-le-Roi) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_94022001.pdf|titre= Station Météo-France « Choisy-le-Roi » (commune de Choisy-le-Roi) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}</ref>.
+
+== Urbanisme ==
+"La ville du Plessis est un modèle de renaissance urbaine reconnu dans le monde entier et récompensé par de nombreux prix d'urbanisme », selon Guy Courtois, président du think tank Pour une renaissance urbaine<ref name=":4">{{Lien web |langue=fr-FR |prénom=Par Hendrik Delaire Le 27 février 2025 |nom=à 06h34 |titre=« Tout le monde a droit au beau » : Le Plessis-Robinson, laboratoire de l’architecture néotraditionnelle |url=https://www.leparisien.fr/hauts-de-seine-92/tout-le-monde-a-droit-au-beau-le-plessis-robinson-laboratoire-de-larchitecture-neotraditionnelle-27-02-2025-QUSAJEC5XFFWVLZE4T4DDAY2SU.php |site=leparisien.fr |date=2025-02-27 |consulté le=2026-04-01}}</ref>.
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Le Plessis-Robinson est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref group=I name=meta-insee>{{Métadonnées Commune|92060|le-plessis-robinson}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref group=I name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+L’[[Institut national de la statistique et des études économiques|Insee]] découpe la commune en neuf [[îlots regroupés pour l'information statistique]] soit Hachette, Albert Thomas – Marché, Architecte, Joliot, Wallon, Peatrik, Jean Jaurès, Anatole France, Pergaud<ref>{{Lien web|url=http://www.insee.fr/fr/methodes/zonages/iris/cartes/carte_iris_92060.pdf|titre=Plan d'assemblage Grands Quartiers - IRIS 2000 – Le Plessis-Robinson|site=[[Insee]]|consulté le= 28 février 2011}}.</ref>.
+
+; Le quartier du Cœur de Ville
+{{Section à sourcer|date=mai 2019}}
+[[Fichier:Marché de Le-Plessis-Robinson de nuit.jpg|alt=Marché de Le-Plessis-Robinson de nuit|vignette|Marché du Plessis-Robinson de nuit.]]
+
+Le quartier a été construit entre 1991 et 2005 autour du Vieux Plessis, l'ancien village du Plessis-Piquet regroupé autour du château devenu hôtel de ville en 1931 et de l'église Saint-Jean-Baptiste. C'est à l'initiative de [[Philippe Pemezec]], élu maire en 1989, que l'architecte [[François Spoerry]], le père de l'architecture douce, a dessiné ce quartier de centre-ville, autour de sa Grand'Place et d'une Grande rue. Ces douze hectares sont construits sur le modèle de l'architecture classique par les architectes [[Xavier Bohl]] (qui a succédé à François Spoerry mort en 1999), Marc et Nada Breitman, Marc Farcy. Le Cœur de Ville, en face du parc Henri-Sellier, compte trois jardins publics : le jardin de Sertillanges, les jardins de l'Hôtel-de-Ville, le parc de l'Orangerie. Les équipements publics sont, outre l'hôtel de ville, un centre administratif municipal, un centre municipal de santé, l'école maternelle de la Ferme, l'école élémentaire Anatole-France, deux crèches, le club destiné aux retraités. Un parking souterrain est aménagé sous la Grand' Place et un parking public aérien est accessible en face du grand cèdre du Liban. Le Cœur de Ville compte une vingtaine de commerces, dont un hôtel-restaurant, six restaurants, un supermarché, des commerces de bouche et d'habillement. Un parcours historique fléché est organisé autour du quartier.
+
+; Le quartier de La Pépinière
+[[Fichier:Lapepiniere2.jpg|vignette|redresse|alt=Immeubles de La Pépinière|La Pépinière.]]
+{{Section à sourcer|date=mai 2019}}
+Résidence ''La Pépinière'' ou quartier de ''La Pépinière'' ou encore ''La Pep's'' pour les plus jeunes, ''La Pépinière'' est un quartier d'habitation situé à l'est de la ville du Plessis-Robinson, séparé par la rue Arthur-Ranc du centre chirurgical Marie-Lannelongue (spécialisé dans la cardiologie), bordé au sud par l'avenue de la Résistance (D 75) au nord par les rues Pasteur et Boris-Vildé, à l'ouest par l'avenue Raymond-Croland. Le quartier est composé de {{nobr|10 bâtiments}} de couleur saumon (similaire à la [[cité-jardin de la Butte-Rouge]]) de 5, 4 ou {{nobr|3 étages}} disséminés sur une plaine de verdure accidentée entrecoupée de 2 zones de stationnements découvertes, de 2 terrains de jeux (actuellement{{quand}} non équipés) et d'un parking souterrain. Le carré que forment les rues délimitant ''La Pépinière'' est aussi occupé par une dizaine de pavillons donnant sur l'extérieur, une barre d'appartement autonome en brique rouge avec garages et commerces au rez-de-chaussée et une résidence privée de cinq bâtiments et stationnements extérieur. Ce quartier est desservi par les lignes de bus 395, 390, 194 de la [[Régie autonome des transports parisiens|RATP]] grâce aux arrêts sud ''Edmond About'', ''Hôpital Marie Lannelongue'' et est avec ''Pasteur'', la gare [[Ligne B du RER d'Île-de-France|RER B]] [[Gare de Robinson|Robinson]], se situe à {{nobr|5 minutes}} de ce même endroit. Un arrêt de bus du réseau de la Bièvre desservant l'hôpital est placé dans la rue Arthur-Ranc.
+{{clr}}
+[[Fichier:Trompe l'oeil de Frédéric Gracia.jpg|alt=Fresque réalisée par Frédéric Gracia en 2021 rue Pierre d'Artagnan sur un bâtiment de la société GRT Gaz|vignette|Fresque trompe-l’œil au Plessis Robinson réalisée par l'artiste [[Frédéric Gracia]].]]
+
+=== Hameaux, quartiers, clos et lieux-dits ===
+Le signe * (étoile), à la fin du nom indique que celui-ci est mentionné dans l'''Atlas communal du département de la Seine, canton de Sceaux''. Auteur : Onésime Théodore Lefebvre, éditeur : L.Wuhrer, 1854-1874.
+<!-- liste alphabétique, non exhaustive -->
+{{colonnes|nombre=3|
+* Bas des Gallardons*
+* les Bouillons*
+* les Châtaigniers*
+* le Clos des Renards*
+* la Cour commune
+* les Feuillan(t)s*
+* la Fosse-Bazin*
+* les Gallardons*
+* la Gâtine*
+* les Lunettes*
+* Pièce de la Croix*
+* le Pierrier*
+* Robinson*
+* Sous-l'Étang*
+}}
+
+=== Habitat et logement ===
+En 2018, le nombre total de [[logement]]s dans la commune était de {{formatnum:13850}}, alors qu'il était de {{formatnum:13243}} en 2013 et de {{formatnum:11718}} en 2008<ref name="LogCom" group="I"/>.
+
+Parmi ces logements, 94,6 % étaient des [[résidence principale|résidences principales]], 2,2 % des résidences secondaires et 3,2 % des logements vacants. Ces logements étaient pour 9,9 % d'entre eux des [[maison|maisons individuelles]] et pour 89,2 % des [[appartement]]s<ref name="LogT2" group="I">{{Lien web |titre=Chiffres-clés - Logement en 2018 au Le Plessis-Robinson - Section LOG T2 |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92060#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=23 avril 2022}}.</ref>. En 1989, la commune comptait 72 % de logements sociaux contre 34 % aujourd’hui sans aucune suppression. Les nouvelles constructions ont fait tripler la densité, avec deux logements privés finançant un social<ref>{{Lien web |prénom=Francis |nom=Bloch |titre=Pour une réforme de la politique d’attribution des logements sociaux |url=https://doi.org/10.64628/aak.v4m4dhyqq |site=doi.org |date=2016-06-28 |consulté le=2026-02-14}}</ref>.
+
+Le tableau ci-dessous présente la typologie des logements au Plessis-Robinson en 2018 en comparaison avec celle des Hauts-de-Seine et de la France entière. Une caractéristique marquante du parc de logements est ainsi une proportion de [[résidence secondaire|résidences secondaires]] et logements occasionnels (2,2 %) inférieure à celle du département (3,7 %) mais supérieure à celle de la France entière (9,7 %). Concernant le statut d'occupation de ces logements, 45,3 % des habitants de la commune sont propriétaires de leur logement (43,6 % en 2013), contre 42,5 % pour les Hauts-de-Seine et 57,5 pour la France entière<ref name="LogT7" group="I">{{Lien web |titre=Chiffres-clés - Logement en 2018 au Le Plessis-Robinson - Section LOG T7 |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92060#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=23 avril 2022}}.</ref>.
+
+{| class="wikitable centre" style="text-align:center;"
+|+ Le logement au Plessis-Robinson en 2018.
+|-
+! scope="col" style="background: #DDFFDD; color:#000000;" | Typologie
+! scope="col" style="background: #DDFFDD; color:#000000;" | Le Plessis-Robinson<ref name="LogCom" group="I">{{Lien web |titre=Chiffres clés - Logement en 2018 au Le Plessis-Robinson |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92060#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=23 avril 2022}}.</ref>
+! scope="col" style="background: #DDFFDD; color:#000000;" | Hauts-de-Seine<ref name="LogDep" group="I">{{Lien web |titre=Chiffres clés - Logement en 2018 dans les Hauts-de-Seine |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=23 avril 2022}}.</ref>
+! scope="col" style="background: #DDFFDD; color:#000000;" | France entière<ref name="LogFr" group="I">{{Lien web |titre=Chiffres clés - Logement en 2018 dans la France entière |url=https://www.insee.fr/fr/statistiques/2011101?geo=FE-1#chiffre-cle-3 |site=[[Institut national de la statistique et des études économiques|Insee]] |consulté le=23 avril 2022}}.</ref>
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;" | Résidences principales (en %)
+| style="background: #FFFFFF; color:#000000;" |94,6
+| style="background: #FFFFFF; color:#000000;" |89,8
+| style="background: #FFFFFF; color:#000000;" |82,1
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;" | Résidences secondaires et logements occasionnels (en %)
+| style="background: #FFFFFF; color:#000000;" |2,2
+| style="background: #FFFFFF; color:#000000;" |3,7
+| style="background: #FFFFFF; color:#000000;" |9,7
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;" | Logements vacants (en %)
+| style="background: #FFFFFF; color:#000000;" |3,2
+| style="background: #FFFFFF; color:#000000;" |6,5
+| style="background: #FFFFFF; color:#000000;" |8,2
+|}
+
+=== Projets d'aménagements ===
+[[Fichier:Plessis maquette.jpg|vignette|redresse|Maquette du nouveau centre-ville.]]
+[[Fichier:Villa Maintenon Le Plessis-Robinson 3.jpg|vignette|redresse|Villa Maintenon.]]
+{{Section à actualiser|2019 |date=septembre 2023}}
+{{Référence nécessaire|La commune du Plessis-Robinson est actuellement{{quand}} engagée dans une vaste opération d'urbanisme. Elle a débuté au début des années 1990 par la réalisation du Cœur de Ville, reconnue comme l'un des aménagements les plus importants des [[Hauts-de-Seine]] ces dernières années. La densification de la ville se poursuit avec la réalisation de la nouvelle cité jardin qui prolonge la cité jardin bâtie dans les [[années 1950]]. Elle s'accompagne d'un nouveau marché de type Baltard qui entend maintenir au Plessis-Robinson l'un des marchés les plus importants des Hauts-de-Seine. La ville affirme ainsi sa vocation résidentielle.
+
+Le {{date|15 mai 2008}}, la nouvelle cité jardin a été inaugurée par [[Philippe Pemezec]], maire du Plessis-Robinson et Vice-président du Conseil Général, en présence de hautes autorités nationales et départementales : [[Charles Pasqua]], [[Christine Boutin]], [[Roger Karoutchi]], l'architecte de cohérence [[Xavier Bohl]], Jacques Perrin (président de la SEMPRO), accompagnés de nombreux Robinsonnais.}}
+
+Les projets d'aménagement se poursuivent{{Référence nécessaire||date=mai 2019}} et un [[Pôle culturel du Plessis-Robinson|grand pôle culturel]] d'inspiration [[Andrea Palladio|palladienne]] situé derrière le marché a été inauguré en 2016.
+
+=== Voies de communication et transports ===
+==== Voies routières ====
+Le territoire communal est structuré par plusieurs axes routiers d’importance. Il est traversé du sud-ouest au nord-est par la {{nobr|RD 75}}, qui relie notamment [[Châtenay-Malabry]] à [[Clamart]], et du nord au sud par la {{nobr|RD 2}}, axe majeur de desserte locale.
+
+Au sud de la commune, l’[[autoroute A86 (France)|autoroute A86]] ({{sortie|29}}) constitue une infrastructure structurante du réseau routier francilien, assurant des liaisons rapides vers les pôles de [[Vélizy-Villacoublay]], [[Antony]] et l’ouest parisien.
+
+==== Pistes cyclables ====
+Le Plessis-Robinson a développé plusieurs aménagements en faveur des déplacements cyclables, principalement le long des grands axes et des secteurs d’activités. Des pistes et bandes cyclables sont notamment aménagées :
+* sur l’avenue Paul-Langevin, du [[bois de Clamart]] à la [[forêt de Verrières]], en longeant le parc des Sports, la zone d’activités Novéos et les stations du tramway T10 ;
+* sur la partie basse de l’avenue Charles-de-Gaulle, en direction de la [[gare de Robinson]] ;
+* le long de l’autoroute A86, permettant des liaisons cyclables vers [[Clamart]] et l’est de la [[forêt de Verrières]].
+
+Ces aménagements s’inscrivent dans les politiques locales et intercommunales de développement des mobilités actives, même si la continuité du réseau cyclable reste encore partielle sur certains secteurs.
+
+==== Transports en commun ====
+===== Tramway T10 =====
+La commune est directement desservie depuis {{Date|24 juin 2023}} par la [[Ligne 10 du tramway d'Île-de-France|ligne 10 du tramway]], reliant le Jardin Parisien de [[Clamart]] à [[gare de La Croix de Berny|La Croix de Berny]] à [[Antony]].
+
+Trois stations sont implantées sur le territoire communal, le long de l’avenue Paul-Langevin :
+* ''Le Hameau''
+* ''Parc des Sports''
+* ''Novéos''
+Cette ligne améliore l’accessibilité du Plessis-Robinson aux pôles universitaires et économiques du sud parisien, ainsi qu’aux grands réseaux de transport franciliens via ses correspondances à Antony.
+
+===== Bus =====
+Le Plessis-Robinson bénéficie d’une desserte étendue par les réseaux de bus franciliens, avec environ {{nobr|22 lignes}} accessibles :
+* 11 lignes traversent directement la commune, notamment la zone d’activités Novéos :;
+** 5 lignes du [[réseau de bus Croix du Sud]] (179, 194, 290, 390 et 595) ;
+** 1 ligne du [[réseau de bus Massy-Juvisy]] (395) ;
+** 1 ligne du [[réseau de bus de la Bièvre]] (415) ;
+** 1 ligne du [[réseau de bus Vallée Sud Bus]] (14) ;
+** 1 ligne du [[réseau de bus de Vélizy Vallées]] (6176)
+** la ligne nocturne [[Noctilien]] (N62).
+* 11 autres lignes sont accessibles à proximité, notamment aux gares de Robinson, [[Clamart]] et [[Châtenay-Malabry]] :
+** 2 lignes du [[réseau de bus RATP]] (128 et 192) ;
+** 2 lignes du [[réseau de bus Croix du Sud]] (190 et 194) ;
+** 1 ligne du [[réseau de bus Massy-Juvisy]] (294) ;
+** 1 ligne du [[réseau de bus de la Bièvre]] (415) ;
+** 3 lignes du [[réseau de bus Vallée Sud Bus]] (6, 11 et 14) ;
+** 1 ligne du [[réseau de bus Île-de-France Ouest]] (7805).
+
+===== RER B et Tramway T6 =====
+La [[gare de Robinson]], terminus de [[ligne B du RER d'Île-de-France|la ligne B du RER]], est située à environ {{nobr|400 mètres}} de la limite communale orientale. Lors de sa mise en service en 1895, un prolongement de la ligne jusqu’à la Cité des Artistes du Plessis-Robinson avait été envisagé, projet qui ne fut toutefois jamais réalisé.
+
+Par ailleurs, la [[Ligne 6 du tramway d'Île-de-France|ligne 6 du tramway]] longe la commune à proximité de sa limite nord. Les stations ''Division Leclerc'', ''Soleil Levant'', ''Hôpital Béclère'', ''Mail de la Plaine'' et ''Pavé Blanc'' sont situées à environ {{unité|200|mètres}} du territoire communal.
+
+== Toponymie ==
+[[Fichier:Robinson suisse.jpg|vignette|redresse|Frontispice de l'édition Hetzel, par Yan' Dargent, gravé par Joliet.]]
+La première mention qui nous est parvenue date de [[839]] où un concile synodal partagea les terres appartenant à l'[[abbaye de Saint-Germain-des-Prés]] entre l'évêque et les chanoines de l'église Saint-Étienne : ''Plessiacus justa Castenetum'' (« le [[plessis]] à côté de Châtenay »), un plessis étant une technique traditionnelle de taille des [[haie|haies vives]] par fendage ([[plessage]]) des branches, qui permettait de clôturer des pâturages et cultures, les protégeant ainsi des bêtes. Celles-ci furent donc rattachées à Châtenay. Puis au {{S-|XIII}}, cette terre prend le nom de son seigneur : Plessis-Raoul ; au {{S-|XV}} le hameau s'appelle Plessis-Picquet du nom de son seigneur [[Jean de La Haye]] dit Picquet. Le {{date|30 décembre 1793}}, soit le {{nobr|10 nivôse de l'an II}} de la République, la commune prend le nom de Plessis-Liberté et retrouva son nom de Plessis-Picquet à la fin de cette période révolutionnaire<ref>René Pottier, {{opcit}}</ref>.
+
+Le mot ''Robinson'' est originellement un [[patronyme]] [[anglais]] signifiant « fils de {{page h'|Robin#Prénom|Robin}} ». Ici le terme « ''Robinson'' » vient du roman de [[Johann David Wyss]], ''[[Le Robinson suisse]]'' (lui-même [[Robinsonade|inspiré]] du ''[[Robinson Crusoé]]'' de [[Daniel Defoe]])<ref name="Ernest Nègre">{{Ouvrage|auteur1=Ernest Nègre|titre=Toponymie générale de la France|lieu=Genève|éditeur=Librairie Droz|année=1998|passage=1737}}.</ref> : dans les années 1840, [[Joseph Gueusquin]], un restaurateur parisien natif de [[Forges-sur-Meuse]] ([[Meuse (département)|Meuse]]), découvre le Plessis-Picquet et y construit en 1848 une [[guinguette]], avec [[Cabane dans les arbres|cabanes dans les arbres]] comme dans ''Le Robinson suisse'', qu'il nomme « Au Grand Robinson »<ref name="Ernest Nègre"/>{{,}}<ref name="gueusquin">{{Lien web |titre=Découvrir la ville/Histoire du Plessis-Robinson |url=https://www.plessis-robinson.com/resultats-de-recherche.html?tx_indexedsearch%5Bsword%5D=Gueusquin |site=plessis-robinson.com |consulté le= |brisé le=17 août 2026 |archive-url=https://web.archive.org/web/20230404140523/https://www.plessis-robinson.com/resultats-de-recherche.html?tx_indexedsearch[sword]=Gueusquin |archive-date=4 avril 2023}}.</ref>. Le succès du lieu est tel que d'autres guinguettes apparaissent, et que le quartier finit par prendre le nom de « Robinson ». Le {{date|12 novembre 1909}}, la commune du Plessis-Piquet est rebaptisée Plessis-Robinson, par décret du président [[Armand Fallières|Fallières]], répondant ainsi aux vœux de la municipalité<ref>{{Lien web |langue=fr |auteur1=[[Armand Fallières]] |responsabilité1=[[Président de la République française|Président de la République]] |titre=Décret autorisant la commune du Plessis-Piquet (Seine) à porter à l'avenir le nom de Plessis-Robinson |url=https://gallica.bnf.fr/ark:/12148/bpt6k2206395/f2060 |site=gallica.bnf.fr |périodique=Bulletin des lois de la République française |date=12 novembre 1909 |consulté le=2 janvier 2024 |brisé le=8 octobre 2026 |archive-url=https://web.archive.org/web/20250224052735/https://gallica.bnf.fr/ark:/12148/bpt6k2206395/f2060 |archive-date=24 février 2025}}.</ref>{{,}}<ref>{{Lien web |titre=Les Guinguettes de Robinson |url=http://www.plessis-robinson.com/decouvrir-la-ville/histoire-du-plessis-robinson/le-plessis-robinson-au-fil-des-siecles/les-guinguettes-de-robinson.html |site=plessis-robinson.com |consulté le=01-11-2015 |brisé le=8 octobre 2026 |archive-url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.plessis-robinson.com%2Fdecouvrir-la-ville%2Fhistoire-du-plessis-robinson%2Fle-plessis-robinson-au-fil-des-siecles%2Fles-guinguettes-de-robinson.html}}.</ref>.
+
+== Histoire ==
+{{article connexe|Histoire des Hauts-de-Seine|Histoire de l'Île-de-France}}
+
+=== Événements ===
+* 839 : première mention du nom du Plessis (''Plessiacus''), commune jouxtant la ville de Châtenay (Castanetum).
+* 1250 : Plessiacus devient Le Plessis-Raoul (cf. l'article [[Château du Plessis-Robinson|Château du Plessis]]).
+* 13.. : [[Famille Brûlart|Nicolas Brûlart]] et son épouse Jeanne Dupuis (vers.1366-1436), seigneur du Plessis-Raoul.
+* 1412 : construction du premier château du Plessis par [[Jean de la Haye]] ou Piquet de la Haye, et son épouse Jeanne Dupuis, veuve de Nicolas Brûlart.
+* 1423 : Guillaume Dangueil seigneur du Plessis-Piquet.
+* 1430 : [[Jean de Villiers de L'Isle-Adam|Jean de Villiers]] (1384-1437), seigneur du Plessis-Piquet, qui fit retour au service du roi de France en 1435 après avoir servi les [[Bourguignons]] et les Anglais pendant la [[Guerre de Cent Ans]].
+* 1433 : Jacques Langlois et Michel de la Tillaye, seigneurs du Plessis-Piquet.
+* 1433 : [[Simon Charles]], [[maître des Requêtes]], président de la [[Chambre des comptes de Paris]], [[Ambassadeur de France en Italie|ambassadeur de France à Venise]] en 1429, seigneur du Plessis-Piquet.
+* 1663 : Charles Levasseur, conseiller du roi et contrôleur des finances, achète la seigneurie du Plessis-Piquet. En difficultés financières, il vend à [[Louis XIV de France|Louis XIV]] le château et ses terres (1682). Le roi les cédera à son ministre, [[Jean-Baptiste Colbert|Colbert]]. Cette acquisition revêt pour Colbert une importance particulière car elle lui permet de revendiquer les droits sur les eaux, pour l'étang et les jets d'eau de son parc (Colbert est depuis 1670 baron de [[Sceaux (Hauts-de-Seine)|Sceaux]]).
+* 1699 : [[Pierre de Montesquiou d'Artagnan|Pierre de Montesquiou]], seigneur d'Artagnan, maréchal de France et cousin du célèbre [[D'Artagnan|mousquetaire]], rachète le domaine. Il est enterré en 1725 dans la chapelle du château, mais sa sépulture a disparu.
+* 1790 : Antoine Moullé est élu premier maire du Plessis.
+* 1793 : la commune de « Plessis-Raoul » dit « Plessis-Piquet » est rebaptisée « Plessis-Liberté » puis redevient en 1801 « Le Plessis-Piquet ».
+* 1814 : durant la marche de l'armée russe sur Paris, une bombe non éclatée tombe devant le café Mirrou, en face de l'église (celle-ci figure toujours pendue à la façade de l'établissement).
+* 1821 : Charles Oudiette nous apprend dans son ''Dictionnaire topographique des environs de Paris'' que la commune est peuplée d'environ {{nobr|280 habitants}} que le château est la propriété de Charlotte Lejeune, veuve de [[Claude Ambroise Régnier]] (1746-1814), [[Duc de Massa|duc et duchesse de Massa]]. Que le parc de 100 arpents ({{unité|34.1874|hectares}}), est bien planté. qu'il y a plusieurs maisons de campagne et que les productions de son terroir sont en grains et qu'il y a une poste aux lettres à Bourg-la-Reine.
+* 1829 : James Odier, député et pair de France, est maire du Plessis-Piquet jusqu'en 1831.
+* 1848 : Joseph Gueusquin crée la première [[guinguette]] de Robinson : « Le grand Robinson ».
+* 1854 : l'éditeur parisien [[Louis Hachette]] achète le château et ses terres, devenus parc [[Henri Sellier|Henri-Sellier]] et cités-jardins. Il sera maire du Plessis-Piquet et conseiller municipal.
+* 1909 : par décret du président de la République, Le Plessis-Piquet est renommé Le Plessis-Robinson.
+* 1944 : le {{date|19 août}}, libération du Plessis-Robinson. Les clefs de la mairie sont remises au docteur Bailly, alors président du comité local de libération.
+* 1972 : mouvement de grève de la faim des jeunes filles mineures de l'Institut des mineures enceintes situé au [[Château de la Solitude (Le Plessis-Robinson)|château de la Solitude]], au Plessis-Robinson. Leurs principales revendications étaient de pouvoir réintégrer leur formation scolaire initiale après leur accouchement (alors que l'Éducation nationale les excluait systématiquement) et l'émancipation des mineures (moins de 21 ans à l'époque) enceintes. L'évènement a été relayé par les médias, notamment grâce à l'intervention de [[Simone de Beauvoir]] et du [[Mouvement de libération des femmes]] naissant. L'institut sera définitivement fermé en 1976. Le téléfilm ''[[Elles… Les Filles du Plessis]]'', réalisé par [[Bénédicte Delmas]], diffusé pour la première fois le {{date|8 mars 2016}} sur France 3, lors de la [[Journée internationale des femmes]], relate cette histoire. Le documentaire ''Les Enfants du gouvernement'' de Claude Lefèvre-Jourde (France, 1974, 40 minutes, noir et blanc) fait part de l'intervention de Simone de Beauvoir<ref>{{Lien web |titre=Plessis-robinson.com |url=http://www.plessis-robinson.com/decouvrir-la-ville/visitez-le-plessis-robinson/patrimoine-bati-du-plessis-robinson/chateau-de-la-solitude.html |site=plessis-robinson.com |consulté le= |brisé le=17 août 2026 |archive-url=https://web.archive.org/web/20150219060619/http://www.plessis-robinson.com:80/decouvrir-la-ville/visitez-le-plessis-robinson/patrimoine-bati-du-plessis-robinson/chateau-de-la-solitude.html |archive-date=19 février 2015}}.</ref>.
+* 1989 : après l'élection de [[Philippe Pemezec]], la ville entame une forte période de rénovation avec le lancement de projets d'embellissement de la ville de type néo-haussmannien.
+* 2009 : centenaire du Plessis-Robinson.
+
+=== Antiquité ===
+Il semble bien que des populations se soient installées dans des temps reculés sur ce plateau. En 1934, l'archéologue [[Claude Seignolle]] dégagea au cours de fouilles de grandes pierres dans lesquelles il voyait les débris de [[dolmen]]s, l'un d'eux porte d'ailleurs des inscriptions. Dans la vallée d'[[Val d'Aulnay|Aulnay]], on retrouva les vestiges d'une villa romaine ; non loin s'élevait un temple consacré à la déesse des sources d'Aulnay. Une statuette de cette déesse se trouve conservée au [[musée d'archéologie nationale]] de [[Saint-Germain-en-Laye]]. Une tombe d'enfant fut également mise au jour. La présence d'une pièce de monnaie dans la sépulture permet de la dater vers l'an [[-300]]<ref>Pottier, {{opcit}}</ref>
+
+=== Moyen Âge ===
+En 1112, la charte de fondation de l'église du Plessis est rétablie. L'arpent de terre vaut au {{s-|XIII}} {{nobr|19 livres parisis}} à Châtenay en 1255, un peu moins de {{nobr|7 livres}} à l'Haÿ en 1233 et {{nobr|7 livres}} au Plessis en 1272. Le sieur Raoul ou Radulphe ou Rodolphe était chambrier du roi. Le cartulaire de Notre-Dame de Paris cite également son nom à plusieurs reprises, ainsi que celui de son fils Raoul du Plessis sous les règnes de [[Philippe Auguste]], [[Louis VIII le Lion|Louis VIII]] et de Saint-Louis. Il fut un des premiers seigneurs du Plessis qui prit son nom Plessis-Raoul.
+
+En 1407, le village s'appelle Plessis-Picquet du nom de son nouveau seigneur [[Jean de La Haye]] dit Picquet, qui a acquis ces terres et fait construire le château vers 1412, marié à Jeanne Dupuis veuve de [[Famille Brûlart|Nicolas Brûlart]]<ref>[http://racineshistoire.free.fr/LGN/PDF/Brulart-de-Sillery.pdf Racines histoire famille Brulard]</ref>, ou Nicolas Boulard qui avait des terres au Plessis. Écuyer, conseiller du roi et surtout de la reine [[Isabeau de Bavière]], cette dernière séjournera à son château du Plessis de {{date|juin 1416}} au {{date|5 juillet 1416}}, en compagnie de dom Ménart, Thévenin Bridel, Guillaume le Baudeeyer, contrôleur de la chambre aux deniers de la reine, {{Mme}} de Nomant, Ysabeau La Fauconnière, Jeanne fille du duc d'Orléans, Thomas le Bailly clerc des officiers de l'hôtel de la reine. Il fait prendre à la reine, un parent, Guillaume de La Haye comme [[Confession|confesseur]]. Jean de La Haye est nommé trésorier général des Finances. Après les victoires anglaises et le [[traité de Troyes]] (1420), il abandonne Le Plessis et se réfugie avec son épouse à [[Angers]]<ref>Jean Lebeuf, {{opcit}}</ref>.
+
+=== Époque contemporaine ===
+[[Fichier:Gambetta-Fourtou Duel by Henri Dupray.jpg|vignette|{{centrer|Duel entre [[Oscar Bardi de Fourtou]] et [[Léon Gambetta]] en 1879, au [[Plessis-Piquet|Plessis-Robinson]], illustré par [[Henri-Louis Dupray|Henri Dupray]]}}]]
+Les premières [[guinguette]]s font leur [[#Guinguettes|apparition à Robinson à partir de 1848]] sous l'impulsion de Joseph Gueusquin<ref name="gueusquin"/>.
+
+[[Oscar Bardi de Fourtou]] (1836-1897), est élu député le {{date|14 octobre 1878}}, mais son élection est invalidée le {{date|18 novembre 1878}}. C'est au cours de cette séance du {{date|18 novembre 1878}}, que Gambetta accuse monsieur de Fourtou de mensonge. Ce dernier offensé, charge ses témoins, [[Marie Alexandre Raoul Blin de Bourdon|Alexandre Blin de Bourdon]] (1837-1940) et [[Robert Mitchell (homme politique français)|Robert Mitchell]] (1839-1916), députés, de demander à Gambetta soit une rétractation ou une réparation par les armes. Gambetta de son côté, demande à [[François Allain-Targé]] (1832-1902), et à [[Georges Clemenceau]] (1841-1929), de se mettre en rapport avec les témoins de Fourtou. Le duel se fera au pistolet à [[canon rayé]], et à {{nombre|35|pas}} avec une seule balle tirée. La rencontre a lieu quelques jours plus tard au [[Plessis-Robinson|Plessis-Piquet]] par un jour de brouillard. Ils tirent sans aucune égratignure pour les deux protagonistes.
+
+<gallery mode="packed" heights="150" caption="Le Plessis autrefois">
+Plessis1751.JPG|<small>{{centrer|Plan de la banlieue en 1751}}</small>
+gallica.bnf.fr Chemin de Fer d'Orleans. Paris a Sceaux & Limours 1892.jpg|<small>{{centrer|Chemin de fer d'Orléans (1892). Restaurant perché dans un arbre à Robinson}}</small>
+Robinson restaurant du grand arbre wiki.jpg|<small>{{centrer|Intérieur du restaurant du grand arbre (début 1900)}}</small>
+</gallery>
+
+==== Seconde Guerre mondiale ====
+{{Référence nécessaire|En 1939, le conseil municipal expédie les affaires courantes jusqu'au {{date|14 avril}}, puis les réunions reprennent le {{date|27 juillet 1940}}. En 1941, Paul Chatenet est nommé président de la délégation spéciale par le [[gouvernement de Vichy]]. En {{date|juin 1942}}, les alliés bombardent la banlieue parisienne et une bombe cause des dégâts dans des maisons de la rue Vernadat et l'avenue Payret-Dortail. En 2015, la majorité du conseil municipal décide de débaptiser la place de la Résistance pour l'appeler place Charles-Pasqua, ce qui scandalise les anciens résistants.}}
+
+== Politique et administration ==
+[[Fichier:Le Plessis-Robinson - Town hall.jpg|vignette|redresse|L'hôtel de ville.]]
+[[Fichier:Centre Administratif Municipal - Le Plessis-Robinson (FR92) - 2021-01-03 - 5.jpg|vignette|redresse|Le centre administratif municipal.]]
+
+=== Rattachements administratifs et électoraux ===
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°}}64-707 du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°}}162 du 12 juillet 1964, {{p.}}6204–6209, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du [[département de la Seine]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département des [[Hauts-de-Seine]], et a son [[arrondissement d'Antony]] après un transfert administratif effectif au {{date|1|janvier|1968}}. Pour l'élection des députés, elle fait partie depuis 1968 de la [[douzième circonscription des Hauts-de-Seine]].
+
+La commune était rattachée de 1793 à 1967 au [[canton de Sceaux]]. Lors de la mise en place des Hauts-de-Seine, elle devient en 1967 le [[chef-lieu]] du [[canton du Plessis-Robinson]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], la commune fait désormais partie du [[canton de Châtenay-Malabry]].
+
+Le Plessis-Robinson relève du [[Tribunal judiciaire (France)|tribunal judiciaire]], du [[Tribunal pour enfants en France|tribunal pour enfants]] et du [[tribunal de commerce (France)|tribunal de commerce]] de Nanterre, du [[conseil de prud'hommes (France)|conseil de prud'hommes]] de Boulogne-Billancourt, de la [[cour d'appel de Versailles]], du [[Tribunal administratif (France)|tribunal administratif]] de Cergy-Pontoise et de la [[cour administrative d'appel de Versailles]]<ref>{{Lien web|url=http://www.annuaires.justice.gouv.fr/annuaires-12162/liste-des-juridictions-competentes-pour-une-commune-22081.html|titre=Liste des juridictions compétentes pour une commune|site=annuaires.justice.gouv.fr|consulté le= 8 mars 2013}}.</ref>.
+
+=== Intercommunalité ===
+La commune était membre de la [[communauté d'agglomération des Hauts-de-Bièvre]] créée en 2002.
+
+Le {{date|1|1|2016}}, la commune intègre la [[métropole du Grand Paris]]<ref name="D2015-1212">{{Légifrance|base=JORF |numéro=RDFB1519847D |texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance.</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7|8|2015}} (Loi NOTRe) prévoit également la création le {{date|1|1|2016}} d'[[Établissement public territorial|établissements publics territoriaux]] (EPT), qui regroupent l'ensemble des communes de la métropole à l'exception de Paris, et assurent des fonctions de proximité en matière de [[politique de la ville]], d'équipements culturels, socioculturels, socio-éducatifs et sportifs, d'eau et assainissement, de gestion des déchets ménagers et d'action sociale, et exerçant également les compétences que les communes avaient transférées aux intercommunalités supprimées
+
+La commune fait donc partie depuis le {{date|1|1|2016}} de l'[[établissement public territorial Vallée Sud Grand Paris]], créé par un décret du {{date|11 décembre 2015}}<ref name="Périmètre">{{Légifrance|base=JORF|numéro=RDFB1516946D|texte= Décret n° 2015-1655 du {{date|11 décembre 2015}} relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Antony}} sur [[Légifrance]].</ref>.
+
+L'EPT exerce, outre les compétences attribuées par la loi à cette catégorie d'[[établissement public de coopération intercommunale]] (EPCI), celles que les communes avaient transféré aux anciennes intercommunalités supprimées à l'occasion de sa création :
+* la [[communauté de communes de Châtillon-Montrouge]] (Montrouge, Châtillon) ;
+* [[communauté d'agglomération des Hauts-de-Bièvre]] (Châtenay-Malabry, Antony, Bourg-la-Reine, Le Plessis-Robinson, Sceaux dans les Hauts-de-Seine – les deux communes essonniennes de Verrières-le-Buisson et Wissous étant rattachées à la [[communauté d'agglomération Communauté Paris-Saclay]]) ;
+* [[communauté d'agglomération Sud de Seine]] (Fontenay-aux-Roses, Bagneux, Clamart, Malakoff).
+
+=== Tendances politiques et résultats ===
+Au premier tour des [[élections municipales de 2014 dans les Hauts-de-Seine]], la liste UMP-UDI menée par le maire sortant [[Philippe Pemezec]] obtient la [[majorité absolue]] des suffrages exprimés, avec {{Unité|9643|voix}} (77,02 %, 31 conseillers municipaux élus dont 7 communautaires), devançant très largement celle PS-PCF-EELV menée par Jean-François Papot qui a recueilli {{Unité|2876|voix}} (22,97 %, 4 conseillers municipaux élus).
+
+Lors de ce scrutin, 33,41 % se sont abstenus<ref>[http://www.interieur.gouv.fr/Elections/Les-resultats/Municipales/elecresult__MN2014/(path)/MN2014/092/092060.html Résultats officiels pour la commune Le Plessis-Robinson]</ref>.
+
+{{article connexe|Élections municipales de 2014 dans les Hauts-de-Seine}}
+
+Au premier tour des [[élections municipales de 2020 dans les Hauts-de-Seine]], la liste LR menée par Philippe Pemezec<ref>{{Article|auteur1=Anissa Hammadi et Charles-Edouard Ama Koffi|titre=Le Plessis-Robinson : après deux ans au Sénat, Philippe Pemezec veut déjà retrouver sa mairie|sous-titre=Philippe Pemezec veut retrouver son siège de maire au Plessis-Robinson. Dans ce cas, Georges Siffredi pourrait lui succéder au Sénat. Mais il est aussi candidat aux municipales, à Châtenay-Malabry|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=29/1/2020|lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-le-retour-du-senateur-pemezec-aux-municipales-seme-le-trouble-29-01-2020-8247393.php|consulté le=23/4/2022 }} {{Citation|Pour l'instant, c'est le flou total. D'autant que Philippe Pemezec, qui brigue un sixième mandat, a déjà indiqué qu'il ne rejoindrait pas tout de suite le fauteuil de maire, même s'il est élu en mars prochain}}.</ref> {{Incise|dont est membre le maire sortant Jacques Perrin}} obtient la [[majorité absolue]] des suffrages exprimés, avec {{Unité|6120|voix}} (71,77 %, 31 conseillers municipaux élus dont 1 métropolitain), devançant très largement celles menées respectivement par<ref>{{Lien web|url=https://www.interieur.gouv.fr/Elections/Les-resultats/Municipales/elecresult__municipales-2020/(path)/municipales-2020/092/092060.html|titre=Hauts-de-Seine (92) - Le Plessis-Robinson|série=Résultats des élections municipales et communautaires 2020|éditeur=Ministère de l'intérieur|consulté le=23 avril 2022}}.</ref> : <br/>- Christophe Leroy (PCF-EELV-G·s-PS-LFI-PG, {{Unité|1204|voix}}, 14,12 %, 2 conseillers municipaux élus) ;<br/>- Christelle Carconne (LREM, {{Unité|1203|voix}}, 14,11 %, 2 conseillers municipaux élus).<br/>Lors de ce scrutin marqué par la [[pandémie de Covid-19 en France]], 55,15 % des électeurs se sont abstenus.
+{{article connexe|Élections municipales de 2020 dans les Hauts-de-Seine}}
+
+=== Liste des maires ===
+{{Article détaillé|Liste des maires du Plessis-Robinson}}
+
+{{ÉluDébut |Titre= Liste des maires du Plessis-Robinson depuis la [[Libération de la France|Libération]]<ref>{{Lien web |titre=Les maires du Plessis-Robinson |url=http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=1837 |site=francegenweb.org |consulté le=20 août 2014}}.</ref>|Charte=commune}}
+
+{{Élu |Début= mai 1945 |Fin= mai 1953 |Identité= Robert Levol<ref name="Maitron-Levol">{{Lien web |titre=LEVOL Robert, René |sous-titre=Né le 26 octobre 1909 à Dormans (Marne), mort le 7 août 1989 à Fontenay-lès-Briis (Essonne) ; ouvrier métallurgiste, maire communiste du Plessis-Robinson (Seine, Hauts-de-Seine) de 1956 à 1972, député de 1967 à 1968. |url=https://maitron.fr/spip.php?article145823&id_mot= |site=maitron.fr |éditeur=[[Le Maitron en ligne]] |date=28 mars 2013 mis à jour le 28 avril 2015 |consulté le=4 mars 2023}}.</ref> |Parti= [[Parti communiste français|PCF]] |Qualité= Ouvrier métallurgiste}}
+
+{{Élu |Début= mai 1953 |Fin= janvier 1956 |Identité= Eugène Jacque<ref>{{Lien web |auteurs=[[Jean Maitron]], [[Claude Pennetier]] |titre=JACQUE Eugène, Alexandre, Adolphe |sous-titre=Né le 2 mai 1893 à Paris (Xe arr.),mort le 14 février 1985 au Plessis-Robinson (Seine, Hauts-de-Seine) ; représentant de commerce ; militant socialiste SFIO de Gentilly (Seine, Val-de-Marne) puis du Plessis-Robinson (Seine, Hauts-de-Seine) ; maire du Plessis-Robinson (1953-1956) |url=https://maitron.fr/spip.php?article74394 |site=maitron.fr |éditeur=[[Le Maitron en ligne]] |date={{date|27|09|2009}} mis à jour le {{date|10|06|2018}} |consulté le=21 juillet 2022}}.</ref> |Parti= [[Section française de l'Internationale ouvrière|SFIO]] |Qualité= Représentant de commerce, administrateur du ''[[Le Populaire|Populaire]]''<br><small>Démissionnaire pour raisons de santé</small><ref>{{Article |titre= Élections municipales au Plessis-Robinson |périodique= [[Le Monde]] |date= 20 février 1956 |url= https://www.lemonde.fr/archives/article/1956/02/20/elections-municipales-au-plessis-robinson_2247255_1819218.html}}. {{citation|[...] le conseil municipal a été dissous le 22 janvier à la suite de la démission, pour raisons de santé, du maire, M. Eugène Jacques (S.F.I.O.).}}</ref>}}
+
+{{Élu |Début= février 1956 |Fin= février 1972 |Identité= [[Robert Levol]]<ref name="Maitron-Levol"/> |Parti=[[Parti communiste français|PCF]] |Qualité= Ouvrier métallurgiste<br/>[[Liste des députés des Hauts-de-Seine|Député des Hauts-de-Seine]] ([[Douzième circonscription des Hauts-de-Seine|{{12e}} circ.]]) <small>(1967 → 1968)</small><br>[[Liste des conseillers généraux de la Seine|Conseiller général de la Seine]] <small>(1953 → 1967)</small><br><small>Démissionnaire</small>}}
+
+{{Élu |Début= février 1972 |Fin= mars 1989 |Identité= Robert Gelly<ref>{{Lien web |auteur=Jean-Pierre Ravery |titre=GELLY Robert, Alexandre |sous-titre=Né le 28 janvier 1925 à Mende (Lozère), mort le 3 février 2022 à Châtenay-Malabry (Hauts-de-Seine) ; cheminot, ajusteur ; maire communiste du Plessis-Robinson (Hauts-de-Seine) de 1972 à 1989, conseiller général des Hauts-de-Sein |url=https://maitron.fr/spip.php?article245460 |site=maitron.fr |éditeur=[[Le Maitron en ligne]] |date={{date|08|02|2022}} mis à jour le {{date|10|02|2022}} |consulté le=21 juillet 2022}}.</ref> |Parti= [[Parti communiste français|PCF]] |Qualité= Cheminot, ajusteur<br/>[[Canton du Plessis-Robinson|Conseiller général du Plessis-Robinson]] <small>(1967 → 1992)</small>}}
+
+{{Élu |Début= mars 1989<ref>{{Article
+ |titre       = Philippe Pemezec
+ |sous-titre  = Maire (UMP) du Plessis-Robinson depuis 25 ans
+ |périodique  = Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 08/02/2014
+ |url         = http://www.leparisien.fr/espace-premium/hauts-de-seine-92/philippe-pemezec-08-02-2014-3570017.php
+ |consulté le = 22 février 2016}}.</ref> |Fin= mai 2018<ref>{{Article
+ |auteur      = Anne-Sophie Damecour
+ |titre       = Après les sénatoriales, bientôt de nouveaux maires à Meudon et au Plessis-Robinson
+ |sous-titre  = L'élection dimanche d’Hervé Marseille (UDI) et Philippe Pemezec (LR) au Sénat entraîne automatiquement la fin de leur mandat de maires
+ |périodique  = Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 25/09/2017
+ |url         = http://www.leparisien.fr/hauts-de-seine-92/apres-les-senatoriales-bientot-de-nouveaux-maires-a-meudon-et-au-plessis-robinson-25-09-2017-7285959.php
+ |consulté le = 26 septembre 2017}}.</ref> |Identité= [[Philippe Pemezec]]<ref>Contexte de l'élection municipale de 1995 : {{Article |auteur= Carine Dauger |titre= Au Plessis-Robinson, la gauche reste engluée dans ses querelles. Le maire RPR devrait une nouvelle fois profiter de la division PS-PC |périodique= Libération |lien périodique= Libération (journal) |date= 01/06/1995 |url= http://www.liberation.fr/libe-3-metro/1995/06/01/au-plessis-robinson-la-gauche-reste-engluee-dans-ses-querelles-le-maire-rpr-devrait-une-nouvelle-foi_135887 |consulté le= 22 février 2016}}.</ref>{{,}}<ref>Maire constructeur : {{Article |auteur= Bruna Basini |titre= Ces maires qui ont choisi de bâtir |sous-titre= C'est un des motifs de la crise du logement : les élus rechignent à libérer du foncier pour construire. Ces deux élus font tout le contraire et ça marche |périodique= Le Journal du dimanche |lien périodique= Le Journal du dimanche |date= 04/10/2014 |url= http://www.lejdd.fr/Economie/Marches/Ces-maires-qui-ont-choisi-de-batir-691762 |consulté le= 22 février 2016}}.</ref> |Parti= [[Rassemblement pour la République|RPR]] <small>puis</small> [[Rassemblement pour la France|RPF]]<br/><small>puis</small> [[Union pour un mouvement populaire|UMP]]<br><small>puis</small> [[Les Républicains|LR]] |Qualité= Chef d'entreprise<br>[[Liste des sénateurs des Hauts-de-Seine|Sénateur des Hauts de Seine]] <small>(2017 → 2023)</small><br/> [[Liste des députés des Hauts-de-Seine|Député des Hauts-de-Seine]] ([[Douzième circonscription des Hauts-de-Seine|{{12e}} circ.]]) <small>(2002 → 2007)</small><br/> [[Canton du Plessis-Robinson|Conseiller général du Plessis-Robinson]] <small>(1992 → 2002 et 2008 → 2015)</small><br />Vice-président de l'[[établissement public territorial Vallée Sud Grand Paris|EPT Vallée Sud Grand Paris]] <small>(2016 →)</small><br/><small>Démissionnaire à la suite de son élection comme sénateur</small>}}
+
+{{Élu |Début= mai 2018<ref>{{Article 
+ |auteur      = Elia Dahan
+ |titre       = Jacques Perrin élu nouveau maire du Plessis-Robinson
+ |sous-titre  = L'ancien premier adjoint a été élu ce jeudi soir lors d’un conseil municipal. Il succède à Philippe Pemezec, élu sénateur, qui a dû renoncer à son mandat
+ |périodique  = Le Parisien, édition des Hauts-de-Seine |lien périodique= Le Parisien |date= 03/05/2018
+ |url         = http://www.leparisien.fr/hauts-de-seine-92/jacques-perrin-elu-nouveau-maire-du-plessis-robinson-03-05-2018-7696806.php
+ |consulté le = 4 mai 2018}} {{Citation|Mon engagement politique a vraiment démarré en 1987 quand j’ai rencontré Philippe Pemezec, se souvient Jacques Perrin. Sa démarche pour reconquérir la ville du Plessis-Robinson, qui était, à l’époque, gérée par Robert Gelly (PCF) m’a intéressée. » Depuis 1989, date du premier mandat de maire de Philippe Pemezec, Jacques Perrin a été conseiller général et premier adjoint. L’élu peut se vanter d’être « un des rares au conseil qui connaisse la ville depuis si longtemps}}.</ref> 
+|Fin=  octobre 2023<ref>{{Article |auteur1= Hendrik Delaire 
+ |titre=Le Plessis-Robinson : après avoir perdu son siège au Sénat, Pemezec veut retrouver le fauteuil de maire
+ |sous-titre=Battu lors des élections sénatoriales de ce dimanche 24 septembre, Philippe Pemezec (LR) vise un retour à l’hôtel de ville de cette commune des Hauts-de-Seine, qu’il a occupé de 1989 à 2018. Jacques Perrin, l’actuel maire à qui il avait cédé sa place, a déjà démissionné
+ |périodique=[[Le Parisien]] |date=27/9/2023
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/le-plessis-robinson-apres-avoir-perdu-son-siege-au-senat-pemezec-veut-retrouver-le-fauteuil-de-maire-27-09-2023-H6DYYKKKEFH43CUJBRFDQYCHOY.php
+ |consulté le=28/9/2023}}.</ref>
+|Identité= Jacques Perrin<ref>Réélu pour le mandat 2020-2026 : {{Article  |auteur      = Louis Moulin
+ |titre       = Le Plessis-Robinson: Perrin élu maire, Pemezec reprendra le siège « aux environs du mois de mars 2021 »
+ |sous-titre  = Le conseil municipal d’installation s’est réuni ce dimanche après-midi dans la salle de conférences de la Maison des Arts
+ |périodique  = [[Le Parisien]], édition des Hauts-de-Seine |date= 24/05/2020
+ |url         = http://www.leparisien.fr/hauts-de-seine-92/le-plessis-robinson-perrin-elu-maire-pemezec-reprendra-le-siege-aux-environs-du-mois-de-mars-24-05-2020-8322612.php
+ |consulté le = 25 mai 2020 }} {{Citation|Ce n'est pourtant pas Jacques Perrin qui menait cette liste mais son prédécesseur (LR) Philippe Pemezec, maire de la commune pendant 28 ans, qui lui avait cédé l'écharpe en 2018 après son élection au Sénat. Et c'est le parlementaire, qui demeure le président de groupe de la majorité municipale, qui a d'ailleurs pris la parole en premier… pour présenter la candidature de Jacques Perrin (…) « Je reviendrai aux environs du mois de mars prochain, parce que Le Plessis c'est toute ma passion, que le mandat de maire est le plus beau des mandats et parce qu'il faut agir », annonce Philippe Pemezec}}.</ref> 
+|Parti=[[Les Républicains|LR]] |Qualité= Retraité<br/>[[Canton du Plessis-Robinson|Conseiller général du Plessis-Robinson]] <small>(2003 → 2008)</small><br/><small>Démissionnaire à la suite de la fin du mandat de Philippe Pemezec comme sénateur</small> }}
+
+{{Élu actuel |Début= octobre 2023<ref>{{Article |auteur1= Hendrik Delaire 
+ |titre=Le Plessis-Robinson : cinq ans après, Philippe Pemezec retrouve son fauteuil de maire
+ |sous-titre=Une dizaine de jours après avoir perdu son siège de sénateur, Philippe Pemezec est redevenu maire du Plessis-Robinson (Hauts-de-Seine), ce mardi soir. Il retrouve le fauteuil qu’il avait occupé de 1989 à 2018
+ |périodique=[[Le Parisien]] |date=4/10/2023
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/le-plessis-robinson-cinq-ans-apres-philippe-pemezec-retrouve-son-fauteuil-de-maire-04-10-2023-X5K5RVW2U5GH7IO2HGGUQPZAEI.php
+ |consulté le=5/10/2023}} {{Citation|Il y a une dizaine de jours alors qu’il était candidat à sa propre succession, Philippe Pemezec avait perdu son siège au Palais de Luxembourg, au profit de Marie-Do Aeschlimann, qui menait une liste dissidente LR [...] Il y a eu 31 voix pour et deux votes blancs}}.</ref>
+|Fin= |Identité=[[Philippe Pemezec]] |Parti= [[Les Républicains|LR]] |Qualité= <small>Réélu pour le mandat 2026-2032</small> |Date à jour= 25 mars 2026}}
+{{ÉluFin }}
+
+=== Distinctions et labels ===
+
+==== Ville fleurie ====
+Après avoir obtenu en 1999 le niveau « quatre fleurs » au [[concours des villes et villages fleuris]]<ref>[http://www.villes-et-villages-fleuris.com/parcs-et-jardins-le-plessis-robinson_14_36307.html Toutes les communes fleuries].</ref>, Le Plessis-Robinson a obtenu en 2008, 2014 et 2021 une ''Fleur d’or'', la plus haute distinction attribuée par le Conseil national des Villes et villages fleuris<ref>{{Lien web |langue=fr-FR |prénom=Par Le 23 octobre 2014 |nom=à 07h00 |titre=Une Fleur d'or pour la ville |url=https://www.leparisien.fr/hauts-de-seine-92/une-fleur-d-or-pour-la-ville-23-10-2014-4234201.php |site=leparisien.fr |date=2014-10-23 |consulté le=2026-04-22}}</ref>, un trophée millésimé attribué aux communes déjà labellisées 4 Fleurs et qui présentent une démarche exemplaire<ref>{{Article|auteur1= Hendrik Delaire|titre=Modèle de ville fleurie, Le Plessis-Robinson inspire les jardiniers à travers l’Île-de-France|sous-titre=Récompensée en 2021 pour la troisième fois d’une Fleur d’or du Conseil national des villes et villages fleuris, la commune des Hauts-de-Seine est devenue une référence. On vient de partout, même du jardin des Tuileries et de l’étranger, pour découvrir les méthodes du jardinier en chef|périodique=[[Le Parisien]] |date=16/4/2022|lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/modele-de-ville-fleurie-le-plessis-robinson-inspire-les-jardiniers-a-travers-lile-de-france-16-04-2022-BAVUYQNSSNC2FLZV2AXJAMUCDY.php|consulté le=20/4/2022 }} {{Citation|Nous sommes la seule commune en France à avoir obtenu une Fleur d’or à trois reprises et avec 1 200 corbeilles de fleurs, nous sommes la ville comptant le plus de suspensions florales en France », s’enorgueillit le maire, Jacques Perrin (LR), qui a travaillé dans l’horticulture durant près de cinquante ans}}.</ref>.
+
+Elle avait obtenu en 2002 le Grand prix national de fleurissement et en 2005, le Prix européen de fleurissement<ref>[http://www.plessis-robinson.com/decouvrir-la-ville/visitez-le-plessis-robinson/le-plessis-robinson-ville-fleurie.html].</ref>.
+
+==== Architecture ====
+La ville a obtenu en 2008 la mention de la {{citation|meilleure opération de renaissance urbaine dans une ville de banlieue}} du [[Prix européen d'architecture Philippe-Rotthier|Prix européen d'architecture Philippe Rotthier]]<ref name="jeunesarchis">{{Lien web|url=http://www.jeunesarchi.com/a_la_une/571/Prix-Rotthier-pour-la-Reconstruction-de-La-Ville-2008|titre=Prix Rotthier pour la reconstruction de la ville 2008|date=7 juillet 2008|site=jeunesarchi.com|consulté le=30 août 2008|brisé le = 2023-11-20}}.</ref>.
+
+==== Connectivité ====
+En 2007, Le Plessis-Robinson a reçu le label « [[Ville Internet]] @@@ »<ref>{{Lien web|url=http://www.villes-internet.net/ILE-DE-FRANCE/r/14/1/nom/|titre=LES VILLES \ INITIATIVES PAR RÉGIONS \ ILE-DE-FRANCE|site=villes-internet.net|consulté le= 1er octobre 2009 |brisé le = 2023-11-20}}.</ref>.
+
+=== Jumelages ===
+Au {{date|1 janvier 2019}}, Le Plessis-Robinson est [[Jumelage|jumelée]]<ref>{{Lien web|url=http://www.cncd.fr/frontoffice/bdd-collectivite.asp?col_id=24266|titre=Atlas français de la coopération décentralisée et des autres actions extérieures|site=Ministère des affaires étrangères|consulté le= 11 janvier 2010}}.</ref> avec :
+* {{jumelage|Woking (Surrey)|ville=Woking|Grande-Bretagne|année= 1993}}.
+* {{jumelage|Arapkir|Arménie|année= 2006}}<ref>{{Lien web|url=http://www.cncd.fr/frontoffice/bdd-cooperation.asp?partenaire_id=17162|titre=Atlas français de la coopération décentralisée et des autres actions extérieures|site=Ministère des affaires étrangères|consulté le= 11 janvier 2010}}.</ref>.
+
+== Équipements et services publics ==
+=== Enseignement ===
+Le Plessis-Robinson est située dans l'[[académie de Versailles (éducation)|académie de Versailles]].
+
+La ville {{Quand|administre huit |écoles maternelles et sept écoles élémentaires communales}} :
+* groupe scolaire Jean-Jaurès, inauguré en 1937 (ancienne école du jardin de Paris, puis des Suisses) ;
+* groupe scolaire Joliot-Curie, ouvert en 1955, rénové en 2004 ;
+* groupe scolaire Henri-Wallon, inauguré en 1964 ;
+* groupe scolaire François-Peatrik, inauguré en 1967 ;
+* groupe scolaire Louis-Pergaud, ouvert en 1971 ;
+* maternelle La Ferme, inaugurée en 2000 ;
+* groupe scolaire Louis-Hachette, inauguré en 1967 sous le nom de Maurice-Thorez, rebaptisé Louis-Hachette en 1990, reconstruit en 2008 ;
+* école élémentaire Anatole-France, inaugurée en 1983 (ancienne école de la Ferme), reconstruite en 2005 ;
+* école maternelle Raymond-Aumont, aménagée en 2012 sur l'annexe de l'école Joliot-Curie devenue maison des associations.
+
+Le {{Quand|département gère deux [[collège en France|collèges]] et la région [[Île-de-France]] un [[lycée en France|lycée]]}} :
+* collège Claude-Nicolas-Ledoux, ouvert en 1970 ;
+* collège Romain-Rolland, ouvert en 1968, reconstruit en 1992 ;
+* lycée Montesquieu, ancien LEP Henri-Wallon, transformé en 1993 en lycée polyvalent Montesquieu.
+
+Le Plessis-Robinson est proche des établissements universitaires de Châtenay-Malabry, Sceaux et Vélizy :
+* ''Châtenay-Malabry'' (Université Paris XI Sud) :
+** Faculté de pharmacie ;
+** [[École centrale Paris]].
+* ''Sceaux'' (Université Paris XI Sud) :
+** Faculté Jean-Monnet (droit, économie, gestion) ;
+** Institut universitaire de technologie (techniques de commercialisation, gestion des entreprises et administrations).
+* ''Vélizy'' (Université de Versailles Saint-Quentin-en-Yvelines) :
+** [[IUT de Vélizy|Institut universitaire de technologie de Vélizy]] (génie industriel, informatique, multimédia).
+
+=== Santé ===
+[[Fichier:Châtenay-Malabry - L'hôpital Marie Lannelongue.jpg|vignette|redresse|Le centre chirurgical Marie-Lannelongue.]]
+{{Section à sourcer|date=mai 2019}}
+Avenue de la Résistance est implanté le [[centre chirurgical Marie-Lannelongue]], établissement de santé privé d'intérêt collectif. Il s'agit d'un {{C'est-à-dire|établissement « de recours »}}, associé à l'[[Université Paris 11]], spécialisé en [[chirurgie thoracique]] et [[chirurgie cardiaque|cardiaque]], qui a été le lieu de nombreuses premières chirurgicales<ref>http://www.ccml.fr Site de l'hôpital{{Référence incomplète}}.</ref>.
+
+Le centre municipal de santé Jacques-Solomon a été reconstruit en 2003 dans le nouveau Cœur de Ville. Il a été baptisé en {{date|septembre 2012}} du nom de Robert-Fasquelle (1908-1987), professeur de microbiologie aux facultés de médecine de Paris, membre de l'[[Académie nationale de médecine]], résidant au Plessis-Robinson.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+{{article connexe|Histoire du recensement de la population en France|Démographie de la France}}
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 49,4 %, soit en dessous de la moyenne départementale (52,9 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 16,5 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92060#tableau-POP_T1 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|14054|hommes}} pour {{Unité|14794|femmes}}, soit un taux de 51,28 % de femmes, inférieur au taux départemental (52,28 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92060#tableau-POP_T4 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=3.9 |f80=5.8
+ |h65=10.4 |f65=12.8
+ |h55=11.3 |f55=11.9
+ |h40=22.9 |f40=22.1
+ |h25=20.7 |f25=20.4
+ |h15=11.4 |f15=10.0
+ |h00=19.3 |f00=17.0
+}}
+
+<!-- === Manifestations culturelles et festivités ===
+{{…}} -->
+
+=== Sports et loisirs ===
+{{Section à sourcer|date=mai 2019}}
+Le Plessis-Robinson dispose de plusieurs installations sportives : trois espaces omnisports, incluant un dojo, un mur d'escalade, un mur de tir à l'arc, et une salle de musculation, quatre gymnases, une salle de boxe, des courts de tennis, un parc des sports comprenant des stades de football, une piste d'athlétisme, une piscine, un terrain de pétanque, ainsi que le centre d'entraînement du Racing 92<ref>{{Lien web |langue=fr |titre=Les équipements sportifs |url=https://www.plessis-robinson.com/les-equipements-sportifs |site=Le plessis robinson |consulté le=2025-12-06}}</ref>.
+
+Les principaux sports collectifs pratiqués au Plessis-Robinson sont le [[Rugby à XV|rugby]], le [[football]], le [[tennis]] et le [[volley-ball]].
+[[Fichier:Le Plessis-Robinson - Ancienne piscine du Hameau (2019) - Grand-bassin.jpg|vignette|Ancienne piscine du Hameau.]]
+Le premier club de la ville à être sacré [[Championnat de France de football américain D1|champion de France]] a été en [[1994 en sport|1994]] les [[Sphinx du Plessis-Robinson|''Castors Sphinx'']] ([[football américain]]), une équipe dans laquelle a joué [[Richard Tardits]] (en [[1965]]), le meilleur français dans cette discipline.
+
+L'équipe senior masculine de volley-ball du PRVB ([[Plessis-Robinson Volley-Ball]]) évolue depuis [[2021 en sport|2021]] en [[Championnat de Ligue A de volley-ball masculin|Championnat de Ligue A]].
+
+L'équipe de [[rugby à XV]] du [[Racing 92]], qui joue ses matchs à [[Paris La Défense Arena]], a installé depuis {{date|août 2012}} au Plessis-Robinson son siège, son centre de formation et d'entraînement<ref>{{Lien web |titre=Les rugbymen du Racing s'entraîneront au Plessis |url=http://www.leparisien.fr/hauts-de-seine-92/les-rugbymen-du-racing-s-entraineront-au-plessis-25-09-2010-1081642.php |site=[[Le Parisien]] |consulté le= |brisé le=08-04-2023 |archive-url=https://web.archive.org/web/20140429044857/http://www.leparisien.fr/hauts-de-seine-92/les-rugbymen-du-racing-s-entraineront-au-plessis-25-09-2010-1081642.php |archive-date=29 avril 2014}}.</ref>.
+
+Le tennis club du Plessis-Robinson<ref>[https://www.tennisclubplessisrobinson.fr Site du tennis club du Plessis-Robinson]</ref> (TCPR) a vu l'éclosion de Stéphanie Vongsouthi (née en 1988), {{311e}} mondiale au [[WTA Tour|classement féminin de la {{abbr|WTA|Women's Tennis Association}}]] en [[Saison 2009 de la WTA|2009]]. Le TCPR, association sportive, loi de 1901, créée en 1990, affiliée à la Fédération Française de Tennis la même année, est un club de plus de 900 adhérents qui allie tennis loisir formation et compétition. Il utilise les installations mises à sa disposition par la ville du Plessis-Robinson, et depuis 2023 le tout nouveau complexe tennistique situé au cœur du nouveau quartier Noveos.
+
+En boxe française, Bruno Gottfrois (né en 1967) a été champion d’Europe en 1990 et 1992, champion de France de 1990 et 1992. Il a été champion du monde des mi-lourds en 1991.
+
+Plusieurs grandes stars de l'[[athlétisme]] d'Europe de l'Est sont passées par Le Plessis-Robinson dans les années 1990 : [[Robert Emmiyan]] (Arménie), recordman d'Europe du saut en longueur ; [[Natalya Lisovskaya]] (URSS) championne du monde en 1987, championne olympique en 1988, toujours détentrice du record du monde du lancer du poids ; [[Youri Sedykh]] (Ukraine), champion du monde en 1991, championne olympique en 1980, toujours détenteur du record du monde du lancer du marteau.
+
+Le footballeur [[Robert Jonquet]] a vécu sa jeunesse dans la cité-jardin du Plessis-Robinson. Il jouait à l'AS Voltaire de Châtenay-Malabry.
+
+[[Jérôme Rothen]] a également effectué sa saison [[2015 en football|2015]] en amateur au FCPR (Football Club du Plessis-Robinson)<ref>{{Lien web|langue=fr|titre=Jérome Rothen signe au Plessis-Robinson en DH « Football Club du Plessis-Robinson|url=http://www.fcpr92.fr/2015/01/25/jerome-rothen-signe-au-plessis-robinson-en-dh/|site=fcpr92.fr|consulté le=2017-09-15}}.</ref>
+
+Le [[Paris Saint-Germain (judo)|PSG judo]] a installé son dojo au Plessis-robinson en 2024<ref>{{Lien web |langue=fr |titre=L'équipe de Judo du Paris Saint-Germain |url=https://www.psg.fr/judo |site=www.psg.fr |consulté le=2025-12-06}}</ref>.
+
+=== Médias ===
+* La Gazette du canton de Sceaux de 1968 à 1973.
+* D'{{date|octobre 2010}} à {{date|juillet 2012}}, un Châtenaisien et une Fontenaisienne ont diffusé sur Internet ''Le Journal de Robinson'', journal local d'actualité du Plessis-Robinson, de [[Châtenay-Malabry]], de [[Sceaux (Hauts-de-Seine)|Sceaux]] et de [[Fontenay-aux-Roses]]<ref>{{Lien web|url=http://www.lejournalderobinson.fr/?page_id=222|titre=Rédaction|site=lejournalderobinson.fr|consulté le= 4 juin 2011}}.</ref>. Ce journal, qui était apprécié par les habitants, a disparu brusquement sans explication<ref>http://chatenay-infos.fr/le-jdr-le-journal-de-robinson/</ref>.
+* La ville édite le bulletin municipal : Le Petit Robinson.
+
+=== Cultes ===
+Les habitants du Plessis-Robinson disposent de lieux de culte [[catholicisme|catholique]] :
+
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+Depuis {{date|janvier 2010}}, la commune du Plessis-Robinson fait partie du doyenné des Forêts, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>{{Lien web|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010|titre=Carte des doyennés janvier 2010|site =catholique-nanterre.cef.fr|consulté le=18 septembre 2011}}.</ref>.
+
+Au sein de ce doyenné, les quatre lieux de culte catholique relèvent de la [[paroisse]] Sainte-Marie-Magdeleine<ref>{{Lien web|url=http://catholique-nanterre.cef.fr/-Les-paroisses-#145|titre=Liste des paroisses des Hauts-de-Seine|site=catholique-nanterre.cef.fr|consulté le=18 septembre 2011}}.</ref>{{,}}<ref>{{Lien web|url=http://smagdeleine.free.fr/|titre=Page d'accueil|site=smagdeleine.free.fr|consulté le=18 septembre 2011}}.</ref>{{,}}<ref>{{Lien web|url=http://www.paroisses-plessis-clamart.org/site/accueil|titre=Page d'accueil|site=paroisses-plessis-clamart.org|consulté le=18 septembre 2011|brisé le = 2023-11-20}}.</ref> :
+* l'[[Église Sainte-Marie-Magdeleine du Plessis-Robinson|église Sainte-Marie-Magdeleine]]<ref>[http://www.plessis-robinson.com/decouvrir-la-ville/visitez-le-plessis-robinson/patrimoine-bati-du-plessis-robinson/eglise-sainte-marie-magdeleine.html Église Sainte Marie-Magdeleine].</ref> ;
+* l'[[Église Saint-Jean-Baptiste du Plessis-Robinson|église Saint-Jean-Baptiste]] ;
+* l'[[Église Saint-François-de-Sales de Clamart|église Saint-François-de-Sales]]<ref>[https://www.patrimoine-religieux.fr/eglises_edifices/92-Hauts-de-Seine/92023-Clamart/173331-EgliseSaint-Francois-de-Sales Église Saint-François-de-Sales].</ref> ;
+* la chapelle du Sacré-Cœur à [[Châtenay-Malabry]]<ref>[https://www.patrimoine-religieux.fr/eglises_edifices/92-Hauts-de-Seine/92019-Ch%C3%A2tenay-Malabry/152204-ChapelleSacre-CoeurdeMalabry Chapelle Sacre-Cœur de Malabry].</ref>.
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+{{Section à actualiser|date=mai 2019}}
+En 2010, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de {{euro|39972}}, ce qui plaçait Le Plessis-Robinson au {{formatnum:2498}}{{e}} rang parmi les {{formatnum:31525}} communes de plus de 39 ménages en métropole<ref>{{Lien web|url=http://www.insee.fr/fr/ppp/bases-de-donnees/donnees-detaillees/structure-distrib-revenus/structure-distrib-revenus-2010/structure-distrib-revenus-com-2010.zip|titre=Fichier RFDM2010COM : Revenus fiscaux localisés des ménages - Année 2010|site=Insee|consulté le= 11 novembre 2012}}.</ref>.
+<!--=== Emploi ===
+{{…}} -->
+
+=== Entreprises et commerces ===
+{{Section à sourcer|date=mai 2019}}
+La division commerciale et informatique du groupe [[Renault]] se situe au Plessis-Robinson.
+
+[[MBDA]], entreprise industrielle du secteur de l'aéronautique et de la défense, filiale des groupes [[Airbus (groupe)|Airbus]], [[BAE Systems]] et [[Leonardo-Finmeccanica]], est présente au Plessis-Robinson depuis 2007.
+
+Ces entreprises se situent dans le parc d'affaires Novéos (anciennement ZIPEC), desservi par la [[ligne 6 du tramway d'Île-de-France]] et depuis 2023 par le [[Ligne 10 du tramway d'Île-de-France|tramway Antony - Clamart (ligne T10)]].
+
+== Culture locale et patrimoine ==
+=== La Maison des arts ===
+La [[Maison des Arts du Plessis-Robinson|maison des arts]] est un grand pôle culturel d'inspiration [[Andrea Palladio|palladienne]] situé dans le prolongement du marché. Il a été inauguré en {{date|juin 2016}} et remplace, entre autres, l'ancien cinéma Gérard-Philipe qui a été détruit.
+
+=== Lieux et monuments ===
+La commune comprend de nombreux monuments répertoriés à l'[[inventaire général du patrimoine culturel|inventaire général du patrimoine culturel de la France]]<ref>{{base Mérimée|champ=INSEE|92060|Le Plessis-Robinson}}.</ref>.
+
+==== Cimetières ====
+Le premier cimetière est aménagé autour de l’église paroissiale, l’actuelle chapelle Saint-Jean-Baptiste, jusqu’en 1808, date à laquelle le propriétaire du château, [[Claude-Ambroise Régnier]], duc de Massa, ministre de la Justice et de la Police de [[Napoléon Ier]], achète le terrain du cimetière, enserré entre l’église et les communs du château. L’espace intègre alors son domaine et se transforme prosaïquement en basse-cour.
+
+Les sépultures, elles, sont relevées et réimplantées à quelques distances du bourg, sur un nouveau terrain situé à l’angle de la rue de la Cavée (actuelle rue Paul-Rivet) et de la route de Versailles (actuelle avenue du Général-Leclerc).
+
+Mais ce deuxième cimetière sera bien vite jugé insuffisant. En effet, dès 1864, la commune décide de le fermer et de transférer à nouveau les sépultures vers un autre terrain appelé Le Trou aux Chevaux et implanté à la limite occidentale de la commune, à la croisée de la voie d’Igny et de la route de Versailles. Ce cimetière, sur l’actuelle avenue Édouard-Herriot, est agrandi en 1930, après la construction des cités-jardins, atteignant alors la taille que nous lui connaissons de nos jours.
+
+Outre les tombes de personnalités robinsonnaises (les familles Gueusquin et Fatiguet, fondateurs des guinguettes, divers notables, ou des personnalités plus atypiques comme [[Mikinosuke Kawaishi]], 1899-1969, pionnier du judo en France), on note celles des soldats français et allemands de la guerre de 1870 et, dans le carré militaire, celles de dix des quinze gendarmes tués lors du bombardement du camp de [[Voves]] le {{date|27 avril 1944}}.
+
+==== Guinguettes ====
+On doit la popularité de Robinson à des établissements bal-restaurants construits dans de grands châtaigniers. Le [[Val d'Aulnay]], domaine qui sépare Le Plessis (Piquet) de [[Châtenay-Malabry]] est en effet très boisé et notamment en [[châtaignier]]s. À Saint-Éloi était une buvette ; en 1848, [[Joseph Gueusquin]], amateur des récits inspirés de [[Robinson Crusoé]] (et surtout du ''[[Le Robinson suisse|Robinson suisse]]'' de [[Johann David Wyss]], paru en 1812), eut l'idée d'installer dans les plus gros châtaigniers des plates-formes et autres cabanes<ref>Dans la chanson ''Le voyage à Robinson'' écrite par [[Gaston Villemer]] et [[Lucien Delormel]] sur une musique de [[Lucien Collin]], créée par Florence Duparc, et chantée également par [[Edmée Favart]], [[Charlotte Clasis]], [[Esther Lekain]] (en 1953) et [[Cora Vaucaire]], on trouve les passages suivants : {{Citation|Dans l'arbre fameux, je grimpais bien vite, Le vent souleva ma jupe un peu trop… Le garçon paraît… Le jour finissait et de l'arbre immense, nous redescendions.}}.</ref> reliées entre elles. Il y établit un bal-restaurant sous l'enseigne de Grand Robinson. Celui-ci fut rebaptisé le Vrai Arbre en 1888. La mode était lancée et le tout-Paris se pressa les dimanches à Robinson pour fréquenter la dizaine de [[guinguette]]s construites entre la deuxième moitié du {{s-|XIX}} et le début du {{s-|XX}}. Le grand duc [[Constantin Pavlovitch de Russie|Constantin]], [[Isabelle II d'Espagne|Isabelle d'Espagne]], [[Alphonse XIII]] et bien d'autres vinrent manger au Grand Robinson. La [[Ligne de Sceaux|ligne de train]] fut alors spécialement prolongée jusqu'aux Quatre Chemins à Robinson, et la gare de Sceaux-Robinson fut construite en 1895.
+
+Les plus célèbres [[guinguettes]] de Robinson étaient ''Au Vrai Arbre'', ''Le Grand Arbre'', ''l'Arbre des Roches'', ''Au Grand Saint-Éloi'', ''La renommée des pommes de terre frites'' ou encore ''L'Ermitage'', ''L'Arbre de la Terrasse'', ''Le Vrai Robinson'', ''L'Escargot Doré''.
+
+On montait aux établissements de Robinson avec des ânes, et de nombreuses guinguettes étaient équipées de systèmes de poulies pour acheminer par paniers les repas jusqu'aux plates-formes situées dans les branches.
+
+À la limite du Plessis et de [[Fontenay-aux-Roses]] se tenait, près de l'étang Colbert, le cabaret [[Au Coup du Milieu]], fondé en 1847. Il fut fréquenté par [[Émile Zola]], [[Jules Vallès]], [[Théodore de Banville]], [[Alfred Delvau]], [[Champfleury (écrivain)|Champfleury]], [[Henry Murger]], [[Charles Baudelaire]], [[Nadar]], [[Paul Cézanne]] et [[Gustave Courbet]].
+
+Une chanson de Delettre et [[Jean de Létraz|De Létraz]], ''C'est à Robinson'', interprétée notamment par [[Lucienne Boyer]], évoque cette époque des guinguettes. Plus récemment, une chanson de [[Pierre Perret]], ''Samedi chez l'amiral'', évoque une discothèque située (ou censée telle) à Robinson.
+
+En 1966, [[Johnny Hallyday]]<ref>[http://www.ina.fr/video/CAF89016128 Interview de Johnny Hallyday par Jean-Pierre Lannes].</ref> achète la guinguette ''Le Vrai Arbre de Robinson''<ref>[http://www.plessis-robinson.com/decouvrir-la-ville/visitez-le-plessis-robinson/parcours-du-patrimoine/des-guinguettes-aux-cites-jardins/le-vrai-arbre-de-robinson.html Le Vrai Arbre de Robinson].</ref>, au Plessis-Robinson, pour y créer un complexe de loisirs inspiré des ranchs américains, qu'il appelle Robinson Village<ref>[https://www.dailymotion.com/fr/relevance/search/johnny+hallyday+far+west/1#video=xalkwl dailymotion.com].</ref>{{Source secondaire nécessaire}}. Cela sera un échec commercial dans lequel il aura beaucoup investi, mais les spectateurs de l'époque gardent en mémoire un concert improvisé de Johnny en {{date|octobre 1966}} dans la discothèque attenante au complexe, le Tchoo-Tchoo Club, avec [[Jimi Hendrix]], méconnu en France à l'époque<ref>[http://crosstowntorrents.org/showthread.php?2659-quot-Jimi-Hendrix-and-France-quot-Jukebox-Magazine-1993 crosstowntorrents.org].</ref>.
+
+==== Les grandes propriétés ====
+* Propriété du général Girardin : située chemin du Calvaire, c'était à l'origine un immense domaine qui s'étendait sur la quasi-totalité d'[[Val d'Aulnay|Aulnay]]. Dans les jardins, on pouvait voir il y a quelques années une allée couverte préhistorique sur laquelle fut planté un calvaire en 1517.
+* Propriété du Moulin Fidel, rue du Moulin-Fidel : il y avait autrefois une tour de fortification transformée par les [[Feuillants]] en moulin et dont parle en vers Henri de [[la Touche]].
+* Propriété de Frédéric-César de la Harpe : située à l'angle de l'avenue [[Édouard Herriot|Édouard-Herriot]] et de la rue [[Paul Rivet|Paul-Rivet]]. [[Frédéric-César de La Harpe]] achète cette propriété d'un peu plus de cinq hectares le {{date|6 septembre 1799}} pour la somme de {{nombre|45000|francs}} en arrivant en France après son départ précipité de Suisse. Il avait été précédemment le précepteur des Grands Ducs de Russie Alexandre et Constantin, et quitta la Russie en 1795 avec le grade de colonel, pour rentrer en Suisse et participer à la Révolution de 1798 et devint un des Directeurs de la [[République helvétique]]. En 1814, Alexandre alors [[Tsar]] de [[Russie]] rendit visite avec son frère le Grand Duc Constantin et le reste de la famille impériale à de La Harpe dans cette propriété et celui-ci obtint du monarque la reconnaissance de la liberté du canton de Vaud. Il la revendit le {{date|4 novembre 1815}}. Cette demeure fut démolie en 1954 ; lui succéda un terrain vague puis un C.E.S. qui a fait place à des immeubles de standing.
+* Propriété au {{numéro|9}} de l'ancienne Grande Rue : la maison fut démolie en 1954. Le parc qui s'étend sur la colline en face jouxtant la Cité de L'Enfance est un des plus anciens arboretum de France.
+* La [[cité-jardin]] (1924–1939) : elle fait partie de la quinzaine de [[cité-jardin|cités-jardins]] construites par l'Office [[Habitation à bon marché|HBM]] de la [[Seine (département)|Seine]], dirigé alors par [[Henri Sellier]]. Elle est conçue par les architectes [[Maurice Payret-Dortail]], Jean Demay, et Jean Festoc, et comprend alors des logements individuels et collectifs (241 à la fin des années 1930), ainsi que des commerces. Elle a été rénovée en 2000 sous la houlette de l'urbaniste [[Antoine Grumbach]]. Une nouvelle cité-jardins, dessinée par l'architecte [[Xavier Bohl]] sous maîtrise d'ouvrage de la société d'économie mixte communale (SEMPRO), est inaugurée en 2008<ref>{{Article |titre=Le Plessis-Robinson réinterprète la cité-jardins |périodique=La Gazette des communes |date=2013 |url=https://www.lagazettedescommunes.com/176762/le-plessis-robinson-reinterprete-la-cite-jardins/}}</ref>.
+* Propriété de [[Louis-Benoît Picard]] aujourd'hui école Sertillanges au 30 rue du Général-Leclerc [https://gallica.bnf.fr/ark:/12148/btv1b7740212k  Maison de Louis-Benoît Picard au Plessis-Piquet] par [[Jacques Auguste Regnier]] (1787-1860), aujourd'hui école Sertillanges.
+
+==== Châteaux ====
+===== Château seigneurial, dit château Hachette (actuel Hôtel de Ville) =====
+{{article détaillé|Le château seigneurial dit Hachette, au Plessis-Robinson}}
+[[Fichier:Le Plessis-Robinson - Hôtel de Ville - avant restauration (2018) - façade escalier.jpg|vignette|L'hôtel de ville en 2018]]
+Aujourd'hui, mairie située au cœur de la ville, rue de la Mairie et rue de la Résistance. Les plus grandes parties actuelles sont du {{s-|XVII}}. On remarque le passage couvert, au pied duquel une statue de pierre représente un garde casqué en faction, ainsi que la terrasse. Dans le petit jardin derrière la terrasse en haut de l'escalier trônait un majestueux [[séquoïa]] au milieu d'un parterre entouré de quatre statues représentant les Saisons. L'ancienne [[orangerie]] a été transformée en salle de stockage puis d'exposition, il y avait à côté vers 1960 un jardin d'enfants. L'ensemble a été restauré dans les années 2020, avec suppression de l'escalier extérieur<ref>{{Lien web |langue=fr |titre=Le Petit Robinson - Avril 2018 |url=https://www.calameo.com/read/00204888416e5e938259a |site=calameo.com |consulté le=2025-12-05}}</ref>. En 2025 un petit musée a été ouvert à l'intérieur<ref>{{Lien web |langue=fr |titre=Petit Robinson N399 Septembre2025 |url=https://www.calameo.com/read/002048884312b776667bb |site=calameo.com |consulté le=2025-12-05}}</ref>.
+
+===== Château Colbert, dit Petit Château =====
+Cette propriété située rue de Fontenay, comportant parc et dépendances appartenait déjà à [[Jean-Baptiste Colbert|Colbert]] le {{date|16 janvier 1682}}, lorsque [[Louis XIV de France|Louis XIV]] vendit à son ministre la seigneurie du Plessis. Il fit de ce lieu une ferme modèle. Il revendit ce domaine le {{date|14 janvier 1683}} à Sébastien François de la Planche. {{M.|Lewandowski}} sera le dernier propriétaire de cette maison qui devint un refuge israélite en 1888, puis école horticole, inaugurée le {{date|14|juin|1909}} par le préfet de la Seine : [[Justin Germain Casimir de Selves]] en même temps que la route reliant Plessis à Robinson<ref>Journal ''La Patrie'', {{date|14 juin 1909}}.</ref>, et aujourd'hui presbytère.
+
+===== Château de la Solitude =====
+{{article détaillé|Château de la Solitude (Le Plessis-Robinson)}}
+Situé au 29, rue Paul-Rivet (rue de la Cavée)<ref>[http://www.promenades92.fr/web/nature/bois-solitude promenades92.fr].</ref>, ce château est bâti au {{s-|XIX}} par un marchand de chocolat du nom de Marquis. Cet édifice possédait des écuries et un grand parc, il était situé dans la cuvette de la rue Paul-Rivet. Leur fille unique, héritière du domaine rentra dans l'ordre des [[carmélites]], ces dernières y installèrent un couvent. [[René Viviani]], président du Conseil à l'entrée de la [[Première Guerre mondiale]], mourut en 1925 dans ce lieu transformé un temps en maison de retraite.
+
+Cette demeure deviendra la propriété de l'Éducation nationale qui en fera un lieu d'accueil pour des jeunes filles en grandes difficultés sociales, mères célibataires<ref>{{pdf}} [http://www.plessis-robinson.com/files/mag11.pdf ''Le Plessis-Robinson magazine'', {{n°|11}}, {{date|juillet 2008}}, {{pp.|25 à 27}}].</ref>. Lieu d'un mouvement de grève des pensionnaires en 1972 qui revendiquaient des droits liés à leur condition de « [[fille-mère]] », il est fermé définitivement en 1976. Le téléfilm ''[[Elles… Les Filles du Plessis]]'' (2016) de [[Bénédicte Delmas]] avec [[Sandrine Bonnaire]] retrace une partie de son histoire<ref>[http://www.film-documentaire.fr/4DACTION/w_fiche_film/17695_1 ''Elles… Les Filles du Plessis''] sur film-documentaire.fr.</ref>.
+
+Les écuries en ruines intéressèrent un Américain qui se porta acquéreur des pierres pour les emporter aux États-Unis. La transaction échoua et les pierres partirent à la décharge. Cette seule construction avait coûté un million de francs de l'époque soit près de dix millions en 1980.
+
+La fermeture de l'établissement en 1976 marque le début de la déchéance du château. Laissé à l’abandon, le bâtiment tombe très vite en ruine, notamment à la suite des incendies de 1977 et 1978. Il faut attendre l’année 2000 pour que le Bois de la Solitude et ses vestiges romantiques soient rendus accessibles au public après avoir fait l’objet de travaux d’aménagement et de sécurisation<ref>{{Lien web|titre=Château de la Solitude - Ville de Plessis Robinson|url=http://www.plessis-robinson.com/decouvrir-la-ville/visitez-le-plessis-robinson/patrimoine-bati-du-plessis-robinson/chateau-de-la-solitude.html|site=plessis-robinson.com|consulté le=2020-06-30}}.</ref>.
+
+==== Étangs ====
+{{double image|redresse|Le Plessis-Robinson - Étang Colbert - 1.jpg|200|Le Plessis-Robinson - Étang Colbert - 2.jpg|200|<center>L'[[étang Colbert]].</center>}}
+L'étang ''d'Écoute s'il pleut'' : construit sur ordre de [[Pierre de Montesquiou d'Artagnan|d'Artagnan]]. L'eau y étant fort rare, les villageois le nommèrent ainsi par dérision. Asséché on construisit dans les années 1960 sur son emplacement le gymnase du groupe scolaire Henri-Wallon.
+
+L'[[étang Colbert]] situé entre la place des Quinconces, la rue de Fontenay et la chaussée de l'Étang à proximité immédiate du centre chirurgical Marie-Lannelongue : il a gardé le nom du ministre qui l'a fait creuser pour les besoins de sa ferme, et qui servait également à l'irrigation de son domaine de Sceaux. Il est alimenté par le ru de ''la Fontaine au Moulin'', il y avait jadis à cet endroit un moulin appelé « Le Moulin Piquet ». En 1954, il fut procédé au curage et à l'aménagement des abords pour en faire un lieu de promenade et satisfaire les pêcheurs locaux.
+
+==== Édifices religieux ====
+[[Fichier:Le Plessis-Robinson - Church.jpg|vignette|redresse|L'[[Église Saint-Jean-Baptiste du Plessis-Robinson|église Saint-Jean-Baptiste]].]]
+* [[Église Saint-Jean-Baptiste du Plessis-Robinson|Église Saint-Jean-Baptiste]]<ref>Parmi les curés successifs, on compte [[Philippe Pysart]], moine de [[Saint Germain d'Auxerre]] en 1545, [[Simon Lefranc]] en 1725, [[François de la Garde]] en 1730, Fauvet en 1790.</ref>, avec un clocher du XIIe siècle inscrit aux monuments historiques<ref>{{Lien web |titre=Eglise |url=https://pop.culture.gouv.fr/notice/merimee/PA00088133 |site=pop.culture.gouv.fr |consulté le=2025-12-05}}</ref>.
+* Église paroissiale Sainte-Marie-Magdeleine, rue André-Le-Nôtre : construite en 1966, dans le cadre des chantiers du cardinal par [[André Remondet]] (1908-1998), [[Prix de Rome|grand prix de Rome]] en 1936, membre de l'[[Institut]].
+* [[Couvent Saint-Étienne des Feuillants du Plessis-Piquet]], au Plessis-Robinson construit en 1614<ref>[http://www.plessis-robinson.com/decouvrir-la-ville/visitez-le-plessis-robinson/patrimoine-bati-du-plessis-robinson/couvent-des-feuillants.html « Couvent des Feuillants », sur plessis-robinson.com] (consulté le {{date|4 octobre 2019}}).</ref>.<!-- (anecdotique) En {{date-|juillet 1650}}, Catherine Fresneau, veuve de Jacques Mosny, fait don devant maître Guillaume Lecoq notaire à Châteaudun d'une somme de {{Monnaie|600|livres}}, à son fils, dom Jacques de Saint-Basile, religieux feuillants au couvent du Plessis-Piquet<ref>Archives départementales d'Eure-et-Loir, E.3466, liasse 210, pièces papier ({{pdf}} [http://www.archives28.fr/_depot_image_ad28/_depot_arko/articles/55/consulter-le-document_doc.pdf texte en ligne]).</ref>. -->
+
+=== Patrimoine culturel ===
+{{…}}
+* Salle des fêtes de la mairie : ''Histoire de la danse'' et ''Histoire du Vrai Arbre'', fresques peintes en 1959 par [[Gabriel Moiselet]] (1885-1961).
+
+=== Personnalités liées à la commune ===
+<!--liste chronologique de naissance, non exhaustive-->
+<!-- Notoriété au niveau national -->
+{{section à sourcer|date= avril 2017}}
+* [[Jean de La Haye|Jean Piquet de la Haye]] (mort en 1420), conseiller du roi [[Charles VI de France|Charles VI]] bâtit le château en 1412.
+* [[Isabeau de Bavière]] (1371-1435), reine de France séjourna en 1416 au château.
+* [[Pierre de Montesquiou d'Artagnan]] (1640-1725), mousquetaire du roi puis maréchal de France, propriétaire du château à partir de 1699.
+* [[Antoine Odier]] (1766-1853), banquier et homme politique français, châtelain et maire du Plessis-Piquet.
+* [[Louis-Benoît Picard]] (1769-1829), acteur, écrivain, directeur du [[Théâtre de l'Odéon]] en 1816. Sa maison de campagne occupait l'emplacement de l'école Sertillanges.
+* [[Louis Hachette]] (1800-1864), éditeur, fait l'acquisition du château en 1853, mort au Plessis-Piquet.
+* [[Joseph Gueusquin]] (1819-1889), mort au Plessis-Piquet.
+* [[René Viviani]] (1862-1925), homme politique, mort au château de la Solitude.
+* [[Ernest Édouard Martens]] (1865-1926), peintre, vient s'installer au Plessis chez sa sœur Marie Cardon, où il meurt le {{date|25 février 1926}}{{référence nécessaire}}.
+* [[Ferdinand Lot]] (1866-1952), né au Plessis-Picquet, historien médiéviste membre de l'[[Académie des inscriptions et belles-lettres]] en 1924.
+* [[Rodolphe d'Erlanger]] (1872-1932), peintre et musicologue, quitte en 1910 sa demeure du Plessis pour [[Sidi Bou Saïd]].
+* [[Jean-Louis Vaudoyer]] (1883-1963), romancier, poète, essayiste et historien d’art, né et mort au Plessis-Robinson.
+* [[René Pottier (auteur)|René Pottier]] (1897-1968), explorateur et artiste, a vécu au Plessis des années 1930 à 1960, membre du conseil municipal de la Libération. Il a écrit un livre retraçant l'histoire de la ville.
+* [[Mikinosuke Kawaishi]] (1899-1969, judoka japonais pionnier du judo en France, inhumé au Plessis-Robinson.
+* [[Amédéo Usséglio]] (1911-1943), résistant [[FTP-MOI]], fusillé par les Allemands au [[mont Valérien]] le {{date|21 février 1944}}, habitant de la commune.
+* [[François Spoerry]] (1912-1999), architecte, dont une place dans la Grande Rue du quartier du Cœur de Ville porte le nom.
+* [[Paul Cognasse]] (1914-1993), peintre, sculpteur, verrier, il s'installe dans la Cité jardin des artistes en 1950, avec son épouse la sculptrice Jeanne Michau dite [[Calern (sculptrice)|Calern]] (1923-1987).
+* [[Georges Pagnoud]] (1917-1984), journaliste sportif, fondateur d'épreuves cyclistes sur route
+* [[Gilbert Richard]] (né en 1928), producteur-animateur de télévision, propriétaire de la Tour de Robinson de 1971 à 1985.
+* [[Pierre Mazeaud]] (né en 1929), juriste, homme politique et alpiniste, ancien député de la circonscription.
+* [[Raoul Pradier]] (1929-2017), peintre, son atelier est situé rue du Capitaine-Chalvidan (ex-allée des Chênes) à partir de 1960 et jusqu’à sa mort.
+* [[Pierre-Luc Séguillon]] (1940-2010), journaliste de télévision et de radio, éditorialiste politique, mort au Plessis-Robinson.
+* [[Johnny Hallyday]] (1943-2017), chanteur et acteur, achète une guinguette rue de Malabry pour créer un complexe de loisirs inspiré des ranchs américains, appelé Robinson Village.
+* [[Jacques Sémelin]] (né en 1951), historien, politologue, né au Plessis-Robinson.
+* [[Frédéric Gracia]] (né en 1959), peintre, auteur de plusieurs œuvres, notamment un tableau sur D'Artagnan exposé dans la salle du Conseil en mairie et une fresque monumentale trompe-l’œil réalisée en 2021. Son atelier se situe près de l'étang Colbert.
+* [[Roland C. Wagner]] (né en 1960), écrivain de science-fiction, habite rue du Loup pendu de 1995 à 2002. Il y écrivit un livre de science-fiction extrapolant l'avenir de la ville.
+* [[Fabrice Tourre]] (né en 1979), [[courtier]], [[opérateur de marché]] (ou [[trade]]r) à [[Goldman Sachs]], condamné en 2014 par la justice américaine pour des implications douteuses dans la [[crise des subprimes]].
+
+=== Héraldique ===
+{{Article connexe|Armorial des communes des Hauts-de-Seine}}
+{{Blason commune
+|commune        = Le Plessis-Robinson
+ | image        = Blason Plessis-Robinson 92.svg
+ | devise       =
+ | blasonnement = Écartelé: au 1er d'or à deux [[Liste des meubles héraldiques#Tourteau|tourteaux]] de [[gueules]] rangés en pal, au 2e de [[Sable (héraldique)|sable]] au chêne arraché d'or, au 3e de sable au hibou d'or, au 4e d'or à la couleuvre tortillée d'azur posée en [[Pal (héraldique)|pal]]; sur le tout, d'azur à trois fleurs de lis d'or<ref>{{Lien web|url=https://armorialdefrance.fr/page_blason.php?ville=11282 |titre= L'Armorial des Villes et des Villages de France - Le Plessis-Robinson, Hauts-de-Seine}}.</ref>.
+ |explications = Les deux cercles (écus) rouges correspondent aux armoiries du [[Famille de Montesquiou#Branche d'Artagnan|maréchal Pierre de Montesquiou d’Artagnan]], seigneur du Plessis au XVIIIe siècle. La couleuvre bleue évoque, elle, le blason de [[Jean-Baptiste Colbert]], puissant ministre de Louis XIV qui posséda le château brièvement<ref>{{Lien web|url=https://www.plessis-robinson.com/le-plessis-du-moyen-age-la-revolution |titre= Le Plessis, du Moyen-Âge à la Révolution, site de la commune}}.</ref>.
+ |statut       = 
+}}
+
+== Pour approfondir ==
+{{Autres projets
+ | commons= Category:Le Plessis-Robinson| commons titre= Le Plessis-Robinson
+ | wiktionary= Le Plessis-Robinson
+}}
+
+=== Bibliographie ===
+* [[Père Anselme]], ''Généalogie de la Maison de France'', 4.vol., 1674.
+* [[Claude Chastillon]], ''Topographie française'', 1590.
+* D.P.Sainte, ''Histoire Antiquités''.
+* [[Jean Lebeuf]], ''Histoire de la ville et de tout le diocèse de Paris'', 15.vol., 1754-1758.
+* [[Georges Teyssier]], ''Le Plessis-Picquet, ancien Plessis-Raoul, 1112-1885'', Paris, Hachette, 1885, in-4°, 123 p.
+* Fernand Burnon (éditeur scientifique), ''Le Plessi-Picquet, état des communes à la fin du {{s-|XIX}}'', [notice historique et renseignements administratifs], Montévrain, 1898, 69 p, plans.
+* [[René Pottier (auteur)|René Pottier]], ''Histoire d'un village : le Plessis-Robinson'', Paris, Fernand Sorlot, 1941 ; réédition : NEL, 2008.
+* Alain Valtat, ''Histoire du Plessis-Robinson'', Le Plessis-Robinson, édition Art-Photo (auto-édition), Imp. Marianne, 1972, 36 p.
+* Jules Claisse, ''Le Plessis-Robinson'', édition de la mairie du Plessis-Robinson, 1984.
+* ''Le Plessis-Robinson, vingt siècles d'histoire en images'', Plessis Communication, 2000.
+* ''du Plessis-Piquet... au Plessis-Robinson, dix siècles d'histoire en images'', Maury imprimeur, 2001.
+* Jacques Ledeux, ''Le Plessis-Robinson, neuf siècles de vie au fil de l'Histoire'', TerraMare, 2009.
+* Pierre Prévôt-Leygonie, ''Le Plessis-Robinson, rues, sites et lieux-dits'', TerraMare, 2009.
+* [[Fernand Bournon]] : [https://gallica.bnf.fr/ark:/12148/bpt6k414928n?rk=364808;4    Notice historique et renseignements administratifs de Le Plessis-Piquet]
+
+==== Sources primaires ====
+* Aux [[Archives nationales de France]] :
+** Série T Procès verbaux de l'an II à IV, T//1629, Lettre F, {{n°|101-125}}, procès-verbaux d'inventaires de fabrique. - T//1493//11, les étangs du Plessis-Piquet (1791-1795). - T//1493//6: municipalité (1791-1793).
+
+=== Articles connexes ===
+* [[Liste des communes des Hauts-de-Seine]]
+
+=== Liens externes ===
+{{Liens|site officiel=-}}
+* {{Lien web |titre=Site de la mairie |url=https://www.plessis-robinson.com/ |site=Le plessis robinson |consulté le=17 août 2026}}
+* {{Géoportail
+ | longitude                   = 2.2605014
+ | latitude                    = 48.7812073
+|zoom=8
+|desc=Le Plessis-Robinson
+}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|communes de France|Hauts-de-Seine}}
+
+{{DEFAULTSORT:Plessis-Robinson, Le}}
+[[Catégorie:Le Plessis-Robinson| ]]
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Commune dans les Hauts-de-Seine labellisée Ville Internet]]
+[[Catégorie:Commune dans les Hauts-de-Seine membre du forum métropolitain du Grand Paris]]
+[[Catégorie:Commune dans l'ancien département de la Seine]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune desservie par le tramway d'Île-de-France]]

@@ -1,0 +1,785 @@
+{{Autre|la station de métro et la gare ferroviaire|La Défense (métro de Paris)|Gare de la Défense}}
+
+{{Infobox Quartier
+ | nom                = La Défense
+ | image              = La Défense Juin 2025.jpg
+ | légende            = La Défense vue depuis l'[[Arc de triomphe de l'Étoile|Arc de Triomphe]].
+ | pays               = France
+ | nom de division    = [[Région française|Région]]
+ | division           = [[Île-de-France]]
+ | nom de division2   = [[Département français|Département]]
+ | division2          = [[Hauts-de-Seine]]
+ | nom de division3   = [[Commune (France)|Ville]]
+ | division3          = [[Puteaux]]<br>[[Courbevoie]]<br>[[Nanterre]]<br>[[La Garenne-Colombes]]
+ | époque             = 
+ | gare               = {{RER/correspondances avec intitulé|A|E}} et {{Transilien/correspondances avec intitulé|L|U}} :<br>[[Gare de la Défense|La Défense - Grande Arche]]
+ | métro              = {{Métro de Paris/correspondances avec intitulé|1}} :<br>[[La Défense (métro de Paris)|La Défense]]<br>[[Esplanade de la Défense (métro de Paris)|Esplanade de la Défense]]
+ | tram               = {{Tramway d'Île-de-France/correspondances avec intitulé|2}} :<br>[[Gare de la Défense|La Défense - Grande Arche]]<br>[[Faubourg de l'Arche]]
+ | bus                = Terminal Jules Verne<ref name="TerminalJulesVerne">{{Lien web |titre=Terminal de bus Jules Verne |url=https://parisladefense.com/fr/circuler/transports/terminal-jules-verne |site=parisladefense.com |consulté le=02-10-2021}}.</ref><br>{{Bus RATP/correspondances avec intitulé|73|141|144|157|158|159|174|175|176|178|258|275|276|278|360}}<br>{{Bus IDFM/correspondances|Mantois|5432|7820|7823}}<br>{{Bus IDFM/correspondances|Poissy - Les Mureaux|7821|7821}}<br>{{Bus IDFM/correspondances|Saint-Germain Boucles de Seine|A14 Chambourcy}}<br>{{Noctilien/correspondances avec intitulé|N24}}
+ | latitude           = 48.89344
+ | longitude          = 2.238370
+ | superficie         = 1.6
+ | géolocalisation    = Paris/Hauts-de-Seine
+ | autorité           = [[Georges Siffredi]]
+ | titre autorité     = Président de l'[[Paris La Défense (établissement public)|établissement public]]
+}}
+
+La '''Défense''' est un [[quartier d'affaires]] situé dans la [[métropole du Grand Paris]] en [[Île-de-France]]. Il s'agit du quartier d'affaires le plus attractif en Europe, devant la [[Cité de Londres]], et {{4e}} dans le monde<ref name="EY & Urban Land Institute">{{Lien web |titre=Baromètre Mondial 2025 de l’Attractivité des Quartiers d’Affaires : « les géants urbains se réinventent » |url=https://www.ey.com/fr_fr/newsroom/2025/11/3e-edition-du-barometre-mondial-de-lattractivite-des-quartiers-daffaires |site=ey.com |date=14-11-2025 |consulté le=12-10-2026}}.</ref>. Le quartier abrite notamment les [[Siège social|sièges]] de nombreuses [[entreprises françaises]] et étrangères ainsi que l'[[autorité bancaire européenne]]. Il est situé en banlieue nord-ouest de [[Paris]], dans le département des [[Hauts-de-Seine]], sur les territoires des [[Commune (France)|communes]] de [[Puteaux]], [[Courbevoie]], [[Nanterre]] et [[La Garenne-Colombes]], à l'extrémité occidentale de l'[[Axe historique de Paris|axe historique]] qui commence au [[palais du Louvre]] et se poursuit par l'[[avenue des Champs-Élysées]], l'[[arc de triomphe de l'Étoile]] et au-delà jusqu'au [[pont de Neuilly]] et l'[[Arche de la Défense]]<ref>[https://www.ladocumentationfrancaise.fr/cartes/villes-et-urbanisation/c000631-quartier-d-affaires-de-la-defense-en-ile-de-france-en-2000 Plan du site de la Défense]</ref>.
+
+Érigée depuis les [[années 1960]], la Défense est majoritairement constituée d'[[Immeuble de grande hauteur|immeubles de grande hauteur]] (IGH), regroupant principalement des bureaux (environ trois millions de mètres carrés). La Défense est cependant un quartier mixte : elle accueille {{unité|600000|m|2}} de logements et l'ouverture du centre commercial [[Les Quatre Temps]] en 1981 en a fait un pôle commercial majeur en Île-de-France. En [[2025]], le quartier compte {{unité|2800|entreprises}}, environ {{unité|200000|salariés}}, {{unité|70000|étudiants}} et {{unité|50000|habitants}}<ref name="ladefensechiffres">{{Lien web |titre=Les chiffres clés |url=https://parisladefense.com/fr/territoire-strategie/chiffres |site=parisladefense.com |consulté le=26-12-2023}}</ref> répartis notamment dans 61 immeubles de grande hauteur. Il abrite notamment les sièges de grandes [[multinationale]]s françaises et étrangères<ref>{{Ouvrage|langue=fr|auteur1=Patrick Demeyer|titre=La Défense, Histoire et histoires|éditeur=EPAD|année=1990|pages totales=72|isbn=|lire en ligne=https://histoire-paris-ladefense.blogspot.com/}}</ref>.
+
+Le quartier s'étire à l'intérieur et à l'extérieur d'un [[Boulevard circulaire de la Défense|boulevard circulaire]] à sens unique. Il s'étend sur 160 hectares et a été divisé en 2011 en quatre grands secteurs (Arche Nord, Arche Sud, Esplanade Nord et Esplanade Sud) qui remplacent les douze anciens secteurs numérotés. Le quartier s'étend sur une vaste [[Urbanisme sur dalle|dalle]] piétonne de 31 hectares<ref name="ladefensechiffres" /> surélevée par rapport au sol naturel. L'espace public de la dalle, essentiellement minéral, est également composé de jardins suspendus et de bassins. Sur la dalle, [[Liste des œuvres d'art de la Défense|une soixantaine d'œuvres d'art]] font de La Défense un musée en plein air.
+
+La Défense n'est pas un centre d'affaires isolé, mais se situe dans une vaste zone de l'ouest parisien où l'activité tertiaire est particulièrement puissante<ref>Selon la [[Chambre de commerce et d'industrie de Paris]] (CCIP), la Défense fait partie du pôle d'affaires de l'ouest parisien comprenant les arrondissements [[1er arrondissement de Paris|1]], [[2e arrondissement de Paris|2]], [[8e arrondissement de Paris|8]], [[9e arrondissement de Paris|9]], [[16e arrondissement de Paris|16]] et [[17e arrondissement de Paris|17]] de [[Paris]] et plusieurs communes des [[Hauts-de-Seine]] : [[Puteaux]], [[Courbevoie]], [[Nanterre]], [[Colombes]], [[La Garenne-Colombes]], [[Levallois-Perret|Levallois]], [[Neuilly-sur-Seine|Neuilly]], [[Suresnes]], [[Rueil-Malmaison]] {{fr}} [http://www.ccip.fr/upload/pdf/pole-paris-la-defense.pdf CCIP]</ref>.
+
+L'aménagement du quartier de la Défense a été confié par l'État en 1958 à l'[[établissement public pour l'aménagement de la région de la Défense]] (EPAD), dont le périmètre d'intervention a été réduit en 2000, puis élargi en 2010, devenant l'[[Établissement public d'aménagement de la Défense Seine Arche]] (EPADESA) afin de mettre en œuvre un projet cohérent « de la Seine à la Seine », sur l'un des territoires majeurs du [[Grand Paris]]<ref>Pascal Lelarge, ''{{Lien web |titre=Mission de prospective sur le quartier d’affaires de l’Ouest Parisien |url=https://web.archive.org/web/20101207091122/http://www.ile-de-france.equipement.gouv.fr:80/article.php3?id_article=1256 |site=equipement.gouv.fr via [[Internet Archive]] |consulté le=2013-03-30 |archive-date=7 décembre 2010}}'', {{date|juin 2008}}.</ref>. Le périmètre d'action de cette entité créée en [[2010]] dépasse largement le [[Boulevard circulaire de la Défense|boulevard circulaire]] de la Défense et s'étend désormais sur les communes de [[Puteaux]], [[Courbevoie]], [[Nanterre]] et [[La Garenne-Colombes]]. Le territoire est classé « opération d'intérêt national », ce qui met les autorisations d'urbanisme sous la responsabilité de l'État et non des maires. Depuis 2009, le quartier d'affaires est géré par [[Defacto]] qui entretient les espaces publics et qui assure la promotion et l'animation de La Défense (mission conduite jusqu'alors par l'EPAD).
+
+En {{date|mai 2016}}, la constitution au {{date|1er janvier}} suivant d'un nouvel établissement public local destiné à remplacer l'EPADESA et Defacto est annoncée par Matignon, transférant vers les collectivités locales le pilotage et le financement de la gestion et de l'aménagement de la zone. La mise en œuvre de cette fusion et de la dévolution de la gestion au bénéfice des collectivités prend toutefois du retard, imputé, selon la directrice générale de Defacto, au blocage du ministère des Finances.
+
+La création de l'établissement public [[Paris La Défense (établissement public)|Paris La Défense]] a lieu au {{date|1 janvier 2018}}. [[Georges Siffredi]] est le président du conseil d'administration de l'établissement public depuis le {{date|5 juin 2020}}<ref>{{Lien web |titre=Paris La Défense |url=https://parisladefense.com/fr/etablissement |site=parisladefense.com |consulté le=2020-09-15}}</ref>.
+
+== Origine du nom ==
+[[Fichier:La Défense de Paris @ Parvis @ La Défense @ Paris (34342635104).jpg|thumb|160px|Le groupe sculpté ''[[La Défense de Paris (groupe sculpté)|La Défense de Paris]]''<br>a donné son nom au quartier.]]
+
+Le nom du quartier provient du groupe sculpté en [[bronze]] de [[Louis-Ernest Barrias]] nommé ''[[La Défense de Paris (groupe sculpté)|La Défense de Paris]]''. Inauguré en [[1883]] au rond-point de [[Courbevoie]], il rend hommage aux soldats qui ont défendu Paris durant la [[guerre franco-allemande de 1870]]. Remisé en 1964, il est installé sur un piédestal en 1983, devant l'actuelle ''[[Fontaine (Agam)|Fontaine d'Agam]]'', à une cinquantaine de mètres de son emplacement initial. En 2017, il est transféré sur le [[Parvis de la Défense|parvis]], où il rejoint presque sa place d'origine, puis en 2022 sur l'esplanade sur la place de la Fontaine d'Agam.
+
+En 1928, l'administration des [[Ministère des PTT|PTT]] juge l'appellation « [[La Défense de Paris (groupe sculpté)|DÉFense]] » suffisamment représentative de Courbevoie pour en devenir l'[[Anciens indicatifs téléphoniques à Paris#En banlieue aussi...|indicatif téléphonique]]. Ce préfixe subsiste jusqu'en {{date|octobre 1963}}, avant d'être remplacé par sa combinaison chiffrée « 333 ». Aujourd'hui encore, beaucoup de commerces courbevoisiens conservent un numéro d'appel commençant par « 01 43 33 ».
+
+== Historique ==
+=== Avant 1958 ===
+La présence humaine sur cette petite colline de l'ouest parisien est très ancienne car on y a trouvé des traces d'habitation des hommes préhistorique de [[type levalloisien]]<ref name="D1958"/>. Elle sera traversée plus tard par l'ancienne voie romaine, la [[chaussée Jules César]], qui reliait [[Lutèce]] à [[Rotomagus]] et où elle forme un [[coude]] (ou ''curva via'', qui donnera son nom à la ville de Courbevoie).
+
+C'est avec l'aménagement du [[jardin des Tuileries]], en [[1664]], puis la naissance des [[Avenue des Champs-Élysées|Champs-Élysées]] en [[1667]] que l'[[axe historique]] commence à prendre forme.
+
+En 1766, [[Jean-Rodolphe Perronet]] s'adonne à son tour au tracé de la voie dans la continuité des Champs-Élysées et dessine sur ses plans une perspective : depuis la colline du Roule (future [[place Charles-de-Gaulle]]) et les premières maisons de [[Neuilly-sur-Seine|Neuilly]], qui porte alors le nom de chemin du Cours, il la prolonge jusqu'à la [[colline de Chantecoq]]. À cet endroit, il dessine une place ronde sur le même modèle que la [[place de l'Étoile]], qu'il nomme place de l'Étoile-de-Chantecoq, sur laquelle il implante un obélisque de {{unité|40|mètres}} de haut.
+
+Sur proposition de l'inspecteur des bâtiments du roi, [[Ange-Antoine Gabriel|Ange Gabriel]], la colline du Roule est écrêtée de {{unité|5|mètres}} {{Citation|afin que le chemin fut d'une égale pente depuis la [[Place de la Concorde|place {{souverain-|Louis XV}}]] jusqu'au [[pont de Neuilly]]}}<ref name="Hillairet">[[Jacques Hillairet]] : ''[[Dictionnaire historique des rues de Paris]]''</ref>. L'aplanissement est effectué par [[Jean-Rodolphe Perronet|Perronet]] de [[1768]] à [[1774]] qui employa tous les ''pauvres valides'' de Paris<ref name="Castellot">[http://excerpts.numilog.com/books/9782262015930.pdf André Castellot : Le grand siècle de Paris]</ref>. La butte est abaissée de {{unité|5|mètres}} et les terres enlevées sont employées à remblayer les Champs-Élysées et à former les pentes des actuelles [[rue Balzac|rues Balzac]] et [[Rue Washington|Washington]] ; le [[Pont de Neuilly|pont de bois de Neuilly]] est reconstruit en pierre.
+
+Ainsi est aménagée la future [[Route nationale 13 (France)|Nationale 13]] jusqu'à la [[Seine]].
+
+Durant le [[Second Empire]], il était envisagé de prolonger cette voie vers la [[plaine de Montesson]] et [[Saint-Germain-en-Laye|Saint-Germain]]. En [[1863]], la [[Statue de Napoléon (Seurre)|statue de {{souverain-|Napoléon Ier}}]] installée sur la [[colonne Vendôme]] [[Place Vendôme|est déplacée]] sur la place de la Demi-Lune qui est à cette occasion rebaptisée rond-point de l'Empereur<ref name="Defacto">{{Lien web |titre=Defacto va redonner vie aux œuvres d’art de La Défense |url=http://defense-92.fr/arts/defacto-va-redonner-vie-aux-oeuvres-dart-de-la-defense-35343 |site=Defense-92.fr |date=12-06-2015 |consulté le=}}.</ref>{{,}}<ref name="D1958">{{Lien web |titre=Histoire de La Défense |url=http://defense-92.fr/histoire |site=Defense-92.fr |consulté le=}}.</ref>{{,}}<ref name="HD">{{Lien web |titre=1958 – Histoire de la Défense |url=http://www.paris-unplugged.fr/1958-histoire-de-la-defense/ |site=Paris Unplugged |date=26-03-2012 |consulté le=}}.</ref>. Elle y restera jusqu'au siège de Paris en 1870, où elle sera déboulonnée et mise en sécurité<ref>[http://www.bmiaa.com/wp-content/uploads/2016/09/Expo_Archives_Statue_Napoleon.jpg Carte postale montrant la statue surmontant autrefois la colonne Vendôme dressé sur un piédestal au rond-point de Courbevoie]</ref>.
+
+Durant le [[Siège de Paris (1870-1871)|siège de Paris de 1870-1871]], le rond-point de Courbevoie est fortifié par la construction de la redoute de Courbevoie. Le lieu sera mis en défense, le [[Chronologie du siège de Paris (1870-1871)|{{date|21 septembre 1870}}]] par le [[19e régiment de marche|{{19e|régiment}} de marche]] après l’apparition des Prussiens à [[Château de Malmaison|la Malmaison]]. Le rond-point sera un point de passage obligatoire pour les troupes françaises lors de la préparation des batailles de [[Bataille de Buzenval (1870)|Buzenval de 1870]] puis [[Bataille de Buzenval (1871)|de 1871]].
+
+Après la [[bataille de Courbevoie]], le [[Chronologie de la Commune de Paris (1871)|{{date|2 avril 1871}}]], durant la [[Commune de Paris]], les [[Ordre de bataille de l'armée versaillaise|troupes versaillaises]] installèrent au rond-point de Courbevoie une batterie qui mitraillait le [[pont de Neuilly]] tenu par les [[Communard|fédérés]].
+
+En 1878, le [[Conseil général de la Seine]] organise un concours pour le choix d'une sculpture rendant hommage aux défenseurs de la capitale [[Chronologie du siège de Paris (1870-1871)|lors du siège de 1870-1871]]. Le {{date|12 août 1883}}, la [[La Défense de Paris (Barrias)|statue ''La Défense de Paris'']] de [[Louis Ernest Barrias]] est inaugurée. Le rond-point de Courbevoie devient alors le rond-point de La Défense-de-Paris, qui deviendra au fil du temps plus simplement le rond-point de La Défense.
+
+Au début du {{S|XX}}, avec l'explosion de l'[[industrialisation]], les [[Prairie (agriculture)|prairies]] et les [[Ferme (agriculture)|fermes]] disparaissent laissant la place à une multitude d'[[usine]]s en tout genre : [[blanchisserie]]s, [[maroquinerie]]s, [[aviation]], [[automobile]] (usine [[De Dion-Bouton]]), [[métallurgie]], [[textiles]], tandis que l'avenue de La Défense, qui relie le rond-point au pont de Neuilly, se couvre de [[brasserie]]s, [[guinguette]]s et [[Atelier d'artiste|ateliers d'artistes]]. La ligne {{numéro|9}} de la [[Compagnie des tramways de Paris et du département de la Seine]] dessert le lieu.
+
+En 1956, les architectes [[Robert Camelot]], [[Jean de Mailly]] et [[Bernard Zehrfuss]] conçoivent le [[Centre des nouvelles industries et technologies|CNIT (Centre national des industries et des techniques)]], un bâtiment de forme triangulaire qui est construit sur l'emplacement de l'usine [[Zodiac Aerospace|Zodiac]] à [[Courbevoie]]<ref>[https://structurae.info/ouvrages/cnit Le CNIT sur structurae.info]</ref>{{,}}<ref>{{Lien web |titre=Construction du CNIT au rond point de La Défense |url=http://www.ina.fr/video/CAF97514547 |format=vidéo |site=[[Institut national de l'audiovisuel|ina.fr]] |consulté le=}}.</ref>{{,}}<ref>{{Lien web |auteur1=Boris Foucaud |titre=Histoire du CNIT : prouesses à la Défense (Paris) |url=https://web.archive.org/web/20170806220946/https://scribium.com/boris-foucaud/histoire-du-cnit-prouesses-a-la-defense-paris-hsb2gw |site=scribium.com via [[Internet Archive]] |date=25-03-2011 |consulté le= |archive-date=6 août 2017}}.</ref>{{,}}<ref>{{Lien web |titre=La Défense avant les tours, vue par les archives de la RATP |url=https://web.archive.org/web/20231201041753/https://www.monputeaux.com/2009/09/la-defense-archives-de-la-ratp.html |site=monputeaux.com via [[Internet Archive]] |consulté le= |archive-date=1 décembre 2023}}.</ref>.
+
+<gallery widths="200" heights="180" caption="La Défense">
+Napoléon à Courbevoie.jpg|<center>La [[Colonne Vendôme|statue de Napoléon I{{er}}]] par [[Charles Émile Seurre]] au rond-point de Courbevoie.</center>
+La Défense Barrias vers 1910.jpg|<center>[[Puteaux]] : [[La Défense de Paris (Barrias)|Monument de la Défense (1870-1871)]].</center>
+</gallery>
+
+=== De 1958 aux années 1970 : la première phase du centre d'affaires ===
+En {{date|septembre 1958}}, l'[[Établissement public pour l'aménagement de la région de la Défense|Établissement public pour l'aménagement de la Défense]] (EPAD) est créé par l'[[État]] pour construire, gérer et animer le quartier. La Défense commence à se dessiner.
+
+En 1962, le directeur juridique de l'EPAD, Jean Cumenge, et le notaire [[Claude Thibierge]] ont inventé le système de la division en volumes pour pallier les insuffisances du régime de la copropriété pour les immeubles de grande hauteur<ref>''La Défense : un dictionnaire, ''P. Chabard et V. Picon-Lefebvre, ed. Parenthèse, 2013, ''voir ''Division en volumes</ref>. C'est dans ce cadre novateur qu'a pu se développer le nouveau quartier d'affaires.
+
+Un premier plan d'aménagement est approuvé par l'[[État]] en [[1964]]. Les premiers immeubles dont la [[tour Esso]] et la [[Tour Initiale|tour Nobel]] sont construits et viennent remplacer petit à petit les usines (liées à la mécanique et à l'automobile), les [[bidonville]]s voisins et quelques fermes. Le [[Centre des Nouvelles Industries et Technologies]] (CNIT) dessiné par les architectes [[Robert Camelot]], [[Jean de Mailly]] et [[Bernard Zehrfuss]], prévu dès [[1956]] avant l'EPAD, est inauguré en [[1958]] par le [[général de Gaulle]] à l'occasion de l'exposition Les Floralies. Les tours obéissant à ce premier plan, dites de première génération, sont toutes d'un gabarit identique : une base de 42 [[mètre]]s sur 24, limitées à une hauteur de {{Unité|100|mètres}} et d'une surface de {{unité|30000|m|2}}. En [[1966]], la tour Nobel (architecte Jean de Mailly) est la deuxième tour à se dresser à la Défense.
+
+Au début des [[années 1970]], les tours de deuxième génération font leur apparition pour répondre à une forte demande. Le plan de [[1964]] est modifié pour augmenter la surface des immeubles. Des tours de plus de {{unité|100000|m|2}} voient le jour comme la [[Tour Areva|tour Fiat]] (aujourd'hui [[Areva]]), culminant à 184 m avec ses 44 étages. En [[1970]], la [[gare de la Défense]] est inaugurée et un projet de liaison par [[Aérotrain]] devant transporter 160 passagers à {{unité|200|km/h}} entre la Défense et la [[ville nouvelle]] de [[Cergy-Pontoise]] dans le [[Val-d'Oise]] est dévoilé<ref>Histoire et histoires de La Défense</ref>. Ce projet sera finalement abandonné le {{Date|17|juillet|1974}}<ref>Cette ligne fut remplacée par la liaison [[Gare de Paris-Saint-Lazare]]-Cergy, mise en service en {{date|avril 1979}} en correspondance à Nanterre-Université avec le RER A vers La Défense, puis intégrée en 1988 au niveau de Nanterre-Préfecture comme branche A3 du [[Ligne A du RER d'Île-de-France|RER A]].</ref>, et la ligne du [[Ligne A du RER d'Île-de-France|RER A]] entre pleinement en service en [[1977]]. À partir de [[1973]], la [[crise économique]] ralentit fortement le développement de ce quartier qui est au plus mal : pas un mètre carré de bureau ne se vend pendant quatre ans.
+
+=== Les années 1980 et 1990 : reprise de l'expansion ===
+Dès le début des [[années 1980]], pour relancer la construction de La Défense, des tours de ''troisième génération'' sont érigées, sur un modèle plus économique : moins larges et moins hautes comme les [[tour Pascal]], [[tour Voltaire]] et tout le quartier Michelet. Le plus grand centre commercial d'[[Europe]] de l'époque ({{Unité|100000|m|2}}), [[Les Quatre Temps]], est créé en [[1981]]. En [[1982]], l'EPAD, sous l'impulsion du président [[François Mitterrand]], lance le concours « Tête Défense » qui conduira à la construction de la [[Arche de la Défense|Grande Arche]]. Durant cette même période, des hôtels sont bâtis, le [[Centre des nouvelles industries et technologies|CNIT]] est remodelé ([[1989]]) et le prolongement de la [[Ligne 1 du métro de Paris|ligne 1]] du [[métro de Paris]], inauguré le {{date|1|avril|1992}}, rapproche davantage la Défense de [[Paris]] intra-muros.
+
+À cette époque, Christian Pellerin<ref>Immobilier, ''[http://www.lexpress.fr/informations/pellerin-refait-des-tours_628456.html Pellerin refait des tours]'', {{date|avril 1998}}.</ref>{{,}}<ref>{{Article |auteur1=Nathalie Bensahel |titre=Christian Pellerin. On croyait le promoteur de La Défense enterré. Erreur, il construit toujours pour Vivendi. |périodique=[[Libération (journal)|Libération]] |date=27-08-1999 |lire en ligne=http://www.liberation.fr/cahier-special/0101291545-christian-pellerin-on-croyait-le-promoteur-de-la-defense-enterre-erreur-il-construit-toujours-pour-vivendi |consulté le=30-08-2020}}.</ref> est un des principaux promoteurs du quartier de La Défense. Sacré « roi de la Défense » dans les années 1980, puis déchu à la suite de plusieurs condamnations<ref>{{Article|titre=Christian Pellerin, l'ex-roi de l'immobilier, revient àâ?¦ La Défense |périodique=[[Le Parisien]] |date=25-12-2008 |lire en ligne=http://www.leparisien.fr/economie/christian-pellerin-l-ex-roi-de-l-immobilier-revient-a-la-defense-25-12-2008-353016.php |consulté le=02-10-2021}}.</ref>.
+
+En [[1991]] est prévue la construction de la [[tour sans fins]] de [[Jean Nouvel]], second plus haut [[gratte-ciel]] du monde à l'époque avec ses {{Unité|426|mètres}} après la [[Willis Tower]] (ex-''Sears Tower'') de [[Chicago]], pour une livraison en [[1993]]. Le projet fut abandonné.
+
+En [[1993]], la Défense connaît sa seconde crise. Il faut attendre [[1997]] pour qu'un redémarrage spectaculaire surgisse, illustré par la construction des tours de Cœur Défense, par Jean Paul Viguier architecte, alors le plus grand projet de ce type construit en Europe ; les tours jumelles de Cœur Défense seront livrées en 2001.
+
+=== Les années 2000 ===
+Le quartier d'affaires est classé quatrième en ce qui concerne l'attractivité, derrière la [[Cité de Londres]], [[Midtown (Manhattan)|Midtown]] à [[New York]] et [[Marunouchi]] à [[Tokyo]]. Le quartier est cependant plus attractif que [[Canary Wharf]] à Londres et le [[Financial District (Manhattan)|Financial district]] de New York<ref>{{Lien web |langue=fr |titre=La Défense, bien placée dans la compétition entre quartiers d'affaires |url=https://www.lesechos.fr/2017/11/la-defense-bien-placee-dans-la-competition-entre-quartiers-daffaires-188023 |site=Les Echos |date=2017-11-22 |consulté le=2023-06-22}}</ref>{{,}}<ref>{{Lien web |langue=fr-FR |nom=lefigaro.fr |titre=La Défense reste l’un des quartiers d’affaires les plus attractifs au monde |url=https://immobilier.lefigaro.fr/article/la-defense-reste-l-un-des-quartiers-d-affaires-les-plus-attractifs-au-monde_72fc6c0e-99a9-11ea-8562-2210f755e38b/ |site=Le Figaro |date=2020-05-20 |consulté le=2023-06-22}}</ref>.
+
+De nouvelles tours, appelées [[tour T1]] ({{Unité|185|mètres}}) des architectes [[Valode et Pistre]] et [[tour Granite]] ({{Unité|184|mètres}}) par [[Christian de Portzamparc]] ont été achevées en 2008. La plus grande tour, la [[tour First]] ({{unité|231|mètres}}), devient le plus haut [[gratte-ciel]] de France jusqu'en 2025 avec la livraison de [[The Link (gratte-ciel)|The Link]], siège social de [[TotalEnergies|TotalÉnergies]]<ref>{{Lien web |langue=fr-FR |prénom=Par David Livois Le 27 juillet 2017 |nom=à 20h06 |titre=Total choisit La Défense et la tour Link pour installer son QG mondial |url=https://www.leparisien.fr/hauts-de-seine-92/puteaux-92800/total-choisit-la-defense-et-la-tour-link-pour-installer-son-qg-mondial-27-07-2017-7161477.php |site=leparisien.fr |date=2017-07-27 |consulté le=2025-05-02}}</ref>.
+
+Une partie des services du [[ministère de l'Écologie, du Développement durable et de l'Énergie]] et du [[ministère de l'Égalité des Territoires et du Logement]] est implantée dans la [[Arche de la Défense|Grande Arche]], la [[tour Séquoia]] et la [[tour Pascal]].
+
+=== La Défense 2015 : un plan de relance ===
+À la suite de la lettre de mission de [[François Goulard]], secrétaire d’État aux Transports, en date du {{date|1er|mars|2005}}, [[Bernard Bled]], directeur général de l'EPAD, propose le {{date|2|décembre|2005}} à son conseil d'administration le [[projet La Défense 2015|projet la Défense 2015]]<ref name=":0">{{Lien web |titre=Projet Défense 2015 : réaménagement de La Défense |url=https://web.archive.org/web/20220401120705/http://www.linternaute.com/savoir/grands-chantiers/06/dossier/la-defense-2015/en-savoir-plus.shtml |site=linternaute.com via [[Internet Archive]] |consulté le=2022-04-01 |archive-date=1 avril 2022}}.</ref>, un important plan de modernisation du quartier d'affaires afin de lui conférer une dimension nouvelle. Les principaux axes sont :
+* régénérer les tours obsolètes ;
+* autoriser de nouvelles constructions ;
+* veiller à l'équilibre bureaux/logements ;
+* faciliter les liaisons avec les lieux d'habitation des salariés de La Défense.
+
+Les objectifs sont<ref name=":0" /> :
+* la construction de {{unité|150000|m|2}} de bureaux supplémentaires dans le cadre des opérations de démolition/reconstruction ;
+* la construction de {{unité|300000|m|2}} de bureaux dans le cadre d'opérations neuves ;
+* la réalisation de {{unité|100000|m|2}} de logements.
+
+L’État valide en {{date|juillet 2006}} ce plan de relance dont la finalisation est annoncée autour de [[2015]] et qui permettrait au quartier d'affaires de confirmer son leadership européen dans le marché de bureaux, avec environ {{Unité|4000000|m|2}} de surfaces tertiaires. Ce plan de renouveau pourrait également permettre de développer l'importance financière de Paris en Europe, marché aujourd'hui très largement dominé par Londres.
+
+Plusieurs faits peuvent justifier ce plan. La très forte pression immobilière pousse à la création de nouvelles tours de bureaux à Paris ou à proximité, nettement plus économiques que les multiples petites constructions ou la transformation de bâtiments résidentiels existants et qui auraient l'avantage de ne pas nuire au parc immobilier de résidence en région parisienne. Par son emplacement, et des règles d'urbanisme plus souples que [[Règlements d'urbanisme de Paris|dans Paris même]], la Défense offre de réelles possibilités. D'autres secteurs proches de Paris sont envisagés en [[Seine-Saint-Denis]] (plus accessible et plus proche aussi des zones économiques des aéroports de Roissy-Charles-de-Gaulle, les possibilités de transport étant beaucoup moins saturées), un département où les tours résidentielles sont fort nombreuses afin de rééquilibrer tissu résidentiel et activité économique. Cependant, c'est plutôt au sud de Paris (plus accessible depuis la zone aéroportuaire d'Orly) que devrait se développer immédiatement une nouvelle zone en rive de Seine prolongeant les secteurs parisiens de Tolbiac et Bercy. Les promoteurs du projet de La Défense pensent que c'est la Défense qui sera le moteur permettant d'attirer les entreprises étrangères en France, et que cela favorisera l'activité des autres pôles économiques tout autour de Paris.
+
+Il devra toutefois surmonter plusieurs facteurs de blocage : perspectives médiocres à court terme de l'économie française, volonté des pouvoirs publics de rééquilibrer un emploi du [[secteur tertiaire]] trop concentré dans les [[Hauts-de-Seine]], moyens de transport saturés ne permettant pas de faire face à l'afflux de nouveaux salariés.
+
+La relance des projets de démolition-reconstruction, permettant d'optimiser les espaces et d'éviter les coûteux réaménagements ou consolidation d'immeubles existants en vue de leur rehausse, ont été grandement facilités par la décision publique de ne plus taxer la construction de toute la surface de bureaux construite, mais seulement la surface supplémentaire apportée par la reconstruction.
+
+Plusieurs projets naissent dans le cadre de ce plan de relance<ref>{{Lien web |langue=fr |titre=Paris La Défense : tous les projets d'aménagement du territoire |url=https://parisladefense.com/fr/decouvrir/projets/ |site=parisladefense.com |consulté le=2022-04-01}}</ref> :
+
+À Courbevoie :
+* [[Tour First]] : projet de rénovation et extension de la tour Axa, inauguré en {{date|mai 2011}}.
+* [[Tour D2|D2]] : projet de démolition-reconstruction de l'immeuble Veritas, inauguré en {{date|janvier 2015}}.
+* [[Tour Carpe Diem|Carpe Diem]] : projet de démolition-reconstruction de l'immeuble France Telecom, livré en {{date|septembre 2013}}.
+
+À Puteaux :
+* [[Immeuble Basalte]] : construction nouvelle, livrée en 2013.
+* [[Tour Majunga|Majunga]] : construction nouvelle, achevée en {{date|juillet 2014}}.
+
+<gallery mode="packed">
+Panorama La Défense.jpg|<center>Le quartier, depuis la [[tour Défense 2000]].</center>
+</gallery>
+
+=== Les années 2020 : une nouvelle stratégie de développement ===
+En 2018, avec la création du nouvel établissement public [[Paris La Défense (établissement public)|Paris La Défense]], le quartier adopte une nouvelle stratégie de développement fondée sur la lutte contre le [[dérèglement climatique]]. L’établissement Paris La Défense se fixe pour objectif de réduire par deux les émissions de [[gaz à effet de serre]] du quartier d'ici 2030<ref>{{Lien web |langue=fr |auteur1=Emmanuel Egloff |titre=Le quartier de la Défense se prépare pour le futur |url=https://www.lefigaro.fr/conjoncture/le-quartier-de-la-defense-se-prepare-pour-le-futur-20211003 |accès url=payant |site=Le Figaro |date=2021-10-03 |consulté le=2025-05-02}}.</ref>. Le plan d'action de Paris La Défense vise à repenser les modes d'aménagement et de construction, en revisitant les approches de transformation des espaces publics et des bâtiments existants. C’est dans cette perspective qu’a été lancé l’appel à projets mixtes et bas carbone « Empreintes »<ref name=":1">{{Article|langue=fr|titre=Immobilier d'entreprise : le retour en grâce de Paris La Défense ?|périodique=Les Échos|date=2024-12-11|lire en ligne=https://www.lesechos.fr/thema/articles/immobilier-dentreprise-le-retour-en-grace-de-paris-la-defense-2137196|archiveurl=http://web.archive.org/web/20241214065010/https://www.lesechos.fr/thema/articles/immobilier-dentreprise-le-retour-en-grace-de-paris-la-defense-2137196|archivedate=2024-12-14|consulté le=2025-05-02}}</ref>. Le plan vise également à favoriser le [[vivre-ensemble]] et à renforcer l’implication des parties prenantes dans la dynamique du territoire.
+
+Le projet du parc de 5 ha sur l’esplanade de La Défense est initié en 2022. Ce parc urbain de 5 Ha est conçu par [[Michel Desvigne]]<ref name="Un grand parc pour transformer l’esplanade de la Défense">{{Article|langue=fr|titre=Un grand parc pour transformer l’esplanade de la Défense|périodique=Le Monde|date=2022-07-05|lire en ligne=https://www.lemonde.fr/economie/article/2022/07/05/un-grand-parc-pour-transformer-l-esplanade-de-la-defense_6133414_3234.html|consulté le=2025-05-02}}</ref>. Plusieurs immeubles voient le jour :
+
+À Courbevoie :
+* La [[tour Trinity]] : immeuble neuf en 2020.
+* [[Tour Adria|Hopen]] : restructuration de la tour Adria en 2025.
+
+À Puteaux :
+* La [[tour Hekla]] : immeuble neuf imaginé par [[Jean Nouvel]] en 2022.
+* Altiplano : restructuration de l'immeuble Île-de-France en 2024.
+* Lightwell : restructuration de l'immeuble Galilée en 2024.
+* [[The Link (gratte-ciel)|The Link]] : immeuble neuf, tour la plus haute de France, en 2025.
+* Lilo : immeuble neuf accueillant 644 logements étudiants.
+
+À Nanterre :
+* [[L'Archipel (Nanterre)|L'Archipel]] : siège de Vinci en 2021.
+* L'Arboretum : plus grand campus en bois d'Europe en 2024.
+
+== Principes d'aménagement urbain ==
+[[Fichier:Le quartier de la Défense vu de la Tour Saint-Jacques, Paris août 2014.jpg|vignette|Le quartier de La Défense dans la perspective de l'[[axe historique de Paris]].
+
+De l'avant-plan à l'arrière-plan : le [[Palais du Louvre|Louvre]], le [[jardin des Tuileries]], l'[[Arc de triomphe de l'Étoile]], La Défense et en son centre la [[Arche de la Défense|grande Arche]].]]
+L'aménagement général du quartier de La Défense a été pensé selon les principes du [[mouvement Moderne]] entre les [[années 1960]] et [[Années 1980|1980]]. L'organisation des espaces repose sur une stricte séparation des flux. Le quartier s'articule autour d'une vaste [[urbanisme sur dalle|dalle]] regroupant l'ensemble des circulations piétonnes, tandis que les circulations automobiles, les livraisons et les parkings sont situés en périphérie ou sous la dalle.
+
+Aujourd'hui, ce quartier est l'un des exemples les plus aboutis au monde de l'application des principes de la [[Charte d'Athènes (1933)|Charte d'Athènes]].
+[[Fichier:Schéma_présentant_la_dalle_de_La_Défense.jpg|vignette|Schéma présentant l'aménagement de la dalle de La Défense]]
+
+=== Dalle de la Défense ===
+[[Fichier:Ehrenmal "La Defense".JPG|thumb|Vue du quartier de La Défense avec la statue ''[[La Défense de Paris (groupe sculpté)|La Défense de Paris]]'' devant la [[Fontaine (Agam)|fontaine Agam]], où elle se trouvait entre 1983 et 2017, et de la tour D2 en arrière-plan.]]
+
+La dalle du quartier d'affaires se distingue singulièrement d'un espace de circulation traditionnel. Elle constitue un vaste espace public ({{unité|30|ha}}) réservé à la circulation exclusive des piétons et des véhicules de secours. Orientée selon l'[[axe historique]] et suivant le terrain naturel, elle organise les flux et permet la desserte des secteurs et bâtiments de la Défense.
+
+Le grand axe peut être divisé en séquences en fonction des différentes ambiances urbaines créées par le bâti et l'aménagement des espaces. Ainsi, en partant du pont de Neuilly, on trouve :
+* le carrefour du pont de Neuilly : il s'agit d'un vaste carrefour routier assurant les échanges entre l'[[Autoroute A14 (France)|A 14]], le boulevard circulaire et les quais de [[Seine]], traversé par la portion aérienne de la [[Ligne 1 du métro de Paris|ligne 1]] du métro ;
+* le bassin Takis : à l'extrémité est de la dalle, il offre une vue remarquable vers [[Neuilly-sur-Seine|Neuilly]] et [[Paris]] ([[axe historique]] et [[tour Eiffel]]) ;
+* l'esplanade : l'axe historique prend ici la forme d'une allée plantée de platanes abritant des espaces de repos et de loisirs (bancs, boulodromes improvisés). C'est la séquence la plus étroite de l'axe, bordée d'immeubles bas, qui fait l’objet d’un important projet de transformation en parc urbain de 5 ha ;
+* la place de la Défense : située au niveau du rond-point de la Défense, elle est bordée de tours ([[Tour Ariane|Ariane]], [[Tour Opus 12|Opus 12]], [[Cœur Défense]], etc.). C'est un lieu de circulation intense pour les piétons. On y trouve l'espace d'information de [[Paris La Défense]] ;
+* le parvis de la Défense : espace majeur du grand axe à la Défense, il est encadré par les trois équipements principaux du quartier que sont la Grande [[Arche de la Défense]], le CNIT et le centre commercial Les Quatre Temps. Juste sous la dalle se trouve la salle d'échange RER/Métro/Transilien/Tramway/Bus. Il est le support de nombreuses animations tout au long de l'année (marché de Noël, expositions, feu d'artifice, etc.)
+
+La dalle compte plusieurs extensions de part et d'autre de l'axe principal ; ces dernières sont à proximité du boulevard circulaire et des quartiers périphériques.
+
+On citera notamment :
+* la place des Saisons ;
+* la place Jean-Millier (anciennement ''place de la Coupole''), où se trouvent les tours Total et Areva ;
+* le cours Valmy, desservant le siège de la [[Société générale]].
+
+=== Réseau de voirie ===
+[[File:Twilight in La Défense, Paris 2014.jpg|thumb|Le pont de Neuilly et les gratte-ciel du quartier d'affaires de nuit.]]
+
+Le réseau de voirie de la Défense est issu des travaux conduits dans les [[années 1960]] et [[Années 1970|1970]] par l'EPAD. Le réseau de rues préexistant a complètement disparu.
+
+Le réseau s'articule autour :
+* de l'[[Autoroute française A14|A14]] (tunnel de la Défense) et de ses deux sorties (l'une vers [[Courbevoie]] et [[La Garenne-Colombes]] ([[Route nationale 192|RD 992]]), l'autre vers [[Puteaux]] et [[Nanterre]] ([[Route nationale 13 (France)|RD 913]]) ;
+* du [[boulevard circulaire de la Défense]] : boulevard périphérique du quartier en sens unique assurant la desserte du quartier et les liens vers les communes voisines ;
+* de la voirie souterraine : voies assurant la desserte des bâtiments de La Défense et permettant les accès aux parkings du quartier et à la gare routière. Elles sont situées sous la dalle piétonne.
+
+=== Nouveau défi de la durabilité ===
+{{Articles connexes|Durabilité|Sustainable Building Alliance}}
+[[File:Courbevoie et La Défense vus du pont de Levallois.jpg|thumb|Courbevoie et La Défense vus du pont de Levallois.]]
+
+Le quartier de La Défense a été conçu à une époque où les problèmes [[Environnement en France|environnementaux]] n'étaient pas encore perçus comme critiques. L'émergence progressive depuis les [[années 1970]] de [[Protection de l'environnement#Action politique|politiques environnementales]], puis plus globalement de [[développement durable]], oblige à reconsidérer certains principes d'[[architecture]] et d'[[urbanisme]].
+
+Notamment, les méthodes d'évaluation de la [[qualité environnementale]] actuellement disponibles sur le marché n’ont jamais été conçues pour être utilisées sur plusieurs échelles : le local et /ou l'international dans plusieurs pays. Elles ont toutes un certain « goût » local, national. Ceci explique pourquoi les comparaisons entre ces différents systèmes ne sont pas simples. Cette situation, qui ne permet pas d'établir des [[indicateur]]s globaux ni de comparer les [[bâtiment (construction)|bâtiments]] dans plusieurs pays, explique le phénomène de double voire triple [[certification]] de certains [[immeubles de grande hauteur]] (IGH) dans le quartier de la Défense.
+
+En 2022, est lancé l'appel à projet Empreintes, dans le but de faire de la Défense le « premier quartier d'affaires post-carbone du monde »<ref>{{Lien web |langue=fr |titre=La Défense s'offre la première tour 100 % modulaire bois de France |url=https://www.lesechos.fr/pme-regions/ile-de-france/la-defense-soffre-la-premiere-tour-100-modulaire-bois-de-france-1980712 |site=Les Échos |date=2023-09-22 |consulté le=2023-09-23}}.</ref>.
+
+=== Destination de loisirs du Grand Paris ===
+La Défense accueille plusieurs événements et équipements culturels et de loisirs. Depuis 2017, la [[Paris La Défense Arena]] propose des concerts et spectacles. Le quartier organise également un [[festival de jazz]], un marché de Noël considéré comme le plus vaste d’Île-de-France<ref>{{Lien web |langue=fr |auteur1=Grégoire Godefroy |titre=Le plus grand marché de Noël d'Île-de-France est à La Défense ! - ici |url=https://www.francebleu.fr/emissions/france-bleu-paris-c-est-ici-que-ca-se-passe/marche-de-noel-de-la-defense-le-plus-grand-marche-de-noel-d-ile-de-france-9412085 |site=ici, le média de la vie locale |périodique=ici.fr |date=2024-11-15 |consulté le=2025-05-02}}.</ref>, ainsi que des événements estivaux comme Garden Parvis. Des food trucks sont régulièrement présents sur l’esplanade, et des installations artistiques temporaires, telles que celles du parcours Les Extatiques<ref>{{Lien web |auteur=Catherine Bocquet |titre=Avec Les Extatiques, l'art s'installe sous la dalle de la Défense |url=https://www.lesechos.fr/pme-regions/ile-de-france/avec-les-extatiques-lart-sinstalle-sous-la-dalle-de-la-defense-2073872 |site=Les Échos |date=4 février 2024 |consulté le=2 mai 2025}}</ref>, y sont proposées. Enfin, la Cité de l’Histoire, située à proximité de la Grande Arche, propose un parcours immersif consacré à l’[[histoire de France]]<ref>{{Lien web |auteur=Roxana Azimi |titre=Les Cités de l’histoire, nouvel outil d’influence des entrepreneurs ultraconservateurs |url=https://www.lesechos.fr/pme-regions/ile-de-france/avec-les-extatiques-lart-sinstalle-sous-la-dalle-de-la-defense-2073872 |site=Les Échos |date=24 janvier 2025 |consulté le=2 mai 2025}}</ref>.
+
+=== Végétalisation du quartier ===
+Le quartier d’affaires fait l’objet d’un plan de végétalisation de ses espaces publics. On compte aujourd’hui 131 ha d’espaces végétalisés, répartis en 7 parcs et 3 jardins partagés. La végétalisation du quartier vise à renforcer le confort d’usage pour les utilisateurs et réduire les îlots de chaleur<ref name="Un grand parc pour transformer l’esplanade de la Défense" />. En 2024, Paris La Défense s’est doté d’un plan arbres qui vise à préserver et développer le patrimoine arboricole du quartier. Ce plan vise à préserver et renforcer les 113 essences d’arbres différentes du quartier<ref>{{Lien web |auteur=Catherine Bocquet |titre=Les arbres de la Défense, un patrimoine à préserver |url=https://www.lesechos.fr/pme-regions/ile-de-france/les-arbres-de-la-defense-un-patrimoine-a-preserver-2151391 |site=Les Échos |date=28 février 2025 |consulté le=2 mai 2025}}</ref>.
+
+Parcs du quartier de La Défense : le [[parc André-Malraux]] (Nanterre), l’éco-jardin Majunga (Puteaux), le parc de l’Esplanade (Puteaux-Courbevoie), les jardins de l’Arche (Nanterre), le parc Diderot (Nanterre), le parc du chemin de l’Île (Nanterre), le parc Hoche (Nanterre).
+
+Jardins partagés de la Défense<ref>{{Lien web |langue=fr-FR |prénom1=Adrien |nom1=Teurlais |titre=La Défense s’offre un quatrième jardin partagé |url=https://www.defense-92.fr/environnement/la-defense-soffre-un-quatrieme-jardin-partage-62222 |site=Defense-92.fr |date=2019-10-25 |consulté le=2025-05-02}}</ref> : le Jardin des continents (Puteaux), le jardin des Reflets (Courbevoie), le jardin suspendu (Puteaux).
+
+== Travailler et vivre à la Défense ==
+
+=== Tissu économique ===
+Le quartier compte 2800 entreprises, dont 600 grandes entreprises, 600 ETI et {{Unité|1600 PME}}. À sa création le quartier d’affaires réunissait essentiellement des entreprises de l’[[énergie]], de l’[[audit]], de la [[banque]] et de l’[[assurance]]. Le tissu économique est aujourd’hui beaucoup plus diversifié avec des entreprises du [[luxe]], du [[commerce de détail]], de la [[communication]] ou encore de l’[[industrie pharmaceutique]]<ref name=":1" />. Afin d’accompagner l’arrivée de ces nouveaux profils, l’établissement public Paris La Défense a mis en place un pack de bienvenue, offrant plusieurs services aux nouvelles entreprises s’installant dans le quartier<ref>{{Lien web |langue=fr |titre=Paris la Défense : création d’un pôle Promotion territoriale et internationale |url=https://hospitality-on.com/fr/mice/paris-la-defense-creation-dun-pole-promotion-territoriale-et-internationale |site=Hospitality ON |consulté le=2025-05-02}}</ref>.
+
+=== Géographie ===
+De nos jours, la Défense est partagée entre les territoires de [[Puteaux]], [[Courbevoie]], [[Nanterre]] et [[La Garenne-Colombes]]. La quasi-totalité du territoire administré par l'[[EPAD]] se trouvait initialement sur ces deux premières communes. L'[[EPADESA]], puis l'Établissement public Paris La Défense, couvrent une zone beaucoup plus vaste dont l'essentiel se trouve à Nanterre et dépasse largement les limites originelles du quartier de la Défense.
+
+[[Fichier:Map_La_D%C3%A9fense.jpg|thumb|center|600px|<center>Carte de la Défense, avant l'élargissement de son aire d'aménagement, alors découpée entre les communes de [[Puteaux]] et [[Courbevoie]], seule une petite partie se trouvant alors à [[Nanterre]].</center>]]
+
+=== Enseignement secondaire ===
+La Défense accueille depuis la rentrée de 2019 l'[[École européenne Paris La Défense]], établissement public gratuit, qui prépare au [[baccalauréat européen]]<ref>[https://www.leparisien.fr/hauts-de-seine-92/courbevoie-ca-y-est-l-ecole-europeenne-est-open-02-09-2019-8144175.php Courbevoie : ça y est, l’école européenne est open]</ref>.
+
+=== Enseignement supérieur ===
+Paris La Défense compte près de 70 000 étudiants, répartis dans plus de cinquante écoles<ref>{{Lien web |langue=fr-FR |titre=Le quartier d’affaires parisien de La Défense va-t-il se transformer en campus universitaire ? |url=https://www.sudouest.fr/economie/le-quartier-d-affaires-parisien-de-la-defense-va-t-il-se-transformer-en-campus-universitaire-17334629.php |site=SudOuest.fr |date=2023-11-04 |consulté le=2025-05-02}}</ref>. Il rassemble notamment le [[Pôle universitaire Léonard-de-Vinci]], l'IA Institut<ref>[https://www.usinenouvelle.com/article/ia-institut-s-apprete-a-devenir-un-pole-d-enseignement-de-reference-autour-des-datas-et-de-l-ia.N2188493 IA Institut s’apprête à devenir un pôle d’enseignement de référence autour des datas et de l’IA]</ref>, un campus de l'[[École pour l'informatique et les techniques avancées|EPITA]]<ref>{{Lien web |titre=Le ministère des Armées recrute des profils cyber à l'Epita |url=https://www.lemondeinformatique.fr/actualites/lire-le-ministere-des-armees-recrute-des-profils-cyber-a-l-epita-91780.html |site=[[Le Monde informatique]] |consulté le=}}.</ref>, l'établissement d'enseignement supérieur privé français [[Omnes Éducation]], le campus parisien du réseau Compétences et Développement (C&D)<ref>{{Article|langue=fr|titre=A Courbevoie, un ancien immeuble de bureaux reconverti pour 5.000 étudiants|périodique=Les Echos|date=2022-11-04|lire en ligne=https://www.lesechos.fr/pme-regions/ile-de-france/a-courbevoie-14-ecoles-post-bac-bientot-reunies-dans-un-ancien-immeuble-de-bureaux-1876007|archiveurl=http://web.archive.org/web/20240227141921/https://www.lesechos.fr/pme-regions/ile-de-france/a-courbevoie-14-ecoles-post-bac-bientot-reunies-dans-un-ancien-immeuble-de-bureaux-1876007|archivedate=2024-02-27|consulté le=2026-01-10}}</ref>, ainsi que quatre [[Grande école|grandes écoles]] de commerce : [[EDC Paris Business School]], [[ESSEC Business School]], [[ICN Business School]] et [[IÉSEG School of Management]]<ref>[https://parisladefense.com/fr/download/kiosque/Guides_thematiques/etudier_a_paris_la_defense/etudier_a_paris_la_defense/assets/common/downloads/files/etudier_a_paris_la_defense.pdf ÉTUDIER]</ref>.
+
+=== Transports en commun ===
+==== Présent ====
+[[File:La Défense station hall - 2020-08-18.jpg|thumb|Le hall principal de la [[gare de la Défense]].]]
+[[File:Tramway T2 Faubourg de l'Arche 14-09-20.jpg|thumb|Une rame du [[Ligne 2 du tramway d'Île-de-France|tramway T2]] passant au pied des tours à proximité de la station Faubourg de l'Arche.]]
+{{Article connexe|Gare de la Défense|La Défense (métro de Paris)|Esplanade de la Défense (métro de Paris)|Faubourg de l'Arche (station tramway de Paris)}}
+
+Selon une étude réalisée pour l'[[Établissement public pour l'aménagement de la région de la Défense|ÉPAD]] en 2006, 9 salariés sur 10 se rendaient à la Défense en transports en commun - la part des déplacements en voiture reculant de 17 % en 1998 à 13 % en 2006. Toutefois, compte tenu de la croissance programmée de la Défense dans la décennie à venir, {{formatnum:40000}} nouveaux salariés devraient être accueillis sur le site, il paraît nécessaire de développer l'offre de transports en commun<ref>Nicolas Reynaud, Déplacements - La Défense : 90 % des salariés utilisent les transports publics, dans la revue ''Ville & transports-magazine'' du {{date|20|décembre|2006}}</ref>.
+
+Le quartier de la Défense est desservi par plusieurs stations et lignes ferroviaires :
+* [[Gare de la Défense]] et station de métro ''[[La Défense (métro de Paris)|La Défense]]'', sur la [[ligne A du RER]], la [[ligne E du RER]], les lignes [[Ligne L du Transilien|Transilien L]] et [[Ligne U du Transilien|Transilien U]], la [[Ligne 1 du métro de Paris|ligne de métro 1]] et la [[Ligne 2 du tramway d'Île-de-France|ligne de tramway T2]] ;
+* [[Esplanade de la Défense (métro de Paris)|Esplanade de la Défense]], sur la ligne de métro 1 ;
+* ''Faubourg de l'Arche'', sur la ligne de tramway T2.
+
+Une quinzaine de lignes du [[réseau de bus RATP]] et une du [[Noctilien]] traversent ou font terminus dans le quartier. En outre, le [[Terminal Jules Verne]]<ref name="TerminalJulesVerne" /> accueille le terminus de plusieurs lignes des réseaux [[Réseau de bus Poissy - Les Mureaux|Poissy - Les Mureaux]], [[Réseau de bus du Mantois|Mantois]] et [[Réseau de bus Saint-Germain Boucles de Seine|Saint-Germain Boucles de Seine]].
+
+Cette accessibilité en transports en commun est l'un des facteurs ayant participé au développement du quartier d'affaires. Cependant, l'accessibilité de la Défense souffre aujourd'hui de la saturation chronique de ces lignes.
+
+Le [[Centre des nouvelles industries et technologies|CNIT]], premier jalon du nouveau quartier, est édifié au bord de la [[ligne Paris-Saint-Lazare - Versailles-Rive-Droite]]. La [[gare de la Défense]] est alors construite sur cette ligne qui passe aujourd'hui sous le parvis et l'[[Arche de la Défense]]. La Défense connaît sa première phase d'expansion lorsque la [[ligne A du RER d'Île-de-France]] est inaugurée début [[1970]] : la gare souterraine [[réseau express régional d'Île-de-France|RER]] de la Défense, aux dimensions particulièrement monumentales, assure la correspondance avec la ligne de banlieue ; désormais la Défense est à 11 minutes du centre de [[Paris]] et les résidents de la banlieue Est peuvent atteindre en une demi-heure ce nouveau lieu de concentration de l'emploi tertiaire. La gare est en [[zone 3 des transports en commun d'Île-de-France]].
+
+Pour faire face à la croissance du trafic, la [[ligne 1 du métro de Paris]], dont le terminus se situait antérieurement au [[Pont de Neuilly (métro de Paris)|Pont de Neuilly]], est prolongée en [[1992]] jusqu'à [[La Défense (métro de Paris)|la Défense]]<ref>L'[[Établissement public pour l'aménagement de la région de la Défense|EPAD]] prévoyait déjà le prolongement de la ligne 1 dans les années 1970, et prévoit le gros œuvre de 2 stations : [[La Défense - Michelet (métro de Paris)|La Défense — Michelet]], et [[Élysées La Défense (métro de Paris)|Élysées La Défense]]. La RATP choisit un autre trajet pour éviter de faire un tunnel sous la Seine, les deux stations ne seront jamais reliées au réseau.</ref>, à proximité de la gare SNCF, mais ce terminus sera considéré comme étant en [[zone 1 des transports en commun d'Île-de-France|zone urbaine]], comme toutes les stations de métro. La correspondance avec le RER A, en voie de saturation, et le Transilien permet de soulager un peu ces lignes, mais sature à son tour la ligne 1. Une station intermédiaire, [[Esplanade de la Défense (métro de Paris)|Esplanade de la Défense]], dessert l'Est de la dalle, près du [[pont de Neuilly]].
+
+En [[1995]], la création du [[Ligne U du Transilien|Transilien U]] permet une relation directe avec la ville nouvelle de [[Saint-Quentin-en-Yvelines]].
+
+En [[1997]], la [[Ligne 2 du tramway d'Île-de-France|ligne 2 du tramway]], prolongement de l'ancienne ligne des Moulineaux depuis Puteaux vers la Défense et transformée en tramway, est inaugurée. Assurant une desserte en site propre entre la Défense et [[Gare d'Issy-Val de Seine|Issy-Val de Seine]]. La ligne est rapidement victime de son succès et le passage aux rames doubles en [[2005]] ne fait que retarder un peu sa saturation. Elle est prolongée jusqu'à la [[Porte de Versailles (métro de Paris)|Porte de Versailles]] le {{date|21|novembre|2009}} et jusqu'au [[Pont de Bezons]] le {{date|19|novembre|2012}}, permettant la desserte nouvelle du Faubourg de l'Arche, dans le secteur ''Arche Nord'' de La Défense<ref>http://www.ladefense.fr/signaletique/kit-demultiplication/plan_pieton.pdf Defacto - Retrouvez-vous à La Défense</ref>.
+
+Depuis {{date||avril|2011}}, la ligne 1 est entièrement équipée de [[Porte palière (métro)|portes palières]] dans le cadre de [[Automatisation de la ligne 1 du métro de Paris|son automatisation]], permettant ainsi de supprimer les « accidents voyageurs ». Commencée en {{date|novembre 2011}}, l’automatisation de la ligne 1 est terminée en {{date|février 2013}}.
+
+Depuis 2024, le quartier compte deux nouvelles stations du [[Ligne E du RER d'Île-de-France|RER E]] : [[La Défense Grande Arche (métro de Paris)|La Défense Grande Arche]] et [[Nanterre La Folie (métro de Paris)|Nanterre La Folie]]<ref>{{Lien web |langue=fr |nom1=Iris |titre=Trois nouvelles gares ouvrent aujourd'hui sur le RER E |url=https://malignee.transilien.com/2024/05/07/cap-a-louest-le-nouveau-troncon-du-rer-e-est-ouvert-aux-voyageurs/ |site=Ensemble sur le RER E |date=2024-05-07 |consulté le=2025-05-02}}</ref>.
+
+==== Avenir ====
+[[File:RER Paris Ligne E tracé réel 2026.svg|thumb|Le [[Ligne E du RER d'Île-de-France|RER E]] dessert le quartier d'affaires depuis 2024, et devrait desservir [[Mantes-la-Jolie]] en 2027.]]
+
+Depuis le {{date|6 mai 2024}}, le [[Prolongement de la ligne E du RER d'Île-de-France à l'ouest|prolongement vers l'ouest de la ligne E du RER]] crée de nouvelles liaisons. Du côté est, les nouvelles gares de [[gare de la Défense|La Défense-Grande Arche]], construite sous le [[Centre des nouvelles industries et technologies|CNIT]] à proximité immédiate de celle de la [[ligne A du RER]], et de [[Gare de Nanterre-La Folie|Nanterre-La Folie]], proche de [[gare de Nanterre-Préfecture|Nanterre Préfecture]] et intégrée au périmètre de la Défense depuis la fusion avec [[Seine-Arche]], relient directement les gares du [[Gare de Paris-Nord|Nord]] et de l'[[Gare de Paris-Est|Est]] et le site de [[Marne-la-Vallée]] ainsi que, par correspondance, l'[[aéroport Paris-Charles-de-Gaulle]]. Du côté ouest, le prolongement doit atteindre [[Mantes-la-Jolie]] en 2027.
+
+Le [[Grand Paris Express]] prévoit, d'ici à 2030, une desserte de la [[Ligne 15 du métro de Paris|ligne 15]] à La Défense et à Nanterre. À plus long terme, la [[Ligne 18 du métro de Paris|ligne 18]] desservira Nanterre.
+
+=== La Défense, exposition permanente de sculpture moderne ===
+{{Article détaillé|Liste des œuvres d'art de la Défense}}
+
+Le site de la Défense est parsemé d'environ 60 [[Œuvre d'art|œuvres d'art]] – fresques et sculptures modernes souvent de taille monumentale – qui trouvent dans ce lieu un cadre bien adapté. Les plus remarquables sont :
+* ''[[La Défense de Paris (statue)|La Défense de Paris]]'' de [[Louis-Ernest Barrias]], qui a donné son nom au quartier ;
+* l'''[[Araignée rouge (sculpture)|Araignée Rouge]]'' d'[[Alexander Calder]] – une sculpture de {{Unité|15|mètres}} de haut – située non loin de la [[Tour TotalEnergies (Coupole)|tour Total]] ;
+* ''[[Deux personnages fantastiques]]'' de [[Joan Miró]] devant l'une des entrées du centre commercial ''[[Les Quatre Temps]]'' ;
+* le ''[[Le Pouce (La Défense)|Pouce]]'' de [[César Baldaccini]], sculpture de {{Unité|12|mètres}} ;
+* la ''[[Fontaine (Agam)|fontaine monumentale]]'' de [[Yaacov Agam]] qui marque vers l'est la fin de la partie la plus animée de la Dalle ;
+* le ''[[Le Bassin|Bassin]]'' de [[Takis]], piqueté de signaux énigmatiques fermant la dalle vers l'Est (qui ont leur pendant à l'ouest de la Grande Arche) ;
+* les [[Doubles lignes indéterminées]] de [[Bernar Venet]] ;
+* la ''[[La Danse (Selinger)|Danse]]'' de [[Shelomo Selinger]], un ensemble de 35 jardinières sculptées, étendu sur les {{Unité|3600|m|2}} de la place Basse de l'esplanade Charles-de-Gaulle ;
+* la ''[[Le Moretti|Cheminée]]'' de [[Raymond Moretti]] haute de {{Unité|32|mètres}} et constituée de centaines de tubes colorés.
+Ainsi que des œuvres de [[François Morellet]], [[Jean-Pierre Raynaud]], [[Jean Dewasne]], [[Piotr Kowalski]], [[Richard Serra]], [[Anthony Caro]], [[Apel.les Fenosa]] ou [[Guillaume Bottazzi]]. Par ailleurs, [[Patrick Blanc]] a réalisé un [[Mur végétal (La Défense)|mur végétal]] dans le centre commercial ''Les Quatre Temps''.
+
+==== Les Extatiques ====
+En 2018 est créée une exposition estivale d'œuvres contemporaines pour célébrer les 60 ans du quartier, Les Extatiques. [[Fabrice Bousteau]], rédacteur en chef du magazine ''[[Beaux Arts Magazine]]'', est le directeur artistique de cette manifestation, devenue pérenne<ref>{{article|langue=fr|auteur1= Adelaïde Tenaglia |titre=À la Défense, l'art sert de levier d'attractivité|périodique=Les Échos|url=https://www.lesechos.fr/pme-regions/ile-de-france/a-la-defense-lart-sert-de-levier-dattractivite-1333991 |jour=22 |mois= juillet|année=2021|pages= |lire en ligne= }}.</ref>.
+
+=== La Défense, lieu de vie ===
+Les concepteurs du quartier de la Défense ont réservé une partie de l'espace à des [[immeubles d'habitation]] pour en faire un quartier équilibré et vivant. Le pari n'est pas entièrement réussi : la Défense, une fois les salariés partis, est un quartier peu animé, coupé en outre des villes voisines de [[Puteaux]], [[Courbevoie]] et [[Nanterre]] par le boulevard circulaire qui cerne le quartier. Mais la situation évolue puisque l'ouverture du cinéma UGC-Ciné Cité a donné un peu plus de vie le soir et le week-end, et des travaux en cours sur le circulaire tentent de porter remède à l'isolement du quartier.
+
+Il faut noter que le quartier de la Défense comporte une [[maison d'Église]], [[Notre-Dame de Pentecôte]], achevée en {{date|janvier 2001}} tout au début du {{IIIe millénaire}}, et présente à côté du CNIT, sur l'esplanade. Ce lieu de spiritualité d'un nouveau genre constitue, selon l'expression de l'[[évêque de Nanterre]], [[Gérard Daucourt]], un ''laboratoire'' pour l'[[évangélisation]] de la société laïque et sécularisée en [[France]]<ref>{{Ouvrage|langue=fr|auteur1=[[Michel Anglarès]]|titre=Chrétiens en quartier d'affaires, Une église à La Défense|sous-titre=enjeux pastoraux et théologiques|lieu=Paris|éditeur=[[Éditions L'Harmattan]]|collection=Religions et spiritualité|année=2012|pages totales=106|passage=14|isbn=978-2-336-00500-3}}.</ref>.
+
+Le [[diocèse de Nanterre]] et la maison d'Église Notre-Dame-de-Pentecôte ont transformé l’ancien relais Jean-XXIII en [[restaurant solidaire]]. Dans cet espace, situé au pied des tours de bureaux près de la tour EDF, est créé un vrai lieu de rencontre entre personnes précaires et salariés ou habitants des environs. La salle à manger est ouverte depuis le {{date|15|novembre|2021}}<ref>[https://www.chantiersducardinal.fr/projet/amenager-un-restaurant-solidaire-a-la-defense-92 Aménager un restaurant solidaire à la Défense (92)] sur le site des [[Chantiers du Cardinal]]</ref>. L'espace de la « maison de l'amitié » a pour mission de rencontrer, d'aider et d'accompagner les [[Sans-abri|personnes de la rue]], à La Défense<ref>[https://lamaisondelamitie.fr/ Site de la Maison de l'Amitié]</ref>.
+
+Selon une étude du professeur Steve Partensky publiée en 2006{{refnec}}, la population travaillant à La Défense est composée d'environ {{unité|150000|salariés}} dont l'âge moyen est de 40 ans et de {{unité|20000|résidents}} dont l'âge moyen est de 50 ans. La répartition par type d'emploi est le suivant<ref>{{Lien web|url=http://www.ladefense-seine-arche.fr/les-enjeux/enjeux-general/une-offre-de-transports-modernisee.html|titre=La Défense et Seine-Arche, les transports et le Grand Paris|id=La Défense et Seine-Arche, les transports et le Grand Paris|éditeur=EPAD / EPASA|consulté le=24-03-2010}}</ref> :
+
+{| align="center" border="0"
+| valign="top" width="50%" |
+{| class="wikitable sortable"
+|+ '''Salariés'''
+! Type d'emploi !! %
+|-
+| Cadre || 67
+|-
+| Employé || 17
+|-
+| Agent de maîtrise || 11
+|-
+| Autre || 4
+|-
+| Ouvrier || 1
+|}
+| valign="top" width="50%" |
+{| class="wikitable sortable"
+|+ '''Résidents'''<ref>3 % n'ont pas répondu</ref>
+! Type d'emploi !! %
+|-
+| Cadre ou cadre supérieur || 34
+|-
+| Retraité || 28
+|-
+| Employé || 22
+|-
+| Agents de maîtrise, technicien, ouvrier || 5
+|-
+| Élève et étudiant || 3
+|-
+| Artisan et commerçant || 3
+|-
+| Personne au foyer || 1
+|-
+| Chômeur || 1
+|}
+|}
+
+La Défense est dotée de quatre crèches d'entreprises permettant d'accueillir les enfants des salariés de la zone. Parmi ces crèches :
+* une est située dans le quartier Reflets (Place des Reflets) ;
+* deux sont situées dans le quartier Coupole-Regnault (passage Henri-Regnault<ref>people&baby : http://www.people-and-baby.com/carte</ref> et place Jean-Millier<ref>Crèche Attitude : http://www.creche-attitude.fr/corporate/realisations/tour_billons.html</ref>) ;
+* une quatrième est en cours d'aménagement à proximité du [[boulevard circulaire de la Défense]] (Quartier Vosges, Place des Vosges).
+
+=== La Défense, siège d'administration ===
+Les services du [[ministère de l'Écologie, du Développement durable et de l'Énergie]] et du [[ministère de l'Égalité des Territoires et du Logement]], hormis les cabinets ministériels et certains services spécifiques, sont implantés dans la [[Arche de la Défense|Grande Arche]] (jusqu'en {{date|décembre 2014}} et de nouveau à partir de 2017), la [[tour Pascal]] (jusqu'en 2017), et la [[tour Séquoia]].
+
+Le [[Bureau d'enquêtes sur les événements de mer]] (BEAmer) est localisé dans la [[tour Voltaire]] ([[Puteaux]])<ref>"[http://www.beamer-france.org/contact.php?LangueCode=fr Nous contacter]." [[Bureau d'enquêtes sur les événements de mer]]. Consulté le {{date|16 février 2012}}. ([https://www.webcitation.org/65UJZr30w Archif])</ref>. Il se trouvait auparavant dans la [[tour Pascal B]]<ref>"[https://web.archive.org/web/20060719013157/http://www.beamer-france.org/contact/contact.htm Contact Us]." [[Bureau d'Enquêtes sur les Événements de Mer]]. {{date|19 juillet 2006}}. Consulté le {{date|16 février 2012}}.</ref>. Le {{2e|étage}} de la tour Voltaire est occupé par le siège du [[Bureau d'enquêtes sur les accidents de transport terrestre]] (BEA-TT)<ref>{{lien web|langue=en|url=http://www.bea-tt.equipement.gouv.fr/rubrique.php3?id_rubrique=7|titre=Contacter le BEA-TT|éditeur=Bureau d'enquêtes sur les accidents de transport terrestre|consulté le=11 Août 2009}} - "Tour Voltaire, {{2e|étage}}, 92055 La Défense Cedex"</ref>.
+
+== Chiffres ==
+=== Quartier d'affaires ===
+* {{unité|3740000|m²}} de [[bureau (immobilier)|bureaux]]<ref>{{Lien web|titre=Le parc immobilier connu au mètre carré près ! - Paris La Défense|url=https://parisladefense.com/fr/actualites/article/developpement-territorial/le-parc-immobilier-connu-au-metre-carre-pres|site=parisladefense.com|consulté le=2020-04-24}}</ref> (45 millions de m² pour l'agglomération parisienne) ;
+* {{unité|2800|entreprises}} dont quatorze des vingt premières nationales et quinze des cinquante premières mondiales ;
+* {{unité|200000|salariés}}, dont 67 % de cadres et dont 85 % utilisent les transports en commun ;
+* {{unité|245000|m|2}} de commerces (dont {{formatnum:130000}} au centre commercial ''[[Les Quatre Temps]]'').
+
+=== Quartier touristique ===
+* {{formatnum:2000000}} de touristes d'affaires annuels ;
+* {{unité|3000 chambres}} d'hôtel ;
+* cinquante terrasses de cafés et de restaurants ;
+* {{unité|31|ha}} pour l'espace piétonnier, divisé en 4 secteurs ;
+* [[Liste des œuvres d'art de la Défense|60 sculptures d'art contemporain monumentales]] ;
+* {{unité|11|ha}} d'espaces verts ;
+* 20 bassins (dont deux monumentaux : la fontaine d'Agam et le bassin de Takis).
+
+=== Quartier névralgique pour le réseau de transports parisiens ===
+* Desservi par le [[Ligne 2 du tramway d'Île-de-France|T2]], [[Transilien Paris-Saint-Lazare]], le [[Ligne A du RER d'Île-de-France|RER A]], le RER E, la [[ligne 1 du métro de Paris]] et 16 lignes du [[réseau de bus RATP]].
+* {{nombre|450000|personnes}} passent quotidiennement par le pôle de transports en commun Cœur Transports<ref>[http://vimeo.com/40509658 La Défense Seine Arche : Vidéo {{date|avril 2012}}]</ref>.
+
+=== Quartier d'habitation ===
+* {{unité|950000|m²}} de logements ;
+* {{nombre|50000|habitants}}.
+
+=== Quartier étudiant ===
+* {{nombre|45000|étudiants}}.
+
+=== Infrastructures ===
+* 265 usines pour le traitement de l'air et la ventilation ;
+* {{unité|90000|m|2}} de voiries (dont {{nombre|60000 couverts}}) ;
+* Entourée par une route périphérique appelée [[Boulevard circulaire de la Défense|boulevard circulaire]] ;
+* {{Unité|17|km}} de canalisations ;
+* {{Unité|10|km}} de réseau d'assainissement ;
+* {{Unité|10|km}} de galeries techniques ;
+* {{nombre|14000 foyers}} d'éclairage public ;
+* {{Unité|10|km}} de réseau automatique d'arrosage.
+
+=== Faune ===
+* Des [[faucon crécerelle|faucons crécerelles]] nichent dans les tours de La Défense, pendant leur période de nidification entre avril et août<ref>''Source : [http://www.ladefense.fr/culture_chiffres.php EPAD en chiffres].''</ref>, depuis 2008. Des nichoirs ont été posés en 2009 et 2010<ref>http://fne-paris.fr/wp-content/uploads/2018/10/intervention-LPO-M.du-cherimont-FNE-Paris-290918.pdf</ref>.
+
+== Monuments et tours les plus hautes ==
+Les bâtiments les plus connus aujourd'hui sont La [[Arche de la Défense|Grande Arche]] et le [[Centre des nouvelles industries et technologies|CNIT]]. D'autres tours sont emblématiques des diverses époques de développement du quartier : tours [[Tour Initiale|Initiale]] et [[Tour Europe|Europe]] pour la première génération, [[Tour CB21|CB21]] et [[Tour Areva|Areva]] pour la deuxième génération, [[Tour Total Coupole|Total]] pour la troisième. Des tours de nouvelle génération ont vu le jour depuis le lancement du plan de relance de La Défense en 2005<ref>https://www.lemoniteur.fr/article/la-defense-fait-le-pari-de-l-audace-architecturale.1071104</ref>. Ces nouvelles tours présentent des caractéristiques architecturales diversifiées et sont le fruit de constructions neuves (tour Saint-Gobain (2019), tour Alto (2020), tour Trinity (2020), tour Hekla (2023), tour The Link (2025)) ou de restructurations de tours existantes (Landscape (2020), tour Aurore (2022)).
+
+{{article connexe|Liste des œuvres d'art de la Défense}}
+
+=== Principales tours construites ou en projet ===
+{{article connexe|Liste des bâtiments de la Défense}}
+
+[[Fichier:The Link Octobre 2025.jpg|thumb|upright|[[The Link (gratte-ciel)|The Link]], plus haute tour de France.]]
+[[Fichier:Tour First Juin 2020.jpeg|thumb|upright|La [[tour First]], seconde tour la plus haute du quartier d'affaires.]]
+[[Fichier:Tour-Total.jpg|thumb|upright|La [[Tour TotalEnergies (Coupole)|tour Total]].]]
+[[Fichier:Tour Areva Octobre 2021.jpeg|thumb|upright|La [[tour Areva]].]]
+[[Fichier:Tours Chassagne Alicante Aout 2022.jpeg|thumb|upright|Les tours jumelles [[tours Chassagne et Alicante|Chassagne et Alicante]].]]
+[[Fichier:Tour Légende Mars 2022.jpeg|thumb|upright|La [[tour Légende]].]]
+
+Les tours [[Tour France|France]] et [[Tour Les Poissons|Les Poissons]], non situées dans le périmètre anciennement géré par l'EPAD (l'opération Seine-Arche), figurent tout de même dans le classement ci-dessous du fait de leur proximité avec le quartier de La Défense.
+
+{| class="wikitable sortable"
+|-
+!scpe=col|
+!scpe=col| Nom
+!scpe=col| Date de livraison
+!scpe=col| Hauteur
+!scpe=col| Étages
+!scpe=col| Fonction
+!scpe=col| État
+|-
+|1
+|| [[The Link (gratte-ciel)|The Link]] || ''2025''||{{Unité|{{smn|242|4|10}}|m}}|| 54 ||Bureaux || Construite
+|-
+|2
+|| [[Tour First]] || 1974 / 2011<ref>http://www.seine-arche.fr/images/images_epasa/actus/progmipim09.pdf</ref>|| {{Unité|{{smn|231|4|10}}|m}} || 55 || Bureaux || Construite
+|-
+|3
+|| [[Tours Sisters]] || ''2027''||{{Unité|{{smn|220|4|10}}|m}}|| 50 || Mixte ||{{orange|''Approuvé''}}
+|-
+|4
+|| [[Tour Hekla]] || 2022 ||{{Unité|{{smn|220|4|10}}|m}} || 48 || Bureaux || Construite
+|-
+|5
+|| [[Tour des Jardins de l'Arche]] || ''2027''|| {{Unité|{{smn|206|4|10}}|m}}|| 50 || Mixte ||{{orange|''Approuvé''}}
+|-
+|6
+|| [[Tour Majunga]] || 2014 || {{Unité|{{smn|194|4|10}}|m}} || 45 || Bureaux || Construite
+|-
+|7
+| [[Tours Odyssey|Tour C/ (Odyssey)]] || ''2026'' || {{Unité|{{smn|189|4|10}}|m}} || 47 || Bureaux || {{orange|''Approuvé''}}
+|-
+|8
+|| [[Tour T1]]|| 2008 || {{Unité|{{smn|185|4|10}}|m}} || 37 || Bureaux || Construite
+|-
+|9
+|| [[Tour Granite]]|| 2008 || {{Unité|{{smn|183|4|10}}|m}}|| 37 || Bureaux || Construite
+|-
+|10
+|| [[Tour TotalEnergies (Coupole)|Tour Total]] (Coupole) || 1985 || 179 m || 48 || Bureaux || Construite
+|-
+|11
+|| [[Tour CB21]] (ex-tour Gan) || 1974 / 2010 || {{Unité|{{smn|179|4|10}}|m}} || 44 || Bureaux || Construite
+|-
+|12
+|| [[Tour Areva]] (CB1) || 1974 ||{{Unité|{{smn|178|4|10}}|m}}|| 46 || Bureaux || Construite
+|-
+|13
+|[[Tours Odyssey|Tour O/ (Odyssey)]]|| ''2026''|| {{Unité|{{smn|176|4|10}}|m}} || 37 || Mixte || {{orange|''Approuvé''}}
+|-
+|14
+|| [[Tour D2]]|| 2014 || {{Unité|{{smn|175|4|10}}|m}}|| 37 || Bureaux || Construite
+|-
+|16
+|[[Tour Saint-Gobain]]|| 2019 ||{{Unité|{{smn|167|4|10}}|m}}|| 37 || Bureaux ||Construite
+|-
+|16
+|| [[Tours Société générale]]|| 1995 || {{Unité|{{smn|167|4|10}}|m}} (x2) || 37 || Bureaux || Construite
+|-
+|17
+|| [[Tour Légende]]|| 2001 || {{Unité|{{smn|165|4|10}}|m}} || 40 || Bureaux || Construite
+|-
+|18
+|| [[Tour Carpe Diem]]|| 2013 || {{Unité|{{smn|162|4|10}}|m}}|| 35 || Bureaux || Construite
+|-
+|19
+|| [[Cœur Défense|Tour Cœur Défense]]|| 2001 || {{Unité|{{smn|161|4|10}}|m}} || 40|| Bureaux || Construite
+|-
+|20
+|| [[Tour Alto]]|| 2020 || {{Unité|{{smn|160|4|10}}|m}} || 38 || Bureaux || Construite
+|-
+|21
+|| [[Tour Adria|Tour Adria / Technip]]|| 2002 / 2023 || {{Unité|{{smn|155|4|10}}|m}} || 40 || Bureaux || {{vert|''En rénovation''}}
+|-
+|22
+|| [[Tour Égée]]|| 1999 || {{Unité|{{smn|155|4|10}}|m}} || 40 || Bureaux || Construite
+|-
+|23
+|| [[Tour Ariane]] (PB13) || 1975 || {{Unité|{{smn|152|4|10}}|m}} || 36 || Bureaux || {{vert|''En rénovation''}}
+|-
+|24
+||[[Tour Trinity]]|| 2020 ||{{Unité|{{smn|140|4|10}}|m}}|| 33 || Bureaux ||Construite
+|-
+|25
+|| [[Tour CBX|Tour Dexia]] (CBX)|| 2005 || {{Unité|{{smn|140|4|10}}|m}}|| 32 || Bureaux || Construite
+|-
+|26
+|| [[Tour Eqho]] (CB50) || 1988 || {{Unité|{{smn|140|4|10}}|m}} || 40 || Bureaux || Construite
+|-
+|27
+|| [[Tour Défense 2000]] (PH3) || 1974 ||{{Unité|{{smn|136|4|10}}|m}}|| 47 || Logements || Construite
+|-
+|28
+|[[Tour Aurore]] (CB17) || 1970 / 2022 || {{smn|133|4|10}} m || 29 || Bureaux || Construite
+|-
+|29
+|| [[Tour Les Poissons]] || 1970 ||{{Unité|{{smn|128|4|10}}|m}}|| 42 || Mixte || Construite
+|-
+|30
+|| [[Tour Michelet]] || 1985 ||{{Unité|{{smn|127|4|10}}|m}}|| 34 || Bureaux || Construite
+|-
+|31
+|| [[Tour France]] || 1973 ||{{Unité|{{smn|126|4|10}}|m}}|| 41|| Logements || Construite
+|-
+|32
+|| [[Tour Franklin]] (PB3/PB4) || 1972 ||{{Unité|{{smn|120|4|10}}|m}}|| 33 || Bureaux || Construite
+|-
+|33
+|| [[Tour Winterthur]] (PB2) || 1973 ||{{Unité|{{smn|119|4|10}}|m}}|| 33 || Bureaux || Construite
+|-
+|34
+|| [[Tour CGI]] (CB16) || 1971 ||{{Unité|{{smn|117|4|10}}|m}}|| 32 || Bureaux || Construite
+|-
+|35
+|| [[Tour Neptune]] (CB33) || 1975 ||{{Unité|{{smn|117|4|10}}|m}}|| 27 || Bureaux || Construite
+|-
+|36
+|| [[Arche de la Défense]]|| 1989 ||{{Unité|{{smn|111|4|10}}|m}}||35|| Bureaux - Monument || Construite
+|-
+|37
+|| [[Tour Manhattan]] (CB18) || 1975 || {{Unité|{{smn|110|4|10}}|m}} || 32 || Bureaux || Construite
+|-
+|38
+|| [[Tours Odyssey|Tour D/ (Odyssey)]]|| ''2026''|| {{Unité|{{smn|110}}|m}} || 25 || Mixte || {{orange|''Approuvé''}}
+|-
+|39
+|| [[Tour Europe]] (CB14) || 1969 || {{Unité|{{smn|110|4|10}}|m}}|| 28 || Bureaux || Construite
+|-
+|40
+|| [[Tour Ève]] (PH21) || 1975 || {{Unité|{{smn|109|4|10}}|m}} || 30 || Logements || Construite
+|-
+|41
+|| [[Tour Europlaza]] (CB12) || 1972 || {{Unité|{{smn|107|4|10}}|m}}|| 31 || Bureaux || Construite
+|-
+|42
+|| [[Tour Gambetta]] (CH2) || 1975 || {{Unité|{{smn|106|4|10}}|m}} || 37 || Logements || Construite
+|-
+|43
+|| [[Tour Opus 12]] (PB12) || 1973 || {{Unité|{{smn|106|4|10}}|m}}|| 25 || Bureaux || Construite
+|-
+|44
+|| [[Tour Séquoia]]|| 1989 ||{{Unité|{{smn|105|4|10}}|m}}|| 33 || Bureaux || Construite
+|-
+|45
+|| [[Tour Initiale]] (PB31) || 1967 || {{Unité|{{smn|105|4|10}}|m}}|| 35 || Bureaux || Construite
+|-
+|46
+|| [[Tour Emblem]]|| 1998 / 2021 || {{Unité|{{smn|103|4|10}}|m}} || 23 || Bureaux || Construite
+|-
+|47
+|| [[Tour Pascal]] (PB111/PB112)|| 1983 / 2020 ||{{Unité|{{smn|101|4|10}}|m}} || 27 || Bureaux || Construite
+|-
+|48
+| [[L'archipel|L'Archipel]]|| 2021||{{Unité|{{smn|100|4|10}}|m}}|| 22 || Bureaux || Construite
+|-
+|49
+|| [[Tour Athéna]]|| 1984 || {{Unité|{{smn|100|4|10}}|m}} || 22 || Bureaux || Construite
+|-
+|50
+|| [[Tour AIG]] (CB15) || 1967 || {{Unité|{{smn|99|4|10}}|m}} || 27 || Bureaux || Construite
+|-
+|51
+|| [[Tour Prisma]]|| 1996|| {{Unité|{{smn|97|4|10}}|m}} || 23 || Bureaux || Construite
+|-
+|52
+|| [[Tour Atlantique]] (PB11) || 1970 || {{Unité|{{smn|90|4|10}}|m}}|| 27 || Bureaux || Construite
+|-
+|53
+|| [[Tour Pacific]]|| 1992 || {{Unité|{{smn|84|4|10}}|m}}|| 25 || Bureaux || Construite
+|-
+|54
+|| [[Tour Voltaire]] (PB 113) || 1988 || {{Unité|{{smn|82|4|10}}|m}} || 23 || Bureaux || Construite
+|-
+|55
+|| [[Hôtel Meliá Paris La Défense|Hôtel Mélia]]|| 2014 || {{smn|82|4|10}}&nbsp;m || 23 || Hôtel || Construite
+|-
+|56
+|| [[Tour Skylight|Skylight]]|| 2017 || {{smn|76|4|10}}&nbsp;m || 18 || Logements || {{Noir|Construite}}
+|-
+|57
+|| [[Résidence Campuséa]]|| 2018 || {{smn|75|4|10}}&nbsp;m || 20 || Logements || {{Noir|Construite}}
+|-
+|58
+|| [[Tour Exaltis]]|| 2006 || {{Unité|{{smn|72|4|10}}|m}} || 16 || Bureaux || Construite
+|-
+|59
+|| Les Miroirs || 1981 || {{Unité|{{smn|70|4|10}}|m}} || 16 || Bureaux || {{Noir|Construite}}
+|-
+|60
+|| [[Tour Eria]]|| 2021 || {{Unité|{{smn|59|4|10}}|m}} || 13 || Bureaux || {{Noir|Construite}}
+|-
+|61
+|| Résidence Bellini Défense || 1964 || {{Unité|{{smn|56|4|10}}|m}} || 16 || Mixte || {{Noir|Construite}}
+|-
+|62
+|| PB5 || 1983 || {{Unité|{{smn|54|4|10}}|m}} || 16 || Bureaux || {{Noir|Construite}}
+|-
+|63
+|| [[Immeuble Basalte|Basalte]]|| 2013 || {{Unité|{{smn|54|4|10}}|m}} || 5 || Bureaux || {{Noir|Construite}}
+|-
+|64
+|| Carré Michelet || 2019 || {{Unité|{{smn|53|4|10}}|m}} || 5 || Bureaux || {{Noir|Construite}}
+|-
+|65
+|| CB3 || 1978 || {{Unité|{{smn|37|4|10}}|m}}|| 9 || Bureaux || {{Noir|Construite}}
+|}
+
+== Dans la culture populaire ==
+=== Séries tournées à la Défense ===
+* [[2020 à la télévision|2020]] : [[Dérapages (mini-série)|''Dérapages'']] : la plupart de l'intrigue se déroule dans le quartier de la Défense.
+
+* 2021 : ''[[Emily in Paris]]'' : Intérieur « Belvédère Spaces », cours Valmy, brasserie hôtel Renaissance.
+* 2023 : ''Jusqu’ici tout va bien'' : cours Valmy devant bâtiment Spaces et les escaliers de l’hôtel Renaissance.
+* 2023 : ''[[D'argent et de sang|D’argent et de sang]]'' : tour CBX, passerelle des Reflets, place des Reflets, passerelle d'Alsace et place de l'Iris.
+* 2023 : [[The Walking Dead: Daryl Dixon|''The Walking Dead : Daryl Dixon'']] : la Jetée - promenade de l'Arche - escaliers de l'Arche.
+* 2024 : [[La Fièvre (série télévisée)|''La Fièvre'']] : Le Mélia et la place Takis.
+* 2024 : [[Miskina, la pauvre|''Miskina'']] : parvis de La Défense.
+
+=== Films tournés à la Défense ===
+* [[1970]] : ''[[Elle boit pas, elle fume pas, elle drague pas, mais… elle cause !]]'', les tours de la Défense servent de décor aux pérégrinations d'[[Annie Girardot]], notamment quand elle se rend chez [[Bernard Blier]].
+* [[1971]] : La Défense, en pleine construction sur les ruines de centaines de pavillons de banlieue, sert de décor au film ''[[Le Chat (film)|Le Chat]]'', réalisé par [[Pierre Granier-Deferre]].
+* [[1975]] : ''[[Peur sur la ville]]'' : le générique de début montre la Défense de nuit, les séquences suivantes se situant dans l'appartement de Nora Elmer ([[Lea Massari]]) situé dans la [[tour Les Poissons]].
+* [[1976]] : ''[[L'Aile ou la Cuisse]]'' : tour Manhattan. Dans une scène tournée dans un bureau, on est face à la tour Aurore.
+* [[1977]] : ''[[Mort d'un pourri]]'' : des scènes sont tournées dans des bureaux de la Défense, et dans le hall de la [[Gare de la Défense|gare souterraine]].
+* [[1979]] : ''[[Buffet froid]]'' : les dix premières minutes du film se déroulent dans la [[Gare de la Défense|gare souterraine]] avec [[Gérard Depardieu]] et [[Michel Serrault]]. Dans ce film, [[Gérard Depardieu]] habite une tour déserte, non pas de la Défense mais de Créteil.
+* [[1979]] : ''[[I… comme Icare]]'' : une scène avec Yves Montand a été tournée devant et à l'intérieur de la [[tour Fiat]] (en 1979) devenue [[tour Framatome]] et actuellement [[tour Areva]] - Film d'Henri Verneuil.
+* [[1983]] : ''[[Le Prix du danger (film)|Le Prix du danger]]'' : les scènes de poursuite de la station Place Conrad sont tournées dans la gare RER de La Défense.
+* [[1994]] : ''[[Un Indien dans la ville]]'' : au début du film, la voiture Stéphane et Montignac ([[Thierry Lhermitte]] et [[Patrick Timsit]]) circule sur le [[boulevard circulaire de la Défense]].
+* [[2000]] : ''[[Deuxième Vie]]'' : une tour virtuelle a été réalisée à la place de la tour Granite. Un montage a permis de confondre la [[tour Pascal]] avec la tour imaginaire implantée à la place actuelle de la tour Granite.
+* [[2002]] : ''[[Irène (film, 2002)|Irène]]'' : plusieurs scènes en extérieur et bureau de La Défense - Film d'Ivan Calbérac.
+* [[2002 au cinéma|2002]] : ''[[La Mémoire dans la peau (film)|La Mémoire dans la peau]]'', film de [[Doug Liman]]<ref>[http://www.filmfrance.net/v2/fr/home.cfm?choixmenu=films&filmsphotos=1&monidfilm=828 « ''La Mémoire dans la peau'' (Jason Bourne) »], filmfrance.net, consulté le {{date|3 décembre 2020}}.</ref>.
+* [[2003]] : ''[[Mais qui a tué Pamela Rose ? (film)|Mais qui a tué Pamela Rose ?]]'' : une scène a été tournée sur l'ancien viaduc de Nanterre<ref>Destiné à l'origine à la [[Autoroute A14 (France)|A14]] et devenu une promenade piétons.</ref> menant à La Défense.
+* [[2005]] : ''[[La Boîte noire]]'' : dans ce film, un survol de La Défense a lieu.
+* [[2006]] : ''[[Jean-Philippe (film)|Jean-Philippe]]'' : plusieurs scènes ont été tournées dans la Défense autour de la [[tour Gan]], où se situent quelques scènes d'intérieur. Une scène a notamment été tournée dans le parc Diderot.
+* [[2006]] : ''[[L'Ivresse du pouvoir]]'' : plusieurs scènes se déroulent devant et dans la [[tour Logica]] (CB16). On peut y observer notamment la maquette de la tour après rénovation.
+* [[2006]] : ''[[Le Serpent (film, 2006)|Le Serpent]]'' : les bureaux de [[Clovis Cornillac]] sont désignés au sein d'un immeuble se trouvant être la tour Voltaire ; quelques vues d'extérieur et d'intérieur de la tour sont visibles.
+* [[2007]] : ''[[99 Francs (film)|99 Francs]]'' : une scène a lieu depuis le haut de la [[tour Europlaza]], pour faire apparaître les tours [[tour Exaltis|Exaltis]] et [[Tour Ariane|Ariane]]. Les images des tours ont été retouchées par la 3D et leur emplacement a donc été modifié. Une scène a été tournée en bas de la [[tour Cèdre]] en pleine nuit.
+* [[2007]] : ''[[Truands]]'' : des scènes d'intérieur ont été réalisées dans la [[tour Défense 2000]]. De très belles vues sur le quartier sont à découvrir.
+* [[2007]] : ''[[Chrysalis (film, 2007)|Chrysalis]]'' : dans ce film, deux scènes ont été réalisées à la Défense. L’une où l’on voit David Hoffmann ([[Albert Dupontel]]) entre les tours [[tour Opus 12]] et [[tour Atlantique|Atlantide]]. Quelques secondes avant la fin du film, une scène tournée au pied de la [[tour EDF]], où figure en arrière-plan un panneau publicitaire de type écran géant.
+* [[2007]] : ''[[Les Vacances de Mr. Bean]]'' : Mr. Bean voulait rejoindre la gare de Lyon en taxi, mais il se trompe de taxi et se retrouve au pied de la Grande Arche.
+* [[2008]] : ''[[Secret défense (film, 2008)|Secret Défense]]'' : quelques scènes ont été tournées au pied de la [[Grande Arche]] et sous l'Arche.
+* [[2008]] : ''[[La Très Très Grande Entreprise]]'' : dans ce long métrage, Naterris entreprise fictive d'agro-chimie, a son siège implanté dans la tour CB21 ex : Gan avant sa restructuration. La tour a été renommée tour « Naterris », des scènes ont été tournées devant et à l’intérieur de la tour.
+* [[2008]] : ''[[Comme les autres]]'' : Dans ce film, un avocat parisien n'hésite pas à franchir le périphérique pour louer un appartement situé dans l’[[Résidence Vision 80|immeuble Vision 80]], avec une vue panoramique sur [[Cœur Défense]].
+* [[2008]] : ''[[La Personne aux deux personnes]]'' : tout au début du film, on peut voir [[Daniel Auteuil]] sur une passerelle près de la tour de la Société générale.
+* [[2009]] : ''[[Coco (film, 2009)|Coco]]'' : dans ce film, les deux tours de la [[Société générale]] ([[tour Chassagne|Chassagne]] et [[Alicante]]) sont relookés.
+* [[2010]] : ''[[Coursier (film)|Coursier]]'' : quelques scènes ont été tournées dans Cœur Défense.
+* [[2010]] : ''[[Tout ce qui brille]]'' : plusieurs séquences se déroulent sur le Parvis de la Défense et centre commercial ''[[Les Quatre Temps]]''.
+* [[2010]] : ''[[Le Mac (film, 2010)|Le Mac]]'' : la scène dans les bureaux du début du film a été tournée dans la tour [[Cœur Défense]].
+* [[2016]] : ''[[L'Outsider (film, 2016)|L'Outsider]]'' : une grande partie du film est tournée dans les tours de la [[Société générale]], ainsi que dans le quartier environnant.
+* [[2018]] : ''[[Au poste !]]'' : l'immeuble où le suspect habite (et qui apparaît dans les souvenirs qu'il raconte) est Vision 80, avec à proximité l’œuvre ''[[Dans les traces de nos pères]]''
+* 2021 : ''[[La Troisième Guerre]]'' : Japan Bridge vers cours Valmy
+* 2023 : ''[[John Wick : Chapitre 4|John Wick 4]]'' : clip tourné dans les sous-sols du quartier
+* 2024 : [[The Kitchen (film, 2023)|''The Kitchen'']] : clip tourné dans le quartier des Damiers
+* 2025 : ''[[Chien 51]]'' : Passerelle Japan Bridge
+* 2025 : ''[[Le Système Victoria]]''
+* 2025 : ''[[L'Inconnu de la Grande Arche]]''
+
+=== Clips musicaux tournés à la Défense ===
+* [[Phoenix (groupe)|Phoenix]] - ''Consolation Prizes'' : des scènes ont été réalisées depuis le bas de la [[tour Séquoia]] et sur l'ancienne passerelle du Faubourg de l'Arche. Le chantier de la [[tour T1]], y est visible.
+* [[Les Rita Mitsouko]] - ''Ding Dang Dong'' : une caméra à bord d'une voiture filme le parcours du boulevard circulaire du bas vers le haut en accéléré.
+* Foretaste - ''Discordance'' : dans ce clip, des scènes de la Défense en accéléré sont à noter. Les tours [[Tour TotalEnergies (Coupole)|Total]], [[Tour EDF|EDF]]… y figurent. On y aperçoit même le tapis rouge qui avait été installé sur le Parvis à l'occasion de l'inauguration du Dôme et du UGC du centre ''Les Quatre Temps''.
+* [[Tonton David]] - ''Peuples du monde'' : ce clip a été tourné devant le bassin Agam.
+* Sebasto - ''Fais la poule'' : une courte scène a été tournée au pied de la Grande Arche.
+* [[Tokio Hotel]] - ''1000 meere'' : dans le clip, on aperçoit (vers le milieu du clip) brièvement les façades des tours de la Défense comme EDF, Descartes, Total, Aurore…
+* [[Lorie]] - ''Je vais vite'' : au début du clip les façades de la tour Société générale.
+* [[Sash]] - ''Stay'' : ce clip a été entièrement tourné dans le quartier de la Défense, notamment sur les toits du centre commercial ''Les Quatre Temps'', et en bas de la Grande Arche.
+* Mala - ''Bande à part'' : Plusieurs scènes du clip ont été tournées à la Défense ; le rappeur Mala appartient au groupe 92Izi (département des Hauts-de-Seine), {{refnec|en rapport avec le groupe Def'Mafia.}}
+* [[Gonzales (musicien)|Gonzales]] - ''Working Together'' : ce clip a été tourné entièrement à la Défense, dans la tour EDF. En arrière-plan sont visibles les tours Cœur Défense, Ariane, Exaltis, Areva<ref>http://www.defense-92.com/lestournages.html Les tournages à la Défense</ref>,
+* [[Indochine_(groupe)|Indochine]] - ''Un été français'' : Le groupe joue sur le toit de la [[Grande Arche]].
+* [[Mcfly et Carlito]] - ''Je me souviens'' : Le clip est en partie tourné dans le [[Japan Bridge]] et aux abords de la [[Arche de la Défense|Grande Arche]], où l'on peut notamment apercevoir l'œuvre de Benedetto Bufalino, ''La voiture sur le lampadaire''.
+* [[Niki Demiller]] - ''L'Aventure'' : le clip est tourné sur la dalle près de la [[Grande Arche]], et est tiré d'un concept-album sur le monde du tertiaire où le quartier de la Défense est très présent.
+* [[La Chanson du dimanche]] - ''Comme un lundi'' : le clip est tourné sur la dalle près de la [[Grande Arche]], titre satirique sur le monde des affaires.
+* [[Léa Castel]] - ''Amour à la haine'' : clip tourné dans le quartier des Damiers
+
+== Offre hôtelière ==
+* Hôtel Nest Paris la Défense, 5 étoiles, 151 chambres et suites.
+* Fraser Suites Harmonie, 4 étoiles, 134 suites (de 38 à {{unité|70|m|2}})
+* Hôtel Pullman Paris la Défense, 5 étoiles, 384 chambres et suites.
+* Hôtel Renaissance, 4 étoiles, 327 chambres et suites.
+* Hôtel Hilton Paris la Défense, 4 étoiles, 148 chambres et suites.
+* Mama Shelter, 211 chambres.
+* Hôtel Novotel Paris la Défense, 4 étoiles, 280 chambres.
+* Hôtel Mercure Paris la Défense 5, 4 étoiles, 507 chambres.
+* Hôtel Mercure Paris la Défense Grande Arche, 4 étoiles, 160 chambres.
+* Hôtel Tribe, 4 étoiles.
+* Les Citadines Paris la Défense, hôtel-résidence 3 étoiles, 234 chambres ou appartements.
+* Adagio la Défense le Parc, hôtel-résidence 3 étoiles, 166 chambres ou appartements.
+* Adagio la Défense Esplanade, hôtel-résidence 3 étoiles, 96 chambres ou appartements.
+* Adagio la Défense Kleber, hôtel-résidence 3 étoiles, 140 chambres ou appartements.
+* Adagio Access Léonard de Vinci, 119 chambres ou appartements.
+* Adagio La Défense Courbevoie, 99 chambres ou appartements.
+* Hôtel Ibis Paris la Défense Centre, 3 étoiles, 286 chambres.
+* Hôtel Ibis Paris la Défense Courbevoie, 3 étoiles, 129 chambres.
+* Hôtel Ibis Budget Courbevoie Paris la Défense 1, 2 étoiles, 161 chambres.
+* Hôtel Ibis Nanterre la Défense, 3 étoiles, 126 chambres
+* [[Hôtel Meliá Paris La Défense|Hôtel Mélia]], 4 étoiles, 340 chambres et suites.
+* Okko hôtel, 4 étoiles, 184 chambres
+
+== Galerie ==
+<gallery mode="packed">
+Esplanade du Général de Gaulle - Puteaux.jpg|L'Esplanade de la Défense.
+La Défense seen from the Grande Arche - 2019-06-16.jpg|Le parvis de la Défense.
+La Défense from the top of the Grande Arche to the east - 2022-08-13.jpg|La Défense vue depuis le toit de la [[Arche de la Défense|Grande Arche]].
+La Défense depuis le centre Pompidou Novembre 2022.jpg|La Défense vue depuis le [[Centre national d'art et de culture Georges-Pompidou|centre Pompidou]].
+La Défense depuis le Sacré-Cœur Juillet 2022.jpg|La Défense vue depuis le dôme du [[Basilique du Sacré-Cœur de Montmartre|Sacré-Cœur]].
+Le quartier de la Défense vu depuis la Fondation Louis Vuitton à Paris, octobre 2020.jpg|La Défense vue depuis la [[Fondation d'entreprise Louis-Vuitton|Fondation Louis-Vuitton]].
+La Défense vue depuis la Tour Eiffel.png|La Défense vue depuis la tour Eiffel en 2020.
+La Défense seen from Pont de Saint-Cloud - 2022-08-10.jpg|La Défense depuis le [[pont de Saint-Cloud]] en 2022.
+La Défense depuis la passerelle de l'Avre Juillet 2022.jpg|La Défense vue depuis la [[passerelle de l'Avre]].
+La Défense depuis le pont de Levallois Novembre 2022.jpg|La Défense vue depuis le [[pont de Levallois]].
+La Défense seen from Saint-Germain-en-Laye - 2024-06-13.jpg|La Défense vue depuis [[Saint-Germain-en-Laye]] en 2024.
+Boulevard circulaire La Défense Juillet 2022.jpg|Le [[Boulevard circulaire de la Défense|boulevard circulaire]] vu depuis la place Gravet.
+</gallery>
+
+== Quartiers similaires dans d'autres villes ==
+
+En [[Europe]] :
+* [[Canary Wharf]] et [[Cité de Londres|La City]], [[Londres]]
+* [[Bankenviertel]], [[Francfort-sur-le-Main|Francfort]]
+* [[Moskva-City]], [[Moscou]]
+* [[Maslak]] et [[Levent]], [[Istanbul]]
+* [[Quartier Nord (Bruxelles)|Quartier Nord]], [[Bruxelles]]
+* [[Kirchberg (Luxembourg)|Kirchberg]], [[Luxembourg (ville)|Luxembourg]] 
+
+En [[Afrique]] :
+
+* [[Le Plateau]], [[Abidjan]]
+* [[Quartier d'affaires de Bab Ezzouar|Bab Ezzouar]], [[Alger]]
+
+En [[Amérique]] :
+* [[Midtown (Manhattan)|Midtown Manhattan]], [[New York]]
+* [[Loop (Chicago)|The Loop]], [[Chicago]]
+* [[Financial District (San Francisco)|Financial District]], [[San Francisco]]
+* [[Downtown Seattle|Downtown]], [[Seattle]]
+* [[Ville-Marie (Montréal)|Ville-Marie]], [[Montréal]]
+* [[Santa Fe (Mexico)|Santa Fe]], [[Mexico]]
+
+En [[Asie]] :
+* [[Lujiazui]], [[Shanghai]]
+* [[Nishi Shinjuku]], [[Tokyo]]
+* [[Marina Bay Financial Centre]], [[Singapour]]
+* [[International Finance Center (Séoul)|International Finance Center]], [[Séoul]]
+
+En [[Océanie]] :
+* [[Sydney central business district]], [[Sydney]]
+* [[Melbourne central business district]], [[Melbourne]]
+
+== Notes et références ==
+{{Références}}
+
+=== Bibliographie ===
+* P. Chabard, V.Picon-Lefebvre, dir. ''La Défense, architecture et politique, dictionnaire, histoire et territoire, atlas'', Marseille, Éditions Parenthèses, 2013.
+* Virginie Lefebvre, ''Paris, ville moderne, Maine-Montparnasse et la Défense, 1950-1975'', Paris, éditions Norma, 2003.
+* Schaugg, Johannes, High-Rise Buildings, ''La Défense'', Books on Demand, 2009 {{ISBN|978-3-8391-4523-4}}.
+* Gérard de Senneville, ''La Défense, le Pouvoir et l'Argent'', Albin Michel, 1992.
+* Gérard de Senneville, ''La Défense, expression des arts urbains du {{s-|XX}}'', Albin Michel, 1992.
+{{...}}
+
+== Pour approfondir ==
+{{Autres projets|commons=La Défense|commons titre=La Défense}}
+
+=== Articles connexes ===
+==== Au sujet du quartier ====
+* [[Arche de la Défense|Grande Arche]]
+* [[Axe historique de Paris]]
+* [[Centre des nouvelles industries et technologies]] (plus connu sous son acronyme, CNIT)
+* [[Cité de l'histoire]]
+* [[Liste des bâtiments de la Défense]]
+* [[Notre-Dame de Pentecôte]], maison d'Église à la Défense
+* [[Boulevard circulaire de la Défense]]
+* [[Liste des œuvres d'art de la Défense]]
+* [[Musée de l'Informatique (La Défense)|Musée de l'Informatique]]
+
+==== Autres ====
+* [[Quartier d'affaires]]
+* [[Liste de quartiers d'affaires]]
+
+=== Liens externes ===
+{{Liens}}
+* [https://parisladefense.com/fr/ Paris La Défense] (site officiel de l'EPPLD)
+* [http://www.connecting-paris.com/ connecting-paris.com] (site officiel de promotion internationale de la Défense créé par la Chambre de commerce et d'industrie de Paris en partenariat avec l'EPADESA et Defacto)
+
+{{Palette|La Défense Seine-Arche|Paris}}
+{{Portail|Hauts-de-Seine|architecture et urbanisme|économie|finance}}
+
+{{DEFAULTSORT:Defense}}
+[[Catégorie:La Défense| ]]

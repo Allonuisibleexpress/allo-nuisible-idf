@@ -1,0 +1,477 @@
+{{Infobox Commune de France
+ | nom                      = Vaucresson
+ | image                    = Vaucresson mairie1.jpg
+ | légende                  = La façade de la mairie.
+ | blason                   = Blason ville fr Vaucresson (Hauts-de-Seine).svg
+ | légende blason           = Vaucresson#Héraldique
+ | drapeau                  = 
+ | taille drapeau           = 70
+ | région                   = [[Île-de-France]]
+ | département              = [[Hauts-de-Seine]]
+ | arrondissement           = [[Arrondissement de Nanterre|Nanterre]]<ref>[http://www.prefectures-regions.gouv.fr/ile-de-france/content/download/29228/200217/file/recueil-idf-001-2017-01-recueil-des-actes-administratifs-special%20du%2002%2001%202017.pdf], consulté le 8 février 2017</ref>
+ | canton                   = [[Canton de Saint-Cloud|Saint-Cloud]]
+ | insee                    = 92076
+ | cp                       = 92420
+ | maire                    = Véronique Jacqueline-Colas
+ | mandat maire             = [[Élections municipales de 2020 dans les Hauts-de-Seine|2020]]-2026
+ | intercomm                = [[Métropole du Grand Paris]]<br>[[Établissement public territorial Paris Ouest La Défense|EPT Paris Ouest La Défense]]
+ | longitude                = 2.15777777778
+ | latitude                 = 48.8391666667
+ | alt mini                 = 132
+ | alt maxi                 = 178
+ | superficie               = 3.08
+ | type                        = Grand centre urbain
+ | unité urbaine               = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction           = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | gentilé                  = Vaucressonnais
+ | siteweb                  = [https://www.vaucresson.fr vaucresson.fr]
+ | géoloc-département       = Hauts-de-Seine
+}}
+
+'''Vaucresson''' {{API-fr|vokʁəsɔ̃||Fr-Paris--Vaucresson.ogg}} est une [[commune (France)|commune française]] située dans le [[département français|département]] des [[Hauts-de-Seine]] en [[région française|région]] [[Île-de-France]].
+
+== Toponymie ==
+L'origine du nom de la commune est attestée sous la forme latinisée ''Valle Crisonis '' dès 1145.
+
+== Géographie ==
+=== Localisation ===
+Située dans les [[Hauts-de-Seine]] à {{unité|7|kilomètres}} à l’ouest de [[Paris]] ([[porte de Saint-Cloud]]), à mi-chemin entre Versailles et Saint-Cloud, Vaucresson mérite bien son nom de « ville verte » : en effet, sur une superficie de {{unité|308|hectares}}, {{unité|22|hectares}} sont classés en zone naturelle et 85 en zone de loisirs. Plus de {{unité|30|hectares}} sont protégés comme « espaces boisés classés ». C'est la commune la plus à l'ouest du département.
+
+{{Carte communes limitrophes|zoom=11|largeur=500|hauteur=400}}
+
+=== Géologie et relief ===
+La superficie de la commune est de {{unité|308|hectares}} ; l'altitude varie de {{unité/2|132|à=178|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}.</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|10.9| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|666 mm}}, avec {{Unité|11|jours}} de précipitations en janvier et {{Unité|8|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Toussus-le-Noble]] à {{Unité|11|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Vaucresson,Hauts-de-Seine/toussus-le-noble,Yvelines |titre=Orthodromie entre Vaucresson et Toussus-le-Noble |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.5| °C }} et le cumul annuel moyen de précipitations est de {{Unité|677.0|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |url=https://meteofrance.com/climadiag-commune|titre= Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité.|date =novembre 2022 |site=meteofrance.fr |consulté le=28 décembre 2023}}.</ref>.
+
+=== Voies de communication et transports ===
+[[Fichier:Vaucresson - D907.jpg|vignette|La route départementale 907, un des axes routiers principaux de Vaucresson.]]
+La commune de Vaucresson bénéficie d'une accessibilité routière et ferroviaire structurée, assurée par des axes départementaux majeurs, une desserte ferroviaire directe vers Paris et l'ouest francilien, ainsi que par un réseau de transports en commun complétant les liaisons locales et intercommunales.
+==== Voies routières ====
+Vaucresson est traversée d'est en ouest par la '''RD 907''' (ex-[[Route nationale 307]]), axe structurant reliant [[Boulogne-Billancourt]] à l'est via [[Saint-Cloud]] à [[Mareil-sur-Mauldre]] à l'ouest via [[La Celle-Saint-Cloud]].<br>
+La commune est également desservie par la '''RD 182''', qui assure une liaison vers [[Versailles]] et permet l'accès aux autoroutes '''[[Autoroute A13 (France)|A13]]''' par la sortie {{sortie|5}} et '''[[Autoroute A86 (France)|A86]]''' ([[Duplex A86]]) par la sortie {{sortie|33}}.
+==== Transports en commun ====
+[[Fichier:Vaucresson - Gare.jpg|vignette|La gare de Vaucresson.]]
+La commune est desservie :
+* '''Train''' :
+** par la [[ligne L du Transilien]] du réseau [[Transilien Paris Saint-Lazare]] à la [[gare de Vaucresson]], située sur la branche reliant la [[gare de Paris-Saint-Lazare]] à [[Gare de Saint-Nom-la-Bretèche - Forêt de Marly|Saint-Nom-la-Bretèche – Forêt de Marly]] ;
+* '''Bus''' : 
+** par les lignes 6209, 6210, 6246, 6276, 6280, 6284, 6285, 6286 et 6287 du [[réseau de bus Grand Versailles]] ''(les lignes 6284 à 6287 étant à vocation scolaire)'' ;
+** par la ligne 426 du [[réseau de bus Défense et Saint-Cloud]].
+
+==== Chemins piétons et randonnées ====
+Le territoire de Vaucresson est également traversé par le chemin de grande randonnée [[sentier de grande randonnée 1|GR1]], entre [[Marnes-la-Coquette]] à l'est et [[La Celle-Saint-Cloud]] à l'ouest.
+
+== Histoire ==
+{{article détaillé|Histoire des Hauts-de-Seine|Histoire de l'Île-de-France}}
+[[Fichier:montgolfière.jpg|vignette|Envol de la montgolfière.]]
+
+Sous l'impulsion d'un éminent personnage à la fois ministre et abbé supérieur de l'[[abbaye de Saint-Denis]], l'abbé [[Suger de Saint-Denis|Suger]] voulant sécuriser la région qui était infestée de brigands, fit défricher les terres environnantes par des moines. Ils construisirent une église et une maison. Grâce à des nombreuses incitations, près de soixante personnes s'installèrent sur ces terres dès la première année.
+
+Il en fait une présentation dans son ''De administratione sua'' (Mémoire de mon administration abbatiale) en [[1145]] :
+
+{{Citation bloc|Nous avons fondé une ville à Vaucresson, nous avons établi une église et une maison, nous avons fait défricher la terre inculte par la charrue. Ceux qui s'efforceront de la bâtir sauront mieux ce qu'elle doit coûter, puisque presque soixante hôtes y sont déjà et que beaucoup d'autres souhaitent y venir, s'il se trouve quelqu'un qui y pourvoit. Ce lieu était, en effet, comme une caverne de voleurs, terrain désert sur plus de deux milles, sans aucun rapport pour notre église, bon pour les brigands et les vagabonds par suite de sa proximité avec les bois. C'est pourquoi nous avons installé là nos frères pour servir Dieu, afin que dans les tanières où habitaient d'abord les dragons, croisse la verdure et du jonc<ref>{{éd.}} A. LECOY DE LA MARCHE, Paris, 1867, {{p.}} 164-165</ref>.}}
+
+C'est à Vaucresson, en limite de la [[forêt de Fausses-Reposes]], qu'atterrit le {{date|19 septembre 1783}}, la première [[montgolfière]] habitée par trois animaux, partie de la place d'armes du [[château de Versailles]].
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Vaucresson est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]|date=28 mai 2024 |consulté le= 30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |titre=Unité urbaine 2020 de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref group=I name=meta-insee>{{Métadonnées Commune|92076|vaucresson|Vaucresson}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref group=I name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris|titre=Liste des communes composant l'aire d'attraction de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+{{…}}
+
+=== Habitat ===
+{| class="wikitable"
+|-
+! Logements<ref>Tableaux LOG T2 et LOG T7, Recensement général de la population 2016.</ref>!! Nombre en 2016 !! % en 2016 !! nombre en 2011 !! % en 2011
+|-
+| Total ||align="right" | {{formatnum:3893}} || align="right" |100 % ||align="right" | {{formatnum:3773}}||align="right" | 100 %
+|-
+| Résidences principales || align="right" |{{formatnum:3483}} || align="right" |89,5 % || align="right" |{{formatnum:3456}} || align="right" |91,6 %
+|-
+| → Dont HLM ||align="right" |272 ||align="right" |7,8% ||align="right" | 167 || align="right" |4,8 %
+|-
+| Résidences secondaires et <br>logements occasionnels ||align="right" | 63 || align="right" |1,6 % || align="right" |75 ||align="right" | 2,0 %
+|-
+| Logements vacants<ref group="Note">Les logements vacants comprennent notamment les logements neufs qui ne sont pas encore habités, ceux que leurs propriétaires laissent libres ou dans lesquels ils font réaliser des travaux, ou ceux qui sont libres entre deux ventes ou deux locations</ref>|| align="right" | 347 || align="right" |8,9 % || align="right" |242 || align="right" |6,4 %
+|-
+| Dont :
+|-
+| → maisons || align="right" |{{formatnum:1214}} || align="right" |31,2 % ||align="right" | {{formatnum:1168}} ||align="right" | 31,0 %
+|-
+| → appartements || align="right" |{{formatnum:2620}} || align="right" | 67,3 % || align="right" |{{formatnum:2545}} || align="right" |67,5 %
+|}
+
+La commune ne dispose en 2018 que d'environ 9 % de logements sociaux<ref group="Note">Logement sociaux au sens de la Loi SRU. Cette définition est différente de celle employée par l'INSEE pour le recensement général de la population</ref>, loin des 25 % requis par la [[Loi relative à la solidarité et au renouvellement urbains|Loi SRU]], amenant la commune à payer d'importantes pénalités financières ({{Unité|45000|€}} en 2010<ref>{{Article
+|auteur1=
+|titre=HLM : pour treize communes, le compte n'y est pas
+|sous-titre=Les derniers chiffres du ministère du Logement le montrent : toutes les villes sous le seuil des 20% de logements sociaux ne font pas les mêmes efforts pour rattraper leur retard. Voici celles qui s'en approchentâ?¦ et celles qui restent à la traîne
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=30/9/2011
+|lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/antony-92160/hlm-pour-treize-communes-le-compte-n-y-est-pas-30-09-2011-1632228.php
+|consulté le=25 septembre 2019
+}}.</ref>).
+
+Afin de résorber son retard, la municipalité envisage en 2019 la construction de six bâtiments de 73 logements sociaux à la place du parking de la [[Gare de Vaucresson|gare]], qui compte 210 places de stationnement, ce qui est contesté par une partie de la population, qui craint des difficultés de stationnement pour les usagers des transports en commun et estime que cela reviendrait à créer un « ghetto » face à la gare<ref>{{Article
+|auteur1= Anissa Hammadi
+|titre=A Vaucresson, un projet de logements sociaux fâche les riverains
+|sous-titre=Une réunion a été organisée ce lundi matin entre élus, bailleur et associations de riverains autour des futures HLM à la place du parking de la gare
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=23/9/2019
+|lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/a-vaucresson-un-projet-de-logements-sociaux-fache-les-riverains-23-09-2019-8158182.php
+|consulté le=25 septembre 2019
+}}.</ref>.
+
+=== Projets d'aménagement ===
+{{Section à sourcer|date=septembre 2019}}
+Le projet consiste à {{Quand|réaménager}} la place du marché de Vaucresson avec un parc de stationnement souterrain de cinq niveaux et l’agrandissement du centre culturel actuel : « La Montgolfière » appelé projet de revalorisation de centre-ville par la mairie de Vaucresson.
+
+Pour continuer les améliorations du centre-ville et rendre Vaucresson plus attractif, la municipalité a également été à l'origine du projet "Cœur de Ville" en 2015. Dans le cadre de ce projet, plusieurs nouveaux logements avec parking souterrains privés, boutiques, un parking souterrain public de 103 places et, en rez-de-chaussée rue de la Folie un nouveau centre médical de 165 {{m2}}  devraient être construits<ref>{{Lien web|langue=fr|titre=travaux - Coeur de Ville|url=http://www.vaucresson.fr/Coeur%20de%20ville.aspx|site=vaucresson.fr|consulté le=2018-10-25}}.</ref>.
+
+== Politique et administration ==
+=== Rattachements administratifs et électoraux ===
+
+=== Intercommunalité ===
+La commune était adhérente de la [[communauté d'agglomération Cœur de Seine]].
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret {{n°|2015-1212}} du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Paris Ouest La Défense]], qui succède à la communauté d'agglomération Cœur de Seine<ref name="Périmètre">{{Légifrance|base=JORF|numéro=  RDFB1519860D|texte= Décret {{n°|2015-1658}} du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Nanterre}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|établissement public territorial Paris Ouest La Défense}}
+
+=== Tendances politiques et résultats ===
+{{article connexe|Élections municipales de 2020 dans les Hauts-de-Seine}}
+
+Vaucresson est situé dans la [[Huitième circonscription des Hauts-de-Seine|8{{e}} circonscription des Hauts-de-Seine]].
+
+=== Administration municipale ===
+Le nombre d'habitants au dernier recensement étant compris entre {{formatnum:5000}} et {{formatnum:9999}}, le [[Élection municipale en France#Nombre et élection des conseillers municipaux|nombre de membres du conseil municipal]] est de 29<ref>{{Légifrance|base=CGCT|numéro=L2121-2|texte=art L. 2121-2 du code général des collectivités territoriales}}.</ref>.
+
+Le maire de Vaucresson a été suspectée de prise illégale d’intérêts dans le cadre de la cession en 2010 d'un terrain municipal à un promoteur. Lors de ses réquisitions devant le [[Tribunal correctionnel (France)|tribunal correctionnel]] de Nanterre du {{date|28 janvier 2016}}, le procureur a requis 18 mois de prison avec sursis, {{unité|30000|€}} d’amende et trois ans d’inéligibilité à l’encontre de l'élue<ref>{{Article
+|auteur=Thibault Chaffotte
+|titre=Prison avec sursis et inégibilité{{sic}} requises contre le maire de Vaucresson
+|périodique=Le Parisien, édition du Val-de-Marne |lien périodique=Le Parisien |date=29/1/2016
+|url texte=http://www.leparisien.fr/vaucresson-92420/prison-avec-sursis-et-inegibilite-requises-contre-le-maire-de-vaucresson-29-01-2016-5498135.php
+|consulté le=30 janvier 2016
+}}.</ref>.
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs<ref>
+{{Lien web
+|titre=Les maires de Vaucresson
+|url=http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=24911
+|site=le site de l'association FranceGenWeb
+|consulté le=25 septembre 2019
+}}.</ref> |Charte=commune}}
+|-
+|colspan="5" align="center" bgcolor="#f3fff3"| 
+{{boîte déroulante
+|titre= Liste des maires avant 1944
+|contenu=
+{{ÉluDébut |Titre=  |Charte= commune}}
+{{ÉluDonnées}}
+{{Élu |Début=1790 |Fin= |Identité=Alexandre Carpentier |Parti= |Qualité= }}
+{{Élu |Début=1791 |Fin= |Identité=Augustin Laurent  |Parti= |Qualité= }}
+{{Élu |Début=1792 |Fin=1794 |Identité=Alexandre Carpentier  |Parti= |Qualité= }}
+{{Élu |Début=1794 |Fin=1795 |Identité=Nicolas Maurice Boulanger  |Parti= |Qualité= }}
+{{ÉluDonnées }}
+{{Élu |Début= 1799 |Fin= 1810 |Identité= [[Jean-Joseph Johannot]]<ref>{{Base Sycomore|13098|Jean, Joseph Johannot (1748-1829)}}.</ref> |Parti= |Qualité= [[Liste des membres de la Convention nationale par département|Député à la Convention nationale]] pour le Haut-Rhin <small>(1792 → ?)</small><br>Député du Haut-Rhin, du Calvados et de la Dordogne<br>au [[Conseil des Anciens]] <small>([[An IV]] → 1797)</small> }}
+{{Élu |Début=1809|Fin=1825 |Identité=Antoine Mazeleyre  |Parti= |Qualité= }}
+{{Élu |Début=1825 |Fin=1832 |Identité={{M.}} Le Marois-Dubosq  |Parti= |Qualité= }}
+{{Élu |Début=1832 |Fin=1834 |Identité={{M.}} Pauliac  |Parti= |Qualité= }}
+{{Élu |Début=1834 |Fin=1840 |Identité={{M.}} Delange  |Parti= |Qualité= }}
+{{Élu |Début=1840 |Fin=1848 |Identité=Antoine Justin Pentagaime  |Parti= |Qualité= }}
+{{Élu |Début=1848 |Fin=1857 |Identité=Michel Espezol  |Parti= |Qualité= }}
+{{Élu |Début=1857 |Fin=1866 |Identité=Zacharie Thery  |Parti= |Qualité= }}
+{{Élu |Début=1865 |Fin=1876 |Identité=Jean Charles Bellan  |Parti= |Qualité= }}
+{{Élu |Début=1876 |Fin=1881 |Identité=Louis Germain Lebon  |Parti= |Qualité= }}
+{{Élu |Début=1881 |Fin=1889 |Identité=Pierre Marie Sevestre  |Parti= |Qualité= }}
+{{Élu |Début=1889 |Fin=1893 |Identité=Armand Bega  |Parti= |Qualité= }}
+{{Élu |Début=1893 |Fin=1904 |Identité=Pierre Eugène Christen  |Parti= |Qualité= }}
+{{Élu |Début=1905 |Fin=1911 |Identité=Bernardin Anthème Roger  |Parti= |Qualité= }}
+{{Élu |Début=1911 |Fin=1918 |Identité=Morand Albert Baumann  |Parti= |Qualité= }}
+{{Élu |Début=1919 |Fin=1929 |Identité=Emile Testu  |Parti= |Qualité= }}
+{{Élu |Début=1929 |Fin=1944 |Identité=Raymond Rousselle  |Parti= |Qualité= }}
+{{Élu |Début=1944 |Fin= |Identité=Yves Bertrand  |Parti= |Qualité= }}
+{{Élu |Début=1944 |Fin= |Identité=Roger Le Goff  |Parti= |Qualité= }}
+{{ÉluFin}}
+<small>Source : </small>
+|align=left
+|alignT=center
+|alignB=center
+|label=
+|largeur=100%
+|couleurFondT=#f9f9f9
+|couleurFondB=#ddffdd
+}}
+{{Élu |Début= 1944 |Fin= 1947 |Identité= Gabriel Dufois |Parti= |Qualité= }}
+{{Élu |Début= 1947 |Fin= 1959 |Identité= Gaston Berlin |Parti= |Qualité= }}
+{{Élu |Début= 1959 |Fin= 1965 |Identité= Yves Bertrand |Parti= |Qualité= }}
+{{Élu |Début= 1965 |Fin= mars 1971 |Identité= Auguste Even |Parti= [[Divers droite|Mod.]] |Qualité= }}
+{{Élu |Début= mars 1971 |Fin= 1971 |Identité= Xavier Roussel |Parti= [[Divers droite|Mod.]] |Qualité= }}
+
+{{Élu |Début= 1971 |Fin= mars 1989 |Identité= Bernard Bruneau<ref>{{Article
+ |format        = pdf
+ |titre         = Bernard Bruneau nous a quittés
+ |périodique    = Le Journal de Vaucresson
+ |numéro= 4 |date= octobre 2008 |pages= 2
+ |lire en ligne = http://www.vaucresson.fr/iso_album/vaucresson_4.pdf
+ |consulté le   = 25 septembre 2019
+}}.</ref> |Parti= [[Fédération nationale des républicains indépendants|RI]] <small>puis</small><br>[[Union pour la démocratie française|UDF]]-[[Parti républicain (France)|PR]] |Qualité= Avocat<br>Député suppléant de [[Claude Labbé]] <small>(1973 → 1986)</small>}}
+
+{{Élu |Début= mars 1989 |Fin= juin 1995 |Identité= Jean-Marc Janodet |Parti= [[Sans étiquette|SE]] |Qualité=Administrateur puis membre du conseil de surveillance<br>de [[Wendel (entreprise)|Wendel]]<ref>{{Lien web
+|url=http://www.lesbiographies.com/Biographie/JANODET-Jean-Marc,116825
+|titre=Extrait de la fiche de M. Jean-Marc Janodet
+|date=1/9/2013
+|site=lesbiographies.com
+|consulté le=30 janvier 2016
+}}.</ref> <small>(2002 → 2012)</small>, maire honoraire}}
+
+{{Élu |Début= juin 1995 |Fin= mars 2001<ref>{{Article
+|auteur1=M.B.
+|titre=Pierre-Louis Doucet vigilant
+|périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=17/9/201
+|lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/pierre-louis-doucet-vigilant-17-09-2001-2002444517.php
+|consulté le=25 septembre 2019
+}} {{Citation|Écarté de la mairie de Vaucresson par son adversaire divers droite Virginie Michel-Paulsen, Pierre-Louis Doucet (RPF) n'a pas pour autant tiré sa révérence}}.</ref> |Identité= Pierre-Louis Doucet<ref>{{Lien web
+|url=https://www.whoswho.fr/decede/biographie-pierre-louis-doucet_20461
+|titre=Pierre-Louis Doucet
+|série=Whos's who in France
+|site=whoswho.fr
+|consulté le=25 septembre 2019
+}}.</ref> |Parti= [[Rassemblement pour la République|RPR]]<br><small>puis</small> [[Rassemblement pour la France|RPF]] |Qualité=Administrateur de sociétés<br>Suppléant du député [[Jean-Jacques Guillet]] <small>(1997-2002)</small> }}
+
+{{Élu actuel|Début= mars 2001<ref>{{Article
+|auteur=Guillaume Doyen
+|titre=Vaucresson fait table rase du passé
+|périodique=Le Parisien, édition des Hauts-de-Seine |lien périodique=Le Parisien |date=6/3/2002
+|url texte=http://www.leparisien.fr/hauts-de-seine/vaucresson-fait-table-rase-du-passe-06-03-2002-2002871261.php
+|consulté le=30 janvier 2016
+}}.</ref> |Fin= mai 2020 |Identité= Virginie Michel-Paulsen |Parti= [[Union pour un mouvement populaire|UMP]] <br><small>puis</small> [[Les Républicains|LR]] |Qualité=Vice-présidente de la [[Communauté d'agglomération Cœur de Seine|CA Cœur de Seine]] <small>(2014 → 2015)</small><br>Vice-présidente de l'[[Établissement public territorial Paris Ouest La Défense|EPT Paris Ouest La Défense]] <small>(2016 →)</small> <br><small>Réélue pour le mandat 2014-2020</small><ref>
+{{Lien web
+ |format=pdf
+|url=http://www.hauts-de-seine.gouv.fr/content/download/5946/44211/file/Maires%20du%2092.pdf
+|titre=Liste des maires des Hauts-de-Seine
+ |date=8 août 2014
+ |éditeur=le site de la préfecture des Hauts-de-Seine
+|consulté le=20 août 2014
+}}.</ref> }}
+
+{{Élu actuel|Début= mai 2020<ref>{{Lien web |langue= fr|titre=Municipales 2020. Vaucresson : Véronique Jacqueline-Colas élue nouvelle maire|url=https://actu.fr/ile-de-france/vaucresson_92076/municipales-2020-vaucresson-est-nouveau-maire-ville_32202905.html |date= 15/03/2020|site=Actu Hauts-de-Seine}}.</ref> |Fin=  |Identité= Véronique Jacqueline-Colas |Parti= [[Sans étiquette|SE]]-[[Divers droite|DVD]] |Qualité= Consultante indépendante, ancienne adjointe au maire<br>Vice-présidente de l'[[Établissement public territorial Paris Ouest La Défense|EPT Paris Ouest La Défense]] |Date à jour= 24 juin 2026}}
+{{ÉluFin}}
+
+=== Jumelages ===
+Au {{date|12 mai 2015}}, Vaucresson n'est [[Jumelage|jumelée]] avec aucune commune<ref>
+{{Lien web
+|url=https://pastel.diplomatie.gouv.fr/cncdext/dyn/public/atlas/rechercheAtlasFrance.html
+|titre=Atlas français de la coopération décentralisée et des autres actions extérieures
+|site=le site du ministère des Affaires étrangères
+|consulté le= 12 mai 2015
+}}.</ref>.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+{{article connexe|Histoire du recensement de la population en France|Démographie de la France}}
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 42,9 %, soit en dessous de la moyenne départementale (52,9 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 21,1 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92076#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|4024|hommes}} pour {{Unité|4408|femmes}}, soit un taux de 52,28 % de femmes, égal au taux départemental (52,28 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92076#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=5.5 |f80=7.8
+ |h65=13.8 |f65=14.9
+ |h55=15.1 |f55=14.4
+ |h40=20.8 |f40=21.7
+ |h25=14.4 |f25=13.6
+ |h15=12.7 |f15=11.8
+ |h00=17.7 |f00=15.8
+}}
+
+== Jumelages ==
+La ville de Vaucresson n'est jumelée avec aucune commune à l'heure actuelle.
+
+=== Enseignement ===
+Vaucresson est située dans l'[[Académie de Versailles (éducation)|académie de Versailles]].
+
+En 2018, la ville administre deux [[école maternelle en France|écoles maternelles]] et deux [[école élémentaire en France|écoles élémentaires]] communales<ref>{{Lien web|langue=fr|titre=Ecoles primaires|url=http://www.vaucresson.fr/etablissements-scolaires.aspx|site=vaucresson.fr|consulté le=2018-10-25}}.</ref>.
+
+Le département gère, également en 2018, un [[collège en France|collège]], le collège Yves-du-Manoir<ref>{{Lien web|langue=fr|titre=Collège Yves du Manoir|url=http://www.clg-manoir-vaucresson.ac-versailles.fr/|site=clg-manoir-vaucresson.ac-versailles.fr|consulté le=2018-10-25}}.</ref>. Au début de 2018, un {{C'est-à-dire|projet VO2}} sur le terrain Yves-du-Manoir a été lancé à la suite de l'appel à projets « Inventons la Métropole du Grand Paris »<ref>{{Lien web|langue=fr|titre=travaux - Terrain Yves-du-Manoir|url=http://www.vaucresson.fr/Terrain_Yves_du_Manoir.aspx|site=vaucresson.fr|consulté le=2018-10-25}}.</ref>.
+
+En 2019, une école, un collège, et un lycée (dispensant des formations de [[Brevet de technicien supérieur|BTS]]) accueillant des élèves atteints d'un [[handicap moteur]], regroupés sous le nom d'[[EREA Toulouse-Lautrec]], se trouvent également dans la commune<ref>{{Lien web
+|url=http://www.lyc-erea-toulouse-lautrec-vaucresson.ac-versailles.fr/
+|titre=L’EREA Toulouse-Lautrec de Vaucresson
+|éditeur=Site de l'EREA
+|consulté le=25 septembre 2019
+}}.</ref>.
+
+Par ailleurs, un établissement secondaire privé se trouve sur la commune{{Référence nécessaire||date=septembre 2019}}.
+
+=== Santé ===
+{{Section à sourcer|date=septembre 2019}}
+La commune de Vaucresson dispose de nombreux services médicaux et paramédicaux. Les hôpitaux les plus proches sont l’[[hôpital Raymond-Poincaré]] à Garches et l’[[hôpital André Mignot|hôpital André-Mignot]] au Chesnay. La ville dispose aussi de trois médecins généralistes et quelques infirmières à domicile. On trouve aussi dans la commune deux pharmacie dans le centre-ville.
+
+=== Sports ===
+{{Section à sourcer|date=septembre 2019}}
+La commune dispose d'un complexe sportif composé d'un gymnase, d'un terrain de football, une piste de {{nobr|120 mètres}} avec bac a sable pour le saut en longueur, ainsi que d'un terrain de rugby.
+
+Le gymnase est composé d'une salle omnisports, d'une salle de gymnastique, d'une salle de judo et d'une petite salle omnisports.
+
+=== Manifestations culturelles et festivités ===
+{{Référence nécessaire|En mai 2014, la première manifestation « 100 % nature », a été organisée pour faire découvrir au grand public le développement durable et les pratiques bio|date=septembre 2019}}.
+
+=== Cultes ===
+[[Fichier:Eglise Saint-Denys - Vaucresson.jpg|vignette|L'église Saint-Denys.]]
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+Les Vaucressonnais disposent de deux lieux de culte [[catholicisme|catholique]]. Depuis {{date|janvier 2010}}, la commune de Vaucresson fait partie du doyenné des Collines, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010
+|titre=Carte des doyennés janvier 2010
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+}}.</ref>. Au sein de ce doyenné, les deux lieux de culte catholique sont l'église Saint-Denys et la chapelle Sainte-Hélène qui relèvent de la [[paroisse]] Saint-Denys<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/-Les-paroisses-#153
+|titre=Liste des paroisses des Hauts-de-Seine
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011
+}}.</ref>{{,}}<ref name="Paroisses de Marnes la Coquette et Vaucresson">
+{{Lien web
+|url=http://www.catho92-vaucressonmarnes.cef.fr/Accueillir.html
+|titre=Page d'accueil
+ |site =le site des paroisses de Marnes et de Vauvresson
+|consulté le=18 septembre 2011
+}}.</ref>.
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+En 2011, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de {{euro|61973}}, ce qui plaçait Vaucresson au {{43e|rang}} parmi les {{nombre|31886|communes}} de plus de {{nombre|49|ménages}} en métropole<ref>
+{{Lien web
+|url=http://www.insee.fr/fr/ppp/bases-de-donnees/donnees-detaillees/structure-distrib-revenus/structure-distrib-revenus-2011/structure-distrib-revenus-com-2011.zip
+|titre=Fichier RFDM2011COM : Revenus fiscaux localisés des ménages - Année 2011
+|site=le site de l'Insee
+|consulté le= 16 novembre 2013
+}}.</ref>.
+
+En 2009, 19,9 % des foyers fiscaux n'étaient pas imposables<ref group="I">''REV T1 - Impôts sur le revenu des foyers fiscaux''.</ref>.
+
+Vaucresson est, avec [[Neuilly-sur-Seine]], la ville des Hauts-de-Seine présentant la plus faible [[mixité sociale en France|mixité sociale]]<ref>{{Lien web |langue=fr |titre=Ces villes des Hauts-de-Seine où la ségrégation sociale est la plus forte |url=https://actu.fr/societe/ces-villes-des-hauts-de-seine-ou-la-segregation-sociale-est-la-plus-forte_57437291.html |site=actu.fr |date=17 Fév 2023 }}.</ref>.
+
+=== Emploi ===
+En 2009, la population âgée de 15 à 64 ans s'élevait à {{nombre|5317|personnes}}, parmi lesquelles on comptait 73,0 % d'actifs dont 67,9 % ayant un emploi et 5,1 % de chômeurs<ref group="I">''EMP T1 - Population de 15 à 64 ans par type d'activité''.</ref>.
+
+On comptait {{nombre|2702|emplois}} dans la zone d'emploi, contre {{formatnum:2581}} en 1999. Le nombre d'actifs ayant un emploi résidant dans la zone d'emploi étant de {{formatnum:3705}}, l'indicateur de concentration d'emploi<ref group="Note">L'indicateur de concentration d'emploi est égal au nombre d'emplois dans la zone pour 100 actifs ayant un emploi résidant dans la zone, selon la définition de l'[[Insee]].</ref> est de 72,9 %, ce qui signifie que la zone d'emploi offre seulement deux emplois pour trois habitants actifs<ref group="I">''EMP T5 - Emploi et activité''.</ref>.
+
+=== Entreprises et commerces ===
+Depuis 1992, le siège social de Toyota France est installé 20 boulevard de République à Vaucresson. Le site comporte également l'activité de Toyota Assurance puis la Toyota Académie pour la formation du réseau Toyota. L'ensemble du site emploie environ 200 personnes.
+
+Au {{date|31 décembre 2010}}, Vaucresson comptait {{nombre|777|établissements}} : 3 dans l’agriculture-sylviculture-pêche, 18 dans l'industrie, 27 dans la construction, 630 dans le commerce-transports-services divers et 99 étaient relatifs au secteur administratif<ref group="I" name="CEN T1">''CEN T1 - Établissements actifs par secteur d'activité au 31 décembre 2010''.</ref>.
+
+En 2011, {{nombre|87|entreprises}} ont été créées à Vaucresson<ref group="I">''DEN T1 - Créations d'entreprises par secteur d'activité en 2011''.</ref>, dont 51 par des [[auto-entrepreneur]]s<ref group="I">''DEN T2 - Créations d'entreprises individuelles par secteur d'activité en 2011''.</ref>.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+La commune compte un monument répertorié à l'[[monument historique (France)|inventaire des monuments historiques]]<ref>{{Base Mérimée|champ=INSEE&DOM=MH|92076|Liste des monuments historiques de la commune de Vaucresson}}.</ref> et {{nombre|35|lieux}} et monuments répertoriés à l'[[inventaire général du patrimoine culturel]]<ref>{{Base Mérimée|champ=INSEE&DOM=INV|92076|Liste des lieux et monuments de la commune de Vaucresson à l'inventaire général du patrimoine culturel}}.</ref>. Par ailleurs, elle compte {{nombre|4|objets}} répertoriés à l'inventaire des monuments historiques<ref>{{Base Palissy|champ=INSEE&DOM=MH|92076|Liste des objets historiques de la commune de Vaucresson}}.</ref> et {{nombre|33|objets}} répertoriés à l'inventaire général du patrimoine culturel<ref>{{Base Palissy|champ=INSEE&DOM=INV|92076| Liste des objets de la commune de Vaucresson à l'inventaire général du patrimoine culturel}}.</ref>.
+
+==== Villa Stein ====
+La ''[[villa Stein]]'', également nommée ''villa de Monzie'' ou ''les Terrasses'' a été construite en 1927 par [[Le Corbusier]]. Les façades et toitures sont inscrites au titre des monuments historiques depuis le {{date|12 mai 1975}}<ref>{{Base Mérimée| PA00088160|Villa Stein}}.</ref>
+
+==== Autres lieux et monuments ====
+[[Fichier:Eglise Vaucresson.jpg|vignette|L'église avant 1910.]]
+* ''L'[[Église paroissiale Saint-Denys de Vaucresson|église paroissiale Saint-Denys]]'' a été construite au milieu du {{s-|XII}} sur l'ordre de l'abbé [[Suger de Saint-Denis|Suger]]. Clocher restauré en [[1460]] sur ordre de Nicolas Dugué, premier seigneur de Vaucresson. Église reconstruite en [[1694]] par [[Libéral Bruand]], architecte de l'[[Hôtel des Invalides]] et Geoffroy Maillard, maçon. Démolie puis reconstruite en [[1770]]. Restaurations diverses au {{s-|XIX}}. Suppression du porche et modification de la façade en [[1904]]. Démolie et reconstruite en [[1964]] par l'architecte Kindermans. Seul le clocher du {{s-|XII}} a résisté aux nombreuses reconstructions.
+
+[[Fichier:Vaucresson - Château.jpg|vignette|Le château.]]
+* Le ''château de Vaucresson'' a été construit en [[1855]] en brique et pierre, près de l'emplacement de l'ancien château du [[Paul de Beauvilliers|duc de Beauvillier]].
+* La ''Division Théry'', lotissement en [[plan hippodamien]] fondé en [[1860]] par Zacharie Théry, riche fabricant de chocolat. Une des premières ASA{{quoi}} en [[1908]]<ref>[https://divisionthery.org/la-division/#origine]</ref>.
+* La ''Maison la-vieille-église'' a été construite en [[1880]]. Elle est atypique avec son clocher, ses vitraux, gargouille et porches.
+* Le ''{{Lien|lang=d|trad=Q96604671|fr=Castel Aubert}}'' construit en [[1880]] par [[Henri Parent]], au {{nobr|160, boulevard de la République}}. Cet architecte est notamment second au concours de l'[[Opéra de Paris]] et réalise le [[musée Jacquemart-André]]<ref>[http://www2.culture.gouv.fr/documentation/memoire/HTML/IVR11/IA00051438/index.htm] Inventaire général du patrimoine d'Île de France</ref>.
+* L{{'}}''école primaire du Coteau'', construite en [[1894]] au {{nobr|1, rue Louis Barthou}} par les architectes Olezinski et Farcy sur un terrain cédé par Christen, maire de la ville. Les logements des instituteurs sont installés dans deux pavillons à chaque aile du bâtiment central. En [[1903]], ces ailes latérales sont surélevées et deux préaux sont construits dans la cour<ref>[http://www.actuacity.com/ecole--groupe-scolaire--dit-ecole-primaire-du-coteau_m188783/]</ref>.
+* La ''[[gare de Vaucresson]]'' construite en [[1884]] par l'ingénieur Luneau comme les autres gares de la ligne [[Saint-Cloud]] inaugurée en mai [[1884]]<ref>[http://www.actuacity.com/gare-dite-gare-de-vaucresson_m188785/]</ref>.
+* La ''chapelle Sainte-Hélène'' construite en [[1908]] au {{nobr|12, avenue de la Celle-Saint-Cloud}} par Barbier Bouvet<ref>[http://www.patrimoine-religieux.fr/eglises_edifices/92-Hauts-de-Seine/92076-Vaucresson/140013-ChapelleSainte-Helene Chapelle Sainte-Hélène]</ref>, architecte à [[Versailles]], et Laborderie, entrepreneur, pour répondre aux besoins des fidèles habitant ce quartier loin du centre de Vaucresson<ref>[http://www.actuacity.com/chapelle-sainte-helene_m188782/]</ref>. Elle est ornée d'une mosaïque murale et d'une fresque d'influence byzantine représentant [[Hélène (mère de Constantin)|sainte Hélène]], peinte par André Guilbert et Hannotin<ref>[http://www.leparisien.fr/hauts-de-seine/les-riverains-veulent-sauver-leur-chapelle-24-11-2007-3291382532.php Les riverains veulent sauver « leur » chapelle]</ref>. Elle est prêtée depuis 2010 au diocèse d'Europe occidentale du [[Patriarcat orthodoxe d'Antioche|Patriarcat grec-orthodoxe d'Antioche]]<ref>[http://www.orthodoxie.com/actualites/france/paris-inauguration-du-nouveau-lieu-de-culte-de-la-communaute-antiochienne/ Paris: inauguration du nouveau lieu de culte de la communauté antiochienne]</ref>.
+* Le [[monument aux morts]], situé dans le [[cimetière de Vaucresson]], fut conçu par [[Camille Lefèvre (sculpteur)|Camille Lefèvre]] et inauguré en [[1921]]<ref>[https://monumentsmorts.univ-lille.fr/monument/23788/vaucresson-cimetierecommunal/]</ref>.
+* La ''[[Villa Besnus]]'', ou ''Ker-Ka-Ré'', a été construite en [[1922]] au {{nobr|85, boulevard de la République}} sur les plans de l'architecte [[Le Corbusier]]<ref>[http://www.fondationlecorbusier.fr/corbuweb/morpheus.aspx?sysId=13&IrisObjectId=7393&sysLanguage=fr-fr&itemPos=1&itemSort=fr-fr_sort_string1&itemCount=1&sysParentName=Home&sysParentId=11]</ref>. Première construction du style [[Purisme (art)|puriste]], et une des premières réalisations de l'architecte, celle-ci a été lourdement modifiée.
+* La ''Villa Thérèse'', ou le ''Miroir d'Eau'', construite en [[1928]] par [[Pol Abraham]] au {{nobr|3, avenue des Fonds-Maréchaux}}. Celle-ci est représentative de l'[[architecture moderne]]<ref>[http://www.pss-archi.eu/immeubles/FR-92076-27401.html]</ref>.
+* Maison ''la Guimardière'', construite à Vaucresson par [[Hector Guimard]], en [[1930]], pour lui-même ; destinée à être sa maison de campagne, sur une structure classique de pavillon de banlieue en meulière, Guimard utilise un décor de briques et un chaînage vertical en poteaux de fibro-ciment ; maison détruite en [[1967]]<ref>[http://www.actuacity.com/maison-la-guimardiere_m188794/]</ref>.
+* La ''résidence de [[George Washington]]'' est une réplique de [[Mount Vernon]] construite à l'occasion de l'[[exposition coloniale]] de [[1931]] à [[Paris]] et transportée dans la commune au {{nobr|33, rue du Professeur-Pauchet}}.
+* La ''villa Edelweiss'' sise au {{nobr|3, avenue de Beauvilliers}} est un chef-d'œuvre [[Art déco]] ([[style « paquebot »]]) de l’architecte Joseph Depreux en [[1933]].
+
+=== Patrimoine culturel ===
+{{…}}
+
+=== Personnalités liées à la commune ===
+* L'[[abbé Suger]], [[Basilique Saint-Denis|abbé de Saint-Denis]] (1080-1151), fondateur du village d'origine.
+* [[Alphonse Liébert]] (1826-1913), [[Officier de la Marine nationale française|officier de marine]] et [[photographe]], notamment de la [[Commune de Paris (1871)|Commune de Paris]]. Habitait au {{nobr|137, avenue de la Celle-Saint-Cloud}}, aux ''Tourelles'', ou ''Villa Liébert'', par Marcus Grin, architecte.
+* [[Julia Beck]] (1853-1935), peintre suédoise, y a résidé jusqu'à la fin de sa vie.
+* [[Victor Pauchet]] (1869-1936), célèbre chirurgien et écrivain qui possédait une résidence secondaire à Vaucresson de 1919 à 1936 et fut conseiller municipal.
+* [[Albert Goursaud]] (1899-1970), contre-amiral et ethnologue, auteur de La Société rurale traditionnelle en Limousin (4 volumes).
+* [[Jeanne Mas]], chanteuse des années 1980, y a fait ses études secondaires et y a obtenu son bac littéraire.
+* [[Yves du Manoir]] (1904-1928), aviateur et international de rugby, né à Vaucresson.
+* [[Jean Ferrat]] (1930-2010), parolier, musicien, compositeur et chanteur, né à Vaucresson.
+* [[Paul Belmondo (pilote)|Paul Belmondo]] (né en 1963), fils de  [[Jean-Paul Belmondo]], réside à Vaucresson avec sa famille.
+* [[Julien Clerc]] réside à Vaucresson avec sa famille.
+
+=== Héraldique ===
+{{Blason-ville-fr
+ | img1     = Blason ville fr Vaucresson (Hauts-de-Seine).svg
+ | l1       = 100px
+ | legende1 = Armes de Vaucresson
+ | texte    = Elles peuvent se [[blasonnement|blasonner]] ainsi aujourd’hui :
+''Fascé d'argent et de sinople de six pièces, les fasces d'argent chargées de six merlettes de gueules, 3, 2 et 1 (qui est de la famille de Beauvillier), au chef d'azur chargé d'un clou d'argent accosté de deux fleurs de lis d'or (qui est de l'abbaye de Saint-Denis).''
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Vaucresson| commons titre= Vaucresson | | wiktionary= Vaucresson}}
+=== Bibliographie ===
+* ''Notice historique sur Vaucresson depuis ses origines jusqu’à nos jours'', Éd. Christen, fils d’un ancien maire de Vaucresson, 1923.
+* Docteur Christen, ''Histoire de Vaucresson, 1923-1991'', Des Universis.
+* Collectif, ''Vaucresson, du bourg à la petite ville'', éditions du Valhermeil, 2017. {{ISBN|978-2-35467-002-3}}
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes des Hauts-de-Seine]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+==== Insee ====
+* Dossier relatif à la commune, {{lire en ligne|lien=http://www.statistiques-locales.insee.fr/FICHES/DL/DEP/92/COM/DL_COM92076.pdf}}
+{{Références|groupe="I"}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|communes de France|Hauts-de-Seine}}
+
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Commune dans les Hauts-de-Seine membre du forum métropolitain du Grand Paris]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Vaucresson| ]]

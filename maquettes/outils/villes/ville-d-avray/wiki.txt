@@ -1,0 +1,706 @@
+{{Voir homonymes|Avray}}
+{{Infobox Commune de France
+ | nom                      = Ville-d'Avray
+ | image                    = Château de Thierry.JPG
+ | légende                  = Le [[château de Thierry]], rue de Marnes, qui abrite le conservatoire de Ville-d'Avray.
+ | blason                   = Blason_ville_fr_Ville_d'Avray_(92).svg
+ | légende blason           = #Héraldique, logotype et devise
+ | drapeau                  = 
+ | taille drapeau           = 70
+ | région                   = [[Île-de-France]]
+ | département              = [[Hauts-de-Seine]]
+ | arrondissement           = [[Arrondissement de Boulogne-Billancourt|Boulogne-Billancourt]]
+ | canton                   = [[Canton de Saint-Cloud]]
+ | circonscription législative = {{Circonscription fr|8|Hauts-de-Seine}}
+ | insee                    = 92077
+ | cp                       = 92410
+ | maire                    = Aline de Marcillac
+ | mandat maire             = [[Élections municipales de 2026 dans les Hauts-de-Seine|2026]]-2032
+ | intercomm                = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Grand Paris Seine Ouest|EPT Grand Paris Seine Ouest]]
+ | longitude                = 2.19333333333
+ | latitude                 = 48.8261111111
+ | alt mini                 = 86
+ | alt maxi                 = 178
+ | superficie               = 3.67
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | gentilé                  = Dagovéraniens
+ | siteweb                  = [https://www.mairie-villedavray.fr/ mairie-villedavray.fr]
+ | géoloc-département       = Hauts-de-Seine/Île-de-France
+}}
+
+'''Ville-d'Avray''' est une [[commune (France)|commune française]], située dans le [[département français|département]] des [[Hauts-de-Seine]] en [[région française|région]] [[Île-de-France]], au sud-ouest de [[Paris]] et à proximité de [[Versailles]], en limite du département des [[Yvelines]].
+
+Cette commune cossue a la particularité de disposer d'un patrimoine forestier remarquable, une grande partie de son territoire étant occupée par la [[forêt de Fausses-Reposes]]. Le nord de la commune est également bordé par le [[parc de Saint-Cloud]], à proximité de [[Marnes-la-Coquette]].
+
+== Géographie ==
+=== Localisation ===
+Ville-d'Avray est une commune située le long de l'axe secondaire entre [[Paris]] et [[Versailles]], ancienne [[Route nationale 185]], aujourd'hui RD 985. La commune est située à 4 kilomètres de Paris ([[porte de Saint-Cloud]], [[16e arrondissement de Paris|Paris {{16e}}]]) et à {{unité|6|kilomètres}} au nord-ouest du [[château de Versailles]].
+
+Elle est localisée à {{unité|10|kilomètres}} au sud de la préfecture [[Nanterre]] et à {{unité|6|kilomètres}} au sud-ouest de la sous-préfecture [[Boulogne-Billancourt]].
+
+Ville-d'Avray est également desservie par le train avec la [[ligne de Paris-Saint-Lazare à Versailles-Rive-Droite]].
+
+Enfin, la commune est située à l'est de la [[plaine de Versailles]], au sud-ouest de la [[Seine|rive gauche de la vallée de la Seine]] et plus globalement, au sud-ouest de l'[[aire urbaine de Paris]].
+
+=== Communes limitrophes ===
+La commune est limitrophe de [[Marnes-la-Coquette]] au nord, de [[Saint-Cloud]] au nord-est, de [[Versailles]] ([[Yvelines]]) à l'ouest, de [[Sèvres]] à l'est, de [[Chaville]] au sud et de [[Viroflay]] ([[Yvelines]]) au sud-ouest.
+{{Carte communes limitrophes|zoom=11|largeur=500|hauteur=400}}
+
+[[Viroflay]], commune jouxtant Ville-d'Avray au sud, n'est accessible que par les sentiers du massif de Fausses-Reposes, ce qui montre l'importance du relief et de la forêt dans la géographie des deux communes.
+
+=== Géologie et relief ===
+La superficie de la commune est de {{unité|367 hectares}} ; son altitude varie de {{unité/2|86|à=178|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}, consulté le 2 mai 2020.</ref>.
+
+La commune est globalement en surélévation par rapport aux communes limitrophes au sud, territoire vallonné en forme de fer à cheval, orienté selon un axe OSO-ENE, les eaux s'écoulant essentiellement vers Sèvres et Saint-Cloud.
+
+==== Hydrographie ====
+[[Fichier:92077-Ville-d'Avray-Hydro.jpeg|vignette|redresse=1.4|Carte hydrographique de la commune.]]
+{{Référence nécessaire|Ville-d'Avray a un sol humide, et il y avait autrefois plusieurs sources ou fontaines, la plus connue étant la Fontaine du Roy. Elles ont été taries par les opérations de drainage qui ont accompagné l'urbanisation.
+
+Des étangs ont été aménagés dans la partie « en cuvette ». Retenues d'écoulement construites pour alimenter les fontaines du [[parc de Saint-Cloud]] (pour l'événement des « Grandes Eaux » du parc).|date=août 2025}}
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |url= http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html|titre=Zonages climatiques en France métropolitaine.|site =pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}.</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|11.3| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.1| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|661 mm}}, avec {{Unité|11.3|jours}} de précipitations en janvier et {{Unité|7.9|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Toussus-le-Noble]] à {{Unité|10|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Ville-d'Avray,Hauts-de-Seine/toussus-le-noble,Yvelines |titre=Orthodromie entre Ville-d'Avray et Toussus-le-Noble |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|11.5| °C }} et le cumul annuel moyen de précipitations est de {{Unité|677.0|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_78620001.pdf|titre= Station Météo-France « Toussus Le Noble » (commune de Toussus-le-Noble) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}.</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |url=https://meteofrance.com/climadiag-commune|titre= Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité.|date =novembre 2022 |site=meteofrance.fr |consulté le=28 décembre 2023}}.</ref>.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Ville-d'Avray est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]]|date=28 mai 2024 |consulté le= 30 juin 2024}}.</ref>.
+
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407  communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |titre=Unité urbaine 2020 de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name=meta-insee group=I>{{Métadonnées Commune|92077|ville-d-avray|Ville-d'Avray}}</ref>.
+
+Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee group=I/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris|titre=Liste des communes composant l'aire d'attraction de Paris|site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le= 30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+La commune de Ville d'Avray est découpée en six [[îlots regroupés pour l'information statistique]] (IRIS)<ref>
+{{Lien web
+  |url=https://www.geoportail.gouv.fr/donnees/iris
+  |titre=Plan d'assemblage Grands Quartiers - 
+  |site=geoportail
+  |consulté le= 01/05/2020
+ }}.</ref>
+
+{|class="wikitable"
+|-
+|Libellé IRIS
+|code IRIS
+|type IRIS
+|-
+|Forêt de fausses reposes 
+|0101 
+|divers
+|-
+|Rue de Versailles-Monastère 
+|0102 
+|Habitat
+|-
+|La Ronce 
+|0103 
+|habitat
+|-
+|Côte d'Argent-Desvallières-Gambetta 
+|0104 
+|habitat
+|-
+|Centre-La prairie 
+|0105 
+|habitat
+|-
+|Thierry-Saint Cloud 
+|0106 
+|habitat
+|}
+
+=== Occupation des sols simplifiée ===
+[[Fichier:92077-Ville-d'Avray-Sols.png|vignette|redresse=1.4|alt=Carte en couleurs présentant l'occupation des sols.|Carte de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+Le territoire de la commune se compose en 2017 de 60,32 % d'espaces agricoles, forestiers et naturels, 8,44  % d'espaces ouverts artificialisés et 31,23 % d'espaces construits artificialisés<ref name="iau-idf">{{pdf}}[https://cartoviz.institutparisregion.fr/widgets/MOS2017Widget/pdf11/92077.pdf Fiche communale d'occupation des sols en 2017 (comparaison avec 2012) sur le site cartoviz.iau-idf.fr]</ref>.
+
+La [[forêt de Fausses-Reposes]] constitue la totalité de la surface boisée de la commune.
+
+=== Habitat et logement ===
+En 2021, le nombre total de [[logement]]s dans la commune était de {{formatnum:5342}}, alors qu'il était de {{formatnum:5311}} en 2016 et de {{formatnum:5143}} en 2011<ref group=I>{{lien web|titre=Chiffres-clés - Logement en 2021 à Ville-d'Avray - Section LOG T1|url=https://www.insee.fr/fr/statistiques/7632072?geo=COM-92077#ancre-LOG_T1 |consulté le=27 septembre 2024}}.</ref>.
+
+Parmi ces logements, 89,4 % étaient des [[résidence principale|résidences principales]], 3,7 % des résidences secondaires et 6,9 % des logements vacants. Ces logements étaient pour 14,6 % d'entre eux des [[maison|maisons individuelles]] et pour 83,2 % des [[appartement]]s<ref name=LOGT2 group=I/>.
+
+Le tableau ci-dessous présente la typologie des logements à Ville-d'Avray en 2021 en comparaison avec celle des Hauts-de-Seine et de la France entière. Une caractéristique marquante du parc de logements est ainsi la faible proportion des [[résidence secondaire|résidences secondaires]] et logements occasionnels (3,7 %) par rapport au département (3,9 %) et à la France entière (9,7 %).
+
+{| class="wikitable centre" style="text-align:center;font-size:90%;"
+ |+ Le logement à Ville-d'Avray en 2021.
+ |-
+! scope="col" style="background: #DDFFDD; color:#000000;" | Typologie
+! scope="col" style="background: #DDFFDD; color:#000000;" | Ville-d'Avray<ref name=LOGT2 group=I>{{lien web|titre=Chiffres-clés - Logement en 2021 à Ville-d'Avray - Section LOG T2|url=https://www.insee.fr/fr/statistiques/7632072?geo=COM-92077#ancre-LOG_T2 |consulté le=27 septembre 2024}}.</ref> 
+! scope="col" style="background: #DDFFDD; color:#000000;" | Hauts-de-Seine<ref group=I>{{lien web|titre=Chiffres-clés - Logement en 2021 dans les Hauts-de-Seine - Section LOG T2|url=https://www.insee.fr/fr/statistiques/7632072?geo=DEP-92#ancre-LOG_T2 |consulté le=27 septembre 2024}}.</ref> 
+! scope="col" style="background: #DDFFDD; color:#000000;" | France entière<ref group=I>{{lien web|titre=Chiffres-clés - Logement en 2021 dans la France entière  - Section LOG T2|url=https://www.insee.fr/fr/statistiques/7632072?geo=FE-1#ancre-LOG_T2 |consulté le=27 septembre 2024}}.</ref> 
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Résidences principales (en %)
+| style="background: #FFFFFF; color:#000000;"  |89,4
+| style="background: #FFFFFF; color:#000000;"  |89,6
+| style="background: #FFFFFF; color:#000000;"  |82,2
+|-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Résidences secondaires et logements occasionnels (en %)
+| style="background: #FFFFFF; color:#000000;"  |3,7
+| style="background: #FFFFFF; color:#000000;"  |3,9
+| style="background: #FFFFFF; color:#000000;"  |9,7
+ |-
+! scope="row" style="background: #DDFFDD; color:#000000; text-align:left;"   | Logements vacants (en %)
+| style="background: #FFFFFF; color:#000000;"  |6,9
+| style="background: #FFFFFF; color:#000000;"  |6,6
+| style="background: #FFFFFF; color:#000000;"  |8,1
+ |-
+|}
+
+La commune ne respecte pas les obligations qui lui sont faites par l'article 55 de la [[loi SRU]] de disposer d'au moins 25 % de son parc de résidences principales constituées de [[logement social en France|logements sociaux]]. En effet, malgré un effort significatif qui a fait passer son parc de logements sociaux de 2,97 % en 2002 à 12,36 % en 2019, elle reste éloignée du minimum légal et a été astreinte au paiement d'une pénalité financière de {{nobr|129 652 ,51 €}} en 2020 <ref>{{Lien web
+|url=https://www.ecologie.gouv.fr/sru/?id=985
+|titre=Ville-d'Avray
+|série=Simulateur Solidarité et renouvellement urbain (SRU) |date=23/11/2023
+|éditeur=Ministère de la Transition écologique et de la cohésion sociale
+|consulté le=27 septembre 2024 }}.</ref>.
+
+=== Voies de communication et transports ===
+[[Fichier:Gare_de_Sèvres_-_Ville-d'Avray_03.jpg|vignette|La gare de Sèvres - Ville-d'Avray.]]
+[[Fichier:Carte_postale_-_Ville-d'Avray_-_Rue_de_Marnes_-_9FI-VIA_12.jpg|vignette|La [[rue de Marnes]], ancienne RN 307a.]]
+La commune de Ville-d’Avray bénéficie d’une desserte assurée par un réseau routier structurant reliant les communes voisines de l’ouest parisien, par une gare ferroviaire aux portes de la commune offrant des liaisons directes vers Paris et Versailles, ainsi que par un maillage de lignes de bus complétant les déplacements locaux et intercommunaux.
+==== Réseau routier ====
+Deux axes départementaux structurants traversent la commune :
+* la [[Route nationale 307a|RD 407]], anciennement RN 307a, relie [[Garches]] à [[Sèvres]] et traverse Ville-d’Avray selon un axe nord-ouest – est, en empruntant notamment les rues [[Rue de Marnes|de Marnes]] et [[Rue de Sèvres (Ville-d'Avray)|de Sèvres]] ;
+* la [[Route nationale 185|RD 985]], anciennement RN 185, relie [[Versailles]] à [[Paris]] ([[Porte Maillot]]) via [[Saint-Cloud]] et [[Suresnes]] et traverse la commune du sud-ouest vers le nord, en longeant et traversant la [[forêt de Fausses-Reposes]], et emprunte notamment les rues [[Rue de Versailles (Ville-d'Avray)|de Versailles]] et [[Rue de Saint-Cloud (Ville-d'Avray)|de Saint-Cloud]].
+Ces axes assurent la desserte principale de la commune et son insertion dans le réseau routier de l’ouest parisien.
+==== Desserte ferroviaire ====
+La commune est desservie depuis 1839 par la [[Gare de Sèvres - Ville-d'Avray]], située sur le territoire de la commune voisine de [[Sèvres]]. Cette gare est desservie par deux lignes du réseau Transilien :
+* la [[ligne L du Transilien]], reliant [[gare de Paris-Saint-Lazare|Paris-Saint-Lazare]] à [[Gare de Versailles-Rive-Droite|Versailles-Rive-Droite]] via [[gare de la Défense|La Défense]] ;
+* la [[ligne U du Transilien]], reliant [[gare de la Défense|La Défense]] à [[Gare de La Verrière|La Verrière]] via [[Gare de Versailles-Chantiers|Versailles-Chantiers]].
+Cette desserte ferroviaire assure une connexion directe de Ville-d’Avray avec les principaux pôles de l’ouest francilien.
+
+==== Desserte par bus ====
+La commune est desservie par plusieurs lignes de bus :
+* les lignes 426 et 471 du [[réseau de bus Défense et Saint-Cloud]] ;
+* les lignes [[Lignes de bus Grand Paris Seine Ouest#Ligne 469|469]] et [[Lignes de bus Grand Paris Seine Ouest#Ligne GPSO Bus|GPSO Bus]], exploitées par [[Lignes de bus Grand Paris Seine Ouest|Origami (Grand Paris Seine Ouest)]], filiale de [[RATP Cap Île-de-France]] ;
+* la ligne [[Réseau de bus Argenteuil - Boucles de Seine#Ligne 37|37 (future 6451)]], exploitée par le [[réseau de bus Argenteuil - Boucles de Seine]], qui traverse la commune aux heures scolaires.
+
+==== Desserte cyclable ====
+Une piste cyclable est aménagée entre les étangs de Ville-d’Avray et [[Versailles]]<ref>[http://sigr.iau-idf.fr/webapps/visiau/ Institut d'aménagement et d'urbanisme d'Île-de-France – Réseau cyclable]</ref>.
+Un projet de prolongement de cette piste à travers la commune, en direction de [[Saint-Cloud]] le long de la RD 985, a été étudié mais n’a pas été retenu {{C'est à dire|à ce jour}} dans le schéma d’aménagement communal élaboré conjointement avec la commune de Saint-Cloud<ref>[https://www.google.fr/maps Google Maps – tracé de la RD 985 à Ville-d’Avray]</ref>.
+
+== Toponymie ==
+[[Fichier:Panneau Rue Ville Avray & Rue Sèvres - Sèvres & Ville-d'Avray (FR92) - 2023-08-29 - 1.jpg|vignette|Rue de Ville-d'Avray à Sèvres.]]
+Le lieu est attesté sous les formes ''Villa Davren'' au {{s-|XII}}<ref name="Dauzat">{{Ouvrage |langue=fr |nom1=[[Albert Dauzat]] |nom2=[[Charles Rostaing]]|titre=Dictionnaire étymologique des noms de lieu en France |lieu=Paris |éditeur=Librairie Guénégaud |année=1979 |passage=722b |isbn=2-85023-076-6}}.</ref>{{,}}<ref>[[Ernest Nègre]], ''Toponymie générale de la France : Tome 2, Formations non-romanes, dialectales, Volume 2'', {{Ve}} partie, {{p.|993}}, Librairie Droz, 1990, 480{{nb p.}}, n°17910.</ref>, ''Villa d’Avrea'' en 1200, ''Ville Davrai'' en 1240, ''Villa Davrea'' en 1460, ''Villadavrei'', ''Villadavreti'', ''Villa davreii'', ''Villa Alberti'', ''Ville Davrai'', ''Ville Davré'', ''Villa Davret'' en 1527<ref>Hippolyte Cocheris, ''Anciens noms des communes de Seine-et-Oise'', 1874, ouvrage mis en ligne par le [http://www.corpusetampois.com/cls-19-cocheris1874dictionnaire.html Corpus Etampois].</ref>.
+
+Il s'agit d'une formation toponymique médiévale en ''Ville-'' au sens ancien de « domaine rural » ou de « village », le mot ''ville'' étant issu ultimement du latin ''villa''<ref name="Dauzat"/>, utilisé initialement au sens de ''[[villa rustica]]'' « domaine rural ». L'appellatif ''ville'' est en général placé en position finale dans des composés en ''-ville'', mais on le retrouve aussi souvent placé en première position ''Ville-'' dans certaines régions<ref>{{Ouvrage |langue=fr |prénom1=François |nom1=de Beaurepaire |préface=Yves Nédélec |titre=Les Noms des communes et anciennes paroisses de la Manche |lieu=Paris |éditeur=[[Éditions Picard|A. et J. Picard]] |année=1986 |pages totales=253 |isbn=2-7084-0299-4 |oclc=15314425 |passage=35-36-37}}.</ref>, comme c'est le cas ici.
+
+Le second élément ''-D'Avray'' représente un [[anthroponyme]]<ref name="Dauzat"/> selon le cas général. [[Albert Dauzat]] suggère le nom de personne de type germanique ''*Dav-hring''<ref name="Dauzat"/> (non attesté). La graphie ''D'Avray'' résulte d'une [[mécoupure]] orthographique d'un scribe qui a vu dans la première syllabe ''Da-'' une [[Agglutination (linguistique)|agglutination]] de la préposition ''de'' réduite à D' [[Apostrophe (typographie)|apostrophe]] devant voyelle + ''{{page h'|Avray}}'' (''Avrei''), nom de lieu ou de personne.
+
+Le nom de ''Dagoverana'' repris localement et qui a servi à forger le gentilé ''Dagovéranien, -ne'', n'est pas identifiable en l'état des sources, on le trouve sous la plume de l'archéologue [[Anatole de Barthélemy]]<ref>{{Ouvrage|auteur1=Jean Brunet-Moret|titre=Ville d'Avray et son histoire|éditeur=|année=1970|passage=14|isbn=|lire en ligne=https://books.google.fr/books?id=ERkRAQAAMAAJ&q=dagoverana}}.</ref>. Aucun toponymiste n'associe ce nom de lieu ou cet anthroponyme qui semble hypothétique ''*Dagoverana'' avec le nom de Ville-D'Avray.
+
+La [[rue de Ville-d'Avray]], d'après le nom de la commune, est située à [[Sèvres]].
+
+== Histoire ==
+{{article détaillé|Histoire des Hauts-de-Seine|Histoire de l'Île-de-France}}
+{{Section à sourcer|date=août 2022}}
+
+=== Moyen Âge ===
+{{Référence nécessaire|Au {{s-|XII}}, l'expansion démographique qui touche l'Europe occidentale est contrainte par les ressources agricoles. La surface cultivable s'augmente à cette période par défrichage des espaces boisés. De façon contemporaine à la formation de nouveaux villages et hameaux dans l'ouest de Paris, comme [[Marnes-la-Coquette]] et [[Vaucresson]], on voit apparaître dans les actes le nom de seigneurs de ''Villa Davren'', dont les possessions relèvent du roi, de l'évêque de Paris ou du seigneur de Marly. Le village se forme sur la colline du Monastère, lieu de l'ancienne église et de la [[maison seigneuriale]]. Le village rural et viticole, est placé sous l'autorité seigneuriale des [[Couvent des Célestins de Paris|Célestins de Paris]] qui tenaient justice.}}
+
+=== Temps modernes ===
+En 1709, le territoire de la commune compte {{nobr|84 foyers}}. Les constructions primitives sur la colline du monastère ne sont plus visibles, détruites au {{s-|XIX}}. L'installation de la Cour Royale à Versailles a une influence décisive sur le développement de la commune. La forêt de Fausses-Reposes, terrain de chasse pour les rois résidant à Versailles ou à Saint-Cloud, de Louis XIV à Louis Philippe, devient entretenue et en particulier traversée de routes de chasse. En {{date|juillet 1784}}, Ville d'Avray est érigée en baronnie et placée sous l'autorité du premier valet de chambre de Louis XVI, [[Marc-Antoine Thierry de Ville-d'Avray|Marc-Antoine Thierry]], qui s'est porté acquéreur du château de la Brosse dix ans plus tôt. Le seigneur démolit et fait construire à son emplacement le [[château de Thierry]]. Il finance par la suite la construction de l'[[Église Saint-Nicolas-et-Saint-Marc de Ville-d'Avray|église Saint-Nicolas-et-Saint-Marc]], ouvre une école en {{date|juillet 1783}} suivie d’une école de filles en 1787<ref>{{Lien web |langue=fr |nom=inexine |titre=Histoire de la commune |url=https://www.mairie-villedavray.fr/Histoire-de-la-commune/68/ |site=Ville d'Avray |consulté le=2025-04-29}}</ref>.
+
+=== Révolution française et Empire ===
+{{…}}
+En 1815, le général [[Hippolyte-Marie-Guillaume de Rosnyvinen de Piré|Piré]] de concert avec le général [[Rémy Joseph Isidore Exelmans|Exelmans]] y combat les Prussiens.
+
+=== Époque contemporaine ===
+[[Fichier:Jean-Baptiste Camille Corot - Entrée du bois à Ville d'Avray.jpg|vignette|redresse|[[Jean-Baptiste Camille Corot]] : ''Entrée du bois à Ville-d'Avray'' (vers 1825, [[National Gallery of Scotland]], [[Édimbourg]].)]]
+
+Lors de la [[Guerre franco-allemande de 1870]], le {{date|30 septembre 1870}}, un [[Ballon monté|ballon-poste]] non dénommé s'envole du [[boulevard d'Italie]] à [[Siège de Paris (1870)|Paris alors assiégé]] et termine sa course, abattu par les Prussiens dans les lignes ennemies à Ville-d'Avray<ref>[http://www.coppoweb.com/ballons/fr.ball_lst.php?idnb=6 Ballon {{Numéro avec majuscule|6}} : « Ballon non dénommé No 1 »]</ref> entre le bois de Fausses-Reposes et la route de Versailles, au lieu-dit la Femme-sans-Tête.
+{{Article connexe|Guerre franco-allemande de 1870|Siège de Paris (1870-1871)|Chronologie du siège de Paris (1870)}}
+
+À la fin du {{s-|XIX}} de nombreux artistes, écrivains, musiciens sont attirés par le cadre paysager, comme [[Jean-Baptiste Camille Corot]], [[Claude Monet]] ou encore [[Paul Huet]].
+
+{{Référence nécessaire|La bourgeoisie d'affaires du {{s-|XIX}} constitue de grandes propriétés où elle vient passer la belle saison. La ville se densifie courant {{s-|XX}}. Les grandes propriétés non démembrées forment les parcelles des résidences actuelles avec leurs espaces verts, construites à la fin des [[années 1960]].}}
+
+== Politique et administration ==
+[[Fichier:Ville d'Avray - Town hall.jpg|vignette|redresse|L'hôtel de ville.]]
+=== Rattachements administratifs et électoraux ===
+==== Rattachements administratifs ====
+Antérieurement à la loi du {{date|10 juillet 1964}}<ref>[http://legifrance.gouv.fr/jo_pdf.do?cidTexte=JORFTEXT000000319965 Loi {{n°}}64-707 du 10 juillet 1964 portant réorganisation de la région parisienne], [[Journal officiel de la République française|JORF]] {{n°}}162 du 12 juillet 1964, {{p.}}6204–6209, fac-similé sur [[Légifrance]].</ref>, la commune faisait partie du département de [[Seine-et-Oise]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département des [[Hauts-de-Seine]], après un transfert administratif effectif au {{date|1 janvier 1968}}, et, depuis 1972, à son [[arrondissement de Boulogne-Billancourt]].
+
+Elle faisait partie depuis 1793 du [[canton de Sèvres]] de Seine-et-Oise. Lors de la mise en place des Hauts-de-Seine, elle intègre en 1967 le [[canton de Chaville]]<ref name="Cassini"/>. Dans le cadre du [[redécoupage cantonal de 2014 en France]], cette organisation territoriale administrative a disparu, le canton n'est plus qu'une circonscription électorale.
+
+==== Rattachements électoraux ====
+Pour les [[élections départementales en France|élections départementales]], la commune fait partie [[redécoupage cantonal de 2014 en France|depuis 2014]] du [[canton de Saint-Cloud]].
+{{Article détaillé|Liste des circonscriptions législatives des Hauts-de-Seine|Liste des députés de Seine-et-Oise|Liste des députés des Hauts-de-Seine}}
+Pour les [[élections législatives en France|élections législatives]], elle fait partie depuis 1986 de la [[huitième circonscription des Hauts-de-Seine]].
+{{Article détaillé|Liste des cantons des Hauts-de-Seine|Conseil départemental des Hauts-de-Seine|Liste des conseillers départementaux des Hauts-de-Seine}}
+
+=== Intercommunalité ===
+[[Fichier:Ville-d'Avray (Hauts-de-Seine) dans son EPT du Grand Paris Seine Ouest au sein de la Métropole du Grand Paris.png|vignette|La commune dans son EPT (en vert) et dans la [[Métropole du Grand Paris]].]]
+[[Fichier:Logo_EPT_Grand_Paris_Seine_Ouest_2016.svg|vignette|Grand Paris Seine Ouest.]]
+La commune était membre depuis le {{date|1|1|2004}} de la [[communauté d'agglomération Arc de Seine]]. Celle-ci a décidé de s'unir avec l'intercommunalité voisine [[communauté d'agglomération Val de Seine]] pour former, le {{date|1|1|2010}}, la [[Établissement public territorial Grand Paris Seine Ouest|communauté d'agglomération Grand Paris Seine Ouest]].
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret n° 2015-1212 du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>. La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{unité|300000 habitants}}, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc été intégrée le {{date|1|1|2016}} à '''l'[[Établissement public territorial Grand Paris Seine Ouest]]'''<ref name="Périmètre">{{Légifrance|base=JORF|numéro= RDFB1516952D|texte= Décret {{n°|2015-1656}} du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Meudon}} sur [[Légifrance]].</ref>.
+
+L'EPT G.P.S.O. regroupe 8 communes pour un total de {{nombre|318815|habitants}} (données 2020) et une superficie de 32,38&nbsp;km². Les communes sont [[Boulogne-Billancourt]], [[Chaville]], [[Issy-les-Moulineaux]], [[Marnes-la-Coquette]], [[Meudon]], [[Sèvres]], [[Vanves]] et Ville d'Avray.
+
+Le siège de l'intercommunalité est situé à [[Meudon]], [[route de Vaugirard]]. Elle est présidée depuis 2010 par [[Pierre-Christophe Baguet]], également maire de [[Boulogne-Billancourt]].
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|Établissement public territorial Grand Paris Seine Ouest{{!}}Grand Paris Seine Ouest}}
+
+=== Tendances politiques et résultats ===
+Depuis 2007, Ville-d'Avray fait partie des {{nobr|82 communes}}<ref>[https://www.zdnet.fr/actualites/informatique/0,39040745,39368609,00.htm La liste des 82 communes équipées de machines à voter] sur le site de ZDNet.fr</ref>{{,}}<ref>[http://www.hauts-de-seine.pref.gouv.fr/textimg.php?id=992&pg=1659 Liste des communes équipée de machines de vote électronique dans le 92] {{Lien archive|url=http://www.hauts-de-seine.pref.gouv.fr/textimg.php?id=992&pg=1659 |horodatage archive=20081209013333|titre=Copie archivée }}.</ref> de plus de {{unité|3500 habitants}} ayant utilisé les [[vote électronique|machines à voter]]. Le référendum du {{date|29 mai 2005}} sur la [[Traité de Rome de 2004|Constitution européenne]] fut le premier vote à se faire sur machine électronique dans cette ville.
+
+==== Élections présidentielles ====
+Résultats des deuxièmes tours :
+* [[Élection présidentielle française de 2017|Élection présidentielle de 2017]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2017 à Ville d'A.|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle-2017/011/092/092077.php|site=interieur.gouv.fr|date=}}.</ref> : 88,35 % pour [[Emmanuel Macron]] ([[Renaissance (parti)|REM]]), 11;65 % pour [[Marine Le Pen]] ([[Rassemblement national|FN]]). Le taux de participation était de 83,38 %.
+* [[Élection présidentielle française de 2022|Élection présidentielle de 2022]]<ref>{{Lien web|titre=Résultat de l'élection présidentielle de 2022 à Ville d'A.|url=https://www.archives-resultats-elections.interieur.gouv.fr/resultats/presidentielle-2022/011/092/092077.php|site=interieur.gouv.fr|date=}}.</ref> : 83,19 % pour [[Emmanuel Macron]] ([[Renaissance (parti)|LREM]]), 16,81 % pour [[Marine Le Pen]] ([[Rassemblement national|RN]]). Le taux de participation était de 74,68 %.
+
+==== Élections législatives ====
+{{Article connexe|Huitième circonscription des Hauts-de-Seine}}
+Résultats des deuxièmes tours :
+* [[Élections législatives françaises de 2017|Élections législatives de 2017]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2017 à Ville d'A.|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives-2017/092/09208077.php|site=interieur.gouv.fr|date=}}.</ref> : 62,07 % pour [[Jacques Maire (homme politique)|Jacques Maire
+]] ([[Renaissance (parti)|LREM]]), 37,93 % pour [[Gilles Boyer]] ([[Les Républicains|LR]]). Le taux de participation était de 51,80 %.
+* [[Élections législatives françaises de 2022|Élections législatives de 2022]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2022 à Ville d'A.|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives-2022/092/09208077.php|site=resultats-elections.interieur.gouv.fr|date=}}.</ref> : 73,72 % pour [[Prisca Thevenot]] ([[Ensemble (coalition française)|Ensemble]]), 26,28 % pour Annie Larroque Comoy ([[Nouvelle Union populaire écologique et sociale|NUPES]]). Le taux de participation était de 55,30 %.
+* [[Élections législatives françaises de 2024|Élections législatives de 2024]]<ref>{{Lien web|titre=Résultat de l'élection législative de 2024 à Ville d'A.|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/legislatives2024/ensemble_geographique/11/92/9208/92077/index.php|site=resultats-elections.interieur.gouv.fr|date=}}.</ref> : 68,75 % pour [[Prisca Thevenot]] ([[Ensemble (coalition française)|Ensemble]]), 31,25 % pour Salomé Nicolas-Chavance ([[Divers Gauche|DVG]]). Le taux de participation était de 71,27 %.
+
+==== Élections européennes ====
+Résultats des deux meilleurs scores :
+* [[Élections européennes de 2019 en France|Élections européennes de 2019]]<ref>{{Lien web|titre=Résultat de l'élection européenne de 2019 à Ville d'A.|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/europeennes-2019/011/092/092077.php|site=interieur.gouv.fr|date=}}.</ref> : 42,65 % pour [[Nathalie Loiseau]] ([[Renaissance (parti)|LREM]]), 16,62 % pour [[Yannick Jadot]] ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 63,98 %.
+* [[Élections européennes de 2024 en France|Élections européennes de 2024]]<ref>{{Lien web|titre=Résultat de l'élection européenne de 2024 Ville d'A.|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/europeennes2024/ensemble_geographique/11/92/92077/index.php|site=Ministère de l'Intérieur|date=}}.</ref> : 26,39 % pour [[Valérie Hayer]] ([[Renaissance (parti)|Renaissance]]), 18,32 % pour [[Raphaël Glucksmann]] ([[Place publique (parti politique)|PP]]). Le taux de participation était de 66,38 %.
+
+==== Élections régionales ====
+Résultats des deux meilleurs scores :
+* [[Élections régionales françaises de 2021|Élections régionales de 2021]]<ref>{{Lien web|titre=Résultat de l'élection régionale de 2021 à Ville d'A.|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/regionales-2021/11/1192/119292077.php|site=interieur.gouv.fr|date=}}.</ref> : 58,22 % pour [[Valérie Pécresse]] ([[Soyons libres|DVD]]), 21,57 % pour [[Julien Bayou]] ([[Europe Écologie Les Verts|EELV]]). Le taux de participation était de 41,32 %.
+
+==== Élections départementales ====
+{{Article connexe|Canton de Saint-Cloud}}
+Résultats des deux meilleurs scores :
+* [[Élections départementales françaises de 2021|Élections départementales de 2021]]<ref>{{Lien web|titre=Résultat de l'élection départementale de 2021 à St Ville d'A.|url=http://www.archives-resultats-elections.interieur.gouv.fr/resultats/departementales-2021/092/0929223077.php|site=le site du ministère de l’intérieur|date=}}.</ref> : 53,28 % pour Jeanne Becart et [[Éric Berdoati]] ([[Les Républicains|LR]]) ([[Union des démocrates et indépendants|UDI]]), 46,72 % pour Julien Boulanger et Audrey Fournier ([[Renaissance (parti)|LREM]]). Le taux de participation était de 41,10 %.
+
+==== Élections municipales ====
+* Lors du premier tour des [[élections municipales de 2014 dans les Hauts-de-Seine]], la liste MoDem menée par le maire sortant [[Denis Badré]] obtient la majorité absolue des suffrages exprimés, avec {{nobr|3 075 voix}} (76,75 %, 30 conseillers municipaux élus dont 6 communataires), devançant très largement celle PS-PCF-EELV manée par Alexis Girszonas, qui a recueilli {{nobr|931 voix}} (23,24 %, 3 conseillers municipaux élus). <br>Lors de ce scrutin, 41,13 % des électeurs se sont abstenus<ref>[http://www.interieur.gouv.fr/Elections/Les-resultats/Municipales/elecresult__MN2014/(path)/MN2014/092/092077.html Résultats officiels pour la commune Ville-d'Avray]</ref>. 	
+
+* Lors du premier tour des [[élections municipales de 2020 dans les Hauts-de-Seine]]<ref>{{Article |auteur1=Estelle Dautry
+ |titre=Municipales à Ville-d’Avray : la rénovation du centre-ville au cœur de la bataille
+ |sous-titre=Aline de Marcillac a succédé à Denis Badré en cours de mandat en octobre 2017 et est tête de liste pour la première fois. Face à elle, Jean-Denis Pesty, novice en politique, compte peser sur l’avenir du centre-ville. 
+ |périodique=[[Le Parisien]], édition  des Hauts-de-Seine |date=21/2/2020
+ |lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/municipales-a-ville-d-avray-la-renovation-du-centre-ville-au-coeur-de-la- bataille-21-02-2020-8264433.php
+ |consulté le=22 février 2020}} {{Citation|Têtes de liste : Aline de Marcillac (DVD), Jean-Denis Pesty (SE)}}.</ref>, la liste menée par la maire sortante Aline de Marcillac (MoDem) obtient la majorité absolue des suffrages exprimés avec {{Unité|1559|voix}} (53,53 %, 26 conseillers municipaux dont 1 conseiller métropolitain élus), devançant de 206 voix celle menée par Jean-Denis Pesty (DVD, {{Unité|1353|voix}}, 46,46 %, 7 conseillers municipaux élus)<ref>{{Article  |auteur1=Maxime Gil
+|titre=Municipales 2020. Ville-d'Avray : la maire sortante Aline de Marcillac élue 
+ |sous-titre=Le scrutin des élections municipales a livré son verdict à Ville-d'Avray (Hauts-de-Seine). Et c'est Aline de Marcillac qui a été élue à la tête de la commune. Les résultats
+ |périodique=Actu Hauts-de-Seine |date=15/3/2020
+ |lire en ligne=https://actu.fr/ile-de-france/ville-d-avray_92077/municipales-2020-ville-davray-maire-sortante-aline-marcillac-elue_32203026.html
+|consulté le=13/12/2020 }}.</ref>. <br>Lors de ce scrutin marqué par la [[pandémie de Covid-19 en France]], 59,63 % des électeurs se sont abstenus.<br>La contestation des résultats de l'élection a été rejetée par le [[Tribunal administratif (France)|tribunal administratif]] de Cergy<ref name="LP04122020">{{Article |auteur1=A.-S.D.
+|titre=Hauts-de-Seine : les élections municipales de Bagneux et Ville-d’Avray sont validées
+ |sous-titre=Les juges du tribunal de Cergy (Val-d’Oise) ont rejeté les griefs formulés contre l’élection de Marie-Hélène Amiable (PCF) et Aline de Marcillac (DVD). D’autres décisions sont attendues d’ici la fin de l’année
+ |périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=4/12/2020
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-les-elections-municipales-de-bagneux-et-ville-d-avray-sont-validees-04-12-2020-8412320.php
+|consulté le=13/12/2020 }}.</ref>.
+
+=== Administration municipale ===
+Le nombre d'habitants de la commune étant compris entre {{formatnum:10000}} et {{formatnum:20000}}, le [[Élection municipale en France#Nombre et élection des conseillers municipaux|nombre de membres du conseil municipal]] est de 33<ref>{{Légifrance|base=CGCT|numéro=L2121-2|texte=art L. 2121-2 du code général des collectivités territoriales}}.</ref>.
+
+=== Liste des maires ===
+{{Article détaillé |contenu=L'article [[histoire des maires de France]] retrace l'évolution des modalités d'élection ou de nomination des [[Maire (France)|maires]] de la commune.}}
+
+{{ÉluDébut |Titre= Liste des maires successifs<ref>{{Lien web|titre=Les maires de Ville-d'Avray|url=https://www.data.gouv.fr/fr/datasets/maires-de-ville-davray-depuis-1790/
+|site=data.gouv.fr
+|consulté le=01 mai 2019|brisé le = 2024-02-15}}.</ref>|Charte=commune}}
+{{Élu|Identité={{M.}} Braquet|Début=1795|Fin=1796 }}
+{{Élu|Identité={{M.}} Domain|Début=1796|Fin=1800 }}
+{{Élu|Identité={{M.}} Dupuis|Début=1800|Fin=1808 }}
+{{Élu|Identité={{M.}} Crottet|Début=1808|Fin=1811 }}
+{{Élu|Identité={{M.}} Paganel|Début=1811|Fin=1814 }}
+{{Élu|Identité={{M.}} Cailleux|Début=1814|Fin=1816 }}
+{{Élu|Identité={{M.}} Dupuis|Début=1816|Fin=1826 }}
+{{Élu|Identité={{M.}} Grenaudet|Début=1826|Fin=1829 }}
+{{Élu|Identité={{M.}} Lucot|Début=1829|Fin=1832 }}
+{{Élu|Identité={{M.}} Wasse|Début=1832|Fin=1836 }}
+{{Élu |Début=1836 |Fin= 1860|Identité= Pierre-Sulpice {{page h'|Vallière (homonymie)#Lefebvre_des_Vallières_et_Lefebvre-Desvallières|Lefebvre-Desvallières}} |Parti= |Qualité=Administrateur des [[Messageries maritimes|Messageries Nationales]] }}
+{{Élu|Identité={{M.}} Jacquel|Début=1860|Fin=1867 }}
+{{Élu|Identité={{M.}} Bournet-Verron|Début=1867|Fin=1869 }}
+{{Élu|Identité={{M.}} Jacquel|Début=1869|Fin=1881 }}
+{{Élu|Identité=[[Alphonse Lemerre]]|Début=1881|Fin=1892|Qualité=Editeur }}
+{{Élu|Identité={{M.}} Laporte<ref group="Note" name="Laporte"/>|Début=1892|Fin=1897 }}
+{{Élu|Identité=[[Edmond Gast]]|Début=1897|Fin=1899|Parti= [[Gauche démocratique (France)|Gauche démocratique]]|Qualité=sénateur, propriétaire de l'exploitation de vaches laitières de la Ronce }}
+{{Élu|Identité={{M.}} Lemerre|Début=1899|Fin=1911 }}
+{{Élu|Identité={{M.}} Laporte<ref group="Note" name="Laporte">Pourrait être [[Émile-Henri Laporte]], artiste peintre et illustrateur</ref>|Début=1911|Fin=1912 }}
+{{Élu|Identité={{M.}} Meaux Saint-Marc|Début=1912|Fin=1919 }}
+{{Élu |Début=1919 |Fin= 1934|Identité= André Maningue |Parti=[[Union républicaine et démocratique|URD]] |Qualité=[[Canton de Sèvres|Conseiller général de Sèvres]] <small>(1928 → 1933)</small> }}
+{{Élu|Identité={{M.}} Laroche|Début=1934|Fin=1936 }}
+{{Élu |Début=1936 |Fin= 1945|Identité={{M.}} Vrigny |Parti= |Qualité=Médecin }}
+{{Élu |Début= 1945|Fin= 1947|Identité=Louis Gaubert |Parti= |Qualité= }}
+{{Élu |Début= 1947|Fin= 1963|Identité={{M.}} Griffon |Parti= |Qualité= }}
+
+{{Élu |Début= 1963|Fin= 1983<ref>{{Article
+|titre=Hauts-de-Seine : l'U.D.F., le R.P.R. et le C.N.I. sont parvenus à un " accord total " dans 32 communes
+|périodique=Le Monde |lien périodique=Le Monde |date=5/1/1983
+|url texte=https://www.lemonde.fr/archives/article/1983/01/05/hauts-de-seine-l-u-d-f-le-r-p-r-et-le-c-n-i-sont-parvenus-a-un-accord-total-dans-32-communes_2839421_1819218.html
+|consulté le=10 janvier 2016
+}}.</ref> |Identité=Docteur Jean Bazennerye |Parti= [[Divers droite|DVD]] |Qualité= Médecin}}
+
+{{Élu |Début= 1983|Fin= juin 1995|Identité=Georgette Sireyjol |Parti= [[Divers droite|DVD]] |Qualité= }}
+
+{{Élu |Début= juin 1995<ref>{{Article
+ |titre=Les nouveaux maires tout frais sortis des urnes - Pedigree express des élus franciliens qui entrent pour la première fois à l'hôtel de ville
+ |périodique=Libération |lien périodique=Libération (journal) |date=20/6/1995
+ |url texte=http://www.liberation.fr/libe-3-metro/1995/06/20/les-nouveaux-maires-tout-frais-sortis-des-urnespedigree-express-des-elus-franciliens-qui-entrent-pou_136935
+ |consulté le=10 janvier 2016}} {{Citation|Denis Badré (UDF-CDS), 42 ans, succède au maire sortant, Georgette Sireyjol (DVD), dont il était l'adjoint}}.</ref> 
+| Fin=octobre 2017<ref>{{Article |auteur1= Elia Dahan
+ |titre=Le maire de Ville-d’Avray passe la main : « je ne déserte pas, je pars serein »
+ |sous-titre=Denis Badré a annoncé sa démission à la tête de la mairie qu’il a dirigée pendant 22 ans
+ |périodique=Le Parisien, édition des Hauts-de-Seine  |lien périodique=Le Parisien |date=6/10/2017
+ |lire en ligne=https://www.leparisien.fr/hauts-de-seine-92/le-maire-de-ville-d-avray-passe-la-main-je-ne-deserte-pas-je-pars-serein-06-10-2017-7313556.php
+ |consulté le=10 octobre 2017}} {{Citation|J’ai été sénateur pendant 11 ans, exercé 34 ans de mandats municipaux et été maire durant 22 ans, il est temps de laisser la place à d’autres}}.</ref> 
+|Identité=[[Denis Badré]]<ref>Municipales 2014 : {{Article |auteur=Roberto Cristofoli
+ |titre=Municipales: Girszonas défie Badré à Ville d'Avray
+ |sous-titre=Elu depuis 1995, le MoDem Denis Badré, 71 ans, rassemble l'ensemble de la droite et du centre contre son challenger socialiste Alexis  Girszonas, 25 ans, qui conduit la gauche et les écologistes
+ |périodique=Le Parisien, édition des Hauts-de-Seine |lien périodique=Le Parisien |date=18/2/2014
+ |url texte=https://www.leparisien.fr/espace-premium/hauts-de-seine-92/denis-badre-en-route-pour-un-dernier-mandat-a-ville-d-avray-18-02-2014-3600053.php
+ | consulté le=10 janvier 2016}}.</ref> 
+|Parti=[[Union pour la démocratie française|UDF]] <small>puis</small> <br/>[[Mouvement démocrate (France)|MoDem]]<ref>{{Article
+|titre=Denis Badré investi par le MoDem
+|périodique=Le Parisien, édition des Hauts-de-Seine |lien périodique=Le Parisien |date=21/11/2007
+|url texte=http://www.leparisien.fr/hauts-de-seine/denis-badre-investi-par-le-modem-21-11-2007-3291377131.php
+|consulté le=10 janvier 2016}}.</ref> <small>puis</small><br/> [[Union des démocrates et indépendants|UDI]]<br/><small>puis </small> [[Centrisme|centriste <br>indépendant]]
+|Qualité= [[Polytechnicien]], Ingénieur général du Génie rural, des Eaux et Forêts<ref>{{Article
+ |titre=Dans les cabinets ministériels
+ |périodique=Le Monde |lien périodique=Le Monde |date=14/4/1978
+ |url texte=https://abonnes.lemonde.fr/archives/article/1978/04/14/dans-les-cabinets-ministeriels_2970358_1819218.html
+ |consulté le=10 janvier 2016}}.</ref>{{,}}<ref>{{Article
+ |titre=Le mouvement préfectoral
+ |périodique=Le Monde |lien périodique=Le Monde |date=25/4/1986
+ |url texte=https://abonnes.lemonde.fr/archives/article/1986/04/25/le-mouvement-prefectoral_2918543_1819218.html
+ |consulté le=10 janvier 2016}}.</ref> <br/>[[Liste des sénateurs des Hauts-de-Seine|Sénateur des Hauts-de-Seine]] <small>(1995 → 2011)</small><br/>[[Liste des conseillers régionaux des Hauts-de-Seine|Conseiller régional d'Ile-de-France]]<ref>{{Article
+ |titre=Les nouveaux élus
+ |périodique=Le Monde |lien périodique=Le Monde |date=26/9/1995
+ |url texte=https://abonnes.lemonde.fr/archives/article/1995/09/26/les-nouveaux-elus_3854698_1819218.html
+ |consulté le=10 janvier 2016}} {{Citation|Denis Badré (UDF-CDS). Né le 3 janvier 1943 à Pontarlier (Doubs), ancien élève de l'Ecole polytechnique, ingénieur du génie rural des eaux et forêts, Denis Badré est adjoint au maire de Ville-d'Avray (Hauts-de-Seine) depuis 1987, maire de cette ville depuis juin 1995, il est aussi conseiller régional d'Ile-de-France depuis 1992}}.</ref> <small>(1992 → 1996)</small><br/>[[Canton de Chaville|Conseiller général de Chaville]] <small>(1996 → 2004)</small> <br/>Vice-président de l'[[Établissement public territorial Grand Paris Seine Ouest|EPT Grand Paris Seine Ouest]] <small>(2016 → 2017)</small> <br/><small>Démissionnaire</small>}}
+
+{{Élu actuel|Début=octobre 2017<ref>{{Article |auteur1=Elia Dahan
+ |titre=Ville d’Avray : Aline de Marcillac « chef du village »
+ |sous-titre=L’ancienne première-adjointe de la commune a été élue maire. Elle succède à Denis Baudré qui a présenté, vendredi 6 octobre sa démission
+ |périodique=Le Parisien, édition des Hauts de Seine |lien périodique=Le Parisien |date=9/10/2017
+ |lire en ligne=https://www.leparisien.fr/ville-d-avray-92410/ville-d-avray-aline-de-marcillac-chef-du-village-09-10-2017-7319874.php
+ |consulté le=10 octobre 2017}} {{Citation|C’est avec émotion que Denis Badré a ensuite remis l’écharpe à sa première adjointe qu’il formait à sa succession depuis le début de son dernier mandat en 2014}}.</ref> |Fin= 
+|Identité=Aline de Marcillac<ref>{{lien web|titre=Aline de Marcillac|url=http://www.mairie-villedavray.fr/index.php/Le-Maire?idpage=47&idmetacontenu=|site=villedavray.fr|consulté le=20-09-2020}}.</ref> 
+|Parti=[[Divers droite|DVD]] 
+|Qualité=Psychothérapeute<br/>Vice-présidente de l'[[Établissement public territorial Grand Paris Seine Ouest|EPT Grand Paris Seine Ouest]] <small>(2018 → )</small> <br/><small>Réélue pour le mandat 2026-2032</small>
+|Date à jour=29 avril 2026}}
+{{ÉluFin}}
+
+=== Jumelages ===
+Au {{date|1 janvier 2018}}, la commune de Ville-d'Avray n'est [[Jumelage|jumelée]] à aucune commune<ref>{{Lien web|url=https://pastel.diplomatie.gouv.fr/cncdext/dyn/public/atlas/rechercheAtlasFrance.html|titre=Atlas français de la coopération décentralisée et des autres actions extérieures|site=France Diplomatie|consulté le= 10 juillet 2018.}}.</ref>.
+
+== Équipements et services publics ==
+=== Eau et déchets ===
+L'eau distribuée dans la ville, provenant de la nappe souterraine de Croissy-sur-Seine, est traitée de manière à faire baisser sa minéralisation, notamment en ce qui concerne le calcium. Elle présente une concentration en nitrates inférieure à la norme de qualité en vigueur et est de bonne qualité organoleptique<ref>{{Lien web
+|url=https://www.mairie-villedavray.fr/index.php/Protection%20de%20l_environnement/biodiversit%C3%A9?idpage=4054&idmetacontenu=1450
+|titre=Qualité de l'eau potable (janvier 2015)
+|série=Protection de l'environnement/biodiversité
+|site=mairie-villedavray.fr
+|consulté le=13 décembre 2020}}.</ref>.
+
+=== Enseignement ===
+La commune relève de l'[[Académie (éducation)|académie]] de [[Versailles]]. Les écoles sont gérées par l’inspection générale de l'[[Ministère de l'Éducation nationale (France)|inspection départementale de l’Éducation nationale]] de Nanterre. La circonscription fait partie du bassin d'éducation et de formation de Boulogne.
+
+La ville administre trois [[école maternelle en France|écoles maternelles]] (école maternelle Jean-Rostand, école maternelle de la Ronce et école maternelle Halphen) et deux [[école élémentaire en France|écoles élémentaires]] communales (La Ronce et Jean-Rostand) toutes les deux situées dans la rue de la Ronce.
+
+Le département gère le collège La Fontaine-du-Roy, situé [[Rue de Marnes (Ville-d'Avray)|rue de Marnes]]. Il possède des classes à horaires aménagés musique (CHAM) en lien avec le conservatoire de Ville-d'Avray<ref>[http://www.clg-fontaineduroy-ville-avray.ac-versailles.fr/ site officiel du collège La fontaine du Roy de Ville-d'Avray]</ref>.
+
+Les élèves qui en sont issus sont orientés, pour la filière générale, vers le [[lycée Alexandre-Dumas (Saint-Cloud)|lycée Alexandre-Dumas]] de Saint-Cloud ou vers le [[lycée Jean-Pierre-Vernant]] de Sèvres. Ce dernier accueil des sections internationales anglais et allemand.
+
+Les établissements universitaires sont situés à [[Paris]], à l'[[Université de Versailles – Saint-Quentin-en-Yvelines]] (UVSQ) et à l'[[Université Paris-Nanterre]] (université Paris-X).
+
+La ville accueille l'[[Institut universitaire de technologie|IUT]] de l'[[Université Paris-Nanterre]]. Cet IUT, situé dans les anciennes installations de la [[Safran Aircraft Engines|SNECMA]] est consacré aux sciences de l’ingénieur dans les domaines de l’électronique, de la mécanique et de la thermique. Ses étudiants participent régulièrement aux compétitions de robotique et d'écomobilité (transport économe en énergie), avec de petits véhicules monoplaces à très faible consommation.
+
+=== Santé ===
+La commune comprend plusieurs établissements de santé :
+* la clinique médicale de Ville-d’Avray, établissement privé spécialisé en soins psychiatriques<ref>{{Lien web|langue=fr|titre=Présentation de la clinique|url=http://www.cmva92.com/defaultcopie2.htm|site=CLINIQUE MÉDICALE DE VILLE D’AVRAY|date=|consulté le=14/04/2020|brisé le = 2024-02-15}}.</ref> ; c'était dans l'entre-deux-guerres une clinique privée généraliste, où le [[Alain (philosophe)|philosophe Alain]] fut soigné<ref name="Sernin">D'après {{Ouvrage|auteur1=[[André Sernin]]|titre=Alain|sous-titre=un sage dans la cité|éditeur=[[Éditions Robert Laffont|Robert Laffont]]|année=1985|passage=355-56|isbn=978-2-221-01307-6|titre chapitre=Vers la chute}}.</ref> au cours du premier semestre 1936, puis de {{date|décembre 1939}} à {{date|mars 1940}}.
+* l'[[établissement d'hébergement pour personnes âgées dépendantes]] (EHPAD) « La Villa des Sources » :
+* l{{'}}Association Centre d'intervention dans la dynamique éducative (CIDE) gère<ref>{{Lien web|titre=Présentation du Centre d'Intervention dans la Dynamique Éducative|url=http://www.asso-cide.org/pr%C3%A9sentation.html|site=asso-cide.org|consulté le=2020-04-25|brisé le = 2024-02-15}}.</ref> :
+** le Centre du parc de Saint-Cloud qui contient le centre médico-psycho-pédagogique (C.M.P.P.) et un hôpital de jour pour adolescents du Centre du parc de Saint-Cloud ;
+** un [[centre de soins, d'accompagnement et de prévention en addictologie]] (CSAPA) ;
+* l'[[institut médico-éducatif]] (IME) Villa-d'Avray.
+
+Ville-d'Avray dépend du Centre Hospitalier des Quatre Villes, situé à [[Saint-Cloud]]. Des établissements hospitaliers sont également situés au [[Hôpital André Mignot|Le Chesnay-Rocquencourt]], à [[Hôpital Ambroise-Paré (Boulogne-Billancourt)|Boulogne-Billancourt]], [[Hôpital Raymond-Poincaré|Garches]], [[Hôpital Foch|Suresnes]] et dans le [[Hôpital européen Georges-Pompidou|{{15e|arrondissement de Paris}}]].
+
+Le centre de secours de la [[Brigade de Sapeurs-Pompiers de Paris]] le plus proche de la commune se situe à [[Saint-Cloud]], avenue du Maréchal Foch. Il dépend du {{3e|groupement incendie}} et de la {{16e|compagnie}}.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+{{article connexe|Histoire du recensement de la population en France|Démographie de la France}}	
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Section démographie d'article de commune de France}} -->
+{{Population de France/section}}
+
+Le doublement de la population entre 1960 et 1970 correspond à la construction des [[grand ensemble en France|grands ensembles]] de logement de la Ronce et de la Prairie.
+
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 44,2 %, soit en dessous de la moyenne départementale (52,9 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 19,4 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref group=I name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92077#tableau-POP_T1 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|5384|hommes}} pour {{Unité|5705|femmes}}, soit un taux de 51,45 % de femmes, inférieur au taux départemental (52,28 %)<ref group=I name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92077#tableau-POP_T4 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref group=I name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref group=I name="POP T4 C" />
+ |d-ref=<ref group=I name="POP T4 D" />
+ |h80=5.5 |f80=8.6
+ |h65=12.0 |f65=12.6
+ |h55=13.4 |f55=13.2
+ |h40=22.2 |f40=24.0
+ |h25=13.5 |f25=13.4
+ |h15=13.6 |f15=11.6
+ |h00=19.8 |f00=16.6
+}}
+
+=== Manifestations culturelles et festivités ===
+La fête annuelle (fête des [[étangs de Corot]], organisée par le comité des fêtes) se déroule chaque année le {{3e|week-end}} de juin. Nombreuses animations et spectacles sur scène et stands des associations locales qui proposent jeux, restauration... Le comité des fêtes organise également un marché de Noël le premier week-end de décembre<ref>[http://cdf.villedavray.free.fr Comité des fêtes]</ref>.
+
+L'ensemble de musique ancienne « La Chapelle harmonique », dirigé par Valentin Tournet, est installé à Ville-d'Avray depuis sa création en {{date|janvier 2012}}. Cette association culturelle organise différentes manifestations musicales tout au long de l'année ainsi qu'une tournée estivale dans toute la France.
+
+Des années 1970 jusqu'aux années 2000, sous la direction de Roger Lévy, une fois sur deux acteur, la MJC de Ville-d'Avray montait annuellement une pièce de théâtre parmi lesquelles : ''Embrassons-nous Folleville'', ''Un jour dans la mort de Joe Egg'', ''Les poissons rouges ou mon père ce héros'', ''[[Dix petits nègres]]'', ''Les sorcières de Salem'', ''Les Vilains'', ''Un otage'', ''[[Vol au-dessus d'un nid de coucou]]'', ''La Folle de Chaillot'', ''Le scénario'', ''Caviar ou Lentilles'', ''La visite de la vieille dame'', ''Une drôle de vie'', ''Baroufe à Chioggia'', ''Le Chinois'', ''Les séquestrés d'Altona'', ''Chers Zoiseaux'', ''[[Mais n'te promène donc pas toute nue]]'', ''[[Thérèse Raquin]]'', ''Squatters d'étoiles'', ''Outrage aux bonnes mœurs'', ''La salle à manger'', ''Le babour'', ''Squatters d'étoiles'', ''L'éloignement'', ''[[Le Journal d'Anne Frank]]'', ''Requiem pour une nonne'', ''L'honneur des Cippolino'', ''[[Douze Hommes en colère (film)|Douze hommes en colère]]'', ''Train de nuit'', ''Vol 2037''. Toujours sous la direction de Roger Lévy fonctionnait également un atelier poésie : [[Jacques Prévert]], [[Verlaine]], [[Boris Vian]], [[Jacques Brel]].
+
+La pièce ''Vol au-dessus d'un nid de coucou'', montée en 1977, fut celle qui eut le plus grand succès. Elle fut montée en 1977. [[Michel Creton]] qui avait déjà joué au théâtre le rôle principal en acteur professionnel se déplaça. La pièce fut remontée en 1980-1981.
+
+=== Sports et loisirs ===
+L'Union sportive de Ville-d'Avray est un club omnisports associatif et propose plusieurs disciplines. Le club regroupe aussi bien des sections de sports individuels, comme l'[[escrime]], le [[judo]] ou le [[tir à l'arc]], que des sections de sport collectif, comme le [[football]].
+
+L'arrivée finale des deux premières éditions du [[Tour de France]], celles de [[Tour de France 1903|1903]] et [[Tour de France 1904|1904]], se tenait sur la commune avant d'avoir lieu au stade vélodrome du [[Parc des Princes]], à [[Paris]].
+
+Lors des [[Jeux olympiques d'été de 2024]], la commune accueille l'[[Canada aux Jeux olympiques d'été de 2024|équipe de fleuret du Canada]] dans la salle d'armes du gymnase municipal. Ville d'Avray voit également passer l'épreuve du [[Marathon masculin aux Jeux olympiques d'été de 2024|marathon]].
+
+=== Médias ===
+La municipalité édite le mensuel ''Ville-d'Avray Magazine''<ref>{{Lien web|titre=Publication du journal en ligne|url=http://www.mairie-villedavray.fr/index.php/photos?idpage=74|site=mairie-villedavray.fr|date=13 juin 2018|consulté le=13 juin 2018}}.</ref>.
+
+=== Cultes ===
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+Les habitants de Ville-d'Avray disposent d'un lieu de culte [[catholicisme|catholique]]. Depuis {{date|janvier 2010}}, la commune de Ville-d'Avray fait partie du doyenné des Collines, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>
+{{Lien web|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010|titre=Carte des doyennés janvier 2010 |site =le site du diocèse de Nanterre|consulté le=18 septembre 2011}}.</ref>. Au sein de ce doyenné, le lieu de culte catholique est l'[[Église Saint-Nicolas-et-Saint-Marc de Ville-d'Avray|église Saint-Nicolas-et-Saint-Marc]] qui relève de la [[paroisse]] Saint-Nicolas-Saint-Marc<ref>
+{{Lien web|url=http://catholique-nanterre.cef.fr/-Les-paroisses-#132|titre=Liste des paroisses des Hauts-de-Seine |site =le site du diocèse de Nanterre|consulté le=18 septembre 2011}}.</ref>{{,}}<ref>
+{{Lien web|url=http://paroissevda.over-blog.com/|titre=Page d'accueil |site =le site de la paroisse Saint-Nicolas-Saint-Marc|consulté le=18 septembre 2011}}.</ref>.
+
+La [[Chapelle protestante de Ville-d'Avray|chapelle de Ville-d'Avray]] est quant à elle un lieu de culte [[Églises réformées|protestant réformé]], l'un des deux lieux de culte de la paroisse de Meudon–Sèvres–Ville-d'Avray, rattachée à l'[[Église protestante unie de France]]<ref>{{lien web|url=https://www.eglise-protestante-unie.fr/meudon-sevres-ville-d-avray-p71714/cultes-predications-se526|titre=Meudon-Sèvres-Ville d'Avray|sous-titre=Cultes & Prédications|site=eglise-protestante-unie.fr|consulté le=5 juin 2019}}.</ref>. Cette chapelle, vestige de l'[[Exposition universelle de Paris de 1889|Exposition universelle de 1889]] à [[Paris]], se situe au 41 avenue Balzac.
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+En 2024, le revenu fiscal moyen par foyer à Ville-d’Avray s’établit à 70 368 €<ref>{{Lien web |titre=Le Journal du Net |url=https://www.journaldunet.com/economie/impots/ville-d-avray/ville-92077}}</ref>, ce qui place la commune au 81ᵉ rang national des communes les plus riches de France et au 4ᵉ rang des plus riches des Hauts-de-Seine<ref>{{Lien web |titre=Comparateur de territoires − Comparez les territoires de votre choix - Résultats pour les communes, départements, régions, intercommunalités... {{!}} Insee |url=https://www.insee.fr/fr/statistiques/1405599?geo=COM-92077 |site=www.insee.fr |consulté le=2025-11-11}}</ref>.
+
+D’après l’INSEE<ref>{{Lien web |titre=Comparateur de territoires − Commune de Ville-d'Avray (92077) {{!}} Insee |url=https://www.insee.fr/fr/statistiques/1405599?geo=COM-92077 |site=www.insee.fr |consulté le=2025-11-11}}</ref>, le niveau de vie médian y est de 38 490 €, confirmant un niveau socio-économique élevé. Ville d'Avray compte 30 % de foyers très aisés, la classant parmi les 20 communes de France comptant le plus de ménages à très hauts revenus<ref>{{Lien web |langue=Français |auteur=Le Monde |titre=De Neuilly à la frontière suisse, ces 20 villes où se concentrent les Français aisés |url=https://www.lemonde.fr/societe/article/2026/06/02/de-neuilly-a-la-frontiere-suisse-ces-20-villes-ou-se-concentrent-les-francais-aises_6696419_3224.html |accès url=payant |site=Le Monde |date=2 juin 2026 |consulté le=2 juin 2026}}</ref>.
+
+Commune en partie résidentielle, Ville-d'Avray compte de nombreux commerces et se situe à proximité de plusieurs bassins d'emplois, notamment à [[Versailles]], [[Vélizy-Villacoublay]], [[Boulogne-Billancourt]], [[La Défense]] et dans le [[Val de Seine|quartier d'affaires du Val de Seine]]. Par le [[Transilien]], le bassin de l'[[aire urbaine de Paris]] est accessible en vingt minutes, tout comme les [[Quartier central des affaires|principaux quartiers d'affaires parisiens]].
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+[[Fichier:Villa Augier-Prouvost à Ville-d'Avray 02.JPG|vignette|Mallet-Stevens : ''La villa Augier-Prouvost'']]
+
+Deux monuments de la ville sont classés et trois sont inscrits au titre des [[Monument historique (France)|monuments historiques]]<ref>{{Base Mérimée|champ=INSEE|92077|Liste des notices pour la commune de Ville-d'Avray}}.</ref> :
+* le [[château de Thierry]], inscrit depuis le {{date|30 juillet 1973}}<ref>{{Base Mérimée|PA00088161|Château|source=non}}.</ref> ;
+* l'[[église Saint-Nicolas-et-Saint-Marc de Ville-d'Avray]], classée depuis le {{date|27 février 1934}}<ref>{{Base Mérimée|PA00088162|Eglise paroissiale Saint-Nicolas, Saint-Marc|source=non}}.</ref> ;
+* la [[Fontaine du Roy (Ville-d'Avray)|Fontaine dite Fontaine du Roy]], classée depuis le {{date|14 avril 1942}}<ref>{{Base Mérimée|PA00088163|Fontaine dite Fontaine du Roi|source=non}}.</ref> ;
+* la maison dite villa Augier-Prouvost, inscrite depuis le {{date|15 janvier 1975}}<ref>{{Base Mérimée|PA00088164|Maison dite villa Augier-Prouvost|source=non}}.</ref> ;
+* la maison dite [[villa Hefferlin]], inscrite depuis le {{date|1 août 1974}}<ref>{{Base Mérimée|PA00088165|Maison dite villa Hefferlin|source=non}}.</ref> ;
+ainsi qu'un lieu : la partie dagovéranienne du [[domaine national de Saint-Cloud]], partiellement classé depuis le {{date|15 mars 1993}}<ref>{{Base Mérimée|PA00133026|Domaine national de Saint-Cloud|source=non}}.</ref> et son parc<ref>{{Base Mérimée|IA92000544|Parc du château|source=non}}.</ref> ;
+
+et de nombreux autres lieux et monuments :
+* le château de la Ronce<ref>{{Base Mérimée|IA00051446|Château de la Ronce|source=non}}.</ref> ;
+* la chapelle funéraire de la famille François<ref>{{Base Mérimée|IA00051448|chapelle funéraire de la famille François|source=non}}.</ref> ;
+* la fabrique<ref>{{Base Mérimée|IA00051453|Fabrique|source=non}}.</ref> ;
+* le monument (groupe sculpté) dit Monument en hommage à Corot par Raoul Larche<ref>{{Base Mérimée|IA00051456|Monument (groupe sculpté) dit Monument en hommage à Corot par Raoul Larche|source=non}}.</ref> ;
+* une maison<ref>{{Base Mérimée|IA00051468|Maison|source=non}}.</ref> ;
+* un immeuble<ref>{{Base Mérimée|IA00051469|Immeuble|source=non}}.</ref> ;
+* la maison de la Chapelle du Roi, puis le Peplos Vert<ref>{{Base Mérimée|IA00051470|Maison de la Chapelle du Roi, puis le Peplos Vert|source=non}}.</ref> ;
+* la cabane dite Cabane de Corot<ref>{{Base Mérimée|IA00051478|Cabane dite Cabane de Corot|source=non}}.</ref> ;
+* des maisons et immeubles<ref>{{Base Mérimée|IA00051365|source=non}}.</ref>
+* des maisons et immeubles<ref>{{Base Mérimée|IA00051444|source=non}}.</ref>
+* le château dit le Monastère<ref>{{Base Mérimée|IA00051445|source=non}}.</ref>
+* la fontaine dite Fontaine Corot<ref>{{Base Mérimée|IA00051454|source=non}}.</ref>
+* le monument aux morts des Guerres 1914-1918, 1939-1945, Indochine et Algérie<ref>{{Base Mérimée|IA00051455|source=non}}.</ref>
+* le tombeau de Madame Neveux<ref>{{Base Mérimée|IA00051460|source=non}}.</ref>
+* la chapelle funéraire de la famille Colson<ref>{{Base Mérimée|IA00051466|source=non}}.</ref>
+* une maison<ref>{{Base Mérimée|IA00051476|source=non}}.</ref>
+* la garderie d'enfants dite Crèche Fanny<ref>{{Base Mérimée|IA00051451|source=non}}.</ref>
+* une maison<ref>{{Base Mérimée|IA00051452|source=non}}.</ref>
+* l'auberge Cabassud<ref>{{Base Mérimée|IA00051457|source=non}}.</ref>
+* la serre d'horticulteur<ref>{{Base Mérimée|IA00051458|source=non}}.</ref>
+* le monument sépulcral d'Émilie Louise [[Valtesse de La Bigne]]<ref>{{Base Mérimée|IA00051459|source=non}}.</ref>
+* le tombeau de la famille Fournier<ref>{{Base Mérimée|IA00051461|source=non}}.</ref>
+* le tombeau de la famille Patay<ref>{{Base Mérimée|IA00051462|source=non}}.</ref>
+* le tombeau de la famille Sarre<ref>{{Base Mérimée|IA00051464|source=non}}.</ref>
+* une maison<ref>{{Base Mérimée|IA00051474|source=non}}.</ref>
+* la maison le Mesnil d'Avray<ref>{{Base Mérimée|IA00051475|source=non}}.</ref>
+* le parc Lesser<ref>{{Base Mérimée|IA92000542|source=non}}.</ref>
+* le parc de la propriété Corot<ref>{{Base Mérimée|IA92000543|source=non}}.</ref>
+* la croix de cimetière<ref>{{Base Mérimée|IA00051465|source=non}}.</ref>
+* la maison de Corot<ref>{{Base Mérimée|IA00051467|source=non}}.</ref>
+* le tombeau de Jean Jullien<ref>{{Base Mérimée|IA00051463|source=non}}.</ref>
+* l'immeuble dit Immeuble de l'Entreprise Cledat<ref>{{Base Mérimée|IA00051471|source=non}}.</ref>
+* la chapelle « des ombrages »<ref>{{Ouvrage|prénom1=Sylvain|nom1=Ageorges|titre=Sur les traces des expositions universelles: Paris, 1855-1937 à la recherche des pavillons et des monuments oubliés|éditeur=Parigramme|date=2006|isbn=978-2-84096-444-5|consulté le=2024-11-09}}.</ref>
+
+D'autres informations sont également publiées dans la base Mérimée :
+* présentation de la commune de Ville-d'Avray, base Mérimée n° IA00051442
+* présentation de l'étude du patrimoine du canton de Chaville, base Mérimée n° IA00051364
+* ville, base Mérimée n° IA00051443
+
+La maison du peintre [[Jean-Baptiste Camille Corot]] et son jardin ont été conservés, à proximité de l'Étang neuf<ref>
+{{Lien web
+|url=https://www.mairie-villedavray.fr/index.php/Personnages%20c%C3%A9l%C3%A8bres?idpage=70&idmetacontenu=69
+|titre=Personnages célèbres
+|site=le site de la mairie de Ville-d'Avray
+|consulté le=2 mai 2020
+}}.</ref>.
+
+==== Autres lieux et monuments ====
+{{Section à sourcer|date=septembre 2024}}
+Lier historique avec Monuments occupation historique du territoire par éléments remarquables de la topographie :
+
+* éléments remarquables de la topographie : centre humain = déplacé du centre historique vers croisement des axes Versailles - Saint-Cloud / Marnes-Sèvres ;
+* agriculture et élevage. Prairies culture viticole. La vigne, cultivée sur les coteaux bien exposés, occupe un tiers des surfaces exploitées à la fin du {{s-|XVIII}} ;
+* forêt : ressource cynégétique pour les cours installées à Versailles ou Saint-Cloud ; '''lien vers fausses reposes''' ;
+* hydrologie : dans le village se trouve la ''[[Fontaine du Roy (Ville-d'Avray)|Fontaine du Roy]]'', construite en 1684 (ou 1723 selon Dagoverana, '''à confirmer avec Mérimee'''), dont les eaux étaient réputées pour être les meilleures des environs de Paris, et que [[Louis XVI de France|Louis XVI]] réservait à son usage particulier. Marie Antoinette fut autorisée à en boire à la Conciergerie avant son exécution. Restaurée en 1852. Classée en 1942. Le Vieil Étang, en amont, couvre plus d'un hectare. Il était exploité par les Célestins pour la pêche, avant d'être acheté par le duc d'Orléans en 1739. L'Étang neuf, qui couvre environ trois hectares, fut aménagé en 1690 par Monsieur, frère de Louis XIV, pour servir de réservoir aux jeux d'eau de son parc à Saint-Cloud. Un aqueduc souterrain relie toujours l'étang au Grand réservoir du parc et alimente les bassins et les cascades.
+
+=== Ville-d'Avray et les arts et la culture ===
+==== Littérature ====
+Dans ''[[Vercoquin et le Plancton]]'', la résidence du héros créé par Boris Vian, dans laquelle se déroulent les fêtes absurdes et folles issues de la révolte du jeune auteur, se trouve à « Ville-d'Avrile », évident clin d'œil à Ville-d'Avray, dans laquelle l'auteur a résidé de nombreuses années. Les participants à ces orgies « viannesques » arrivent d'ailleurs en train de Versailles.
+
+Le héros de la nouvelle de Boris Vian ''[[Le Loup-garou (Vian)|Le Loup-garou]]'' habite [[Rue de Versailles (Ville-d'Avray)|rue de Versailles]], juste avant la côte de Picardie.
+
+Ville-d'Avray est également l'un des lieux de la nouvelle ''[[Pierre Grassou]]'' de [[Honoré de Balzac|Balzac]].
+
+==== Cinéma ====
+''[[Les Dimanches de Ville-d'Avray]]'', un film réalisé par [[Serge Bourguignon]] ([[1962]]), [[Oscars du cinéma|Oscar]] 1963 du meilleur film étranger.
+
+Plusieurs films ont utilisé les locaux d'une discothèque libertine de Ville d'Avray, l'[[Auberge du Roi René]].
+
+==== Peinture ====
+[[Fichier:Jean-Baptiste-Camille Corot 048.jpg|vignette| [[Jean-Baptiste Camille Corot]], ''Étang de Ville-d'Avray'' (1873).]]
+
+Les [[Étangs de Corot|étangs de Ville-d'Avray]] (peints par [[Jean-Baptiste-Camille Corot]]) font partie du patrimoine historique d'État. Certains de ces tableaux sont aujourd'hui visibles au [[MoMA]] à [[New York]].
+
+[[Lucien Simonnet]] a aussi peint ''Ville-d'Avray, effet de neige'' (1893), conservée au [[musée d'Orsay]] (Paris)<ref>[https://www.paysages.hauts-de-seine.developpement-durable.gouv.fr/paysages-patrimoniaux-le-mont-valerien-paris-les-a32.html « Paysages patrimoniaux : le Mont-Valérien, Paris, les parcs et les bois »], paysages.hauts-de-seine.developpement-durable.gouv.fr, 15 mai 2013.</ref>.
+
+La [[brasserie Mollard]] à Paris, inscrite au titre des [[monuments historiques]], détient une mosaïque évoquant Ville-d'Avray.
+
+=== Personnalités liées à la commune ===
+<!-- Classement par ordre alphabétique -->
+* [[Niels Arestrup]] (1949-2024), comédien et acteur, a vécu à Ville-d’Avray et y est mort le {{date|1 décembre 2024}}. Il y est inhumé<ref>{{Lien vidéo|titre=La Tombe de Niels ARESTRUP au Cimetière Ville d’Avray fleurie par ses jumeaux de 12 ans et sa femme|url=https://www.youtube.com/watch?v=4fiympW0_wQ|date=2024-12-16|consulté le=2025-08-17|auteur=NOWAYFARER|durée=6:48}}</ref>.
+* [[Isabelle Aubret]] (née en 1938), chanteuse, y réside.
+* [[Cécile Azimont]] (1827- ?), actrice parisienne, y avait une propriété.
+* [[Georges Baladié]] (1917-1998), joueur de rugby à XV, y est né.
+* [[Nicolae Bălcescu]] (1819-1852), historien, un écrivain et un révolutionnaire roumain, a vécu en exil à Ville-d'Avray.
+* [[Anatole de Barthélemy]] (1821-1904), historien, numismate, mort à Ville-d'Avray dans sa propriété, située rue Corot.
+* [[Jacques-Henri Bernardin de Saint-Pierre]] (1737-1814), écrivain, s'était retiré à Ville-d'Avray.
+* [[Victor Boucher]] (1877-1942), comédien, mort à Ville-d'Avray.
+* [[Édouard Branly]] (1844-1940), physicien et médecin français, précurseur de la radio, a vécu rue Grange-Fontenelle (plaque commémorative).
+* [[Charles Brisset]] (1914-1989), médecin psychiatre, fondateur de l’Association Française de Psychiatrie, du Syndicat des Psychiatres Français et de la revue ''Psychiatrie française'', cofondateur de la clinique médicale de Ville-d'Avray, a vécu et est mort à Ville-d'Avray.
+* [[Marcel Cartier (1895-1965)|Marcel Cartier]] (1895-1965), député de la [[Drôme (département)|Drôme]], mort dans la commune.
+* [[Guillaume Cerise]] (1847-1919), inspecteur des finances, directeur de compagnie d'assurances, y eut une propriété à la fin du {{s-|XIX}}.
+* [[Sydney Chaplin (1926-2009)|Sydney Chaplin]] (1926-2009), acteur, fils de Charles Chaplin, a vécu de 1963 à 1977 à Ville-d'Avray.
+* [[Frédéric Chopin]] (1830-1849), compositeur et pianiste, séjourne en {{date|mai 1847}} chez son ami [[Scherzo no 1 de Chopin|Thomas Albrecht, consul de Saxe]].
+* [[Richard Clayderman]] (né en 1953), pianiste, a passé une partie de sa vie à Ville-d'Avray et y réside.
+* [[Jean-Baptiste Camille Corot]] (1796-1875), peintre, considéré comme le premier impressionniste, a peint à Ville-d'Avray.
+* [[Espanita Cortez]] (1921-2014), artiste, y est née.
+* [[Marie Dauguet]] (1860-1942), poétesse française y est morte.
+* [[Édouard Detaille]] (1848-1912) vécut à Ville-d'Avray.
+* [[Marie Dubois]] (1937-2014), actrice, est inhumée à Ville-d'Avray.
+* [[Mylène Farmer]] (née en 1961), chanteuse, a grandi à Ville-d'Avray.
+* [[Augustin Fresnel]] (1788-1827), physicien, mort à Ville-d'Avray.
+* [[Arthur de Gobineau]] (1816-1882), diplomate et écrivain, né à Ville-d'Avray.
+* [[Robert Guillard]] (1919-2013), explorateur polaire du [[Groenland]] et de la [[terre Adélie]], y est né.
+* [[Stéphane Guillon]] (né en 1963), humoriste et comédien, y a vécu et s'y est marié en 2011 à la réalisatrice [[Muriel Cousin]]<ref>{{Lien web |langue=FR |titre=Stéphane Guillon : l'humoriste a épousé sa compagne depuis six ans, Muriel Cousin ! |url=https://www.premiere.fr/People/Stephane-Guillon-l-humoriste-a-epouse-sa-compagne-depuis-six-ans-Muriel-Cousin |site=Premiere.fr |date=2015-09-17 |consulté le=2026-11-10}}</ref>.
+* [[Irène Lagut]] (1893-1994), peintre, a habité Ville-d'Avray dans les [[années 1920]], 43 [[Rue de Versailles (Ville-d'Avray)|rue de Versailles]].
+* [[Isabelle Huppert]] (née en 1953), actrice, a passé sa jeunesse à Ville-d'Avray.
+* [[Jaro Hilbert]] (1897-1995), peintre, dessinateur et sculpteur, a habité Ville-d'Avray.
+* [[Émile-Henri Laporte]] (1841-1919), peintre, ancien maire de Ville-d'Avray.
+* [[Alphonse Lemerre]] (1838-1912), éditeur, ancien maire de Ville-d'Avray.
+* [[Arthur Mensch]] (né en 1992), entrepreneur français et cofondateur de [[Mistral AI]], a grandi à Ville-d’Avray<ref>{{Article|langue=fr|titre=Arthur Mensch, l’ascension fulgurante du champion français de l’intelligence artificielle|périodique=Le Monde|date=2026-01-09|lire en ligne=https://www.lemonde.fr/m-le-mag/article/2026/01/09/arthur-mensch-l-ascension-fulgurante-du-champion-francais-de-l-intelligence-artificielle_6661208_4500055.html|consulté le=2026-01-10}}</ref>.
+* [[Yehudi Menuhin]] (1916-1999), violoniste et chef d'orchestre, a vécu de 1930 à 1935 au 33, rue Pradier (plaque commémorative). Il est citoyen d'honneur de Ville-d'Avray.
+* [[Gustave Meyrier]] (1842-1930), diplomate, a vécu, est mort à Ville-d'Avray et y est inhumé.
+* Hélène Meyrier (1866-1953), héroïne française, épouse de [[Gustave Meyrier]], a vécu, est morte à Ville-d'Avray et y est inhumée.
+* [[Bernard Rapp]] (1945-2006), journaliste et cinéaste, a vécu au 43 [[Rue de Saint-Cloud (Ville-d'Avray)|rue de Saint-Cloud]].
+* [[Auguste Renoir]] (1841-1919), peintre, dont les parents habitaient Ville-d'Avray, y a vécu en 1868.
+* [[Jean Rostand]] (1894-1977), écrivain, moraliste, biologiste, historien des sciences a vécu au 29, rue Pradier de 1922 jusqu'à son décès en 1977 (plaque commémorative). Il est inhumé à Ville-d'Avray.
+* [[Camille Rowe]] (née en 1990), mannequin et actrice franco-américaine, a grandi à Ville-d'Avray.
+* [[Claude Sempère]] (1964-2019), journaliste et grand reporter, est inhumé à Ville-d'Avray.
+* [[Pierre-Henri Simon]] (1903-1972), intellectuel engagé, historien de la littérature, essayiste, romancier, poète, critique littéraire, membre de l'Académie Française et de l'Académie de Saintonge, a vécu et est mort à Ville-d'Avray.
+* [[André-Jean Smit]] (1926-2013), compositeur, est né à Ville-d'Avray.
+* [[Hugo Travers]] (né en 1997), journaliste et vidéaste web franco-britannique, a grandi à Ville-d'Avray.
+* [[Boris Vian]] (1920-1959), écrivain français, poète, parolier, chanteur, critique et musicien de jazz, né à Ville-d'Avray, y a vécu au 33 rue Pradier (plaque commémorative), et y est inhumé.
+* [[Marc-Antoine Thierry de Ville-d'Avray|Marc-Antoine Thierry, baron de Ville-d'Avray]] (1732-1792), premier maire de Versailles.
+* [[John William]] (1922-2011) chanteur, a vécu à Ville-d'Avray.
+<!-- Classement par ordre alphabétique -->
+
+=== Héraldique, logotype et devise ===
+
+{{Blason commune
+| image=Blason_ville_fr_Ville_d'Avray_(92).svg
+| commune=Ville-d'Avray
+| blasonnement = D'azur au chevron d'argent accompagné en chef de deux tours d'or et en pointe d'un lion du même lampassé de gueules.
+| explications=Les armes de la ville sont celles du baron [[Marc-Antoine Thierry de Ville-d'Avray]].
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Ville-d'Avray| commons titre= Ville-d'Avray | | wiktionary= Ville-d’Avray}}
+=== Bibliographie ===
+* Armand Jamin, ''Ville-d'Avray et son histoire'', Société d’Éditions Claude, 1970, 95 pages.
+* Collectif, ''Ville-d'Avray : cinq siècles d'histoire'', Société des amis du musée de Ville-d'Avray, 2000, 174 pages.
+* Jean Brunet-Moret, ''Ville-d'Avray et son histoire'', 1985.
+* Collectif, ''Branly et la vie à Ville-d'Avray de 1900 à 1950'', éd. Ville-d'Avray.
+* Collectif, ''Propriétés et grandes demeures de Ville-d'Avray'', musée municipal, 1986.
+
+=== Articles connexes ===
+<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes des Hauts-de-Seine]]
+
+=== Liens externes ===
+* [https://www.mairie-villedavray.fr/ Site de la mairie].
+* {{Lien web
+|url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92077
+|titre=Dossier complet : Commune de Ville-d'Avray (92077)
+|série=Recensement général de la population de 2021
+|éditeur=[[Institut national de la statistique et des études économiques|INSEE]] |id=RGP
+|en ligne le=27/6/2024 |consulté le=27/9/2024}}.
+
+* {{Géoportail
+ | longitude                = 2.19333333333
+ | latitude                 = 48.8261111111
+|zoom=8
+|desc=Ville-d'Avray
+}}
+
+* {{Dictionnaires}}
+* {{Autorité}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+==== Site de l'Insee ====
+{{Références|group=I}}
+
+==== Autres sources ====
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|Hauts-de-Seine|communes de France}}
+
+[[Catégorie:Ville-d'Avray| ]]
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Commune dans les Hauts-de-Seine membre du forum métropolitain du Grand Paris]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de Seine-et-Oise]]
+[[Catégorie:Ville-étape du Tour de France dans les Hauts-de-Seine]]

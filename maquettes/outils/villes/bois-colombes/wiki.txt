@@ -1,0 +1,733 @@
+{{Voir homonymes|Bois (homonymie)|Bois (communes)}}
+{{Infobox Commune de France
+ | nom                      = Bois-Colombes
+ | image                    = Mairie de Bois-Colombes.JPG
+ | légende                  = L'[[Hôtel de ville de Bois-Colombes|hôtel de ville]].
+ | blason                   = Blason ville fr Bois-Colombes (Hauts-de-Seine).svg
+ | légende blason           = Bois-Colombes #Héraldique, logotype et devise
+ | drapeau                  = Logo Bois-Colombes.svg
+ | taille drapeau           = 
+ | région                   = [[Île-de-France]]
+ | département              = [[Hauts-de-Seine]]
+ | arrondissement           = [[Arrondissement de Nanterre|Nanterre]]
+ | canton                   = [[Canton de Colombes-2]]
+ | circonscription législative = {{Circonscription fr|3|Hauts-de-Seine}}
+ | insee                    = 92009
+ | cp                       = 92270
+ | maire                    = Pierre Crosnier-Leconte 
+ | mandat maire             = [[Élections municipales de 2026 dans les Hauts-de-Seine|2026]]-2032
+ | intercomm                = [[Métropole du Grand Paris]]<br/>[[Établissement public territorial Boucle Nord de Seine|EPT Boucle Nord de Seine]]
+ | longitude                = 2.26833333333
+ | latitude                 = 48.9175
+ | alt mini                 = 28
+ | alt maxi                 = 43
+ | superficie               = 1.92
+ | type                     = Grand centre urbain
+ | unité urbaine            = [[Unité urbaine de Paris|Paris]] <br><small>([[banlieue]])</small>
+ | aire d'attraction        = [[Aire d'attraction de Paris|Paris]] <br><small>(commune du pôle principal)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | gentilé                  = Bois-Colombiens
+ | siteweb                  = https://bois-colombes.fr
+ | géoloc-département       = Hauts-de-Seine/Île-de-France
+}}
+
+'''Bois-Colombes''' (prononcé [[Consonne occlusive bilabiale voisée|b]][[Consonne spirante labio-vélaire voisée|w]][[Voyelle ouverte antérieure non arrondie|a]] [[Consonne occlusive vélaire sourde|k]][[Voyelle mi-fermée postérieure arrondie|o]][[Consonne spirante latérale alvéolaire voisée|l]][[Voyelle mi-ouverte postérieure arrondie|ɔ̃]][[Consonne occlusive bilabiale voisée|b]]) est une [[commune (France)|commune française]] située dans le [[Département français|département]] des [[Hauts-de-Seine]], au nord-ouest de [[Paris]], en [[région française|région]] [[Île-de-France]].
+
+Ville principalement pavillonnaire, située près du quartier de [[La Défense]], c'est par sa date de création (1896) une des communes les plus récentes du département des Hauts-de-Seine.
+
+== Géographie ==
+=== Localisation ===
+La commune de Bois-Colombes est située au nord du département des Hauts-de-Seine, dans un méandre de la [[Seine]] (''[[presqu’île de Gennevilliers]]''). Les communes limitrophes de la ville sont : [[Asnières-sur-Seine]] (à l'est et au nord), [[Colombes]] (au nord et à l'ouest), [[La Garenne-Colombes]] (au sud-ouest) et [[Courbevoie]] (au sud).
+
+{{Carte communes limitrophes|intro=oui|opacité_limitrophe=0.2|taille_bordure=4|texte={{centrer|Le territoire de la commune<br>et ses communes limitrophes<ref group=Note>Accès au lien de l'article Wikipédia de la commune limitrophe en cliquant sur celle-ci.</ref>.}}|zoom=11|largeur=500 |hauteur=400}}
+<gallery mode="packed" heights="250" caption="Situation de Bois-Colombes">
+Fichier:Bois-Colombes OSM 01.png|{{centrer|Carte OSM de la commune.}}
+Fichier:Bois-Colombes map.svg|{{centrer|Vue de la commune de '''Bois-Colombes''' en rouge sur la carte de Paris et de la « Petite Couronne ».}}
+</gallery>
+<gallery mode="packed" heights="250">
+Fichier:Map commune FR insee code 92009.png|{{centrer|Carte de la commune.}}
+Fichier:92009-Bois-Colombes-Sols.png|{{centrer|Occupation des sols.}}
+</gallery>
+
+=== Géologie et relief ===
+La superficie de la commune est de {{nobr|192 hectares}} ({{unité|1.9|km|2}})<ref>Référence INSEE 2018 https://www.insee.fr/fr/statistiques/1405599?geo=COM-92009 Consulté le 30 mai 2022</ref> ; l'altitude est relativement faible et le relief assez plat : celle-ci varie de {{unité/2|28|à=43|mètres}}<ref>''Répertoire géographique des communes'', publié par l'[[Institut national de l'information géographique et forestière]], {{lire en ligne|lien=http://professionnels.ign.fr/rgc#tab-3}}.</ref>.
+
+=== Climat ===
+{{Article général|Climat de l'Île-de-France|Climat des Hauts-de-Seine}}
+En 2010, le climat de la commune est de type [[Climat de la France#2010-T3|climat océanique dégradé des plaines du Centre et du Nord]], selon une étude du [[CNRS]] s'appuyant sur une série de données couvrant la [[normale climatique|période 1971-2000]]<ref name=Joly>{{Article |langue= fr|auteur1=Daniel Joly, Thierry Brossard, Hervé Cardot, Jean Cavailhes, Mohamed Hilal et Pierre Wavresky|titre=Les types de climats en France, une construction spatiale|périodique=Cybergéo, revue européenne de géographie - European Journal of Geography |numéro=501|date=18 juin 2010|doi=10.4000/cybergeo.23155|lire en ligne=http://journals.openedition.org/cybergeo/23155  |consulté le=28 décembre 2023}}</ref>. En 2020, [[Météo-France]] publie une typologie des [[Climat de la France|climats de la France métropolitaine]] dans laquelle la commune est exposée à un [[Climat de la France#MF-T2|climat océanique altéré]] et est dans la région climatique [[Climat de la France#MF-R1|Sud-ouest du bassin Parisien]], caractérisée par une faible pluviométrie, notamment au printemps (120 à {{Unité|150 mm}}) et un hiver froid ({{tmp|3.5| °C}})<ref>{{Lien web |titre=Zonages climatiques en France métropolitaine. |url=http://pluiesextremes.meteo.fr/france-metropole/Un-peu-de-geographie.html |site=pluiesextremes.meteo.fr |consulté le=28 décembre 2023}}</ref>.
+
+Pour la période 1971-2000, la température annuelle moyenne est de {{tmp|12.7| °C }}, avec une [[amplitude thermique]] annuelle de {{tmp|15.5| °C }}. Le cumul annuel moyen de précipitations est de {{Unité|639 mm}}, avec {{Unité|10.3|jours}} de précipitations en janvier et {{Unité|7.7|jours}} en juillet<ref name=Joly/>. Pour la période 1991-2020, la température moyenne annuelle observée sur la station météorologique la plus proche, située sur la commune de [[Paris]] à {{Unité|9|km}} à [[orthodromie|vol d'oiseau]]<ref>{{Lien web |url=https://fr.distance.to/Bois-Colombes,Hauts-de-Seine/paris,Paris |titre=Orthodromie entre Bois-Colombes et Paris |site=fr.distance.to |consulté le=28 décembre 2023}}.</ref>, est de {{tmp|13.3| °C }} et le cumul annuel moyen de précipitations est de {{Unité|667.4|mm}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_75106001.pdf|titre= Station Météo-France « Luxembourg » (commune de Paris) - fiche climatologique - période 1991-2020|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>{{,}}<ref>{{Lien web |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_75106001.pdf|titre= Station Météo-France « Luxembourg » (commune de Paris) - fiche de métadonnées.|site=donneespubliques.meteofrance.fr|consulté le=28 décembre 2023}}</ref>. Pour l'avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents [[Scénario RCP|scénarios]] d'[[Émission de dioxyde de carbone|émission de gaz à effet de serre]] sont consultables sur un site dédié publié par Météo-France en {{date|novembre 2022}}<ref>{{Lien web |titre=Climadiag Commune : diagnostiquez les enjeux climatiques de votre collectivité. |url=https://meteofrance.com/climadiag-commune |site=meteofrance.fr |date=novembre 2022 |consulté le=28 décembre 2023}}</ref>.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Bois-Colombes est catégorisée grand centre urbain, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=28 mai 2024 |consulté le=30 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine de Paris]]<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une agglomération inter-départementale regroupant {{nobr|407 communes}}, dont elle est une commune de la [[banlieue]]<ref group=Note>Dans une agglomération multicommunale, une commune est dite de banlieue lorsqu'elle n'est pas ville-centre, à savoir que sa population est inférieure à 50 % de la population de l’agglomération ou de la commune la plus peuplée. L'[[unité urbaine de Paris]] comprend une ville-centre et {{nobr|406 communes de banlieue}}.</ref>{{,}}<ref>{{Lien web |titre=Unité urbaine 2020 de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/00851-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|92009|bois-colombes|Bois-Colombes}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Paris]], dont elle est une commune du pôle principal<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire regroupe {{Unité|1929|communes}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Paris |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/001-paris |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |consulté le=30 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=le site de l'[[Institut national de la statistique et des études économiques|Insee]] |date=21 octobre 2020 |consulté le=30 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+L’[[Institut national de la statistique et des études économiques|Insee]] découpe la commune en douze [[îlots regroupés pour l'information statistique]] soit Lépine-Binet, Glatz-Mivière, Guyot-De Gaulle, Chefson-De Gaulle, Paix-Estienne d'Orves, Hugo-Bel Air, Verdun-Leconte, Déroulède-Leclerc-Albert, Duflos-Geraldy, Jaurès-Vaudreuil, Jaurès-Litolff, Faidherbe-Pasteur<ref>
+{{Lien web
+|url=http://www.insee.fr/fr/methodes/zonages/iris/cartes/carte_iris_92009.pdf
+|titre=Plan d'assemblage Grands Quartiers - IRIS 2000 - Bois-Colombes
+|site=le site de l'[[Insee]]
+|consulté le= 26 février 2011
+}}.</ref>.
+
+{| class="wikitable centre"
+|+'''Occupation des sols en 2003'''
+|-----
+! Type d'occupation
+! Pourcentage
+! Superficie<br /> <small>(en hectares)</small>
+|-----
+|   align="left" |Espace urbain construit
+|   align="right" |95,89 %
+| align="right" |168,06
+|-----
+|   align="left" |Espace urbain non construit
+|   align="right" |4,11 %
+|   align="right" |7,93
+|-----
+|   align="left" |Espace rural
+|   align="right" |0,00 %
+|   align="right" |0,00
+|-----
+|colspan="3"   style="font-size:90%;text-align:center"|''Source : [[Institut d'aménagement et d'urbanisme de la région d'Île-de-France|Iaurif]]''<ref>
+{{Lien web
+|url=http://sigr.iau-idf.fr/amfphp/services/visiaurif/scripts/lite.php?idx=488&layer=ficheCommunale&function=drawMos11_2003
+|titre=Fiche communale d'occupation des sols
+ |date=2003
+|site=site de l'Institut d'aménagement et d'urbanisme de l'Île-de-France
+|consulté le= 7 janvier 2010
+}}.</ref>
+|}
+{{Clr}}
+
+Bois-Colombes est divisée en trois quartiers :
+* Mermoz, au nord, près de l'avenue d'Argenteuil (ancienne [[route nationale 309|RN 309]]) reliant le carrefour des Bourguignons aux Quatre-Routes de [[Colombes]]. Proche des Hauts d'Asnières (anciennement quartiers nord) d'[[Asnières-sur-Seine]]. L'habitat est fait de petits pavillons et d'immeubles. Le quartier a fait l'objet d'une vaste transformation avec logement en accession, logements sociaux, services publics, commerces organisés autour d'un parc agrandi et modernisé. Une opération qui a été labellisée « 100 quartiers innovants et écologiques »;
+* le centre avec les services (hôtel de ville, poste principale, école Paul-Bert, marché du centre, bibliothèque, église Notre-Dame-de-Bon-Secours, [[gare de Bois-Colombes]]...). Si le centre est bien placé sur l'axe nord-sud, il est décalé sur l'axe est-ouest étant limitrophe d'[[Asnières-sur-Seine]]. L'urbanisation ayant commencé près de la gare, l'habitat y est plus dense avec des immeubles ;
+* les Bruyères, au sud, (qui a donné son nom à la [[gare de Bécon-les-Bruyères]]), quartier industriel en limite de [[Courbevoie]] et de [[La Garenne-Colombes]] de la fin du {{s-|XIX}} à la fin du {{s-|XX}}, après un complet réaménagement au début du {{s-|XXI}}, il est constitué en 2022 d'immeubles de bureaux et de logements neufs entourant le parc des Bruyères. C'est là que se trouve, juste à la limite sud du quartier des Vallées, la cité scolaire Albert-Camus (collège et lycée avec un centre sportif comportant piscine, gymnase et pistes d'athlétisme en tartan), qui scolarise aussi des élèves de communes voisines. En 2022 cette cité scolaire est en grand chantier de rénovation. Le quartier des Vallées est résidentiel avec un habitat majoritairement constitué de pavillons avec de petits immeubles en coin des rues. Le quartier comporte une gare dite des [[Gare des Vallées|Vallées]].
+
+=== Logement ===
+Principalement des maisons bourgeoises, de grands pavillons et des appartements luxueux d'immeubles haussmanniens. Ont été construits des quartiers, après la guerre des appartements plus modestes. L'attribution des logements s'effectue par tirage au sort pour éviter le favoritisme.
+
+=== Projets d'aménagements ===
+Sans projet d'extension car très dense la ville soutient les rénovations (particuliers et copropriétés) afin d'embellir et de garder le caractère historique.
+
+Si la politique d'embellissement de l'équipe municipale est surtout axée sur le quartier des Bruyères pour requalifier une importante zone de friches industrielles et sur le centre-ville, une action de réhabilitation du quartier Nord s'est achevée en 2025 : travaux place Jean-Mermoz, création du nouveau collège Mermoz, opérations immobilières "renouvellement de l'avenue d'Argenteuil" et de le ZAC Pompidou/Le Mignon. Cette dernière opération est entrée dans sa phase active mi-2011 avec le début des démolitions de maisons autour de la rue Gramme. Néanmoins certains propriétaires refusent de quitter leurs maisons. Plusieurs associations (Mon Toit Mon Droit<ref>[http://www.montoitmondroit.fr/] Association Mon Toit Mon Droit</ref>, ADN-BC<ref>{{Lien web |titre=ADN-BC |url=http://adnbc.wordpress.com/ |site=ADN-BC |consulté le=}}.</ref>) se sont constituées pour dénoncer les conditions d'attribution de cette opération à [[Bouygues Immobilier]] et les pressions qui seraient exercées sur les propriétaires des maisons se trouvant dans la zone. De même, l'association Changeons d'èRe<ref>[http://www.changeonsdere.fr/] Changeons d'èRe</ref> milite contre ce projet et intervient régulièrement par l'intermédiaire des conseillers municipaux de la liste du même nom, pour dénoncer officiellement la situation difficile que vivent les familles.
+
+=== Voies de communication et transports ===
+==== Voies routières ====
+Bois-Colombes est située à l'écart des grands axes autoroutiers du nord des [[Hauts-de-Seine]], mais elle est néanmoins desservie par plusieurs axes routiers départementaux structurants. Parmi eux figure l'ancienne [[Route nationale 309|RN 309]], déclassée à la suite de la réforme de 1972 et devenue la RD 909, qui traverse à la fois le [[Val-d'Oise]] et les [[Hauts-de-Seine]] et constitue l'un des principaux axes historiques reliant la vallée de la Seine au nord-ouest parisien.<br>
+La commune est également bordée et traversée par l'ancienne [[Route nationale 186|RN 186]], aujourd'hui RD 986, qui longe sa limite nord par l'[[avenue de l'Agent-Sarre]] et joue un rôle important dans la desserte locale et intercommunale.
+
+Bois-Colombes permet un accès relativement rapide à Paris, notamment par la [[porte d'Asnières]], la [[porte de Champerret]] et la [[porte de Clichy]], accessibles en une vingtaine de minutes en conditions de circulation normales. La commune est également bien reliée à [[La Défense]] et à [[Argenteuil (Val-d'Oise)|Argenteuil]], ainsi qu'au réseau autoroutier francilien par l'[[Autoroute A86 (France)|A86]], offrant des connexions rapides vers l'[[Autoroute A14 (France)|A14]] et l'[[Autoroute A15 (France)|A15]].
+
+Outre la RD 986 et la RD 909, le territoire communal est structuré par plusieurs voies départementales : la [[Rue des Bourguignons (Asnières-sur-Seine et Bois-Colombes)|rue des Bourguignons]] (RD 11) à l'est, prolongée au sud-ouest par l'[[avenue Faidherbe]], ainsi que la rue du Général-Leclerc (RD 13), la rue Victor-Hugo (RD 13 ''bis'') et l'avenue Charles-de-Gaulle. La présence de nombreux feux tricolores et de sens uniques contribue à limiter le trafic de transit et à préserver le caractère résidentiel de la commune.
+
+==== Transports en commun ====
+===== Train =====
+Bois-Colombes est desservie par trois gares du réseau [[Transilien Paris Saint-Lazare]], toutes situées sur ou à proximité immédiate de son territoire communal :
+* La [[gare de Bois-Colombes]] est desservie par la [[ligne J du Transilien|ligne J]] et assure la desserte du centre-ville par des missions reliant [[Paris-Saint-Lazare]] à [[gare d'Ermont - Eaubonne|Ermont - Eaubonne]] ([[Ligne de Paris-Saint-Lazare à Ermont - Eaubonne]]).
+* La [[gare de Bécon-les-Bruyères]], située en limite communale avec [[Asnières-sur-Seine]] et [[Courbevoie]], permet la desserte du quartier des Bruyères grâce à la [[ligne L du Transilien|ligne L]]. Elle constitue un point de bifurcation entre les branches en direction de [[Nanterre]] et [[Cergy-le-Haut]] ([[Ligne de Paris-Saint-Lazare à Saint-Germain-en-Laye]] et [[Ligne de Nanterre-Université à Sartrouville]]) d'une part, et celles reliant [[Gare de Saint-Nom-la-Bretèche - Forêt de Marly|Saint-Nom-la-Bretèche]] et [[gare de Versailles-Rive-Droite|Versailles-Rive-Droite]] ([[ligne de Paris-Saint-Lazare à Versailles-Rive-Droite]]) d'autre part.
+* La [[gare des Vallées]], située à l'ouest de la commune, est également desservie par la ligne L, par les missions reliant Paris-Saint-Lazare à Nanterre et Cergy.
+La commune se situe à environ dix minutes de Paris-Saint-Lazare par la ligne J et à environ quatre minutes de [[La Défense]] depuis la gare de Bécon-les-Bruyères par la ligne L.
+
+===== Tramway =====
+La [[ligne 1 du tramway d'Île-de-France|ligne 1 du tramway]] dessert le secteur nord de Bois-Colombes depuis {{date|octobre 2019}}, à son terminus ouest implanté au [[Carrefour des Quatre-Routes de Colombes|carrefour des Quatre-Routes]], à la limite avec [[Asnières-sur-Seine]] et [[Colombes]].
+
+===== Métro =====
+Dans le cadre du [[Grand Paris Express]], deux stations de la [[ligne 15 du métro de Paris|ligne 15]] sont prévues sur le territoire communal ou à ses abords immédiats : la station [[Bois-Colombes (métro de Paris)|''Bois-Colombes'']], en correspondance avec la ligne J du Transilien<ref>{{Lien web |titre=La gare Bois-Colombes |url=https://www.grandparisexpress.fr/ligne-15-ouest/gare-bois-colombes |site=www.grandparisexpress.fr |consulté le=2024-02-11}}</ref>, et la station [[Bécon-les-Bruyères (métro de Paris)|''Bécon-les-Bruyères'']], située en limite communale avec Courbevoie, en correspondance avec la ligne L du Transilien<ref>{{Lien web |titre=La gare Bécon-les-Bruyères |url=https://www.grandparisexpress.fr/ligne-15-ouest/gare-becon-les-bruyeres |site=www.grandparisexpress.fr |consulté le=2024-02-11}}</ref>.
+
+À l'heure actuelle, les stations de métro les plus proches sont [[Pont de Levallois - Bécon (métro de Paris)|''Pont de Levallois – Bécon'']], terminus de la [[ligne 3 du métro de Paris|ligne 3]], située à environ vingt minutes à pied de l'entrée sud de la commune, ainsi que les stations [[Les Agnettes (métro de Paris)|''Les Agnettes'']] et [[Les Courtilles (métro de Paris)|''Les Courtilles'']] sur la [[ligne 13 du métro de Paris|ligne 13]], accessibles en une dizaine de minutes à pied respectivement depuis le [[Carrefour des Bourguignons (Asnières-sur-Seine)|carrefour des Bourguignons]] et le [[Carrefour des Quatre-Routes de Colombes|carrefour des Quatre-Routes]].
+
+Un projet de prolongement à l’ouest de la [[ligne 3 du métro de Paris|ligne 3]] du métro vers la [[gare de Bécon-les-Bruyères]] a été envisagé à partir des années 2010, afin de créer une correspondance avec la [[ligne L du Transilien]] et, à terme, avec la future [[ligne 15 du métro de Paris|ligne 15]]. Soutenu par plusieurs collectivités locales et par la RATP, ce projet n’a toutefois pas été retenu à court terme par la région. Il est néanmoins inscrit comme orientation de long terme dans le [[Schéma directeur de la région Île-de-France]] (SDRIF) rendu public en 2025<ref>{{Lien web |langue=fr-FR |prénom=Paul |nom=Parikhah |titre=Métro : l'Etat, la Région Île-de-France et Île-de-France Mobilités engagent les études de 15 projets pour réduire les inégalités territoriales et répondre aux défis des mobilités de demain |url=https://presse.iledefrance-mobilites.fr/?p=33003 |site=Île-de-France Mobilités |date=2025-07-03 |consulté le=2026-01-20}}</ref>.
+
+===== Bus =====
+La commune est desservie par plusieurs lignes du [[réseau de bus Défense et Saint-Cloud]] (165, 167, 278, 304 et 378), du [[réseau de bus Boucles Nord de Seine|réseau de bus Boucle Nord de Seine]] (140, 175, 178, 235 et 363) et [[Noctilien]] (N52), assurant des liaisons vers les gares Transilien, les stations de métro et de tramway ainsi que vers les principaux pôles voisins, notamment [[Colombes]], [[Pont de Levallois]], [[La Défense]], la [[porte de Champerret]], [[Argenteuil (Val-d'Oise)|Argenteuil]] et le quartier des Courtilles.
+
+===== Vélo en libre service =====
+Le service de vélos en libre-service [[Vélib']] est implanté à Bois-Colombes. Plusieurs stations sont réparties sur le territoire communal ou en limite immédiate :
+* Station {{n°|26008}} : ''Henri-Barbusse – Bourguignons'', à proximité de la gare de Bois-Colombes ;
+* Station {{n°|22506}} : ''Gare des Vallées'' ;
+* Station {{n°|26003}} : ''Argenteuil – Voltaire'', au carrefour des Bourguignons ;
+* Station {{n°|22703}} : ''Place Jean-Mermoz'' ;
+* Station {{n°|22701}} : ''Hispano-Suiza – Parc des Bruyères'', rue du Général-Leclerc ;
+* Station {{n°|26011}} : ''Ménil – Argenteuil'', avenue d'Argenteuil, à proximité du carrefour des Quatre-Routes.
+
+== Toponymie ==
+En 1851, le recensement de Colombes fait état de {{nobr|17 habitants}} au lieu-dit Bois de Colombes. Le territoire communal était auparavant une zone boisée (voir la [[carte de Cassini]]) située à mi-chemin entre les villages d'Asnières-sur-Seine et de Colombes. La toponymie de la ville viendrait donc de cette époque et de l'ancien emplacement de ce bois, près de Colombes, nom ensuite donné à la ville à sa création.
+{{…}}
+
+== Chronologie historique ==
+[[Fichier:Bois-Colombes - Passage a niveau sur la ligne de Saint-Germain.jpg|vignette|redresse=1.0|Le passage à niveau sur la [[Ligne Paris - Saint-Germain-en-Laye|ligne de Saint-Germain]]. La commune doit son existence à l'arrivée du chemin de fer.]]
+[[Fichier:Asnieres - Bois-Colombes - Rue des Bourguignons.jpg|vignette|redresse=1.0|La rue des Bourguignons marque la limite entre Asnières-sur-Seine et Bois-Colombes.]]
+* Quartier boisé jusqu'au milieu du {{s-|XIX}} il fait partie du territoire de la commune de [[Colombes]], et sera occupée, après la chute du [[Premier Empire]] ([[1815]]), par les [[Cosaques]] qui y établissent un campement. Les premières habitations sont des [[guinguette]]s construites pour accueillir les promeneurs du dimanche, de plus en plus nombreux en raison de l'expansion de la ville voisine d'[[Asnières-sur-Seine]]<ref>{{PDF}} [http://www.bois-colombes.com/img-commun/histoire/historique.pdf Site municipal - Histoire de Bois-Colombes]</ref>.
+* {{date|28|avril|1851}} : Ouverture de la [[Ligne Paris-Saint-Lazare - Ermont-Eaubonne|ligne de chemin de fer de Paris à Argenteuil]].
+* [[1857]] - L'écart de ''Bois-de-Colombes'' nait sous le [[Second Empire]] grâce au chemin de fer.
+* [[1880]] - (vers cette date) Premier projet d'indépendance de la commune pour se détacher de Colombes.
+* [[1891]] - Inauguration du marché sous les auspices de la ville de Colombes.
+* [[1894]] - Perquisitions pendant la [[répression de janvier et février 1894]]<ref name=":2">{{Article|langue=fr|titre=Les anarchistes|périodique=La Dépêche|pages=2|date=3 janvier 1894}}</ref>{{,}}<ref name=":4">{{Article|langue=fr|titre=Deux mille perquisitions|périodique=L'Estafette|pages=2|date=2 janvier 1894}}</ref>{{,}}<ref name=":3">{{Article|titre=Une série générale de perquisitions : résultat négatif des recherches|périodique=L'Éclair|date=3 janvier 1894}}</ref>
+* [[1896]] - C'est finalement sous la présidence de [[Félix Faure]] et après vingt ans de palabres épiques que la commune est enfin créée à partir de la section du "''Bois de Colombes''" distraite de la commune de Colombes, par la loi du {{date|13 mars 1896}}<ref>{{Article
+|titre=Loi du 13 mars 1896 distrayant de la commune de Colombes (canton de Courbevoie, arrondissement de Saint-Denis, département de la Seine) la
+section de Bois-Colombes pour l'ériger en municipalité distincte
+|périodique=Journal officiel de la République Française
+|lien périodique=Journal officiel de la République Française
+|date=17/3/1896
+|volume=1896
+|numéro=76
+|pages=1530
+|url texte=https://gallica.bnf.fr/ark:/12148/bpt6k62335161/f2.image
+|consulté le=16 juin 2015
+}}.</ref>. Les limites de son territoire sont déterminées aux dépens de Colombes, le maire d'Asnières, M. Hector-Gonsalve Fontaine, ayant déclaré avec véhémence « ''qu'il ne voulait pas céder ni un pouce de terrain, ni un moellon des maisons de sa ville !'' ». La commune est rattachée au [[canton de Courbevoie]] ([[Arrondissement de Saint-Denis (Seine-Saint-Denis)|arrondissement de Saint-Denis]]). L'îlot boisé situé près du village de Colombes, anciennement consacré à la chasse puis à la promenade devient un village, déjà relié à [[Paris]] par trois lignes de chemin de fer. La proximité de la capitale favorise le développement de l'agglomération et devient rapidement un important village habité par des artistes, des savants, des commerçants et des employés. Au jour de son ''indépendance'', elle est déjà dotée d'une église, d'une école ([[Paul Bert|Paul-Bert]]) et du plus grand marché des environs.
+* [[1896]] - La commune nouvellement créée fait l'acquisition de l'ancienne [[redoute de Gennevilliers]], située sur le territoire d'[[Asnières-sur-Seine|Asnières]], pour y établir son [[cimetière]], qui comporte un [[carré militaire]] pour les morts de la [[Première Guerre mondiale]].
+* [[1897]] - Le {{date|18 juin}}, une partie du territoire, en particulier la [[Rue Jean-Jaurès (Bois-Colombes)|rue Jean-Jaurès]] et la [[gare des Carbonnets]], est [[tornade du 18 juin 1897 à Asnières-sur-Seine|touchée par une tornade.]]
+* [[1901]] - Décès de [[Zénobe Gramme]] inventeur de la [[dynamo]], le conseil municipal décide de donner le nom de l'électricien au ''chemin de la Révolution'' allant de l'avenue d'Argenteuil à l'avenue de Gennevilliers (future [[avenue de l'Agent-Sarre]]).
+* [[1908]] - Rattachement de la ville au [[Canton de Bois-Colombes#Département de la Seine|canton de Colombes]].
+* [[1909]] - Création de la Ligue de la sécurité publique qui installe son siège villa des Aubépines<ref>{{Lien web |titre=Associations Ligue de la sécurité publique de Bois-Colombes |url=https://www.net1901.org/association/LIGUE-DE-SECURITE-PUBLIQUE-DE-BOIS-COLOMBE,1000214845.html |site=net1901.org |consulté le=}}.</ref>{{,}}<ref name="LP-13-07-2000">[https://www.leparisien.fr/hauts-de-seine-92/bois-colombes-a-peine-114-ans-d-histoire-13-07-2000-2001500554.php Bois-Colombes : à peine {{nobr|114 ans}} d'histoire]</ref>
+* [[1910]] - À l'instar des communes avoisinantes, Bois-Colombes connaît les inondations liées à la [[Crue de la Seine de 1910|crue de la Seine]]. Pendant cette crue, les sinistrés du quartier des [[Carrefour des Quatre-Routes de Colombes|Quatre-Routes]] trouvent refuge dans le marché de Bois-Colombes.
+* [[1914]] : L'entreprise [[Hispano-Suiza]] s'installe [[rue du Capitaine-Guynemer]]<ref name="LP-13-07-2000"/>{{,}}<ref>[https://www.pop.culture.gouv.fr/notice/merimee/IA00121684 Usine de construction aéronautique et automobile Hispano Suiza, puis Hispano Suiza SNECMA]</ref>
+* [[1935]] - Construction de l'actuelle [[gare de Bois-Colombes|gare]] dessinée par [[Urbain Cassan]].
+* [[1935]]-[[1937]] - Construction de la nouvelle mairie.
+* 1937 : - Construction de la [[soufflerie Hispano-Suiza]], [[rue du Moulin-Bailly]]<ref>{{Lien web |titre=Hispano Suiza : Patrimoine industriel à Bois-Colombes |url=https://www.automotivpress.fr/hispano-suiza-patrimoine-industriel-a-bois-colombes/ |site=Automotiv press |date=31-10-2014 |consulté le=}}.</ref>
+* [[1943]]
+** Le {{date+|9 septembre}}, la ville et le quartier des Vallées sont [[Bombardements stratégiques durant la Seconde Guerre mondiale|bombardées par les Alliés]]. L'usine [[Safran Transmission Systems|Hispano-Suiza]], sous contrôle de l'occupant, est très certainement visée mais elle ne sera pas touchée. Les dégâts sont importants, une trentaine de bombes explosent, elles feront        et en blesseront trente autres. Elles détruiront ou endommageront plus de 70 immeubles d'habitations.
+** Le {{date+|15 septembre}}, la ville sera de nouveau bombardée. Plus de 230 bombes exploseront et feront {{nobr|41 morts}} et {{nobr|93 blessés}}. Elles détruiront ou endommageront près de 800 immeubles.
+** Le {{date+|31 décembre}}, la ville connaîtra la dernière vague de bombardement de son histoire. Près de 200 bombes exploseront et feront {{nobr|19 morts}} et {{nobr|22 blessés}}. Elles détruiront ou endommageront près de 400 immeubles.
+* [[1957]] - La vétusté de l'ancien marché, créé en 1891, justifiera une complète reconstruction, et un élargissement des rues formant accès.
+* [[1966]] : Le 13 juin, une cérémonie est organisée pour officialiser le jumelage entre Bois-Colombes et la ville bavaroise de Neu-Ulm. Cette date marque le point de départ d’une longue entente entre les deux villes, rythmée par de nombreux échanges et célébrations. 
+
+== Politique et administration ==
+=== Rattachements administratifs et électoraux ===
+La commune a été créée en 1896, par détachement de la commune de [[Colombes]].
+
+Antérieurement à la loi du {{date|10 juillet 1964}}, la commune faisait partie du département de la [[Seine (département)|Seine]]. La [[réorganisation de la région parisienne en 1964]] fit que la commune appartient désormais au département des [[Hauts-de-Seine]] et son [[arrondissement de Nanterre]] après un transfert administratif effectif au {{date|1 janvier 1968}}. Pour l'élection des députés, la commune fait partie depuis 1968 de la [[Troisième circonscription des Hauts-de-Seine]].
+
+La ville était historiquement le [[chef-lieu]] du [[canton de Bois-Colombes]]. Dans le cadre du [[redécoupage cantonal de 2014 en France]], la commune fait désormais partie du [[canton de Colombes-2]].
+
+=== Intercommunalité ===
+La ville n'était membre d'aucune intercommunalité à fiscalité propre jusqu'en 2016.
+
+Dans le cadre de la mise en œuvre de la volonté gouvernementale de favoriser le développement du centre de l'agglomération parisienne comme pôle mondial est créée, le {{date|1|1|2016}}, la ''[[métropole du Grand Paris]]'' (MGP), dont la commune est membre<ref name="D2015-1212">{{Légifrance|base=JORF|numéro=RDFB1519847D|texte=Décret {{n°|2015-1212}} du 30 septembre 2015 constatant le périmètre, fixant le siège et désignant le comptable public de la métropole du Grand Paris}}, sur Légifrance</ref>.
+
+La [[loi portant nouvelle organisation territoriale de la République]] du {{date|7 août 2015}} prévoit également la création de nouvelles structures administratives regroupant les communes membres de la métropole, constituées d'ensembles de plus de {{formatnum:300000}} habitants, et dotées de nombreuses compétences, les [[Établissement public territorial|établissements publics territoriaux]] (EPT).
+
+La commune a donc également été intégrée le {{date|1|1|2016}} à l'[[établissement public territorial Boucle Nord de Seine]]<ref name="Périmètre">{{Légifrance|base=JORF|numéro=  RDFB1519862D|texte= Décret {{n°|2015-1658}} du 11 décembre 2015 relatif à la métropole du Grand Paris et fixant le périmètre de l'établissement public territorial dont le siège est à Gennevilliers}} sur [[Légifrance]].</ref>.
+
+{{Article détaillé|métropole du Grand Paris|établissement public territorial|établissement public territorial Boucle Nord de Seine}}
+
+=== Tendances politiques et résultats ===
+==== Élections municipales et communautaires ====
+{{article connexe|Élections municipales de 2020 dans les Hauts-de-Seine}}
+[[Fichier:BoisColombesMairie.jpg|vignette|redresse=1.0|La mairie.]]
+Pour les échéances électorales de 2007 Bois-Colombes fait partie des 82 communes<ref>{{Lien web |titre=La liste des 82 communes équipées de machines à voter |url=http://www.zdnet.fr/actualites/informatique/0,39040745,39368609,00.htm |site=ZDNET |périodique=ZDNet.fr |date=11-04-2007 |consulté le=}}.</ref>{{,}}<ref>{{Lien web |titre=Liste des communes équipée de machines de vote électronique dans le 92 |url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.hauts-de-seine.pref.gouv.fr%2Ftextimg.php%3Fid%3D992%26pg%3D1659 |site=pref.gouv.fr via [[Wikiwix]] |consulté le= |archive-date=17 novembre 2007}}.</ref> de plus de {{nombre|3500|habitants}} ayant utilisé les [[vote électronique|machines à voter]]. La ville est totalement équipée de ces [[vote électronique|machines]] lors des élections de 2007. Mais trois d'entre-elles tombent en panne le jour des élections du {{date|22 avril}} et les temps d'attente atteignent des records, jusqu'à parfois plus de deux heures<ref>[http://www.liberation.fr/evenement/2007/04/23/le-vote-electronique-peu-convaincant_91111] Le vote électronique peu convaincant sur le site de liberation.fr consulté le 23 septembre 2013</ref>{{,}}<ref>[http://www.leparisien.fr/une/l-urne-electronique-passe-mal-aupres-des-electeurs-23-04-2007-2007970541.php L'urne électronique passe mal auprès des électeurs] sur le site du parisien.fr consulté le 23 septembre 2013</ref>. En 2014, la liste des communes de plus de {{nombre|3500|habitants}} publiée par le Sénat pour le vote par [[vote électronique|machines à voter]] est réduite à 64 et Bois-colombes n'en fait plus partie<ref>{{lien web |titre=Vote électronique - préserver la confiance des électeurs<!-- Vérifiez ce titre --> |url=https://archive.wikiwix.com/cache/index2.php?url=https%3A%2F%2Fwww.senat.fr%2Frap%2Fr13-445%2Fr13-44525.html#federation=archive.wikiwix.com |site=wikiwix.com |consulté le=08-04-2023}}.</ref>.
+
+Bois-Colombes se donne des maires de droite avec une grande régularité, malgré des querelles internes à ce camp, qui peuvent parfois tourner au règlement de comptes. [[Émile Tricon]], maire pendant {{nobr|33 ans}} de {{date|mai 1953}} à {{date|novembre 1986}}, laisse en {{date|septembre 1986}} son siège en cours de mandat à son adjoint [[Jean-François Probst]] après son accession au siège de sénateur des [[Hauts-de-Seine]], qu'il a en réalité brigué pour permettre à [[Charles Pasqua]] de reprendre ce siège en 1988 après son passage au gouvernement comme [[Ministère de l'Intérieur (France)|ministre de l'Intérieur]] et après la défaite de la droite aux législatives<ref>{{Lien web |titre=TRICON Emile |url=https://www.senat.fr/senateur/tricon_emile58808v.html |site=[[Sénat (France)|senat.fr]] |consulté le=08-04-2023}}.</ref>. Les ambitions nationales de [[Émile Tricon|M. Tricon]], qui finit conseiller de [[Jacques Chirac]]{{référence nécessaire}}, conduisent les Bois-Colombiens, peu enthousiasmés d'une part en raison de son grand âge ({{nobr|81 ans}}) et d'autre part par des projets qui semblent pouvoir nuire à l'atmosphère provinciale de la ville{{référence nécessaire}}, à l'éconduire lors des élections suivantes en 1989. Roger Blinière, qui lui succède, perd lui aussi son siège à la fin de son mandat en 1995 au profit d'Yves Révillon, constamment réélu depuis et la dernière fois en [[2020]].
+
+En 2026, après 31 ans de mandat Yves Révillon ne se représente pas aux élections municipales et soutient l'un de ses adjoints en la personne de Pierre Crosnier Leconte qui remporte le scrutin au second tour avec 46% des voix et 55,44% de participation<ref>{{Lien web |langue=fr-FR |titre=Les résultats des élections |url=https://bois-colombes.fr/ville-citoyenne/les-elections/les-resultats-precedents/ |date=2024-06-10 |consulté le=2026-10-20}}</ref>.
+
+==== Autres élections ====
+{{Boîte déroulante/début|align=center|alignT=center|titre=Résultats des dernières élections à Bois-Colombes}}
+{{Résultats élections communes françaises
+ | Index région          = 11
+ | Index région 2015     = 11
+ | Index département     = 92
+ | Index commune         = 009
+ | Index canton          = 29
+ | Index canton 2015     = 11
+ | Index circonscription = 03
+ | Index europe          = 07
+
+ | Présidentielles 2002 Chirac        = 87,64
+ | Présidentielles 2002 Le Pen        = 12,36
+ | Présidentielles 2002 participation = 82,01
+
+ | Présidentielles 2007 Sarkozy       = 58,28
+ | Présidentielles 2007 Royal         = 41,72
+ | Présidentielles 2007 participation = 84,72
+
+ | Présidentielles 2012 Hollande      = 47,68
+ | Présidentielles 2012 Sarkozy       = 52,32
+ | Présidentielles 2012 participation = 82,05
+
+ | Présidentielles 2017 Macron        = 86,99
+ | Présidentielles 2017 Le Pen        = 13,01
+ | Présidentielles 2017 participation = 77,17
+
+ | Présidentielles 2022 Macron        = 82,36
+ | Présidentielles 2022 Le Pen        = 17,64
+ | Présidentielles 2022 participation = 61,43
+
+ | Législatives 2002 premier tour        = oui
+ | Législatives 2002 premier pourcentage = 51,98
+ | Législatives 2002 premier nom         = [[Jacques Kossowski]]
+ | Législatives 2002 premier parti       = [[Union pour un mouvement populaire|UMP]]
+ | Législatives 2002 second pourcentage  = 24,64
+ | Législatives 2002 second nom          = Denise Davoust
+ | Législatives 2002 second parti        = [[Parti socialiste (France)|PS]]
+ | Législatives 2002 participation       = 67,35
+
+ | Législatives 2007 premier tour        = oui
+ | Législatives 2007 premier pourcentage = 52,33
+ | Législatives 2007 premier nom         = [[Jacques Kossowski]]
+ | Législatives 2007 premier parti       = [[Union pour un mouvement populaire|UMP]]
+ | Législatives 2007 second pourcentage  = 20,95
+ | Législatives 2007 second nom          = Jean-André Lasserre
+ | Législatives 2007 second parti        = [[Parti socialiste (France)|PS]]
+ | Législatives 2007 participation       = 59,61
+
+ | Législatives 2012 premier tour        =
+ | Législatives 2012 premier pourcentage = 53,33
+ | Législatives 2012 premier nom         = [[Jacques Kossowski]]
+ | Législatives 2012 premier parti       = [[Union pour un mouvement populaire|UMP]]
+ | Législatives 2012 second pourcentage  = 46,67
+ | Législatives 2012 second nom          = Jean-André Lasserre
+ | Législatives 2012 second parti        = [[Parti socialiste (France)|PS]]
+ | Législatives 2012 participation       = 57,53
+
+ | Législatives 2017 premier tour        =
+ | Législatives 2017 premier pourcentage = 63,24
+ | Législatives 2017 premier nom         = [[Christine Hennion]]
+ | Législatives 2017 premier parti       = [[LREM]]
+ | Législatives 2017 second pourcentage  = 36,76
+ | Législatives 2017 second nom          = [[Jean Spiri]]
+ | Législatives 2017 second parti        = [[Les Républicains|LR]]
+ | Législatives 2017 participation       = 47,18
+
+ | Législatives 2022 premier tour        =
+ | Législatives 2022 premier pourcentage = 38,13
+ | Législatives 2022 premier nom         = Aurélie Taquillain
+ | Législatives 2022 premier parti       = [[Ensemble (parti français)|ENS]]
+ | Législatives 2022 second pourcentage  = 33,53
+ | Législatives 2022 second nom          = [[Philippe Juvin]]
+ | Législatives 2022 second parti        = [[Les Républicains|LR]]
+ | Législatives 2022 participation       = 57,25
+
+ | Législatives 2024 premier tour        = oui
+ | Législatives 2024 premier pourcentage = 49,19
+ | Législatives 2024 premier nom         = [[Philippe Juvin]]
+ | Législatives 2024 premier parti       = [[Les Républicains|LR]] ([[Ensemble (coalition française)|ENS]])
+ | Législatives 2024 second pourcentage  = 36,05
+ | Législatives 2024 second nom          = Isabelle Dahan
+ | Législatives 2024 second parti        = [[Parti socialiste (France)|PS]] ([[Nouveau Front populaire|NFP]])
+ | Législatives 2024 participation       = 75,32
+
+ | Européennes 2004 premier tour        =
+ | Européennes 2004 premier pourcentage = 23,17
+ | Européennes 2004 premier nom         = [[Harlem Désir]]
+ | Européennes 2004 premier parti       = [[Parti socialiste (France)|PS]]
+ | Européennes 2004 second pourcentage  = 19,79
+ | Européennes 2004 second nom          = [[Patrick Gaubert]]
+ | Européennes 2004 second parti        = [[Union pour un mouvement populaire|UMP]]
+ | Européennes 2004 participation       = 48,74
+
+ | Européennes 2009 premier tour        =
+ | Européennes 2009 premier pourcentage = 33,32
+ | Européennes 2009 premier nom         = [[Michel Barnier]]
+ | Européennes 2009 premier parti       = [[Union pour un mouvement populaire|UMP]]
+ | Européennes 2009 second pourcentage  = 25,21
+ | Européennes 2009 second nom          = [[Daniel Cohn-Bendit]]
+ | Européennes 2009 second parti        = [[Les Verts (France)|LV]]
+ | Européennes 2009 participation       = 43,03
+
+ | Européennes 2014 premier tour        =
+ | Européennes 2014 premier pourcentage = 23,15
+ | Européennes 2014 premier nom         = [[Alain Lamassoure]]
+ | Européennes 2014 premier parti       = [[Union pour un mouvement populaire|UMP]]
+ | Européennes 2014 second pourcentage  = 16,29
+ | Européennes 2014 second nom          = [[Marielle de Sarnez]]
+ | Européennes 2014 second parti        = [[MoDem]]
+ | Européennes 2014 participation       = 48,55
+
+ | Européennes 2019 premier tour        =
+ | Européennes 2019 premier pourcentage = 35,26
+ | Européennes 2019 premier nom         = [[Nathalie Loiseau]]
+ | Européennes 2019 premier parti       = [[LREM]]
+ | Européennes 2019 second pourcentage  = 16,76
+ | Européennes 2019 second nom          = [[Yannick Jadot]]
+ | Européennes 2019 second parti        = [[Europe Écologie Les Verts|EELV]]
+ | Européennes 2019 participation       = 59,05
+
+ | Européennes 2024 premier tour        =
+ | Européennes 2024 premier pourcentage = 20,97
+ | Européennes 2024 premier nom         = [[Valérie Hayer]]
+ | Européennes 2024 premier parti       = [[Ensemble (coalition française)|ENS]]
+ | Européennes 2024 second pourcentage  = 20,08
+ | Européennes 2024 second nom          = [[Raphaël Glucksmann]]
+ | Européennes 2024 second parti        = [[Parti socialiste (France)|PS]]-[[Place publique (parti politique)|PP]]
+ | Européennes 2024 participation       = 61,09
+
+ | Régionales 2004 premier tour        =
+ | Régionales 2004 premier pourcentage = 50,15
+ | Régionales 2004 premier nom         = [[Jean-François Copé]]
+ | Régionales 2004 premier parti       = [[Union pour un mouvement populaire|UMP]]
+ | Régionales 2004 second pourcentage  = 42,39
+ | Régionales 2004 second nom          = [[Jean-Paul Huchon]]
+ | Régionales 2004 second parti        = [[Parti socialiste (France)|PS]]
+ | Régionales 2004 participation       = 66,81
+
+ | Régionales 2010 premier tour        =
+ | Régionales 2010 premier pourcentage = 50,65
+ | Régionales 2010 premier nom         = [[Valérie Pécresse]]
+ | Régionales 2010 premier parti       = [[Union pour un mouvement populaire|UMP]]
+ | Régionales 2010 second pourcentage  = 49,35
+ | Régionales 2010 second nom          = [[Jean-Paul Huchon]]
+ | Régionales 2010 second parti        = [[Parti socialiste (France)|PS]]
+ | Régionales 2010 participation       = 47,18
+
+ | Régionales 2015 premier tour        =
+ | Régionales 2015 premier pourcentage = 52,63
+ | Régionales 2015 premier nom         = [[Valérie Pécresse]]
+ | Régionales 2015 premier parti       = [[Les Républicains|LR]]
+ | Régionales 2015 second pourcentage  = 39,53
+ | Régionales 2015 second nom          = [[Claude Bartolone]]
+ | Régionales 2015 second parti        = [[Parti socialiste (France)|PS]]
+ | Régionales 2015 participation       = 57,82
+
+ | Régionales 2021 premier tour        =
+ | Régionales 2021 premier pourcentage = 52,47
+ | Régionales 2021 premier nom         = [[Valérie Pécresse]]
+ | Régionales 2021 premier parti       = [[Soyons libres|SL]]
+ | Régionales 2021 second pourcentage  = 29,65
+ | Régionales 2021 second nom          = [[Julien Bayou]]
+ | Régionales 2021 second parti        = [[Europe Écologie Les Verts|EELV]]
+ | Régionales 2021 participation       = 39,21
+
+ | Cantonales 2001 participation       = indisponible
+ | Cantonales 2004 participation       = indisponible
+ | Cantonales 2011 participation       = indisponible
+
+ | Cantonales 2008 premier tour        = oui
+ | Cantonales 2008 premier pourcentage = 52,36
+ | Cantonales 2008 premier nom         = Jean-Louis Ragot
+ | Cantonales 2008 premier parti       = [[MoDem]]
+ | Cantonales 2008 second pourcentage  = 27,61
+ | Cantonales 2008 second nom          = Alain Lime
+ | Cantonales 2008 second parti        = [[Parti socialiste (France)|PS]]
+ | Cantonales 2008 participation       = 53,56
+
+ | Départementales 2015 premier tour        =
+ | Départementales 2015 premier pourcentage = 68,34
+ | Départementales 2015 premiers noms       = [[Isabelle Caullery]]<br>Yves Révillon
+ | Départementales 2015 premier parti       = [[Union pour un mouvement populaire|UMP]]
+ | Départementales 2015 second pourcentage  = 31,66
+ | Départementales 2015 seconds noms        = Isabelle Dahan<br>Alexis Guérit
+ | Départementales 2015 second parti        = [[Parti socialiste (France)|PS]]
+ | Départementales 2015 participation       = 42,14
+
+ | Départementales 2021 premier tour        =
+ | Départementales 2021 premier pourcentage = 69,00
+ | Départementales 2021 premiers noms       = [[Isabelle Caullery]]<br>Yves Révillon
+ | Départementales 2021 premier parti       = [[Les Républicains|LR]]
+ | Départementales 2021 second pourcentage  = 31,00
+ | Départementales 2021 seconds noms        = Anne-Gaëlle Courty Ahmed<br>David Mbanza
+ | Départementales 2021 second parti        = UGE
+ | Départementales 2021 participation       = 39,12
+
+ | Référendum 1992 oui           = 55,42
+ | Référendum 1992 non           = 44,58
+ | Référendum 1992 participation = 72,50
+
+ | Référendum 2000 oui           = 70,79
+ | Référendum 2000 non           = 29,21
+ | Référendum 2000 participation = 32,92
+
+ | Référendum 2005 oui           = 62,66
+ | Référendum 2005 non           = 37,34
+ | Référendum 2005 participation = 73,33
+}}
+{{Boîte déroulante/fin}}
+
+=== Liste des maires ===
+{{Article détaillé|Liste des maires de Bois-Colombes}}
+Depuis la Libération, sept maires se sont succédé à Bois-Colombes :
+
+{{ÉluDébut |Titre= Liste des maires successifs depuis la [[Libération de la France]]<ref>{{Lien web |titre=Les maires de Bois-Colombes |url=http://www.francegenweb.org/mairesgenweb/resultcommune.php?id=1377 |site=francegenweb.org |consulté le=20 août 2014}}.</ref>|Charte=commune}}
+{{Élu |Début=aout 1944|Fin=mai 1945|Identité=Hubert Muelle|Parti=|Qualité= Commerçant}}
+{{Élu |Début=mai 1945|Fin=octobre 1947|Identité=Marcel Boucheny|Parti=|Qualité= Directeur de société}}
+{{Élu |Début=octobre 1947|Fin=mai 1953|Identité=Jacques de Meyer|Parti=|Qualité= Commerçant}}
+{{Élu|Début= mai 1953|Fin= novembre 1986|Identité= [[Émile Tricon]]<ref>{{Article
+|titre=Nécrologie :  Émile Tricon, ancien député (UNR, puis UDR), puis sénateur (RPR) des Hauts- de-Seine
+|périodique=Le Monde |lien périodique=Le Monde |date=20/1/2000
+|url texte=https://www.lemonde.fr/archives/article/2000/01/20/emile-tricon-ancien-depute-unr-puis-udr-puis-senateur-rpr-des-hauts-de-seine_3593230_1819218.html
+|consulté le=7 février 2016
+}}.</ref> |Parti= [[Rassemblement du peuple français|RPF]] <br/><small>puis</small> [[Union pour la nouvelle République|UNR]]<br/> <small>puis</small> [[Union des démocrates pour la République|UDR]] <br/><small>puis</small> [[Rassemblement pour la République|RPR]] |Qualité= Agent de change<br/>[[Liste des sénateurs des Hauts-de-Seine|Sénateur des Hauts-de-Seine]] <small>(1986  → 1988)</small><br/> [[Liste des députés de la Seine|Député de la Seine]] puis des [[Liste des députés des Hauts-de-Seine|Hauts-de-Seine]] <small>(1963 → 1973)</small><br/>[[Canton de Bois-Colombes|Conseiller général de Bois-Colombes]] <small>(1967 → 1994)</small> <br/>[[Liste des conseillers régionaux des Hauts-de-Seine|Conseiller régional]] <small>(1967 → 1982)</small><br/><small>Démissionnaire</small> }}
+
+{{Élu|Début= novembre 1986|Fin= mars 1989<ref>{{Article
+|titre=NOMINATION :  Premier ministre
+|périodique=[[Le Monde]] |date=5 mars 1996
+|lire en ligne=https://www.lemonde.fr/archives/article/1996/03/05/nomination-premier-ministre_3704898_1819218.html
+|consulté le=12 septembre 2019
+}} {{Citation|En décembre, il devient directeur du cabinet du secrétaire général du RPR, Jérôme Monod, jusqu'en mars 1978, avant de s'occuper, à partir de l'année suivante, des relations avec le Parlement au cabinet du ministre des affaires étrangères. De 1981 à 1983, Jean-François Probst est chargé de mission à la Lyonnaise des eaux, puis il exerce la fonction de secrétaire général du groupe RPR du Sénat jusqu'en 1992. Elu conseiller municipal de Bois-Colombes (Hauts-de-Seine) en 1983, il en devient maire en 1986 mais il est battu aux municipales de 1989}}.</ref>|Identité= [[Jean-François Probst]]<ref>{{Article
+|auteur institutionnel=[[Agence France-Presse|AFP]]
+|titre=Le chiraquien Jean-François Probst, commentateur acerbe, est mort
+|sous-titre=Connu pour ses portraits au vitriol de ses amis, ce proche collaborateur de Jacques Chirac au RPR et à la mairie de Paris est mort d'un infarctus à l'âge de 65 ans
+|périodique=[[Le Monde]] |date=18/6/2014
+|lire en ligne=https://www.lemonde.fr/politique/article/2014/06/13/le-chiraquien-jean-francois-probst-commentateur-acerbe-est-mort_4437421_823448.html
+|consulté le=12 septembre 2019
+}}.</ref> |Parti=[[Rassemblement pour la République|RPR]]|Qualité= Fonctionnaire, conseiller à la mairie de Paris.}}
+
+{{Élu|Début= mars 1989|Fin=  juin 1995<ref>{{Article
+|auteur1=Philippe Lançon
+|titre=92. Les revanchards de 89 attaquent tous azimuts le maire de Bois-Colombes
+|périodique=[[Libération (journal)|Libération]] |date=22/2/1995
+|lire en ligne=https://www.liberation.fr/libe-3-metro/1995/02/22/92-les-revanchards-de-89-attaquent-tous-azimuts-le-maire-de-bois-colombes_122485
+|consulté le=12 septembre 2019
+}} {{Citation|Ceux qu'on appelle en mairie les « revanchards de 89 », autrement dit les militants RPR qui n'ont jamais pardonné au maire son élection en 1989 contre son prédécesseur, le RPR Jean-François Probst, et encore moins son passage de l'étiquette divers droite au RPR, ont décidé de tout faire pour l'abattre}}.</ref> |Identité= Roger Blinière |Parti=[[Divers droite|DVD]] <br/><small>puis</small><br/> [[Rassemblement pour la République|RPR]] <small>puis</small> [[Mouvement pour la France|MPF]] |Qualité= Agent d'assurances<br/>[[Canton de Bois-Colombes|Conseiller général de Bois-Colombes]] <small>(1994 → 2001)</small>. }}
+
+{{Élu|Début= juin 1995|Fin=  mars 2026<ref>{{Article |auteur1=Anne-Sophie Damecour
+|titre=Yves Révillon, le maire de Bois-Colombes, brigue un cinquième mandat
+ |sous-titre=Maire (LR) depuis 1995, mais également vice-président du conseil départemental des Hauts-de-Seine et Président de la Boucle Nord de Seine.
+ |périodique=[[Le Parisien]], édition des Hauts-de-Seine |date=11/9/2019
+ |lire en ligne=http://www.leparisien.fr/hauts-de-seine-92/yves-revillon-le-maire-de-bois-colombes-brigue-un-cinquieme-mandat-11-09-2019-8149839.php|consulté le=12 septembre 2019 }} {{Citation|Malgré les bons scores de LREM dans la commune (35,26 % aux dernières européennes, 63,24 % au deuxième tour des législatives 2017 face à un candidat LR), le sortant semble peu inquiet à la perspective de voir se monter une liste macroniste}}.</ref>
+|Identité= Yves Révillon |Parti=[[Divers droite|DVD]] <br/><small>puis</small><br/>  [[Union pour un mouvement populaire|UMP]] → [[Les Républicains (parti français)|LR]]
+|Qualité= Pharmacien<br/>[[Canton de Bois-Colombes|Conseiller général de Bois-Colombes]] <small>(2001 → 2015)</small><br/>[[Canton de Colombes-2|Conseiller départemental de Colombes-2]] <small>(2015 → )</small><br/>Vice-président du [[conseil départemental des Hauts-de-Seine]] <small>(2015 → )</small><br/><small>Réélu pour le mandat 2020-2026</small>{{,}}<ref>{{Article
+|auteur1=: Maxime Gil
+|titre=Municipales 2020. Bois-Colombes : Yves Révillon réélu pour un cinquième mandat
+|sous-titre=Dimanche 15 mars 2020, le maire sortant de Bois-Colombes (Hauts-de-Seine), Yves Révillon, a été réélu comme maire pour un cinquième mandat consécutif. Les résultats en détails
+|périodique=Actu Hauts de Seine |date=5 mars 2020
+|lire en ligne=https://actu.fr/ile-de-france/bois-colombes_92009/municipales-2020-bois-colombes-yves-revillon-reelu-un-cinquieme-mandat_32202317.html
+|consulté le=12 juin 2020
+}} {{Citation|Yves Révillon repart pour un cinquième mandat à la tête de Bois-Colombes (Hauts-de-Seine). Élu depuis 1995, le maire sortant a obtenu 56,08% des voix}}.</ref>{{,}}<ref>{{Lien web
+|url=http://www.bois-colombes.com/decouvrir/
+|titre=Les élections municipales & communautaires (15 mars 2020)
+|site=bois-colombes.com
+|consulté le=12 juin 2020
+|brisé le = 2023-10-27}} {{Citation|Le 26 mai 2020, Yves Révillon a été réélu maire pour un cinquième mandat lors du conseil d'installation. 13 maires adjoints ont été élus}}.</ref>
+|Date à jour=26 mai 2020}}
+{{Élu|début=mars 2026|fin=''en cours''|identité=Pierre Crosnier Leconte|parti=[[Les Républicains (parti français)|LR]]|qualité=Directeur d'agence}}{{ÉluFin}}
+
+=== Instances judiciaires et administratives ===
+La ville dispose d'un commissariat de [[Police nationale (France)|Police nationale]] dès les années 1960, situé en sous-sous-sol de la mairie, rue [[Auguste Moreau|Auguste-Moreau]] puis déménage dans un pavillon, au 29 [[rue Charles-Duflos]]. La Police nationale de Bois-Colombes accueille alors en son sein une des douze premières femmes agent de police de France : {{Mme}} Simone BIETTE, bien connue des Bois-colombiens puisqu'elle office à la sécurité des sorties de l'école Paul-Bert, au carrefour de la [[Rue Paul-Déroulède (Bois-Colombes)|rue Paul-Déroulède]] et de la rue Heynen.
+
+Puis, le commissariat a successivement été installé dans deux autres postes, près de la place [[Jean Mermoz]]. Un commissariat de Police nationale installé dans des locaux neufs a ouvert en 2011 au 75 ter rue [https://memorial-numerique.bois-colombes.com/des-bois-colombiens-dans-lhistoire/seconde-guerre-mondiale/portraits-et-temoignages/des-resistants/adolphe-guyot Adolphe Guyot].
+
+La commune de Bois-Colombes s'est dotée d'une police municipale à la fin des années 1990, les effectifs présents de nos jours sont d'une vingtaine d'agents assurant le maintien de l'ordre.
+
+La commune dépend pénalement du [[Tribunal d'instance (France)|tribunal d'Instance]] de [[Colombes]] pour toutes les affaires judiciaires ordinaires, et du [[Tribunal de grande instance (France)|tribunal de grande instance]] de [[Nanterre]] pour tout le reste.
+
+=== Politique environnementale ===
+La commune effectue le [[tri sélectif]] depuis plusieurs années, mais parfois mal appliqué dans certains quartiers.
+
+En 1995, l'adjointe au maire, [https://www.bois-colombes.fr/ville-attractive/patrimoine-et-histoire/le-service-des-archives/ Catherine Brigand], avait institué et mis en place des parkings vélos aux alentours de la gare, mais cela n'a duré qu'un printemps la municipalité n'ayant pas persévéré.
+
+=== Jumelages ===
+Au {{date|1 janvier 2010}}, Bois-Colombes est [[Jumelage|jumelée]] avec :
+*{{jumelage|Neu-Ulm|Allemagne|année=1966}}<ref name="JUMEL">{{Lien web|url=http://www.cncd.fr/frontoffice/bdd-recherche-resultat.asp?searchField=bois+colombes&x=0&y=0|titre=Atlas français de la coopération décentralisée et des autres actions extérieures|site=Ministère des affaires étrangères|consulté le= 12 janvier 2010 }}.</ref>.
+En {{date|septembre 2021}}, la ville a reçu une délégation du conseil municipal de [[Neu-Ulm]]<ref>https://www.bois-colombes.fr/participer-a-la-vie-locale/jumelage-avec-neu-ulm/ |consulté le= 23 mai 2022</ref>.
+
+En 1965, le '''docteur Lang''' (1918-2007), maire de [[Neu-Ulm]] (commune de [[Bavière]]), membre de l'Union internationale des maires, propose à [[Émile Tricon]] le jumelage de leurs deux communes, cela se fait officiellement en {{date|juin 1966}}. Le {{Dr}} Lang a compris, au sortir de la guerre, que les générations doivent apprendre à se connaître pour s’estimer et se respecter. Pour ce faire, les deux municipalités n’hésitent pas à mettre en place les moyens matériels et humains pour que l’aventure du [[Amitié franco-allemande|rapprochement franco-allemand]] initiée par le [[Charles de Gaulle|général de Gaulle]] et le [[Konrad Adenauer|chancelier Adenauer]] aboutisse. Progressivement les échanges se font plus forts, près de {{nobr|600 personnes}} se rencontrent chaque année en France ou en Allemagne. Toutes les générations et catégories socio-culturelles sont concernées au travers des associations des deux communes. À chaque réception à Neu-Ulm, le {{Dr}} Lang est présent, se faisant un devoir de perfectionner son français afin de mieux comprendre et se faire comprendre. À l’initiative de M. Émile Tricon, le {{Dr}} Lang est fait citoyen d’honneur de Bois-Colombes. Sa venue lors des festivités du {{40e|anniversaire}} du jumelage des deux communes en 2006 est sa dernière apparition à Bois-Colombes, quelques mois avant son décès<ref>[http://www.bois-colombes.fr/journal/jbc-corps18/JBC72-corps18.pdf Bulletin municipal {{n°|72}} d'octobre 2007]</ref>.
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+==== Pyramide des âges ====
+En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 52,2 %, soit en dessous de la moyenne départementale (52,9 %). De même, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 14,1 % la même année, alors qu'il est de 15,6 % au niveau départemental<ref name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92009#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T1 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{Unité|13758|hommes}} pour {{Unité|15151|femmes}}, soit un taux de 52,41 % de femmes, supérieur au taux départemental (52,28 %)<ref name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-92009#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-92#tableau-POP_T4 |consulté le=2026-10-14 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Hauts-de-Seine
+ |ref=<ref name="POP T4 C" />
+ |d-ref=<ref name="POP T4 D" />
+ |h80=3.1 |f80=5.6
+ |h65=8.8 |f65=10.5
+ |h55=10.8 |f55=11.8
+ |h40=22.6 |f40=22.2
+ |h25=22.9 |f25=22.4
+ |h15=12.9 |f15=11.1
+ |h00=18.9 |f00=16.4
+}}
+
+=== Enseignement et établissements ===
+Bois-Colombes dépend de l'[[Académie de Versailles (éducation)|académie de Versailles]] et dispose d'une structure scolaire assez importante pour une commune moyenne :
+* '''Écoles maternelles'''
+**Paul-Bert
+**Pierre-Joigneaux
+**Jules-Ferry
+**Gramme
+**Françoise-Dolto
+**La Cigogne<ref>après la fermeture du site d'Hispano-Suiza, la [[Soufflerie Hispano-Suiza|soufflerie]] a été classé aux monuments historiques, l'école a pu voir le jour et s'intégrer dans l'ensemble</ref>,
+**Saint-Exupéry
+* '''Écoles élémentaires'''
+**Paul-Bert
+**Pierre-Joigneaux
+**Jules-Ferry
+**Saint-Exupéry
+**Françoise-Dolto
+**Gramme
+**La Cigogne
+* '''Collèges et lycées'''
+**Collège Jean-Mermoz
+**{{lien|langue=en|trad=Lycée Albert Camus (Bois-Colombes)|fr=|texte=Collège et lycée Albert-Camus}}<ref>L'établissent possède une piscine et sept gymnases, il a vu éclore de nombreux champions de France de trampoline</ref>
+**Lycée professionnel Daniel-Balavoine<ref>Auparavant, l'établissement ne portait pas de nom propre, il était désigné par le nom de la rue qui l'hébergeait, le nom de [[Daniel Balavoine]] donné au lycée a été voté en conseil municipal par l'ensemble des élus, à noter que c'est le premier établissement qui porte le nom de l'artiste disparu en [[1986]].</ref>,
+* Opus Dei
+**Collège privé garçon Hautefeuille
+**Lycée privé garçon Hautefeuille
+
+=== Manifestations culturelles et festivités ===
+{{…}}
+Chaque année, la [[Fête nationale française|fête nationale]] est célébrée par un feu d'artifice sur la place de l'[[Hôtel de ville de Bois-Colombes|Hôtel-de-Ville]], le {{date|13 juillet}}.
+
+Le samedi après la rentrée, la ville célèbre son quartier nord en organisant une fête place [[Jean Mermoz|Mermoz]] suivie d'un feu d'artifice.
+
+Durant l'été, avant le départ en vacances, la Ville organise un événement festif se déroulant toute la journée. Durant la journée, le Forum des associations est organisé où des stands et des démonstrations sont présents. Et le soir laisse place à Fête vous Plaisir, une soirée conviviale avec une grande scène musicale. L'événement se déroule dans le parc des Bruyères et sur la place de la Renaissance. 
+
+=== Sports ===
+La commune est dotée de trois gymnases, l'un au nord de son territoire, le complexe sportif Albert-Smirlian (couplé au gymnase La Sauvegarde), le second au sud de celui-ci : le complexe sportif [[Jean Jaures]], qui accueille aussi le concessionnaire de la piscine municipale, et le dernier dans le quartier de la place Mermoz qui accueille les différentes équipes de la section handball. L'équipe senior évolue dans le championnat de France national 3 et a vu passer de nombreux internationaux.
+
+La cité scolaire [[Albert Camus]] accueille également un complexe sportif réservé aux élèves, comprenant notamment un stade, une piscine, une salle d'escalade et une salle de gymnastique équipée de [[Trampoline (appareil)|trampolines]].
+
+Les équipes bois colombiennes s'illustrent principalement en [[Trampoline (sport)|trampoline]], discipline où des ressortissants de la commune remportent régulièrement des titres de champion de France<ref>https://web.archive.org/web/20120604/http://www.bois-colombes-sports-acro.fr/pages/resultats.html</ref>.
+
+La commune possède également un centre aquatique de qualité<ref>[http://www.cabc.fr/]</ref> (bassin de {{unité|25|m}}, centre de bien-être, centre de cardio-training et spa).
+
+En 2026, deux nouveaux complexes sont venus s'ajouter à la liste renforçant l'offre sportive destinée à tous les âges et à une grande diversité de pratiques. En janvier, c'est le complexe de tennis padel qui a été inauguré, un espace dédié donc aux sports de raquette<ref>{{Lien web |langue=fr-FR |prénom=maître du |nom=web |titre=LE COMPLEXE DE TENNIS PADEL À L'ABBÉ-GLATZ INAUGURÉ |url=https://bois-colombes.fr/sport/les-travaux-a-labbe-glatz/ |date=2026-01-13 |consulté le=2026-10-27}}</ref>. Tandis qu'en septembre, c'est le complexe [[Charles Coste|Charles-Coste]] qui a ouvert ses portes<ref>{{Lien web |langue=fr-FR |nom=Melanie |titre=PHOTOS : INAUGURATION DU COMPLEXE SPORTIF CHARLES-COSTE |url=https://bois-colombes.fr/urbanisme-et-habitat/photos-inauguration-du-complexe-sportif-charles-coste/ |date=2026-09-16 |consulté le=2026-10-27}}</ref>.
+
+=== Médias ===
+La municipalité publie à {{nombre|16000|exemplaires}} et distribue gratuitement le ''Journal de Bois-Colombes'', devenu le ''BC Mag'' en janvier 2024. Un [[bimestriel]] relatant la vie de la commune et faisant des reportages sur certains [[Commerce de détail|commerces]], [[Association loi de 1901|associations]], événements ou disciplines sportives.
+
+On y trouve également les informations utiles (passage des encombrants, programme de la salle de spectacles, etc.), la liste des naissances, mariages et décès, des petites annonces et une tribune réservée aux listes d'opposition du [[Conseil municipal (France)|conseil municipal]]. Certains articles détaillent également les projets et réalisations de la municipalité concernant des rénovations ou des constructions. Le directeur de publication est le [[maire]].
+
+Les habitants reçoivent également ''Le Sortir,'' un dépliant mensuel réunissant toutes les dates clés des rendez-vous et événements organisés à Bois-Colombes durant le mois (associations, ville, cinéma, spectacles...) 
+
+=== Cultes ===
+Les Bois-Colombiens disposent de lieux de culte [[catholicisme|catholique]] et [[Protestantisme en France|protestant]].
+
+==== Culte catholique ====
+[[Fichier:BoisColombesEglise.jpg|vignette|alt=Photographie de l'Église Notre-Dame de Bon Secours]]
+{{Article connexe|Paroisses des Hauts-de-Seine}}
+Depuis {{date|janvier 2010}}, la commune de Bois-Colombes fait partie du doyenné des Trois-Colombes, l'un des neuf [[Doyenné (christianisme)|doyennés]] du [[diocèse de Nanterre]]<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/Carte-des-Doyennes-Janvier-2010
+|titre=Carte des doyennés janvier 2010
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011.
+}}.</ref>.
+
+Au sein de ce doyenné, le lieu de culte catholique est l'[[Église Notre-Dame de Bon Secours de Bois-Colombes|église Notre-Dame-de-Bon-Secours]]<ref>
+{{Lien web
+|url=http://catholique-nanterre.cef.fr/rubrique.php3?id_rubrique=43#121
+|titre=Liste des paroisses des Hauts-de-Seine
+ |site =le site du diocèse de Nanterre
+|consulté le=18 septembre 2011.
+}}.</ref> qui relève de la [[paroisse]] Notre-Dame du Bon Secours<ref>
+{{Lien web
+|url=http://www.catho92-ndbs-stmarc.cef.fr/
+|titre=Page d'accueil
+ |site =le site des paroisses de Bois-Colombes et Saint-Marc des Bruyères d'Asnières-sur-Seine
+|consulté le=18 septembre 2011.
+}}.</ref>.
+
+==== Culte protestant ====
+Le « centre 72 » est le lieu de culte de la communauté rattachée à l'[[Église protestante unie de France]]<ref>
+{{Lien web
+|url=http://www.centre72.fr/centre-72/centre-72-9/plan-d-acces/
+|titre=Plan d'accès
+ |site =le site du centre 72
+|consulté le=16 février 2012.
+}}.</ref>.
+
+== Économie ==
+=== Revenus de la population et fiscalité ===
+En 2002, la part des ménages dont le revenu net mensuel excédait {{Unité|3511|€}} était de 17,8 % contre 21,1 % pour le département.
+
+Si Bois-Colombes se situe donc parmi les villes dont le revenu par habitant reste relativement peu élevé, ce chiffre de 17,8 % est un des plus forts au nord du département. De plus, la population de Bois-Colombes est l'une des plus âgées du nord des [[Hauts-de-Seine]].
+
+Au sein même de la commune on peut distinguer deux zones géographiques assez distinctes dont la séparation, même si elle ne peut être clairement établie, pourrait être la rue Victor-Hugo. Ainsi la population du sud de Bois-Colombes, où se situent la mairie et le centre nautique, est constituée de ménages aux revenus plus importants qu'au nord. On remarquera d'ailleurs que le sud de la ville côtoie des villes plutôt aisées telles que [[Courbevoie]] ou [[La Garenne-Colombes]] tandis que le nord est très proche des Hauts-d'Asnières (anciennement quartiers nord) d'[[Asnières-sur-Seine]] où résident des ménages aux revenus plus modestes.
+
+En 2010, le [[Revenu fiscal par ménage en France|revenu fiscal médian par ménage]] était de {{euro|36166}}, ce qui plaçait Bois-Colombes au {{formatnum:5336}}{{e}} rang parmi les {{formatnum:31525}} communes de plus de 39 ménages en métropole<ref>
+{{Lien web
+|url=http://www.insee.fr/fr/ppp/bases-de-donnees/donnees-detaillees/structure-distrib-revenus/structure-distrib-revenus-2010/structure-distrib-revenus-com-2010.zip
+|titre=Fichier RFDM2010COM : Revenus fiscaux localisés des ménages - Année 2010
+|site=le site de l'Insee
+|consulté le= 11 novembre 2012
+}}.</ref>.
+
+=== Entreprises et commerces ===
+Située dans le nord des Hauts-de-Seine, Bois-Colombes est une ville essentiellement résidentielle. La rue des Bourguignons, l'ancienne [[route nationale 309a|RN 309a]] limitrophe d'[[Asnières-sur-Seine]], est la plus importante rue commerçante du nord de la [[presqu’île de Gennevilliers]].
+
+La ville comptait plusieurs entreprises notables dans les cosmétiques ([[Laboratoires Payot]]), les roulements à billes ([[SKF]]) et principalement dans l'[[aéronautique]] ([[Safran Transmission Systems|Hispano-Suiza]]). L'impossibilité pour les entreprises de s'étendre et la valeur des terrains ont conduit à une désindustrialisation de la commune.
+
+Le départ d'Hispano-Suiza en 1999<ref>[http://www.bois-colombes.com/img-commun/histoire/historique.pdf HISTOIRE DE BOIS-COLOMBES]</ref>, qui fournissait le quart des recettes de la ville, a été vécu comme une catastrophe par les habitants. Cependant le site des Bruyères qu'occupait cette entreprise a vu progressivement s'implanter des sièges sociaux qui apportent un nouveau souffle à Bois-Colombes depuis [[2004]]. Les sociétés [[IBM|IBM France]], [[Abeille assurances|Abeille Assurances]] (anciennement Aviva), [[NaTran|Natran]] (anciennement GRTgaz), [[Storengy]], [[Elengy]] (trois entreprises du groupe [[ENGIE]]), [[Coface]], [[Sagemcom]], [[Enedis]], ainsi que [[Colgate-Palmolive]], s'y sont notamment installées.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+L'ancienne soufflerie de l'usine [[Safran Transmission Systems|Hispano-Suiza]], aux Bruyères, est classée. Elle a été transformée en école lors de la fermeture du site. <br />En dehors de la soufflerie, le monument le plus notable est l'hôtel de ville construit en [[1937]]. Son beffroi vert-de-gris, visible à plusieurs kilomètres à la ronde, sert souvent de point de repère aux Bois-Colombiens.
+{{Article détaillé|Soufflerie Hispano-Suiza}}
+
+=== Personnalités liées à la commune ===
+{{article détaillé|Liste de personnalités liées à Bois-Colombes}}
+* [[Esther Duflo]], prix Nobel d'économie, responsable d'un groupe scout de la ville et qui a étudié au lycée Albert-Camus de Bois-Colombes.
+* Christophe Le Friant dit [[Bob Sinclar]], [[disc jockey]] (DJ), [[compositeur]] et [[Producteur de musique|producteur]] [[France|français]], est né en 1969 à Bois-Colombes.
+* Raphaël Carlier dit ''Carlito'', de [[Mcfly et Carlito]], [[Vidéaste (Web)|vidéaste]] humoriste [[France|français]] est né en 1986 à Bois-Colombes.
+* [[Pablo Mira]], chroniqueur et humoriste, a grandi à Bois-Colombes.
+* [[Kerchak]], rappeur du style jersey a grandi à Bois-Colombes, ville à laquelle il fait souvent référence.
+* [[Jolagreen23]], rappeur né à Bois-Colombes en 2001 et y ayant grandi.
+
+=== Bois-Colombes dans les arts et la culture ===
+L'hôtel de ville a été utilisé pour des tournages de films et de séries :
+* [[1980 au cinéma|1980]] : ''[[La Banquière]]'' de [[Francis Girod]]
+* [[1988 au cinéma|1988]] : ''[[Le Complot (film, 1988)|Le Complot]]'' (''To Kill a Priest'') d'[[Agnieszka Holland]]
+* [[2007 à la télévision|2007]] : ''[[La Commune (série télévisée)|La Commune]]'', diffusée sur [[Canal+]]
+* [[2008 au cinéma|2008]] : ''[[Le Nouveau Protocole]]'' de [[Thomas Vincent (réalisateur)|Thomas Vincent]] avec [[Clovis Cornillac]]
+* [[2009 au cinéma|2009]] : ''[[Micmacs à tire-larigot]]'' de [[Jean-Pierre Jeunet]]
+Plusieurs scènes du film [[Le thé au harem d'Archimède]], de [[Mehdi Charef]], ont été tournées dans les rues de Bois-colombes.
+
+Un épisode de ''[[Joséphine, ange gardien]]'', et de ''[[Sœur Thérèse.com]]'', deux séries de TF1, ont également été tournés en partie à Bois-Colombes. Une scène du film ''[[Les Gamins (film)|Les Gamins]]'' a également été tournée à Bois-Colombes, dans le quartier des Bruyères.
+
+Le premier épisode de la série Territoires de la chaine [[Raplume]] a été tourné à Bois-Colombes, et y fait figurer [[Kerchak]], [[Jolagreen23]], Buu, Mitch, Ydasevic et Kabbsky<ref>{{Lien vidéo|titre=Kerchak, Jolagreen23, Buu, Mitch, Ydasevic & Kabbsky I Freestyle Bois-Colombes (92)|url=https://www.youtube.com/watch?v=RaQP_juQCKw|langue=fr-FR|consulté le=2024-04-17}}</ref>.
+
+=== Héraldique, logotype et devise ===
+{{Blason commune
+| image=Blason ville fr Bois-Colombes (Hauts-de-Seine).svg
+| commune= Bois-Colombes
+| blasonnement = De gueules au chêne arraché d'or, au chef cousu d'azur chargé de trois colombes essorantes d'argent.
+|statut=Les armes de Bois-Colombes ont été adoptées par arrêté du préfet de la Seine, en date du {{date|20 juin 1942}}, sur proposition de la commission d'héraldique du département.
+| explications=  {{Armes parlantes}}<br/> Le chêne d'or évoque le souvenir des bois disparus. En chef, les colombes établissent une filiation avec la ville voisine de [[Colombes]], qui en porte sur son blason.
+}}
+
+== Pour approfondir ==
+{{Autres projets| commons= Category:Bois-Colombes| commons titre= Bois-Colombes| | wiktionary= Bois-Colombes}}
+=== Bibliographie ===
+* Lucienne Jouan, ''Asnières et Bois-Colombes à la Belle Époque'', UNAL Asnières, 1980
+* {{Ouvrage|auteur=Daniel Legros|titre=Colombes|éditeur=Éditions Alan Sutton|collection=Mémoire en images|date=1995|pages totales=128|isbn=978-2910444570}}
+* {{Ouvrage|auteur=Léon Quénéhen|préface=Eugène de Ribier|titre=Histoire de Colombes à travers les âges|lieu=Paris|éditeur=Jouve & {{Cie}} Éditeurs|date=1937|format={{in-8o}}|pages totales=414}}
+* {{Ouvrage|auteur=Léon Quénéhen|titre=Histoire de Bois-Colombes|lieu=Paris|éditeur=Jouve & {{Cie}} Éditeurs|date=1946}}
+* ''Le patrimoine des communes des Hauts-de-Seine'', Flohic Éditions, 1994
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes des Hauts-de-Seine]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens|site officiel=-}}
+* [http://www.bois-colombes.com Site de la mairie]
+* [https://www.leparisien.fr/hauts-de-seine-92/bois-colombes-a-peine-114-ans-d-histoire-13-07-2000-2001500554.php Bois-Colombes : à peine {{nobr|114 ans}} d'histoire]
+{{Clr}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Communes des Hauts-de-Seine|Aire urbaine de Paris}}
+{{Portail|Hauts-de-Seine|communes de France}}
+
+[[Catégorie:Commune dans les Hauts-de-Seine]]
+[[Catégorie:Commune dans les Hauts-de-Seine labellisée Ville Internet]]
+[[Catégorie:Bois-Colombes| ]]
+[[Catégorie:Unité urbaine de Paris]]
+[[Catégorie:Aire d'attraction de Paris]]
+[[Catégorie:Commune dans l'ancien département de la Seine]]

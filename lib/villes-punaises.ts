@@ -5465,6 +5465,248 @@ export const VILLES_PUNAISES: VillePunaises[] = [
     },
   ...VILLES_PUNAISES_9293.map((v) => ({ ...v, faq: [...v.faq, ...FAQ_COMMUNE(v.a)] })),
   // Une ville refaite plus haut remplace sa fiche d'origine (sinon l'adresse sort deux fois dans le plan du site)
+  {
+      "slug": "saint-cloud",
+      "nom": "Saint-Cloud",
+      "a": "à Saint-Cloud",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Saint-Cloud (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Saint-Cloud : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Saint-Cloud en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Suresnes", "Garches", "Sèvres", "Boulogne-Billancourt"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Saint-Cloud"),
+      ]
+    },
+  {
+      "slug": "bois-colombes",
+      "nom": "Bois-Colombes",
+      "a": "à Bois-Colombes",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Bois-Colombes (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Bois-Colombes : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Bois-Colombes en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["La Garenne-Colombes", "Colombes", "Asnières-sur-Seine", "Courbevoie"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Bois-Colombes"),
+      ]
+    },
+  {
+      "slug": "le-plessis-robinson",
+      "nom": "Le Plessis-Robinson",
+      "a": "au Plessis-Robinson",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit au Plessis-Robinson (92) : cryogénie, vapeur",
+      "description": "Punaises de lit au Plessis-Robinson : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit au Plessis-Robinson en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Clamart", "Châtenay-Malabry", "Fontenay-aux-Roses", "Meudon"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("au Plessis-Robinson"),
+      ]
+    },
+  {
+      "slug": "villeneuve-la-garenne",
+      "nom": "Villeneuve-la-Garenne",
+      "a": "à Villeneuve-la-Garenne",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Villeneuve-la-Garenne (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Villeneuve-la-Garenne : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Villeneuve-la-Garenne en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Gennevilliers", "L’Île-Saint-Denis", "Épinay-sur-Seine", "Saint-Denis"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Villeneuve-la-Garenne"),
+      ]
+    },
+  {
+      "slug": "sevres",
+      "nom": "Sèvres",
+      "a": "à Sèvres",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Sèvres (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Sèvres : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Sèvres en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Boulogne-Billancourt", "Meudon", "Saint-Cloud", "Chaville"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Sèvres"),
+      ]
+    },
+  {
+      "slug": "chaville",
+      "nom": "Chaville",
+      "a": "à Chaville",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Chaville (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Chaville : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Chaville en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Sèvres", "Ville-d’Avray", "Meudon", "Viroflay"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Chaville"),
+      ]
+    },
+  {
+      "slug": "garches",
+      "nom": "Garches",
+      "a": "à Garches",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Garches (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Garches : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Garches en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Saint-Cloud", "Vaucresson", "Rueil-Malmaison", "Marnes-la-Coquette"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Garches"),
+      ]
+    },
+  {
+      "slug": "ville-d-avray",
+      "nom": "Ville-d’Avray",
+      "a": "à Ville-d’Avray",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Ville-d’Avray (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Ville-d’Avray : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Ville-d’Avray en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Sèvres", "Chaville", "Saint-Cloud", "Marnes-la-Coquette"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Ville-d’Avray"),
+      ]
+    },
+  {
+      "slug": "vaucresson",
+      "nom": "Vaucresson",
+      "a": "à Vaucresson",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Vaucresson (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Vaucresson : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Vaucresson en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Garches", "Rueil-Malmaison", "Marnes-la-Coquette", "La Celle-Saint-Cloud"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Vaucresson"),
+      ]
+    },
+  {
+      "slug": "marnes-la-coquette",
+      "nom": "Marnes-la-Coquette",
+      "a": "à Marnes-la-Coquette",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à Marnes-la-Coquette (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à Marnes-la-Coquette : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à Marnes-la-Coquette en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Vaucresson", "Garches", "Ville-d’Avray", "Sèvres"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à Marnes-la-Coquette"),
+      ]
+    },
+  {
+      "slug": "la-defense",
+      "nom": "La Défense",
+      "a": "à La Défense",
+      "code": "92",
+      "departement": "Hauts-de-Seine",
+      "zoneHref": "/zones/hauts-de-seine",
+      "title": "Punaises de lit à La Défense (92) : cryogénie, vapeur",
+      "description": "Punaises de lit à La Défense : traitement insecticide ou cryogénie et vapeur sans insecticide. 2 passages inclus, dès 290 € TTC, garantie 1 an.",
+      "contexte": [
+          "Nous traitons les punaises de lit à La Défense en deux visites, par le froid, la vapeur sèche ou un insecticide homologué, avec une garantie d’un an."
+      ],
+      "proches": ["Puteaux", "Courbevoie", "Nanterre", "La Garenne-Colombes"],
+      "guides": [
+          "piqures-de-punaises-de-lit",
+          "cryogenie-punaises-de-lit",
+          "preparer-logement-traitement-punaises-de-lit"
+      ],
+      "faq": [
+        ...FAQ_COMMUNE("à La Défense"),
+      ]
+    },
 ].filter((v, i, t) => t.findIndex((x) => x.slug === v.slug) === i)
 
 export function getVillePunaises(slug: string) {
