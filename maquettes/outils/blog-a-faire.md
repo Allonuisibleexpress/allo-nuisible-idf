@@ -41,11 +41,11 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 06/12 cafards-remedes-maison-acide-borique-bicarbonate (Cafards : remèdes maison (acide borique, bicarbonate) ce qui marche ou pas)
 - [x] 10/12 nid-guepes-ou-frelons-reconnaitre (Nid de guêpes ou de frelons : les reconnaître)
 - [x] 10/12 guepes-coffre-volet-roulant (Guêpes dans le coffre de volet roulant)
+- [x] 10/12 frelon-asiatique-loi-2025-qui-prevenir (Frelon asiatique : la loi de 2025, qui prévenir)
+- [x] 10/12 puces-retour-de-vacances-logement-vide (Puces au retour de vacances / logement vide)
+- [x] 11/12 piqures-punaise-puce-ou-moustique-difference (Piqûres : punaise de lit, puce ou moustique ?)
+- [x] 11/12 calendrier-des-nuisibles-saison-par-saison (Calendrier des nuisibles saison par saison)
 ## À faire (priorité haute)
-- [ ] Frelon asiatique : la loi de 2025, qui prévenir
-- [ ] Puces au retour de vacances / logement vide
-- [ ] Piqûres : punaise de lit, puce ou moustique ?
-- [ ] Calendrier des nuisibles saison par saison
 - [ ] Leptospirose en Île-de-France : risques et prévention
 - [ ] Certibiocide : c'est quoi, pourquoi c'est important
 - [ ] Garantie d'une intervention anti-nuisibles : ce qu'elle couvre
