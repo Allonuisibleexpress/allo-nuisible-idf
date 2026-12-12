@@ -4,6 +4,7 @@
 // « Écologique » employé seulement pour les méthodes sans biocide, toujours défini. Pas de tiret long, pas de chiffre inventé.
 import type { Ville, VilleServiceConfig } from '@/components/VilleServicePage'
 import { LOCAL_LILAS, LILAS_PROCHES } from '@/lib/local-les-lilas'
+import { nouvelles94b, local94b } from '@/lib/nouvelles-94-acariens-anthrenes'
 
 const WIKI_FR = 'https://fr.wikipedia.org/wiki/Anthr%C3%A8ne_des_tapis'
 const WIKI_EN = 'https://en.wikipedia.org/wiki/Varied_carpet_beetle'
@@ -134,7 +135,7 @@ export const CONFIG_ANTHRENES: VilleServiceConfig = {
   autresTitre: 'Anthrènes dans d’autres villes',
   sectionsParPage: 3,
   localTitre: (a, nom) => `Anthrènes ${a} : ce qui est propre à ${nom}`,
-  local: { 'les-lilas': LOCAL_LILAS.anthrenes },
+  local: { 'les-lilas': LOCAL_LILAS.anthrenes, ...local94b('anthrenes') },
 }
 
 const FAQ_COMMUNE = (a: string) => [
@@ -151,13 +152,13 @@ const D75: Dep = { code: '75', departement: 'Paris', zoneHref: () => '/zones/par
 const D92: Dep = { code: '92', departement: 'Hauts-de-Seine', zoneHref: () => '/zones/hauts-de-seine' }
 const D93: Dep = { code: '93', departement: 'Seine-Saint-Denis', zoneHref: () => '/zones/seine-saint-denis' }
 
-const ville = (nom: string, a: string, slug: string, dep: Dep, contexte: string[], proches: string[], faq: { q: string; a: string }): VilleAnthrenes => {
+const ville = (nom: string, a: string, slug: string, dep: Dep, contexte: string[], proches: string[], faq: { q: string; a: string }, faqPlus?: { q: string; a: string }[]): VilleAnthrenes => {
   const titres = [`Anthrènes ${a} (${dep.code}) : traitement dès 120 €`, `Anthrènes ${a} (${dep.code}) : traitement`, `Anthrènes ${a}`]
   return {
     slug, nom, a, code: dep.code, departement: dep.departement, zoneHref: dep.zoneHref(slug),
     title: titres.find((x) => x.length <= 60) ?? titres[2],
     description: `Anthrènes ${a} : larves velues dans les tapis, placards et lainages. Foyer trouvé, traitement avec ou sans insecticide. Dès 120 € TTC.`,
-    contexte, proches, faq: [faq, ...FAQ_COMMUNE(a)],
+    contexte, proches, faq: [faq, ...FAQ_COMMUNE(a)], faqPlus,
   }
 }
 
@@ -329,6 +330,8 @@ export const VILLES_ANTHRENES: VilleAnthrenes[] = [
     'Nous cherchons d’abord le foyer, puis traitons avec ou sans insecticide selon les textiles et vos préférences. Les objets fragiles peuvent être traités par le froid.',
   ], LILAS_PROCHES,
   { q: 'Des petites bêtes rondes sur mes fenêtres au printemps : qu’est-ce que c’est ?', a: 'Probablement des anthrènes adultes, qui sortent vers la lumière. Leurs larves, elles, vivent cachées dans les tapis et les lainages. Faites chercher le foyer avant l’été.' }),
+  // ── Val-de-Marne, nouvelles pages du 12/12/2026 (lib/nouvelles-94-acariens-anthrenes.ts) ──
+  ...nouvelles94b('anthrenes').map((n) => ville(n.nom, n.a, n.slug, D94, n.contexte, n.proches, n.faq, n.faqPlus)),
 ]
 
 export function getVilleAnthrenes(slug: string) {

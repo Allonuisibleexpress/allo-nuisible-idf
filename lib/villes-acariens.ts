@@ -9,6 +9,7 @@ import { LOCAL_ACARIENS_GC } from '@/lib/local-acariens-gc'
 import { LOCAL_ACARIENS_94 } from '@/lib/local-acariens-94'
 import { LOCAL_LILAS, LILAS_D93, LILAS_PROCHES } from '@/lib/local-les-lilas'
 import { ACARIENS_APPROFONDI } from '@/lib/acariens-approfondi'
+import { nouvelles94b, local94b } from '@/lib/nouvelles-94-acariens-anthrenes'
 
 const AMELI = 'https://www.ameli.fr/assure/sante/themes/allergie/vivre-allergique'
 
@@ -172,7 +173,7 @@ export const CONFIG_ACARIENS: VilleServiceConfig = {
   maj: '2026-11-11',
   certification: 'Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des produits acaricides professionnels.',
   autresTitre: 'Acariens dans d\'autres villes',
-  local: { ...LOCAL_ACARIENS_94, ...LOCAL_ACARIENS_GC, 'les-lilas': LOCAL_LILAS.acariens },
+  local: { ...LOCAL_ACARIENS_94, ...LOCAL_ACARIENS_GC, 'les-lilas': LOCAL_LILAS.acariens, ...local94b('acariens') },
   approfondi: ACARIENS_APPROFONDI,
   sectionsParPage: 3,
   localTitre: (a, nom) => `Acariens ${a} : ce qui est propre à ${nom}`,
@@ -192,7 +193,7 @@ type Dep = { code: string; departement: string; zoneHref: string }
 const D91: Dep = { code: '91', departement: 'Essonne', zoneHref: '/zones/essonne' }
 const D77: Dep = { code: '77', departement: 'Seine-et-Marne', zoneHref: '/zones/seine-et-marne' }
 const D78: Dep = { code: '78', departement: 'Yvelines', zoneHref: '/zones/yvelines' }
-const ville = (nom: string, a: string, slug: string, contexte: string[], proches: string[], faq: { q: string; a: string }, dep?: Dep): VilleAcariens => {
+const ville = (nom: string, a: string, slug: string, contexte: string[], proches: string[], faq: { q: string; a: string }, dep?: Dep, faqPlus?: { q: string; a: string }[]): VilleAcariens => {
   const code = dep?.code ?? '94'
   const titres = [`Traitement anti-acariens ${a} (${code})`, `Acariens ${a} (${code}) : traitement`, `Acariens ${a}`]
   return {
@@ -207,6 +208,7 @@ const ville = (nom: string, a: string, slug: string, contexte: string[], proches
     contexte,
     proches,
     faq: [faq, ...FAQ_COMMUNE(a)],
+    faqPlus,
   }
 }
 
@@ -449,6 +451,8 @@ export const VILLES_ACARIENS: VilleAcariens[] = [
     'Nous traitons à la vapeur sèche, sans produit, ou en cryogénie, avec un acaricide ciblé seulement si nécessaire. Vous dormez dans votre lit le soir même.',
   ], LILAS_PROCHES,
   { q: 'Mon enfant est allergique aux acariens : par quoi commencer ?', a: 'Par la chambre : matelas, oreiller, couette et peluches. Un traitement à la vapeur sèche, puis des draps lavés à 60 °C chaque semaine et une chambre bien aérée réduisent fortement les acariens.' }, LILAS_D93),
+  // ── Val-de-Marne, nouvelles pages du 12/12/2026 (lib/nouvelles-94-acariens-anthrenes.ts) ──
+  ...nouvelles94b('acariens').map((n) => ville(n.nom, n.a, n.slug, n.contexte, n.proches, n.faq, undefined, n.faqPlus)),
 ]
 
 export function getVilleAcariens(slug: string) {
