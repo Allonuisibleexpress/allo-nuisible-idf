@@ -6,6 +6,7 @@
 
 import { ficheFourmis } from '@/lib/fiche-nuisible'
 import { LOCAL_FOURMIS_94 } from '@/lib/local-fourmis-94'
+import { nouvelles94c, local94c } from '@/lib/nouvelles-94-fourmis-souris'
 import type { Ville, VilleServiceConfig } from '@/components/VilleServicePage'
 import { LOCAL_FOURMIS_GC } from '@/lib/local-fourmis-gc'
 import { VILLES_FOURMIS_9293, LOCAL_FOURMIS_9293 } from '@/lib/villes-fourmis-92-93'
@@ -120,7 +121,7 @@ export const CONFIG_FOURMIS: VilleServiceConfig = {
   maj: '2026-11-06',
   certification: 'Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des insecticides professionnels.',
   autresTitre: 'Fourmis dans d\'autres villes',
-  local: { ...LOCAL_FOURMIS_94, ...LOCAL_FOURMIS_GC, ...LOCAL_FOURMIS_9293 },
+  local: { ...LOCAL_FOURMIS_94, ...LOCAL_FOURMIS_GC, ...LOCAL_FOURMIS_9293, ...local94c('fourmis') },
   localTitre: (a) => `Fourmis ${a} : d’où elles viennent et comment s’en débarrasser`,
   fiche: (v, vs) => ficheFourmis(v, vs),
 }
@@ -936,6 +937,8 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
   ], ["Guyancourt", "Voisins-le-Bretonneux", "Trappes", "Élancourt"],
   { q: "Des fourmis dans nos bureaux : intervenez-vous le soir ?", a: "Oui, le soir ou tôt le matin. Le gel appât ne dégage pas d'odeur et ne demande pas de libérer les locaux." }),
   ...VILLES_FOURMIS_9293.map((v) => ({ ...v, faq: [...v.faq, ...FAQ_COMMUNE(v.a)] })),
+  // ── Val-de-Marne, 9 petites communes, 12/12/2026 (lib/nouvelles-94-fourmis-souris.ts) ──
+  ...nouvelles94c('fourmis').map((n) => ({ ...vf(n.nom, n.a, n.slug, { code: '94', departement: 'Val-de-Marne', zoneHref: `/zones/val-de-marne/${n.slug}` }, n.contexte, n.proches, n.faq), faqPlus: n.faqPlus })),
 ]
 
 export function getVilleFourmis(slug: string) {

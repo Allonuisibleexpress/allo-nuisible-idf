@@ -6,6 +6,7 @@
 import type { Ville, VilleServiceConfig } from '@/components/VilleServicePage'
 import { LOCAL_SOURIS_GC } from '@/lib/local-souris-gc'
 import { LOCAL_SOURIS_94 } from '@/lib/local-souris-94'
+import { nouvelles94c, local94c } from '@/lib/nouvelles-94-fourmis-souris'
 import { LOCAL_LILAS, LILAS_D93, LILAS_PROCHES } from '@/lib/local-les-lilas'
 import { ficheSouris } from '@/lib/fiche-nuisible'
 import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
@@ -135,7 +136,7 @@ export const CONFIG_SOURIS: VilleServiceConfig = {
   maj: '2026-10-31',
   certification: 'Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des rodenticides professionnels.',
   autresTitre: 'Souris dans d\'autres villes',
-  local: { ...LOCAL_SOURIS_94, ...LOCAL_SOURIS_GC, 'les-lilas': LOCAL_LILAS.souris },
+  local: { ...LOCAL_SOURIS_94, ...LOCAL_SOURIS_GC, 'les-lilas': LOCAL_LILAS.souris, ...local94c('souris') },
   localTitre: (a, nom) => `Souris ${a} : ce qui est propre à ${nom}`,
 }
 
@@ -674,6 +675,8 @@ export const VILLES_SOURIS: VilleSouris[] = [
     'Nous repérons les accès, posons des pièges mécaniques ou des postes sécurisés et colmatons les trous. Le suivi est inclus, avec une garantie d’un an.',
   ], LILAS_PROCHES,
   { q: 'Les souris viennent-elles du fort de Romainville ?', a: 'Les espaces verts et les abords du fort, comme les parcs du plateau, abritent des rongeurs. Mais dans la plupart des cas, les souris d’une maison vivent déjà dans ses murs ou sa cave : il faut trouver leurs accès et les fermer.' }, LILAS_D93),
+  // ── Val-de-Marne, 9 petites communes, 12/12/2026 (lib/nouvelles-94-fourmis-souris.ts) ──
+  ...nouvelles94c('souris').map((n) => ({ ...ville(n.nom, n.a, n.slug, n.contexte, n.proches, n.faq), faqPlus: n.faqPlus })),
 ]
 
 export function getVilleSouris(slug: string) {
