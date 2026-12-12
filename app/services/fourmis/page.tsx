@@ -1,4 +1,5 @@
 import UrgenceNuisible from '@/components/UrgenceNuisible'
+import { PartenaireUrgencesFourmis } from '@/components/EncadrePartenaire'
 import ServiceFourmisClient from '@/components/ServiceFourmisClient'
 import { TarifsVille } from '@/components/VilleBlocs'
 import { PROFILS } from '@/lib/profils-ville'
@@ -11,5 +12,6 @@ export default function Page() {
   return <ServiceFourmisClient secteur={secteurService('/services/fourmis')} apres={<>
     <TarifsVille titre={questionPrix(OBJET_PRIX.fourmis, 'en Île-de-France')} prix={P.prix} objet={OBJET_PRIX.fourmis} lieu="en Île-de-France" intro={P.tarifsIntro} lignes={P.tarifs} note="Prix TTC. Garantie 1 an sur nos traitements, devis gratuit." />
     <UrgenceNuisible famille="fourmis" slug="service-fourmis" a="en Île-de-France" variante={0} />
+    <PartenaireUrgencesFourmis />
   </>} />
 }
