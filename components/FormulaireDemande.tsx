@@ -11,7 +11,7 @@ const NUMERO = '33768077219'
 export const NUISIBLES = ['Punaises de lit', 'Rats', 'Souris', 'Cafards ou blattes', 'Fourmis', 'Nid de guêpes ou de frelons', 'Chenilles processionnaires', 'Pigeons', 'Puces', 'Acariens', 'Anthrènes ou mites', 'Désinfection', 'Nettoyage Diogène', 'Je ne sais pas']
 const PAR_CHEMIN: [string, string][] = [['punaise', 'Punaises de lit'], ['cryog', 'Punaises de lit'], ['souris', 'Souris'], ['derat', 'Rats'], ['rongeur', 'Rats'], ['cafard', 'Cafards ou blattes'], ['fourmi', 'Fourmis'], ['frelon', 'Nid de guêpes ou de frelons'], ['guepe', 'Nid de guêpes ou de frelons'], ['chenille', 'Chenilles processionnaires'], ['pigeon', 'Pigeons'], ['puce', 'Puces'], ['acarien', 'Acariens'], ['anthren', 'Anthrènes ou mites'], ['mite', 'Anthrènes ou mites'], ['desinfect', 'Désinfection'], ['diogene', 'Nettoyage Diogène']]
 export const nuisibleDeLaPage = (chemin: string) => PAR_CHEMIN.find(([k]) => chemin.includes(k))?.[1] ?? ''
-const FAMILLES_VILLE = ['punaises-de-lit', 'deratisation', 'souris', 'cafards', 'fourmis', 'puces', 'acariens', 'anthrenes', 'chenilles-processionnaires', 'destruction-nid-frelon']
+const FAMILLES_VILLE = ['punaises-de-lit', 'deratisation', 'souris', 'cafards', 'fourmis', 'puces', 'acariens', 'anthrenes', 'chenilles-processionnaires', 'destruction-nid-frelon', 'destruction-nid-guepes']
 
 const joli = (s: string) => s.replace(/^paris-(\d+)$/, (_, n) => `Paris ${n}${n === '1' ? 'er' : 'e'}`).split('-').map((m) => (['sur', 'sous', 'le', 'la', 'les', 'de', 'des', 'en', 'aux'].includes(m) ? m : m.charAt(0).toUpperCase() + m.slice(1))).join('-').replace(/^Paris-/, 'Paris ')
 const champ = { background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)' }

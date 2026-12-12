@@ -1,4 +1,5 @@
 import UrgenceNuisible from '@/components/UrgenceNuisible'
+import ListeVillesGuepes from '@/components/ListeVillesGuepes'
 import ServiceGuepesFrelonsClient from '@/components/ServiceGuepesFrelonsClient'
 import { TarifsVille } from '@/components/VilleBlocs'
 import { PROFILS } from '@/lib/profils-ville'
@@ -12,5 +13,6 @@ export default function Page() {
   return <ServiceGuepesFrelonsClient secteur={secteurService('/services/guepes-frelons')} apres={<>
     <TarifsVille titre={questionPrix(O, 'en Île-de-France')} prix={P.prix} objet={O} lieu="en Île-de-France" intro={P.tarifsIntro} lignes={P.tarifs} note="Prix TTC. Garantie 3 mois sur la destruction des nids, devis gratuit." />
     <UrgenceNuisible famille="frelons" slug="service-frelons" a="en Île-de-France" variante={0} />
+    <ListeVillesGuepes />
   </>} />
 }

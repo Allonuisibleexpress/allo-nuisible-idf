@@ -119,7 +119,7 @@ const NOMS: Record<string, string> = {
   '/deratisation': 'Dératisation', '/punaises-de-lit': 'Punaises de lit', '/souris': 'Souris', '/cafards': 'Cafards',
   '/fourmis': 'Fourmis', '/puces': 'Puces', '/acariens': 'Acariens', '/anthrenes': 'Anthrènes',
   '/chenilles-processionnaires': 'Chenilles processionnaires', '/destruction-nid-frelon': 'Nid de guêpes et de frelons',
-  '/nettoyage-diogene': 'Nettoyage syndrome de Diogène',
+  '/nettoyage-diogene': 'Nettoyage syndrome de Diogène', '/destruction-nid-guepes': 'Nid de guêpes',
 }
 const DEP_PAGES = ['/deratisation', '/punaises-de-lit', '/souris', '/cafards', '/puces', '/destruction-nid-frelon']
 

@@ -22,7 +22,7 @@ export type ProfilVille = {
 
 const cpTxt = (cp: string) => (cp ? ` (${cp})` : '')
 
-export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'acariens' | 'frelons' | 'puces' | 'anthrenes', ProfilVille> = {
+export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'acariens' | 'frelons' | 'puces' | 'anthrenes' | 'guepes', ProfilVille> = {
   puces: {
     famille: 'puces', motCle: 'Puces', suffixes: [' : traitement dès 120 €, garanti 1 an', ' : traitement dès 120 €, 7j/7', ' : traitement dès 120 €', ' : traitement 7j/7', ' : traitement', ''],
     heroTitre: 'Traitement contre les puces', prix: '120 €', prixNum: '120',
@@ -230,6 +230,33 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
     tarifs: [
       { label: 'Nid accessible', prix: 'dès 89 €', detail: 'Jusqu’à 5 m environ : auvent, cabanon, haie' },
       { label: 'Nid en hauteur', prix: 'dès 149 €', detail: 'Perche télescopique' },
+      { label: 'Nid difficile d’accès', prix: 'dès 199 €', detail: 'Toiture, combles, cheminée. Nacelle : sur devis' },
+    ],
+  },
+  // 12/12/2026 : pages « nid de guêpes + ville » (lib/villes-guepes.ts, lib/refonte-guepes.ts)
+  guepes: {
+    famille: 'guepes', motCle: 'Destruction nid de guêpes', suffixes: [' : 7j/7', ''],
+    heroTitre: 'Destruction de nid de guêpes', prix: '89 €', prixNum: '89',
+    prixNote: 'Nid accessible. Perche dès 149 €, toiture dès 199 €.', offre: 'nid de guêpes accessible',
+    description: (a, cp) => `Destruction de nid de guêpes ${a}${cpTxt(cp)} : coffre de volet roulant, toiture, mur ou sol. Traitement par l’entrée du nid, garantie 3 mois. Dès 89 € TTC.`,
+    accroches: [
+      'Des guêpes qui entrent toutes au même endroit d’un mur, d’un volet ou de la pelouse : il y a un nid. N’y touchez pas, nous le traitons par son entrée.',
+      'Nid de guêpes dans un coffre de volet roulant ? Ne manœuvrez plus le volet et ne bouchez pas la fente : le technicien traite le nid sans ouvrir la trappe.',
+      'Guêpe commune, guêpe germanique ou poliste : un technicien certifié identifie l’espèce et détruit le nid en tenue intégrale, 7j/7.',
+      'En fin d’été, une colonie de guêpes compte des centaines d’ouvrières et défend son nid au moindre choc : faites-le traiter sans attendre.',
+    ],
+    etapesTitre: (a) => `Comment nous détruisons un nid de guêpes ${a}`,
+    etapes: [
+      ['Appel ou photo|Une photo du nid ou du point d’allées et venues suffit en général pour identifier l’espèce et fixer le prix.', 'Devis gratuit|Emplacement et hauteur du nid : vous avez le tarif avant notre venue.'],
+      ['Repérage de l’entrée|Le technicien suit la trajectoire des guêpes jusqu’à l’entrée du nid, visible ou cachée dans le bâti.', 'Sécurisation|Fenêtres fermées côté pièce, enfants et animaux à l’intérieur, tenue de protection intégrale.'],
+      ['Traitement par l’entrée|Le produit est injecté directement dans l’entrée du nid, à la perche télescopique si besoin.', 'Destruction du nid|Le nid est traité sans percer l’enveloppe : la colonie est neutralisée en quelques heures.'],
+      ['Conseils|Les guêpes encore dehors rentrent au nid et sont touchées. Nous vous disons quand l’activité doit cesser.', 'Après l’intervention|Consignes pour les heures qui suivent, retrait du nid quand il est accessible.'],
+    ],
+    tarifsObjet: 'une destruction de nid de guêpes',
+    tarifsIntro: 'Le prix dépend de l’emplacement et de la hauteur du nid. Devis gratuit, tarif fixé avant l’intervention.',
+    tarifs: [
+      { label: 'Nid accessible', prix: 'dès 89 €', detail: 'Haie, abri de jardin, sol, volet au rez-de-chaussée' },
+      { label: 'Nid en hauteur', prix: 'dès 149 €', detail: 'Perche télescopique : avant-toit, coffre de volet à l’étage' },
       { label: 'Nid difficile d’accès', prix: 'dès 199 €', detail: 'Toiture, combles, cheminée. Nacelle : sur devis' },
     ],
   },

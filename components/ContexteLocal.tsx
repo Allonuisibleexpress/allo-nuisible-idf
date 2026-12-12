@@ -7,7 +7,7 @@ import { DONNEES_LOCALES, type DonneesLocales } from '@/lib/donnees-locales'
 
 const ACCENT = '#E8441A'
 
-export type ServiceLocal = 'deratisation' | 'punaises' | 'cafards' | 'souris' | 'chenilles' | 'acariens' | 'fourmis' | 'frelons' | 'puces' | 'anthrenes' | 'commune'
+export type ServiceLocal = 'deratisation' | 'punaises' | 'cafards' | 'souris' | 'chenilles' | 'acariens' | 'fourmis' | 'frelons' | 'puces' | 'anthrenes' | 'guepes' | 'commune'
 
 const nf = (n: number) => n.toLocaleString('fr-FR')
 // Choix déterministe d'une variante de phrase, différent d'une ville et d'un service à l'autre
@@ -303,6 +303,7 @@ const TITRES: Record<ServiceLocal, (a: string) => string> = {
   puces: (a) => `Traitement des puces ${a}`,
   anthrenes: (a) => `Traitement des anthrènes ${a}`,
   frelons: (a) => `Destruction de nid de frelons et de guêpes ${a}`,
+  guepes: (a) => `Destruction de nid de guêpes ${a}`,
   commune: (a) => `Nos traitements ${a}`,
 }
 

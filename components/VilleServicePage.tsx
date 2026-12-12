@@ -17,6 +17,7 @@ import type { ServiceLocal } from '@/components/ContexteLocal'
 import AvisGoogle from '@/components/AvisGoogle'
 import { avisVille } from '@/lib/avis-google'
 import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
+import { VILLES_GUEPES } from '@/lib/villes-guepes'
 import { SITE_URL, pageMetadata } from '@/lib/seo'
 import { HeroVille, EtapesVille, TarifsVille, AutresServicesVille, titreGoogle, descriptionCourte, phraseDistance, schemaPrestataire, schemaOffre } from '@/components/VilleBlocs'
 import AvisDefilants from '@/components/AvisDefilants'
@@ -51,13 +52,13 @@ const ACCENT = '#E8441A'
 const PHONE = '07 68 07 72 19'
 const PHONE_HREF = 'tel:+33768077219'
 // Prix de départ affichés en gros (alignés sur /tarifs)
-const PRIX_DEPART: Partial<Record<ServiceLocal, string>> = { puces: '120 €', cafards: '120 €', souris: '120 €', fourmis: '120 €', acariens: '120 €', anthrenes: '120 €', chenilles: '89 €', frelons: '89 €' }
+const PRIX_DEPART: Partial<Record<ServiceLocal, string>> = { puces: '120 €', cafards: '120 €', souris: '120 €', fourmis: '120 €', acariens: '120 €', anthrenes: '120 €', chenilles: '89 €', frelons: '89 €', guepes: '89 €' }
 // Mot-clé du bandeau « devis gratuit » selon le service
-const MOT_DEVIS: Record<ServiceLocal, string> = { puces: 'traitement des puces', frelons: 'destruction de nid de frelons', fourmis: 'traitement des fourmis', cafards: 'traitement des cafards', souris: 'traitement contre les souris', chenilles: 'chenilles processionnaires', acariens: 'traitement des acariens', anthrenes: 'traitement des anthrènes', punaises: 'punaises de lit', deratisation: 'dératisation', commune: 'nuisibles' }
+const MOT_DEVIS: Record<ServiceLocal, string> = { puces: 'traitement des puces', frelons: 'destruction de nid de frelons', guepes: 'destruction de nid de guêpes', fourmis: 'traitement des fourmis', cafards: 'traitement des cafards', souris: 'traitement contre les souris', chenilles: 'chenilles processionnaires', acariens: 'traitement des acariens', anthrenes: 'traitement des anthrènes', punaises: 'punaises de lit', deratisation: 'dératisation', commune: 'nuisibles' }
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 // Angle du texte local (components/ContexteLocal) selon la page service de la famille
-const serviceLocal = (href: string): ServiceLocal =>
-  href.includes('puces') ? 'puces' : href.includes('anthrenes') ? 'anthrenes' : href.includes('fourmis') ? 'fourmis' : href.includes('guepes-frelons') ? 'frelons' : href.includes('cafards') ? 'cafards' : href.includes('rongeurs') || href.includes('deratisation') ? 'souris' : href.includes('chenilles') ? 'chenilles' : 'acariens'
+const serviceLocal = (href: string, base?: string): ServiceLocal =>
+  base === '/destruction-nid-guepes' ? 'guepes' : href.includes('puces') ? 'puces' : href.includes('anthrenes') ? 'anthrenes' : href.includes('fourmis') ? 'fourmis' : href.includes('guepes-frelons') ? 'frelons' : href.includes('cafards') ? 'cafards' : href.includes('rongeurs') || href.includes('deratisation') ? 'souris' : href.includes('chenilles') ? 'chenilles' : 'acariens'
 
 export type Ville = {
   slug: string
@@ -118,7 +119,7 @@ export type VilleServiceConfig = {
 
 // Titre et description Google d'une page nuisible + ville (modèle du 09/11/2026)
 export function metaVille(v: Ville, c: VilleServiceConfig) {
-  const p = PROFILS[serviceLocal(c.pilier.href) as keyof typeof PROFILS]
+  const p = PROFILS[serviceLocal(c.pilier.href, c.basePath) as keyof typeof PROFILS]
   const title = titreGoogle(p.motCle, v.nom, v.slug, p.suffixes)
   return pageMetadata({ title, description: descriptionCourte(p.description(v.a, codePostal(v.slug))), path: `${c.basePath}/${v.slug}` })
 }
@@ -162,13 +163,13 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
     'Le choix dépend du lieu, de l\'ampleur de l\'infestation et de la présence d\'enfants ou d\'animaux.',
     'Deux exemples de dispositifs que nous utilisons, toujours associés à la fermeture des accès.',
   ][rang % 3]
-  const sl = serviceLocal(c.pilier.href)
+  const sl = serviceLocal(c.pilier.href, c.basePath)
   const profil = PROFILS[sl as keyof typeof PROFILS]
   const avisLocaux = sl === 'souris' || sl === 'cafards' ? avisVille(sl, v.slug) : []
   // FAQ : la question propre à la ville, puis 2 questions générales en rotation
   const generales = v.faq.slice(1)
   const d = rang % Math.max(1, generales.length)
-  const profilFaq = PROFILS[serviceLocal(c.pilier.href) as keyof typeof PROFILS]
+  const profilFaq = PROFILS[serviceLocal(c.pilier.href, c.basePath) as keyof typeof PROFILS]
   // Variante déterministe selon la ville (k) et la position (i)
   const hv = v.slug.split('').reduce((h, ch) => (h * 33 + ch.charCodeAt(0)) >>> 0, 7)
   const pick = <T,>(l: T[], i: number) => l[melange((hv ^ Math.imul(i + 3, 0x9e3779b1)) >>> 0) % l.length]
@@ -280,19 +281,30 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
           </div>
         </section>
 
-        <ContexteLocal slug={v.slug} service={serviceLocal(c.pilier.href)} a={v.a} />
+        <ContexteLocal slug={v.slug} service={serviceLocal(c.pilier.href, c.basePath)} a={v.a} />
         <PhotoNuisibleVille basePath={c.basePath} a={v.a} />
         <LocalVille slug={v.slug} base={c.basePath} nom={v.nom} titre={c.localTitre ? c.localTitre(v.a, v.nom) : `${c.titre} ${v.a} : ce qui est propre à ${v.nom}`} paras={[...(c.local?.[v.slug] ?? []), ...(LOCAL_POLE_FAMILLES[c.basePath]?.[v.slug] ?? []), ...(c.fiche && (c.local?.[v.slug]?.length ?? 0) < 10 ? c.fiche(v, autres) : [])]} />
         </>)}
         {sl === 'puces' && <PucesBloc1 slug={v.slug} a={v.a} nom={v.nom} />}
 
+        {/* 12/12/2026 : guêpes et frelons ont chacun leur page ; chaque page renvoie vers l'autre dans la même ville */}
+        {c.basePath === '/destruction-nid-frelon' && VILLES_GUEPES.some((x) => x.slug === v.slug) && (
+          <p className="max-w-4xl mx-auto px-4 mb-10 text-sm text-white/60 text-center">
+            Un nid de guêpes plutôt (coffre de volet roulant, tuiles, trou de mur, pelouse) ? Voir notre page <a href={`/destruction-nid-guepes/${v.slug}`} className="underline font-bold" style={{ color: '#F0562A' }}>destruction de nid de guêpes {v.a}</a>.
+          </p>
+        )}
+        {c.basePath === '/destruction-nid-guepes' && (
+          <p className="max-w-4xl mx-auto px-4 mb-10 text-sm text-white/60 text-center">
+            Des frelons plutôt que des guêpes (nid en boule dans un arbre, gros insectes à tête orange ou à pattes jaunes) ? Voir notre page <a href={`/destruction-nid-frelon/${v.slug}`} className="underline font-bold" style={{ color: '#F0562A' }}>destruction de nid de frelons {v.a}</a>.
+          </p>
+        )}
         {/* Rats aussi ? page dératisation de la même ville */}
         {VILLES_DERATISATION.some((x) => x.slug === v.slug) && (
           <p className="max-w-4xl mx-auto px-4 -mt-6 mb-10 text-sm text-white/60 text-center">
-            {serviceLocal(c.pilier.href) === 'souris' ? 'Des rats plutôt que des souris ?' : `Des rats ou des souris ${v.a} aussi ?`} Voir notre page <a href={`/deratisation/${v.slug}`} className="underline font-bold" style={{ color: '#F0562A' }}>dératisation {v.a}</a>, rats et souris dès 120 €.
+            {serviceLocal(c.pilier.href, c.basePath) === 'souris' ? 'Des rats plutôt que des souris ?' : `Des rats ou des souris ${v.a} aussi ?`} Voir notre page <a href={`/deratisation/${v.slug}`} className="underline font-bold" style={{ color: '#F0562A' }}>dératisation {v.a}</a>, rats et souris dès 120 €.
           </p>
         )}
-        {serviceLocal(c.pilier.href) === 'souris' && VILLES_PUCES.some((x) => x.slug === v.slug) && (
+        {serviceLocal(c.pilier.href, c.basePath) === 'souris' && VILLES_PUCES.some((x) => x.slug === v.slug) && (
           <p className="max-w-4xl mx-auto px-4 -mt-6 mb-10 text-sm text-white/60 text-center">
             Les souris transportent des puces : si vous êtes piqué, voir aussi notre page <a href={`/puces/${v.slug}`} className="underline font-bold" style={{ color: '#F0562A' }}>puces {v.a}</a>.
           </p>
@@ -522,7 +534,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
           <section className="py-10 px-4" style={{ background: '#080808' }}>
             <p className="max-w-3xl mx-auto text-center text-white/75 leading-relaxed">{enrichi(r.blocs.mairieNote)}</p>
           </section>
-        ) : <ContactMairie slug={v.slug} service={serviceLocal(c.pilier.href)} a={v.a} />}
+        ) : <ContactMairie slug={v.slug} service={serviceLocal(c.pilier.href, c.basePath)} a={v.a} />}
 
         {/* ── FAQ ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#111' }}>

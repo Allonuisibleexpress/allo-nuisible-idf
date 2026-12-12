@@ -13,6 +13,7 @@ import { VILLES_CAFARDS } from '@/lib/villes-cafards'
 import { VILLES_SOURIS } from '@/lib/villes-souris'
 import { VILLES_FOURMIS } from '@/lib/villes-fourmis'
 import { VILLES_FRELONS, frelonsIndexee } from '@/lib/villes-frelons'
+import { VILLES_GUEPES } from '@/lib/villes-guepes'
 import { VILLES_DIOGENE } from '@/lib/villes-diogene'
 import { VILLES_CHENILLES } from '@/lib/villes-chenilles'
 import { VILLES_ACARIENS } from '@/lib/villes-acariens'
@@ -65,7 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),
-    ...[...VILLES_CAFARDS.map((v) => `/cafards/${v.slug}`), ...VILLES_SOURIS.map((v) => `/souris/${v.slug}`), ...VILLES_FOURMIS.map((v) => `/fourmis/${v.slug}`), '/fourmis', ...VILLES_CHENILLES.map((v) => `/chenilles-processionnaires/${v.slug}`), ...VILLES_ACARIENS.map((v) => `/acariens/${v.slug}`), ...VILLES_ANTHRENES.map((v) => `/anthrenes/${v.slug}`), ...VILLES_PUCES.map((v) => `/puces/${v.slug}`), ...VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)).map((v) => `/destruction-nid-frelon/${v.slug}`), ...VILLES_DIOGENE.map((v) => `/nettoyage-diogene/${v.slug}`)].map((p) => ({
+    ...[...VILLES_CAFARDS.map((v) => `/cafards/${v.slug}`), ...VILLES_SOURIS.map((v) => `/souris/${v.slug}`), ...VILLES_FOURMIS.map((v) => `/fourmis/${v.slug}`), '/fourmis', ...VILLES_CHENILLES.map((v) => `/chenilles-processionnaires/${v.slug}`), ...VILLES_ACARIENS.map((v) => `/acariens/${v.slug}`), ...VILLES_ANTHRENES.map((v) => `/anthrenes/${v.slug}`), ...VILLES_GUEPES.map((v) => `/destruction-nid-guepes/${v.slug}`), ...VILLES_PUCES.map((v) => `/puces/${v.slug}`), ...VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)).map((v) => `/destruction-nid-frelon/${v.slug}`), ...VILLES_DIOGENE.map((v) => `/nettoyage-diogene/${v.slug}`)].map((p) => ({
       url: `${BASE}${p}`,
       changeFrequency: 'monthly' as const,
       priority: 0.8,

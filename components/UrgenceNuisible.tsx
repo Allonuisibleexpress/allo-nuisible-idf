@@ -114,7 +114,7 @@ const maj = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 
 export const familleDepuisBase = (base: string): FamilleUrgence | null => ({
-  '/punaises-de-lit': 'punaises', '/cafards': 'cafards', '/souris': 'souris', '/destruction-nid-frelon': 'frelons', '/fourmis': 'fourmis',
+  '/punaises-de-lit': 'punaises', '/cafards': 'cafards', '/souris': 'souris', '/destruction-nid-frelon': 'frelons', '/destruction-nid-guepes': 'frelons', '/fourmis': 'fourmis',
   '/puces': 'puces', '/acariens': 'acariens', '/anthrenes': 'anthrenes', '/chenilles-processionnaires': 'chenilles',
 } as Record<string, FamilleUrgence>)[base] ?? null
 

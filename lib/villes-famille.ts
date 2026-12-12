@@ -10,6 +10,7 @@ import { VILLES_ACARIENS } from './villes-acariens'
 import { VILLES_CHENILLES } from './villes-chenilles'
 import { VILLES_ANTHRENES } from './villes-anthrenes'
 import { VILLES_DIOGENE } from './villes-diogene'
+import { VILLES_GUEPES } from './villes-guepes'
 import { VILLES_FRELONS, frelonsIndexee } from './villes-frelons'
 import { CENTRES } from './centres-villes'
 import { POLE } from './pole-saint-maurice'
@@ -31,6 +32,7 @@ export const VILLES_PAR_SERVICE: Record<string, V[]> = {
   '/anthrenes': simple(VILLES_ANTHRENES as any),
   '/destruction-nid-frelon': simple(VILLES_FRELONS as any).filter((v) => frelonsIndexee(v.slug)),
   '/nettoyage-diogene': simple(VILLES_DIOGENE as any),
+  '/destruction-nid-guepes': simple(VILLES_GUEPES as any),
 }
 
 function km(a: string, b: string) {

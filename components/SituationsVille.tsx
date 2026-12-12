@@ -12,7 +12,7 @@ const h = (s: string) => s.split('').reduce((a, c) => (a * 31 + c.charCodeAt(0))
 
 type Situation = { t: (a: string) => string; x: string; lien?: { href: string; label: string } }
 
-const SITUATIONS: Record<FamilleVille, { titre: (a: string) => string; liste: Situation[] }> = {
+const SITUATIONS: Record<Exclude<FamilleVille, 'guepes'>, { titre: (a: string) => string; liste: Situation[] }> = {
   souris: {
     titre: (a) => `Souris ${a} : les situations que nous traitons le plus`,
     liste: [
@@ -135,7 +135,7 @@ const SITUATIONS: Record<FamilleVille, { titre: (a: string) => string; liste: Si
 }
 
 export default function SituationsVille({ famille, slug, a }: { famille: FamilleVille; slug: string; a: string }) {
-  const d = SITUATIONS[famille]
+  const d = SITUATIONS[famille === 'guepes' ? 'frelons' : famille]
   const k = h(slug + famille)
   const n = d.liste.length
   // Mélange propre à chaque ville (et non 4 situations consécutives) : deux villes partagent rarement les mêmes cas

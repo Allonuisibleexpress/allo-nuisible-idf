@@ -21,7 +21,7 @@ const LOCATAIRE = [
   'Si vous louez, votre propriétaire doit vous fournir un logement sans infestation de nuisibles ni de parasites (article 6 de la loi du 6 juillet 1989). Informez-le par écrit, photos à l’appui.',
 ]
 
-const TEXTES: Record<ServiceLocal, Texte> = {
+const TEXTES: Record<Exclude<ServiceLocal, 'guepes'>, Texte> = {
   punaises: {
     nuisible: 'punaises de lit',
     points: (a) => [
@@ -156,7 +156,7 @@ const TEXTES: Record<ServiceLocal, Texte> = {
 export default function ContactMairie({ slug, service, a }: { slug: string; service: ServiceLocal; a: string }) {
   const m = MAIRIES[slug]
   if (!m) return null
-  const t = TEXTES[service]
+  const t = TEXTES[service === 'guepes' ? 'frelons' : service]
   const titre = pick(slug + service, [
     `Un problème de ${t.nuisible} ${a} ? N’hésitez pas à contacter votre mairie`,
     `${t.nuisible.charAt(0).toUpperCase() + t.nuisible.slice(1)} ${a} : pensez aussi à votre mairie`,

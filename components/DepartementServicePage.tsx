@@ -31,6 +31,7 @@ import { VILLES_PUCES } from '@/lib/villes-puces'
 
 import CryoPunaisesLien from '@/components/CryoPunaisesLien'
 import { PartenaireExpressPunaises } from '@/components/EncadrePartenaire'
+import ListeVillesGuepes from '@/components/ListeVillesGuepes'
 import CryoParis16Lien from '@/components/CryoParis16Lien'
 // 26/11/2026 : pages dératisation + département refaites dans le style des pages ville refondues
 import { refonteDeratDep, accrocheVilleDerat } from '@/lib/refonte-deratisation-departements'
@@ -455,6 +456,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {s === 'punaises' && <CyclePunaises a={dep.dans} titre={`Punaises de lit ${dep.dans} : les 7 stades à reconnaître`} />}
         {s === 'punaises' && <CryoPunaisesLien a={dep.dans} />}
         {s === 'punaises' && d === 'paris' && <PartenaireExpressPunaises />}
+        {s === 'frelons' && <ListeVillesGuepes code={dep.code} dans={dep.dans} />}
         {s === 'punaises' && (d === 'paris' || d === 'hauts-de-seine') && <CryoParis16Lien a={dep.dans} />}
         {rd && ctx ? (
           <>

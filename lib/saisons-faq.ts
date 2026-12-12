@@ -57,6 +57,11 @@ export const SAISONS_FAQ: Record<FamilleVille, { q: string; a: string }[]> = {
     { q: 'Y a-t-il une saison pour faire un nettoyage Diogène ?', a: 'Non, nous intervenons toute l’année. En été, la chaleur aggrave les odeurs et l’activité des insectes ; en hiver, les rongeurs cherchent l’abri des logements encombrés. Mieux vaut ne pas attendre.' },
     { q: 'Les nuisibles sont-ils plus actifs en été dans un logement encombré ?', a: 'Les insectes comme les cafards et les mouches se développent plus vite avec la chaleur. Les rats et les souris, eux, sont présents toute l’année.' },
   ],
+  // 12/12/2026 : pages « nid de guêpes + ville »
+  guepes: [
+    { q: 'À quelle saison trouve-t-on des nids de guêpes ?', a: 'Une reine seule fonde le nid au printemps, en avril ou en mai. Il grossit tout l’été et atteint sa taille maximale en fin d’été, quand les guêpes deviennent les plus agressives. La colonie meurt à l’automne et le nid vide n’est jamais réutilisé.' },
+    { q: 'Pourquoi les guêpes sont-elles plus agressives en septembre ?', a: 'En fin de saison, la colonie est à son maximum et il reste moins de larves à nourrir : les ouvrières cherchent du sucre et défendent le nid plus vivement. Un nid dérangé à ce moment réagit bien plus fort qu’en mai.' },
+  ],
 }
 
 // Une question « saison » pour une page ville, choisie selon la ville

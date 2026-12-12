@@ -1,7 +1,7 @@
 // Pôle « autour de Saint-Maurice » (18/11/2026, demande de l'utilisateur : maillage renforcé sur les villes à moins de 5 km
 // de la base, plus Villejuif). Liste des pages qui existent réellement (relevée sur le sitemap du 18/11/2026).
 // Toute nouvelle page dans ces villes doit être ajoutée ici pour entrer dans le maillage.
-export type Famille = 'punaises-de-lit' | 'deratisation' | 'souris' | 'cafards' | 'fourmis' | 'puces' | 'acariens' | 'destruction-nid-frelon' | 'chenilles-processionnaires' | 'anthrenes' | 'zones'
+export type Famille = 'punaises-de-lit' | 'deratisation' | 'souris' | 'cafards' | 'fourmis' | 'puces' | 'acariens' | 'destruction-nid-frelon' | 'chenilles-processionnaires' | 'anthrenes' | 'destruction-nid-guepes' | 'zones'
 
 export const FAMILLES: Record<Famille, string> = {
   'punaises-de-lit': 'Punaises de lit',
@@ -12,6 +12,7 @@ export const FAMILLES: Record<Famille, string> = {
   puces: 'Puces',
   acariens: 'Acariens',
   'destruction-nid-frelon': 'Nid de frelons',
+  'destruction-nid-guepes': 'Nid de guêpes',
   'chenilles-processionnaires': 'Chenilles processionnaires',
   anthrenes: 'Anthrènes',
   zones: 'Tous nos services',
