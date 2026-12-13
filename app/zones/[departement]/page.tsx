@@ -10,7 +10,7 @@ import { pageMetadata } from '@/lib/seo'
 import { DEPARTEMENTS_IDF, SERVICES, getDepartement, type ServiceSlug } from '@/lib/departements'
 import { COMMUNES_94 } from '@/lib/communes94'
 import { DEPARTEMENTS_APPROFONDI } from '@/lib/departements-approfondi'
-import { SERVICES_DEP, DEPS, estDep, type ServiceDep } from '@/lib/departements-services'
+import { SERVICES_DEP, DEPS, estDep, pageDepExiste, type ServiceDep } from '@/lib/departements-services'
 import { villesDuDepartement } from '@/lib/services-ville'
 import ZonesNuisibles from '@/components/ZonesNuisibles'
 import { CONTENU_ZONES } from '@/lib/zones-departements-contenu'
@@ -38,7 +38,7 @@ export default function DepartementPage({ params }: { params: { departement: str
 
   const autres = DEPARTEMENTS_IDF.filter((x) => x.slug !== d.slug)
   const approfondi = DEPARTEMENTS_APPROFONDI[d.slug] ?? []
-  const pagesDep = estDep(d.slug) ? (Object.keys(SERVICES_DEP) as ServiceDep[]).map((s) => ({ href: `${SERVICES_DEP[s].base}/${d.slug}`, label: `${SERVICES_DEP[s].label} ${DEPS[d.slug as keyof typeof DEPS].dans}` })) : []
+  const pagesDep = estDep(d.slug) ? (Object.keys(SERVICES_DEP) as ServiceDep[]).filter((s) => pageDepExiste(s, d.slug as keyof typeof DEPS)).map((s) => ({ href: `${SERVICES_DEP[s].base}/${d.slug}`, label: `${SERVICES_DEP[s].label} ${DEPS[d.slug as keyof typeof DEPS].dans}` })) : []
   const villesPages = d.slug === 'val-de-marne' ? [] : villesDuDepartement(d.code)
 
   return (

@@ -18,7 +18,8 @@ import { VILLES_DIOGENE } from '@/lib/villes-diogene'
 import { VILLES_CHENILLES } from '@/lib/villes-chenilles'
 import { VILLES_ACARIENS } from '@/lib/villes-acariens'
 import { VILLES_ANTHRENES } from '@/lib/villes-anthrenes'
-import { SERVICES_DEP, DEP_SLUGS } from '@/lib/departements-services'
+import { SERVICES_DEP, depsDuService, type ServiceDep } from '@/lib/departements-services'
+import { refonteGuepesDep } from '@/lib/refonte-guepes-departements'
 import { VILLES_PUCES } from '@/lib/villes-puces'
 
 const BASE = 'https://allonuisibleidf.fr'
@@ -72,7 +73,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
     // Pages service + département (/deratisation/val-de-marne…)
-    ...(Object.values(SERVICES_DEP).flatMap((s) => DEP_SLUGS.map((d) => `${s.base}/${d}`))).map((p) => ({
+    ...((Object.keys(SERVICES_DEP) as ServiceDep[]).flatMap((k) => depsDuService(k).filter((d) => k !== 'guepes' || refonteGuepesDep(d)).map((d) => `${SERVICES_DEP[k].base}/${d}`))).map((p) => ({
       url: `${BASE}${p}`,
       ...(p.startsWith('/deratisation/') && REFONTE_DERAT_DEP[p.split('/')[2] as keyof typeof REFONTE_DERAT_DEP] ? { lastModified: new Date(REFONTE_DERAT_DEP[p.split('/')[2] as keyof typeof REFONTE_DERAT_DEP]!.maj) } : {}),
       changeFrequency: 'monthly' as const,

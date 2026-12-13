@@ -1,7 +1,7 @@
 // Pages « service + département » pour l'Essonne, les Yvelines et la Seine-et-Marne (11/11/2026).
 // Contenu propre à chaque combinaison. Populations et nombre de communes : geo.api.gouv.fr (Insee).
 // Pas de chiffre inventé, pas de tiret long, pas de « naturel », « écologique », « sans danger ».
-import type { Contenu, ServiceDep } from './departements-services'
+import type { Contenu, ServiceDepBase as ServiceDep } from './departements-services'
 
 export type DepGC = 'essonne' | 'yvelines' | 'seine-et-marne'
 

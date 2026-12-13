@@ -5,7 +5,7 @@ import Footer from '@/components/Footer'
 import { pageMetadata } from '@/lib/seo'
 import { DEPARTEMENTS_IDF } from '@/lib/departements'
 import { premierePhrase } from '@/lib/maillage'
-import { SERVICES_DEP, DEPS, DEP_SLUGS, type ServiceDep } from '@/lib/departements-services'
+import { SERVICES_DEP, DEPS, DEP_SLUGS, pageDepExiste, type ServiceDep } from '@/lib/departements-services'
 import { villesDuDepartement } from '@/lib/services-ville'
 
 const ACCENT = '#E8441A'
@@ -75,7 +75,7 @@ export default function ZonesPage() {
                   <p className="text-white font-black mb-1">{DEPS[dep].nom} <span style={{ color: '#F0562A' }}>({DEPS[dep].code})</span></p>
                   <p className="text-white/60 text-xs mb-3">{villesDuDepartement(DEPS[dep].code).length} {dep === 'paris' ? 'arrondissements' : 'villes'} avec des pages dédiées</p>
                   <ul className="space-y-1.5">
-                    {(Object.keys(SERVICES_DEP) as ServiceDep[]).map((sv) => (
+                    {(Object.keys(SERVICES_DEP) as ServiceDep[]).filter((sv) => pageDepExiste(sv, dep)).map((sv) => (
                       <li key={sv}><a href={`${SERVICES_DEP[sv].base}/${dep}`} className="text-sm text-white/75 hover:text-white inline-flex items-center gap-1.5">
                         <ArrowRight className="w-3.5 h-3.5" style={{ color: '#F0562A' }} />{SERVICES_DEP[sv].label} {DEPS[dep].dans}
                       </a></li>

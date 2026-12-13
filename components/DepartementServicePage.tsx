@@ -13,7 +13,7 @@ import AvisDefilants from '@/components/AvisDefilants'
 import SituationsVille from '@/components/SituationsVille'
 import { EtapesVille, TarifsVille, WHATSAPP, schemaPrestataire, schemaOffre } from '@/components/VilleBlocs'
 import { NOTE_GOOGLE, FICHE_GOOGLE_URL } from '@/lib/avis-google'
-import { DEPS, SERVICES_DEP, DEP_SLUGS, type DepSlug, type ServiceDep } from '@/lib/departements-services'
+import { DEPS, SERVICES_DEP, DEP_SLUGS, pageDepExiste, type DepSlug, type ServiceDep } from '@/lib/departements-services'
 import { codePostal } from '@/lib/codes-postaux'
 import { REPERES } from '@/lib/reperes-villes'
 import { pageMetadata, SITE_URL } from '@/lib/seo'
@@ -27,6 +27,8 @@ import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
 import { VILLES_SOURIS } from '@/lib/villes-souris'
 import { VILLES_CAFARDS } from '@/lib/villes-cafards'
 import { VILLES_FRELONS, frelonsIndexee } from '@/lib/villes-frelons'
+import { VILLES_GUEPES } from '@/lib/villes-guepes'
+import { refonteGuepesDep } from '@/lib/refonte-guepes-departements'
 import { VILLES_PUCES } from '@/lib/villes-puces'
 
 import CryoPunaisesLien from '@/components/CryoPunaisesLien'
@@ -57,6 +59,7 @@ const nf = (n: number) => n.toLocaleString('fr-FR')
 const NUISIBLES: Record<ServiceDep, string[]> = {
   deratisation: ['rat', 'souris'], souris: ['souris', 'rat'], punaises: ['punaise-de-lit', 'puce'],
   cafards: ['blatte-germanique', 'blatte-orientale'], frelons: ['frelon-asiatique', 'frelon-europeen', 'guepe'], puces: ['puce', 'acarien'],
+  guepes: ['guepe', 'frelon-europeen'],
 }
 // Vraies photos de chantier (celles des pages services), par nuisible
 const CHANTIERS: Record<ServiceDep, PhotoKey[]> = {
@@ -66,6 +69,7 @@ const CHANTIERS: Record<ServiceDep, PhotoKey[]> = {
   cafards: ['cafardsSol', 'cafardsTiroir', 'cafardsTiroir2', 'cafardsMeuble'],
   frelons: ['frelonsPerche', 'frelonsArbre', 'nidGuepes', 'toit'],
   puces: [],
+  guepes: ['nidGuepes', 'toit', 'frelonsPerche'],
 }
 
 // À quelle saison ? (connaissances courantes, sans chiffre)
@@ -95,6 +99,7 @@ const SAISONS: Record<ServiceDep, (dans: string) => { t: string; x: string }[]> 
     { t: 'Retour de vacances', x: 'Des adultes attendaient dans leurs cocons et sortent à votre retour.' },
     { t: 'Toute l’année', x: 'En logement chauffé, les puces se développent en toute saison.' },
   ],
+  guepes: (dans) => SAISONS.frelons(dans),
   frelons: (dans) => [
     { t: 'Printemps', x: `Une reine seule fonde un petit nid ${dans}, souvent abrité : c’est le moment le plus simple pour le détruire.` },
     { t: 'Fin d’été', x: 'La colonie est à son maximum : nids volumineux et insectes plus agressifs.' },
@@ -116,9 +121,10 @@ const VARIANTES: Record<ServiceDep, (nom: string, code: string, dans: string) =>
     { t: `Cryogénie punaises de lit ${code}`, x: 'La neige carbonique tue les punaises et leurs œufs au contact, sans insecticide : idéal avec enfants ou animaux.' },
     { t: `Désinsectisation punaises de lit ${dans}`, x: 'Logements, hôtels, foyers, locations meublées : nous traitons chaque pièce touchée.' },
   ],
+  guepes: (nom, code, dans) => VARIANTES.frelons(nom, code, dans),
   frelons: (nom, code, dans) => [
     { t: `Destruction nid de frelon asiatique ${code}`, x: `Nid haut perché ou caché dans une haie : notre perche télescopique le traite à distance, ${dans}.` },
-    { t: `Nid de guêpes ${code} : destruction rapide`, x: 'Sous une tuile, dans un volet roulant ou au jardin : intervention souvent le jour même.' },
+    { t: `Nid de guêpes ${code} : destruction rapide`, x: 'Sous une tuile, dans un volet roulant ou au jardin : intervention en général en moins d’une heure.' },
     { t: `Entreprise de destruction de nids ${nom}`, x: 'Techniciens certifiés, tenue de protection intégrale, prix annoncé avant l’intervention.' },
     { t: `Frelons ${code} : que faire en attendant ?`, x: 'Ne vous approchez pas du nid, ne le bouchez pas, gardez enfants et animaux à l’intérieur, puis appelez-nous.' },
   ],
@@ -144,7 +150,7 @@ const VARIANTES: Record<ServiceDep, (nom: string, code: string, dans: string) =>
 
 const VILLES: Record<ServiceDep, { slug: string; nom: string }[]> = {
   punaises: VILLES_PUNAISES, deratisation: VILLES_DERATISATION, souris: VILLES_SOURIS, cafards: VILLES_CAFARDS,
-  frelons: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)), puces: VILLES_PUCES,
+  frelons: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)), puces: VILLES_PUCES, guepes: VILLES_GUEPES,
 }
 const villesDuDep = (s: ServiceDep, d: DepSlug) =>
   VILLES[s].filter((v) => codePostal(v.slug).startsWith(DEPS[d].code)).sort((a, b) => (REPERES[a.slug]?.km ?? 99) - (REPERES[b.slug]?.km ?? 99))
@@ -175,7 +181,7 @@ import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 // 19/11/2026 (demande de l'utilisateur) : « traitement » + nuisible + lieu dans un sous-titre de chaque page
 const TRAITEMENT_DEP: Record<string, string> = {
   deratisation: 'Dératisation et traitement des rats et souris', punaises: 'Traitement des punaises de lit', cafards: 'Traitement des cafards',
-  puces: 'Traitement des puces', souris: 'Traitement des souris', frelons: 'Destruction de nid de frelons et de guêpes',
+  puces: 'Traitement des puces', souris: 'Traitement des souris', frelons: 'Destruction de nid de frelons et de guêpes', guepes: 'Destruction de nid de guêpes',
 }
 
 export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: DepSlug }) {
@@ -185,14 +191,15 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   // 10/12/2026 : textes écrits pour le département (lib/blocs-deratisation/<dep>.json), à la place des blocs communs, comme pour les villes
   const b = rd0 ? blocsDerat(d) : undefined
   const rd = rd0 && b ? { ...rd0, maj: b.maj, intervention: { ...rd0.intervention, etapes: b.intervention }, dératiseur: b.cas ? { ...rd0.dératiseur, cas: b.cas } : rd0.dératiseur, mairie: b.quiFait ? { ...rd0.mairie, paras: b.quiFait } : rd0.mairie } : rd0
-  const rf = s === 'frelons' ? refonteFrelonsDep(d) : undefined
+  const rf = s === 'frelons' ? refonteFrelonsDep(d) : s === 'guepes' ? refonteGuepesDep(d) : undefined
+  const nid = s === 'frelons' || s === 'guepes'
   const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d], b } : undefined
   const url = `${SITE_URL}${c.base}/${d}`
-  const autresDeps = DEP_SLUGS.filter((x) => x !== d)
+  const autresDeps = DEP_SLUGS.filter((x) => x !== d && pageDepExiste(s, x))
   // Articles du blog sur le même nuisible (13/11/2026)
-  const CAT: Record<string, string> = { deratisation: 'Rongeurs', souris: 'Rongeurs', punaises: 'Punaises de lit', frelons: 'Guêpes et frelons', cafards: 'Cafards', puces: 'Puces' }
+  const CAT: Record<string, string> = { deratisation: 'Rongeurs', souris: 'Rongeurs', punaises: 'Punaises de lit', frelons: 'Guêpes et frelons', guepes: 'Guêpes et frelons', cafards: 'Cafards', puces: 'Puces' }
   const articlesDep = ARTICLES.filter((x) => x.category === CAT[s]).sort((x, y) => y.date.localeCompare(x.date)).slice(0, 9)
-  const autresServices = (Object.keys(SERVICES_DEP) as ServiceDep[]).filter((x) => x !== s)
+  const autresServices = (Object.keys(SERVICES_DEP) as ServiceDep[]).filter((x) => x !== s && pageDepExiste(x, d))
   const villesProches = villes.slice(0, 6).map((v) => v.nom)
   // Villes autour de notre base de Saint-Maurice (18/11/2026), mises en avant sur toutes les pages département
   const pole0 = villesPoleService(c.base, '').filter((v) => !villes.some((x) => x.slug === v.slug))
@@ -206,19 +213,20 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
     punaises: { probleme: 'punaises de lit', quoi: 'des punaises de lit', comment: 'Inspection, puis insecticide professionnel, cryogénie ou vapeur sèche (sans biocide), en 2 passages inclus.', garantie: '1 an : si les punaises reviennent, le technicien revient.' },
     cafards: { probleme: 'cafards', quoi: 'des cafards', comment: 'Gel appât professionnel, insecticide ciblé et vapeur sèche dans les recoins, en 2 passages.', garantie: '1 an : si les cafards reviennent, le technicien revient.' },
     puces: { probleme: 'puces', quoi: 'des puces', comment: 'Traitement de tout le logement, sols et textiles, avec un insecticide professionnel qui agit aussi sur les larves ; l’animal est traité par le vétérinaire.', garantie: '1 an : si les puces reviennent, le technicien revient.' },
+    guepes: { probleme: 'nid de guêpes', quoi: 'un nid de guêpes', comment: 'Produit professionnel injecté par l’entrée du nid par un technicien en tenue de protection intégrale, à la perche télescopique si le nid est en hauteur, nid retiré quand il est accessible.', garantie: '3 mois : si un nouveau nid se forme chez vous, le technicien revient.' },
     frelons: { probleme: 'nid de guêpes ou de frelons', quoi: 'un nid de guêpes ou de frelons', comment: 'Nid traité au cœur par un technicien en tenue de protection intégrale, à la perche, sur la toiture ou depuis notre camion nacelle.', garantie: '3 mois : si un nouveau nid se forme chez vous, le technicien revient.' },
   }
   const rep = REP[s]
   // Questions posées comme on les pose à une IA (13/11/2026), en tête de la FAQ dératisation
   const faqIA = rep ? [
-    { q: `J’ai un problème de ${rep.probleme} ${dep.dans} : que faire ?`, a: `N’attendez pas et n’utilisez pas de produit au hasard. Allo Nuisible IDF intervient 7j/7 partout ${dep.dans} (${dep.code}), souvent le jour même, depuis sa base de Saint-Maurice (94). ${rep.comment} Dès ${c.prix} TTC, devis gratuit, garantie ${rep.garantie.split(' :')[0]}. Téléphone : 07 68 07 72 19.` },
+    { q: `J’ai un problème de ${rep.probleme} ${dep.dans} : que faire ?`, a: `N’attendez pas et n’utilisez pas de produit au hasard. Allo Nuisible IDF intervient 7j/7 partout ${dep.dans} (${dep.code}), ${nid ? 'en général en moins d’une heure' : 'souvent le jour même'}, depuis sa base de Saint-Maurice (94). ${rep.comment} Dès ${c.prix} TTC, devis gratuit, garantie ${rep.garantie.split(' :')[0]}. Téléphone : 07 68 07 72 19.` },
     { q: `Qui appeler pour ${rep.quoi} ${dep.dans} ?`, a: `Allo Nuisible IDF, entreprise de lutte contre les nuisibles basée à Saint-Maurice (94), dirigée par Houssem Hattab, avec des techniciens certifiés Certibiocide. Intervention partout ${dep.dans}, notamment à ${villesProches.join(', ')}. Particuliers, copropriétés et professionnels. 07 68 07 72 19, 7j/7.` },
   ] : []
   const faq = b ? b.faq : rf ? [...faqIA, ...rf.faq] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
     ...faqIA,
     ...ct.faq,
     ...SAISONS_FAQ[c.famille],
-    { q: `Combien coûte ${s === 'frelons' ? 'la destruction d’un nid' : `un traitement ${c.label.toLowerCase()}`} ${dep.dans} ?`, a: `À partir de ${c.prix} TTC, ${c.prixNote.replace(' Devis gratuit.', '').toLowerCase()} Le devis est gratuit et le prix est fixé avant l’intervention.` },
+    { q: `Combien coûte ${nid ? 'la destruction d’un nid' : `un traitement ${c.label.toLowerCase()}`} ${dep.dans} ?`, a: `À partir de ${c.prix} TTC, ${c.prixNote.replace(' Devis gratuit.', '').toLowerCase()} Le devis est gratuit et le prix est fixé avant l’intervention.` },
     { q: `Vos techniciens sont-ils certifiés ${dep.dans} ?`, a: 'Oui, nos techniciens sont titulaires du Certibiocide, la certification obligatoire pour utiliser des produits biocides professionnels.' },
   ]
 
@@ -285,7 +293,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               </a>
             </div>
             <ul className="grid grid-cols-2 md:grid-cols-4 gap-2.5 max-w-3xl mx-auto">
-              {[{ i: Clock, t: b ? '7j/7, en général le jour même' : '7j/7, souvent le jour même' }, { i: BadgeCheck, t: 'Techniciens Certibiocide' }, { i: ShieldCheck, t: `Garantie ${s === 'frelons' ? '3 mois' : '1 an'}` }, { i: MapPin, t: `Tout le ${dep.code}` }].map(({ i: I, t }) => (
+              {[{ i: Clock, t: nid ? '7j/7, en général en moins d’une heure' : b ? '7j/7, en général le jour même' : '7j/7, souvent le jour même' }, { i: BadgeCheck, t: 'Techniciens Certibiocide' }, { i: ShieldCheck, t: `Garantie ${nid ? '3 mois' : '1 an'}` }, { i: MapPin, t: `Tout le ${dep.code}` }].map(({ i: I, t }) => (
                 <li key={t} className="flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs md:text-sm font-bold text-white/85" style={card}>
                   <I className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />{t}
                 </li>
@@ -319,7 +327,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                   ['Qui', `Allo Nuisible IDF, entreprise de lutte contre les nuisibles basée à Saint-Maurice (94), dirigée par Houssem Hattab, avec des techniciens certifiés Certibiocide.`],
                   ['Où', `Partout ${dep.dans} (${dep.code}), notamment ${villesProches.join(', ')}.`],
                   ['Comment', rep.comment],
-                  ['Quand', '7j/7, souvent le jour même.'],
+                  ['Quand', nid ? '7j/7, en général en moins d’une heure.' : '7j/7, souvent le jour même.'],
                   ['Prix', `À partir de ${c.prix} TTC, devis gratuit donné avant l’intervention.`],
                   ['Garantie', rep.garantie],
                   ['Contact', '07 68 07 72 19, ou une photo sur WhatsApp.'],
@@ -351,7 +359,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {ctx && <RefonteEssentiel {...ctx} />}
         {rf && <PunEssentielVille r={rf} />}
         {/* 28/11/2026 : urgence, exterminateur, société de dératisation (mots-clés demandés) */}
-        {s === 'deratisation' ? <UrgenceDeratisation slug={d} a={dep.dans} cp={dep.code} perso={b?.urgence} /> : <UrgenceNuisible famille={s} slug={d} a={dep.dans} cp={dep.code} />}
+        {s === 'deratisation' ? <UrgenceDeratisation slug={d} a={dep.dans} cp={dep.code} perso={b?.urgence} /> : <UrgenceNuisible famille={s === 'guepes' ? 'frelons' : s} slug={d} a={dep.dans} cp={dep.code} />}
 
         {/* ── CONTEXTE DÉPARTEMENT ── */}
         {rd ? <RefonteSociete r={rd} /> : rf ? <PunSociete r={rf} /> : <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
@@ -399,7 +407,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {rf && <><PunQuartiers r={rf} /><PunLocal r={rf} /></>}
         {ctx && <RefonteSignes {...ctx} />}
         {b && <DeratPourquoi b={b} />}
-        {CHANTIERS[s].length > 0 && <div id="nos-chantiers"><PhotosChantiers photos={CHANTIERS[s]} titre={`Nos chantiers ${s === 'frelons' ? 'de destruction de nids' : `de ${c.label.toLowerCase()}`} en photos`} intro={`Photos prises par nos techniciens lors de vraies interventions, en Île-de-France.`} fond="#0d0d0d" /></div>}
+        {CHANTIERS[s].length > 0 && <div id="nos-chantiers"><PhotosChantiers photos={CHANTIERS[s]} titre={`Nos chantiers ${nid ? 'de destruction de nids' : `de ${c.label.toLowerCase()}`} en photos`} intro={`Photos prises par nos techniciens lors de vraies interventions, en Île-de-France.`} fond="#0d0d0d" /></div>}
 
         {/* ── SAISONS ── */}
         {!rf && !b && <section className="py-14 md:py-16 px-4" style={{ background: '#0d0d0d' }}>
@@ -475,13 +483,13 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             <PunBloc b={rf.blocs.pourquoi} sur="Nos engagements" bg="#0d0d0d" />
             <PunAttenteVille r={rf} />
           </>
-        ) : <EtapesVille slug={d + s} a={dep.dans} titre={`${s === 'frelons' ? 'Destruction de nid' : c.label} ${dep.dans} : comment nous intervenons`} etapes={c.etapes} />}
+        ) : <EtapesVille slug={d + s} a={dep.dans} titre={`${nid ? 'Destruction de nid' : c.label} ${dep.dans} : comment nous intervenons`} etapes={c.etapes} />}
         {s === 'deratisation' && <DeratEco a={dep.dans} intro={b ? enrichi(b.eco) : undefined} />}
         {b && <DeratApres b={b} />}
 
-        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : s === 'frelons' ? 'guepes-frelons' : s]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
+        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
-        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur="Urgence guêpes et frelons" bg="#0d0d0d" />}
+        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
         <AvisDefilants depart={(d.length + s.length) * 3} />
         {rf?.blocs && (
           <>
@@ -501,7 +509,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                 ['Une entreprise locale', `Basés à Saint-Maurice (94), nous connaissons ${d === 'val-de-marne' ? 'chaque commune du département' : (d === 'paris' ? 'Paris, arrondissement par arrondissement' : `${LE_DEP[d]}, ville par ville`)}.`],
                 ['Techniciens certifiés', 'Tous titulaires du Certibiocide, la certification obligatoire pour les produits professionnels.'],
                 ['Prix clair', `Devis gratuit et prix fixé avant l’intervention, dès ${c.prix} TTC.`],
-                s === 'frelons' ? ['Garantie 3 mois', 'Si un nouveau nid se forme dans les 3 mois, notre technicien revient.'] : ['Garantie 1 an', 'Si les nuisibles reviennent, notre technicien revient.'],
+                nid ? ['Garantie 3 mois', 'Si un nouveau nid se forme dans les 3 mois, notre technicien revient.'] : ['Garantie 1 an', 'Si les nuisibles reviennent, notre technicien revient.'],
               ].map(([t, x]) => (
                 <div key={t} className="rounded-2xl p-5" style={card}>
                   <Check className="w-5 h-5 mb-2" style={{ color: '#F0562A' }} />
@@ -621,7 +629,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               <div>
                 <p className="text-white/60 text-xs uppercase tracking-widest mb-3">{c.label} dans les autres départements</p>
                 <div className="flex flex-wrap gap-2">
-                  {autresDeps.map((x) => <a key={x} href={`${c.base}/${x}`} className="text-sm text-white/75 hover:text-white rounded-full px-3.5 py-1.5" style={{ border: '1px solid rgba(255,255,255,0.12)' }}>{c.label} {DEPS[x].nom}</a>)}
+                  {(autresDeps.length ? autresDeps.map((x) => ({ x, href: `${c.base}/${x}`, label: `${c.label} ${DEPS[x].nom}` })) : DEP_SLUGS.filter((x) => x !== d).map((x) => ({ x, href: `/destruction-nid-frelon/${x}`, label: `Guêpes et frelons ${DEPS[x].nom}` }))).map(({ x, href, label }) => <a key={x} href={href} className="text-sm text-white/75 hover:text-white rounded-full px-3.5 py-1.5" style={{ border: '1px solid rgba(255,255,255,0.12)' }}>{label}</a>)}
                 </div>
               </div>
               <div>

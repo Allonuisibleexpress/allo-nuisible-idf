@@ -1,7 +1,7 @@
 // Pages « service + département » pour la Seine-Saint-Denis (/deratisation/seine-saint-denis…), 20/11/2026.
 // Contenu propre à chaque service. Population et nombre de communes : geo.api.gouv.fr (Insee).
 // Pas de chiffre inventé, pas de tiret long, pas de « naturel », « écologique », « sans danger ».
-import type { Contenu, ServiceDep } from './departements-services'
+import type { Contenu, ServiceDepBase as ServiceDep } from './departements-services'
 
 export const CONTENU_93: Record<ServiceDep, Contenu> = {
   deratisation: {

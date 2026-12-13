@@ -7,7 +7,12 @@ import { CONTENU_93 } from './departements-services-93'
 import { CONTENU_95 } from './departements-services-95'
 
 export type DepSlug = 'paris' | 'val-de-marne' | 'hauts-de-seine' | 'seine-saint-denis' | 'essonne' | 'yvelines' | 'seine-et-marne' | 'val-d-oise'
-export type ServiceDep = 'deratisation' | 'punaises' | 'frelons' | 'cafards' | 'souris' | 'puces'
+export type ServiceDepBase = 'deratisation' | 'punaises' | 'frelons' | 'cafards' | 'souris' | 'puces'
+// 13/12/2026 : « guepes » (/destruction-nid-guepes/<dép>) n'existe que pour les départements listés dans DEPS_GUEPES
+export type ServiceDep = ServiceDepBase | 'guepes'
+export const DEPS_GUEPES: DepSlug[] = ['val-de-marne']
+export const depsDuService = (s: ServiceDep): DepSlug[] => (s === 'guepes' ? DEPS_GUEPES : DEP_SLUGS)
+export const pageDepExiste = (s: ServiceDep, d: DepSlug) => depsDuService(s).includes(d)
 
 export const DEPS: Record<DepSlug, { nom: string; code: string; dans: string; de: string; population: number; communes: string; zone: string }> = {
   paris: { nom: 'Paris', code: '75', dans: 'à Paris', de: 'de Paris', population: 2103778, communes: '20 arrondissements', zone: '/zones/paris' },
@@ -246,6 +251,23 @@ export const SERVICES_DEP: Record<ServiceDep, {
       },
     },
   },
+  guepes: {
+    famille: 'guepes', base: '/destruction-nid-guepes', label: 'Nid de guêpes', motCle: 'Destruction nid de guêpes', h1: 'Destruction de nid de guêpes', prix: '89 €', prixNum: '89',
+    prixNote: 'Nid accessible. Perche dès 149 €, toiture dès 199 €.', suffixes: [' : dès 89 €, 7j/7', ' : dès 89 €', ' : 7j/7', ''],
+    description: (dans, code) => `Destruction de nid de guêpes ${dans} (${code}) : volet roulant, toiture, mur, sol. Technicien Certibiocide 7j/7, dès 89 € TTC, garantie 3 mois.`,
+    etapes: [
+      ['Appel ou photo|Une photo, même de loin, permet d’identifier l’espèce et l’accès au nid, et de fixer le prix.', 'Devis gratuit|Hauteur et emplacement du nid : vous avez le tarif avant notre venue.'],
+      ['Repérage|Le technicien localise le nid et choisit la méthode : traitement direct, perche ou accès en hauteur.', 'Sécurisation|Zone tenue à distance, enfants et animaux à l’intérieur, tenue de protection intégrale.'],
+      ['Destruction du nid|Le produit est injecté au cœur du nid, à la perche télescopique si besoin.', 'Traitement|Le nid est traité directement : la colonie est neutralisée en quelques heures.'],
+      ['Conseils|Les insectes encore dehors rentrent au nid et sont touchés. Nous vous disons quand le retirer.', 'Après l’intervention|Consignes pour les heures qui suivent et retrait du nid si nécessaire.'],
+    ],
+    tarifs: [
+      { label: 'Nid accessible', prix: 'dès 89 €', detail: 'Jusqu’à 5 m environ : auvent, cabanon, haie' },
+      { label: 'Nid en hauteur', prix: 'dès 149 €', detail: 'Perche télescopique' },
+      { label: 'Nid difficile d’accès', prix: 'dès 199 €', detail: 'Toiture, combles, cheminée. Nacelle : sur devis' },
+    ],
+    contenu: {} as Record<DepSlug, Contenu>, // rempli plus bas avec le contenu frelons (secours) ; non affiché : la page guêpes du département est entièrement refaite (lib/refonte-guepes-departements.ts)
+  },
   cafards: {
     famille: 'cafards', base: '/cafards', label: 'Cafards', motCle: 'Cafards', h1: 'Traitement des cafards', prix: '120 €', prixNum: '120',
     prixNote: 'T1 ou T2, gel appât professionnel. Devis gratuit.', suffixes: [' : traitement dès 120 €, 7j/7', ' : traitement dès 120 €', ' : dès 120 €, 7j/7', ' : traitement 7j/7', ' : traitement', ''],
@@ -464,12 +486,15 @@ export const SERVICES_DEP: Record<ServiceDep, {
   },
 }
 
+SERVICES_DEP.guepes.contenu = SERVICES_DEP.frelons.contenu
+
 // Fil d'Ariane hiérarchique (13/11/2026) : Accueil › Service › Département › Ville.
 // Uniquement pour les familles qui ont une page par département et les 6 départements concernés.
-const BASES_AVEC_DEP = ['/deratisation', '/punaises-de-lit', '/destruction-nid-frelon', '/cafards', '/puces', '/souris']
+const BASES_AVEC_DEP = ['/deratisation', '/punaises-de-lit', '/destruction-nid-frelon', '/cafards', '/puces', '/souris', '/destruction-nid-guepes']
 const CODE_VERS_DEP: Record<string, DepSlug> = { '75': 'paris', '94': 'val-de-marne', '92': 'hauts-de-seine', '93': 'seine-saint-denis', '91': 'essonne', '78': 'yvelines', '77': 'seine-et-marne', '95': 'val-d-oise' }
 export function filDepartement(base: string, code: string): { href: string; label: string } | undefined {
   const d = CODE_VERS_DEP[code]
   if (!d || !BASES_AVEC_DEP.includes(base) || !(d in DEPS)) return undefined
+  if (base === '/destruction-nid-guepes' && !DEPS_GUEPES.includes(d)) return undefined
   return { href: `${base}/${d}`, label: DEPS[d].nom }
 }
