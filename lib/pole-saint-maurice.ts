@@ -23,7 +23,7 @@ export const POLE: { slug: string; nom: string; km: number; pages: Famille[] }[]
   { slug: 'saint-maurice', nom: 'Saint-Maurice', km: 0, pages: TOUT },
   { slug: 'maisons-alfort', nom: 'Maisons-Alfort', km: 1.8, pages: TOUT },
   { slug: 'joinville-le-pont', nom: 'Joinville-le-Pont', km: 1.9, pages: TOUT.filter((f) => f !== 'acariens') },
-  { slug: 'paris-12', nom: 'Paris 12e', km: 2.6, pages: TOUT.filter((f) => f !== 'zones' && f !== 'acariens' && f !== 'destruction-nid-guepes') },
+  { slug: 'paris-12', nom: 'Paris 12e', km: 2.6, pages: TOUT.filter((f) => f !== 'zones' && f !== 'acariens') },
   { slug: 'alfortville', nom: 'Alfortville', km: 2.8, pages: TOUT },
   { slug: 'charenton-le-pont', nom: 'Charenton-le-Pont', km: 2.8, pages: TOUT },
   { slug: 'saint-mande', nom: 'Saint-Mandé', km: 3.1, pages: [...TOUT, 'chenilles-processionnaires'] },
