@@ -46,10 +46,10 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 11/12 piqures-punaise-puce-ou-moustique-difference (Piqûres : punaise de lit, puce ou moustique ?)
 - [x] 11/12 calendrier-des-nuisibles-saison-par-saison (Calendrier des nuisibles saison par saison)
 ## À faire (priorité haute)
-- [ ] Leptospirose en Île-de-France : risques et prévention
-- [ ] Certibiocide : c'est quoi, pourquoi c'est important
-- [ ] Garantie d'une intervention anti-nuisibles : ce qu'elle couvre
-- [ ] Nuisibles et assurance habitation
+- [x] 12/12 leptospirose-ile-de-france-risques-prevention (Leptospirose en Île-de-France : risques et prévention)
+- [x] 12/12 certibiocide-c-est-quoi (Certibiocide : c'est quoi, pourquoi c'est important)
+- [x] 13/12 garantie-intervention-nuisibles-ce-qu-elle-couvre (Garantie d'une intervention anti-nuisibles : ce qu'elle couvre)
+- [x] 13/12 nuisibles-assurance-habitation-prise-en-charge (Nuisibles et assurance habitation)
 - [ ] Nuisibles : vérifier avant d'acheter un logement
 - [ ] Déménagement : ne pas emmener les nuisibles
 - [ ] Mites alimentaires ou mites des vêtements : la différence
