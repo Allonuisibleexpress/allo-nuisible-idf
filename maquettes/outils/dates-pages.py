@@ -52,15 +52,14 @@ def contenu(f):
     c = os.path.join(os.path.dirname(f), 'Client.tsx')
     return c if os.path.exists(c) else f
 def creation(f):
-    for g in dict.fromkeys([contenu(f), f]):
-        o = git('log', '--diff-filter=A', '--follow', '--format=%as', '--', g).split()
-        if o: return o[-1]
-    return None
+    # la plus ancienne des deux (Client.tsx est vu comme un nouveau fichier par Git, page.tsx garde l'historique)
+    d = [o[-1] for g in dict.fromkeys([contenu(f), f]) for o in [git('log', '--diff-filter=A', '--follow', '--format=%as', '--', g).split()] if o]
+    return min(d) if d else None
 def derniere(f):
-    g = contenu(f)
-    if g != f and git('log', '-1', '--format=%as', '--', g).strip(): f = g
     # les changements purement techniques (message « Technique : … ») ne comptent pas comme une mise à jour du contenu
-    return git('log', '-1', '--format=%as', '--invert-grep', '--grep=^Technique :', '--', f).strip() or None
+    d = [o for g in dict.fromkeys([contenu(f), f]) for o in [git('log', '-1', '--format=%as', '--invert-grep', '--grep=^Technique :', '--', g).strip()] if o]
+    return max(d) if d else None
+
 def fichier_page(u):
     p = 'app' + ('' if u == '/' else u) + '/page.tsx'
     if os.path.exists(p): return p
