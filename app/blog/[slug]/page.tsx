@@ -22,6 +22,7 @@ import { VILLES_PUCES } from '@/lib/villes-puces'
 import { VILLES_ACARIENS } from '@/lib/villes-acariens'
 import { VILLES_CHENILLES } from '@/lib/villes-chenilles'
 import { VILLES_FRELONS, frelonsIndexee } from '@/lib/villes-frelons'
+import { VILLES_GUEPES } from '@/lib/villes-guepes'
 import { plusProches } from '@/lib/centres-villes'
 import { codePostal } from '@/lib/codes-postaux'
 import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
@@ -39,6 +40,8 @@ const VILLES_PAR_THEME: Record<string, { base: string; mot: string; villes: { sl
   'Acariens': { base: '/acariens', mot: 'Acariens', villes: VILLES_ACARIENS },
   'Chenilles processionnaires': { base: '/chenilles-processionnaires', mot: 'Chenilles', villes: VILLES_CHENILLES },
   'Guêpes et frelons': { base: '/destruction-nid-frelon', mot: 'Nid de frelons', villes: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)) },
+  // 13/12/2026 : les articles guêpes renvoient vers les pages /destruction-nid-guepes/[ville] (47 communes du 94)
+  'Nids de guêpes': { base: '/destruction-nid-guepes', mot: 'Nid de guêpes', villes: VILLES_GUEPES },
 }
 // 29/11/2026 (maillage dans tous les sens) : 6 villes autour de Saint-Maurice, puis 10 villes du 92, de Paris et de la grande
 // couronne en rotation d'un article à l'autre, pour que chaque page ville reçoive des liens du blog, pas seulement le 94.
@@ -74,8 +77,16 @@ function villesTournantes<T extends { slug: string }>(villes: T[], cle: string, 
 // Groupes d'articles pour la répartition
 const estRongeurs = (x: { slug: string; service: { href: string } }) => RONGEURS.test(x.slug) || x.service.href.includes('deratisation')
 const parlePunaises = (x: { slug: string; service: { href: string } }) => /punaises?-de-lit|punaises-des-bois/.test(x.slug) || x.service.href.includes('punaises-de-lit') || x.service.href.includes('cryogenie')
+const parleGuepes = (slug: string) => /guepe/.test(slug)
+// Thèmes de pages ville affichés sous un article : un article guêpes montre les pages guêpes (et frelons s'il parle aussi des frelons)
+function themesVilles(a: { slug: string; category: string; service: { href: string } }): string[] {
+  const base = a.category === 'Guêpes et frelons' && parleGuepes(a.slug) ? ['Nids de guêpes', ...(/frelon/.test(a.slug) ? [a.category] : [])] : [a.category]
+  return [...base, ...(a.category !== 'Punaises de lit' && parlePunaises(a) ? ['Punaises de lit'] : [])]
+}
 function groupeTheme(cat: string): string[] {
   if (cat === 'Punaises de lit') return ARTICLES.filter((x) => x.category === cat || parlePunaises(x)).map((x) => x.slug)
+  if (cat === 'Nids de guêpes') return ARTICLES.filter((x) => parleGuepes(x.slug)).map((x) => x.slug)
+  if (cat === 'Guêpes et frelons') return ARTICLES.filter((x) => x.category === cat && (!parleGuepes(x.slug) || /frelon/.test(x.slug))).map((x) => x.slug)
   return ARTICLES.filter((x) => x.category === cat).map((x) => x.slug)
 }
 function villesTheme(cat: string, article: string) {
@@ -443,7 +454,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           )}
 
           {/* Pages ville du même nuisible */}
-          {[a.category, ...(a.category !== 'Punaises de lit' && parlePunaises(a) ? ['Punaises de lit'] : [])].map((cat) => {
+          {themesVilles(a).map((cat) => {
             const t = villesTheme(cat, a.slug)
             if (!t) return null
             return (
