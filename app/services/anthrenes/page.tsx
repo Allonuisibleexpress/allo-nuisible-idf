@@ -1,4 +1,5 @@
 import { FAQ_SERVICES } from '@/lib/faq-services'
+import { SignaturePage } from '@/components/DatesPage'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -231,5 +232,5 @@ export const metadata = pageMetadata({
 })
 
 export default function AnthrenesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'anthrenes', secteur: secteurService('/services/anthrenes') }} />
+  return <ServicePageTemplate data={{ ...data, urgenceSection: 'anthrenes', secteur: secteurService('/services/anthrenes') }} signature={<SignaturePage chemin="/services/anthrenes" nom={data.metaTitle} />} />
 }

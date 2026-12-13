@@ -2,6 +2,7 @@
 // Vise les recherches « types de fourmis », « espèces de fourmis », « reconnaître une fourmi ».
 // La page /services/fourmis reste la page « traitement des fourmis » (un mot-clé = une page).
 // Sources : FREDON, Futura-Sciences, OFEV (Suisse), canton de Genève, Espace pour la vie (Montréal).
+import { DatesTexte, PageLd } from '@/components/DatesPage'
 import { Phone, ArrowRight, MapPin, Crown, ShieldCheck } from 'lucide-react'
 import FaqLien from '@/components/FaqLien'
 import Navbar from '@/components/Navbar'
@@ -214,6 +215,7 @@ export default function FourmisTypesPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageLd chemin="/fourmis" nom="Fourmis en Île-de-France" />
       <Navbar />
       <main style={{ background: '#080808' }}>
         {/* ── HERO ── */}
@@ -325,7 +327,7 @@ export default function FourmisTypesPage() {
               <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
               <div>
                 <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
-                <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide. Mis à jour le 6 novembre 2026.</p>
+                <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide. <DatesTexte chemin="/fourmis" />.</p>
               </div>
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>

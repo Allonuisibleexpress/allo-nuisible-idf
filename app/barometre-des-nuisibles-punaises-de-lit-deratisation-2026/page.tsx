@@ -2,6 +2,7 @@ import { enrichi } from '@/components/ArticleService'
 // « Baromètre des nuisibles Île-de-France 2026 : punaises de lit, dératisation » (ex-Bilan Nuisibles) (22/11/2026, demande de l'utilisateur) : page de chiffres clés sourcés, faite
 // pour être citée (moteurs, IA, presse). Contenu propre à Allo Nuisible IDF : thèmes, analyse terrain, vidéos.
 // Données : lib/bilan-nuisibles.ts (chaque chiffre a sa source officielle). Pas de tiret long, pas de chiffre inventé.
+import { SignaturePage } from '@/components/DatesPage'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
@@ -284,6 +285,7 @@ export default function BilanNuisibles() {
         </section>
 
         <FaqBloc titre="Baromètre des nuisibles 2026 : vos questions" items={FAQ} page={PATH} />
+        <SignaturePage chemin="/barometre-des-nuisibles-punaises-de-lit-deratisation-2026" maj={MAJ} ld={false} />
       </main>
       <Footer />
     </>

@@ -1,5 +1,6 @@
 // Page Contact (06/12/2026, demande de l'utilisateur : « je n'ai pas de formulaire de contact »).
 // Formulaire relié à l'envoi par e-mail (lib/envoi-formulaire.ts), coordonnées, téléphone, WhatsApp.
+import { SignaturePage } from '@/components/DatesPage'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import Contact from '@/components/Contact'
@@ -53,6 +54,7 @@ export default function ContactPage() {
           { q: 'Vos interventions sont-elles discrètes ?', a: 'Oui. Sur simple demande, notre exterminateur de nuisibles se déplace avec un véhicule discret (banalisé). Précisez-le dans le formulaire ou au téléphone.' },
           { q: 'Que deviennent les informations du formulaire ?', a: 'Elles servent uniquement à vous rappeler et à préparer votre devis. Elles ne sont jamais vendues ni utilisées à des fins publicitaires, comme l’indique notre politique de confidentialité.' },
         ]} />
+        <SignaturePage chemin="/contact" />
       </main>
       <Footer />
     </>

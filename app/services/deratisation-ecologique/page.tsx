@@ -1,4 +1,5 @@
 import { FAQ_SERVICES } from '@/lib/faq-services'
+import { SignaturePage } from '@/components/DatesPage'
 import { secteurService } from '@/lib/secteurs'
 // Dératisation écologique, sans raticide (12/11/2026, demande de l'utilisateur).
 // « Écologique » est toujours défini sur la page : aucun raticide ni poison (pièges mécaniques, piège Ekomille, colmatage).
@@ -124,5 +125,5 @@ export const metadata = pageMetadata({
 })
 
 export default function DeratisationEcologiquePage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/deratisation-ecologique') }} />
+  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/deratisation-ecologique') }} signature={<SignaturePage chemin="/services/deratisation-ecologique" nom={data.metaTitle} />} />
 }

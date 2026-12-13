@@ -1,4 +1,5 @@
 // FAQ principale (/faq) : toutes les questions fréquentes du site, avec données structurées FAQPage.
+import { SignaturePage } from '@/components/DatesPage'
 import { Phone, Camera, HelpCircle } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -70,6 +71,7 @@ export default function FaqPage() {
             </a>
           </div>
         </section>
+        <SignaturePage chemin="/faq" />
       </main>
       <Footer />
     </>

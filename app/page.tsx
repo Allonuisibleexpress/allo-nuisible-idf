@@ -1,4 +1,5 @@
 import { GERANT } from '@/lib/seo'
+import { SignaturePage } from '@/components/DatesPage'
 import FaqLien from '@/components/FaqLien'
 import { ENTREPRISE } from '@/lib/entreprise'
 import { pageMetadata } from '@/lib/seo'
@@ -144,6 +145,7 @@ export default function Home() {
         </section>
 
         <Contact />
+        <SignaturePage chemin="/" id="https://allonuisibleidf.fr/#accueil" />
       </main>
       <Footer />
     </>

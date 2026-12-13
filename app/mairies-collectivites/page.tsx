@@ -2,6 +2,7 @@
 // « essaie de ne pas trop copier »). Angle propre : les situations que rencontre une commune du Val-de-Marne, notre
 // vrai chantier confié par une mairie (logement très encombré à Maisons-Alfort), ce que nous fournissons.
 // Pas de chiffre inventé, pas d'engagement non confirmé (pas de délai de paiement, pas de plateforme citée).
+import { SignaturePage } from '@/components/DatesPage'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
@@ -132,6 +133,7 @@ export default function MairiesPage() {
         </section>
 
         <FaqBloc titre="Questions des collectivités" items={FAQ} page="/mairies-collectivites" />
+        <SignaturePage chemin="/mairies-collectivites" />
       </main>
       <Footer />
     </>

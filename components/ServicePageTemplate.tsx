@@ -172,7 +172,7 @@ export function schemaService(data: Pick<ServiceData, 'heroTitle' | 'heroHighlig
   }
 }
 
-export default function ServicePageTemplate({ data }: { data: ServiceData }) {
+export default function ServicePageTemplate({ data, signature }: { data: ServiceData; signature?: React.ReactNode }) {
   const chemin = usePathname() ?? ''
   const famille = FAMILLE_SAISON[chemin.split('/').pop() ?? '']
   const faq = [...data.faq, ...(famille ? SAISONS_FAQ[famille].filter((f) => !data.faq.some((x) => x.q === f.q)) : [])]
@@ -582,7 +582,7 @@ export default function ServicePageTemplate({ data }: { data: ServiceData }) {
             <p className="text-white/60 text-xs mt-6">RC Pro · Certibiocide · Garantie 1 an</p>
           </div>
         </section>
-
+        {signature}
       </main>
       <Footer />
     </>

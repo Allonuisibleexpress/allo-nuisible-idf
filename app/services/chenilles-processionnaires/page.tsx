@@ -1,4 +1,5 @@
 import { FAQ_SERVICES } from '@/lib/faq-services'
+import { SignaturePage } from '@/components/DatesPage'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -61,5 +62,5 @@ export const metadata = pageMetadata({
 })
 
 export default function ChenillesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'chenilles', secteur: secteurService('/services/chenilles-processionnaires') }} />
+  return <ServicePageTemplate data={{ ...data, urgenceSection: 'chenilles', secteur: secteurService('/services/chenilles-processionnaires') }} signature={<SignaturePage chemin="/services/chenilles-processionnaires" nom={data.metaTitle} />} />
 }

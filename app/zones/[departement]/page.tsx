@@ -1,4 +1,5 @@
 import { parNom, compareFr } from '@/lib/tri-villes'
+import { SignaturePage } from '@/components/DatesPage'
 import FaqBloc from '@/components/FaqBloc'
 import { SAISONS_FAQ } from '@/lib/saisons-faq'
 import { notFound } from 'next/navigation'
@@ -286,6 +287,7 @@ export default function DepartementPage({ params }: { params: { departement: str
           SAISONS_FAQ.deratisation[d.slug.length % 3],
           ...(CONTENU_ZONES[d.slug]?.faq ?? []),
         ]} />
+        <SignaturePage chemin={`/zones/${params.departement}`} />
       </main>
       <Footer />
     </>

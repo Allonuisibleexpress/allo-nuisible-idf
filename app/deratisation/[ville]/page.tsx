@@ -1,4 +1,7 @@
 import { parNom } from '@/lib/tri-villes'
+import { GERANT } from '@/lib/seo'
+import { DatesTexte } from '@/components/DatesPage'
+import { datesPage } from '@/lib/dates-pages'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { notFound } from 'next/navigation'
 import DeratEco from '@/components/DeratEco'
@@ -131,7 +134,8 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
   const b = r0 ? blocsDerat(v.slug) : undefined
   const r = r0 && b ? { ...r0, intervention: { ...r0.intervention, etapes: b.intervention }, dératiseur: b.cas ? { ...r0.dératiseur, cas: b.cas } : r0.dératiseur, mairie: b.quiFait ? { ...r0.mairie, paras: b.quiFait } : r0.mairie } : r0
   const dateMaj = b?.maj ?? r?.maj ?? MAJ_DERATISATION
-  const maj = new Date(dateMaj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+  const chemin = `/deratisation/${v.slug}`
+  const dates = datesPage(chemin, dateMaj)
 
   // Résumé factuel, repris tel quel pour les moteurs et les assistants IA
   const rang = Math.max(0, VILLES_DERATISATION.findIndex((x) => x.slug === v.slug))
@@ -169,9 +173,10 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
         '@id': url,
         url,
         name: `Dératisation des rats et souris ${v.a}`,
-        dateModified: dateMaj,
+        datePublished: dates.pub,
+        dateModified: dates.maj,
         inLanguage: 'fr-FR',
-        author: { '@id': 'https://allonuisibleidf.fr/#gerant' },
+        author: GERANT,
         publisher: { '@id': 'https://allonuisibleidf.fr/#entreprise' },
         about: { '@type': 'Thing', name: 'Dératisation' },
       },
@@ -197,7 +202,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
       <Navbar />
       <main>
         <HeroVille slug={v.slug} nom={v.nom} a={v.a} titre="Dératisation des rats et souris"
-          fil={{ href: '/services/deratisation', label: 'Dératisation' }} dep={filDep} maj={maj}
+          fil={{ href: '/services/deratisation', label: 'Dératisation' }} dep={filDep} dates={{ chemin, maj: dateMaj }}
           prix="120 €" prixNote="Appartement, rats ou souris. Devis gratuit."
           accroche={r ? r.accroche : `${phraseDistance(v.slug, v.nom)} ${ACCROCHES[rang % ACCROCHES.length]}`} />
         <MiniaturesChantier a={v.a} photos={photosChantierVille('deratisation', v.slug, v.slug === CHANTIER_DIOGENE.ville ? CHANTIER_DIOGENE.photos : [], 5)} />
@@ -405,7 +410,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
                 <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
                 <p className="text-white/55 text-sm">
                   Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des raticides professionnels.
-                  Mis à jour le {maj}.
+                  <DatesTexte chemin={chemin} maj={dateMaj} />.
                 </p>
               </div>
             </div>

@@ -1,6 +1,7 @@
 // Page « Qui sommes-nous » (19/11/2026, demande de l'utilisateur : être cité par le mode IA de Google).
 // Identité claire de l'entreprise et du gérant (E-E-A-T) : 5 ans d'expérience (confirmé par l'utilisateur le 19/11),
 // faits confirmés uniquement (+1 500 clients, réponse 5 min, frelons 1 h, fourmis 48 h, garanties, note Google).
+import { SignaturePage } from '@/components/DatesPage'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
@@ -183,6 +184,7 @@ export default function QuiSommesNousPage() {
         </section>
 
         <FaqBloc titre="Questions sur notre entreprise" items={FAQ} page="/qui-sommes-nous" />
+        <SignaturePage chemin="/qui-sommes-nous" />
       </main>
       <Footer />
     </>

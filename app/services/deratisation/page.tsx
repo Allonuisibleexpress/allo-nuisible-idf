@@ -1,4 +1,5 @@
 import { FAQ_SERVICES } from '@/lib/faq-services'
+import { SignaturePage } from '@/components/DatesPage'
 import { secteurService } from '@/lib/secteurs'
 import { DERAT_DEMANDEES } from '@/lib/villes-demandees'
 import { pageMetadata } from '@/lib/seo'
@@ -109,5 +110,5 @@ export const metadata = pageMetadata({
 })
 
 export default function DeratisationPage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/deratisation') }} />
+  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/deratisation') }} signature={<SignaturePage chemin="/services/deratisation" nom={data.metaTitle} />} />
 }

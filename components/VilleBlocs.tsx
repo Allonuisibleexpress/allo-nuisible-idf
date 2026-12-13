@@ -1,4 +1,5 @@
 import { ENTREPRISE } from '@/lib/entreprise'
+import { DatesTexte } from '@/components/DatesPage'
 import { GERANT } from '@/lib/seo'
 import { deVille } from '@/lib/elision'
 import { CHAINE_YOUTUBE, PAGE_FACEBOOK, COMPTE_INSTAGRAM, COMPTE_PINTEREST, COMPTE_TIKTOK } from '@/lib/youtube'
@@ -59,11 +60,12 @@ export function descriptionCourte(d: string) {
   return d
 }
 
-export function HeroVille({ slug, nom, a, titre, accroche, prix, prixNote, fil, maj, dep, garantie = '1 an' }: {
+export function HeroVille({ slug, nom, a, titre, accroche, prix, prixNote, fil, maj, dates, dep, garantie = '1 an' }: {
   slug: string; nom: string; a: string; titre: string; accroche: string; prix: string; prixNote: string
   garantie?: string // 13/11/2026 : 3 mois pour les nids de guêpes et de frelons, 1 an ailleurs
   fil: { href: string; label: string }
   maj?: string // date de mise à jour affichée sous le titre (signature de l'équipe technique)
+  dates?: { chemin: string; maj?: string } // dates de publication et de mise à jour réelles (13/12/2026)
   dep?: { href: string; label: string } // niveau département du fil d'Ariane
 }) {
   const cp = codePostal(slug)
@@ -89,11 +91,11 @@ export function HeroVille({ slug, nom, a, titre, accroche, prix, prixNote, fil, 
           {titre} <span style={{ color: '#F0562A' }}>{a}</span>
         </h1>
         {cp && <p className="text-white/60 font-bold tracking-widest mb-6">{cp}{pop ? ` · ${nf(pop)} habitants` : ''}</p>}
-        {maj && (
+        {(maj || dates) && (
           <p className="inline-flex flex-wrap justify-center items-center gap-x-2 gap-y-1 text-xs text-white/55 -mt-3 mb-6">
             <BadgeCheck className="w-3.5 h-3.5" style={{ color: '#F0562A' }} />
             <span>Rédigé par <a href="/auteur/houssem-hattab" className="font-bold text-white/80 underline underline-offset-2">Houssem Hattab</a>, gérant d&apos;Allo Nuisible IDF, avec nos techniciens certifiés Certibiocide</span>
-            <span className="text-white/60">·</span><span>Mis à jour le {maj}</span>
+            <span className="text-white/60">·</span><span>{dates ? <DatesTexte chemin={dates.chemin} maj={dates.maj} /> : <>Mis à jour le {maj}</>}</span>
           </p>
         )}
 
@@ -199,16 +201,25 @@ export function TarifsVille({ titre, intro, lignes, note, prix, objet, lieu }: {
         )}
         {reponse && <p className="text-white text-lg font-bold mb-3">{reponse}</p>}
         <p className="text-white/60 mb-8">{intro}</p>
+        {/* Vrai tableau HTML (13/12/2026) : prestation en en-tête de ligne, prix TTC en cellule */}
         <div className="rounded-2xl overflow-hidden text-left" style={card}>
-          {lignes.map((l, i) => (
-            <div key={l.label} className="flex items-center justify-between gap-4 p-5" style={i ? { borderTop: '1px solid rgba(255,255,255,0.08)' } : undefined}>
-              <div>
-                <p className="text-white font-black">{l.label}</p>
-                <p className="text-white/55 text-sm">{l.detail}</p>
-              </div>
-              <p className="font-black text-xl md:text-2xl whitespace-nowrap" style={{ color: '#F0562A' }}>{l.prix}</p>
-            </div>
-          ))}
+          <table className="w-full border-collapse">
+            <caption className="sr-only">{titre} : prix TTC par type d’intervention</caption>
+            <thead className="sr-only">
+              <tr><th scope="col">Intervention</th><th scope="col">Prix TTC</th></tr>
+            </thead>
+            <tbody>
+              {lignes.map((l, i) => (
+                <tr key={l.label} style={i ? { borderTop: '1px solid rgba(255,255,255,0.08)' } : undefined}>
+                  <th scope="row" className="p-5 pr-2 text-left font-normal align-middle">
+                    <span className="block text-white font-black">{l.label}</span>
+                    <span className="block text-white/55 text-sm">{l.detail}</span>
+                  </th>
+                  <td className="p-5 pl-2 text-right align-middle font-black text-xl md:text-2xl whitespace-nowrap" style={{ color: '#F0562A' }}>{l.prix}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
         <p className="text-white/55 text-sm mt-5">{note}</p>
       </div>

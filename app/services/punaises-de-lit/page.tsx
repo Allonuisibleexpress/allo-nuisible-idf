@@ -1,4 +1,5 @@
 import { FAQ_SERVICES } from '@/lib/faq-services'
+import { SignaturePage } from '@/components/DatesPage'
 import { secteurService } from '@/lib/secteurs'
 import { PUNAISES_DEMANDEES } from '@/lib/villes-demandees'
 import { pageMetadata } from '@/lib/seo'
@@ -104,5 +105,5 @@ export const metadata = pageMetadata({
 })
 
 export default function PunaisesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'punaises', secteur: secteurService('/services/punaises-de-lit') }} />
+  return <ServicePageTemplate data={{ ...data, urgenceSection: 'punaises', secteur: secteurService('/services/punaises-de-lit') }} signature={<SignaturePage chemin="/services/punaises-de-lit" nom={data.metaTitle} />} />
 }

@@ -1,4 +1,5 @@
 import { FAQ_SERVICES } from '@/lib/faq-services'
+import { SignaturePage } from '@/components/DatesPage'
 import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -70,5 +71,5 @@ export const metadata = pageMetadata({
 })
 
 export default function PigeonsPage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/pigeons') }} />
+  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/pigeons') }} signature={<SignaturePage chemin="/services/pigeons" nom={data.metaTitle} />} />
 }

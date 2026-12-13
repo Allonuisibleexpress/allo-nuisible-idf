@@ -1,4 +1,5 @@
 import FaqBloc from '@/components/FaqBloc'
+import { SignaturePage } from '@/components/DatesPage'
 import { Phone, ArrowRight, MapPin } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -158,6 +159,7 @@ export default function NosInterventionsPage() {
           { q: 'Ajoutez-vous régulièrement de nouveaux chantiers ?', a: 'Oui, au fil de nos interventions, ici, dans les récits du blog et sur notre chaîne YouTube @allonuisibleidf.' },
           { q: 'Vos interventions sont-elles garanties ?', a: 'Oui, 1 an pour tous les traitements et 3 mois pour la destruction de nids de guêpes et de frelons.' },
         ]} />
+        <SignaturePage chemin="/nos-interventions" />
       </main>
       <Footer />
     </>

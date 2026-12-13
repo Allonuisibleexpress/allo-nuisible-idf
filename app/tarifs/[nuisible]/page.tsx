@@ -1,5 +1,6 @@
 // Pages « prix par nuisible » (/tarifs/[nuisible], 20/11/2026). Contenu dans lib/prix-nuisibles/.
 // Seuls les prix de /tarifs sont affichés (« dès X € » ou « sur devis »). Voir lib/prix-nuisibles/types.ts.
+import { SignaturePage } from '@/components/DatesPage'
 import { OBJET_PRIX } from '@/lib/prix-liens'
 import { notFound } from 'next/navigation'
 import UrgenceNuisible, { type FamilleUrgence } from '@/components/UrgenceNuisible'
@@ -278,6 +279,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           </div>
           <p className="text-center text-white/60 text-sm mt-8">Page rédigée par <a href="/auteur/houssem-hattab" className="underline">Houssem Hattab</a>, gérant d’Allo Nuisible IDF. Prix en vigueur au 20 novembre 2026.</p>
         </section>
+        <SignaturePage chemin={`/tarifs/${params.nuisible}`} />
       </main>
       <Footer />
     </>

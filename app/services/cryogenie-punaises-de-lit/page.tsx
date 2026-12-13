@@ -3,6 +3,7 @@ import { secteurService } from '@/lib/secteurs'
 // titre principal « traitement punaises de lit écologique, sans biocide, cryogénie », vidéos de chantier détaillées).
 // « Écologique » = sans biocide, défini sur la page (lib/contenu-services/cryogenie.ts). Contenu et sources : même fichier.
 // 13/11/2026 : l'ancienne page /services/punaises-de-lit-ecologique est fusionnée ici (redirection permanente dans next.config.mjs).
+import { SignaturePage } from '@/components/DatesPage'
 import ReponseEcologique from '@/components/ReponseEcologique'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
@@ -137,5 +138,5 @@ export const metadata = pageMetadata({
 })
 
 export default function CryogeniePage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/cryogenie-punaises-de-lit') }} />
+  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/cryogenie-punaises-de-lit') }} signature={<SignaturePage chemin="/services/cryogenie-punaises-de-lit" nom={data.metaTitle} />} />
 }

@@ -1,6 +1,7 @@
 // Page « Avis clients » (20/11/2026, demande de l'utilisateur après l'audit face à Express).
 // Uniquement les vrais avis de la fiche Google (lib/avis-google.ts), copiés mot pour mot. Pas d'AggregateRating dans les
 // données structurées : Google interdit de reprendre des avis recueillis sur un autre site.
+import { SignaturePage } from '@/components/DatesPage'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
@@ -129,6 +130,7 @@ export default function AvisPage() {
         </section>
 
         <FaqBloc titre="Questions sur nos avis" items={FAQ} page="/avis" />
+        <SignaturePage chemin="/avis" id="https://allonuisibleidf.fr/avis" />
       </main>
       <Footer />
     </>

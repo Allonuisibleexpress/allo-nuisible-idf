@@ -1,4 +1,5 @@
 import FaqBloc from '@/components/FaqBloc'
+import { SignaturePage } from '@/components/DatesPage'
 import { Phone, ArrowRight, MapPin } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -96,6 +97,7 @@ export default function ZonesPage() {
           { q: 'Les frais de déplacement sont-ils compris ?', a: 'Le prix est annoncé dans le devis gratuit, avant l’intervention : vous connaissez le montant à payer avant que le technicien ne commence.' },
           { q: 'Comment trouver la page de ma ville ?', a: 'Choisissez votre département puis votre ville dans la liste de cette page, ou appelez le 07 68 07 72 19.' },
         ]} />
+        <SignaturePage chemin="/zones" />
       </main>
       <Footer />
     </>

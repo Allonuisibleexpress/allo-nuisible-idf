@@ -1,4 +1,5 @@
 import { FAQ_SERVICES } from '@/lib/faq-services'
+import { SignaturePage } from '@/components/DatesPage'
 import { secteurService } from '@/lib/secteurs'
 // Page centrale « Nos traitements écologiques, sans produit chimique » (13/11/2026, demande de l'utilisateur), onglet « Écologique » du menu.
 // Regroupe uniquement les offres réellement sans biocide : punaises de lit (cryogénie, vapeur, chambre froide),
@@ -172,5 +173,5 @@ export const metadata = pageMetadata({
 })
 
 export default function TraitementsSansProduitPage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/traitements-sans-produit-chimique') }} />
+  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/traitements-sans-produit-chimique') }} signature={<SignaturePage chemin="/services/traitements-sans-produit-chimique" nom={data.metaTitle} />} />
 }

@@ -1,4 +1,5 @@
 import { enrichi } from '@/components/ArticleService'
+import { DatesTexte, PageLd } from '@/components/DatesPage'
 import { parNom } from '@/lib/tri-villes'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import { refontePunaises } from '@/lib/refonte-punaises'
@@ -123,7 +124,8 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
   const autres = voisinesGaranties(VILLES_PUNAISES, v.slug)
   // Refonte page par page (28/11/2026) : dossier local original à la place des blocs communs répétés
   const r = refontePunaises(v.slug)
-  const maj = new Date(r?.maj ?? MAJ_PUNAISES).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+  const majIso = r?.maj ?? MAJ_PUNAISES
+  const chemin = `/punaises-de-lit/${v.slug}`
 
   // Résumé factuel, repris tel quel pour les moteurs et les assistants IA
   const rang = Math.max(0, VILLES_PUNAISES.findIndex((x) => x.slug === v.slug))
@@ -180,10 +182,11 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageLd chemin={chemin} nom={`Traitement punaises de lit ${v.a}`} maj={majIso} />
       <Navbar />
       <main>
         <HeroVille slug={v.slug} nom={v.nom} a={v.a} titre="Traitement punaises de lit"
-          fil={{ href: '/services/punaises-de-lit', label: 'Punaises de lit' }} dep={filDep}
+          fil={{ href: '/services/punaises-de-lit', label: 'Punaises de lit' }} dep={filDep} dates={{ chemin, maj: majIso }}
           prix="290 €" prixNote="Studio ou T1, 2 passages inclus. Devis gratuit."
           accroche={`${phraseDistance(v.slug, v.nom)} ${ACCROCHES[rang % ACCROCHES.length]}`} />
         <MiniaturesChantier a={v.a} photos={photosChantierVille('punaises', v.slug, CHANTIERS_PUNAISES_VILLE[v.slug]?.photos ?? [], 5)} />
@@ -385,7 +388,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
                 <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
                 <p className="text-white/55 text-sm">
                   Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des insecticides professionnels.
-                  Mis à jour le {maj}.
+                  <DatesTexte chemin={chemin} maj={majIso} />.
                 </p>
               </div>
             </div>

@@ -1,4 +1,5 @@
 import { parNom } from '@/lib/tri-villes'
+import { SignaturePage } from '@/components/DatesPage'
 import FaqBloc from '@/components/FaqBloc'
 import { existePage } from '@/lib/villes-famille'
 import { SAISONS_FAQ } from '@/lib/saisons-faq'
@@ -298,6 +299,7 @@ export default function CommunePage({ params }: { params: Params }) {
           SAISONS_FAQ[(['deratisation', 'souris', 'punaises', 'frelons', 'fourmis'] as const)[c.slug.length % 5]][c.slug.length % 3],
         ]} />
         <PoleSaintMaurice slug={c.slug} famille="zones" />
+        <SignaturePage chemin={`/zones/${params.departement}/${params.commune}`} />
       </main>
       <Footer />
     </>

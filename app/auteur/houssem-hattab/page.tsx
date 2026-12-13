@@ -1,6 +1,7 @@
 // Page auteur (20/11/2026, demande de l'utilisateur après l'audit face à Express) : Houssem Hattab, gérant, auteur des
 // articles du blog. Faits confirmés uniquement (5 ans d'expérience, intervient lui-même, base de Saint-Maurice).
 // Données structurées ProfilePage + Person ; la liste des articles est lue dans app/blog/articles.ts.
+import { SignaturePage } from '@/components/DatesPage'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
@@ -137,6 +138,7 @@ export default function AuteurPage() {
         </section>
 
         <FaqBloc titre="Questions sur l’auteur" items={FAQ} page="/auteur/houssem-hattab" />
+        <SignaturePage chemin="/auteur/houssem-hattab" />
       </main>
       <Footer />
     </>

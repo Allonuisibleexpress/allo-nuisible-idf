@@ -1,5 +1,6 @@
 // Page « Identifier un nuisible » (/identifier-nuisible) : test interactif, comparateurs de sosies, 28 fiches photo.
 // Vise « identifier un insecte », « quelle est cette bête », « reconnaître un nuisible ».
+import { SignaturePage } from '@/components/DatesPage'
 import { Phone, Camera, ShieldCheck, Search, Clock, Hand, Ruler } from 'lucide-react'
 import FaqLien from '@/components/FaqLien'
 import Navbar from '@/components/Navbar'
@@ -249,6 +250,7 @@ export default function IdentifierNuisiblePage() {
             </a>
           </div>
         </section>
+        <SignaturePage chemin="/identifier-nuisible" />
       </main>
       <Footer />
     </>

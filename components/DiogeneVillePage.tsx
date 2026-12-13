@@ -1,6 +1,7 @@
 // Page « Nettoyage syndrome de Diogène à [ville] » (06/12/2026). Même présentation que les pages ville refondues
 // (dératisation, punaises, frelons) : hero avec photo de mairie, chantier réel en images et en vidéo, dossier local écrit à
 // la main (lib/refonte-diogene.ts), FAQ propre à la ville, sources, maillage. Pages centrées.
+import { DatesTexte, PageLd } from '@/components/DatesPage'
 import { Phone, Check, ShieldCheck } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -40,7 +41,7 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
   const cp = codePostal(v.slug)
   const b = r.blocs!
   const autres = voisinesGaranties(villes, v.slug)
-  const maj = new Date(r.maj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+  const chemin = `${DIOGENE.base}/${v.slug}`
   const enBref = [
     `Intervention ${v.a} (${v.departement}, ${v.code}) et dans les communes voisines : ${v.proches.slice(0, 4).join(', ')}.`,
     'Débarras, tri, nettoyage approfondi, désinfection et traitement des nuisibles (rats, souris, cafards, punaises de lit) par la même équipe.',
@@ -79,10 +80,11 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageLd chemin={chemin} nom={`Nettoyage syndrome de Diogène ${v.a}`} maj={r.maj} />
       <Navbar />
       <main className="recit-centre">
         <HeroVille slug={v.slug} nom={v.nom} a={v.a} titre="Nettoyage syndrome de Diogène"
-          fil={{ href: DIOGENE.service, label: DIOGENE.court }}
+          fil={{ href: DIOGENE.service, label: DIOGENE.court }} dates={{ chemin, maj: r.maj }}
           prix={DIOGENE.prix} prixNote="Visite et devis gratuits. Débarras, nettoyage et désinfection compris."
           accroche={r.accroche} />
         <MiniaturesChantier a={v.a} ancre="#chantier-en-images" photos={CHANTIER_DIOGENE.photos} />
@@ -163,7 +165,7 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
               <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
               <div>
                 <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
-                <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide pour le traitement des nuisibles. Mis à jour le {maj}.</p>
+                <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide pour le traitement des nuisibles. <DatesTexte chemin={chemin} maj={r.maj} />.</p>
               </div>
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>

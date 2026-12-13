@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { datesArticle, dateFr } from '@/lib/dates-pages'
 import { OG_IMAGE } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -299,8 +300,8 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         image: imagesArticle,
         headline: titreDeclare,
         description: a.description,
-        datePublished: a.date,
-        dateModified: a.date,
+        datePublished: datesArticle(a.slug, a.date).pub,
+        dateModified: datesArticle(a.slug, a.date).maj,
         inLanguage: 'fr-FR',
         author: { '@type': 'Person', name: 'Houssem Hattab', jobTitle: 'Gérant', url: 'https://allonuisibleidf.fr/auteur/houssem-hattab', worksFor: { '@type': 'Organization', name: 'Allo Nuisible IDF', url: 'https://allonuisibleidf.fr' } },
         publisher: { '@type': 'Organization', name: 'Allo Nuisible IDF' },
@@ -346,7 +347,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', fontSize: '13px', color: 'rgba(255,255,255,0.55)' }}>
               <span>Par <a href="/auteur/houssem-hattab" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'underline' }}>Houssem Hattab</a>, gérant, et nos techniciens certifiés Certibiocide</span>
               <span>·</span>
-              <time dateTime={a.date}>{new Date(a.date).toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+              <span>Publié le <time dateTime={datesArticle(a.slug, a.date).pub}>{dateFr(datesArticle(a.slug, a.date).pub)}</time>{datesArticle(a.slug, a.date).maj !== datesArticle(a.slug, a.date).pub && <>, mis à jour le <time dateTime={datesArticle(a.slug, a.date).maj}>{dateFr(datesArticle(a.slug, a.date).maj)}</time></>}</span>
               <span>·</span>
               <span>Lecture {a.readMin} min</span>
             </div>

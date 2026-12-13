@@ -1,4 +1,5 @@
 import FaqBloc from '@/components/FaqBloc'
+import { SignaturePage } from '@/components/DatesPage'
 import Link from 'next/link'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -79,6 +80,7 @@ export default function BlogPage() {
           { q: 'Proposez-vous des solutions écologiques dans le blog ?', a: 'Oui : dératisation sans mort-aux-rats, punaises de lit sans insecticide, cryogénie, vapeur sèche. Écologique veut dire chez nous sans biocide déposé.' },
           { q: 'Puis-je poser une question sur un article ?', a: 'Oui, appelez le 07 68 07 72 19 ou envoyez une photo sur WhatsApp : nous vous répondons gratuitement.' },
         ]} />
+        <SignaturePage chemin="/blog" />
       </main>
       <Footer />
     </>

@@ -1,4 +1,5 @@
 import { ARTICLES } from '@/app/blog/articles'
+import { DatesTexte, PageLd, SignaturePage } from '@/components/DatesPage'
 import { OBJET_PRIX } from '@/lib/prix-liens'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import UrgenceDeratisation from '@/components/UrgenceDeratisation'
@@ -195,6 +196,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   const nid = s === 'frelons' || s === 'guepes'
   const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d], b } : undefined
   const url = `${SITE_URL}${c.base}/${d}`
+  const chemin = `${c.base}/${d}`
   const autresDeps = DEP_SLUGS.filter((x) => x !== d && pageDepExiste(s, x))
   // Articles du blog sur le même nuisible (13/11/2026)
   const CAT: Record<string, string> = { deratisation: 'Rongeurs', souris: 'Rongeurs', punaises: 'Punaises de lit', frelons: 'Guêpes et frelons', guepes: 'Guêpes et frelons', cafards: 'Cafards', puces: 'Puces' }
@@ -257,6 +259,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageLd chemin={chemin} nom={`${c.h1} ${dep.dans}`} maj={(rd ?? rf)?.maj} />
       <Navbar />
       <main>
         {/* ── HERO ── */}
@@ -590,7 +593,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                 <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
                 <div>
                   <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
-                  <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des {rf ? 'insecticides' : 'raticides'} professionnels. Mis à jour le {new Date((rd ?? rf)!.maj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.</p>
+                  <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des {rf ? 'insecticides' : 'raticides'} professionnels. <DatesTexte chemin={chemin} maj={(rd ?? rf)!.maj} />.</p>
                 </div>
               </div>
               <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
@@ -642,6 +645,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             <a href={dep.zone} className="inline-flex items-center gap-1 text-sm font-bold mt-8" style={{ color: '#F0562A' }}>Tous nos services {dep.dans} <ArrowRight className="w-4 h-4" /></a>
           </div>
         </section>
+        {!(rd || rf) && <SignaturePage chemin={chemin} ld={false} />}
       </main>
       <Footer />
     </>

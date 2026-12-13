@@ -1,4 +1,5 @@
 import { parNom } from '@/lib/tri-villes'
+import { DatesTexte, PageLd } from '@/components/DatesPage'
 import UrgenceNuisible, { familleDepuisBase } from '@/components/UrgenceNuisible'
 import { filDepartement } from '@/lib/departements-services'
 import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from 'lucide-react'
@@ -180,7 +181,8 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
   const faq = r ? r.faq : [...faqBase, ...faqLocaleFamille(v, profilFaq.famille, profilFaq.tarifs, faqBase)]
   const db = rang % Math.max(1, c.enBref.length)
   const enBref = [`Intervention ${v.a} (${v.departement}, ${v.code}) et dans les communes voisines : ${v.proches.slice(0, 4).join(', ')}.`, ...[...c.enBref.slice(db), ...c.enBref.slice(0, db)].slice(0, 3)]
-  const maj = new Date(r?.maj ?? c.maj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+  const majIso = r?.maj ?? c.maj
+  const chemin = `${c.basePath}/${v.slug}`
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -214,10 +216,11 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageLd chemin={chemin} nom={`${profil.heroTitre} ${v.a}`} maj={majIso} />
       <Navbar />
       <main className={c.centre ? 'recit-centre' : undefined}>
         <HeroVille slug={v.slug} nom={v.nom} a={v.a} titre={profil.heroTitre}
-          fil={{ href: c.pilier.href, label: c.pilier.label }} dep={filDep}
+          fil={{ href: c.pilier.href, label: c.pilier.label }} dep={filDep} dates={{ chemin, maj: majIso }}
           prix={profil.prix} prixNote={profil.prixNote} garantie={c.garantie}
           accroche={r ? r.accroche : `${phraseDistance(v.slug, v.nom)} ${profil.accroches[rang % profil.accroches.length]}`} />
         {CHANTIERS_VILLE[sl]?.[v.slug] ? (
@@ -561,7 +564,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
               <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
               <div>
                 <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
-                <p className="text-white/55 text-sm">{c.certification} Mis à jour le {maj}.</p>
+                <p className="text-white/55 text-sm">{c.certification} <DatesTexte chemin={chemin} maj={majIso} />.</p>
               </div>
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
