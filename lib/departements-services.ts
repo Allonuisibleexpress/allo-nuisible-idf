@@ -10,7 +10,7 @@ export type DepSlug = 'paris' | 'val-de-marne' | 'hauts-de-seine' | 'seine-saint
 export type ServiceDepBase = 'deratisation' | 'punaises' | 'frelons' | 'cafards' | 'souris' | 'puces'
 // 13/12/2026 : « guepes » (/destruction-nid-guepes/<dép>) n'existe que pour les départements listés dans DEPS_GUEPES
 export type ServiceDep = ServiceDepBase | 'guepes'
-export const DEPS_GUEPES: DepSlug[] = ['val-de-marne', 'paris', 'hauts-de-seine']
+export const DEPS_GUEPES: DepSlug[] = ['val-de-marne', 'paris', 'hauts-de-seine', 'seine-saint-denis']
 export const depsDuService = (s: ServiceDep): DepSlug[] => (s === 'guepes' ? DEPS_GUEPES : DEP_SLUGS)
 export const pageDepExiste = (s: ServiceDep, d: DepSlug) => depsDuService(s).includes(d)
 
