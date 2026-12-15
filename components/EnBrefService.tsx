@@ -20,7 +20,7 @@ export default function EnBrefService({ cle }: { cle: string }) {
           ))}
         </dl>
         <div className="text-center flex flex-col items-center">
-          {prixHref(cle) && <a href={prixHref(cle)!} className="inline-flex mt-4 text-sm font-bold underline underline-offset-4" style={{ color: '#F0562A' }}>Tous les prix {PRIX_LABELS[prixSlug(cle)!]} en détail</a>}
+          {prixHref(cle) && <a href={prixHref(cle)!} className="inline-flex mt-4 text-sm font-bold underline underline-offset-4" style={{ color: '#F0562A' }}>Prix {PRIX_LABELS[prixSlug(cle)!]} 2027 : tout le détail</a>}
           <LienWhatsApp />
         </div>
       </div>

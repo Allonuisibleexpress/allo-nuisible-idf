@@ -41,6 +41,14 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
   if (!p) notFound()
   const marche = marche2027(p.slug)
   const stat = marche ? statMarche(marche) : null
+  // 15/12/2026 : question « prix moyen 2027 » en tête de FAQ (données structurées FAQPage via FaqBloc).
+  const objet = OBJET_PRIX[p.slug]
+  const minus = (t: string) => (/^[A-Z][0-9]/.test(t) ? t : t.charAt(0).toLowerCase() + t.slice(1))
+  const faq2027 = marche && stat && objet
+    ? (stat.moyenne != null
+      ? { q: `Quel est le prix moyen d’${objet} en 2027 ?`, a: `En Île-de-France, le prix de départ moyen d’${objet} est de ${stat.moyenne} € TTC : c’est la moyenne des prix publiés par ${stat.nb} entreprises${marche.compare ? ` (${marche.compare})` : ''}, relevés le ${RELEVE_PRIX_DATE}, de ${stat.min} à ${stat.max} €. Chez Allo Nuisible IDF, le prix 2027 démarre à ${marche.notre} € TTC (${minus(marche.inclus)}).` }
+      : { q: `Combien coûte ${objet} en 2027 ?`, a: `Chez Allo Nuisible IDF, ${objet} coûte dès ${marche.notre} € TTC en 2027 (${minus(marche.inclus)}). Trop peu d’entreprises publient un prix comparable pour calculer un prix moyen fiable en Île-de-France.` })
+    : null
   const villes = p.famille ? villesFamille(p.famille as FamilleVille, 30) : []
   const autres = PAGES_PRIX.filter((x) => x.slug !== p.slug)
   const url = `${SITE_URL}/tarifs/${p.slug}`
@@ -48,7 +56,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
   const jsonLd = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebPage', '@id': `${url}#page`, url, name: p.titreSeo, inLanguage: 'fr-FR', author: { '@id': GERANT['@id'] }, about: { '@id': `${url}#service` } },
     { '@type': 'Service', '@id': `${url}#service`, name: p.h1, provider: { '@id': `${SITE_URL}/#entreprise` }, areaServed: { '@type': 'AdministrativeArea', name: 'Île-de-France' },
-      offers: { '@type': 'Offer', priceCurrency: 'EUR', price: prixNum, priceSpecification: { '@type': 'PriceSpecification', minPrice: prixNum, priceCurrency: 'EUR', valueAddedTaxIncluded: true }, availability: 'https://schema.org/InStock' } },
+      offers: { '@type': 'Offer', priceCurrency: 'EUR', price: prixNum, priceSpecification: { '@type': 'PriceSpecification', minPrice: prixNum, priceCurrency: 'EUR', valueAddedTaxIncluded: true }, availability: 'https://schema.org/InStock', priceValidUntil: '2027-12-31' } },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE_URL }, { '@type': 'ListItem', position: 2, name: 'Tarifs', item: `${SITE_URL}/tarifs` }, { '@type': 'ListItem', position: 3, name: `Prix ${p.nom}`, item: url }] },
   ] }
   const H2 = ({ children }: { children: React.ReactNode }) => <h2 className="text-2xl md:text-3xl font-black text-white mb-5 text-center">{children}</h2>
@@ -304,7 +312,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           </section>
         )}
 
-        <FaqBloc titre={`Questions sur le prix : ${p.nom}`} items={p.faq} page={`/tarifs/${p.slug}`} fond="#0d0d0d" />
+        <FaqBloc titre={`Questions sur le prix : ${p.nom}`} items={faq2027 ? [faq2027, ...p.faq] : p.faq} page={`/tarifs/${p.slug}`} fond="#0d0d0d" />
 
         {/* Guides et autres prix */}
         <section className="px-4 py-14">
@@ -319,8 +327,8 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
             <div className="rounded-2xl p-5" style={card}>
               <h2 className="font-black text-white text-lg mb-3">Les prix des autres nuisibles</h2>
               <ul className="grid sm:grid-cols-2 gap-2 text-sm">
-                {autres.map((a) => <li key={a.slug}><a href={`/tarifs/${a.slug}`} className="underline underline-offset-2 text-white/85 hover:text-white">Prix {a.nom} : dès {a.prixDes}</a></li>)}
-                <li><a href="/tarifs" className="underline underline-offset-2 font-bold" style={{ color: O }}>Tous nos tarifs</a></li>
+                {autres.map((a) => <li key={a.slug}><a href={`/tarifs/${a.slug}`} className="underline underline-offset-2 text-white/85 hover:text-white">Prix {a.nom} 2027 : dès {a.prixDes}</a></li>)}
+                <li><a href="/tarifs" className="underline underline-offset-2 font-bold" style={{ color: O }}>Tous nos tarifs 2027</a></li>
               </ul>
             </div>
           </div>

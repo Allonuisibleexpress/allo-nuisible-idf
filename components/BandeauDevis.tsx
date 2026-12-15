@@ -46,7 +46,7 @@ export default function BandeauDevis({ slug, mot, a, prix }: { slug: string; mot
           <BoutonWhatsApp />
         </div>
         {prixHref(mot) && (
-          <p className="mt-6"><a href={prixHref(mot)!} className="font-bold underline underline-offset-4" style={{ color: '#F0562A' }}>Prix {PRIX_LABELS[prixSlug(mot)!]} : ce qui est compris, ce qui fait varier le prix</a></p>
+          <p className="mt-6"><a href={prixHref(mot)!} className="font-bold underline underline-offset-4" style={{ color: '#F0562A' }}>Prix {PRIX_LABELS[prixSlug(mot)!]} 2027 : ce qui est compris, ce qui fait varier le prix</a></p>
         )}
       </div>
     </section>

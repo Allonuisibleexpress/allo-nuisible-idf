@@ -4,7 +4,7 @@ export const PRIX_PUNAISES: PagePrix = {
   slug: 'punaises-de-lit',
   nom: 'punaises de lit',
   titreSeo: 'Prix traitement punaises de lit : dès 290 € (2027)',
-  description: 'Combien coûte un traitement contre les punaises de lit en Île-de-France ? Dès 290 € TTC, 2 passages inclus, garantie 1 an, sans majoration le week-end.',
+  description: 'Combien coûte un traitement contre les punaises de lit en Île-de-France en 2027 ? Dès 290 € TTC, 2 passages inclus, garantie 1 an, sans majoration le week-end.',
   h1: 'Prix 2027 d’un traitement contre les punaises de lit en Île-de-France',
   prixDes: '290 €',
   garantie: '1 an',

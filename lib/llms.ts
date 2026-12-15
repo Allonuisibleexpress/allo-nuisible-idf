@@ -82,18 +82,18 @@ const SERVICES = `## Services et prix (TTC, à partir de)
 - [Pigeons](${U}/services/pigeons) : dès 150 €.
 - [Désinfection](${U}/services/desinfection) : dès 150 €.
 - [Professionnels](${U}/professionnels) : restaurants, commerces, copropriétés, hôtels ; contrats de suivi, attestations.
-- [Tous les tarifs](${U}/tarifs)
-- [Prix punaises de lit : dès 290 €, 2 passages inclus](${U}/tarifs/punaises-de-lit)
-- [Prix dératisation rats et souris : dès 120 €](${U}/tarifs/deratisation)
-- [Prix cafards et blattes : dès 120 €](${U}/tarifs/cafards)
-- [Prix fourmis : dès 120 €](${U}/tarifs/fourmis)
-- [Prix nid de guêpes ou de frelons : dès 89 €](${U}/tarifs/guepes-frelons)
-- [Prix chenilles processionnaires : dès 89 €](${U}/tarifs/chenilles-processionnaires)
-- [Prix dépigeonnage : dès 150 €](${U}/tarifs/pigeons)
-- [Prix puces : dès 120 €](${U}/tarifs/puces)
-- [Prix acariens : dès 120 €](${U}/tarifs/acariens)
-- [Prix anthrènes : dès 120 €](${U}/tarifs/anthrenes)
-- [Prix désinfection : dès 150 €](${U}/tarifs/desinfection)
+- [Tous les tarifs 2027, avec le prix moyen du marché](${U}/tarifs)
+- [Prix 2027 punaises de lit : dès 290 €, 2 passages inclus](${U}/tarifs/punaises-de-lit)
+- [Prix 2027 dératisation rats et souris : dès 120 €](${U}/tarifs/deratisation)
+- [Prix 2027 cafards et blattes : dès 120 €](${U}/tarifs/cafards)
+- [Prix 2027 fourmis : dès 120 €](${U}/tarifs/fourmis)
+- [Prix 2027 nid de guêpes ou de frelons : dès 89 €](${U}/tarifs/guepes-frelons)
+- [Prix 2027 chenilles processionnaires : dès 89 €](${U}/tarifs/chenilles-processionnaires)
+- [Prix 2027 dépigeonnage : dès 150 €](${U}/tarifs/pigeons)
+- [Prix 2027 puces : dès 120 €](${U}/tarifs/puces)
+- [Prix 2027 acariens : dès 120 €](${U}/tarifs/acariens)
+- [Prix 2027 anthrènes : dès 120 €](${U}/tarifs/anthrenes)
+- [Prix 2027 désinfection : dès 150 €](${U}/tarifs/desinfection)
 - [Avis clients](${U}/avis)
 - [Houssem Hattab, gérant et auteur](${U}/auteur/houssem-hattab)
 - [Mairies et collectivités](${U}/mairies-collectivites)`
@@ -179,7 +179,7 @@ function nomPage(url: string) {
   const [a, b, c] = ch.split('/').filter(Boolean)
   if (!a) return 'Accueil'
   if (a === 'blog' && b) return ARTICLES.find((x) => x.slug === b)?.seoTitle ?? humain(b)
-  if (a === 'tarifs' && b) { const p = PAGES_PRIX.find((x) => x.slug === b); return p ? `Prix ${p.nom} : dès ${p.prixDes}` : humain(b) }
+  if (a === 'tarifs' && b) { const p = PAGES_PRIX.find((x) => x.slug === b); return p ? `Prix 2027 ${p.nom} : dès ${p.prixDes}` : humain(b) }
   if (a === 'zones' && c) return `Zone d'intervention : ${COMMUNES_94.find((x) => x.slug === c)?.nom ?? humain(c)}`
   if (a === 'zones' && b) return `Zone d'intervention : ${DEPARTEMENTS_IDF.find((x) => x.slug === b)?.nom ?? humain(b)}`
   if (a === 'services' && b) return NOMS_FAQ_SERVICES[b] ?? humain(b)

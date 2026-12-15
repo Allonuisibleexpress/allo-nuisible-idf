@@ -50,7 +50,8 @@ const navLinks: { label: string; href: string; court?: string; deuxLignes?: stri
   { label: 'Traitement sans produits chimiques ni biocide · Écologique', deuxLignes: ['Sans produits chimiques', 'ni biocide · Écologique'], href: '/services/traitements-sans-produit-chimique', external: true, eco: true },
   { label: 'Identifier un nuisible', court: 'Identifier', href: '/identifier-nuisible', external: true },
   { label: 'Nos interventions en vidéo', deuxLignes: ['Nos interventions', 'en vidéo'], href: '/nos-interventions', external: true },
-  { label: 'Tarifs', href: '/tarifs', external: true },
+  // 15/12/2026 : « Tarifs 2027 » sur deux lignes en grand écran (sinon le bouton Devis sort de l'écran à 1280 px).
+  { label: 'Tarifs 2027', deuxLignes: ['Tarifs ', '2027'], href: '/tarifs', external: true },
   { label: 'Blog', href: '/blog', external: true },
   { label: 'FAQ', href: '/faq', external: true },
   { label: 'Professionnels', court: 'Pros', href: '/professionnels', external: true },

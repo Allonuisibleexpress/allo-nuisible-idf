@@ -11,7 +11,7 @@ import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 const quickLinks = [
   { label: 'Accueil', href: '/' },
   { label: 'Services', href: '/#services' },
-  { label: 'Tarifs', href: '/tarifs' },
+  { label: 'Tarifs 2027', href: '/tarifs' },
   { label: 'FAQ', href: '/faq' },
   { label: 'Blog', href: '/blog' },
   { label: 'Qui sommes-nous', href: '/qui-sommes-nous' },
