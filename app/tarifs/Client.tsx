@@ -252,7 +252,7 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
                       <th scope="row" className="px-4 py-4 text-white font-bold"><a href={`/tarifs/${l.slug}`} className="underline underline-offset-2">{l.nuisible}</a></th>
                       <td className="px-4 py-4"><span className="text-white/60 text-xs">dès </span><span className="font-black text-2xl" style={{ color: '#F0562A' }}>{l.notre} €</span></td>
                       <td className="px-4 py-4">{l.moyenne != null ? <span className="text-white font-bold text-lg">{l.moyenne} €</span> : <span className="text-white/60 text-xs">pas assez de prix publiés</span>}</td>
-                      <td className="px-4 py-4 text-white/75">{l.nb >= 2 ? <>{l.min} à {l.max} € <span className="text-white/60 text-xs">({l.nb} entreprises)</span></> : l.nb === 1 ? <>{l.min} € <span className="text-white/60 text-xs">(une seule entreprise)</span></> : <span className="text-white/60 text-xs">aucun prix comparable</span>}{l.compare && <span className="block text-white/60 text-xs">{l.compare}</span>}</td>
+                      <td className="px-4 py-4 text-white/75">{l.moyenne != null ? <>{l.min} à {l.max} € <span className="text-white/60 text-xs">({l.nb} entreprises)</span>{l.compare && <span className="block text-white/60 text-xs">{l.compare}</span>}</> : <span className="text-white/60 text-xs">pas de fourchette fiable</span>}</td>
                     </tr>
                   ))}
                 </tbody>

@@ -97,7 +97,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           <section id="prix-2027-marche" className="px-4 pb-12 scroll-mt-24" aria-labelledby="titre-prix-2027">
             <div className="max-w-4xl mx-auto">
               <h2 id="titre-prix-2027" className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Prix {p.nom} en <span style={{ color: O }}>2027</span> : notre tarif face au prix moyen</h2>
-              <div className="grid sm:grid-cols-3 gap-3 mb-6 text-center">
+              <div className={`grid gap-3 mb-6 text-center ${stat.moyenne != null ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
                 <div className="rounded-2xl p-5" style={{ background: 'rgba(232,68,26,0.08)', border: '1px solid rgba(232,68,26,0.3)' }}>
                   <p className="text-white/70 text-xs font-bold uppercase tracking-widest mb-2">Notre prix 2027</p>
                   <p><span className="text-white/60 text-sm font-semibold">dès </span><span className="font-black text-4xl" style={{ color: O }}>{marche.notre} €</span></p>
@@ -109,14 +109,13 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
                     ? (<><p className="font-black text-4xl text-white">{stat.moyenne} €</p><p className="text-white/60 text-xs mt-1">TTC, prix de départ</p></>)
                     : (<p className="font-bold text-white text-base leading-snug mt-2">Pas assez de prix publiés pour une moyenne fiable</p>)}
                 </div>
-                <div className="rounded-2xl p-5" style={card}>
-                  <p className="text-white/70 text-xs font-bold uppercase tracking-widest mb-2">Prix de départ publiés</p>
-                  {stat.nb >= 2
-                    ? (<><p className="font-black text-2xl text-white">{stat.min} à {stat.max} €</p><p className="text-white/60 text-xs mt-1">{stat.nb} entreprises d’Île-de-France</p></>)
-                    : stat.nb === 1
-                      ? (<><p className="font-black text-2xl text-white">{stat.min} €</p><p className="text-white/60 text-xs mt-1">une seule entreprise</p></>)
-                      : (<p className="font-bold text-white text-base leading-snug mt-2">Aucun prix comparable publié</p>)}
-                </div>
+                {stat.moyenne != null && (
+                  <div className="rounded-2xl p-5" style={card}>
+                    <p className="text-white/70 text-xs font-bold uppercase tracking-widest mb-2">Prix de départ publiés</p>
+                    <p className="font-black text-2xl text-white">{stat.min} à {stat.max} €</p>
+                    <p className="text-white/60 text-xs mt-1">{stat.nb} entreprises d’Île-de-France</p>
+                  </div>
+                )}
               </div>
               <div className="rounded-2xl p-5 md:p-6 mb-4" style={card}>
                 <h3 className="font-black text-white mb-2">Pourquoi ce prix ?</h3>
