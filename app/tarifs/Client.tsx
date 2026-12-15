@@ -6,6 +6,11 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import { PestIcon, type PestKey } from '@/components/PestIcons'
 import { prixHref } from '@/lib/prix-liens'
+import { MARCHE_2027, RELEVE_PRIX_DATE, RELEVE_PRIX_NB, MOYENNE_MIN, statMarche, liste } from '@/lib/prix-marche-2027'
+
+const LIGNES = MARCHE_2027.map((l) => ({ ...l, ...statMarche(l) }))
+const SANS_MOYENNE = LIGNES.filter((l) => l.moyenne == null).map((l) => l.pour)
+const AVEC_MOYENNE = LIGNES.filter((l) => l.moyenne != null)
 
 const PHONE = '07 68 07 72 19'
 const PHONE_HREF = 'tel:+33768077219'
@@ -13,6 +18,7 @@ const ACCENT = '#E8441A'
 const WA = 'https://wa.me/33768077219'
 
 // Prix « à partir de », alignés sur la grille publique d'Allo Nuisible Express (consultée le 30/10/2026).
+// 15/12/2026 : page passée en « Prix des nuisibles 2027 » (demande de l'utilisateur) avec comparaison au prix moyen du marché (lib/prix-marche-2027.ts).
 // price = montant de départ en euros ; null = « Sur devis » (cas complexes).
 const services: { name: string; icon: string; href: string; tiers: { label: string; price: string | null; unit?: string; details: string; highlight?: boolean }[] }[] = [
   {
@@ -137,6 +143,21 @@ const services: { name: string; icon: string; href: string; tiers: { label: stri
   },
 ]
 
+// Prix 2027 affichés en gros en haut de page (prix de départ de la grille ci-dessus).
+const PRIX_GROS = [
+  { n: 'Nid de guêpes, frelons', p: '89', href: '/tarifs/guepes-frelons' },
+  { n: 'Punaises de lit', p: '290', href: '/tarifs/punaises-de-lit' },
+  { n: 'Cafards, blattes', p: '120', href: '/tarifs/cafards' },
+  { n: 'Rats, souris', p: '120', href: '/tarifs/deratisation' },
+  { n: 'Fourmis', p: '120', href: '/tarifs/fourmis' },
+  { n: 'Pigeons', p: '150', href: '/tarifs/pigeons' },
+  { n: 'Puces', p: '120', href: '/tarifs/puces' },
+  { n: 'Chenilles processionnaires', p: '89', href: '/tarifs/chenilles-processionnaires' },
+  { n: 'Désinfection', p: '150', href: '/tarifs/desinfection' },
+  { n: 'Acariens', p: '120', href: '/tarifs/acariens' },
+  { n: 'Anthrènes', p: '120', href: '/tarifs/anthrenes' },
+]
+
 const guarantees = [
   'Devis gratuit confirmé avant intervention',
   'Tarif annoncé = tarif final, sans surprise',
@@ -161,14 +182,32 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
           <div className="relative max-w-3xl mx-auto text-center">
             <div className="inline-flex items-center gap-2 rounded-full px-4 py-2 mb-6" style={{ background: 'rgba(232,68,26,0.12)', border: '1px solid rgba(232,68,26,0.25)' }}>
               <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-              <span className="text-xs font-black tracking-widest uppercase" style={{ color: '#F0562A' }}>Prix TTC · Devis gratuit · Sans engagement</span>
+              <span className="text-xs font-black tracking-widest uppercase" style={{ color: '#F0562A' }}>Tarifs 2027 · Prix TTC · Devis gratuit</span>
             </div>
             <h1 className="text-4xl sm:text-5xl font-black text-white leading-tight mb-4 tracking-tight">
-              Nos <span style={{ color: '#F0562A' }}>tarifs</span>
+              Prix des nuisibles <span style={{ color: '#F0562A' }}>2027</span> : nos tarifs
             </h1>
-            <p className="text-lg text-white/55 mb-8 leading-relaxed max-w-xl mx-auto">
-              Prix de départ TTC pour chaque nuisible. Le prix exact est confirmé par un devis gratuit avant toute intervention, sans frais cachés.
+            <p className="text-lg text-white/70 mb-8 leading-relaxed max-w-xl mx-auto">
+              Nos <strong className="text-white">prix de départ TTC pour 2027</strong>, nuisible par nuisible, comparés au <strong className="text-white">prix moyen</strong> publié par d’autres entreprises d’Île-de-France. Le prix exact est confirmé par un devis gratuit avant toute intervention.
             </p>
+            {/* Prix en gros */}
+            <ul className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-9 text-left">
+              {PRIX_GROS.map(({ n, p, href }) => (
+                <li key={n}>
+                  <a href={href} className="block rounded-2xl px-4 py-4 h-full transition-all hover:scale-[1.02]" style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(232,68,26,0.3)' }}>
+                    <span className="block text-white/80 text-sm font-bold mb-1">{n}</span>
+                    <span className="block text-white/60 text-xs font-semibold">dès</span>
+                    <span className="whitespace-nowrap"><span className="font-black text-3xl sm:text-4xl" style={{ color: '#F0562A' }}>{p} €</span><span className="text-white/60 text-xs font-semibold"> TTC</span></span>
+                  </a>
+                </li>
+              ))}
+              <li>
+                <a href="#prix-moyen-2027" className="flex flex-col justify-center rounded-2xl px-4 py-4 h-full transition-all hover:scale-[1.02]" style={{ background: 'rgba(232,68,26,0.12)', border: '1px solid rgba(232,68,26,0.45)' }}>
+                  <span className="block text-white text-sm font-black mb-1">Prix moyen du marché</span>
+                  <span className="text-white/75 text-xs font-semibold leading-snug">Comparer nos prix 2027 à ceux des autres entreprises d’Île-de-France</span>
+                </a>
+              </li>
+            </ul>
             <a href={PHONE_HREF} className="inline-flex items-center gap-2.5 font-black text-white px-8 py-4 rounded-2xl text-sm" style={{ background: ACCENT, boxShadow: '0 6px 28px rgba(232,68,26,0.4)' }}>
               <Phone className="w-4 h-4" />Devis gratuit : {PHONE}
             </a>
@@ -187,8 +226,65 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
           </div>
         </div>
 
+        {/* PRIX MOYEN 2027 : NOS PRIX FACE AU MARCHÉ */}
+        <section id="prix-moyen-2027" className="py-16 md:py-20 px-4 scroll-mt-20" style={{ background: '#080808' }} aria-labelledby="titre-prix-moyen-2027">
+          <div className="max-w-5xl mx-auto">
+            <h2 id="titre-prix-moyen-2027" className="text-3xl sm:text-4xl font-black text-white text-center leading-tight mb-4">
+              Prix moyen d’un traitement en <span style={{ color: '#F0562A' }}>2027</span> : nos prix face au marché
+            </h2>
+            <p className="text-white/70 text-center max-w-3xl mx-auto mb-10 leading-relaxed">
+              Combien coûte un exterminateur en Île-de-France ? Le {RELEVE_PRIX_DATE}, nous avons relevé les prix de départ TTC publiés par {RELEVE_PRIX_NB} autres sociétés de désinsectisation et de dératisation d’Île-de-France, pour un logement de particulier. Voici, pour chaque nuisible, notre prix 2027, la moyenne de ces prix et la fourchette constatée. Chaque nuisible a sa page de prix détaillée : cliquez sur son nom.
+            </p>
+            <div className="overflow-x-auto rounded-2xl" style={{ border: '1px solid rgba(255,255,255,0.08)' }}>
+              <table className="w-full text-sm text-left min-w-[680px]">
+                <caption className="sr-only">Prix de départ 2027 par nuisible : notre prix, prix moyen et fourchette des prix publiés en Île-de-France</caption>
+                <thead style={{ background: 'rgba(232,68,26,0.08)' }}>
+                  <tr className="text-white">
+                    <th scope="col" className="px-4 py-3 font-black">Nuisible</th>
+                    <th scope="col" className="px-4 py-3 font-black">Notre prix 2027</th>
+                    <th scope="col" className="px-4 py-3 font-black">Prix moyen du marché</th>
+                    <th scope="col" className="px-4 py-3 font-black">Prix de départ publiés</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {LIGNES.map((l) => (
+                    <tr key={l.slug} style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
+                      <th scope="row" className="px-4 py-4 text-white font-bold"><a href={`/tarifs/${l.slug}`} className="underline underline-offset-2">{l.nuisible}</a></th>
+                      <td className="px-4 py-4"><span className="text-white/60 text-xs">dès </span><span className="font-black text-2xl" style={{ color: '#F0562A' }}>{l.notre} €</span></td>
+                      <td className="px-4 py-4">{l.moyenne != null ? <span className="text-white font-bold text-lg">{l.moyenne} €</span> : <span className="text-white/60 text-xs">pas assez de prix publiés</span>}</td>
+                      <td className="px-4 py-4 text-white/75">{l.nb >= 2 ? <>{l.min} à {l.max} € <span className="text-white/60 text-xs">({l.nb} entreprises)</span></> : l.nb === 1 ? <>{l.min} € <span className="text-white/60 text-xs">(une seule entreprise)</span></> : <span className="text-white/60 text-xs">aucun prix comparable</span>}{l.compare && <span className="block text-white/60 text-xs">{l.compare}</span>}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-white/60 text-xs text-center mt-3 max-w-3xl mx-auto leading-relaxed">
+              Prix TTC « à partir de » lus le {RELEVE_PRIX_DATE} sur les pages de prix publiques de {RELEVE_PRIX_NB} entreprises de lutte contre les nuisibles d’Île-de-France. Prix moyen : moyenne des prix de départ publiés, arrondie à l’euro, donnée seulement si au moins {MOYENNE_MIN} entreprises publient un prix comparable. Punaises de lit : prix du traitement complet quand l’entreprise affiche un prix par passage. Prix hors taxes et prix au mètre exclus.
+            </p>
+
+            <h3 className="text-2xl font-black text-white text-center mt-14 mb-6">Pourquoi notre prix est plus haut ou plus bas que la moyenne</h3>
+            <div className="grid md:grid-cols-2 gap-4">
+              {LIGNES.map((l) => (
+                <div key={l.slug} className="rounded-2xl p-5" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)' }}>
+                  <p className="font-black text-white mb-1"><a href={`/tarifs/${l.slug}`} className="underline underline-offset-2">{l.nuisible}</a> : dès {l.notre} € <span className="text-white/60 font-semibold">{l.moyenne != null ? `(moyenne ${l.moyenne} €)` : '(pas de moyenne)'}</span></p>
+                  <p className="text-xs font-bold mb-2" style={{ color: '#F0562A' }}>Compris : {l.inclus}</p>
+                  <p className="text-white/70 text-sm leading-relaxed">{l.pourquoi}</p>
+                </div>
+              ))}
+            </div>
+
+            <h3 className="text-2xl font-black text-white text-center mt-14 mb-4">Traitement en urgence : le prix change-t-il ?</h3>
+            <p className="text-white/70 text-center max-w-3xl mx-auto leading-relaxed">
+              Non. Une intervention en urgence, le soir, le week-end ou un jour férié est facturée au même prix 2027 que le reste de la semaine : aucune majoration. Pour {liste(SANS_MOYENNE)}, trop peu d’entreprises publient un prix comparable pour calculer une moyenne fiable : nous affichons notre prix de départ, dans la grille ci-dessous.
+            </p>
+          </div>
+        </section>
+
         {/* GRILLE TARIFS */}
         <section className="py-16 md:py-24 px-4" style={{ background: '#0d0d0d' }}>
+          <h2 className="text-3xl sm:text-4xl font-black text-white text-center leading-tight mb-10">
+            Grille des tarifs <span style={{ color: '#F0562A' }}>2027</span> de notre entreprise de désinsectisation
+          </h2>
           <div className="max-w-6xl mx-auto space-y-8">
             {services.map(({ name, icon, href, tiers }) => (
               <div key={name} className="rounded-2xl overflow-hidden" style={{ border: '1px solid rgba(255,255,255,0.08)', background: 'rgba(255,255,255,0.02)' }}>
@@ -256,6 +352,9 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
           </div>
         </section>
         <FaqBloc page="/tarifs" titre="Nos tarifs : vos questions" items={[
+          { q: 'Quels sont vos prix pour 2027 ?', a: 'En 2027 : nid de guêpes ou de frelons et chenilles processionnaires dès 89 € TTC, punaises de lit dès 290 € (2 passages inclus), cafards, rats, souris, fourmis, puces, acariens et anthrènes dès 120 €, pigeons et désinfection dès 150 €. Chaque nuisible a sa page de prix 2027 détaillée. Les cas plus lourds sont sur devis gratuit.' },
+          { q: 'Quel est le prix moyen d’un traitement anti-nuisibles en Île-de-France ?', a: `D’après les prix de départ TTC publiés par ${RELEVE_PRIX_NB} entreprises franciliennes (relevé du ${RELEVE_PRIX_DATE}) : en moyenne ${liste(AVEC_MOYENNE.map((l) => `${l.moyenne} € pour ${l.pour}`))}. Le détail, nuisible par nuisible, est dans le tableau de cette page.` },
+          { q: 'Pourquoi vos punaises de lit sont-elles plus chères que la moyenne ?', a: 'Notre prix de départ, 290 €, comprend toujours deux passages et une garantie d’un an. Certains prix de départ plus bas ne couvrent qu’un passage ; le deuxième passage, nécessaire pour les punaises nées des œufs, est alors facturé en plus.' },
           { q: 'Le devis est-il vraiment gratuit ?', a: 'Oui, gratuit et sans engagement. Vous connaissez le prix avant toute intervention, par téléphone ou après une photo envoyée sur WhatsApp.' },
           { q: 'Pourquoi des prix « à partir de » ?', a: 'Le prix dépend de la surface, de l’ampleur de l’infestation et de l’accès (hauteur d’un nid, nombre de pièces). Le prix de départ correspond au cas le plus simple ; le technicien confirme le tarif avant de commencer.' },
           { q: 'Vos prix sont-ils TTC ?', a: 'Oui, tous les prix affichés sont TTC.' },

@@ -11,6 +11,7 @@ import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { Phone, Check, X as Croix, ArrowRight, MapPin, BookOpen, ShieldCheck, Clock, FileText } from 'lucide-react'
 import { pageMetadata, SITE_URL, GERANT } from '@/lib/seo'
 import { PAGES_PRIX, getPagePrix } from '@/lib/prix-nuisibles'
+import { marche2027, statMarche, RELEVE_PRIX_DATE, RELEVE_PRIX_NB, MOYENNE_MIN } from '@/lib/prix-marche-2027'
 import { villesFamille, type FamilleVille } from '@/lib/services-ville'
 import { COMMUNES_94 } from '@/lib/communes94'
 
@@ -38,6 +39,8 @@ const DEPS = [['val-de-marne', 'Val-de-Marne'], ['paris', 'Paris'], ['hauts-de-s
 export default function PagePrixNuisible({ params }: { params: { nuisible: string } }) {
   const p = getPagePrix(params.nuisible)
   if (!p) notFound()
+  const marche = marche2027(p.slug)
+  const stat = marche ? statMarche(marche) : null
   const villes = p.famille ? villesFamille(p.famille as FamilleVille, 30) : []
   const autres = PAGES_PRIX.filter((x) => x.slug !== p.slug)
   const url = `${SITE_URL}/tarifs/${p.slug}`
@@ -59,8 +62,14 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
         {/* Haut de page */}
         <section className="pt-8 md:pt-12 pb-10 px-4 text-center">
           <nav aria-label="Fil d’Ariane" className="text-xs text-white/60 mb-5"><a href="/" className="hover:text-white">Accueil</a> › <a href="/tarifs" className="hover:text-white">Tarifs</a> › <span className="text-white/80">Prix {p.nom}</span></nav>
+          <p className="mb-4"><span className="inline-block rounded-full px-4 py-1.5 text-xs font-black uppercase tracking-widest" style={{ color: O, background: 'rgba(232,68,26,0.12)', border: '1px solid rgba(232,68,26,0.3)' }}>Tarifs 2027</span></p>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight mb-5 max-w-4xl mx-auto">{p.h1}</h1>
-          <p className="mb-5"><span className="text-white/70 font-bold mr-2">À partir de</span><span className="font-black text-5xl md:text-6xl align-middle" style={{ color: O }}>{p.prixDes}</span><span className="text-white/80 font-bold ml-2">TTC</span></p>
+          <p className="mb-5"><span className="text-white/70 font-bold mr-2">À partir de</span><span className="font-black text-5xl md:text-6xl align-middle" style={{ color: O }}>{p.prixDes}</span><span className="text-white/80 font-bold ml-2">TTC en 2027</span></p>
+          {stat?.moyenne != null && (
+            <p className="text-white/75 text-sm max-w-2xl mx-auto mb-6 leading-relaxed">
+              Prix moyen du marché en Île-de-France : <strong className="text-white">{stat.moyenne} €</strong> (prix de départ publiés par {stat.nb} entreprises, de {stat.min} à {stat.max} €, relevés le {RELEVE_PRIX_DATE}). <a href="#prix-2027-marche" className="underline underline-offset-2" style={{ color: O }}>Voir la comparaison</a>
+            </p>
+          )}
           <ul className="flex flex-wrap justify-center gap-2 mb-7 text-sm">
             {[`Devis gratuit avant intervention`, 'Aucune majoration nuit, week-end et jours fériés', `Garantie ${p.garantie}`, 'Techniciens Certibiocide'].map((b) => (
               <li key={b} className="rounded-full px-3.5 py-1.5 text-white/85" style={card}>{b}</li>
@@ -82,6 +91,45 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
             </dl>
           </div>
         </section>
+
+        {/* Prix 2027 face au marché (15/12/2026, lib/prix-marche-2027.ts) */}
+        {marche && stat && (
+          <section id="prix-2027-marche" className="px-4 pb-12 scroll-mt-24" aria-labelledby="titre-prix-2027">
+            <div className="max-w-4xl mx-auto">
+              <h2 id="titre-prix-2027" className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Prix {p.nom} en <span style={{ color: O }}>2027</span> : notre tarif face au prix moyen</h2>
+              <div className="grid sm:grid-cols-3 gap-3 mb-6 text-center">
+                <div className="rounded-2xl p-5" style={{ background: 'rgba(232,68,26,0.08)', border: '1px solid rgba(232,68,26,0.3)' }}>
+                  <p className="text-white/70 text-xs font-bold uppercase tracking-widest mb-2">Notre prix 2027</p>
+                  <p><span className="text-white/60 text-sm font-semibold">dès </span><span className="font-black text-4xl" style={{ color: O }}>{marche.notre} €</span></p>
+                  <p className="text-white/60 text-xs mt-1">TTC</p>
+                </div>
+                <div className="rounded-2xl p-5" style={card}>
+                  <p className="text-white/70 text-xs font-bold uppercase tracking-widest mb-2">Prix moyen du marché</p>
+                  {stat.moyenne != null
+                    ? (<><p className="font-black text-4xl text-white">{stat.moyenne} €</p><p className="text-white/60 text-xs mt-1">TTC, prix de départ</p></>)
+                    : (<p className="font-bold text-white text-base leading-snug mt-2">Pas assez de prix publiés pour une moyenne fiable</p>)}
+                </div>
+                <div className="rounded-2xl p-5" style={card}>
+                  <p className="text-white/70 text-xs font-bold uppercase tracking-widest mb-2">Prix de départ publiés</p>
+                  {stat.nb >= 2
+                    ? (<><p className="font-black text-2xl text-white">{stat.min} à {stat.max} €</p><p className="text-white/60 text-xs mt-1">{stat.nb} entreprises d’Île-de-France</p></>)
+                    : stat.nb === 1
+                      ? (<><p className="font-black text-2xl text-white">{stat.min} €</p><p className="text-white/60 text-xs mt-1">une seule entreprise</p></>)
+                      : (<p className="font-bold text-white text-base leading-snug mt-2">Aucun prix comparable publié</p>)}
+                </div>
+              </div>
+              <div className="rounded-2xl p-5 md:p-6 mb-4" style={card}>
+                <h3 className="font-black text-white mb-2">Pourquoi ce prix ?</h3>
+                <p className="text-white/75 leading-relaxed mb-3">{marche.pourquoi}</p>
+                <p className="text-xs font-black uppercase tracking-widest mb-1" style={{ color: O }}>Compris dans notre prix de départ</p>
+                <p className="text-white/85 text-sm font-bold">{marche.inclus}.</p>
+              </div>
+              <p className="text-white/60 text-xs leading-relaxed text-center max-w-3xl mx-auto">
+                Méthode : le {RELEVE_PRIX_DATE}, nous avons relevé les prix TTC « à partir de » publiés sur leurs pages de tarifs par {RELEVE_PRIX_NB} autres entreprises de lutte contre les nuisibles d’Île-de-France, pour un particulier{marche.compare ? ` (${marche.compare})` : ''}. Le prix moyen est la moyenne de ces prix de départ, arrondie à l’euro, donnée seulement quand au moins {MOYENNE_MIN} entreprises publient un prix comparable. Prix hors taxes et prix au mètre exclus. <a href="/tarifs#prix-moyen-2027" className="underline underline-offset-2" style={{ color: O }}>Comparer les prix 2027 de tous les nuisibles</a>
+              </p>
+            </div>
+          </section>
+        )}
 
         {/* Introduction */}
         <section className="px-4 pb-12">
@@ -277,7 +325,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
               </ul>
             </div>
           </div>
-          <p className="text-center text-white/60 text-sm mt-8">Page rédigée par <a href="/auteur/houssem-hattab" className="underline">Houssem Hattab</a>, gérant d’Allo Nuisible IDF. Prix en vigueur au 20 novembre 2026.</p>
+          <p className="text-center text-white/60 text-sm mt-8">Page rédigée par <a href="/auteur/houssem-hattab" className="underline">Houssem Hattab</a>, gérant d’Allo Nuisible IDF. Tarifs 2027, mis à jour le 15 décembre 2026.</p>
         </section>
         <SignaturePage chemin={`/tarifs/${params.nuisible}`} />
       </main>

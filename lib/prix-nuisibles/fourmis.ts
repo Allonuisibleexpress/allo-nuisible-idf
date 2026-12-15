@@ -3,9 +3,9 @@ import type { PagePrix } from './types'
 export const PRIX_FOURMIS: PagePrix = {
   slug: 'fourmis',
   nom: 'fourmis',
-  titreSeo: 'Prix traitement fourmis : dès 120 €, sous 48 h (2026)',
+  titreSeo: 'Prix traitement fourmis : dès 120 €, sous 48 h (2027)',
   description: 'Combien coûte un traitement contre les fourmis en Île-de-France ? Appartement dès 120 € TTC, maison et charpentières sur devis, intervention sous 48 h.',
-  h1: 'Prix d’un traitement contre les fourmis en Île-de-France',
+  h1: 'Prix 2027 d’un traitement contre les fourmis en Île-de-France',
   prixDes: '120 €',
   garantie: '1 an',
   service: '/services/fourmis',

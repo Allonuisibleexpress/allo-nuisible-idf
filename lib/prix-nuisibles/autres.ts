@@ -3,9 +3,9 @@ import type { PagePrix } from './types'
 export const PRIX_PIGEONS: PagePrix = {
   slug: 'pigeons',
   nom: 'dépigeonnage',
-  titreSeo: 'Prix dépigeonnage balcon, façade : dès 150 € (2026)',
+  titreSeo: 'Prix dépigeonnage balcon, façade : dès 150 € (2027)',
   description: 'Combien coûte un dépigeonnage en Île-de-France ? Balcon ou rebord dès 150 € TTC pose comprise, terrasse et façade sur devis, pics et filets, sans majoration.',
-  h1: 'Prix d’un dépigeonnage : balcon, terrasse, façade',
+  h1: 'Prix 2027 d’un dépigeonnage : balcon, terrasse, façade',
   prixDes: '150 €',
   garantie: '1 an',
   service: '/services/pigeons',

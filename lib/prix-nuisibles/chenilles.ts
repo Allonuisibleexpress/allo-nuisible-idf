@@ -3,9 +3,9 @@ import type { PagePrix } from './types'
 export const PRIX_CHENILLES: PagePrix = {
   slug: 'chenilles-processionnaires',
   nom: 'chenilles processionnaires',
-  titreSeo: 'Prix traitement chenilles processionnaires : dès 89 €',
+  titreSeo: 'Prix chenilles processionnaires 2027 : dès 89 €',
   description: 'Combien coûte le traitement des chenilles processionnaires en Île-de-France ? Nid accessible dès 89 €, en hauteur 149 €, grand arbre sur devis, garantie 1 an.',
-  h1: 'Prix du traitement des chenilles processionnaires',
+  h1: 'Prix 2027 du traitement des chenilles processionnaires',
   prixDes: '89 €',
   garantie: '1 an',
   service: '/services/chenilles-processionnaires',

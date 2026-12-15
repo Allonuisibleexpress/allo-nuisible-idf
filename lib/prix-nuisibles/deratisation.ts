@@ -3,9 +3,9 @@ import type { PagePrix } from './types'
 export const PRIX_DERATISATION: PagePrix = {
   slug: 'deratisation',
   nom: 'dératisation (rats et souris)',
-  titreSeo: 'Prix dératisation rats et souris : dès 120 € (2026)',
+  titreSeo: 'Prix dératisation rats et souris : dès 120 € (2027)',
   description: 'Combien coûte une dératisation en Île-de-France ? Rats ou souris en appartement dès 120 € TTC, maison et commerce sur devis, garantie 1 an, sans majoration.',
-  h1: 'Prix d’une dératisation en Île-de-France : rats et souris',
+  h1: 'Prix 2027 d’une dératisation en Île-de-France : rats et souris',
   prixDes: '120 €',
   garantie: '1 an',
   service: '/services/deratisation',
