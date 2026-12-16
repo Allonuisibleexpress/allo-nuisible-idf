@@ -213,7 +213,7 @@ export function RefonteLieux({ r, slug, a, nom, le, b }: Ctx) {
     { t: `Désinfection après le passage des rats ${a}`, x: [
       'Crottes, urine et nids laissent des souillures : après le traitement, nous pouvons désinfecter caves, greniers ou logements, dès 150 €. Voir [désinfection](/services/desinfection).',
       'Quand une pièce a été très visitée par les rongeurs, une désinfection est conseillée avant de la réutiliser. Elle est proposée dès 150 € : voir [notre service de désinfection](/services/desinfection).',
-    ], img: { ...reel('diogeneNettoyage'), alt: 'Technicien en combinaison désinfectant le sol carrelé d’une maison', legende: 'Désinfection du sol d’une maison après notre intervention (Maisons-Alfort, 94)' } }, // 16/12 : légende sans « débarras » (hors sujet sur les pages dératisation)
+    ], img: reel('diogeneNettoyage') },
   ]
   return (
     <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
