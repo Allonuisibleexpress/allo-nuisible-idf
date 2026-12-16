@@ -50,7 +50,7 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 12/12 certibiocide-c-est-quoi (Certibiocide : c'est quoi, pourquoi c'est important)
 - [x] 13/12 garantie-intervention-nuisibles-ce-qu-elle-couvre (Garantie d'une intervention anti-nuisibles : ce qu'elle couvre)
 - [x] 13/12 nuisibles-assurance-habitation-prise-en-charge (Nuisibles et assurance habitation)
-- [ ] Nuisibles : vérifier avant d'acheter un logement
-- [ ] Déménagement : ne pas emmener les nuisibles
-- [ ] Mites alimentaires ou mites des vêtements : la différence
-- [ ] Poisson d'argent dans la maison
+- [x] 14/12 nuisibles-verifier-avant-achat-logement (Nuisibles : vérifier avant d'acheter un logement)
+- [x] 14/12 demenagement-ne-pas-emmener-nuisibles (Déménagement : ne pas emmener les nuisibles)
+- [x] 16/12 mites-alimentaires-ou-mites-des-vetements-difference (Mites alimentaires ou mites des vêtements : la différence)
+- [x] 16/12 poisson-d-argent-maison-causes-solutions (Poisson d'argent dans la maison)
