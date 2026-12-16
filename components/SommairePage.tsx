@@ -75,6 +75,10 @@ function libelle(texte: string, blog: boolean): string {
   if (!blog) {
     const i = t.indexOf(':')
     if (i > 0 && LIEU.test(t.slice(0, i).trim()) && !METIER.test(t.slice(0, i))) t = t.slice(i + 1).trim()
+    // « Créteil, ville de passages : métro… » : même chose quand la ville est suivie d'une virgule
+    const v = t.indexOf(', ')
+    if (v > 0 && LIEU.test(t.slice(0, v).trim()) && !METIER.test(t.slice(0, v)) && /^(ville|commune|cité|arrondissement|village|quartier|bourg)\b/i.test(t.slice(v + 2))) t = t.slice(v + 2).trim()
+    t = t.charAt(0).toUpperCase() + t.slice(1)
   }
   for (const [re, l] of THEMES) if (re.test(t) && (!blog || THEMES_BLOG.has(l))) return l
   let x = t
