@@ -111,6 +111,7 @@ export default function SommairePage() {
   const [cible, setCible] = useState<HTMLElement | null>(null)
   const [entrees, setEntrees] = useState<Entree[]>([])
   const [ouvert, setOuvert] = useState(false)
+  const [blog, setBlog] = useState(false)
 
   useEffect(() => {
     const main = document.querySelector('main')
@@ -134,7 +135,8 @@ export default function SommairePage() {
       }
       ids.add(h.id)
       h.style.scrollMarginTop = '130px'
-      liste.push({ id: h.id, label })
+      // Espace insécable devant « ? », « : », « ! » : la ponctuation ne part jamais seule à la ligne
+      liste.push({ id: h.id, label: label.replace(/ ([?:!;])/g, '\u00a0$1') })
     })
     if (liste.length < 4) return
     // Emplacement : juste après la section « En bref », sinon après le haut de page
@@ -146,6 +148,7 @@ export default function SommairePage() {
     apres.parentElement.insertBefore(conteneur, apres.nextSibling)
     setEntrees(liste.slice(0, 30))
     setOuvert(false)
+    setBlog(blog)
     setCible(conteneur)
     return () => { conteneur.remove(); setCible(null) }
   }, [chemin])
@@ -162,7 +165,7 @@ export default function SommairePage() {
         </div>
         {/* Colonnes CSS : lecture de haut en bas (01 à 06 à gauche, puis à droite). Le numéro est dessiné par CSS
             (attribut data-n) pour que le texte du lien, lu par Google, reste le titre seul. */}
-        <ol id="liste-sommaire" className={`list-none m-0 p-0 text-left gap-x-10 ${affichees.length > 6 ? 'sm:columns-2' : ''}`}>
+        <ol id="liste-sommaire" className={`list-none m-0 p-0 text-left gap-x-10 ${affichees.length > 6 && !blog ? 'sm:columns-2' : ''} ${blog ? 'max-w-2xl mx-auto' : ''}`}>
           {affichees.map((e, i) => (
             <li key={e.id} className="break-inside-avoid border-b" style={{ borderColor: 'rgba(255,255,255,0.07)' }}>
               <a href={`#${e.id}`} data-n={String(i + 1).padStart(2, '0')}
