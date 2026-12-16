@@ -1,160 +1,140 @@
 'use client'
-// Sommaire cliquable « Dans cette page » (22/11/2026, demande de l'utilisateur) : pastilles numérotées qui mènent
-// directement à chaque partie de la page. Un seul composant pour tout le site (placé dans app/layout.tsx) :
-// il lit les titres H2 de la page, leur donne une ancre, fabrique un libellé court et s'insère juste sous « En bref »
-// (ou sous le haut de page). Les listes de liens (villes, articles, guides) et les appels à l'action sont ignorés.
+// Sommaire « Dans cette page » (22/11/2026, refait le 16/12/2026 à la demande de l'utilisateur, qui trouvait les anciennes
+// pastilles mal structurées et les libellés coupés : « Une ville entre Seine, cités », « Avant / après »…).
+// Un seul composant pour tout le site (app/layout.tsx) : il lit les titres H2 de la page, leur donne une ancre et affiche
+// un vrai sommaire numéroté, en deux colonnes, juste sous « En bref » (ou sous le haut de page).
+// Libellés : thème reconnu (« Prix », « Le déroulement »…) sur les pages services, villes et départements ; titre complet
+// sur les articles du blog ; sinon le titre lui-même, sans nom de ville ni code postal, jamais coupé au milieu d'une idée.
+// Les listes de liens (villes, articles, guides) et les appels à l'action de fin de page ne figurent pas au sommaire.
 import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { usePathname } from 'next/navigation'
 
 type Entree = { id: string; label: string }
 
-// Titres à ne pas mettre dans le sommaire (listes de liens, formulaires, bas de page)
-const IGNORER = /liens rapides|^nos services$|zones couvertes|demandez votre devis|on intervient dès|appelez-nous|^en bref$/i
+const EXCLURE = /^en bref$|liens rapides|^nos services$|zones couvertes|demandez votre devis|on intervient dès|appelez-nous|dans votre secteur|nos articles|tous nos articles|aller plus loin|à lire aussi|nos guides|toutes nos villes|par ville|par département|villes les plus demandées|nos autres interventions|nos autres services|autres interventions|autour de saint-maurice|autour de chez vous|nos pages près|trouvez votre ville|tous nos arrondissements|les prix des autres nuisibles|dans (le|la|les|l’|l')\s?[A-ZÉ][^:]*: (toutes nos villes|[A-ZÉ])/i
 
-// 29/11/2026 : pages ville punaises de lit refondues (/punaises-de-lit/<ville>) : sous-titres variés d'une ville à l'autre,
-// règles appliquées en premier sur ces pages seulement, pour ne rien changer ailleurs.
-const REGLES_PUN: [RegExp, string][] = [
-  [/protocole en détail/i, 'Protocole'],
-  [/ce que nous voyons à /i, 'Vie locale'],
-  [/^(traitement (des )?)?punaises de lit (à|au|aux|dans) [^:]+: (l.essentiel|à retenir|en résumé|les points clés|en quelques lignes|ce qu.il faut (savoir|retenir)|à savoir|en bref|les réponses en bref)/i, 'L’essentiel'],
-  [/^société de désinsectisation (à|au|aux) /i, 'Notre société'],
-  [/au quotidien|en pratique :|ville de passages/i, 'Vie locale'],
-  [/stades|de l.œuf|œuf, larve|reconnaissez-les à chaque|à chaque âge/i, 'Cycle de vie'],
-  [/nos interventions,|nos interventions dans le village|quartier par quartier|où nous intervenons/i, 'Quartiers'],
-  [/pourquoi nous|^pourquoi les|font confiance|nous appellent|nous choisissent|apprécient chez nous|confient|six raisons|six engagements|fait la différence|ce que vous apporte/i, 'Pourquoi nous'],
-  [/en attendant|avant notre (venue|passage|arrivée|visite)|se préparer|quoi préparer|préparer la maison|que faire avant|avant le traitement|gestes qui aident/i, 'Préparation'],
-  [/^urgence|: urgence|en urgence/i, 'Urgence'],
-  [/éviter le retour|habitudes|réflexes|précautions|gestes pour|conseils|ne pas ramener|tenir les punaises/i, 'Prévention'],
-  [/garantie|reviennent|revenues|de retour à|réapparition|réinfestation|reparaissent|réapparaissent|reprise d.infestation|retour des punaises/i, 'Garantie'],
-  [/nos méthodes|nos techniques|techniques que nous|quelle méthode|bonne méthode|bonne technique|quelle technique|comment nous traitons les punaises|: comment nous traitons$|comparer les méthodes|le comparatif|comment choisir$|notre choix de méthode/i, 'Méthodes'],
-  [/^exterminateur de punaises de lit/i, 'Cas fréquents'],
-  [/^traitement des punaises de lit (à|au|aux) .*\(\d{5}\) :/i, 'Déroulement'],
+const THEMES: [RegExp, string][] = [
+  [/en vidéo|vidéos?\b/i, 'Notre intervention en vidéo'],
+  [/devis gratuit|le prix avant/i, 'Devis gratuit'],
+  [/l.essentiel|points clés|à retenir|en résumé/i, 'L’essentiel'],
+  [/quel prix|^prix|combien coûte/i, 'Prix'],
+  [/qui paie|qui fait quoi|qui doit agir|qui contacter|à qui revient/i, 'Qui paie, qui fait quoi'],
+  [/vos questions|questions fréquentes|^questions|foire aux questions/i, 'Questions'],
+  [/fait confiance|ce que disent nos clients|avis clients|ils en parlent/i, 'Avis clients'],
+  [/nos chantiers|chantier/i, 'Nos chantiers'],
+  [/garantie|de retour|reviennent/i, 'Notre garantie'],
+  [/^urgence|en urgence|: urgence/i, 'Intervention en urgence'],
+  [/signes/i, 'Les signes qui alertent'],
+  [/reconna|identifier/i, 'Les reconnaître'],
+  [/erreurs|faux pas/i, 'Les erreurs à éviter'],
+  [/soi-même/i, 'Faire soi-même ou appeler un pro'],
+  [/situations|cas que nous/i, 'Les situations que nous traitons'],
+  [/en attendant|avant notre|préparer|préparation/i, 'Préparer l’intervention'],
+  [/après (la|le|l’|l')/i, 'Après l’intervention'],
+  [/prévenir|prévention|réflexes|éviter le retour|bons gestes/i, 'Prévenir le retour'],
+  [/comment ça se passe|comment se passe|déroulement|déroulé|étape par étape|notre intervention|intervention contre/i, 'Le déroulement'],
+  [/deux passages|2 passages/i, 'Pourquoi deux passages'],
+  [/écologique|sans insecticide|sans aucun biocide|sans produit/i, 'Version sans biocide'],
+  [/conséquences|si on attend/i, 'Si on attend'],
+  [/ne pas confondre/i, 'Ne pas confondre'],
+  [/raisons|nous distingue|pourquoi nous|pourquoi choisir|font appel à nous|nous appellent|nous choisissent|nous confient/i, 'Pourquoi nous choisir'],
+  [/quel traitement|comment nous traitons|nos méthodes|notre traitement|traitement anti|une technique pour chaque|quel matériel/i, 'Nos méthodes de traitement'],
+  [/œuf, larve|stades|cycle de vie/i, 'Œuf, larve, adulte'],
+  [/quartier par quartier|où nous intervenons/i, 'Quartier par quartier'],
+  [/calendrier|saison par saison/i, 'Saison par saison'],
+  [/professionnels|bailleurs, syndics/i, 'Professionnels, bailleurs, syndics'],
+  [/hôtel|location meublée|foyer/i, 'Hôtels, locations, foyers'],
+  [/mairie/i, 'La mairie'],
 ]
+// Sur le blog, les titres sont écrits pour être lus : on les garde tels quels, sauf ces deux blocs communs
+const THEMES_BLOG = new Set(['Questions', 'Avis clients'])
+const METIER = /punaise|\brats?\b|souris|cafard|blatte|fourmi|guêpe|frelon|chenille|pigeon|puce|acarien|anthrène|dératis|désinsect|traitement|société|entreprise|exterminateur|dératiseur|\bnids?\b|nuisible|urgence|prix/i
+const QUESTION = /comment|pourquoi|quel|qui |où |combien|faut|est-ce|peut/i
+const LIEU = /^(?!(?:Vos|Nos|Notre|Votre|Le|La|Les|Un|Une|Des|Ce|Cette)\b)[A-ZÉÈÊÎÔ][\wÀ-ÿ’'-]*(?:[\s-][A-ZÉÈÊÎÔ0-9][\wÀ-ÿ’'-]*)*$/
+const PETITS = /^(de|du|des|d’|d'|à|au|aux|le|la|les|l’|l'|et|ou|en|pour|par|avec|sur|notre|nos|votre|vos|un|une|ce|ces|qui|que|dans|se|son|sa|ses|leur|leurs|contre)$/i
 
-// Libellés qui ne doivent apparaître qu'une fois même si la page a deux blocs de ce type
-const UNIQUES = new Set(['Avis clients', 'Vidéos', 'Nos interventions en vidéo', 'Questions', 'Villes', 'Articles', 'Prix', 'Devis gratuit', 'Mairie', 'Autres services', 'Autour de chez vous', 'Guides'])
+const sansCode = (t: string) => t.replace(/\s*\((?:\d{2}|\d{5})\)/g, '')
+const sansLieu = (t: string) => sansCode(t)
+  .replace(/\s+(?:à|au|aux|en)\s+(?!Allo\b)(?:Île-de-France|[A-ZÉÈÊÎÔ][\wÀ-ÿ’'-]*(?:[\s-](?:sur|sous|le|la|les|lès|de|du|des|en|l’|l'|d’|d')?[\s-]?[A-ZÉÈÊÎÔ0-9][\wÀ-ÿ’'-]*)*)/g, '')
+  .replace(/\s+([,:?])/g, (_m, c: string) => (c === ',' ? ',' : ' ' + c))
+  .replace(/,(?=\S)/g, ', ')
+  .replace(/\s+/g, ' ')
+  .trim()
 
-// Libellés courts, du plus précis au plus général (premier qui correspond)
-const REGLES: [RegExp, string][] = [
-  [/^l.essentiel/i, 'L’essentiel'],
-  [/^nos guides/i, 'Guides'],
-  [/vidéo/i, 'Vidéos'],
-  [/dans votre secteur/i, 'Votre secteur'],
-  [/professionnels/i, 'Professionnels'],
-  [/comment nous éliminons|comment nous traitons/i, 'Traitement'],
-  [/d.où viennent/i, 'Origine'],
-  [/que mangent|ce qu.ils mangent/i, 'Alimentation'],
-  [/où chercher/i, 'Où chercher'],
-  [/chauffé|température/i, 'Chauffage'],
-  [/prolifèrent/i, 'Prolifération'],
-  [/empêcher|prévenir|prévention/i, 'Prévention'],
-  [/mite ou|ou punaise de lit/i, 'Ne pas confondre'],
-  [/articles|aller plus loin|à lire aussi/i, 'Articles'],
-  [/nos guides|guides pour|guide sur/i, 'Guides'],
-  [/toutes nos villes|par ville|villes les plus|trouvez votre ville|tous nos arrondissements/i, 'Villes'],
-  [/par département/i, 'Départements'],
-  [/autres interventions|nos autres/i, 'Autres services'],
-  [/autour de/i, 'Autour de chez vous'],
-  [/devis gratuit|le prix avant|devis sur mesure/i, 'Devis gratuit'],
-  [/prix|tarif|dès \d/i, 'Prix'],
-  [/qui doit agir|qui paie|qui contacter/i, 'Qui paie ?'],
-  [/mairie/i, 'Mairie'],
-  [/question/i, 'Questions'],
-  [/confiance|nos clients|ils en parlent|avis/i, 'Avis clients'],
-  [/sans insecticide|écologique|sans produit|sans aucun biocide/i, 'Sans produit chimique'],
-  [/deux passages|2 passages/i, '2 passages'],
-  [/préparer/i, 'Préparation'],
-  [/erreurs/i, 'Erreurs à éviter'],
-  [/piqûre/i, 'Piqûres'],
-  [/signes/i, 'Signes'],
-  [/conséquences|danger/i, 'Risques'],
-  [/ne pas confondre|ou frelon|asiatique ou|reconna|identifier|chaque âge|chaque stade/i, 'Reconnaître'],
-  [/saison/i, 'Saison'],
-  [/hôtel|location|foyer/i, 'Hôtels, locations'],
-  [/protocole|étape par étape|comment ça se passe|comment nous intervenons|notre intervention|pourquoi dératiser avant/i, 'Déroulement'],
-  [/vapeur|cryogénie|comment nous traitons|traitement/i, 'Traitement'],
-  [/situations|cas que nous|là où nous|les cas/i, 'Cas fréquents'],
-  [/constatons|voyons|terrain|enquête|retour sur le chantier/i, 'Sur le terrain'],
-  [/c'est quoi|c’est quoi|pourquoi les rats|ce qu.il faut savoir|ce que nous savons|guide complet/i, 'Comprendre'],
-  [/photos|images/i, 'Photos'],
-  [/chantier|avant \/ après/i, 'Nos interventions en vidéo'],
-  [/à la traque/i, 'Nos services'],
-  [/dans votre ville/i, 'Votre ville'],
-  [/qui sommes-nous/i, 'Qui sommes-nous'],
-  [/différence/i, 'Avant / après'],
-  [/rendez-vous/i, 'Rendez-vous'],
-  [/distingue|pourquoi choisir|pourquoi faire appel|une entreprise locale/i, 'Pourquoi nous'],
-  [/nuisibles que nous traitons/i, 'Nuisibles traités'],
-]
-
-function libelle(texte: string, villePunaises = false): string {
-  // Partie consacrée à la ville (« ce que nous voyons à Maisons-Alfort ») : « Pourquoi Maisons-Alfort »
-  if (villePunaises) for (const [re, l] of REGLES_PUN) if (re.test(texte)) return l
-  if (/(?:voyons à|savons de|savoir sur|ce qui est propre à) [A-ZÉÈÎ][^:,?]+$/.test(texte)) return 'Sur place'
-  for (const [re, l] of REGLES) if (re.test(texte)) return l
-  return court(texte)
+// Appel à l'action de fin de page (« Cafards à Ivry-sur-Seine ? », « Un nid de guêpes chez vous ? ») : pas au sommaire
+function estAppel(texte: string): boolean {
+  if (!/\?$/.test(texte)) return false
+  const c = sansLieu(texte)
+  return c.split(/\s+/).length <= 7 && (METIER.test(c) || /^(des|un|une)\b/i.test(c)) && !QUESTION.test(c)
 }
 
-// Libellé de secours (29/11/2026, refait : l'ancien coupait à 3 mots, « Ce qu’il faut », « Votre exterminateur certifié, ») :
-// partie après « : », sans le nom de ville ni le code postal, entière si elle est courte, sinon coupée à une virgule ou à
-// « et / ou / pour / avec », jamais terminée par un petit mot (de, à, notre…).
-const PETITS = /^(de|du|des|d’|d'|à|au|aux|le|la|les|l’|l'|et|ou|en|pour|par|avec|sur|notre|nos|votre|vos|un|une|ce|ces|qui|que|dans|se|son|sa|ses|leur|leurs|plus|contre|près|d’un|d'un|d’une|d'une)$/i
-export function court(texte: string): string {
-  const net = (x: string) => x
-    .replace(/\s*\((?:\d{2}|\d{5})\)/g, '')
-    .replace(/[?!.…\s]+$/, '')
-    .replace(/\s+(?:à|au|aux|en|dans l[ea]s?|dans l’|près d[e’']|autour d[e’'])\s*[A-ZÉÈÊÎÔÂÛ0-9][^:?!]*$/, '')
-    .replace(/[?!.…\s]+$/, '').trim()
-  let t = net(texte.includes(':') ? texte.split(':').slice(1).join(':') : texte)
-  if (!t) t = net(texte.replace(/[:?!]+/g, ' '))
-  if (t.split(/\s+/).length > 6) {
-    for (const sep of [/[?!;]| – | - /, / et | ou | car | dont | pour | avec | de notre | de nos /, /,/]) {
-      const k = t.search(sep)
-      if (k > 0) { const c = t.slice(0, k).trim(); const n = c.split(/\s+/).length; if (n >= 2 && n <= 9) { t = c; break } }
-    }
+function libelle(texte: string, blog: boolean): string {
+  let t = sansLieu(texte)
+  // « Cergy : quel matériel… » : le nom de la ville en tête ne sert à rien dans le sommaire
+  if (!blog) {
+    const i = t.indexOf(':')
+    if (i > 0 && LIEU.test(t.slice(0, i).trim()) && !METIER.test(t.slice(0, i))) t = t.slice(i + 1).trim()
   }
-  let mots = t.split(/\s+/)
-  if (mots.length > 9) mots = mots.slice(0, 8)
-  while (mots.length > 2 && PETITS.test(mots[mots.length - 1].replace(/[,;:]+$/, ''))) mots.pop()
-  t = mots.join(' ').replace(/[,;:\s]+$/, '')
-  return t.charAt(0).toUpperCase() + t.slice(1)
+  for (const [re, l] of THEMES) if (re.test(t) && (!blog || THEMES_BLOG.has(l))) return l
+  let x = t
+  if (!blog && x.includes(':')) {
+    const i = x.indexOf(':')
+    const avant = x.slice(0, i).trim(), apres = x.slice(i + 1).trim()
+    const na = avant.split(/\s+/).length, nb = apres.split(/\s+/).length
+    if (METIER.test(avant) && nb >= 2 && na <= 9 && !(nb <= 3 && METIER.test(apres))) x = apres
+    else if (nb <= 3 && METIER.test(apres)) x = avant
+  }
+  // Une question suivie d'une précision : on garde la question
+  const q = x.indexOf('?')
+  if (q > 0 && q < x.length - 1) x = x.slice(0, q + 1)
+  if (x.length > 80) {
+    let k = -1
+    for (const sep of [' : ', ', ', ' et ', ' ou ']) { const i = x.lastIndexOf(sep, 80); if (i > 20) { k = i; break } }
+    if (k > 0) x = x.slice(0, k)
+    else { const m = x.slice(0, 80).split(' '); m.pop(); x = m.join(' ') }
+    const mots = x.split(' ')
+    while (mots.length > 2 && PETITS.test(mots[mots.length - 1])) mots.pop()
+    x = mots.join(' ')
+  }
+  x = x.replace(/[.…\s:,]+$/, '')
+  return x.charAt(0).toUpperCase() + x.slice(1)
 }
 
 const ancre = (t: string) =>
   t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60)
 
+const VISIBLES = 12
+
 export default function SommairePage() {
   const chemin = usePathname()
   const [cible, setCible] = useState<HTMLElement | null>(null)
   const [entrees, setEntrees] = useState<Entree[]>([])
+  const [ouvert, setOuvert] = useState(false)
 
   useEffect(() => {
     const main = document.querySelector('main')
     if (!main) return
+    const blog = /^\/blog\/[^/]+$/.test(chemin ?? '')
     const vus = new Set<string>()
+    const ids = new Set<string>()
     const liste: Entree[] = []
     Array.from(main.querySelectorAll('h2')).forEach((h) => {
-      if (h.closest('form, footer, [data-sans-sommaire]')) return
+      if (h.closest('form, footer, [data-sans-sommaire], [data-sommaire]')) return
       const texte = (h.textContent ?? '').replace(/\s+/g, ' ').trim()
-      if (!texte || IGNORER.test(texte)) return
-      // Appel à l'action en fin de page (« Des rats à Maisons-Alfort ? ») : ignoré
-      if (/\?$/.test(texte) && /^(des|un|une|nid de)\b/i.test(texte) && texte.split(' ').length < 9) return
-      const label = h.dataset.sommaire || libelle(texte, /^\/punaises-de-lit\/(?!(paris|val-de-marne|hauts-de-seine|seine-saint-denis|essonne|yvelines|seine-et-marne|val-d-oise)$)[^/]+$/.test(chemin ?? '')) // libellé précis fourni par la page (data-sommaire), sinon calculé
-      let label2 = label
-      // Deux sous-titres, même règle : le second garde un libellé à lui, sauf pour les blocs qui se répètent naturellement
-      if (vus.has(label2)) {
-        if (UNIQUES.has(label2)) return
-        const avant = texte.includes(':') ? texte.split(':')[0].trim() : ''
-        label2 = [court(texte), avant, texte.replace(/[?!.]+$/, '').split(/\s+/).slice(0, 9).join(' ')].find((x) => x && !vus.has(x)) ?? ''
+      if (!texte || EXCLURE.test(texte) || estAppel(texte)) return
+      const label = h.dataset.sommaire || libelle(texte, blog) // libellé précis fourni par la page (data-sommaire), sinon calculé
+      if (!label || vus.has(label)) return
+      vus.add(label)
+      if (!h.id) {
+        let id = ancre(texte) || 'partie'
+        let n = 2
+        while (ids.has(id) || document.getElementById(id)) id = `${ancre(texte)}-${n++}`
+        h.id = id
       }
-      if (!label2 || vus.has(label2)) return
-      // Appel à l'action final (« Souris à Vincennes ? ») réduit à un seul mot : ignoré
-      if (/\?$/.test(texte) && !/\s/.test(label2)) return
-      vus.add(label2)
-      if (!h.id) h.id = ancre(texte)
+      ids.add(h.id)
       h.style.scrollMarginTop = '130px'
-      liste.push({ id: h.id, label: label2 })
+      liste.push({ id: h.id, label })
     })
     if (liste.length < 4) return
     // Emplacement : juste après la section « En bref », sinon après le haut de page
@@ -164,30 +144,43 @@ export default function SommairePage() {
     const conteneur = document.createElement('div')
     conteneur.setAttribute('data-sommaire', '')
     apres.parentElement.insertBefore(conteneur, apres.nextSibling)
-    setEntrees(liste.slice(0, 24))
+    setEntrees(liste.slice(0, 30))
+    setOuvert(false)
     setCible(conteneur)
     return () => { conteneur.remove(); setCible(null) }
   }, [chemin])
 
   if (!cible || !entrees.length) return null
+  const affichees = ouvert ? entrees : entrees.slice(0, VISIBLES)
+  const reste = entrees.length - VISIBLES
   return createPortal(
-    <nav aria-label="Dans cette page" className="px-4 py-8" style={{ background: '#0b0b0b' }}>
-      <div className="max-w-5xl mx-auto text-center">
-        <p className="text-xs font-black uppercase tracking-[.18em] mb-4" style={{ color: '#F0562A' }}>Dans cette page : cliquez pour y aller</p>
-        <ol className="flex flex-wrap justify-center gap-2.5 list-none p-0 m-0">
-          {entrees.map((e, i) => (
-            <li key={e.id}>
-              <a href={`#${e.id}`}
-                className="group inline-flex items-center gap-2 rounded-full pl-1.5 pr-4 py-1.5 text-sm font-bold text-white transition-colors hover:bg-white/10"
-                style={{ border: '1px solid rgba(255,255,255,0.14)', background: 'rgba(255,255,255,0.03)' }}>
-                <span className="inline-flex items-center justify-center w-7 h-7 rounded-full text-[11px] font-black text-white" style={{ background: '#B8330D' }}>
-                  {String(i + 1).padStart(2, '0')}
-                </span>
-                {e.label}
+    <nav aria-labelledby="titre-sommaire" className="px-4 py-10" style={{ background: '#0b0b0b' }}>
+      <div className="max-w-4xl mx-auto rounded-2xl p-6 md:p-8" style={{ background: '#121212', border: '1px solid rgba(255,255,255,0.10)' }}>
+        <div className="text-center mb-6">
+          <p className="text-xs font-black uppercase tracking-[.2em] mb-1" style={{ color: '#F0562A' }}>Sommaire</p>
+          <h2 id="titre-sommaire" data-sans-sommaire className="text-xl md:text-2xl font-black text-white m-0">Dans cette page</h2>
+        </div>
+        {/* Colonnes CSS : lecture de haut en bas (01 à 06 à gauche, puis à droite). Le numéro est dessiné par CSS
+            (attribut data-n) pour que le texte du lien, lu par Google, reste le titre seul. */}
+        <ol id="liste-sommaire" className={`list-none m-0 p-0 text-left gap-x-10 ${affichees.length > 6 ? 'sm:columns-2' : ''}`}>
+          {affichees.map((e, i) => (
+            <li key={e.id} className="break-inside-avoid border-b" style={{ borderColor: 'rgba(255,255,255,0.07)' }}>
+              <a href={`#${e.id}`} data-n={String(i + 1).padStart(2, '0')}
+                className="group flex items-baseline gap-3 py-2.5 text-[15px] leading-snug text-white/90 hover:text-white before:content-[attr(data-n)] before:shrink-0 before:w-7 before:text-sm before:font-black before:tabular-nums before:text-[#F0562A]">
+                <span className="font-semibold underline-offset-4 decoration-[#F0562A] group-hover:underline">{e.label}</span>
               </a>
             </li>
           ))}
         </ol>
+        {reste > 0 && (
+          <div className="text-center mt-5">
+            <button type="button" onClick={() => setOuvert((o) => !o)} aria-expanded={ouvert} aria-controls="liste-sommaire"
+              className="inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10"
+              style={{ border: '1px solid rgba(255,255,255,0.18)' }}>
+              {ouvert ? 'Réduire le sommaire' : `Voir les ${reste} autres parties`}
+            </button>
+          </div>
+        )}
       </div>
     </nav>,
     cible,
