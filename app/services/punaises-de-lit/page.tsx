@@ -17,7 +17,7 @@ const data: ServiceData = {
   devis: 'Devis gratuit punaises de lit',
   heroTitle: 'Traitement punaises de lit',
   heroHighlight: 'Paris et Île-de-France, dès 290 €',
-  heroDescription: 'Deux approches professionnelles, choisies selon votre logement : cryogénie ou vapeur sèche, sans produit, et insecticide rémanent longue durée. Souvent, on combine les deux.',
+  heroDescription: 'Deux approches professionnelles, choisies selon votre logement : cryogénie ou vapeur sèche, sans produit, et insecticide rémanent longue durée. Les deux se combinent selon les cas.',
   urgence: {
     titre: 'Urgence punaises de lit : intervention possible le jour même, 7j/7',
     texte: 'Appelez-nous dès les premières piqûres : selon les disponibilités, un technicien passe dans la journée, week-end compris, partout en Île-de-France.',
@@ -27,6 +27,8 @@ const data: ServiceData = {
     { price: 'Sur devis', label: 'T2 ou T3' },
     { price: 'Sur devis', label: 'Maison' },
   ],
+  // 16/12/2026 : sous-titres « traitement » (la page tarifs ressortait à sa place sur « traitement punaises de lit », Search Console).
+  titres: { benefits: 'Traitement des punaises de lit : nos méthodes et nos garanties', process: 'Traitement punaises de lit : comment se passe l’intervention ?' },
   trustBar: ['Certibiocide', 'Résultat garanti', 'Devis gratuit', '2 passages inclus', 'Garantie 1 an'],
   benefits: [
     { icon: 'microscope', title: 'Insecticides professionnels', text: 'Les punaises de lit ont développé des résistances aux produits grand public. Nos biocides professionnels agissent sur le système nerveux et restent actifs plusieurs semaines après le passage.' },

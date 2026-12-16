@@ -320,7 +320,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
             <div className="rounded-2xl p-5" style={card}>
               <h2 className="font-black text-white text-lg mb-3">Pour aller plus loin</h2>
               <ul className="grid gap-2 text-sm">
-                <li><a href={p.service} className="inline-flex items-center gap-1.5 underline underline-offset-2 text-white/85 hover:text-white"><ArrowRight className="w-3.5 h-3.5" style={{ color: O }} aria-hidden="true" />Notre service : {p.nom}</a></li>
+                <li><a href={p.service} className="inline-flex items-center gap-1.5 underline underline-offset-2 text-white/85 hover:text-white"><ArrowRight className="w-3.5 h-3.5" style={{ color: O }} aria-hidden="true" />{p.slug === 'punaises-de-lit' ? 'Traitement des punaises de lit : notre service, nos méthodes et l’intervention' : `Notre service : ${p.nom}`}</a></li>
                 {p.guides.map((g) => <li key={g.href}><a href={g.href} className="inline-flex items-center gap-1.5 underline underline-offset-2 text-white/85 hover:text-white"><BookOpen className="w-3.5 h-3.5" style={{ color: O }} aria-hidden="true" />{g.label}</a></li>)}
               </ul>
             </div>
