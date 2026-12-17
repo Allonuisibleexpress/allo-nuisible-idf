@@ -4,6 +4,8 @@
 // Quand une ville a une entrée ici, la page affiche ce dossier et n'affiche plus les blocs communs répétés d'une
 // ville à l'autre (voir app/deratisation/[ville]/page.tsx). Pas de tiret long, pas de chiffre inventé.
 
+import { REFONTES_PETITES_94 } from './derat-94-petites'
+
 export type Source = { label: string; url: string }
 export type PhotoVille = { src: string; alt: string; legende: string; credit: string; licence: string; page: string }
 
@@ -18453,3 +18455,6 @@ REFONTE_DERATISATION['gif-sur-yvette'] = {
   ],
   sources: [geo91('91272', "Gif-sur-Yvette"), insee91('91272', "Gif-sur-Yvette"),  wiki91("Gif-sur-Yvette", 'géographie, quartiers'), SISPEA91('91272', "Gif-sur-Yvette"), AO_SACLAY91, LOI_89, SPF_LEPTO],
 }
+
+// 17/12/2026 : 7 petites communes du Val-de-Marne (lib/derat-94-petites)
+Object.assign(REFONTE_DERATISATION, REFONTES_PETITES_94)

@@ -51,6 +51,8 @@ const FAQ_COMMUNE = (a: string) => [
   { q: 'Faut-il quitter le logement pendant la dératisation ?', a: 'Non, dans la plupart des cas. Les postes d\'appâtage sont verrouillés et inaccessibles aux enfants et aux animaux, et les pièges mécaniques ou connectés ne diffusent aucun produit.' },
 ]
 
+import { BASES_PETITES_94 } from './derat-94-petites'
+
 export const VILLES_DERATISATION: VilleDeratisation[] = [
   {
     slug: 'saint-maur-des-fosses',
@@ -6952,6 +6954,7 @@ export const VILLES_DERATISATION: VilleDeratisation[] = [
         ...FAQ_COMMUNE("à Saint-Brice-sous-Forêt"),
       ]
     }
+  ,...BASES_PETITES_94.map((b) => ({ ...b, faq: [...b.faq, ...FAQ_COMMUNE(b.a)] })),
 ]
 
 export function getVilleDeratisation(slug: string) {

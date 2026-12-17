@@ -89,6 +89,7 @@ import b_la_celle_saint_cloud from './la-celle-saint-cloud.json'
 import b_la_courneuve from './la-courneuve.json'
 import b_la_defense from './la-defense.json'
 import b_la_garenne_colombes from './la-garenne-colombes.json'
+import b_la_queue_en_brie from './la-queue-en-brie.json'
 import b_lagny_sur_marne from './lagny-sur-marne.json'
 import b_le_blanc_mesnil from './le-blanc-mesnil.json'
 import b_le_bourget from './le-bourget.json'
@@ -116,6 +117,7 @@ import b_malakoff from './malakoff.json'
 import b_mantes_la_jolie from './mantes-la-jolie.json'
 import b_mantes_la_ville from './mantes-la-ville.json'
 import b_marly_le_roi from './marly-le-roi.json'
+import b_marolles_en_brie from './marolles-en-brie.json'
 import b_massy from './massy.json'
 import b_maurepas from './maurepas.json'
 import b_meaux from './meaux.json'
@@ -329,6 +331,7 @@ export const BLOCS_DERATISATION = {
   'la-courneuve': b_la_courneuve,
   'la-defense': b_la_defense,
   'la-garenne-colombes': b_la_garenne_colombes,
+  'la-queue-en-brie': b_la_queue_en_brie,
   'lagny-sur-marne': b_lagny_sur_marne,
   'le-blanc-mesnil': b_le_blanc_mesnil,
   'le-bourget': b_le_bourget,
@@ -356,6 +359,7 @@ export const BLOCS_DERATISATION = {
   'mantes-la-jolie': b_mantes_la_jolie,
   'mantes-la-ville': b_mantes_la_ville,
   'marly-le-roi': b_marly_le_roi,
+  'marolles-en-brie': b_marolles_en_brie,
   'massy': b_massy,
   'maurepas': b_maurepas,
   'meaux': b_meaux,

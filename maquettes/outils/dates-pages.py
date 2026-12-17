@@ -90,6 +90,10 @@ for u in urls:
                 if ds:
                     da = ajout_lot(FAM[parts[0]][0], nom) or ds
                     d = max(ds, da); break
+        # 17/12/2026 : dératisation des 7 petites communes du 94 (un fichier par ville dans lib/derat-94-petites) : date de création du fichier
+        if not d and parts[0] == 'deratisation' and os.path.exists(f'lib/derat-94-petites/{s}.ts'):
+            o = git('log', '--diff-filter=A', '--format=%as', '--', f'lib/derat-94-petites/{s}.ts').split()
+            d = o[-1] if o else None
         if not d and s in DEPS and f:
             o = git('log', '--reverse', '--format=%as', '-S', 'DEP_SLUGS', '--', f).split()
             d = o[0] if o else None
@@ -116,5 +120,5 @@ for fb in ['app/blog/articles.ts', 'app/blog/articles-insectes-araignees.ts']:
                 if avant: blog[avant[-1]] = d
 json.dump({'pub': pub, 'maj': maj, 'blog': blog}, open('lib/dates-pages.json', 'w'), ensure_ascii=False, indent=0, sort_keys=True)
 manq = [u for u in urls if (not u.startswith('/blog/') or os.path.exists('app' + u + '/page.tsx')) and u not in pub]
-json.dump(sans, open('/private/tmp/claude-501/s/164254526589/scratchpad/eeat/sans.json', 'w')); print('repli sur la date du fichier :', len(sans))
+os.makedirs('/private/tmp/claude-501/s/164254526589/scratchpad/eeat', exist_ok=True); json.dump(sans, open('/private/tmp/claude-501/s/164254526589/scratchpad/eeat/sans.json', 'w')); print('repli sur la date du fichier :', len(sans))
 print(f'{len(pub)} dates de publication, {len(maj)} dates de mise à jour (pages fixes), sans date : {manq}')
