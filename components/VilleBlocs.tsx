@@ -53,8 +53,9 @@ export function titreGoogle(motCle: string, nom: string, slug: string, suffixes:
 // Description Google de 160 caractères au plus (13/11/2026) : on retire d'abord les compléments les moins utiles.
 export function descriptionCourte(d: string) {
   if (d.length <= 160) return d
-  for (const r of [', devis gratuit', ' TTC', ', 7j/7']) {
-    d = d.replace(r, '')
+  // 17/12/2026 : villes à nom long (guêpes) : « volet roulant, toiture, mur ou sol » raccourci
+  for (const [r, n] of [[', devis gratuit', ''], [' TTC', ''], [', 7j/7', ''], ['volet roulant, toiture, mur ou sol', 'volet roulant ou toiture']]) {
+    d = d.replace(r, n)
     if (d.length <= 160) return d
   }
   return d

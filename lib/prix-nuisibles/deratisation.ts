@@ -4,7 +4,7 @@ export const PRIX_DERATISATION: PagePrix = {
   slug: 'deratisation',
   nom: 'dératisation (rats et souris)',
   titreSeo: 'Prix dératisation rats et souris : dès 120 € (2027)',
-  description: 'Combien coûte une dératisation en Île-de-France en 2027 ? Rats ou souris en appartement dès 120 € TTC, maison et commerce sur devis, garantie 1 an, sans majoration.',
+  description: 'Combien coûte une dératisation en Île-de-France en 2027 ? Rats ou souris en appartement dès 120 € TTC, maison et commerce sur devis, garantie 1 an.',
   h1: 'Prix 2027 d’une dératisation en Île-de-France : rats et souris',
   prixDes: '120 €',
   garantie: '1 an',
