@@ -54,6 +54,7 @@ const FAQ = [
   { q: 'Fournissez-vous un rapport et une attestation ?', a: 'Oui, après chaque intervention : zones traitées, méthode, produits, recommandations. L’attestation peut être jointe à vos dossiers.' },
   { q: 'Travaillez-vous avec les bailleurs sociaux ?', a: 'Oui, notamment contre les cafards et les punaises de lit, avec un traitement coordonné des logements touchés et de leurs voisins.' },
   { q: 'Le prix est-il plus élevé le soir ou le week-end ?', a: 'Non, aucune majoration la nuit, le week-end ni les jours fériés.' },
+  { q: 'Pouvez-vous intervenir discrètement dans un bâtiment public ?', a: 'Oui : véhicule discret (banalisé) sur demande, et horaires adaptés pour intervenir hors de la présence du public.' },
 ]
 
 export default function MairiesPage() {

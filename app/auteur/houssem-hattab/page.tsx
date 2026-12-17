@@ -41,6 +41,9 @@ const FAQ = [
   { q: 'Les récits de chantier sont-ils réels ?', a: 'Oui : chaque récit correspond à une intervention de l’entreprise, illustrée par les photos et vidéos prises sur place, avec la bannière Allo Nuisible IDF.' },
   { q: 'Peut-on lui poser une question sur un nuisible ?', a: 'Oui, par téléphone au 07 68 07 72 19 ou en envoyant une photo sur WhatsApp. La réponse arrive en général en quelques minutes.' },
   { q: 'Où intervient-il ?', a: 'Depuis Saint-Maurice, dans tout le Val-de-Marne, à Paris et dans le reste de l’Île-de-France, 7j/7.' },
+  { q: 'Quelles sources utilise-t-il ?', a: 'Des sources officielles et scientifiques (Santé publique France, Anses, Insee, ministères, universités), citées avec leur lien en bas de chaque article.' },
+  { q: 'Les articles sont-ils mis à jour ?', a: 'Oui. La date de publication et la date de dernière mise à jour, toutes deux réelles, sont indiquées sur chaque page.' },
+  { q: 'Un article remplace-t-il un diagnostic ?', a: 'Non. Un article aide à reconnaître un nuisible et à bien réagir ; une photo envoyée sur WhatsApp ou une visite permet de confirmer l’espèce et de chiffrer le traitement.' },
 ]
 
 export default function AuteurPage() {

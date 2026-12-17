@@ -45,6 +45,8 @@ const FAQ = [
   { q: 'Que faites-vous si un client n’est pas satisfait ?', a: 'Nous le rappelons pour comprendre ce qui n’a pas fonctionné. Si les nuisibles reviennent pendant la garantie (1 an, 3 mois pour les nids de guêpes et de frelons), nous revenons sans supplément.' },
   { q: 'Pourquoi tant d’avis parlent-ils de souris ?', a: 'Parce que les souris et les rats sont la demande la plus fréquente autour de notre base de Saint-Maurice : Vincennes, Saint-Maur-des-Fossés, Saint-Maurice, Maisons-Alfort.' },
   { q: 'Peut-on voir des photos de vos chantiers ?', a: 'Oui, sur notre page « Nos interventions en vidéo » et dans les récits de chantier du blog, avec photos et vidéos prises par nos techniciens.' },
+  { q: 'Pouvons-nous supprimer un avis négatif ?', a: 'Non. Sur une fiche Google, l’entreprise ne peut ni supprimer ni modifier un avis client : seul son auteur le peut. La note affichée reflète donc tous les avis publiés.' },
+  { q: 'Puis-je modifier ou supprimer mon avis ?', a: 'Oui, à tout moment depuis votre compte Google : ouvrez notre fiche, retrouvez votre avis, puis choisissez Modifier ou Supprimer.' },
 ]
 
 export default function AvisPage() {

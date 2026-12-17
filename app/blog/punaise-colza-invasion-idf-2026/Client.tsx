@@ -425,6 +425,11 @@ export default function PunaiseCorzaArticle({ signature }: { signature?: React.R
           { q: 'La punaise de colza pique-t-elle ?', a: 'Non. Elle se nourrit de sève de plantes : elle ne pique pas l’homme ni les animaux.' },
           { q: 'Combien de temps dure une invasion de punaises de colza ?', a: 'La vague passe en général d’elle-même en quelques jours à deux semaines, après les moissons de l’été.' },
           { q: 'Que faire contre les punaises de colza ?', a: 'Fermer les ouvertures, poser des moustiquaires et aspirer celles qui entrent. Un traitement professionnel n’est utile qu’en cas d’invasion très massive.' },
+          { q: 'Est-ce une punaise de lit ?', a: 'Non. La punaise de lit vit cachée dans la literie et se nourrit de sang ; la punaise de colza vit sur les plantes et n’entre dans les maisons que par hasard.' },
+          { q: 'Peut-on l’écraser ?', a: 'Mieux vaut éviter : comme les autres punaises des végétaux, elle peut dégager une odeur désagréable quand on l’écrase. Aspirez-la ou recueillez-la dans un verre pour la relâcher dehors.' },
+          { q: 'Comment l’empêcher d’entrer ?', a: 'Moustiquaires aux fenêtres, joints de fenêtres et de coffres de volets en bon état, et fenêtres fermées aux heures chaudes pendant la vague.' },
+          { q: 'Un insecticide est-il utile ?', a: 'En général non : la vague passe d’elle-même et l’aspirateur suffit. Un insecticide dans le logement n’empêche pas de nouvelles punaises d’entrer par les fenêtres.' },
+          { q: 'Faut-il appeler un professionnel ?', a: 'Rarement. En revanche, si vous trouvez des piqûres au réveil ou des insectes dans le lit, envoyez-nous une photo sur WhatsApp : nous vérifions qu’il ne s’agit pas de punaises de lit.' },
         ]} />
               {signature}
             </main>

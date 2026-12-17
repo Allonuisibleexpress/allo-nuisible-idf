@@ -4921,7 +4921,7 @@ export const ARTICLES: Article[] = [
         "**Passages de contrôle** jusqu'à l'arrêt complet de l'activité, avec retrait des dispositifs à la fin si vous le souhaitez.",
       ] },
       { t: 'p', x: "En urgence, quand un rat circule dans les pièces de vie, notre **société de dératisation** intervient 7j/7 à Paris et en Île-de-France. Pour savoir combien de temps attendre un résultat, lisez [dératisation : combien de temps pour un résultat](/blog/deratisation-combien-de-temps-resultat)." },
-      { t: 'callout', tone: 'warn', title: 'Les rongeurs, un risque pour vos animaux aussi', x: "L'urine de rat peut transmettre la **leptospirose**. Santé publique France a recensé **886 cas humains en France en 2024**. D'autres chiffres sourcés sont réunis dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026)." },
+      { t: 'callout', tone: 'warn', title: 'Les rongeurs, un risque pour vos animaux aussi', x: "L'urine de rat peut transmettre la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention). Santé publique France a recensé **886 cas humains en France en 2024**. D'autres chiffres sourcés sont réunis dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026)." },
 
       { t: 'h2', x: "Prix et garantie d'une dératisation adaptée aux animaux" },
       { t: 'p', x: "Une **dératisation d'appartement** commence **dès 120 € TTC**, déplacement, traitement et garantie compris, avec ou sans raticide selon votre choix. Pour une maison avec jardin, une cave ou des parties communes, nous établissons un **devis gratuit**. Chaque intervention est **garantie 1 an**. Le détail est sur [le prix d'une dératisation](/tarifs/deratisation) et notre méthode complète sur la page [traitement des rats et des souris en Île-de-France](/services/deratisation)." },
@@ -5235,7 +5235,7 @@ export const ARTICLES: Article[] = [
 
       { t: 'h2', x: "L'erreur qui peut coûter cher : attendre avec un boîtier branché" },
       { t: 'p', x: "Le vrai risque des ultrasons n'est pas le prix du boîtier, c'est **le temps perdu**. Pendant que l'on attend que l'appareil fasse effet, les rongeurs se reproduisent. Chez la souris domestique, l'UC IPM indique **5 à 10 portées par an** de 5 ou 6 petits et une maturité sexuelle à **5 ou 6 semaines**. Chez le surmulot, la Ville de Paris compte **3 à 5 portées par an** et une maturité à **8 semaines**. Quelques semaines de retard, et l'on passe de deux souris à une famille entière, avec des dégâts sur les câbles, les isolants et les denrées." },
-      { t: 'p', x: "Les rongeurs présentent aussi un risque sanitaire : l'urine de rat peut transmettre la **leptospirose**, avec **886 cas en France en 2024** selon Santé publique France. D'autres chiffres sourcés sont réunis dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026)." },
+      { t: 'p', x: "Les rongeurs présentent aussi un risque sanitaire : l'urine de rat peut transmettre la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention), avec **886 cas en France en 2024** selon Santé publique France. D'autres chiffres sourcés sont réunis dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026)." },
 
       { t: 'h2', x: "5 méthodes qui marchent vraiment contre les rats et les souris" },
       { t: 'ol', items: [
@@ -5496,7 +5496,7 @@ export const ARTICLES: Article[] = [
         "**Un risque sanitaire** : l'urine de rat peut transmettre la **leptospirose** ; Santé publique France a recensé **886 cas en France en 2024**, dont **441 en France hexagonale et en Corse**.",
         "**Une colonie qui grossit** : selon la Ville de Paris, la femelle est mature à **8 semaines** et a **3 à 5 portées par an**. Chaque mois d'attente rend le traitement plus long.",
       ] },
-      { t: 'p', x: "Tous les chiffres sourcés sur les rats et la leptospirose en Île-de-France sont réunis dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026)." },
+      { t: 'p', x: "Tous les chiffres sourcés sur les rats et la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention) en Île-de-France sont réunis dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026)." },
 
       { t: 'h2', x: "Urgence : comment se passe une dératisation conforme" },
       { t: 'ol', items: [
@@ -5787,7 +5787,7 @@ export const ARTICLES: Article[] = [
       { t: 'img', src: '/blog/rat-point-d-eau.jpg', alt: "Rat brun buvant dans un creux de rocher rempli d'eau, dans un jardin urbain", legende: "Un **rat brun en train de boire** : le surmulot a besoin d'eau chaque jour. Une fuite en cave ou une flaque permanente suffit à le fixer.", credit: 'NY State IPM Program, Cornell University', licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Norway_Rat_at_Urban_Watering_Hole_(10069467245).jpg' },
 
       { t: 'h2', x: "Les risques pour les habitants : à prendre au sérieux, sans panique" },
-      { t: 'p', x: "La Ville de Paris rappelle que le rat est très peureux et que les **contacts directs sont rarissimes**, et qu'il est en réalité **très rare** qu'un rat entre dans une habitation. Le risque principal vient de l'**urine** : la **leptospirose** se transmet par contact d'une peau abîmée avec l'urine d'animaux infectés ou l'eau qu'elle a souillée. Santé publique France a recensé **886 cas en France en 2024**, dont **441 en France hexagonale et en Corse** (chiffres dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026))." },
+      { t: 'p', x: "La Ville de Paris rappelle que le rat est très peureux et que les **contacts directs sont rarissimes**, et qu'il est en réalité **très rare** qu'un rat entre dans une habitation. Le risque principal vient de l'**urine** : la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention) se transmet par contact d'une peau abîmée avec l'urine d'animaux infectés ou l'eau qu'elle a souillée. Santé publique France a recensé **886 cas en France en 2024**, dont **441 en France hexagonale et en Corse** (chiffres dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026))." },
       { t: 'p', x: "Les rats rongent aussi les **gaines électriques**, les **tuyaux en plastique** et les affaires stockées : un risque de panne, de fuite et parfois d'incendie. Pour ranger une cave après une infestation, portez des gants, ne balayez pas à sec et suivez la méthode de nettoyage de notre article sur les crottes." },
 
       { t: 'h2', x: "Prix et garantie d'une dératisation de caves" },
@@ -6522,7 +6522,7 @@ export const ARTICLES: Article[] = [
       { t: 'h2', x: "Rat ou souris ? Les indices" },
       { t: 'p', x: "Les crottes de rat mesurent **1 à 2 cm**, celles de souris quelques millimètres. Une souris passe par un trou d'environ **6 mm**. Notre guide [rat ou souris : comment les reconnaître](/blog/rat-ou-souris-comment-reconnaitre) détaille les traces, les bruits et les dégâts." },
       { t: 'h2', x: "Notre intervention" },
-      { t: 'p', x: "Nous recherchons l'origine de l'odeur, retirons le cadavre quand il est accessible, désinfectons, puis traitons la cause : **dératisation** (dès **120 € TTC**, garantie 1 an), rebouchage des accès et suivi. Voir [notre dératisation](/services/deratisation) et [le prix d'une dératisation](/tarifs/deratisation). Les chiffres sur la leptospirose sont dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#rats)." },
+      { t: 'p', x: "Nous recherchons l'origine de l'odeur, retirons le cadavre quand il est accessible, désinfectons, puis traitons la cause : **dératisation** (dès **120 € TTC**, garantie 1 an), rebouchage des accès et suivi. Voir [notre dératisation](/services/deratisation) et [le prix d'une dératisation](/tarifs/deratisation). Les chiffres sur la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention) sont dans notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#rats)." },
     ],
     faq: [
       { q: "Comment savoir si un rat est mort dans le mur ?", a: "Une odeur forte et douceâtre qui apparaît soudain et s'aggrave, des mouches près d'une prise ou d'une plinthe, parfois une auréole au mur ou au plafond." },
@@ -9540,7 +9540,7 @@ export const ARTICLES: Article[] = [
       { t: 'h3', x: "Colmatage des accès" },
       { t: 'p', x: "C'est l'étape qui empêche le retour : grillage métallique à mailles fines, mortier, grilles sur les aérations, reprise des tuiles et du faîtage, fermeture des passages de câbles. **On ne bouche pas tout avant d'avoir éliminé les rats** : piégés à l'intérieur, ils rongent pour sortir ailleurs." },
       { t: 'h3', x: "Nettoyage et isolant" },
-      { t: 'p', x: "Après le traitement, il faut retirer les déjections et les nids, puis désinfecter. Un isolant souillé, tassé ou creusé de galeries perd ses performances et doit souvent être remplacé. Portez des gants et un masque : l'urine de rat peut transmettre la **leptospirose**, selon Santé publique France." },
+      { t: 'p', x: "Après le traitement, il faut retirer les déjections et les nids, puis désinfecter. Un isolant souillé, tassé ou creusé de galeries perd ses performances et doit souvent être remplacé. Portez des gants et un masque : l'urine de rat peut transmettre la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention), selon Santé publique France." },
       { t: 'callout', tone: 'info', title: 'Les erreurs à éviter', x: "Répandre du raticide en vrac sur l'isolant : il est accessible aux enfants et aux animaux, et un chat ou un rapace qui mange un rongeur empoisonné peut s'intoxiquer à son tour. Boucher les accès avant d'avoir traité. Manipuler déjections ou cadavres à mains nues." },
       { t: 'h2', x: "Empêcher leur retour pour de bon" },
       { t: 'ol', items: [
@@ -10365,7 +10365,7 @@ export const ARTICLES: Article[] = [
         "**Bruits** de grattement la nuit dans les murs, les plafonds ou le sous-sol.",
       ] },
       { t: 'h2', x: "Pourquoi il ne faut jamais le laisser s'installer" },
-      { t: 'p', x: "Au-delà des dégâts sur les câbles et l'isolant, les rats sont le principal réservoir de la **leptospirose**, une maladie transmise notamment par leur urine (Santé publique France). Ne touchez jamais les déjections ni un rat mort à mains nues." },
+      { t: 'p', x: "Au-delà des dégâts sur les câbles et l'isolant, les rats sont le principal réservoir de la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention), une maladie transmise notamment par leur urine (Santé publique France). Ne touchez jamais les déjections ni un rat mort à mains nues." },
       { t: 'p', x: "Vous voyez des signes chez vous ? Notre [dératisation](/services/deratisation) commence par un diagnostic des accès, puis un traitement par postes sécurisés ou pièges, selon votre situation. Intervention dans toute l'Île-de-France." },
       { t: 'h2', x: "Le rat au fil des saisons" },
       { t: 'table', head: ["Saison", "Ce que fait le rat"], rows: [
@@ -11831,7 +11831,7 @@ export const ARTICLES: Article[] = [
       ] },
       { t: 'p', x: "Le problème ne reste pas dans l'appartement : par les gaines, les colonnes d'évacuation et les caves, les rats rejoignent les **logements voisins et les parties communes**. C'est souvent ce qui alerte l'immeuble." },
       { t: 'h2', x: "Un vrai danger pour la santé" },
-      { t: 'p', x: "Les rats peuvent transmettre des maladies, en particulier la **leptospirose**, par leur urine et les eaux ou surfaces souillées (voir les sources en bas de page). S'y ajoutent les **morsures**, les **puces**, les **odeurs** et la dégradation des câbles électriques, avec un risque d'incendie. Dans un logement très encombré, les poussières, les moisissures et les déjections rendent l'air lui-même irritant. C'est pourquoi **personne ne doit commencer à vider un tel logement sans protection** ni avant la dératisation." },
+      { t: 'p', x: "Les rats peuvent transmettre des maladies, en particulier la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention), par leur urine et les eaux ou surfaces souillées (voir les sources en bas de page). S'y ajoutent les **morsures**, les **puces**, les **odeurs** et la dégradation des câbles électriques, avec un risque d'incendie. Dans un logement très encombré, les poussières, les moisissures et les déjections rendent l'air lui-même irritant. C'est pourquoi **personne ne doit commencer à vider un tel logement sans protection** ni avant la dératisation." },
       { t: 'h2', x: "Pourquoi dératiser avant de nettoyer ?" },
       { t: 'p', x: "C'est la question qu'on nous pose le plus. Si l'on commence par vider le logement :" },
       { t: 'ul', items: [
@@ -12265,7 +12265,7 @@ export const ARTICLES: Article[] = [
       ] },
       { t: 'p', x: "Une cheminée qui sert doit rester conforme : faites poser les protections par un professionnel du ramonage, et faites ramoner le conduit après la présence d'un rongeur." },
       { t: 'h2', x: "Pourquoi agir vite" },
-      { t: 'p', x: "Un rongeur dans la maison ronge les **gaines électriques** et les **isolants**, souille avec ses **crottes et son urine**, et peut transmettre des maladies comme la **leptospirose** (par l'urine). Une fois installé, il fait des petits : plus on attend, plus les accès sont nombreux et le traitement long." },
+      { t: 'p', x: "Un rongeur dans la maison ronge les **gaines électriques** et les **isolants**, souille avec ses **crottes et son urine**, et peut transmettre des maladies comme la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention) (par l'urine). Une fois installé, il fait des petits : plus on attend, plus les accès sont nombreux et le traitement long." },
       { t: 'h2', x: "Prix et intervention" },
       { t: 'p', x: "Chez Allo Nuisible IDF, la dératisation commence à **120 € TTC** pour un appartement, rats ou souris, avec un **devis gratuit** et une **garantie d'un an**. Nous intervenons 7j/7 à Paris, dans le Val-de-Marne, les Hauts-de-Seine et toute l'Île-de-France. Voir [rats dans les murs et cloisons](/blog/rat-dans-les-murs-cloisons) et [rats dans les combles](/blog/rats-dans-les-combles)." },
       { t: 'h2', x: "Les autres accès à vérifier dans la maison" },
@@ -12838,7 +12838,7 @@ export const ARTICLES: Article[] = [
       { t: 'h2', x: "Prix et intervention" },
       { t: 'p', x: "Chez Allo Nuisible IDF, la dératisation commence à **120 € TTC** pour un appartement, rats ou souris, avec un **devis gratuit** et une **garantie d'un an**. Nous intervenons 7j/7 à Paris, dans le Val-de-Marne, les Hauts-de-Seine et toute l'Île-de-France." },
       { t: 'h2', x: "Les risques pour la santé, sans dramatiser" },
-      { t: 'p', x: "Un rat dans une cuisine n'est pas seulement désagréable. Ses **crottes** et son **urine** souillent les surfaces et les aliments, et l'urine de rat peut transmettre la **leptospirose**. Les bons réflexes sont simples : jeter les aliments entamés ou souillés, nettoyer avec des gants, désinfecter les surfaces, laver la vaisselle exposée et se laver les mains. En cas de fièvre après un contact avec des déjections, consultez un médecin et signalez la présence de rats." },
+      { t: 'p', x: "Un rat dans une cuisine n'est pas seulement désagréable. Ses **crottes** et son **urine** souillent les surfaces et les aliments, et l'urine de rat peut transmettre la [leptospirose](/blog/leptospirose-ile-de-france-risques-prevention). Les bons réflexes sont simples : jeter les aliments entamés ou souillés, nettoyer avec des gants, désinfecter les surfaces, laver la vaisselle exposée et se laver les mains. En cas de fièvre après un contact avec des déjections, consultez un médecin et signalez la présence de rats." },
       { t: 'p', x: "Pour les professionnels de l'alimentation, un rongeur en cuisine peut aussi poser un problème lors d'un contrôle d'hygiène : un plan de lutte suivi, avec des attestations, est alors indispensable. Voir notre page [professionnels](/professionnels)." },
       { t: 'h2', x: "Combien de temps dure l'intervention ?" },
       { t: 'p', x: "La pose prend en général moins d'une heure dans une cuisine. Les contrôles suivent jusqu'à ce qu'il n'y ait plus d'activité, puis les accès sont rebouchés. Le technicien vous donne un calendrier lors du devis gratuit." },

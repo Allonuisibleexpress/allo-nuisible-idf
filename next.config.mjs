@@ -75,6 +75,7 @@ const nextConfig = {
       { source: '/anthrenes', destination: '/services/anthrenes', permanent: true },
       { source: '/chenilles-processionnaires', destination: '/services/chenilles-processionnaires', permanent: true },
       { source: '/destruction-nid-frelon', destination: '/services/guepes-frelons', permanent: true },
+      { source: '/destruction-nid-guepes', destination: '/services/guepes-frelons', permanent: true },
       // Bilan Nuisibles renommé « Baromètre des nuisibles » (22/11/2026, choix de l'utilisateur)
       { source: '/bilan-nuisibles-ile-de-france-2026', destination: '/barometre-des-nuisibles-punaises-de-lit-deratisation-2026', permanent: true },
     ]

@@ -48,6 +48,9 @@ const FAQ = [
   { q: 'Êtes-vous une plateforme ou une vraie entreprise ?', a: 'Une vraie entreprise locale : ce sont nos techniciens, partis de Saint-Maurice, qui interviennent. Nous ne revendons pas votre demande à un sous-traitant.' },
   { q: 'Proposez-vous des traitements sans insecticide ?', a: 'Oui, quand c’est possible : cryogénie et vapeur sèche contre les punaises de lit, dératisation sans raticide par pièges, barrières physiques contre les pigeons. Écologique veut dire ici : aucun biocide déposé chez vous.' },
   { q: 'Comment vous contacter ?', a: 'Par téléphone au 07 68 07 72 19, par WhatsApp (photo du nuisible bienvenue) ou par e-mail à contact@allonuisibleidf.fr, 7j/7.' },
+  { q: 'Vos techniciens sont-ils certifiés ?', a: 'Oui, nos techniciens sont certifiés Certibiocide, la certification exigée pour utiliser les produits biocides réservés aux professionnels.' },
+  { q: 'Vos traitements sont-ils garantis ?', a: 'Oui : garantie 1 an sur nos traitements, 3 mois pour les nids de guêpes et de frelons. Si les nuisibles reviennent pendant la garantie, nous repassons.' },
+  { q: 'Pouvez-vous venir discrètement ?', a: 'Oui, avec un véhicule discret (banalisé) sur demande, sans logo devant votre immeuble ou votre commerce.' },
 ]
 
 function inline(s: string) {
