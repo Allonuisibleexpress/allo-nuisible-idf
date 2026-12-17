@@ -114,6 +114,7 @@ import b_lognes from './lognes.json'
 import b_maisons_alfort from './maisons-alfort.json'
 import b_maisons_laffitte from './maisons-laffitte.json'
 import b_malakoff from './malakoff.json'
+import b_mandres_les_roses from './mandres-les-roses.json'
 import b_mantes_la_jolie from './mantes-la-jolie.json'
 import b_mantes_la_ville from './mantes-la-ville.json'
 import b_marly_le_roi from './marly-le-roi.json'
@@ -140,10 +141,12 @@ import b_neuilly_plaisance from './neuilly-plaisance.json'
 import b_neuilly_sur_marne from './neuilly-sur-marne.json'
 import b_neuilly_sur_seine from './neuilly-sur-seine.json'
 import b_nogent_sur_marne from './nogent-sur-marne.json'
+import b_noiseau from './noiseau.json'
 import b_noisiel from './noisiel.json'
 import b_noisy_le_grand from './noisy-le-grand.json'
 import b_noisy_le_sec from './noisy-le-sec.json'
 import b_orly from './orly.json'
+import b_ormesson_sur_marne from './ormesson-sur-marne.json'
 import b_osny from './osny.json'
 import b_ozoir_la_ferriere from './ozoir-la-ferriere.json'
 import b_palaiseau from './palaiseau.json'
@@ -225,6 +228,7 @@ import b_velizy_villacoublay from './velizy-villacoublay.json'
 import b_verneuil_sur_seine from './verneuil-sur-seine.json'
 import b_versailles from './versailles.json'
 import b_vigneux_sur_seine from './vigneux-sur-seine.json'
+import b_villecresnes from './villecresnes.json'
 import b_villejuif from './villejuif.json'
 import b_villemomble from './villemomble.json'
 import b_villeneuve_le_roi from './villeneuve-le-roi.json'
@@ -356,6 +360,7 @@ export const BLOCS_DERATISATION = {
   'maisons-alfort': b_maisons_alfort,
   'maisons-laffitte': b_maisons_laffitte,
   'malakoff': b_malakoff,
+  'mandres-les-roses': b_mandres_les_roses,
   'mantes-la-jolie': b_mantes_la_jolie,
   'mantes-la-ville': b_mantes_la_ville,
   'marly-le-roi': b_marly_le_roi,
@@ -382,10 +387,12 @@ export const BLOCS_DERATISATION = {
   'neuilly-sur-marne': b_neuilly_sur_marne,
   'neuilly-sur-seine': b_neuilly_sur_seine,
   'nogent-sur-marne': b_nogent_sur_marne,
+  'noiseau': b_noiseau,
   'noisiel': b_noisiel,
   'noisy-le-grand': b_noisy_le_grand,
   'noisy-le-sec': b_noisy_le_sec,
   'orly': b_orly,
+  'ormesson-sur-marne': b_ormesson_sur_marne,
   'osny': b_osny,
   'ozoir-la-ferriere': b_ozoir_la_ferriere,
   'palaiseau': b_palaiseau,
@@ -467,6 +474,7 @@ export const BLOCS_DERATISATION = {
   'verneuil-sur-seine': b_verneuil_sur_seine,
   'versailles': b_versailles,
   'vigneux-sur-seine': b_vigneux_sur_seine,
+  'villecresnes': b_villecresnes,
   'villejuif': b_villejuif,
   'villemomble': b_villemomble,
   'villeneuve-le-roi': b_villeneuve_le_roi,
