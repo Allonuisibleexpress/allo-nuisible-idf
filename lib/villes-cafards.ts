@@ -12,6 +12,12 @@ import { LOCAL_LILAS, LILAS_D93, LILAS_PROCHES } from '@/lib/local-les-lilas'
 export const GUIDES_CAFARDS: Record<string, string> = {
   'gel-anti-cafard-ne-marche-pas': 'Gel anti-cafard inefficace : 5 raisons',
   'restaurant-plan-lutte-nuisibles': 'Plan de lutte nuisibles en restaurant',
+  'cafard-noir-maison': 'Cafard noir dans la maison : 3 espèces',
+  'petit-cafard-marron-clair': 'Petit cafard marron clair : la blatte germanique',
+  'cafard-dans-la-chambre': 'Cafard dans la chambre : 7 gestes ce soir',
+  'cycle-de-vie-cafard': 'Cycle de vie du cafard : nymphe, femelle',
+  'insectes-qui-ressemblent-aux-cafards': 'Insectes qui ressemblent aux cafards : 8 sosies',
+  'fumigene-anti-cafard': 'Fumigène anti cafard : pourquoi il échoue',
 }
 
 export const CONFIG_CAFARDS: VilleServiceConfig = {

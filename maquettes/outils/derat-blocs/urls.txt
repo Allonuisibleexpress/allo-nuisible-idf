@@ -1816,3 +1816,9 @@
 /zones/val-de-marne/vincennes
 /zones/val-de-marne/vitry-sur-seine
 /zones/yvelines
+/blog/cafard-noir-maison
+/blog/petit-cafard-marron-clair
+/blog/cafard-dans-la-chambre
+/blog/cycle-de-vie-cafard
+/blog/insectes-qui-ressemblent-aux-cafards
+/blog/fumigene-anti-cafard
