@@ -173,6 +173,7 @@ import b_paris_6 from './paris-6.json'
 import b_paris_7 from './paris-7.json'
 import b_paris_8 from './paris-8.json'
 import b_paris_9 from './paris-9.json'
+import b_perigny from './perigny.json'
 import b_plaisir from './plaisir.json'
 import b_poissy from './poissy.json'
 import b_pontault_combault from './pontault-combault.json'
@@ -419,6 +420,7 @@ export const BLOCS_DERATISATION = {
   'paris-7': b_paris_7,
   'paris-8': b_paris_8,
   'paris-9': b_paris_9,
+  'perigny': b_perigny,
   'plaisir': b_plaisir,
   'poissy': b_poissy,
   'pontault-combault': b_pontault_combault,
