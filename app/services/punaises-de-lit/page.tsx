@@ -28,7 +28,9 @@ const data: ServiceData = {
     { price: 'Sur devis', label: 'Maison' },
   ],
   // 16/12/2026 : sous-titres « traitement » (la page tarifs ressortait à sa place sur « traitement punaises de lit », Search Console).
-  titres: { benefits: 'Traitement des punaises de lit : nos méthodes et nos garanties', process: 'Traitement punaises de lit : comment se passe l’intervention ?' },
+  // 17/12/2026 : guides « comment savoir », « où se cachent », « voiture », « fumigène », « housse », « répulsif » ajoutés à la liste des guides (articles du 17/12).
+  // 17/12/2026 : « Entreprise de… » ajouté (recherches « entreprise punaises de lit », « entreprise punaise de lit tarif » : position 38 à 43, aucune page ne les visait).
+  titres: { benefits: 'Entreprise de traitement des punaises de lit : nos méthodes et nos garanties', process: 'Traitement punaises de lit : comment se passe l’intervention ?' },
   trustBar: ['Certibiocide', 'Résultat garanti', 'Devis gratuit', '2 passages inclus', 'Garantie 1 an'],
   benefits: [
     { icon: 'microscope', title: 'Insecticides professionnels', text: 'Les punaises de lit ont développé des résistances aux produits grand public. Nos biocides professionnels agissent sur le système nerveux et restent actifs plusieurs semaines après le passage.' },
@@ -95,7 +97,7 @@ const data: ServiceData = {
     vedette: { title: 'Punaises de lit : les villes les plus demandées', links: PUNAISES_DEMANDEES },
     extra: maillageService('/services/punaises-de-lit'),
     villes: { title: 'Punaises de lit par ville', links: VILLES_PUNAISES.map((v) => ({ href: `/punaises-de-lit/${v.slug}`, label: `Punaises de lit ${v.a} (${v.code})` })) },
-    guides: { title: 'Nos guides sur les punaises de lit', links: [{ href: '/services/cryogenie-punaises-de-lit', label: 'Traitement écologique par cryogénie, sans biocide, en vidéos' }, { href: '/blog/punaises-de-lit-creteil-sommier-lattes', label: 'Chantier à Créteil : punaises dans les sommiers' }, { href: '/blog/punaises-de-lit-paris-12-grosse-infestation', label: 'Chantier à Paris 12e : résultat du premier passage' }, { href: '/blog/cryogenie-punaises-de-lit-sommier', label: 'Chantier à L’Haÿ-les-Roses : cryogénie sur un sommier' }, ...Object.entries(GUIDES_PUNAISES).map(([slug, label]) => ({ href: `/blog/${slug}`, label }))] },
+    guides: { title: 'Nos guides sur les punaises de lit', links: [{ href: '/services/cryogenie-punaises-de-lit', label: 'Traitement écologique par cryogénie, sans biocide, en vidéos' }, { href: '/blog/punaises-de-lit-creteil-sommier-lattes', label: 'Chantier à Créteil : punaises dans les sommiers' }, { href: '/blog/punaises-de-lit-paris-12-grosse-infestation', label: 'Chantier à Paris 12e : résultat du premier passage' }, { href: '/blog/cryogenie-punaises-de-lit-sommier', label: 'Chantier à L’Haÿ-les-Roses : cryogénie sur un sommier' }, { href: '/blog/comment-savoir-si-on-a-des-punaises-de-lit', label: 'Comment savoir si on a des punaises de lit : les 7 signes' }, { href: '/blog/ou-se-cachent-les-punaises-de-lit', label: 'Où se cachent les punaises de lit : les 15 cachettes' }, { href: '/blog/punaises-de-lit-voiture', label: 'Punaises de lit dans la voiture : les 7 bons gestes' }, { href: '/blog/fumigene-punaises-de-lit', label: 'Fumigène contre les punaises de lit : pourquoi il échoue' }, { href: '/blog/housse-anti-punaises-de-lit', label: 'Housse anti-punaises de lit : 7 critères pour la choisir' }, { href: '/blog/repulsif-punaises-de-lit', label: 'Répulsif contre les punaises de lit : ce qui marche vraiment' }, ...Object.entries(GUIDES_PUNAISES).map(([slug, label]) => ({ href: `/blog/${slug}`, label }))] },
   },
   ctaTitle: 'Des punaises de lit ?\nOn intervient dès aujourd\'hui.',
 }
