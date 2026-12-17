@@ -168,6 +168,12 @@ function inline(text: string, keyBase: string) {
   return nodes
 }
 
+// 17/12/2026 : réponses de FAQ avec **gras** ou [lien](/page) : rendues par inline() à l'affichage,
+// texte brut (sans la syntaxe) dans le JSON-LD FAQPage. Avant, la syntaxe s'affichait telle quelle.
+function sansMarkdown(text: string) {
+  return text.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[(.+?)\]\((.+?)\)/g, '$1')
+}
+
 const P = { fontSize: '16px', lineHeight: 1.75, color: 'rgba(255,255,255,0.78)', marginBottom: '18px' } as const
 
 function renderBlock(b: Block, idx: number) {
@@ -321,7 +327,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         mainEntity: a.faq.map((f) => ({
           '@type': 'Question',
           name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
+          acceptedAnswer: { '@type': 'Answer', text: sansMarkdown(f.a) },
         })),
       },
     ],
@@ -416,7 +422,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             {a.faq.map((f, j) => (
               <div key={j} style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '12px', padding: '18px 20px' }}>
                 <h3 style={{ fontSize: '15px', fontWeight: 700, color: '#fff', marginBottom: '8px' }}>{f.q}</h3>
-                <p style={{ fontSize: '14px', lineHeight: 1.65, color: 'rgba(255,255,255,0.72)', margin: 0 }}>{f.a}</p>
+                <p style={{ fontSize: '14px', lineHeight: 1.65, color: 'rgba(255,255,255,0.72)', margin: 0 }}>{inline(f.a, `faq${j}`)}</p>
                 <FaqLien q={f.q} a={f.a} ctx={{ page: `/blog/${a.slug}` }} />
               </div>
             ))}
