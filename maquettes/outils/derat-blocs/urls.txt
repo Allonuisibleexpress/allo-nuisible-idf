@@ -1822,3 +1822,8 @@
 /blog/cycle-de-vie-cafard
 /blog/insectes-qui-ressemblent-aux-cafards
 /blog/fumigene-anti-cafard
+/cafards/ablon-sur-seine
+/cafards/mandres-les-roses
+/cafards/marolles-en-brie
+/cafards/noiseau
+/cafards/perigny
