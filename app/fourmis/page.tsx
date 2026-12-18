@@ -1,7 +1,7 @@
 // Page « Les types de fourmis » (/fourmis) : reconnaître l'espèce, une reine ou plusieurs, le bon traitement.
 // Vise les recherches « types de fourmis », « espèces de fourmis », « reconnaître une fourmi ».
 // La page /services/fourmis reste la page « traitement des fourmis » (un mot-clé = une page).
-// Sources : FREDON, Futura-Sciences, OFEV (Suisse), canton de Genève, Espace pour la vie (Montréal).
+// Sources : FREDON, OFEV (Suisse), canton de Genève, Espace pour la vie (Montréal).
 import { DatesTexte, PageLd } from '@/components/DatesPage'
 import { Phone, ArrowRight, MapPin, Crown, ShieldCheck } from 'lucide-react'
 import FaqLien from '@/components/FaqLien'

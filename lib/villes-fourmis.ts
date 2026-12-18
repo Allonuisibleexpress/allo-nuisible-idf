@@ -1,7 +1,7 @@
 // Pages « Fourmis à [ville] » (/fourmis/[ville]) : 38 villes du Val-de-Marne et Paris 12e.
 // Cocon : pilier /services/fourmis, page des espèces /fourmis, article Tapinoma du blog, pages communes du 94.
 // Message central : il faut atteindre la reine (ou les reines, chez les espèces polygynes).
-// Sources des faits sur les espèces : FREDON, Futura-Sciences (Tapinoma magnum), OFEV (Suisse), Espace pour la vie (Montréal), canton de Genève.
+// Sources des faits sur les espèces : FREDON, canton de Genève et Wikipédia (Tapinoma magnum), OFEV (Suisse), Espace pour la vie (Montréal), canton de Genève.
 // Règles CLAUDE.md : pas de chiffre inventé, pas de tiret long, pas de « naturel », « bio », « écologique », « sans danger ».
 
 import { ficheFourmis } from '@/lib/fiche-nuisible'
@@ -13,7 +13,6 @@ import { VILLES_FOURMIS_9293, LOCAL_FOURMIS_9293 } from '@/lib/villes-fourmis-92
 
 export const SOURCES_FOURMIS = [
   { label: 'FREDON Centre-Val de Loire, fourmis invasives', url: 'https://fredon.fr/cvl/sites/default/files/Dossier%20technique/Fourmis%20invasives.pdf' },
-  { label: 'Futura-Sciences, ce que l\'on sait de Tapinoma magnum', url: 'https://www.futura-sciences.com/planete/actualites/fourmis-ce-on-sait-tapinoma-magnum-fourmi-noire-brillante-envahit-europe-127295/' },
   { label: 'Office fédéral de l\'environnement (Suisse), fourmis', url: 'https://www.bafu.admin.ch/fr/fourmis' },
   { label: 'Canton de Genève, lutter contre la fourmi Tapinoma magnum', url: 'https://www.ge.ch/lutter-contre-fourmi-magnum-envahissante' },
   { label: 'Espace pour la vie (Montréal), fourmis pharaons', url: 'https://espacepourlavie.ca/insectes-arthropodes/fourmis-pharaons' },

@@ -9922,7 +9922,8 @@ export const ARTICLES: Article[] = [
       { q: "Combien de passages faut-il ?", a: "Toujours plusieurs, selon la taille de la supercolonie. Le technicien fixe le calendrier après la cartographie des nids." },
     ],
     sources: [
-      { label: "The Conversation / Université de Montpellier, ce que l'on sait de Tapinoma magnum", url: 'https://theconversation.com/ce-que-lon-sait-de-tapinoma-magnum-la-fourmi-noire-et-brillante-qui-envahit-leurope-267608' },
+      { label: 'Wikipédia : Tapinoma magnum (odeur, colonies à plusieurs reines, supercolonies)', url: 'https://fr.wikipedia.org/wiki/Tapinoma_magnum' },
+      { label: 'Canton de Genève, lutter contre la fourmi Tapinoma magnum', url: 'https://www.ge.ch/lutter-contre-fourmi-magnum-envahissante' },
     ],
     cta: { title: 'Des milliers de fourmis noires brillantes ?', text: "Envoyez une photo, on identifie l'espèce et on bâtit un plan de traitement adapté, pour particuliers, collectivités et ERP." },
   },
@@ -13820,7 +13821,7 @@ export const ARTICLES: Article[] = [
     sources: [
       { label: 'Bruxelles Environnement : les guêpes (cycle, nid, régime de fin d’été)', url: 'https://document.environnement.brussels/opac_css/elecfile/IF%20Biodiversite%20guepe%20FR' },
       { label: 'INPN, Muséum national d’Histoire naturelle : Vespula vulgaris', url: 'https://inpn.mnhn.fr/espece/cd_nom/52902' },
-      { label: 'Encyclopædia Universalis : guêpe', url: 'https://www.universalis.fr/encyclopedie/guepe/' },
+      { label: 'Wikipédia : Guêpe', url: 'https://fr.wikipedia.org/wiki/Gu%C3%AApe' },
       { label: 'Photo : Wikimedia Commons (licence libre, auteur cité sous la photo)', url: 'https://commons.wikimedia.org/wiki/File:Vespula_vulgaris-m.jpg' },
     ],
     cta: { title: 'Un nid de guêpes chez vous ?', text: "N'y touchez pas : nos techniciens le détruisent en toute sécurité, 7j/7 en Île-de-France. À partir de 89 € TTC." },
@@ -13942,7 +13943,6 @@ export const ARTICLES: Article[] = [
     sources: [
       { label: 'CARI (Belgique) : fiche frelon européen', url: 'https://www.cari.be/IMG/pdf/191_frelon.pdf' },
       { label: 'Parc naturel régional du Pilat : fiche pratique frelons', url: 'https://www.parc-naturel-pilat.fr/wp-content/uploads/2024/09/ParcPilat_FichePraticFrelon.pdf' },
-      { label: 'Futura Sciences : frelon, définition', url: 'https://www.futura-sciences.com/planete/definitions/zoologie-frelon-4798/' },
       { label: 'Wikipédia : Frelon européen (Vespa crabro), taille, cycle et alimentation', url: 'https://fr.wikipedia.org/wiki/Frelon_europ%C3%A9en' },
       { label: 'Photo : Wikimedia Commons (licence libre, auteur cité sous la photo)', url: 'https://commons.wikimedia.org/wiki/File:Frelon_europeen.jpg' },
     ],
@@ -14052,7 +14052,7 @@ export const ARTICLES: Article[] = [
     sources: [
       { label: 'Muséum national d’Histoire naturelle : le frelon asiatique', url: 'https://frelonasiatique.mnhn.fr/home' },
       { label: 'Ministère de la Transition écologique : plan national de lutte contre le frelon asiatique', url: 'https://www.ecologie.gouv.fr/sites/default/files/documents/Plan-frelon_Projet.pdf' },
-      { label: 'Encyclopædia Universalis : frelon asiatique', url: 'https://www.universalis.fr/encyclopedie/frelon-asiatique/' },
+      { label: 'Wikipédia : Frelon asiatique', url: 'https://fr.wikipedia.org/wiki/Frelon_asiatique' },
       { label: 'Photo : Wikimedia Commons (licence libre, auteur cité sous la photo)', url: 'https://commons.wikimedia.org/wiki/File:Asian_hornet_(Vespa_velutina).jpg' },
     ],
     cta: { title: 'Un nid de frelons asiatiques chez vous ?', text: "Ne vous approchez pas : nos techniciens le détruisent à distance, en toute sécurité, 7j/7 en Île-de-France. Destruction de nid à partir de 89 € TTC." },
@@ -15020,7 +15020,8 @@ export const ARTICLES: Article[] = [
       { label: 'English Heritage, fiche Webbing clothes moth', url: 'https://www.english-heritage.org.uk/siteassets/home/learn/conservation/collections-advice--guidance/webbing_clothes_moth_-_fact_sheet_4.pdf' },
       { label: 'English Heritage, prévention et lutte contre les mites des vêtements', url: 'https://www.english-heritage.org.uk/siteassets/home/learn/conservation/collections-advice--guidance/clothes-moth-prevention-and-control-guideline.pdf' },
       { label: 'English Heritage, congélation contre les insectes des collections', url: 'https://www.english-heritage.org.uk/siteassets/home/learn/conservation/collections-advice--guidance/freezing-guidelines-for-controlling-insect-pest-infestation.pdf' },
-      { label: 'Futura Sciences, mites des vêtements et mites alimentaires : la différence', url: 'https://www.futura-sciences.com/planete/questions-reponses/insecte-mites-vetements-mites-alimentaires-faire-difference-15053/' },
+      { label: 'Wikipédia : Mite', url: 'https://fr.wikipedia.org/wiki/Mite' },
+      { label: 'Wikipédia : Teigne des vêtements (Tineola bisselliella)', url: 'https://fr.wikipedia.org/wiki/Tineola_bisselliella' },
     ],
     cta: { title: 'Des trous dans vos lainages ?', text: "Nos techniciens certifiés Certibiocide trouvent le foyer, traitent placards, plinthes et tapis, et prennent en charge vos textiles. Devis gratuit, garantie 1 an, 7j/7 en Île-de-France." },
   },
@@ -15263,7 +15264,6 @@ export const ARTICLES: Article[] = [
     sources: [
       { label: 'INPN, Inventaire national du patrimoine naturel (Muséum national d\'Histoire naturelle)', url: 'https://inpn.mnhn.fr/' },
       { label: 'Office fédéral de l\'environnement (Suisse), fourmis', url: 'https://www.bafu.admin.ch/fr/fourmis' },
-      { label: 'Futura-Sciences, ce que l\'on sait de Tapinoma magnum', url: 'https://www.futura-sciences.com/planete/actualites/fourmis-ce-on-sait-tapinoma-magnum-fourmi-noire-brillante-envahit-europe-127295/' },
       { label: 'Canton de Genève, lutter contre la fourmi Tapinoma magnum', url: 'https://www.ge.ch/lutter-contre-fourmi-magnum-envahissante' },
       { label: 'Espace pour la vie (Montréal), fourmis pharaons', url: 'https://espacepourlavie.ca/insectes-arthropodes/fourmis-pharaons' },
       { label: 'Wikipédia, Lasius niger (longévité de la reine)', url: 'https://fr.wikipedia.org/wiki/Lasius_niger' },
@@ -15295,7 +15295,7 @@ export const ARTICLES: Article[] = [
       ] },
 
       { t: 'h2', x: "Piège n°2 : le carton « numéros d'urgence » aux couleurs de votre ville" },
-      { t: 'p', x: "Un petit carton dans la boîte aux lettres, avec le **logo de la mairie**, liste des urgences : **dératisation**, **punaises de lit**, plomberie... **UFC-Que Choisir** a révélé qu'un de ces cartons, au logo de la **mairie de Paris**, renvoyait en réalité vers une **entreprise impossible à identifier**, sans numéro **RCS**. Pour inspirer confiance, le carton mélangeait même **de vrais numéros municipaux**." },
+      { t: 'p', x: "Un petit carton dans la boîte aux lettres, avec le **logo de la mairie** ou les couleurs de la ville, liste des urgences : **dératisation**, **punaises de lit**, plomberie... Derrière ce carton se cache une **entreprise privée**, parfois **impossible à identifier**. Avant d'appeler, tapez son nom ou son **SIRET** sur **annuaire-entreprises.data.gouv.fr** : sans résultat, passez votre chemin." },
       { t: 'p', x: "**Le bon réflexe** : jetez ces cartons. **Une mairie ne fait pas de publicité** pour une entreprise de dératisation." },
 
       { t: 'h2', x: "Piège n°3 : le diagnostic par téléphone, sans jamais se déplacer" },
@@ -15326,7 +15326,7 @@ export const ARTICLES: Article[] = [
       { t: 'ul', items: [
         "**Demandez le protocole de traitement** : quel produit, quelle méthode, combien de passages.",
         "Pour un traitement insecticide, **exigez le certificat Certibiocide** du technicien, en cours de validité. C'est l'attestation officielle délivrée par le ministère de la Transition écologique.",
-        "**Méfiez-vous des produits miracles** vendus en ligne : UFC-Que Choisir a repéré plusieurs annonces frauduleuses.",
+        "**Méfiez-vous des produits miracles** vendus en ligne : la DGCCRF et la Douane alertent sur des insecticides interdits vendus sur internet.",
       ] },
 
       { t: 'h2', x: "Piège n°8 : pas de facture, pas de recours" },
@@ -15381,8 +15381,6 @@ export const ARTICLES: Article[] = [
     sources: [
       { label: 'DGCCRF, Se débarrasser des punaises de lit : comparez les devis pour éviter les arnaques', url: 'https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/se-debarrasser-des-punaises-de-lit-comparez-les-devis-pour-eviter-les-arnaques' },
       { label: 'GHR, Prestataires de dératisation : attention aux arnaques (2025)', url: 'https://www.ghr.fr/reglementation-fiscalite/hygiene/prestataires-de-deratisation-attention-aux-arnaques' },
-      { label: 'UFC-Que Choisir, Dépannage à domicile : l’arnaque au prospectus', url: 'https://www.quechoisir.org/actualite-depannage-a-domicile-l-arnaque-au-prospectus-toujours-et-encore-n66179/' },
-      { label: 'UFC-Que Choisir, Punaises de lit : les escrocs attaquent', url: 'https://www.quechoisir.org/actualite-punaises-de-lit-les-escrocs-attaquent-n112078' },
       { label: 'Douane et DGCCRF, alerte sur l’insecticide interdit SNIPER (2024)', url: 'https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/recrudescence-des-saisies-de-sniper-la-douane-et-la-dgccrf-alertent-les-consommateurs-contre-cet-insecticide-interdit-car' },
       { label: 'Service-public.fr, Démarchage à domicile : règles à respecter', url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F23224' },
     ],
