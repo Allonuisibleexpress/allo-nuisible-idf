@@ -1,29 +1,53 @@
 // Généré par maquettes/outils/cafards/index_caf.py : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
 import v_alfortville from './alfortville'
+import v_bonneuil_sur_marne from './bonneuil-sur-marne'
+import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
+import v_charenton_le_pont from './charenton-le-pont'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
+import v_fresnes from './fresnes'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_l_hay_les_roses from './l-hay-les-roses'
+import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
+import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
+import v_nogent_sur_marne from './nogent-sur-marne'
+import v_orly from './orly'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
+import v_sucy_en_brie from './sucy-en-brie'
+import v_thiais from './thiais'
 import v_villejuif from './villejuif'
+import v_villeneuve_saint_georges from './villeneuve-saint-georges'
+import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
 export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'alfortville': v_alfortville,
+  'bonneuil-sur-marne': v_bonneuil_sur_marne,
+  'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
+  'charenton-le-pont': v_charenton_le_pont,
   'choisy-le-roi': v_choisy_le_roi,
   'fontenay-sous-bois': v_fontenay_sous_bois,
+  'fresnes': v_fresnes,
   'ivry-sur-seine': v_ivry_sur_seine,
   'l-hay-les-roses': v_l_hay_les_roses,
+  'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
+  'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
+  'nogent-sur-marne': v_nogent_sur_marne,
+  'orly': v_orly,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
+  'sucy-en-brie': v_sucy_en_brie,
+  'thiais': v_thiais,
   'villejuif': v_villejuif,
+  'villeneuve-saint-georges': v_villeneuve_saint_georges,
+  'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'vitry-sur-seine': v_vitry_sur_seine,
 }
