@@ -7,7 +7,7 @@
 // Créteil = page modèle (ici) ; les autres villes : un fichier par ville dans lib/refonte-cafards-villes/.
 import type { RefontePun } from '@/lib/refonte-punaises'
 import type { PhotoVille } from '@/lib/refonte-deratisation'
-import { W, geo, wiki, UC_IPM, KENTUCKY_614, WIKI_GERMANIQUE, WIKI_ORIENTALE, LOI_89_CAF, CHARGES_F947, HYGIENE_852 } from '@/lib/refonte-cafards-commun'
+import { W, geo, wiki, UC_IPM, KENTUCKY_614, WIKI_GERMANIQUE, WIKI_ORIENTALE, LOI_89_CAF, CHARGES_F947, HYGIENE_852, RUTGERS_1322 } from '@/lib/refonte-cafards-commun'
 import { VILLES_REFONTE_CAFARDS } from '@/lib/refonte-cafards-villes'
 
 // ── Créteil ──
@@ -149,6 +149,7 @@ export const REFONTE_CAFARDS: Record<string, RefontePun> = {
     ],
     faqComplete: true,
     sources: [
+      RUTGERS_1322,
       CRE_GEO,
       wiki('Créteil', 'urbanisme, Mont-Mesly, transports'),
       WIKI_GERMANIQUE,

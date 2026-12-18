@@ -13,6 +13,7 @@ export const WIKI_GERMANIQUE: Source = { label: 'Wikipédia, Blatte germanique (
 export const WIKI_ORIENTALE: Source = { label: 'Wikipédia, Blatte orientale (taille, habitat, oothèque)', url: 'https://fr.wikipedia.org/wiki/Blatte_orientale' }
 export const LOI_89_CAF: Source = { label: 'Loi n° 89-462 du 6 juillet 1989, article 6 : logement exempt de toute infestation d’espèces nuisibles et parasites (Légifrance)', url: 'https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310' }
 export const CHARGES_F947: Source = { label: 'Service-public.fr, charges locatives récupérables (désinsectisation des parties communes)', url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F947' }
+export const RUTGERS_1322: Source = { label: 'Université Rutgers, fiche FS1322 : blatte germanique (développement sous 15 °C)', url: 'https://extension.rutgers.edu/fs1322/' }
 export const HYGIENE_852: Source = { label: 'Règlement (CE) n° 852/2004 relatif à l’hygiène des denrées alimentaires, annexe II (EUR-Lex)', url: 'https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0852' }
 
 // Photos d'espèces (Wikimedia Commons, déjà publiées sur le blog) : réutiliser avec une légende propre à la ville,
