@@ -82,7 +82,7 @@ function Photo({ f, h = 'h-44' }: { f: Fiche; h?: string }) {
 
 function CarteFiche({ f }: { f: Fiche }) {
   return (
-    <article id={f.id} className="rounded-2xl overflow-hidden flex flex-col scroll-mt-24" style={card}>
+    <article id={f.id} className="rounded-2xl overflow-hidden flex flex-col scroll-mt-24 cs-carte" >
       <Photo f={f} />
       <div className="p-5 flex flex-col flex-1">
         <div className="flex items-start justify-between gap-3 mb-1">
@@ -165,7 +165,7 @@ export function Detective() {
             {verdict.map((id) => {
               const f = ficheParId(id)
               return (
-                <div key={id} className="rounded-2xl overflow-hidden" style={card}>
+                <div key={id} className="rounded-2xl overflow-hidden cs-carte" >
                   <Photo f={f} h="h-40" />
                   <div className="p-4">
                     <div className="flex items-center justify-between gap-2 mb-2">

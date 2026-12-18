@@ -2,7 +2,7 @@
 // Le texte est construit à partir de données publiques propres à chaque commune (lib/donnees-locales.ts) :
 // population et superficie (Insee via geo.api.gouv.fr), gares (Île-de-France Mobilités),
 // cours d'eau et espaces verts (OpenStreetMap), forêts de pins (IGN). Aucun chiffre inventé.
-import { MapPin } from 'lucide-react'
+import { MapPin } from '@/components/icones'
 import { DONNEES_LOCALES, type DonneesLocales } from '@/lib/donnees-locales'
 
 const ACCENT = '#E8441A'

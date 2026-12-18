@@ -1,7 +1,7 @@
 // Sous-titres « longue traîne » des pages nuisible + ville (demande de l'utilisateur, 09/11/2026) :
 // les situations précises que les gens recherchent (« souris dans les murs à Champigny »…), moins concurrentielles
 // que la requête principale. 4 situations par page, choisies selon la ville pour limiter le texte identique.
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight } from '@/components/icones'
 import type { FamilleVille } from '@/lib/services-ville'
 
 const ACCENT = '#E8441A'
@@ -147,7 +147,7 @@ export default function SituationsVille({ famille, slug, a }: { famille: Famille
         <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-10">{d.titre(a)}</h2>
         <div className="grid sm:grid-cols-2 gap-4 text-left">
           {choix.map((s) => (
-            <div key={s.t('')} className="rounded-2xl p-6" style={card}>
+            <div key={s.t('')} className="rounded-2xl p-6 cs-carte" >
               <h3 className="text-lg font-black text-white mb-2">{s.t(a)}</h3>
               <p className="text-white/65 text-sm leading-relaxed">{s.x}</p>
               {s.lien && (

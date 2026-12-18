@@ -2,7 +2,7 @@
 // Coordonnées : Annuaire de l'administration, service-public.fr (lib/mairies.ts).
 // Rappels juridiques : loi n° 89-462 du 6 juillet 1989, article 6 (logement décent exempt de toute infestation
 // d'espèces nuisibles et parasites, ajout de la loi ELAN de 2018) ; règlement sanitaire départemental.
-import { Landmark, Phone, MapPin, ExternalLink } from 'lucide-react'
+import { Landmark, Phone, MapPin, ExternalLink } from '@/components/icones'
 import { MAIRIES } from '@/lib/mairies'
 import type { ServiceLocal } from '@/components/ContexteLocal'
 

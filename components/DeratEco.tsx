@@ -1,7 +1,7 @@
 // Dératisation écologique, sans biocide : intervention type en étapes + dispositifs (12/11/2026).
 // Version complète sur /services/deratisation-ecologique, version courte sur toutes les pages dératisation classiques.
 import { ETAPES_DERAT_ECO, DISPOSITIFS_SANS_BIOCIDE } from '@/lib/intervention-derat-eco'
-import { ArrowRight, Leaf } from 'lucide-react'
+import { ArrowRight, Leaf } from '@/components/icones'
 const ACCENT = '#E8441A'
 const VERT = '#3fb27f'
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
@@ -20,7 +20,7 @@ export default function DeratEco({ a, complet = false, intro }: { a?: string; co
         </p>
         <ol className={`grid gap-4 text-left ${complet ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2 lg:grid-cols-3'}`}>
           {(complet ? ETAPES_DERAT_ECO : ETAPES_DERAT_ECO.slice(0, 5)).map((e, i) => (
-            <li key={e.titre} className="rounded-2xl p-5 relative" style={card}>
+            <li key={e.titre} className="rounded-2xl p-5 relative cs-carte" >
               <span className="absolute -top-3 left-5 w-8 h-8 rounded-full flex items-center justify-center font-black text-white text-sm" style={{ background: VERT }}>{i + 1}</span>
               <p className="text-white font-black mt-3 mb-2">{e.titre}</p>
               {complet && <p className="text-white/65 text-sm leading-relaxed">{e.texte}</p>}
@@ -32,7 +32,7 @@ export default function DeratEco({ a, complet = false, intro }: { a?: string; co
             <h3 className="text-xl md:text-2xl font-black text-white mt-14 mb-6">Nos dispositifs sans biocide</h3>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 text-left">
               {DISPOSITIFS_SANS_BIOCIDE.map((d) => (
-                <div key={d.nom} className="rounded-xl p-5" style={card}>
+                <div key={d.nom} className="rounded-xl p-5 cs-carte" >
                   <p className="font-black mb-1.5" style={{ color: VERT }}>{d.nom}</p>
                   <p className="text-white/65 text-sm leading-relaxed">{d.texte}</p>
                 </div>

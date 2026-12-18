@@ -1,12 +1,12 @@
 // Dossier local d'une page dératisation refondue (22/11/2026) : société de dératisation, chiffres sourcés, la ville
 // quartier par quartier avec photos, intervention, dératiseur, mairie. Données : lib/refonte-deratisation.ts.
 // Pages centrées (règle du site). Pas de tiret long.
-import { MapPin, Building2, Phone, ExternalLink } from 'lucide-react'
+import { MapPin, Building2, Phone, ExternalLink } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 import type { RefonteDerat } from '@/lib/refonte-deratisation'
 
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
-const surtitre = (t: string) => <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>{t}</p>
+const surtitre = (t: string) => <p className="k-sur" style={{ color: '#F0562A' }}>{t}</p>
 
 export function RefonteSociete({ r }: { r: RefonteDerat }) {
   return (
@@ -19,7 +19,7 @@ export function RefonteSociete({ r }: { r: RefonteDerat }) {
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10 text-left">
           {r.chiffres.map((c) => (
-            <figure key={c.valeur} className="rounded-2xl p-5 flex flex-col" style={card}>
+            <figure key={c.valeur} className="rounded-2xl p-5 flex flex-col cs-carte" >
               <p className="text-3xl font-black mb-2" style={{ color: '#F0562A' }}>{c.valeur}</p>
               <p className="text-white/80 text-sm leading-relaxed flex-1">{c.texte}</p>
               <figcaption className="mt-3 text-[11px] text-white/60">Source : <a href={c.source.url} target="_blank" rel="noopener noreferrer" className="underline">{c.source.label}</a></figcaption>
@@ -41,7 +41,7 @@ export function RefonteQuartiers({ r }: { r: RefonteDerat }) {
         <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{enrichi(r.quartiers.intro)}</p>
         <div className="space-y-8 text-left">
           {r.quartiers.zones.map((z) => (
-            <article key={z.nom} className={`rounded-2xl overflow-hidden ${z.photo ? 'md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]' : ''}`} style={card}>
+            <article key={z.nom} className={`rounded-2xl overflow-hidden ${z.photo ? 'md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]' : ''} cs-carte`} >
               {z.photo && (
                 <figure className="m-0">
                   {/* 27/11/2026 : version 800 px (dossier mini/) sur mobile et tablette, photo pleine qualité sur ordinateur */}
@@ -74,10 +74,10 @@ export function RefonteIntervention({ r }: { r: RefonteDerat }) {
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">{r.intervention.titre}</h2>
         <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-left list-none p-0 m-0">
           {r.intervention.etapes.map((e, i) => (
-            <li key={e.t} className="rounded-2xl p-5" style={card}>
+            <li key={e.t} className="rounded-2xl p-5 cs-carte" >
               <span className="inline-flex items-center justify-center w-9 h-9 rounded-full font-black text-white mb-3" style={{ background: '#B8330D' }}>{i + 1}</span>
               <h3 className="text-white font-black mb-2">{e.t}</h3>
-              <p className="text-white/70 text-sm leading-relaxed">{enrichi(e.x)}</p>
+              <p className="k-p7">{enrichi(e.x)}</p>
             </li>
           ))}
         </ol>
@@ -95,7 +95,7 @@ export function RefonteDeratiseur({ r }: { r: RefonteDerat }) {
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">{r.dératiseur.titre}</h2>
         <div className="space-y-4 text-left">
           {r.dératiseur.cas.map((c) => (
-            <div key={c.t} className="rounded-2xl p-5 md:p-6" style={card}>
+            <div key={c.t} className="rounded-2xl p-5 md:p-6 cs-carte" >
               <h3 className="text-white font-black text-lg mb-2">{c.t}</h3>
               <p className="text-white/75 leading-relaxed">{enrichi(c.x)}</p>
             </div>

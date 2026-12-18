@@ -6,7 +6,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
-import { ExternalLink, Phone, MapPin } from 'lucide-react'
+import { ExternalLink, Phone, MapPin } from '@/components/icones'
 import { pageMetadata, SITE_URL } from '@/lib/seo'
 import { AVIS_GOOGLE, FICHE_GOOGLE_URL, NOTE_GOOGLE, type CleAvis } from '@/lib/avis-google'
 
@@ -70,7 +70,7 @@ export default function AvisPage() {
             <a href={FICHE_GOOGLE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-black text-white px-6 py-3.5 rounded-xl text-sm" style={{ background: '#B8330D' }}>
               Lire les {NOTE_GOOGLE.nombre} avis sur Google <ExternalLink className="w-4 h-4" aria-hidden="true" />
             </a>
-            <a href="tel:+33768077219" className="inline-flex items-center gap-2 font-bold text-white px-6 py-3.5 rounded-xl text-sm" style={card}><Phone className="w-4 h-4" aria-hidden="true" />07 68 07 72 19</a>
+            <a href="tel:+33768077219" className="inline-flex items-center gap-2 font-bold text-white px-6 py-3.5 rounded-xl text-sm cs-carte" ><Phone className="w-4 h-4" aria-hidden="true" />07 68 07 72 19</a>
             <BoutonWhatsApp sujet="devis" />
           </div>
         </section>
@@ -80,9 +80,9 @@ export default function AvisPage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Ce qui revient le plus dans <span style={{ color: '#F0562A' }}>nos avis</span></h2>
             <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {CE_QUI_REVIENT.map((c) => (
-                <li key={c.t} className="rounded-2xl p-5" style={card}>
+                <li key={c.t} className="rounded-2xl p-5 cs-carte" >
                   <h3 className="font-black text-white mb-1">{c.t}</h3>
-                  <p className="text-white/70 text-sm leading-relaxed">{c.x}</p>
+                  <p className="k-p7">{c.x}</p>
                 </li>
               ))}
             </ul>
@@ -98,7 +98,7 @@ export default function AvisPage() {
                 {g.cles.map((k) => {
                   const a = AVIS_GOOGLE[k]
                   return (
-                    <figure key={k} className="rounded-2xl p-5 flex flex-col gap-3" style={card}>
+                    <figure key={k} className="rounded-2xl p-5 flex flex-col gap-3 cs-carte" >
                       <div className="flex items-center justify-between gap-2">
                         <span className="text-yellow-400" aria-label="5 étoiles sur 5">★★★★★</span>
                         <span className="text-xs text-white/60">{a.mois ?? 'septembre 2026'}</span>
@@ -121,7 +121,7 @@ export default function AvisPage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-4">Vous êtes client ? <span style={{ color: '#F0562A' }}>Laissez votre avis</span></h2>
             <ol className="text-left grid gap-3 mb-6">
               {['Ouvrez notre fiche Google (bouton ci-dessous).', 'Appuyez sur « Avis », puis « Écrire un avis ».', 'Indiquez le nuisible et votre ville, par exemple « souris à Créteil » : votre avis aidera les voisins qui ont le même problème.', 'Ajoutez une photo si vous en avez une.'].map((t, i) => (
-                <li key={t} className="flex gap-3 rounded-xl px-4 py-3 text-white/80 text-sm" style={card}><span className="font-black" style={{ color: '#F0562A' }}>{i + 1}.</span>{t}</li>
+                <li key={t} className="flex gap-3 rounded-xl px-4 py-3 text-white/80 text-sm cs-carte" ><span className="font-black" style={{ color: '#F0562A' }}>{i + 1}.</span>{t}</li>
               ))}
             </ol>
             <a href={FICHE_GOOGLE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-black text-white px-6 py-3.5 rounded-xl text-sm" style={{ background: '#B8330D' }}>

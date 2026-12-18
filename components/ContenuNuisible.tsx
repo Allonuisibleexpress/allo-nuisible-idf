@@ -27,7 +27,7 @@ function g(t: string) {
   // **gras** et [texte](/lien)
   const out: React.ReactNode[] = []
   t.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g).forEach((m, i) => {
-    if (m.startsWith('**')) out.push(<strong key={i} className="text-white font-bold">{m.slice(2, -2)}</strong>)
+    if (m.startsWith('**')) out.push(<strong key={i} className="k-tb">{m.slice(2, -2)}</strong>)
     else if (m.startsWith('[')) {
       const r = m.match(/\[([^\]]+)\]\(([^)]+)\)/)!
       out.push(<a key={i} href={r[2]} className="underline font-semibold" style={{ color: '#F0562A' }}>{r[1]}</a>)
@@ -43,7 +43,7 @@ const H2 = ({ children }: { children: React.ReactNode }) => (
 function Photo({ k, a }: { k: PhotoKey; a: string }) {
   const p = PHOTOS_CHANTIERS[k] as PhotoChantier
   return (
-    <figure className="rounded-2xl overflow-hidden" style={card}>
+    <figure className="rounded-2xl overflow-hidden cs-carte" >
       <div className="relative w-full h-48">
         <NextImage src={p.src} alt={`${p.alt}, intervention comparable à celles que nous menons ${a}`} fill sizes="(max-width: 768px) 100vw, 33vw" style={{ objectFit: 'cover', objectPosition: p.cadrage }} />
       </div>
@@ -72,7 +72,7 @@ export default function ContenuNuisible({ data, slug, a, nom, partie }: { data: 
               {o.points.map((v, i) => {
                 const [t, x] = r(c(v, i + 3)).split('|')
                 return (
-                  <li key={i} className="flex gap-4 rounded-2xl p-5" style={card}>
+                  <li key={i} className="flex gap-4 rounded-2xl p-5 cs-carte" >
                     <span className="flex-shrink-0 w-9 h-9 rounded-full flex items-center justify-center font-black text-white" style={{ background: ACCENT }}>{i + 1}</span>
                     <div>
                       <h3 className="font-black text-white mb-1">{t}</h3>
@@ -98,7 +98,7 @@ export default function ContenuNuisible({ data, slug, a, nom, partie }: { data: 
             <p className="text-white/60 mb-10 max-w-3xl mx-auto text-center leading-relaxed">{g(r(c(m.intros, 22)))}</p>
             <div className="space-y-6">
               {m.items.map((it, i) => (
-                <article key={it.nom} className="rounded-3xl p-6 md:p-8" style={card}>
+                <article key={it.nom} className="rounded-3xl p-6 md:p-8 cs-carte" >
                   <span className="inline-block rounded-full px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white mb-3" style={{ background: ACCENT }}>{it.nom}</span>
                   <h3 className="text-xl md:text-2xl font-black text-white mb-4 leading-snug">{r(c(it.titres, 30 + i))}</h3>
                   <div className={it.lien?.photo ? 'grid md:grid-cols-[minmax(0,1fr)_260px] gap-6' : ''}>
@@ -116,7 +116,7 @@ export default function ContenuNuisible({ data, slug, a, nom, partie }: { data: 
                       )}
                     </div>
                     {it.lien?.photo && (
-                      <a href={it.lien.href} className="block rounded-2xl overflow-hidden group" style={card}>
+                      <a href={it.lien.href} className="block rounded-2xl overflow-hidden group cs-carte" >
                         <div className="relative w-full h-44">
                           <NextImage src={PHOTOS_CHANTIERS[it.lien.photo].src} alt={PHOTOS_CHANTIERS[it.lien.photo].alt} fill sizes="260px" style={{ objectFit: 'cover', objectPosition: (PHOTOS_CHANTIERS[it.lien.photo] as PhotoChantier).cadrage }} />
                         </div>
@@ -143,7 +143,7 @@ export default function ContenuNuisible({ data, slug, a, nom, partie }: { data: 
                 {data.signes.points.map((v, i) => {
                   const [t, x] = r(c(v, 82 + i)).split('|')
                   return (
-                    <div key={i} className="rounded-2xl p-5" style={card}>
+                    <div key={i} className="rounded-2xl p-5 cs-carte" >
                       <h3 className="font-black text-white mb-2">{t}</h3>
                       <p className="text-white/65 text-sm leading-relaxed">{g(x)}</p>
                     </div>
@@ -168,7 +168,7 @@ export default function ContenuNuisible({ data, slug, a, nom, partie }: { data: 
           <H2>{r(c(data.risques.titres, 100))}</H2>
           <div className="grid md:grid-cols-3 gap-4 mt-8">
             {data.risques.cartes.map((k, i) => (
-              <div key={k.t} className="rounded-2xl p-5" style={card}>
+              <div key={k.t} className="rounded-2xl p-5 cs-carte" >
                 <h3 className="font-black text-white mb-2">{k.t}</h3>
                 <p className="text-white/65 text-sm leading-relaxed">{g(r(c(k.v, 101 + i)))}</p>
               </div>
@@ -184,7 +184,7 @@ export default function ContenuNuisible({ data, slug, a, nom, partie }: { data: 
             {data.erreurs.items.map((v, i) => {
               const [t, x] = r(c(v, 111 + i)).split('|')
               return (
-                <div key={i} className="rounded-2xl p-5" style={card}>
+                <div key={i} className="rounded-2xl p-5 cs-carte" >
                   <span className="inline-flex w-8 h-8 rounded-full items-center justify-center font-black text-white mb-3" style={{ background: ACCENT }}>{i + 1}</span>
                   <h3 className="font-black text-white mb-2">{t}</h3>
                   <p className="text-white/65 text-sm leading-relaxed">{g(x)}</p>
@@ -211,7 +211,7 @@ export default function ContenuNuisible({ data, slug, a, nom, partie }: { data: 
           {complet && <p className="text-white/60 mb-8 max-w-3xl mx-auto text-center leading-relaxed">{g(r(c(q.intros, 131)))}</p>}
           <div className="grid sm:grid-cols-2 gap-4">
             {q.cartes.map((k, i) => (
-              <div key={k.t} className="rounded-2xl p-6" style={card}>
+              <div key={k.t} className="rounded-2xl p-6 cs-carte" >
                 <h3 className="text-lg font-black text-white mb-2">{k.t}</h3>
                 <p className="text-white/65 text-sm leading-relaxed">{g(r(complet ? c(k.v, 132 + i) : k.court))}</p>
               </div>

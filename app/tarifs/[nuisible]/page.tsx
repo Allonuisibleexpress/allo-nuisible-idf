@@ -8,7 +8,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
-import { Phone, Check, X as Croix, ArrowRight, MapPin, BookOpen, ShieldCheck, Clock, FileText } from 'lucide-react'
+import { Phone, Check, X as Croix, ArrowRight, MapPin, BookOpen, ShieldCheck, Clock, FileText } from '@/components/icones'
 import { pageMetadata, SITE_URL, GERANT } from '@/lib/seo'
 import { PAGES_PRIX, getPagePrix } from '@/lib/prix-nuisibles'
 import { marche2027, statMarche, RELEVE_PRIX_DATE, RELEVE_PRIX_NB, MOYENNE_MIN } from '@/lib/prix-marche-2027'
@@ -80,12 +80,12 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           )}
           <ul className="flex flex-wrap justify-center gap-2 mb-7 text-sm">
             {[`Devis gratuit avant intervention`, 'Aucune majoration nuit, week-end et jours fériés', `Garantie ${p.garantie}`, 'Techniciens Certibiocide'].map((b) => (
-              <li key={b} className="rounded-full px-3.5 py-1.5 text-white/85" style={card}>{b}</li>
+              <li key={b} className="rounded-full px-3.5 py-1.5 text-white/85 cs-carte" >{b}</li>
             ))}
           </ul>
           <div className="flex flex-wrap justify-center gap-3">
             <a href="#devis" className="inline-flex items-center gap-2 font-black text-white px-6 py-3.5 rounded-xl text-sm" style={{ background: '#B8330D' }}>Mon devis gratuit <ArrowRight className="w-4 h-4" aria-hidden="true" /></a>
-            <a href="tel:+33768077219" className="inline-flex items-center gap-2 font-bold text-white px-6 py-3.5 rounded-xl text-sm" style={card}><Phone className="w-4 h-4" aria-hidden="true" />07 68 07 72 19</a>
+            <a href="tel:+33768077219" className="inline-flex items-center gap-2 font-bold text-white px-6 py-3.5 rounded-xl text-sm cs-carte" ><Phone className="w-4 h-4" aria-hidden="true" />07 68 07 72 19</a>
             <BoutonWhatsApp sujet={`prix ${p.nom}`} />
           </div>
         </section>
@@ -111,21 +111,21 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
                   <p><span className="text-white/60 text-sm font-semibold">dès </span><span className="font-black text-4xl" style={{ color: O }}>{marche.notre} €</span></p>
                   <p className="text-white/60 text-xs mt-1">TTC</p>
                 </div>
-                <div className="rounded-2xl p-5" style={card}>
+                <div className="rounded-2xl p-5 cs-carte" >
                   <p className="text-white/70 text-xs font-bold uppercase tracking-widest mb-2">Prix moyen du marché</p>
                   {stat.moyenne != null
                     ? (<><p className="font-black text-4xl text-white">{stat.moyenne} €</p><p className="text-white/60 text-xs mt-1">TTC, prix de départ</p></>)
                     : (<p className="font-bold text-white text-base leading-snug mt-2">Pas assez de prix publiés pour une moyenne fiable</p>)}
                 </div>
                 {stat.moyenne != null && (
-                  <div className="rounded-2xl p-5" style={card}>
+                  <div className="rounded-2xl p-5 cs-carte" >
                     <p className="text-white/70 text-xs font-bold uppercase tracking-widest mb-2">Prix de départ publiés</p>
                     <p className="font-black text-2xl text-white">{stat.min} à {stat.max} €</p>
                     <p className="text-white/60 text-xs mt-1">{stat.nb} entreprises d’Île-de-France</p>
                   </div>
                 )}
               </div>
-              <div className="rounded-2xl p-5 md:p-6 mb-4" style={card}>
+              <div className="rounded-2xl p-5 md:p-6 mb-4 cs-carte" >
                 <h3 className="font-black text-white mb-2">Pourquoi ce prix ?</h3>
                 <p className="text-white/75 leading-relaxed mb-3">{marche.pourquoi}</p>
                 <p className="text-xs font-black uppercase tracking-widest mb-1" style={{ color: O }}>Compris dans notre prix de départ</p>
@@ -147,7 +147,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
         <section className="px-4 py-14" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto">
             <H2>{OBJET_PRIX[p.slug] ? `Combien coûte ${OBJET_PRIX[p.slug]} en Île-de-France ?` : `Grille de prix : ${p.nom}`}</H2>
-            <div className="overflow-x-auto rounded-2xl" style={card}>
+            <div className="overflow-x-auto rounded-2xl cs-carte" >
               <table className="w-full text-sm text-left">
                 <caption className="sr-only">Prix d’un traitement : {p.nom}, selon la situation</caption>
                 <thead><tr className="text-white" style={{ background: 'rgba(232,68,26,0.12)' }}><th scope="col" className="px-4 py-3 font-black">Situation</th><th scope="col" className="px-4 py-3 font-black">Prix TTC</th><th scope="col" className="px-4 py-3 font-black">Ce qui est compris</th></tr></thead>
@@ -167,8 +167,8 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           <div className="max-w-5xl mx-auto">
             <H2>Ce que comprend le prix, et ce qu’il ne comprend pas</H2>
             <div className="grid md:grid-cols-2 gap-4">
-              <div className="rounded-2xl p-5" style={card}><h3 className="font-black text-white mb-3">Compris dans le prix</h3><ul className="grid gap-2">{p.inclus.map((t) => <li key={t} className="flex gap-2 text-white/80 text-sm leading-relaxed"><Check className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: '#3DDC84' }} aria-hidden="true" /><span>{riche(t)}</span></li>)}</ul></div>
-              <div className="rounded-2xl p-5" style={card}><h3 className="font-black text-white mb-3">Pas compris, ou sur devis</h3><ul className="grid gap-2">{p.nonInclus.map((t) => <li key={t} className="flex gap-2 text-white/80 text-sm leading-relaxed"><Croix className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: O }} aria-hidden="true" /><span>{riche(t)}</span></li>)}</ul></div>
+              <div className="rounded-2xl p-5 cs-carte" ><h3 className="font-black text-white mb-3">Compris dans le prix</h3><ul className="grid gap-2">{p.inclus.map((t) => <li key={t} className="flex gap-2 text-white/80 text-sm leading-relaxed"><Check className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: '#3DDC84' }} aria-hidden="true" /><span>{riche(t)}</span></li>)}</ul></div>
+              <div className="rounded-2xl p-5 cs-carte" ><h3 className="font-black text-white mb-3">Pas compris, ou sur devis</h3><ul className="grid gap-2">{p.nonInclus.map((t) => <li key={t} className="flex gap-2 text-white/80 text-sm leading-relaxed"><Croix className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: O }} aria-hidden="true" /><span>{riche(t)}</span></li>)}</ul></div>
             </div>
           </div>
         </section>
@@ -178,7 +178,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           <div className="max-w-3xl mx-auto">
             <H2>Ce qui fait varier le prix : {p.nom}</H2>
             <div className="grid gap-4">
-              {p.facteurs.map((f) => <div key={f.t} className="rounded-2xl p-5" style={card}><h3 className="font-black text-white mb-2">{f.t}</h3><p className="text-white/75 text-sm leading-relaxed">{riche(f.x)}</p></div>)}
+              {p.facteurs.map((f) => <div key={f.t} className="rounded-2xl p-5 cs-carte" ><h3 className="font-black text-white mb-2">{f.t}</h3><p className="text-white/75 text-sm leading-relaxed">{riche(f.x)}</p></div>)}
             </div>
           </div>
         </section>
@@ -188,7 +188,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           <div className="max-w-4xl mx-auto">
             <H2>{p.methodes.titre}</H2>
             <div className="max-w-3xl mx-auto"><Para t={p.methodes.intro} /></div>
-            <div className="overflow-x-auto rounded-2xl mb-6" style={card}>
+            <div className="overflow-x-auto rounded-2xl mb-6 cs-carte" >
               <table className="w-full text-sm text-left">
                 <caption className="sr-only">Méthodes et prix</caption>
                 <thead><tr className="text-white" style={{ background: 'rgba(232,68,26,0.12)' }}><th scope="col" className="px-4 py-3 font-black">Méthode</th><th scope="col" className="px-4 py-3 font-black">Quand la choisir</th><th scope="col" className="px-4 py-3 font-black">Prix</th></tr></thead>
@@ -204,7 +204,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           <div className="max-w-5xl mx-auto">
             <H2>Exemples de situations et de prix</H2>
             <div className="grid md:grid-cols-2 gap-4">
-              {p.exemples.map((e) => <div key={e.t} className="rounded-2xl p-5" style={card}><h3 className="font-black text-white mb-2">{e.t}</h3><p className="text-white/75 text-sm leading-relaxed">{riche(e.x)}</p></div>)}
+              {p.exemples.map((e) => <div key={e.t} className="rounded-2xl p-5 cs-carte" ><h3 className="font-black text-white mb-2">{e.t}</h3><p className="text-white/75 text-sm leading-relaxed">{riche(e.x)}</p></div>)}
             </div>
           </div>
         </section>
@@ -222,7 +222,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           <div className="max-w-4xl mx-auto">
             <H2>Comment payer moins cher, sans rater le traitement</H2>
             <div className="grid md:grid-cols-2 gap-4">
-              {p.economiser.map((e) => <div key={e.t} className="rounded-2xl p-5" style={card}><h3 className="font-black text-white mb-2">{e.t}</h3><p className="text-white/75 text-sm leading-relaxed">{riche(e.x)}</p></div>)}
+              {p.economiser.map((e) => <div key={e.t} className="rounded-2xl p-5 cs-carte" ><h3 className="font-black text-white mb-2">{e.t}</h3><p className="text-white/75 text-sm leading-relaxed">{riche(e.x)}</p></div>)}
             </div>
           </div>
         </section>
@@ -240,7 +240,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
           <div className="max-w-3xl mx-auto">
             <H2>Du devis à la garantie : ce que vous payez, étape par étape</H2>
             <ol className="grid gap-3">
-              {p.deroule.map((d, i) => <li key={d.t} className="rounded-2xl p-5 flex gap-4" style={card}><span className="w-8 h-8 flex-shrink-0 rounded-full flex items-center justify-center font-black text-white" style={{ background: '#B8330D' }}>{i + 1}</span><div><h3 className="font-black text-white mb-1">{d.t}</h3><p className="text-white/75 text-sm leading-relaxed">{riche(d.x)}</p></div></li>)}
+              {p.deroule.map((d, i) => <li key={d.t} className="rounded-2xl p-5 flex gap-4 cs-carte" ><span className="w-8 h-8 flex-shrink-0 rounded-full flex items-center justify-center font-black text-white" style={{ background: '#B8330D' }}>{i + 1}</span><div><h3 className="font-black text-white mb-1">{d.t}</h3><p className="text-white/75 text-sm leading-relaxed">{riche(d.x)}</p></div></li>)}
             </ol>
           </div>
         </section>
@@ -275,7 +275,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
                 { i: Clock, t: 'Aucune majoration', x: 'Même prix la nuit, le week-end et les jours fériés. Un nuisible n’attend pas le lundi.' },
                 { i: ShieldCheck, t: `Garantie ${p.garantie}`, x: 'Si le problème revient pendant la garantie, nous revenons sans supplément.' },
                 { i: MapPin, t: 'Une entreprise locale', x: 'Basée à Saint-Maurice (94), pas une plateforme qui revend votre demande.' },
-              ].map(({ i: I, t, x }) => <li key={t} className="rounded-2xl p-5" style={card}><I className="w-5 h-5 mb-2" style={{ color: O }} aria-hidden="true" /><h3 className="font-black text-white mb-1">{t}</h3><p className="text-white/70 text-sm leading-relaxed">{x}</p></li>)}
+              ].map(({ i: I, t, x }) => <li key={t} className="rounded-2xl p-5 cs-carte" ><I className="w-5 h-5 mb-2" style={{ color: O }} aria-hidden="true" /><h3 className="font-black text-white mb-1">{t}</h3><p className="k-p7">{x}</p></li>)}
             </ul>
           </div>
         </section>
@@ -287,7 +287,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
               <H2>Prix {p.nom} dans votre ville</H2>
               <p className="text-white/65 mb-6">Le prix est le même dans toute l’Île-de-France. Nos pages par département et par commune présentent nos interventions près de chez vous.</p>
               <ul className="flex flex-wrap justify-center gap-2 mb-5">
-                {[...DEPS, ['val-d-oise', 'Val-d’Oise']].map(([s, n]) => <li key={s}><a href={`/zones/${s}`} className="inline-block text-sm font-bold text-white/85 hover:text-white rounded-full px-4 py-2" style={card}>{n}</a></li>)}
+                {[...DEPS, ['val-d-oise', 'Val-d’Oise']].map(([s, n]) => <li key={s}><a href={`/zones/${s}`} className="inline-block text-sm font-bold text-white/85 hover:text-white rounded-full px-4 py-2 cs-carte" >{n}</a></li>)}
               </ul>
               <ul className="flex flex-wrap justify-center gap-1.5">
                 {COMMUNES_94.map((c) => <li key={c.slug}><a href={`/zones/val-de-marne/${c.slug}`} className="inline-flex items-center gap-1 text-xs text-white/75 hover:text-white rounded-full px-3 py-1.5" style={{ border: '1px solid rgba(255,255,255,0.14)' }}><MapPin className="w-3 h-3" style={{ color: O }} aria-hidden="true" />{c.nom}</a></li>)}
@@ -302,7 +302,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
               <p className="text-white/65 mb-6">Le prix est le même dans toute l’Île-de-France. Chaque page ville détaille le contexte local et nos interventions sur place.</p>
               {p.depBase && (
                 <ul className="flex flex-wrap justify-center gap-2 mb-5">
-                  {DEPS.map(([s, n]) => <li key={s}><a href={`${p.depBase}/${s}`} className="inline-block text-sm font-bold text-white/85 hover:text-white rounded-full px-4 py-2" style={card}>{n}</a></li>)}
+                  {DEPS.map(([s, n]) => <li key={s}><a href={`${p.depBase}/${s}`} className="inline-block text-sm font-bold text-white/85 hover:text-white rounded-full px-4 py-2 cs-carte" >{n}</a></li>)}
                 </ul>
               )}
               <ul className="flex flex-wrap justify-center gap-1.5">
@@ -317,14 +317,14 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
         {/* Guides et autres prix */}
         <section className="px-4 py-14">
           <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-6">
-            <div className="rounded-2xl p-5" style={card}>
+            <div className="rounded-2xl p-5 cs-carte" >
               <h2 className="font-black text-white text-lg mb-3">Pour aller plus loin</h2>
               <ul className="grid gap-2 text-sm">
                 <li><a href={p.service} className="inline-flex items-center gap-1.5 underline underline-offset-2 text-white/85 hover:text-white"><ArrowRight className="w-3.5 h-3.5" style={{ color: O }} aria-hidden="true" />{p.slug === 'punaises-de-lit' ? 'Traitement des punaises de lit : notre service, nos méthodes et l’intervention' : `Notre service : ${p.nom}`}</a></li>
                 {p.guides.map((g) => <li key={g.href}><a href={g.href} className="inline-flex items-center gap-1.5 underline underline-offset-2 text-white/85 hover:text-white"><BookOpen className="w-3.5 h-3.5" style={{ color: O }} aria-hidden="true" />{g.label}</a></li>)}
               </ul>
             </div>
-            <div className="rounded-2xl p-5" style={card}>
+            <div className="rounded-2xl p-5 cs-carte" >
               <h2 className="font-black text-white text-lg mb-3">Les prix des autres nuisibles</h2>
               <ul className="grid sm:grid-cols-2 gap-2 text-sm">
                 {autres.map((a) => <li key={a.slug}><a href={`/tarifs/${a.slug}`} className="underline underline-offset-2 text-white/85 hover:text-white">Prix {a.nom} 2027 : dès {a.prixDes}</a></li>)}

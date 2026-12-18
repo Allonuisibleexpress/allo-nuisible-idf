@@ -7,7 +7,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
-import { Phone, ArrowRight, FileText, ShieldCheck, Clock, ClipboardList } from 'lucide-react'
+import { Phone, ArrowRight, FileText, ShieldCheck, Clock, ClipboardList } from '@/components/icones'
 import { pageMetadata, SITE_URL } from '@/lib/seo'
 
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
@@ -73,7 +73,7 @@ export default function MairiesPage() {
           <p className="text-white/70 max-w-2xl mx-auto leading-relaxed mb-6">Rats dans un square, frelons asiatiques dans une cour d’école, logement très encombré signalé par un voisin : nous intervenons pour les services municipaux, les bailleurs et les établissements publics, depuis notre base de <strong className="text-white">Saint-Maurice (94)</strong>.</p>
           <div className="flex flex-wrap justify-center gap-3">
             <a href="tel:+33768077219" className="inline-flex items-center gap-2 font-black text-white px-6 py-3.5 rounded-xl text-sm" style={{ background: '#B8330D' }}><Phone className="w-4 h-4" aria-hidden="true" />07 68 07 72 19</a>
-            <a href="mailto:contact@allonuisibleidf.fr" className="inline-flex items-center gap-2 font-bold text-white px-6 py-3.5 rounded-xl text-sm" style={card}>contact@allonuisibleidf.fr</a>
+            <a href="mailto:contact@allonuisibleidf.fr" className="inline-flex items-center gap-2 font-bold text-white px-6 py-3.5 rounded-xl text-sm cs-carte" >contact@allonuisibleidf.fr</a>
             <BoutonWhatsApp sujet="collectivité" />
           </div>
         </section>
@@ -83,9 +83,9 @@ export default function MairiesPage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Les situations que nous traitons <span style={{ color: '#F0562A' }}>pour les collectivités</span></h2>
             <ul className="grid md:grid-cols-2 gap-4">
               {SITUATIONS.map((s) => (
-                <li key={s.t} className="rounded-2xl p-5 flex flex-col gap-2" style={card}>
+                <li key={s.t} className="rounded-2xl p-5 flex flex-col gap-2 cs-carte" >
                   <h3 className="font-black text-white">{s.t}</h3>
-                  <p className="text-white/70 text-sm leading-relaxed">{gras(s.x)}</p>
+                  <p className="k-p7">{gras(s.x)}</p>
                   <a href={s.h} className="text-sm font-bold inline-flex items-center gap-1 mt-auto" style={{ color: '#F0562A' }}>En savoir plus <ArrowRight className="w-4 h-4" aria-hidden="true" /></a>
                 </li>
               ))}
@@ -98,7 +98,7 @@ export default function MairiesPage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Ce que nous vous remettons</h2>
             <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {FOURNI.map(({ i: I, t, x }) => (
-                <li key={t} className="rounded-2xl p-5" style={card}><I className="w-5 h-5 mb-2" style={{ color: '#F0562A' }} aria-hidden="true" /><h3 className="font-black text-white mb-1">{t}</h3><p className="text-white/70 text-sm leading-relaxed">{x}</p></li>
+                <li key={t} className="rounded-2xl p-5 cs-carte" ><I className="w-5 h-5 mb-2" style={{ color: '#F0562A' }} aria-hidden="true" /><h3 className="font-black text-white mb-1">{t}</h3><p className="k-p7">{x}</p></li>
               ))}
             </ul>
           </div>
@@ -108,7 +108,7 @@ export default function MairiesPage() {
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Comment se passe une intervention pour une collectivité</h2>
             <ol className="grid gap-3">
-              {DEROULE.map((d, i) => <li key={d} className="flex gap-3 rounded-xl px-4 py-3 text-white/80 text-sm" style={card}><span className="font-black" style={{ color: '#F0562A' }}>{i + 1}.</span>{d}</li>)}
+              {DEROULE.map((d, i) => <li key={d} className="flex gap-3 rounded-xl px-4 py-3 text-white/80 text-sm cs-carte" ><span className="font-black" style={{ color: '#F0562A' }}>{i + 1}.</span>{d}</li>)}
             </ol>
           </div>
         </section>
@@ -127,7 +127,7 @@ export default function MairiesPage() {
             <p className="text-white/70 mb-6">Depuis Saint-Maurice : Charenton-le-Pont, Maisons-Alfort, Joinville-le-Pont, Saint-Maur-des-Fossés, Créteil, Alfortville, Vincennes, Saint-Mandé, Nogent-sur-Marne, Ivry-sur-Seine, et dans tout le Val-de-Marne et l’est parisien.</p>
             <div className="flex flex-wrap justify-center gap-2">
               {[['/zones/val-de-marne', 'Val-de-Marne'], ['/zones/paris', 'Paris'], ['/zones/hauts-de-seine', 'Hauts-de-Seine'], ['/zones/seine-saint-denis', 'Seine-Saint-Denis'], ['/zones/essonne', 'Essonne'], ['/professionnels', 'Professionnels et entreprises']].map(([h, l]) => (
-                <a key={h} href={h} className="text-sm text-white/80 hover:text-white rounded-full px-4 py-2" style={card}>{l}</a>
+                <a key={h} href={h} className="text-sm text-white/80 hover:text-white rounded-full px-4 py-2 cs-carte" >{l}</a>
               ))}
             </div>
           </div>

@@ -5,7 +5,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import Contact from '@/components/Contact'
 import FaqBloc from '@/components/FaqBloc'
-import { Phone, PhoneCall } from 'lucide-react'
+import { Phone, PhoneCall } from '@/components/icones'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { pageMetadata, SITE_URL } from '@/lib/seo'
 

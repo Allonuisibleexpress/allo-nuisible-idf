@@ -47,7 +47,7 @@ export default function ReponseEcologique({ type }: { type: 'hub' | 'derat' | 'p
           {r.qr.map((x) => (
             <div key={x.q} className="rounded-2xl p-5" style={{ background: 'rgba(63,178,127,0.06)', border: '1px solid rgba(63,178,127,0.25)' }}>
               <h3 className="text-white font-black mb-2">{x.q}</h3>
-              <p className="text-white/70 text-sm leading-relaxed">{x.a}</p>
+              <p className="k-p7">{x.a}</p>
             </div>
           ))}
         </div>

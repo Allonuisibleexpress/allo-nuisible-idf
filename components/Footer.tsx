@@ -117,9 +117,9 @@ export default function Footer() {
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className="text-gray-400 hover:text-[#F0562A] text-sm transition-colors hover:translate-x-1 inline-flex items-center gap-1.5 group"
+                    className="k-ft1 group"
                   >
-                    <span className="w-1 h-1 rounded-full bg-[#E8441A] opacity-0 group-hover:opacity-100 transition-opacity" />
+                    <span className="k-pt" />
                     {link.label}
                   </a>
                 </li>
@@ -135,9 +135,9 @@ export default function Footer() {
                 <li key={s.href}>
                   <a
                     href={s.href}
-                    className="text-gray-400 hover:text-[#F0562A] text-sm transition-colors group inline-flex items-center gap-1.5"
+                    className="k-ft2 group"
                   >
-                    <span className="w-1 h-1 rounded-full bg-[#E8441A] opacity-0 group-hover:opacity-100 transition-opacity" />
+                    <span className="k-pt" />
                     {s.label}
                   </a>
                 </li>
@@ -153,7 +153,7 @@ export default function Footer() {
                 <a
                   key={d.slug}
                   href={`/zones/${d.slug}`}
-                  className="text-gray-400 text-xs bg-white/5 border border-white/10 hover:border-[#F0562A]/40 hover:text-[#F0562A] rounded-full px-2.5 py-1 transition-colors"
+                  className="k-ft3"
                 >
                   {d.nom} ({d.code})
                 </a>

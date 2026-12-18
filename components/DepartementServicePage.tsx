@@ -1,4 +1,5 @@
 import { ARTICLES } from '@/app/blog/articles'
+import { faqElargie } from '@/lib/faq-elargie'
 import { DatesTexte, PageLd, SignaturePage } from '@/components/DatesPage'
 import { OBJET_PRIX } from '@/lib/prix-liens'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
@@ -6,7 +7,7 @@ import UrgenceDeratisation from '@/components/UrgenceDeratisation'
 import CyclePunaises from '@/components/CyclePunaises'
 // Page « service + département » (/deratisation/val-de-marne…), même style que les pages ville (modèle du 09/11/2026).
 import DeratEco from '@/components/DeratEco'
-import { Phone, Camera, Star, ShieldCheck, Clock, BadgeCheck, MapPin, ArrowRight, Check } from 'lucide-react'
+import { Phone, Camera, Star, ShieldCheck, Clock, BadgeCheck, MapPin, ArrowRight, Check } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import BandeauDevis from '@/components/BandeauDevis'
@@ -224,13 +225,15 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
     { q: `J’ai un problème de ${rep.probleme} ${dep.dans} : que faire ?`, a: `N’attendez pas et n’utilisez pas de produit au hasard. Allo Nuisible IDF intervient 7j/7 partout ${dep.dans} (${dep.code}), ${nid ? 'en général en moins d’une heure' : 'en général le jour même'}, depuis sa base de Saint-Maurice (94). ${rep.comment} Dès ${c.prix} TTC, devis gratuit, garantie ${rep.garantie.split(' :')[0]}. Téléphone : 07 68 07 72 19.` },
     { q: `Qui appeler pour ${rep.quoi} ${dep.dans} ?`, a: `Allo Nuisible IDF, entreprise de lutte contre les nuisibles basée à Saint-Maurice (94), dirigée par Houssem Hattab, avec des techniciens certifiés Certibiocide. Intervention partout ${dep.dans}, notamment à ${villesProches.join(', ')}. Particuliers, copropriétés et professionnels. 07 68 07 72 19, 7j/7.` },
   ] : []
-  const faq = b ? b.faq : rf ? [...faqIA, ...rf.faq] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
+  const faq0 = b ? b.faq : rf ? [...faqIA, ...rf.faq] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
     ...faqIA,
     ...ct.faq,
     ...SAISONS_FAQ[c.famille],
     { q: `Combien coûte ${nid ? 'la destruction d’un nid' : `un traitement ${c.label.toLowerCase()}`} ${dep.dans} ?`, a: `À partir de ${c.prix} TTC, ${c.prixNote.replace(' Devis gratuit.', '').toLowerCase()} Le devis est gratuit et le prix est fixé avant l’intervention.` },
     { q: `Vos techniciens sont-ils certifiés ${dep.dans} ?`, a: 'Oui, nos techniciens sont titulaires du Certibiocide, la certification obligatoire pour utiliser des produits biocides professionnels.' },
   ]
+  // 18/12/2026 : FAQ portées à 18 questions (lib/faq-elargie.ts) sur les pages département non refondues
+  const faq = b || rf || rd ? faq0 : [...faq0, ...faqElargie(c.famille as Parameters<typeof faqElargie>[0], { slug: `dep-${d}`, nom: dep.nom, a: dep.dans, code: dep.code }, faq0)]
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -297,7 +300,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             </div>
             <ul className="grid grid-cols-2 md:grid-cols-4 gap-2.5 max-w-3xl mx-auto">
               {[{ i: Clock, t: nid ? '7j/7, en général en moins d’une heure' : b ? '7j/7, en général le jour même' : '7j/7, généralement le jour même' }, { i: BadgeCheck, t: 'Techniciens Certibiocide' }, { i: ShieldCheck, t: `Garantie ${nid ? '3 mois' : '1 an'}` }, { i: MapPin, t: `Tout le ${dep.code}` }].map(({ i: I, t }) => (
-                <li key={t} className="flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs md:text-sm font-bold text-white/85" style={card}>
+                <li key={t} className="flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs md:text-sm font-bold text-white/85 cs-carte" >
                   <I className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />{t}
                 </li>
               ))}
@@ -371,7 +374,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             {ct.paras.map((p) => <p key={p.slice(0, 30)} className="text-white/70 leading-relaxed mb-4">{inline(p)}</p>)}
             <div className="grid md:grid-cols-3 gap-4 mt-10 text-left">
               {ct.points.map((p) => (
-                <div key={p.t} className="rounded-2xl p-6" style={card}>
+                <div key={p.t} className="rounded-2xl p-6 cs-carte" >
                   <h3 className="text-lg font-black text-white mb-2">{p.t}</h3>
                   <p className="text-white/65 text-sm leading-relaxed">{p.x}</p>
                 </div>
@@ -389,7 +392,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               {NUISIBLES[s].map((id) => {
                 const f = ficheParId(id)
                 return (
-                  <figure key={id} className="rounded-2xl overflow-hidden" style={card}>
+                  <figure key={id} className="rounded-2xl overflow-hidden cs-carte" >
                     <img src={f.photo.src} alt={`${f.nom} (${f.latin}), nuisible traité ${dep.dans}`} loading="lazy" width={480} height={320} className="w-full h-52 object-cover" />
                     <figcaption className="p-5">
                       <h3 className="text-white font-black text-lg">{f.nom} {dep.dans}</h3>
@@ -418,7 +421,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             <h2 className="text-2xl md:text-3xl font-black text-white mb-10">{c.label} {dep.dans} : <span style={{ color: '#F0562A' }}>à quelle saison ?</span></h2>
             <div className="grid md:grid-cols-3 gap-4 text-left">
               {SAISONS[s](dep.dans).map((x) => (
-                <div key={x.t} className="rounded-2xl p-6" style={card}>
+                <div key={x.t} className="rounded-2xl p-6 cs-carte" >
                   <h3 className="text-white font-black mb-2">{x.t}</h3>
                   <p className="text-white/65 text-sm leading-relaxed">{x.x}</p>
                 </div>
@@ -433,7 +436,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-10">{c.label} {dep.code} : <span style={{ color: '#F0562A' }}>une entreprise locale à votre service</span></h2>
             <div className="grid sm:grid-cols-2 gap-4 text-left">
               {VARIANTES[s](dep.nom, dep.code, dep.dans).map((v) => (
-                <div key={v.t} className="rounded-2xl p-6" style={card}>
+                <div key={v.t} className="rounded-2xl p-6 cs-carte" >
                   <h3 className="text-lg font-black text-white mb-2">{v.t}</h3>
                   <p className="text-white/65 text-sm leading-relaxed">{v.x}</p>
                 </div>
@@ -452,7 +455,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-left">
                 {parNom(villes).map((v) => (
-                  <a key={v.slug} href={`${c.base}/${v.slug}`} className="group rounded-xl px-4 py-3 hover:bg-white/[0.06]" style={card}>
+                  <a key={v.slug} href={`${c.base}/${v.slug}`} className="group rounded-xl px-4 py-3 hover:bg-white/[0.06] cs-carte" >
                     <span className="block text-white font-bold text-sm">{rd || rf ? v.nom : `${c.label} ${v.nom}`}</span>
                     <span className="block text-white/60 text-xs">{codePostal(v.slug)} · {REPERES[v.slug]?.km ? `${REPERES[v.slug].km.toLocaleString('fr-FR')} km` : 'notre base'}</span>
                     {rd && accrocheVilleDerat(v.slug) && <span className="block text-white/60 text-xs mt-1 leading-snug">{accrocheVilleDerat(v.slug)}</span>}
@@ -514,7 +517,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                 ['Prix clair', `Devis gratuit et prix fixé avant l’intervention, dès ${c.prix} TTC.`],
                 nid ? ['Garantie 3 mois', 'Si un nouveau nid se forme dans les 3 mois, notre technicien revient.'] : ['Garantie 1 an', 'Si les nuisibles reviennent, notre technicien revient.'],
               ].map(([t, x]) => (
-                <div key={t} className="rounded-2xl p-5" style={card}>
+                <div key={t} className="rounded-2xl p-5 cs-carte" >
                   <Check className="w-5 h-5 mb-2" style={{ color: '#F0562A' }} />
                   <h3 className="text-white font-black mb-1">{t}</h3>
                   <p className="text-white/60 text-sm leading-relaxed">{x}</p>
@@ -576,9 +579,9 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Vos questions : {c.label.toLowerCase()} {dep.dans}</h2>
             <div className="space-y-3">
               {faq.map((f, i, liste) => (
-                <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
-                  <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">{rd || rf ? <h3 className="text-base font-bold m-0">{f.q}</h3> : f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span></summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{rd || rf ? enrichi(f.a) : f.a}</p>
+                <details key={f.q} className="k-fd group" >
+                  <summary className="k-fq">{rd || rf ? <h3 className="text-base font-bold m-0">{f.q}</h3> : f.q}<span className="k-fx">+</span></summary>
+                  <p className="k-fr">{rd || rf ? enrichi(f.a) : f.a}</p>
                   <FaqLien wa={i === liste.length - 1} q={f.q} a={brut(f.a)} ctx={{ page: `${c.base}/${d}`, base: c.base }} />
                 </details>
               ))}
@@ -588,17 +591,17 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
 
         {(rd || rf) && (
           <section className="py-12 px-4" style={{ background: '#0d0d0d' }}>
-            <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7" style={card}>
+            <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7 cs-carte" >
               <div className="flex items-start gap-3 mb-4">
                 <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
                 <div>
-                  <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
+                  <p className="k-tb">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
                   <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des {rf ? 'insecticides' : 'raticides'} professionnels. <DatesTexte chemin={chemin} maj={(rd ?? rf)!.maj} />.</p>
                 </div>
               </div>
               <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
               <ul className="space-y-1">
-                {(rd ?? rf)!.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{x.label}</a></li>)}
+                {(rd ?? rf)!.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="k-lu">{x.label}</a></li>)}
               </ul>
             </div>
           </section>

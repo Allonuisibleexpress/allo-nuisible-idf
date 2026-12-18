@@ -3,7 +3,7 @@ import { CafEspeces } from '@/components/RefonteCafards'
 import { DatesTexte, PageLd } from '@/components/DatesPage'
 import UrgenceNuisible, { familleDepuisBase } from '@/components/UrgenceNuisible'
 import { filDepartement } from '@/lib/departements-services'
-import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from 'lucide-react'
+import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from '@/components/icones'
 import { VILLES_PUCES } from '@/lib/villes-puces'
 import MaillageVille from '@/components/MaillageVille'
 import { voisinesGaranties } from '@/lib/centres-villes'
@@ -13,6 +13,7 @@ import { avecPrix, premierPrix, EtiquettePrix } from '@/components/PrixGros'
 import BandeauDevis from '@/components/BandeauDevis'
 import Footer from '@/components/Footer'
 import ContexteLocal from '@/components/ContexteLocal'
+import ChiffresVille from '@/components/ChiffresVille'
 import { PucesBloc1, PucesBloc2, melange } from '@/components/PucesVilleExtra'
 import ContactMairie from '@/components/ContactMairie'
 import type { ServiceLocal } from '@/components/ContexteLocal'
@@ -37,6 +38,7 @@ import { codePostal } from '@/lib/codes-postaux'
 import { PROFILS } from '@/lib/profils-ville'
 import { saisonVille } from '@/lib/saisons-faq'
 import { faqLocaleFamille } from '@/lib/faq-locale'
+import { faqElargie } from '@/lib/faq-elargie'
 import PoleSaintMaurice from '@/components/PoleSaintMaurice'
 import { LOCAL_POLE_FAMILLES } from '@/lib/local-pole-familles'
 import PhotoNuisibleVille from '@/components/PhotoNuisibleVille'
@@ -135,7 +137,7 @@ function inline(text: string) {
   let i = 0
   while ((m = re.exec(text)) !== null) {
     if (m.index > last) out.push(text.slice(last, m.index))
-    if (m[1]) out.push(<strong key={i++} className="text-white font-bold">{m[1]}</strong>)
+    if (m[1]) out.push(<strong key={i++} className="k-tb">{m[1]}</strong>)
     else out.push(<a key={i++} href={m[3]} className="underline" style={{ color: '#F0562A' }}>{m[2]}</a>)
     last = re.lastIndex
   }
@@ -179,7 +181,9 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
   const poolFaq = ap ? tourne(ap.faqPool, melange(hv + 17) % ap.faqPool.length).slice(0, 4) : []
   const faqBase = [v.faq[0], ...(v.faqPlus ?? []), ...[...generales.slice(d), ...generales.slice(0, d)].slice(0, 2), ...poolFaq, saisonVille(profilFaq.famille, v.slug)]
   // 18/11/2026 : au moins 8 questions, complétées par des questions locales (lib/faq-locale.ts)
-  const faq = r ? r.faq : [...faqBase, ...faqLocaleFamille(v, profilFaq.famille, profilFaq.tarifs, faqBase)]
+  const faq8 = r ? r.faq : [...faqBase, ...faqLocaleFamille(v, profilFaq.famille, profilFaq.tarifs, faqBase)]
+  // 18/12/2026 : FAQ portées à 18 questions (lib/faq-elargie.ts) quand la page n'en avait que 8
+  const faq = r ? faq8 : [...faq8, ...faqElargie(profilFaq.famille as Parameters<typeof faqElargie>[0], { slug: v.slug, nom: v.nom, a: v.a, code: v.code }, faq8)]
   const db = rang % Math.max(1, c.enBref.length)
   const enBref = [`Intervention ${v.a} (${v.departement}, ${v.code}) et dans les communes voisines : ${v.proches.slice(0, 4).join(', ')}.`, ...[...c.enBref.slice(db), ...c.enBref.slice(0, db)].slice(0, 3)]
   const majIso = r?.maj ?? c.maj
@@ -277,7 +281,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <h3 className="text-lg md:text-xl font-black text-white mt-10 mb-4">{c.cachettes.titre} {v.a}</h3>
             <ul className="grid sm:grid-cols-2 gap-3 text-left">
               {cachettes.map((l) => (
-                <li key={l} className="flex items-center gap-2.5 rounded-xl px-4 py-3 text-white/80 text-sm" style={card}>
+                <li key={l} className="flex items-center gap-2.5 rounded-xl px-4 py-3 text-white/80 text-sm cs-carte" >
                   <MapPin className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />{l}
                 </li>
               ))}
@@ -287,6 +291,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
         </section>
 
         <ContexteLocal slug={v.slug} service={serviceLocal(c.pilier.href, c.basePath)} a={v.a} />
+        <ChiffresVille slug={v.slug} nuisible={c.titre} />
         <PhotoNuisibleVille basePath={c.basePath} a={v.a} />
         <LocalVille slug={v.slug} base={c.basePath} nom={v.nom} titre={c.localTitre ? c.localTitre(v.a, v.nom) : `${c.titre} ${v.a} : ce qui est propre à ${v.nom}`} paras={[...(c.local?.[v.slug] ?? []), ...(LOCAL_POLE_FAMILLES[c.basePath]?.[v.slug] ?? []), ...(c.fiche && (c.local?.[v.slug]?.length ?? 0) < 10 ? c.fiche(v, autres) : [])]} />
         </>)}
@@ -359,7 +364,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
                     <p key={p.slice(0, 30)} className="text-white/70 leading-relaxed mb-4 text-center">{inline(p)}</p>
                   ))}
                   {s.table && (
-                    <div className="overflow-x-auto rounded-2xl mt-2" style={card}>
+                    <div className="overflow-x-auto rounded-2xl mt-2 cs-carte" >
                       <table className="w-full text-sm">
                         <thead>
                           <tr>{s.table.head.map((h, j) => <th key={h || j} scope="col" className="text-left font-bold px-4 py-3" style={{ color: '#F0562A' }}>{h || <span className="sr-only">Critère</span>}</th>)}</tr>
@@ -411,14 +416,14 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
                   </>
                 )
                 return m.href ? (
-                  <a key={m.titre} href={m.href} className="rounded-2xl p-6 transition-colors hover:bg-white/[0.06]" style={card}>{contenu}</a>
+                  <a key={m.titre} href={m.href} className="rounded-2xl p-6 transition-colors hover:bg-white/[0.06] cs-carte" >{contenu}</a>
                 ) : (
-                  <div key={m.titre} className="rounded-2xl p-6" style={card}>{contenu}</div>
+                  <div key={m.titre} className="rounded-2xl p-6 cs-carte" >{contenu}</div>
                 )
               })}
             </div>
             {avecEncadre && (
-            <div className="rounded-2xl p-6 mt-6" style={card}>
+            <div className="rounded-2xl p-6 mt-6 cs-carte" >
               <h3 className="text-lg font-black text-white mb-3 text-center">{c.encadre.titre}</h3>
               {c.encadre.intro && <p className="text-white/60 text-sm mb-3">{c.encadre.intro}</p>}
               <ul className="space-y-2">
@@ -451,7 +456,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
                   <h2 className="text-2xl md:text-3xl font-black text-white mb-6 text-center">{c.publics.titre}</h2>
                   <div className="grid md:grid-cols-3 gap-4">
                     {c.publics.cartes.map((p) => (
-                      <div key={p.titre} className="rounded-2xl p-6" style={card}>
+                      <div key={p.titre} className="rounded-2xl p-6 cs-carte" >
                         <h3 className="text-lg font-black text-white mb-2">{p.titre}</h3>
                         <p className="text-white/65 text-sm leading-relaxed">{inline(p.texte)}</p>
                       </div>
@@ -474,7 +479,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
                   {ap.etapes.map((variantes, i) => {
                     const [t, x] = pick(variantes, i + 2).replaceAll('{a}', v.a).split('|')
                     return (
-                      <li key={i} className="flex gap-4 rounded-2xl p-5" style={card}>
+                      <li key={i} className="flex gap-4 rounded-2xl p-5 cs-carte" >
                         <span className="flex-shrink-0 w-9 h-9 rounded-full flex items-center justify-center font-black text-white" style={{ background: ACCENT }}>{i + 1}</span>
                         <div>
                           <h3 className="font-black text-white mb-1">{t}</h3>
@@ -500,7 +505,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
                 <p className="text-white/60 mb-8 max-w-3xl mx-auto text-center leading-relaxed">{inline(pick(ap.recidiveIntro, 4))}</p>
                 <ul className="grid sm:grid-cols-2 gap-3">
                   {tourne(ap.recidive, melange(hv + 29) % ap.recidive.length).slice(0, 6).map((t) => (
-                    <li key={t} className="flex items-start gap-3 rounded-xl p-4 text-sm text-white/75 leading-relaxed" style={card}>
+                    <li key={t} className="flex items-start gap-3 rounded-xl p-4 text-sm text-white/75 leading-relaxed cs-carte" >
                       <Check className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: '#F0562A' }} /><span>{inline(t)}</span>
                     </li>
                   ))}
@@ -520,10 +525,10 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <h2 className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Nos guides : {c.titre.toLowerCase()}, traitement et prévention</h2>
             <div className="grid sm:grid-cols-3 gap-3">
               {c.guides.map((g) => (
-                <a key={g.href} href={g.href} className="group rounded-xl p-5 transition-colors hover:bg-white/[0.06]" style={card}>
+                <a key={g.href} href={g.href} className="group rounded-xl p-5 transition-colors hover:bg-white/[0.06] cs-carte" >
                   <BookOpen className="w-5 h-5 mb-3" style={{ color: '#F0562A' }} />
                   <p className="text-white font-bold text-sm leading-snug mb-2">{g.label}</p>
-                  <span className="text-xs font-bold inline-flex items-center gap-1" style={{ color: '#F0562A' }}>
+                  <span className="k-xb" style={{ color: '#F0562A' }}>
                     Lire <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                   </span>
                 </a>
@@ -547,11 +552,11 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Vos questions : {c.titre.toLowerCase()} {v.a}</h2>
             <div className="space-y-3">
               {faq.map((f, i, liste) => (
-                <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
-                  <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">
-                    {f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
+                <details key={f.q} className="k-fd group" >
+                  <summary className="k-fq">
+                    {f.q}<span className="k-fx">+</span>
                   </summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{r ? enrichi(f.a) : f.a}</p>
+                  <p className="k-fr">{r ? enrichi(f.a) : f.a}</p>
                   <FaqLien wa={i === liste.length - 1} q={f.q} a={brut(f.a)} ctx={{ page: `${c.basePath}/${v.slug}`, base: c.basePath, slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
                 </details>
               ))}
@@ -561,11 +566,11 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
 
         {/* ── E-E-A-T ── */}
         <section className="py-12 px-4" style={{ background: '#0d0d0d' }}>
-          <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7" style={card}>
+          <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7 cs-carte" >
             <div className="flex items-start gap-3 mb-4">
               <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
               <div>
-                <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
+                <p className="k-tb">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
                 <p className="text-white/55 text-sm">{c.certification} <DatesTexte chemin={chemin} maj={majIso} />.</p>
               </div>
             </div>
@@ -573,7 +578,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <ul className="space-y-1">
               {[...(r?.sources ?? []), ...c.sources].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).map((s) => (
                 <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="k-lu">{s.label}</a>
                 </li>
               ))}
             </ul>
@@ -603,7 +608,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
               <div className="flex flex-wrap justify-center gap-2">
                 {parNom(autres).map((x) => (
                   <a key={x.slug} href={`${c.basePath}/${x.slug}`}
-                    className="text-sm text-white/70 hover:text-white rounded-full px-3.5 py-1.5 transition-colors"
+                    className="k-pl3"
                     style={{ border: '1px solid rgba(255,255,255,0.12)' }}>
                     {x.nom}
                   </a>

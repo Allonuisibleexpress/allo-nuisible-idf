@@ -1,11 +1,11 @@
 // Page /services/deratisation (22/11/2026, refonte demandée par l'utilisateur pour « remonter sur dératisation ») :
 // les questions que se posent les gens, avec réponses directes et sourcées (inspiration Allo Nuisible Express et
 // urgencesnuisibles.fr, sans copie). Pas de tiret long, pas de chiffre sans source.
-import { Check, AlertTriangle, ArrowRight } from 'lucide-react'
+import { Check, AlertTriangle, ArrowRight } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
-const surtitre = (t: string) => <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>{t}</p>
+const surtitre = (t: string) => <p className="k-sur" style={{ color: '#F0562A' }}>{t}</p>
 
 const ETAPES = [
   { t: 'Trouver d’où ils viennent', x: 'Crottes, traces grasses le long des murs, terriers, câbles rongés : le diagnostic dit s’il s’agit de **rats** ou de **souris**, combien ils sont et **par où ils entrent**.' },
@@ -40,10 +40,10 @@ export default function DeratServiceQuestions() {
           <p className="text-white/75 max-w-3xl mx-auto leading-relaxed mb-10 text-lg">En traitant la <strong className="text-white">cause</strong>, pas seulement les rongeurs que l’on voit. Une dératisation qui tient dans le temps repose sur quatre étapes, toujours dans cet ordre :</p>
           <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-left list-none p-0 m-0">
             {ETAPES.map((e, i) => (
-              <li key={e.t} className="rounded-2xl p-5" style={card}>
+              <li key={e.t} className="rounded-2xl p-5 cs-carte" >
                 <span className="inline-flex items-center justify-center w-9 h-9 rounded-full font-black text-white mb-3" style={{ background: '#B8330D' }}>{i + 1}</span>
                 <h3 className="text-white font-black mb-2">{e.t}</h3>
-                <p className="text-white/70 text-sm leading-relaxed">{enrichi(e.x)}</p>
+                <p className="k-p7">{enrichi(e.x)}</p>
               </li>
             ))}
           </ol>
@@ -56,7 +56,7 @@ export default function DeratServiceQuestions() {
           <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">Ultrasons, raticide du commerce, chat : ce qui marche et ce qui ne suffit pas</h2>
           <div className="grid sm:grid-cols-2 gap-4 text-left">
             {IDEES_RECUES.map((c) => (
-              <div key={c.t} className="rounded-2xl p-5 md:p-6" style={card}>
+              <div key={c.t} className="rounded-2xl p-5 md:p-6 cs-carte" >
                 <h3 className="flex items-center gap-2 text-white font-black text-lg mb-2"><AlertTriangle className="w-5 h-5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" />{c.t}</h3>
                 <p className="text-white/75 leading-relaxed text-sm md:text-base">{enrichi(c.x)}</p>
               </div>
@@ -72,7 +72,7 @@ export default function DeratServiceQuestions() {
           <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">Avant et après notre passage : ce qui fait réussir une dératisation</h2>
           <div className="grid md:grid-cols-2 gap-5 text-left">
             {[['Avant notre venue', AVANT], ['Après le traitement', APRES]].map(([t, l]) => (
-              <div key={t as string} className="rounded-2xl p-6" style={card}>
+              <div key={t as string} className="rounded-2xl p-6 cs-carte" >
                 <h3 className="text-white font-black text-lg mb-4">{t as string}</h3>
                 <ul className="space-y-2.5 list-none p-0 m-0">
                   {(l as string[]).map((x) => <li key={x} className="flex items-start gap-2.5 text-white/80 text-sm leading-relaxed"><Check className="w-4 h-4 mt-0.5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" />{x}</li>)}
@@ -89,7 +89,7 @@ export default function DeratServiceQuestions() {
           <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">Rats et dératisation en Île-de-France : les chiffres à connaître</h2>
           <div className="grid md:grid-cols-3 gap-4 text-left">
             {CHIFFRES.map((c) => (
-              <figure key={c.v} className="rounded-2xl p-5" style={card}>
+              <figure key={c.v} className="rounded-2xl p-5 cs-carte" >
                 <p className="text-3xl font-black mb-2" style={{ color: '#F0562A' }}>{c.v}</p>
                 <p className="text-white/80 text-sm leading-relaxed">{c.x}</p>
                 <figcaption className="mt-3 text-[11px] text-white/60">Source : <a href={c.u} target="_blank" rel="noopener noreferrer" className="underline">{c.s}</a></figcaption>

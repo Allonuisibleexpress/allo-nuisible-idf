@@ -2,7 +2,7 @@
 // (dératisation, punaises, frelons) : hero avec photo de mairie, chantier réel en images et en vidéo, dossier local écrit à
 // la main (lib/refonte-diogene.ts), FAQ propre à la ville, sources, maillage. Pages centrées.
 import { DatesTexte, PageLd } from '@/components/DatesPage'
-import { Phone, Check, ShieldCheck } from 'lucide-react'
+import { Phone, Check, ShieldCheck } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import BandeauDevis from '@/components/BandeauDevis'
@@ -148,11 +148,11 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Vos questions : nettoyage Diogène {v.a}</h2>
             <div className="space-y-3">
               {r.faq.map((f) => (
-                <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
+                <details key={f.q} className="k-fd group" >
                   <summary className="cursor-pointer list-none flex justify-between gap-4">
-                    <h3 className="font-bold text-white text-base m-0">{f.q}</h3><span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
+                    <h3 className="font-bold text-white text-base m-0">{f.q}</h3><span className="k-fx">+</span>
                   </summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{enrichi(f.a)}</p>
+                  <p className="k-fr">{enrichi(f.a)}</p>
                 </details>
               ))}
             </div>
@@ -160,18 +160,18 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
         </section>
 
         <section className="py-12 px-4" style={{ background: '#0d0d0d' }}>
-          <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7" style={card}>
+          <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7 cs-carte" >
             <div className="flex items-start gap-3 mb-4">
               <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
               <div>
-                <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
+                <p className="k-tb">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
                 <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide pour le traitement des nuisibles. <DatesTexte chemin={chemin} maj={r.maj} />.</p>
               </div>
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
             <ul className="space-y-1">
               {r.sources.map((s) => (
-                <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{s.label}</a></li>
+                <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="k-lu">{s.label}</a></li>
               ))}
             </ul>
           </div>
@@ -196,7 +196,7 @@ export default function DiogeneVillePage({ v, villes, r }: { v: VilleDiogene; vi
                 <p className="text-white/60 text-xs uppercase tracking-widest mb-4">Nettoyage Diogène dans les villes voisines</p>
                 <div className="flex flex-wrap justify-center gap-2">
                   {parNom(autres).map((x) => (
-                    <a key={x.slug} href={`${DIOGENE.base}/${x.slug}`} className="text-sm text-white/70 hover:text-white rounded-full px-3.5 py-1.5 transition-colors" style={{ border: '1px solid rgba(255,255,255,0.12)' }}>{x.nom}</a>
+                    <a key={x.slug} href={`${DIOGENE.base}/${x.slug}`} className="k-pl3" style={{ border: '1px solid rgba(255,255,255,0.12)' }}>{x.nom}</a>
                   ))}
                 </div>
               </div>

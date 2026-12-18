@@ -7,7 +7,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
-import { Phone, ExternalLink, Quote, ArrowRight } from 'lucide-react'
+import { Phone, ExternalLink, Quote, ArrowRight } from '@/components/icones'
 import { pageMetadata, SITE_URL, GERANT } from '@/lib/seo'
 import { THEMES, TERRAIN_CHIFFRES, SOURCES_EN_PLUS, MAJ_BAROMETRE, type Source } from '@/lib/bilan-nuisibles'
 
@@ -132,7 +132,7 @@ export default function BilanNuisibles() {
             <p className="text-white/65 mb-8">Évolution d’une année sur l’autre, d’après les bilans de Santé publique France.</p>
             <div className="grid md:grid-cols-2 gap-4 text-left">
               {TENDANCES.map((g) => (
-                <figure key={g.titre} className="rounded-2xl p-6 m-0" style={card}>
+                <figure key={g.titre} className="rounded-2xl p-6 m-0 cs-carte" >
                   <figcaption className="text-white font-black mb-5">{g.titre}</figcaption>
                   <div className="space-y-3">
                     {g.barres.map((b) => (
@@ -157,12 +157,12 @@ export default function BilanNuisibles() {
         {THEMES.map((t, i) => (
           <section key={t.id} id={t.id} className="py-14 md:py-16 px-4 scroll-mt-24" style={{ background: i % 2 ? '#080808' : '#0d0d0d' }}>
             <div className="max-w-5xl mx-auto text-center">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>{String(i + 1).padStart(2, '0')} · Île-de-France 2026</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>{String(i + 1).padStart(2, '0')} · Île-de-France 2026</p>
               <h2 data-sommaire={t.titre} className="text-3xl md:text-4xl font-black text-white mb-3">{t.titre} : les chiffres</h2>
               <p className="text-white/65 max-w-2xl mx-auto mb-10 text-lg">{t.accroche}</p>
               <div className={`grid gap-4 text-left ${t.chiffres.length >= 4 ? 'sm:grid-cols-2 lg:grid-cols-4' : t.chiffres.length === 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
                 {t.chiffres.map((c, k) => (
-                  <figure key={c.valeur + c.texte.slice(0, 12)} id={`${t.id}-${k + 1}`} className="rounded-2xl p-5 flex flex-col scroll-mt-24" style={card}>
+                  <figure key={c.valeur + c.texte.slice(0, 12)} id={`${t.id}-${k + 1}`} className="rounded-2xl p-5 flex flex-col scroll-mt-24 cs-carte" >
                     <p className="text-4xl font-black mb-2" style={{ color: '#F0562A' }}>{c.valeur}</p>
                     <p className="text-white/85 leading-relaxed flex-1">{c.texte}</p>
                     <figcaption className="mt-4 text-xs text-white/60">
@@ -191,7 +191,7 @@ export default function BilanNuisibles() {
           <div className="max-w-5xl mx-auto text-center">
             <h2 data-sommaire="Tableau récapitulatif" className="text-3xl md:text-4xl font-black text-white mb-3">Tous les chiffres en un tableau</h2>
             <p className="text-white/65 max-w-2xl mx-auto mb-8">Les {NB - TERRAIN_CHIFFRES.length} chiffres officiels du baromètre, thème par thème. Données ouvertes (CC BY 4.0) : <a href={CSV} className="font-bold underline underline-offset-4" style={{ color: '#F0562A' }} download>CSV</a>, <a href="/barometre-des-nuisibles-2026.json" className="font-bold underline underline-offset-4" style={{ color: '#F0562A' }}>JSON</a>, <a href="/barometre-des-nuisibles-2026.md" className="font-bold underline underline-offset-4" style={{ color: '#F0562A' }}>texte (Markdown)</a>.</p>
-            <div className="overflow-x-auto rounded-2xl text-left" style={card}>
+            <div className="overflow-x-auto rounded-2xl text-left cs-carte" >
               <table className="w-full text-sm">
                 <caption className="sr-only">Baromètre des nuisibles Île-de-France 2026 : chiffres et sources</caption>
                 <thead>
@@ -233,12 +233,12 @@ export default function BilanNuisibles() {
         {/* Terrain */}
         <section id="terrain" className="py-14 md:py-16 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-5xl mx-auto text-center">
-            <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Allo Nuisible IDF</p>
+            <p className="k-sur" style={{ color: '#F0562A' }}>Allo Nuisible IDF</p>
             <h2 data-sommaire="Nos chiffres de terrain" className="text-3xl md:text-4xl font-black text-white mb-3">Nos chiffres de terrain</h2>
             <p className="text-white/65 max-w-2xl mx-auto mb-10">Depuis notre base de Saint-Maurice (94), à Paris et dans toute l’Île-de-France.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {TERRAIN_CHIFFRES.map((c) => (
-                <div key={c.valeur} className="rounded-2xl p-5" style={card}>
+                <div key={c.valeur} className="rounded-2xl p-5 cs-carte" >
                   <p className="text-4xl font-black mb-2" style={{ color: '#F0562A' }}>{c.valeur}</p>
                   <p className="text-white/80">{c.texte}</p>
                 </div>

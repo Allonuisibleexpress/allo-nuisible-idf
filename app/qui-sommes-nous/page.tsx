@@ -5,7 +5,7 @@ import { SignaturePage } from '@/components/DatesPage'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
-import { Phone, MapPin, ShieldCheck, Clock, Star, Users } from 'lucide-react'
+import { Phone, MapPin, ShieldCheck, Clock, Star, Users } from '@/components/icones'
 import { pageMetadata, SITE_URL, GERANT } from '@/lib/seo'
 import { NOTE_GOOGLE, FICHE_GOOGLE_URL } from '@/lib/avis-google'
 import { CHAINE_YOUTUBE, PAGE_FACEBOOK, COMPTE_INSTAGRAM, COMPTE_PINTEREST } from '@/lib/youtube'
@@ -129,10 +129,10 @@ export default function QuiSommesNousPage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Nos <span style={{ color: '#F0562A' }}>engagements</span></h2>
             <ul className="grid sm:grid-cols-2 gap-4">
               {ENGAGEMENTS.map(({ icon: Icon, t, x }) => (
-                <li key={t} className="rounded-2xl p-5" style={card}>
+                <li key={t} className="rounded-2xl p-5 cs-carte" >
                   <Icon className="w-5 h-5 mb-2" style={{ color: '#F0562A' }} aria-hidden="true" />
                   <h3 className="font-black text-white mb-1">{t}</h3>
-                  <p className="text-white/70 text-sm leading-relaxed">{inline(x)}</p>
+                  <p className="k-p7">{inline(x)}</p>
                 </li>
               ))}
             </ul>
@@ -152,7 +152,7 @@ export default function QuiSommesNousPage() {
                 ['/services/guepes-frelons', 'Nids de guêpes et frelons, dès 89 €'],
                 ['/services/cafards-blattes', 'Cafards et blattes, dès 120 €'],
               ].map(([h, l]) => (
-                <li key={h}><a href={h} className="block rounded-xl px-4 py-3 text-white/85 text-sm font-bold hover:text-white" style={card}>{l}</a></li>
+                <li key={h}><a href={h} className="block rounded-xl px-4 py-3 text-white/85 text-sm font-bold hover:text-white cs-carte" >{l}</a></li>
               ))}
             </ul>
           </div>
@@ -164,7 +164,7 @@ export default function QuiSommesNousPage() {
             <p className="text-white/70 leading-relaxed mb-6">Photos et vidéos de nos interventions, publiées avec la bannière Allo Nuisible IDF. Toutes nos images : <a href="/nos-interventions" className="underline underline-offset-2" style={{ color: '#F0562A' }}>nos interventions en vidéo</a>.</p>
             <ul className="space-y-2 text-left max-w-2xl mx-auto">
               {CHANTIERS.map(({ href, t }) => (
-                <li key={href}><a href={href} className="block rounded-xl px-4 py-3 text-white/85 text-sm hover:text-white" style={card}>{t}</a></li>
+                <li key={href}><a href={href} className="block rounded-xl px-4 py-3 text-white/85 text-sm hover:text-white cs-carte" >{t}</a></li>
               ))}
             </ul>
           </div>

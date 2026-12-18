@@ -1,7 +1,7 @@
 // Vidéos de chantier présentées une par une (13/11/2026) : titre, contexte, ce que nous avons fait, ce que l'on voit.
 // Chaque vidéo a une miniature légère (public/chantiers/posters) et ses données structurées VideoObject
 // (durée et date réelles : durée du fichier, date de mise en ligne sur le site).
-import { Youtube, Play, ArrowRight } from 'lucide-react'
+import { Youtube, Play, ArrowRight } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 import MediasChantier from '@/components/MediasChantier'
 import VideoCarte from '@/components/VideoCarte'
@@ -56,13 +56,13 @@ export default function VideosDetaillees({ surtitre = 'Nos interventions en vid�
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-10">
-          <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>{surtitre}</p>
+          <p className="k-sur" style={{ color: '#F0562A' }}>{surtitre}</p>
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white leading-tight mb-4">{titre}</h2>
           <p className="text-white/70 leading-relaxed max-w-3xl mx-auto text-base md:text-lg">{enrichi(intro)}</p>
         </div>
         <div className="space-y-10">
           {videos.map((v, i) => (
-            <article key={v.src} className="grid md:grid-cols-[260px_1fr] gap-6 md:gap-8 items-start rounded-2xl p-5 md:p-7" style={card}>
+            <article key={v.src} className="grid md:grid-cols-[260px_1fr] gap-6 md:gap-8 items-start rounded-2xl p-5 md:p-7 cs-carte" >
               <div className="mx-auto w-full max-w-[280px]">
                 {renvoiHaut ? (
                   <a href="#videos-chantier" className="group relative block rounded-[22px] overflow-hidden" style={{ aspectRatio: '9 / 16', border: '1px solid rgba(255,255,255,0.12)' }}>

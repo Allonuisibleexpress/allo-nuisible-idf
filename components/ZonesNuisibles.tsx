@@ -3,7 +3,7 @@ import { parNom } from '@/lib/tri-villes'
 // une section par nuisible (texte local, méthode, prix, liens vers la page département, les villes et les guides),
 // vrais chantiers du département. Données : lib/zones-departements-contenu.ts.
 import NextImage from 'next/image'
-import { ArrowRight, MapPin, BookOpen } from 'lucide-react'
+import { ArrowRight, MapPin, BookOpen } from '@/components/icones'
 import { PHOTOS_CHANTIERS, type PhotoKey, type PhotoChantier } from '@/lib/photos-chantiers'
 import { Filigrane } from '@/components/MediasChantier'
 import { PestIcon, type PestKey } from '@/components/PestIcons'
@@ -76,7 +76,7 @@ export default function ZonesNuisibles({ slug, code, nom, dans }: { slug: string
           <ul className="flex flex-wrap justify-center gap-2">
             {NUISIBLES_ZONES.map((n) => (
               <li key={n.cle}>
-                <a href={`#${n.cle}`} className="inline-flex items-center gap-2 text-sm text-white/85 hover:text-white rounded-full px-3.5 py-2" style={card}>
+                <a href={`#${n.cle}`} className="inline-flex items-center gap-2 text-sm text-white/85 hover:text-white rounded-full px-3.5 py-2 cs-carte" >
                   <span style={{ color: '#F0562A' }}><PestIcon name={ICONES[n.cle]} size={18} /></span>{n.nom}
                 </a>
               </li>
@@ -90,7 +90,7 @@ export default function ZonesNuisibles({ slug, code, nom, dans }: { slug: string
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Quel prix pour un traitement anti-nuisibles {dans} ?</h2>
           <p className="text-white/60 mb-6">Les mêmes prix dans tout le département, annoncés avant l’intervention. Tous nos <a href="/tarifs" className="underline underline-offset-2" style={{ color: '#F0562A' }}>tarifs détaillés</a>.</p>
-          <div className="overflow-x-auto rounded-2xl" style={card}>
+          <div className="overflow-x-auto rounded-2xl cs-carte" >
             <table className="w-full text-sm text-left">
               <caption className="sr-only">Prix de départ et garantie par nuisible {dans}</caption>
               <thead>
@@ -158,7 +158,7 @@ export default function ZonesNuisibles({ slug, code, nom, dans }: { slug: string
                   </a>
                 )}
                 <BoutonWhatsApp sujet={`${n.nom} ${dans}`} texte="Photo sur WhatsApp" />
-                <a href={n.service} className="inline-flex items-center gap-2 font-bold text-white/90 text-sm px-5 py-3 rounded-xl" style={card}>
+                <a href={n.service} className="inline-flex items-center gap-2 font-bold text-white/90 text-sm px-5 py-3 rounded-xl cs-carte" >
                   Notre service : {n.nom.toLowerCase()} <ArrowRight className="w-4 h-4" style={{ color: '#F0562A' }} aria-hidden="true" />
                 </a>
               </div>
@@ -201,7 +201,7 @@ export default function ZonesNuisibles({ slug, code, nom, dans }: { slug: string
             <p className="text-white/60 mb-6">Photos et vidéos de nos interventions, avec le récit complet. Toutes nos images : <a href="/nos-interventions" className="underline underline-offset-2" style={{ color: '#F0562A' }}>nos interventions en vidéo</a>.</p>
             <ul className="space-y-2 text-left">
               {c.chantiers.map((x) => (
-                <li key={x.href}><a href={x.href} className="flex items-center justify-between gap-3 rounded-xl px-4 py-3 text-white/85 text-sm hover:text-white" style={card}>{x.t}<ArrowRight className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" /></a></li>
+                <li key={x.href}><a href={x.href} className="flex items-center justify-between gap-3 rounded-xl px-4 py-3 text-white/85 text-sm hover:text-white cs-carte" >{x.t}<ArrowRight className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" /></a></li>
               ))}
             </ul>
           </div>

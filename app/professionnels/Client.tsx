@@ -102,7 +102,7 @@ export default function ProfessionnelsPage({ signature }: { signature?: React.Re
         <section className="py-16 md:py-24 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Nos secteurs</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>Nos secteurs</p>
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white">Nous intervenons dans tous les secteurs</h2>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -125,7 +125,7 @@ export default function ProfessionnelsPage({ signature }: { signature?: React.Re
         <section className="py-16 md:py-24 px-4" style={{ background: '#111' }}>
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Notre engagement</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>Notre engagement</p>
               <h2 className="text-2xl md:text-3xl font-black text-white">Ce que vous obtenez à chaque intervention</h2>
             </div>
             <div className="grid md:grid-cols-3 gap-5">
@@ -147,7 +147,7 @@ export default function ProfessionnelsPage({ signature }: { signature?: React.Re
         <section className="py-16 md:py-24 px-4" style={{ background: '#080808' }}>
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Contrats de maintenance</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>Contrats de maintenance</p>
               <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Protégez votre établissement toute l&apos;année</h2>
               <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.9375rem' }}>Tous les contrats incluent attestations, rapports et registres de suivi</p>
             </div>
@@ -192,7 +192,7 @@ export default function ProfessionnelsPage({ signature }: { signature?: React.Re
         <section className="py-16 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-10">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Questions fréquentes</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>Questions fréquentes</p>
               <h2 className="text-2xl font-black text-white">Questions rapides des professionnels</h2>
             </div>
             <div className="space-y-4">

@@ -218,7 +218,7 @@ export default function Navbar() {
                 <a
                   key={link.label}
                   href={link.href}
-                  className="text-white/90 hover:text-[#F0562A] font-medium text-sm px-2 xl:px-3 py-2 rounded whitespace-nowrap transition-colors duration-200"
+                  className="k-nv"
                 >
                   {link.deuxLignes ? (<span className="flex flex-col items-center leading-[1.1] text-[13px] font-bold text-center">{link.deuxLignes.map((l) => <span key={l}>{l}</span>)}</span>) : link.court ? (<><span className="min-[1800px]:hidden">{link.court}</span><span className="hidden min-[1800px]:inline">{link.label}</span></>) : link.label}
                 </a>

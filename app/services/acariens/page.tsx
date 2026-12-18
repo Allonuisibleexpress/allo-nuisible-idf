@@ -4,6 +4,8 @@ import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
 import { METHODES_ACARIENS, GUIDE_ACARIENS } from '@/lib/contenu-services/acariens-puces'
+import { CONTENU_ACARIENS } from '@/lib/contenu-nuisibles/acariens'
+import { FAQ_PLUS_ACARIENS, GUIDE_PLUS_ACARIENS, CHIFFRES_ACARIENS, SOURCES_ACARIENS } from '@/lib/service-plus/acariens'
 import ServicePageTemplate, { ServiceData } from '@/components/ServicePageTemplate'
 import { VILLES_ACARIENS } from '@/lib/villes-acariens'
 
@@ -35,14 +37,18 @@ const data: ServiceData = {
     { title: 'Conseils et suivi', text: 'Aération, taux d\'humidité, housses anti-acariens, entretien de la literie : nous vous expliquons comment éviter que la population ne se reforme.' },
   ],
   methodes: METHODES_ACARIENS,
-  guide: GUIDE_ACARIENS,
+  guide: { sections: [...GUIDE_ACARIENS.sections, ...GUIDE_PLUS_ACARIENS] },
+  // 18/12/2026 : contenu approfondi (remplace l'affichage de METHODES_ACARIENS), chiffres clés et sources
+  contenu: CONTENU_ACARIENS,
+  chiffres: CHIFFRES_ACARIENS,
+  sources: SOURCES_ACARIENS,
   pricing: [
     { label: 'Une chambre', price: '120', description: 'Matelas, sommier, oreillers, à la vapeur sèche', features: ['Diagnostic', 'Vapeur sèche en profondeur', 'Conseils de prévention', 'Garantie 1 an'] },
     { label: 'Logement complet', price: 'Sur devis', description: 'Literie, canapés, tapis, rideaux', features: ['Toutes les pièces', 'Vapeur, cryogénie ou acaricide', 'Plan de prévention', 'Garantie 1 an'], highlight: true },
     { label: 'Professionnels', price: 'Sur devis', description: 'Hôtels, crèches, locations meublées', features: ['Intervention planifiée', 'Literie et textiles', 'Attestation d\'intervention', 'Contrat possible'], cta: 'Demander un devis' },
   ],
   avis: ['lisa', 'christine', 'jo'],
-  faq: FAQ_SERVICES['acariens'],
+  faq: [...FAQ_SERVICES['acariens'], ...FAQ_PLUS_ACARIENS],
   related: {
     extra: maillageService('/services/acariens'),
     villes: { title: 'Traitement des acariens par ville', links: VILLES_ACARIENS.map((v) => ({ href: `/acariens/${v.slug}`, label: `Acariens ${v.a} (${v.code})` })) },

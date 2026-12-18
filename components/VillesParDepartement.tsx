@@ -27,7 +27,7 @@ export default function VillesParDepartement() {
     <section className="py-16 md:py-20 px-4" style={{ background: '#0a0a0a', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10">
-          <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Toute l’Île-de-France</p>
+          <p className="k-sur" style={{ color: '#F0562A' }}>Toute l’Île-de-France</p>
           <h2 className="text-3xl md:text-4xl font-black text-white mb-4 leading-tight">
             Dératisation, punaises de lit, guêpes et frelons : <span style={{ color: '#F0562A' }}>toutes nos villes</span>
           </h2>

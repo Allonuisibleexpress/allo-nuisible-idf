@@ -1,5 +1,5 @@
 import NextImage from 'next/image'
-import { Youtube } from 'lucide-react'
+import { Youtube } from '@/components/icones'
 import { PHOTOS_CHANTIERS, type PhotoKey, type PhotoChantier } from '@/lib/photos-chantiers'
 import { CHAINE_YOUTUBE, lienYoutube } from '@/lib/youtube'
 import LecteurVideo from '@/components/LecteurVideo'

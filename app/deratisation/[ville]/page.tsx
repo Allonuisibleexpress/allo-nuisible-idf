@@ -20,7 +20,7 @@ import DepartementServicePage, { metaDep } from '@/components/DepartementService
 import { DEP_SLUGS, estDep, filDepartement } from '@/lib/departements-services'
 import { voisinesGaranties } from '@/lib/centres-villes'
 import { ficheDeratisation } from '@/lib/fiche-nuisible'
-import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from 'lucide-react'
+import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import { avecPrix } from '@/components/PrixGros'
 import { HeroVille, TarifsVille, AutresServicesVille, phraseDistance, schemaPrestataire, schemaOffre } from '@/components/VilleBlocs'
@@ -280,7 +280,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
               <h3 className="text-lg md:text-xl font-black text-white mt-10 mb-4 text-center">Où chercher les signes de passage {v.a}</h3>
               <ul className="grid sm:grid-cols-2 gap-3">
                 {v.lieux.map((l) => (
-                  <li key={l} className="flex items-center gap-2.5 rounded-xl px-4 py-3 text-white/80 text-sm" style={card}>
+                  <li key={l} className="flex items-center gap-2.5 rounded-xl px-4 py-3 text-white/80 text-sm cs-carte" >
                     <MapPin className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />{l}
                   </li>
                 ))}
@@ -364,10 +364,10 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             <h2 className="text-2xl md:text-3xl font-black text-white mb-6 text-center">Nos guides pour tout comprendre sur les rats</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {[...v.guides.slice(0, 2), 'rat-ou-souris-comment-reconnaitre' as const, 'guide-des-rongeurs' as const].map((g) => (
-                <a key={g} href={`/blog/${g}`} className="group rounded-xl p-5 transition-colors hover:bg-white/[0.06]" style={card}>
+                <a key={g} href={`/blog/${g}`} className="group rounded-xl p-5 transition-colors hover:bg-white/[0.06] cs-carte" >
                   <BookOpen className="w-5 h-5 mb-3" style={{ color: '#F0562A' }} />
                   <p className="text-white font-bold text-sm leading-snug mb-2">{GUIDES_RONGEURS[g]}</p>
-                  <span className="text-xs font-bold inline-flex items-center gap-1" style={{ color: '#F0562A' }}>
+                  <span className="k-xb" style={{ color: '#F0562A' }}>
                     Lire le guide <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                   </span>
                 </a>
@@ -389,11 +389,11 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Vos questions sur la dératisation {v.a}</h2>
             <div className="space-y-3">
               {faq.map((f, i, liste) => (
-                <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
-                  <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">
-                    <h3 className="text-base font-bold text-white m-0">{f.q}</h3><span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
+                <details key={f.q} className="k-fd group" >
+                  <summary className="k-fq">
+                    <h3 className="text-base font-bold text-white m-0">{f.q}</h3><span className="k-fx">+</span>
                   </summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{enrichi(f.a)}</p>
+                  <p className="k-fr">{enrichi(f.a)}</p>
                   <FaqLien wa={i === liste.length - 1} q={f.q} a={brut(f.a)} ctx={{ page: `/deratisation/${v.slug}`, base: '/deratisation', slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
                 </details>
               ))}
@@ -403,11 +403,11 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
 
         {/* ── E-E-A-T : auteur, certification, sources ── */}
         <section className="py-12 px-4" style={{ background: '#0d0d0d' }}>
-          <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7" style={card}>
+          <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7 cs-carte" >
             <div className="flex items-start gap-3 mb-4">
               <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
               <div>
-                <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
+                <p className="k-tb">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
                 <p className="text-white/55 text-sm">
                   Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des raticides professionnels.
                   <DatesTexte chemin={chemin} maj={dateMaj} />.
@@ -418,7 +418,7 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             <ul className="space-y-1">
               {[...(r?.sources ?? []), ...SOURCES_DERATISATION].filter((s, i, l) => l.findIndex((x) => x.url === s.url) === i).map((s) => (
                 <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{s.label}</a>
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="k-lu">{s.label}</a>
                 </li>
               ))}
             </ul>

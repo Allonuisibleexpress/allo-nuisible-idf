@@ -5,7 +5,7 @@ import { deVille } from '@/lib/elision'
 import { CHAINE_YOUTUBE, PAGE_FACEBOOK, COMPTE_INSTAGRAM, COMPTE_PINTEREST, COMPTE_TIKTOK } from '@/lib/youtube'
 // Blocs communs aux pages service + ville (refonte du 08/11/2026) : haut de page, étapes d'intervention,
 // tarifs, autres services dans la même ville. Formulations en rotation d'une ville à l'autre (similarité ≤ 0,50).
-import { Phone, Camera, Star, ShieldCheck, Clock, BadgeCheck, ArrowRight, MapPin } from 'lucide-react'
+import { Phone, Camera, Star, ShieldCheck, Clock, BadgeCheck, ArrowRight, MapPin } from '@/components/icones'
 import { NOTE_GOOGLE, FICHE_GOOGLE_URL } from '@/lib/avis-google'
 import { REPERES } from '@/lib/reperes-villes'
 import { codePostal } from '@/lib/codes-postaux'
@@ -131,7 +131,7 @@ export function HeroVille({ slug, nom, a, titre, accroche, prix, prixNote, fil, 
             { i: ShieldCheck, t: `Garantie ${garantie}` },
             { i: MapPin, t: `Basés à ${REPERES[slug]?.km ? `${km(REPERES[slug].km)} km` : 'Saint-Maurice'}` },
           ].map(({ i: I, t }) => (
-            <li key={t} className="flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs md:text-sm font-bold text-white/85" style={card}>
+            <li key={t} className="flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs md:text-sm font-bold text-white/85 cs-carte" >
               <I className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />{t}
             </li>
           ))}
@@ -172,7 +172,7 @@ export function EtapesVille({ slug, a, titre, etapes }: { slug: string; a: strin
           {etapes.map((variantes, i) => {
             const [t, x] = variantes[(k >>> (i * 3)) % variantes.length].split('|')
             return (
-              <li key={i} className="rounded-2xl p-5 relative" style={card}>
+              <li key={i} className="rounded-2xl p-5 relative cs-carte" >
                 <span className="absolute -top-3 left-5 w-8 h-8 rounded-full flex items-center justify-center font-black text-white text-sm" style={{ background: ACCENT }}>{i + 1}</span>
                 <p className="text-white font-black mt-3 mb-2">{t}</p>
                 <p className="text-white/65 text-sm leading-relaxed">{x}</p>
@@ -203,7 +203,7 @@ export function TarifsVille({ titre, intro, lignes, note, prix, objet, lieu }: {
         {reponse && <p className="text-white text-lg font-bold mb-3">{reponse}</p>}
         <p className="text-white/60 mb-8">{intro}</p>
         {/* Vrai tableau HTML (13/12/2026) : prestation en en-tête de ligne, prix TTC en cellule */}
-        <div className="rounded-2xl overflow-hidden text-left" style={card}>
+        <div className="rounded-2xl overflow-hidden text-left cs-carte" >
           <table className="w-full border-collapse">
             <caption className="sr-only">{titre} : prix TTC par type d’intervention</caption>
             <thead className="sr-only">
@@ -237,12 +237,12 @@ export function AutresServicesVille({ nom, a, liens }: { nom: string; a: string;
         <p className="text-white/55 mb-8">Un autre nuisible à {nom} ? Le même technicien s&apos;en occupe, avec le même devis gratuit.</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
           {liens.map((l) => (
-            <a key={l.href} href={l.href} className="group flex items-center justify-between gap-3 rounded-xl px-5 py-4 text-left hover:bg-white/[0.06]" style={card}>
+            <a key={l.href} href={l.href} className="k-ml group" >
               <span>
                 <span className="block text-white font-bold">{l.label} {l.dep ?? a}</span>
                 <span className="block text-sm" style={{ color: '#F0562A' }}>{l.prix} TTC</span>
               </span>
-              <ArrowRight className="w-4 h-4 text-white/60 group-hover:translate-x-0.5 transition-transform" />
+              <ArrowRight className="k-fl" />
             </a>
           ))}
         </div>

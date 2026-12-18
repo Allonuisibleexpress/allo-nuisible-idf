@@ -3,7 +3,7 @@
 // La page /services/fourmis reste la page « traitement des fourmis » (un mot-clé = une page).
 // Sources : FREDON, OFEV (Suisse), canton de Genève, Espace pour la vie (Montréal).
 import { DatesTexte, PageLd } from '@/components/DatesPage'
-import { Phone, ArrowRight, MapPin, Crown, ShieldCheck } from 'lucide-react'
+import { Phone, ArrowRight, MapPin, Crown, ShieldCheck } from '@/components/icones'
 import FaqLien from '@/components/FaqLien'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -136,7 +136,7 @@ const ENVAHISSANTES: Espece[] = [
 
 function Carte({ e }: { e: Espece }) {
   return (
-    <div className="rounded-2xl p-6 flex flex-col overflow-hidden" style={card}>
+    <div className="rounded-2xl p-6 flex flex-col overflow-hidden cs-carte" >
       {PHOTOS[e.latin] && (
         <figure className="-mx-6 -mt-6 mb-4">
           <img src={PHOTOS[e.latin].src} alt={`${e.nom} (${e.latin}) en photo`} loading="lazy" width={520} height={390}
@@ -159,7 +159,7 @@ function Carte({ e }: { e: Espece }) {
         style={e.plusieurs ? { background: 'rgba(232,68,26,0.15)', color: '#F0562A', border: '1px solid rgba(232,68,26,0.45)' } : { background: 'rgba(255,255,255,0.06)', color: 'rgba(255,255,255,0.75)' }}>
         <Crown className="w-3.5 h-3.5" />{e.reines}
       </p>
-      <p className="text-white/70 text-sm leading-relaxed"><strong className="text-white">Traitement : </strong>{e.traitement}</p>
+      <p className="k-p7"><strong className="text-white">Traitement : </strong>{e.traitement}</p>
       {e.lien && (
         <a href={e.lien.href} className="inline-flex items-center gap-1 text-sm font-bold mt-3" style={{ color: '#F0562A' }}>
           {e.lien.label} <ArrowRight className="w-4 h-4" />
@@ -263,7 +263,7 @@ export default function FourmisTypesPage() {
         <section className="py-14 md:py-20 px-4" style={{ background: '#111' }}>
           <div className="max-w-4xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-6">Une reine ou plusieurs : le traitement change</h2>
-            <div className="overflow-x-auto rounded-2xl" style={card}>
+            <div className="overflow-x-auto rounded-2xl cs-carte" >
               <table className="w-full text-sm text-left">
                 <thead>
                   <tr className="text-white">
@@ -308,11 +308,11 @@ export default function FourmisTypesPage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8">Questions fréquentes</h2>
             <div className="space-y-3">
               {FAQ.map((f, i, liste) => (
-                <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
-                  <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">
-                    {f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
+                <details key={f.q} className="k-fd group" >
+                  <summary className="k-fq">
+                    {f.q}<span className="k-fx">+</span>
                   </summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{f.a}</p>
+                  <p className="k-fr">{f.a}</p>
                   <FaqLien wa={i === liste.length - 1} q={f.q} a={f.a} ctx={{ page: '/fourmis' }} />
                 </details>
               ))}
@@ -322,18 +322,18 @@ export default function FourmisTypesPage() {
 
         {/* ── SOURCES ── */}
         <section className="py-12 px-4" style={{ background: '#0d0d0d' }}>
-          <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7" style={card}>
+          <div className="max-w-3xl mx-auto rounded-2xl p-6 md:p-7 cs-carte" >
             <div className="flex items-start gap-3 mb-4">
               <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
               <div>
-                <p className="text-white font-bold">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
+                <p className="k-tb">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
                 <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide. <DatesTexte chemin="/fourmis" />.</p>
               </div>
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
             <ul className="space-y-1">
               {SOURCES_FOURMIS.map((s) => (
-                <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="text-white/60 text-sm underline hover:text-white">{s.label}</a></li>
+                <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="k-lu">{s.label}</a></li>
               ))}
             </ul>
           </div>

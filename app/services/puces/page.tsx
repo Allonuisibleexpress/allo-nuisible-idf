@@ -6,9 +6,12 @@ import { maillageService } from '@/lib/maillage-services'
 import { METHODES_PUCES, GUIDE_PUCES } from '@/lib/contenu-services/acariens-puces'
 import ServicePageTemplate, { ServiceData } from '@/components/ServicePageTemplate'
 import { VILLES_PUCES } from '@/lib/villes-puces'
+import { CONTENU_PUCES } from '@/lib/contenu-nuisibles/puces'
+import { FAQ_PLUS_PUCES, GUIDE_PLUS_PUCES, CHIFFRES_PUCES, SOURCES_PUCES } from '@/lib/service-plus/puces'
 
 // Traitement contre les puces (créé le 09/11/2026). Prix aligné sur Allo Nuisible Express : dès 120 € TTC.
 // Faits sourcés : Wikipédia (Ctenocephalides felis, Siphonaptera), cités sur /blog/puces-tout-savoir.
+// 18/12/2026 : refonte (contenu approfondi, 20 questions de FAQ, chiffres clés et sources) : lib/contenu-nuisibles/puces.ts, lib/service-plus/puces.ts.
 const data: ServiceData = {
   badge: 'Logement · Animaux · Sols et textiles',
   devis: 'Devis gratuit puces',
@@ -34,14 +37,18 @@ const data: ServiceData = {
     { title: 'Second passage et suivi', text: 'Aspiration quotidienne quelques semaines, second passage si besoin. Garantie 1 an.' },
   ],
   methodes: METHODES_PUCES,
-  guide: GUIDE_PUCES,
+  contenu: CONTENU_PUCES,
+  chiffres: CHIFFRES_PUCES,
+  sources: SOURCES_PUCES,
+  guide: { sections: [...GUIDE_PUCES.sections, ...GUIDE_PLUS_PUCES] },
   pricing: [
     { label: 'Appartement', price: '120', description: 'Sols, textiles et couchage de l’animal', features: ['Toutes les pièces', 'Insecticide professionnel', 'Conseils de préparation', 'Garantie 1 an'] },
     { label: 'Maison', price: 'Sur devis', description: 'Toutes les pièces, garage et véranda', features: ['Traitement complet', 'Second passage si besoin', 'Recherche de l’origine', 'Garantie 1 an'], highlight: true },
     { label: 'Professionnels', price: 'Sur devis', description: 'Locations meublées, hôtels, pensions', features: ['Intervention planifiée', 'Attestation', 'Suivi', 'Contrat possible'], cta: 'Demander un devis' },
   ],
   avis: ['lisa', 'christine', 'lina'],
-  faq: FAQ_SERVICES['puces'],
+  // 18/12/2026 : 5 questions de base + 12 ajoutées + 3 questions de saison (modèle) = 20
+  faq: [...FAQ_SERVICES['puces'], ...FAQ_PLUS_PUCES],
   related: {
     extra: maillageService('/services/puces'),
     villes: { title: 'Traitement des puces par ville', links: VILLES_PUCES.map((v) => ({ href: `/puces/${v.slug}`, label: `Puces ${v.a} (${v.code})` })) },

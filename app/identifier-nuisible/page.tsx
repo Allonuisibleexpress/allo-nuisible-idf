@@ -1,7 +1,7 @@
 // Page « Identifier un nuisible » (/identifier-nuisible) : test interactif, comparateurs de sosies, 28 fiches photo.
 // Vise « identifier un insecte », « quelle est cette bête », « reconnaître un nuisible ».
 import { SignaturePage } from '@/components/DatesPage'
-import { Phone, Camera, ShieldCheck, Search, Clock, Hand, Ruler } from 'lucide-react'
+import { Phone, Camera, ShieldCheck, Search, Clock, Hand, Ruler } from '@/components/icones'
 import FaqLien from '@/components/FaqLien'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -138,7 +138,7 @@ export default function IdentifierNuisiblePage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8">Avant tout : <span style={{ color: '#F0562A' }}>les 4 réflexes</span> pour une identification sûre</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {REFLEXES.map((r) => (
-                <div key={r.titre} className="rounded-2xl p-5" style={card}>
+                <div key={r.titre} className="rounded-2xl p-5 cs-carte" >
                   <r.icon className="w-7 h-7 mx-auto mb-3" style={{ color: '#F0562A' }} />
                   <p className="text-white font-black mb-1">{r.titre}</p>
                   <p className="text-white/60 text-sm leading-relaxed">{r.texte}</p>
@@ -153,7 +153,7 @@ export default function IdentifierNuisiblePage() {
           <div className="max-w-5xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-3 text-center">Qui vous a piqué ? <span style={{ color: '#F0562A' }}>Le tableau qui tranche</span></h2>
             <p className="text-white/60 text-center mb-6">L’endroit et l’heure des piqûres trahissent presque toujours le coupable.</p>
-            <div className="overflow-x-auto rounded-2xl mb-12" style={card}>
+            <div className="overflow-x-auto rounded-2xl mb-12 cs-carte" >
               <table className="w-full text-sm text-left">
                 <thead><tr className="text-white"><th className="p-4">Coupable</th><th className="p-4">Où sur le corps</th><th className="p-4">Quand</th><th className="p-4">L’indice décisif</th></tr></thead>
                 <tbody className="text-white/70">
@@ -168,7 +168,7 @@ export default function IdentifierNuisiblePage() {
 
             <h2 className="text-2xl md:text-3xl font-black text-white mb-3 text-center">Des crottes ? <span style={{ color: '#F0562A' }}>Voici qui est passé</span></h2>
             <p className="text-white/60 text-center mb-6">Ne les touchez jamais à mains nues : utilisez des gants.</p>
-            <div className="overflow-x-auto rounded-2xl" style={card}>
+            <div className="overflow-x-auto rounded-2xl cs-carte" >
               <table className="w-full text-sm text-left">
                 <thead><tr className="text-white"><th className="p-4">Visiteur</th><th className="p-4">À quoi elles ressemblent</th><th className="p-4">Où on les trouve</th></tr></thead>
                 <tbody className="text-white/70">
@@ -194,7 +194,7 @@ export default function IdentifierNuisiblePage() {
                   <h3 className="text-lg md:text-xl font-black text-white mb-3 text-center">{s.titre}</h3>
                   <div className="grid md:grid-cols-3 gap-3">
                     {s.lignes.map((l) => (
-                      <a key={l[0]} href={l[3]} className="rounded-2xl p-5 block hover:-translate-y-0.5 transition text-center" style={card}>
+                      <a key={l[0]} href={l[3]} className="rounded-2xl p-5 block hover:-translate-y-0.5 transition text-center cs-carte" >
                         <p className="text-white font-black mb-1">{l[0]}</p>
                         <p className="text-sm mb-1" style={{ color: '#F0562A' }}>{l[1]}</p>
                         <p className="text-white/60 text-sm">{l[2]}</p>
@@ -222,14 +222,14 @@ export default function IdentifierNuisiblePage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Questions fréquentes</h2>
             <div className="space-y-3">
               {FAQ.map((f, i, liste) => (
-                <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
-                  <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">{f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span></summary>
-                  <p className="text-white/65 text-sm leading-relaxed mt-3">{f.a}</p>
+                <details key={f.q} className="k-fd group" >
+                  <summary className="k-fq">{f.q}<span className="k-fx">+</span></summary>
+                  <p className="k-fr">{f.a}</p>
                   <FaqLien wa={i === liste.length - 1} q={f.q} a={f.a} ctx={{ page: '/identifier-nuisible' }} />
                 </details>
               ))}
             </div>
-            <div className="flex items-start gap-3 mt-8 rounded-2xl p-5" style={card}>
+            <div className="flex items-start gap-3 mt-8 rounded-2xl p-5 cs-carte" >
               <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
               <p className="text-white/60 text-sm">Rédigé par Houssem Hattab, gérant d’Allo Nuisible IDF, et nos techniciens titulaires du Certibiocide. Photos : Wikimedia Commons, auteurs et licences indiqués sous chaque photo.</p>
             </div>

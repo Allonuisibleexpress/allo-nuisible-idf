@@ -1,5 +1,5 @@
 // Bouton WhatsApp flottant, visible sur toutes les pages en bas à droite (20/11/2026).
-import { MessageCircle } from 'lucide-react'
+import { MessageCircle } from '@/components/icones'
 import { lienWa } from '@/components/LienWhatsApp'
 
 export default function WhatsAppFlottant() {

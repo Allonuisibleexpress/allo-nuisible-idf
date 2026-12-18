@@ -55,7 +55,7 @@ export default function VideoCarte({ src, poster, fiche, youtube, pageActuelle, 
           <p className="text-xs font-bold rounded-lg px-3 py-2 mb-3" style={{ background: 'rgba(255,255,255,0.06)', color: 'rgba(255,255,255,0.85)', border: '1px solid rgba(255,255,255,0.12)' }}>{mention}</p>
         )}
         <h3 className="text-white font-black text-lg leading-snug mb-2">{fiche.titre}</h3>
-        {fiche.description && <p className="text-white/70 text-sm leading-relaxed">{fiche.description}</p>}
+        {fiche.description && <p className="k-p7">{fiche.description}</p>}
         {lien && (
           <a href={lien.href} className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold text-white transition-colors hover:brightness-110"
             style={{ background: 'rgba(232,68,26,0.16)', border: '1px solid rgba(232,68,26,0.45)' }}>

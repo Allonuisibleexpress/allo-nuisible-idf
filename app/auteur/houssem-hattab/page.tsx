@@ -6,7 +6,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
-import { Phone, ArrowRight } from 'lucide-react'
+import { Phone, ArrowRight } from '@/components/icones'
 import { pageMetadata, SITE_URL, GERANT } from '@/lib/seo'
 import { ARTICLES } from '@/app/blog/articles'
 
@@ -91,9 +91,9 @@ export default function AuteurPage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Ses <span style={{ color: '#F0562A' }}>spécialités</span></h2>
             <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {SPECIALITES.map((s) => (
-                <li key={s.href}><a href={s.href} className="block h-full rounded-2xl p-5 hover:bg-white/[0.06]" style={card}>
+                <li key={s.href}><a href={s.href} className="block h-full rounded-2xl p-5 hover:bg-white/[0.06] cs-carte" >
                   <h3 className="font-black text-white mb-1 flex items-center gap-1.5">{s.t}<ArrowRight className="w-4 h-4" style={{ color: '#F0562A' }} aria-hidden="true" /></h3>
-                  <p className="text-white/70 text-sm leading-relaxed">{s.x}</p>
+                  <p className="k-p7">{s.x}</p>
                 </a></li>
               ))}
             </ul>
@@ -105,7 +105,7 @@ export default function AuteurPage() {
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Sa façon de travailler</h2>
             <ul className="grid gap-3">
               {PRINCIPES.map((p) => (
-                <li key={p.t} className="rounded-2xl p-5" style={card}><h3 className="font-black text-white mb-1">{p.t}</h3><p className="text-white/70 text-sm leading-relaxed">{p.x}</p></li>
+                <li key={p.t} className="rounded-2xl p-5 cs-carte" ><h3 className="font-black text-white mb-1">{p.t}</h3><p className="k-p7">{p.x}</p></li>
               ))}
             </ul>
           </div>
@@ -117,7 +117,7 @@ export default function AuteurPage() {
               <h2 className="text-2xl md:text-3xl font-black text-white mb-3 text-center">Ses récits de chantier</h2>
               <p className="text-white/65 text-center mb-6">Des interventions réelles, racontées étape par étape, avec photos et vidéos.</p>
               <ul className="grid gap-2">
-                {recits.map((a) => <li key={a.slug}><a href={`/blog/${a.slug}`} className="flex justify-between gap-3 rounded-xl px-4 py-3 text-white/85 text-sm hover:text-white" style={card}><span>{a.title}</span><ArrowRight className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" /></a></li>)}
+                {recits.map((a) => <li key={a.slug}><a href={`/blog/${a.slug}`} className="flex justify-between gap-3 rounded-xl px-4 py-3 text-white/85 text-sm hover:text-white cs-carte" ><span>{a.title}</span><ArrowRight className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" /></a></li>)}
               </ul>
             </div>
           </section>
@@ -129,7 +129,7 @@ export default function AuteurPage() {
             <p className="text-white/65 text-center mb-8">Classés par sujet. Les sources officielles sont citées en bas de chaque article.</p>
             <div className="grid md:grid-cols-2 gap-6">
               {categories.map((c) => (
-                <div key={c} className="rounded-2xl p-5" style={card}>
+                <div key={c} className="rounded-2xl p-5 cs-carte" >
                   <h3 className="font-black text-white mb-3">{c} <span className="text-white/60 font-normal">({parCategorie[c].length})</span></h3>
                   <ul className="grid gap-1.5 text-sm">
                     {parCategorie[c].map((a) => <li key={a.slug}><a href={`/blog/${a.slug}`} className="text-white/75 hover:text-white underline underline-offset-2 decoration-white/20">{a.title}</a></li>)}

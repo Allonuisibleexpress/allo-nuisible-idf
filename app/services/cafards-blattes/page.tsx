@@ -6,6 +6,8 @@ import { maillageService } from '@/lib/maillage-services'
 import { METHODES_CAFARDS, GUIDE_CAFARDS } from '@/lib/contenu-services/cafards'
 import ServicePageTemplate, { ServiceData } from '@/components/ServicePageTemplate'
 import { VILLES_CAFARDS, GUIDES_CAFARDS } from '@/lib/villes-cafards'
+import { CONTENU_CAFARDS } from '@/lib/contenu-nuisibles/cafards'
+import { FAQ_PLUS_CAFARDS, GUIDE_PLUS_CAFARDS, CHIFFRES_CAFARDS, SOURCES_CAFARDS } from '@/lib/service-plus/cafards'
 
 const data: ServiceData = {
   badge: '2 passages inclus · Oothèques éliminées · HACCP',
@@ -30,8 +32,12 @@ const data: ServiceData = {
     { title: '2e passage : élimination des oothèques', text: 'Retour 2 à 3 semaines plus tard pour éliminer les jeunes blattes issues des cocons qui n\'avaient pas encore éclos. Cette étape est indispensable pour une éradication totale.' },
     { title: 'Attestation et garantie', text: 'Fourniture d\'une attestation d\'intervention pour vos obligations réglementaires. Garantie re-intervention si réapparition dans l\'année suivante.' },
   ],
+  // 18/12/2026 : le contenu long (lib/contenu-nuisibles/cafards.ts) remplace le bloc méthodes à l'affichage
   methodes: METHODES_CAFARDS,
-  guide: GUIDE_CAFARDS,
+  contenu: CONTENU_CAFARDS,
+  chiffres: CHIFFRES_CAFARDS,
+  sources: SOURCES_CAFARDS,
+  guide: { sections: [...GUIDE_CAFARDS.sections, ...GUIDE_PLUS_CAFARDS] },
   pricing: [
     {
       label: 'T1 ou T2',
@@ -56,7 +62,7 @@ const data: ServiceData = {
   ],
   avis: ['gaetan', 'christine', 'lisa'],
   photos: ['cafardsSol', 'cafardsTiroir', 'cafardsTiroir2', 'cafardsMeuble'],
-  faq: FAQ_SERVICES['cafards-blattes'],
+  faq: [...FAQ_SERVICES['cafards-blattes'], ...FAQ_PLUS_CAFARDS],
   related: {
     extra: maillageService('/services/cafards-blattes'),
     villes: { title: 'Cafards par ville', links: VILLES_CAFARDS.map((v) => ({ href: `/cafards/${v.slug}`, label: `Cafards ${v.a} (${v.code})` })) },

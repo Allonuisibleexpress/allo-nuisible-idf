@@ -31,6 +31,7 @@ import type { PhotoKey } from '@/lib/photos-chantiers'
 import AvisGoogle from '@/components/AvisGoogle'
 import { MethodesDetaillees, GuideDetaille, type BlocMethodes, type GuideService } from '@/components/MethodesService'
 import ContenuNuisible, { type ContenuFamille } from '@/components/ContenuNuisible'
+import { ChiffresCles, SourcesOfficielles, type BlocChiffres, type BlocSources } from '@/components/ChiffresSources'
 import type { CleAvis } from '@/lib/avis-google'
 
 /** Icônes de bénéfices — clés sémantiques mappées vers Lucide (fallback emoji). */
@@ -86,6 +87,9 @@ export interface ServiceData {
   methodes?: BlocMethodes
   // Protocole complet (observation, méthodes, signes, risques, erreurs, garantie, qui paie), 10/11/2026
   contenu?: ContenuFamille
+  // 18/12/2026 : chiffres clés sourcés (après le déroulé) et liste des sources officielles (après la FAQ)
+  chiffres?: BlocChiffres
+  sources?: BlocSources
   // Bloc libre affiché après le déroulé de l'intervention (ex. infographie du cycle des punaises, 11/11/2026)
   apresProcess?: React.ReactNode
   urgenceSection?: FamilleUrgence // 28/11/2026 : section urgence, traitement, société, exterminateur
@@ -362,7 +366,7 @@ export default function ServicePageTemplate({ data, signature }: { data: Service
         <section className="py-16 md:py-24 px-4" style={{ background: '#0d0d0d' }}>
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Pourquoi nous choisir</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>Pourquoi nous choisir</p>
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white">{data.titres?.benefits ?? 'Ce qui nous distingue'}</h2>
             </div>
             <div className={`grid ${data.benefits.length === 4 ? 'md:grid-cols-2' : 'md:grid-cols-3'} gap-5`}>
@@ -388,7 +392,7 @@ export default function ServicePageTemplate({ data, signature }: { data: Service
         <section className="py-16 md:py-24 px-4" style={{ background: '#111' }}>
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-12">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Déroulé</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>Déroulé</p>
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white">{data.titres?.process ?? 'Comment ça se passe ?'}</h2>
             </div>
             <div className="space-y-0">
@@ -414,6 +418,7 @@ export default function ServicePageTemplate({ data, signature }: { data: Service
         {/* ── TABLEAU COMPARATIF ── */}
         {data.apresProcess}
         {data.urgenceSection && <UrgenceNuisible famille={data.urgenceSection} slug={`service-${data.urgenceSection}`} a="en Île-de-France" variante={0} />}
+        {data.chiffres && <ChiffresCles bloc={data.chiffres} />}
         {data.contenu && <ContenuNuisible data={data.contenu} slug="ile-de-france" a="en Île-de-France" nom="Île-de-France" partie={1} />}
         {data.methodes && !data.contenu && <MethodesDetaillees bloc={data.methodes} />}
 
@@ -447,7 +452,7 @@ export default function ServicePageTemplate({ data, signature }: { data: Service
         <section className="py-16 md:py-24 px-4" style={{ background: '#080808' }}>
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Devis gratuit</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>Devis gratuit</p>
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-white mb-3">{OBJET_PRIX[chemin.split('/').pop() ?? ''] ? questionPrix(OBJET_PRIX[chemin.split('/').pop() ?? ''], 'en Île-de-France') : (data.titres?.pricing ?? 'Devis sur mesure, sans surprise')}</h2>
               <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.9375rem' }}>Devis gratuit confirmé avant intervention · RC Pro incluse</p>
               {prixHref(chemin) && <p className="mt-3"><a href={prixHref(chemin)!} className="font-bold underline underline-offset-4" style={{ color: '#F0562A' }}>Voir tous les prix 2027 en détail : ce qui est compris, ce qui fait varier le prix, qui paie</a></p>}
@@ -543,7 +548,7 @@ export default function ServicePageTemplate({ data, signature }: { data: Service
         <section className="py-16 md:py-24 px-4" style={{ background: '#111' }}>
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-12">
-              <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>FAQ</p>
+              <p className="k-sur" style={{ color: '#F0562A' }}>FAQ</p>
               <h2 className="text-2xl md:text-3xl font-black text-white">{data.titres?.faq ?? 'Questions fréquentes'}</h2>
             </div>
             <div className="space-y-3">
@@ -551,6 +556,7 @@ export default function ServicePageTemplate({ data, signature }: { data: Service
             </div>
           </div>
         </section>
+        {data.sources && <SourcesOfficielles bloc={data.sources} />}
 
         {/* ── CTA FINAL ── */}
         <section className="relative py-20 px-4 overflow-hidden" style={{ background: ACCENT }}>

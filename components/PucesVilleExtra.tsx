@@ -24,7 +24,7 @@ const PHOTOS: Record<string, Photo> = {
 
 function Figure({ p, a, entier = false }: { p: Photo; a: string; entier?: boolean }) {
   return (
-    <figure className="rounded-2xl overflow-hidden" style={card}>
+    <figure className="rounded-2xl overflow-hidden cs-carte" >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={p.src} alt={`${p.alt} (illustration, puces ${a})`} loading="lazy" className={`w-full h-48 md:h-56 ${entier ? 'object-contain bg-[#f2efe9] p-2' : 'object-cover bg-white/5'}`} />
       <figcaption className="p-3 text-xs text-white/65 leading-relaxed text-center">
@@ -37,7 +37,7 @@ function Figure({ p, a, entier = false }: { p: Photo; a: string; entier?: boolea
 
 // **gras**
 function g(t: string) {
-  return t.split(/(\*\*[^*]+\*\*)/g).map((m, i) => (m.startsWith('**') ? <strong key={i} className="text-white font-bold">{m.slice(2, -2)}</strong> : m))
+  return t.split(/(\*\*[^*]+\*\*)/g).map((m, i) => (m.startsWith('**') ? <strong key={i} className="k-tb">{m.slice(2, -2)}</strong> : m))
 }
 
 const H2 = ({ children }: { children: React.ReactNode }) => (
@@ -93,7 +93,7 @@ export function PucesBloc1({ slug, a, nom }: { slug: string; a: string; nom: str
               {SIGNES.map((variantes, i) => {
                 const [t, x] = remplir(choix(variantes, h, i + 2), a, nom).split('|')
                 return (
-                  <div key={i} className="rounded-2xl p-5" style={card}>
+                  <div key={i} className="rounded-2xl p-5 cs-carte" >
                     <h3 className="font-black text-white mb-2">{t}</h3>
                     <p className="text-white/65 text-sm leading-relaxed">{g(x)}</p>
                   </div>
@@ -112,7 +112,7 @@ export function PucesBloc1({ slug, a, nom }: { slug: string; a: string; nom: str
           <p className="text-white/60 mb-8 max-w-3xl mx-auto text-center leading-relaxed">{g(remplir(choix(['Il existe une multitude d’espèces de puces, mais **quatre** seulement concernent vraiment les logements. Savoir laquelle est en cause aide à **trouver l’origine** de l’infestation {a}.', 'L’espèce compte surtout pour **trouver la source** : un chat, un chien, des rongeurs dans la cave ? Voici les puces que nos techniciens rencontrent dans les logements d’Île-de-France.'], h, 3), a, nom))}</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {ESPECES.map((e, i) => (
-              <div key={e.cle} className="rounded-2xl overflow-hidden flex flex-col" style={card}>
+              <div key={e.cle} className="rounded-2xl overflow-hidden flex flex-col cs-carte" >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={PHOTOS[e.cle].src} alt={`${PHOTOS[e.cle].alt}`} loading="lazy" className="w-full h-44 object-contain bg-[#f2efe9] p-2" />
                 <div className="p-5 flex-1">
@@ -143,14 +143,14 @@ export function PucesBloc1({ slug, a, nom }: { slug: string; a: string; nom: str
           <H2>Les puces sont-elles dangereuses ? Ce qu’il faut savoir {a}</H2>
           <div className="grid md:grid-cols-3 gap-4 mt-8">
             {['Pour vous et vos enfants', 'Pour votre chat ou votre chien', 'Pour votre logement'].map((t, i) => (
-              <div key={t} className="rounded-2xl p-5" style={card}>
+              <div key={t} className="rounded-2xl p-5 cs-carte" >
                 <h3 className="font-black text-white mb-2">{t}</h3>
                 <p className="text-white/65 text-sm leading-relaxed">{g(remplir(choix(RISQUES[i], h, i + 6), a, nom))}</p>
               </div>
             ))}
           </div>
           <h3 className="text-xl md:text-2xl font-black text-white mt-14 mb-5 text-center">{melange(h + 43) % 2 ? `Puce, punaise de lit ou acarien ${a} : comment ne pas se tromper ?` : `Piqûres ${a} : puce, punaise de lit ou acarien ?`}</h3>
-          <div className="overflow-x-auto rounded-2xl" style={card}>
+          <div className="overflow-x-auto rounded-2xl cs-carte" >
             <table className="w-full text-sm min-w-[520px]">
               <thead><tr>{['', 'Puce', 'Punaise de lit', 'Acarien'].map((x, j) => <th key={x || j} scope="col" className="text-left font-bold px-4 py-3" style={{ color: '#F0562A' }}>{x || <span className="sr-only">Critère</span>}</th>)}</tr></thead>
               <tbody className="text-white/70">
@@ -225,7 +225,7 @@ export function PucesBloc2({ slug, a, nom }: { slug: string; a: string; nom: str
             {ERREURS.map((variantes, i) => {
               const [t, x] = choix(variantes, h, i + 10).split('|')
               return (
-                <div key={i} className="rounded-2xl p-5" style={card}>
+                <div key={i} className="rounded-2xl p-5 cs-carte" >
                   <span className="inline-flex w-8 h-8 rounded-full items-center justify-center font-black text-white mb-3" style={{ background: ACCENT }}>{i + 1}</span>
                   <h3 className="font-black text-white mb-2">{t}</h3>
                   <p className="text-white/65 text-sm leading-relaxed">{g(x)}</p>
@@ -243,7 +243,7 @@ export function PucesBloc2({ slug, a, nom }: { slug: string; a: string; nom: str
           <p className="text-white/60 mb-8 max-w-3xl mx-auto text-center leading-relaxed">{g(remplir(choix(['Locataire, propriétaire, syndic : la question revient régulièrement {a}. Voici les **règles générales**, à adapter à votre bail et à votre situation.', 'Avant de payer, il est utile de savoir **qui est responsable**. En résumé, tout dépend de l’**origine des puces** et de **votre statut**.'], h, 11), a, nom))}</p>
           <div className="grid sm:grid-cols-2 gap-4">
             {PAIE.map((p, i) => (
-              <div key={p.t} className="rounded-2xl p-6" style={card}>
+              <div key={p.t} className="rounded-2xl p-6 cs-carte" >
                 <h3 className="text-lg font-black text-white mb-2">{p.t}</h3>
                 <p className="text-white/65 text-sm leading-relaxed">{g(remplir(choix(p.v, h, i + 12), a, nom))}</p>
               </div>

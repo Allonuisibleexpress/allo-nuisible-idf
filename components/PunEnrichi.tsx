@@ -2,14 +2,14 @@
 // (dératisation) : l'essentiel en 7 points (réponse directe, citable par les IA), les signes en photos, le comparatif des
 // méthodes, et ce qu'il faut faire en attendant. Intros et sous-titres en 3 versions selon la ville pour éviter le texte
 // identique. Faits déjà publiés et sourcés (EPA, université du Kentucky, stop-punaises.gouv.fr, Anses). Pas de tiret long.
-import { Check } from 'lucide-react'
+import { Check } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 import { MAIRIES } from '@/lib/mairies'
 
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 const O = '#F0562A'
 const h = (s: string) => s.split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7)
-const surtitre = (t: string) => <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: O }}>{t}</p>
+const surtitre = (t: string) => <p className="k-sur" style={{ color: O }}>{t}</p>
 type Ctx = { slug: string; a: string; nom: string; cp?: string }
 const choix = <T,>(slug: string, n: number, x: T[]) => x[Math.floor(h('pun' + slug) / n) % x.length]
 
@@ -58,11 +58,11 @@ export function PunSignes({ slug, a }: Ctx) {
         <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{enrichi('Inspectez le lit à la lampe : coutures du matelas, lattes, tête de lit, plinthes. Un doute ? Envoyez-nous une photo, l’identification est gratuite. Plus de détails dans [à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble).')}</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
           {SIGNES.map((s) => (
-            <figure key={s.t} className="rounded-2xl overflow-hidden m-0" style={card}>
+            <figure key={s.t} className="rounded-2xl overflow-hidden m-0 cs-carte" >
               <img src={s.src} alt={`${s.t} : signe de punaises de lit`} loading="lazy" decoding="async" width={600} height={450} className="w-full object-cover" style={{ aspectRatio: '4 / 3', background: '#111' }} />
               <figcaption className="p-4">
                 <p className="text-white font-black mb-1">{s.t}</p>
-                <p className="text-white/70 text-sm leading-relaxed">{s.x}</p>
+                <p className="k-p7">{s.x}</p>
                 <p className="mt-2 text-[11px] text-white/50">Photo : {s.credit}, <a href={s.page} target="_blank" rel="noopener noreferrer" className="underline">{s.licence}</a></p>
               </figcaption>
             </figure>
@@ -87,7 +87,7 @@ export function PunMethodes({ slug, a }: Ctx) {
       <div className="max-w-5xl mx-auto text-center">
         {surtitre('Le bon traitement')}
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-8">{titre}</h2>
-        <div className="overflow-x-auto rounded-2xl text-left" style={card}>
+        <div className="overflow-x-auto rounded-2xl text-left cs-carte" >
           <table className="w-full text-sm">
             <caption className="sr-only">Comparatif des traitements contre les punaises de lit</caption>
             <thead><tr className="text-white" style={{ background: 'rgba(232,68,26,0.12)' }}>{['Méthode', 'Ce qu’elle fait', 'Pour quoi', 'En savoir plus'].map((x) => <th key={x} scope="col" className="p-3 font-black">{x}</th>)}</tr></thead>
@@ -120,7 +120,7 @@ export function PunEnAttendant({ slug, a }: Ctx) {
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-8">{titre}</h2>
         <div className="grid md:grid-cols-2 gap-4 text-left">
           {[['À faire', faire], ['À éviter', eviter]].map(([t, l]) => (
-            <div key={t as string} className="rounded-2xl p-6" style={card}>
+            <div key={t as string} className="rounded-2xl p-6 cs-carte" >
               <h3 className="text-white font-black text-lg mb-3">{t as string}</h3>
               <ul className="space-y-2 list-none p-0 m-0">{(l as string[]).map((x) => <li key={x} className="text-white/75 leading-relaxed">• {enrichi(x)}</li>)}</ul>
             </div>
@@ -178,9 +178,9 @@ export function PunPourquoi({ slug, a, cp }: Ctx) {
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">{titre}</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
           {raisons.map((r) => (
-            <div key={r.t} className="rounded-2xl p-5" style={card}>
+            <div key={r.t} className="rounded-2xl p-5 cs-carte" >
               <h3 className="text-white font-black mb-2">{r.t}</h3>
-              <p className="text-white/70 text-sm leading-relaxed">{enrichi(r.x)}</p>
+              <p className="k-p7">{enrichi(r.x)}</p>
             </div>
           ))}
         </div>
@@ -219,9 +219,9 @@ export function PunPros({ slug, a }: Ctx) {
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-10">{titre}</h2>
         <div className="grid md:grid-cols-3 gap-4 text-left">
           {pros.map((p) => (
-            <div key={p.t} className="rounded-2xl p-5" style={card}>
+            <div key={p.t} className="rounded-2xl p-5 cs-carte" >
               <h3 className="text-white font-black mb-2">{p.t}</h3>
-              <p className="text-white/70 text-sm leading-relaxed">{enrichi(p.x)}</p>
+              <p className="k-p7">{enrichi(p.x)}</p>
             </div>
           ))}
         </div>
@@ -246,7 +246,7 @@ export function PunPrevention({ slug, a }: Ctx) {
         {surtitre('Prévention')}
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-8">{titre}</h2>
         <ul className="grid md:grid-cols-2 gap-3 text-left list-none p-0 m-0">
-          {conseils.map((c) => <li key={c.slice(0, 20)} className="rounded-2xl p-4 text-white/75 leading-relaxed" style={card}>{enrichi(c)}</li>)}
+          {conseils.map((c) => <li key={c.slice(0, 20)} className="rounded-2xl p-4 text-white/75 leading-relaxed cs-carte" >{enrichi(c)}</li>)}
         </ul>
         <p className="mt-6 text-white/70">{enrichi('Pour comprendre d’où elles viennent : [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit) et [punaises de lit au cinéma](/blog/punaises-de-lit-cinema).')}</p>
       </div>

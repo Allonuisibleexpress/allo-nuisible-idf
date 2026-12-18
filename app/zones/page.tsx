@@ -1,6 +1,6 @@
 import FaqBloc from '@/components/FaqBloc'
 import { SignaturePage } from '@/components/DatesPage'
-import { Phone, ArrowRight, MapPin } from 'lucide-react'
+import { Phone, ArrowRight, MapPin } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import { pageMetadata } from '@/lib/seo'

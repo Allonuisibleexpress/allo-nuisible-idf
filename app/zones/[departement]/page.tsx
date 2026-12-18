@@ -3,7 +3,7 @@ import { SignaturePage } from '@/components/DatesPage'
 import FaqBloc from '@/components/FaqBloc'
 import { SAISONS_FAQ } from '@/lib/saisons-faq'
 import { notFound } from 'next/navigation'
-import { Phone, ArrowRight, MapPin, CheckCircle2 } from 'lucide-react'
+import { Phone, ArrowRight, MapPin, CheckCircle2 } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import { PestIcon, type PestKey } from '@/components/PestIcons'
@@ -268,7 +268,7 @@ export default function DepartementPage({ params }: { params: { departement: str
               <div className="flex flex-wrap justify-center gap-2">
                 {autres.map((x) => (
                   <a key={x.slug} href={`/zones/${x.slug}`}
-                    className="text-sm text-white/70 hover:text-white rounded-full px-3.5 py-1.5 transition-colors"
+                    className="k-pl3"
                     style={{ border: '1px solid rgba(255,255,255,0.12)' }}>
                     {x.nom} ({x.code})
                   </a>

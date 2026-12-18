@@ -2,7 +2,7 @@
 // 1. lien vers la page département du même nuisible (et vers la page zone du département) ;
 // 2. 6 articles du blog sur le même nuisible, en rotation d'une ville à l'autre pour que chaque article reçoive des liens.
 import { ARTICLES } from '@/app/blog/articles'
-import { ArrowRight, BookOpen, MapPin } from 'lucide-react'
+import { ArrowRight, BookOpen, MapPin } from '@/components/icones'
 import { villesDuDepartement, villesPoleService, villesAutresDepartements } from '@/lib/villes-famille'
 import LienEcologique from '@/components/LienEcologique'
 import { parNom } from '@/lib/tri-villes'
@@ -97,7 +97,7 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
                 { href: '/identifier-nuisible', label: 'Identifier un nuisible' },
                 { href: '/faq', label: 'Questions fréquentes' },
               ].map((l) => (
-                <a key={l.href} href={l.href} className="font-bold underline underline-offset-4 decoration-white/20 hover:decoration-white text-white/70 hover:text-white">{l.label}</a>
+                <a key={l.href} href={l.href} className="k-lb">{l.label}</a>
               ))}
             </div>
             {ailleurs.length > 0 && (
@@ -143,10 +143,10 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
             <p className="text-white/60 text-sm mb-6">Conseils et retours de terrain de nos techniciens, utiles {a} comme partout en Île-de-France.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 text-left">
               {choix.map((x) => (
-                <a key={x.slug} href={`/blog/${x.slug}`} className="group rounded-xl p-4 hover:bg-white/[0.06]" style={card}>
+                <a key={x.slug} href={`/blog/${x.slug}`} className="group rounded-xl p-4 hover:bg-white/[0.06] cs-carte" >
                   <BookOpen className="w-4 h-4 mb-2" style={{ color: '#F0562A' }} />
                   <span className="block text-white font-bold text-sm leading-snug mb-1">{x.seoTitle}</span>
-                  <span className="text-xs font-bold inline-flex items-center gap-1" style={{ color: '#F0562A' }}>Lire l’article <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" /></span>
+                  <span className="k-xb" style={{ color: '#F0562A' }}>Lire l’article <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" /></span>
                 </a>
               ))}
             </div>

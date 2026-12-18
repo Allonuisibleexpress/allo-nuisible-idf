@@ -1,6 +1,6 @@
 // Accueil : « Nos interventions près de chez vous ». Liens vers les pages nuisible + ville des villes les plus proches
 // de Saint-Maurice : la page d'accueil, la plus forte du site, transmet son autorité aux pages locales.
-import { MapPin, ArrowRight } from 'lucide-react'
+import { MapPin, ArrowRight } from '@/components/icones'
 import { VILLES_PUNAISES } from '@/lib/villes-punaises'
 import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
 import { VILLES_SOURIS } from '@/lib/villes-souris'
@@ -32,7 +32,7 @@ export default function AccueilVilles({ nombre = 12 }: { nombre?: number }) {
   return (
     <section className="py-16 md:py-24 px-4" style={{ background: '#0b0b0b' }}>
       <div className="max-w-6xl mx-auto text-center">
-        <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Près de chez vous</p>
+        <p className="k-sur" style={{ color: '#F0562A' }}>Près de chez vous</p>
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4 leading-tight">
           Nos interventions <span style={{ color: '#F0562A' }}>dans votre ville</span>
         </h2>
@@ -41,7 +41,7 @@ export default function AccueilVilles({ nombre = 12 }: { nombre?: number }) {
         </p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
           {villes.map((s) => (
-            <div key={s} className="rounded-2xl p-5" style={card}>
+            <div key={s} className="rounded-2xl p-5 cs-carte" >
               <p className="flex items-center gap-2 text-white font-black text-lg mb-1">
                 <MapPin className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />{noms.get(s)}
                 <span className="text-white/60 text-sm font-bold">{codePostal(s)}</span>

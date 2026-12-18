@@ -3,7 +3,7 @@
 // doublons ; ne pas toucher aux titres, améliorer les sous-titres »). Même principe que components/UrgenceDeratisation.tsx :
 // chaque paragraphe en 3 versions choisies selon la ville, contenu propre à chaque nuisible. Prix et garanties = ceux des
 // pages prix (lib/prix-nuisibles). Pages centrées. Pas de tiret long.
-import { Siren, ShieldCheck, Clock, SprayCan } from 'lucide-react'
+import { Siren, ShieldCheck, Clock, SprayCan } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 
 export type FamilleUrgence = 'punaises' | 'cafards' | 'souris' | 'frelons' | 'fourmis' | 'puces' | 'acariens' | 'anthrenes' | 'chenilles'
@@ -159,7 +159,7 @@ export default function UrgenceNuisible({ famille, slug, a, cp, variante }: { fa
   return (
     <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
       <div className="max-w-4xl mx-auto text-center">
-        <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Urgence · Traitement · Élimination</p>
+        <p className="k-sur" style={{ color: '#F0562A' }}>Urgence · Traitement · Élimination</p>
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-6">{titre}</h2>
         <div className="space-y-4 text-white/75 leading-relaxed text-base md:text-lg">
           <p>{enrichi(p1)}</p>
@@ -168,11 +168,11 @@ export default function UrgenceNuisible({ famille, slug, a, cp, variante }: { fa
         </div>
         <ul className="grid sm:grid-cols-2 gap-4 mt-10 text-left list-none p-0 m-0">
           {points.map((p) => (
-            <li key={p.t} className="rounded-2xl p-5 flex gap-3" style={card}>
+            <li key={p.t} className="rounded-2xl p-5 flex gap-3 cs-carte" >
               <p.icon className="w-6 h-6 flex-shrink-0 mt-0.5" style={{ color: '#F0562A' }} aria-hidden="true" />
               <div>
                 <h3 className="text-white font-black mb-1">{p.t}</h3>
-                <p className="text-white/70 text-sm leading-relaxed">{enrichi(p.x)}</p>
+                <p className="k-p7">{enrichi(p.x)}</p>
               </div>
             </li>
           ))}

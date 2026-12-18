@@ -294,7 +294,7 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
                 <div key={l.slug} className="rounded-2xl p-5" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)' }}>
                   <p className="font-black text-white mb-1"><a href={`/tarifs/${l.slug}`} className="underline underline-offset-2">{l.nuisible}</a> : dès {l.notre} € <span className="text-white/60 font-semibold">{l.moyenne != null ? `(moyenne ${l.moyenne} €)` : '(pas de moyenne)'}</span></p>
                   <p className="text-xs font-bold mb-2" style={{ color: '#F0562A' }}>Compris : {l.inclus}</p>
-                  <p className="text-white/70 text-sm leading-relaxed">{l.pourquoi}</p>
+                  <p className="k-p7">{l.pourquoi}</p>
                 </div>
               ))}
             </div>

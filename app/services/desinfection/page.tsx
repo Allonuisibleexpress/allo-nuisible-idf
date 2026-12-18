@@ -5,6 +5,8 @@ import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
 import { METHODES_DESINFECTION, GUIDE_DESINFECTION } from '@/lib/contenu-services/exterieur'
 import ServicePageTemplate, { ServiceData } from '@/components/ServicePageTemplate'
+import { CONTENU_DESINFECTION } from '@/lib/contenu-nuisibles/desinfection'
+import { FAQ_PLUS_DESINFECTION, CHIFFRES_DESINFECTION, SOURCES_DESINFECTION, GUIDE_PLUS_DESINFECTION } from '@/lib/service-plus/desinfection'
 
 const data: ServiceData = {
   badge: 'Bactéries · Virus · Champignons · Moisissures · Attestation officielle',
@@ -26,11 +28,14 @@ const data: ServiceData = {
   process: [
     { title: 'Évaluation de la situation', text: 'Identification du type de contamination (post-infestation, post-sinistre, contamination bactérienne), de la surface à traiter et des contraintes spécifiques du lieu.' },
     { title: 'Préparation du local', text: 'Évacuation des personnes et animaux. Préparation du local selon le protocole (retrait des aliments, protection des surfaces sensibles). Nos techniciens vous guident étape par étape.' },
-    { title: 'Traitement désinfectant', text: 'Application par pulvérisation, nébulisation ou brumisation selon la configuration. Traitement de toutes les surfaces, de l\'air ambiant et des zones difficiles d\'accès.' },
+    { title: 'Traitement désinfectant', text: 'Nettoyage des souillures, puis désinfection de contact par pulvérisation ou essuyage, et nébulisation si la pièce compte beaucoup de recoins. Toutes les surfaces sont traitées, y compris les zones difficiles d\'accès.' },
     { title: 'Ventilation & attestation', text: 'Temps de contact respecté selon le produit. Ventilation du local. Fourniture de l\'attestation d\'intervention et du rapport de désinfection.' },
   ],
   methodes: METHODES_DESINFECTION,
-  guide: GUIDE_DESINFECTION,
+  contenu: CONTENU_DESINFECTION,
+  chiffres: CHIFFRES_DESINFECTION,
+  sources: SOURCES_DESINFECTION,
+  guide: { sections: [...GUIDE_DESINFECTION.sections, ...GUIDE_PLUS_DESINFECTION] },
   pricing: [
     {
       label: 'Logement',
@@ -42,19 +47,19 @@ const data: ServiceData = {
       label: 'T2 ou T3',
       price: 'Sur devis',
       description: 'Appartement de 2 à 3 pièces',
-      features: ['Désinfection intégrale', 'Traitement air + surfaces', 'Zones difficiles incluses', 'Rapport d\'intervention', 'Attestation officielle'],
+      features: ['Désinfection intégrale', 'Surfaces et recoins traités', 'Zones difficiles incluses', 'Rapport d\'intervention', 'Attestation officielle'],
       highlight: true,
     },
     {
       label: 'Local professionnel',
       price: 'Sur devis',
       description: 'Restaurant, crèche, EHPAD, hôtel',
-      features: ['Protocole sectoriel adapté', 'Produits HACCP conformes', 'Attestation réglementaire', 'Disponible hors horaires', 'Urgences 24h/24'],
+      features: ['Protocole sectoriel adapté', 'Produits adaptés au contact alimentaire', 'Attestation réglementaire', 'Disponible hors horaires', 'Urgences 7j/7'],
       cta: 'Devis urgent disponible',
     },
   ],
   related: { extra: maillageService('/services/desinfection') },
-  faq: FAQ_SERVICES['desinfection'],
+  faq: [...FAQ_SERVICES['desinfection'], ...FAQ_PLUS_DESINFECTION],
   ctaTitle: 'Besoin d\'une désinfection ?\nContactez-nous maintenant.',
 }
 

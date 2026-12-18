@@ -1,6 +1,6 @@
 // Liens et boutons WhatsApp répétés sur toutes les pages (20/11/2026, demande de l'utilisateur : « autant que lui »).
 // Message prérempli pour que le client n'ait plus qu'à joindre sa photo.
-import { MessageCircle } from 'lucide-react'
+import { MessageCircle } from '@/components/icones'
 
 export const NUMERO_WA = '33768077219'
 export const lienWa = (sujet?: string) =>

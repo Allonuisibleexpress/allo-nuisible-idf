@@ -29,7 +29,7 @@ export default function PoleSaintMaurice({ slug, famille , sobre = false }: { sl
             <h3 className="text-lg font-black text-white mb-3">{ici.km === 0 ? 'À Saint-Maurice' : `À ${ici.nom}`}</h3>
             <div className="flex flex-wrap justify-center gap-2">
               {autresServices.map((f) => (
-                <a key={f} href={lienPole(f, ici.slug)} className="rounded-full px-4 py-2 text-sm font-semibold text-white/85 hover:text-white transition-colors"
+                <a key={f} href={lienPole(f, ici.slug)} className="k-pl2"
                   style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.12)' }}>
                   {FAMILLES[f]}{f === 'zones' ? '' : ` à ${ici.nom}`}
                 </a>
@@ -42,7 +42,7 @@ export default function PoleSaintMaurice({ slug, famille , sobre = false }: { sl
             <h3 className="text-lg font-black text-white mb-3">{quoi} dans les villes voisines</h3>
             <div className="flex flex-wrap justify-center gap-2">
               {parNom(voisines).map((v) => (
-                <a key={v.slug} href={lienPole(famille, v.slug)} className="rounded-full px-4 py-2 text-sm font-semibold hover:text-white transition-colors"
+                <a key={v.slug} href={lienPole(famille, v.slug)} className="k-pl1"
                   style={{ background: 'rgba(232,68,26,0.08)', border: '1px solid rgba(232,68,26,0.3)', color: '#f3c2b3' }}>
                   {famille === 'zones' || sobre ? v.nom : `${FAMILLES[famille]} à ${v.nom}`}{v.km > 0 ? ` (${km(v.km)} km)` : ''}
                 </a>

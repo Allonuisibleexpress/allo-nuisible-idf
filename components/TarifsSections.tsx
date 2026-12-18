@@ -148,7 +148,7 @@ export function DetailParNuisible({ fiches }: { fiches: FicheTarif[] }) {
                   {f.tiers.map((t) => (
                     <tr key={t.label} style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
                       <th scope="row" className="py-3 pr-3 text-white font-bold">{t.label}</th>
-                      <td className="py-3 pr-3 whitespace-nowrap">{t.price ? <><span className="text-white/60 text-xs">dès </span><span className="font-black text-xl" style={{ color: OR }}>{t.price} €</span></> : <span className="text-white font-bold">Sur devis</span>}</td>
+                      <td className="py-3 pr-3 whitespace-nowrap">{t.price ? <><span className="text-white/60 text-xs">dès </span><span className="font-black text-xl" style={{ color: OR }}>{t.price} €</span></> : <span className="k-tb">Sur devis</span>}</td>
                       <td className="py-3 text-white/65">{t.details}</td>
                     </tr>
                   ))}
@@ -277,7 +277,7 @@ export function DevisEtDroits() {
           {ARNAQUES.map((a, k) => (
             <li key={a.t} className="rounded-2xl p-5" style={carte}>
               <p className="flex gap-2 font-black text-white mb-2"><AlertTriangle className="w-5 h-5 flex-shrink-0" style={{ color: OR }} aria-hidden="true" />{k + 1}. {a.t}</p>
-              <p className="text-white/70 text-sm leading-relaxed">{a.d}</p>
+              <p className="k-p7">{a.d}</p>
             </li>
           ))}
         </ol>
@@ -313,7 +313,7 @@ export function InsectesInutiles() {
           {INUTILES.map((x) => (
             <li key={x.n} className="rounded-2xl p-5" style={carte}>
               <p className="font-black text-white mb-1">{x.href ? <a href={x.href} className={lien}>{x.n}</a> : x.n}</p>
-              <p className="text-white/70 text-sm leading-relaxed">{x.d}</p>
+              <p className="k-p7">{x.d}</p>
             </li>
           ))}
         </ul>

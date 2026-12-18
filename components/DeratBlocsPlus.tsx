@@ -1,12 +1,12 @@
 // Sections écrites ville par ville pour les pages dératisation (07/12/2026, demande de l'utilisateur : contenu original,
 // plus de mots que les concurrents, rien de recopié d'une ville à l'autre). Les textes viennent de lib/blocs-deratisation/<ville>.json.
 // Pages centrées, pas de tiret long, orange #F0562A sur fond sombre.
-import { CalendarDays, AlertTriangle, ShieldCheck } from 'lucide-react'
+import { CalendarDays, AlertTriangle, ShieldCheck } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 import type { BlocsDerat } from '@/lib/blocs-deratisation/types'
 
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
-const surtitre = (t: string) => <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>{t}</p>
+const surtitre = (t: string) => <p className="k-sur" style={{ color: '#F0562A' }}>{t}</p>
 
 export function DeratPourquoi({ b }: { b: BlocsDerat }) {
   return (
@@ -31,7 +31,7 @@ function Cartes({ fond, sur, bloc, icone: Icone, colonnes }: { fond: string; sur
         <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{enrichi(bloc.intro)}</p>
         <div className={`grid gap-5 text-left ${colonnes}`}>
           {bloc.items.map((i) => (
-            <article key={i.t} className="rounded-2xl p-5 md:p-6" style={card}>
+            <article key={i.t} className="rounded-2xl p-5 md:p-6 cs-carte" >
               <h3 className="flex items-start gap-2 text-white font-black text-lg mb-2"><Icone className="w-5 h-5 mt-0.5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" />{i.t}</h3>
               <p className="text-white/75 leading-relaxed text-sm md:text-base">{enrichi(i.x)}</p>
             </article>

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Phone, ArrowRight } from 'lucide-react'
+import { Phone, ArrowRight } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import { PestIcon, type PestKey } from '@/components/PestIcons'

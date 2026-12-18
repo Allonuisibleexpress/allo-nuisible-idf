@@ -3,7 +3,7 @@
 const ACCENT = '#E8441A'
 export function enrichi(t: string) {
   return t.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g).map((m, i) => {
-    if (m.startsWith('**')) return <strong key={i} className="text-white font-bold">{m.slice(2, -2)}</strong>
+    if (m.startsWith('**')) return <strong key={i} className="k-tb">{m.slice(2, -2)}</strong>
     const l = m.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
     if (l) return l[2].startsWith('http')
       ? <a key={i} href={l[2]} target="_blank" rel="noopener" className="font-bold underline" style={{ color: '#F0562A' }}>{l[1]}</a>

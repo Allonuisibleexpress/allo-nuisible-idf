@@ -1,7 +1,7 @@
 // Bloc de liens vers les pages punaises de lit phares du 92 (11/12/2026, demande de l'utilisateur : « un maximum de liens vers
 // mes pages punaises de lit dans le 92, surtout Boulogne-Billancourt, les villes les plus riches et les plus peuplées, et un bon
 // maillage autour de La Défense »). Affiché sur les pages du 92 des autres nuisibles et sur les pages département du 92.
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight } from '@/components/icones'
 import { VILLES_PUNAISES } from '@/lib/villes-punaises'
 import { BOULOGNE, AUTOUR_DEFENSE, GRANDES_92, PHARES_92 } from '@/lib/phares-92'
 import { CRETEIL, BORDS_MARNE_94, GRANDES_94, PHARES_94 } from '@/lib/phares-94'

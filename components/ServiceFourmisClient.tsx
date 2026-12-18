@@ -16,6 +16,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import { MethodesDetaillees, GuideDetaille } from '@/components/MethodesService'
 import { METHODES_FOURMIS, GUIDE_FOURMIS } from '@/lib/contenu-services/fourmis-frelons'
+import { FAQ_PLUS_FOURMIS } from '@/lib/service-plus/fourmis'
 
 const PHONE = '07 68 07 72 19'
 const PHONE_HREF = 'tel:+33768077219'
@@ -47,13 +48,13 @@ function FAQItem({ q, a }: { q: string; a: string }) {
 /* ── Page ── */
 const FAQ_FOURMIS = [
                 { q: 'Pourquoi les fourmis reviennent-elles après un spray ?', a: "Le spray ne tue que les ouvrières visibles. La reine, en sécurité dans le nid, continue de pondre et la colonie se reconstitue. Seul le gel appât professionnel «effet domino» atteint la reine via les ouvrières elles-mêmes." },
-                { q: 'La fourmi pharaon est-elle dangereuse ?', a: "Oui, particulièrement en milieu hospitalier et pour les personnes immunodéprimées : elle peut transporter des bactéries pathogènes. En appartement, elle s'installe derrière les plinthes et dans les circuits électriques. Un pulvérisateur classique aggrave la situation en dispersant la colonie." },
-                { q: 'Combien de temps dure l\'effet du traitement ?', a: "Le gel appât agit sous 48–72h sur les fourmis visibles et sous 2–3 semaines sur la colonie entière. La barrière rémanente protège pendant 2 à 3 mois. En cas de réapparition dans l'année, nous revenons gratuitement." },
-                { q: 'Le traitement est-il dangereux pour mes enfants et animaux ?', a: "Non. Nos produits sont homologués et appliqués en très petites quantités aux endroits ciblés, hors de portée des enfants et animaux. Nous indiquons un délai de précaution de 1 à 2h après application, le temps que le gel sèche." },
-                { q: 'Quelle différence entre fourmis charpentières et termites ?', a: "Les fourmis charpentières creusent le bois pour nidifier mais ne le mangent pas (contrairement aux termites). Vous trouverez de la sciure fine (frass) sous les zones touchées. Le traitement est différent : injection en galeries + insecticide de contact. Si vous avez un doute, appelez pour une inspection." },
-                { q: 'Intervenez-vous le week-end et en soirée ?', a: "Oui, 7j/7 y compris week-ends et jours fériés. Nos techniciens peuvent intervenir le jour même partout en Île-de-France. Appelez le 07 68 07 72 19 pour un créneau rapide." },
+                { q: 'La fourmi pharaon est-elle dangereuse ?', a: "Elle pose surtout un problème d'hygiène, pris très au sérieux en milieu de soins : selon une enquête de 1984 citée par Wikipédia, un hôpital sur dix en Angleterre en était infesté. En appartement, elle s'installe derrière les plinthes, dans les vides des cloisons et des meubles (université de Californie, UC IPM). Un pulvérisateur classique aggrave la situation : la colonie se divise et forme de nouveaux nids." },
+                { q: 'Combien de temps faut-il pour se débarrasser des fourmis ?', a: "Le résultat est en général visible sous 48 h sur les fourmis qui circulent. L'élimination complète d'une grosse colonie demande plus de temps : le programme UC IPM de l'université de Californie indique 5 à 10 jours pour voir nettement moins de fourmis avec un appât, et plusieurs semaines pour la colonie entière. En cas de réapparition dans l'année, nous revenons gratuitement." },
+                { q: 'Quelles précautions avec des enfants et des animaux pendant le traitement ?', a: "Nos produits sont des biocides autorisés, utilisés par des techniciens titulaires du Certibiocide selon l'étiquette. Le gel appât est déposé en très petites quantités, à des endroits ciblés hors de portée des enfants et des animaux (derrière les plinthes, sous les meubles, dans les gaines). Le technicien vous indique le délai à respecter avant de laisser enfants et animaux accéder aux zones traitées, et les consignes à suivre ensuite." },
+                { q: 'Quelle différence entre fourmis charpentières et termites ?', a: "Les fourmis charpentières creusent le bois pour nidifier mais ne le mangent pas (contrairement aux termites). Vous trouverez de la sciure fine (frass) sous les zones touchées. Le traitement est différent : injection dans les galeries et traitement des pistes. Si vous avez un doute, appelez pour une inspection." },
+                { q: 'Intervenez-vous le week-end et en soirée ?', a: "Oui, 7j/7 y compris week-ends et jours fériés. Nous intervenons partout en Île-de-France, souvent le jour même. Appelez le 07 68 07 72 19 pour un créneau rapide." },
 ]
-const FAQ_FOURMIS_TOUT = [...FAQ_FOURMIS, ...SAISONS_FAQ.fourmis]
+const FAQ_FOURMIS_TOUT = [...FAQ_FOURMIS, ...SAISONS_FAQ.fourmis, ...FAQ_PLUS_FOURMIS]
 const SCHEMA_FOURMIS = schemaService({
   heroTitle: 'Traitement des fourmis', heroHighlight: 'en Île-de-France', badge: 'Traitement des fourmis',
   heroDescription: 'Gel appât professionnel qui atteint la reine, traitement du nid, injection dans le bois pour les fourmis charpentières. Dès 120 € TTC, garantie 1 an.',
@@ -66,7 +67,7 @@ const SCHEMA_FOURMIS = schemaService({
   ],
 }, '/services/fourmis', FAQ_FOURMIS_TOUT)
 
-export default function FourmisPage({ secteur, apres }: { secteur?: Secteur; apres?: React.ReactNode }) {
+export default function FourmisPage({ secteur, apres, contenu, avantFaq, apresFaq }: { secteur?: Secteur; apres?: React.ReactNode; contenu?: React.ReactNode; avantFaq?: React.ReactNode; apresFaq?: React.ReactNode }) {
   const [modalOpen, setModalOpen] = useState(false)
   const [floatVisible, setFloatVisible] = useState(false)
 
@@ -306,10 +307,10 @@ export default function FourmisPage({ secteur, apres }: { secteur?: Secteur; apr
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
               {[
-                { name: 'Fourmi noire des jardins', latin: 'Lasius niger', danger: '●● Modéré', color: '#888', signs: ['Pistes continues vers la cuisine', 'Nid sous dalles ou au pied des murs', 'Attirées par sucre et miettes'], traitement: 'Gel appât + barrière rémanente', saison: 'Mars – Octobre' },
-                { name: 'Fourmi charpentière', latin: 'Camponotus sp.', danger: '●●● Élevé', color: '#F0562A', signs: ['Sciure fine (frass) près des bois', 'Galeries dans charpente / parquet', 'Grandes fourmis noires (8–15 mm)'], traitement: 'Injection en galeries + insecticide', saison: 'Avril – Septembre', alert: true },
-                { name: 'Fourmi pharaon', latin: 'Monomorium pharaonis', danger: '●●● Critique', color: '#C00000', signs: ['Très petite (1,5–2 mm), jaune pâle', 'Nids multiples derrière plinthes', "Présente toute l'année en appartement"], traitement: 'Gel appât exclusivement', saison: "Toute l'année", alert: true },
-                { name: 'Fourmi de feu', latin: 'Solenopsis invicta', danger: '●●●● Urgent', color: '#BE0800', signs: ['Piqûres douloureuses, pustules blanches', 'Monticules de terre dans jardins', 'Espèce invasive signalée en IDF'], traitement: 'Protocole renforcé · signalement DDPP', saison: 'Printemps – Été', alert: true },
+                { name: 'Fourmi noire des jardins', latin: 'Lasius niger', danger: '●● Modéré', color: '#888', signs: ['Pistes continues vers la cuisine', 'Nid sous dalles ou au pied des murs', 'Attirées par sucre et miettes'], traitement: 'Gel appât + barrière rémanente', saison: 'De mars à octobre' },
+                { name: 'Fourmi charpentière', latin: 'Camponotus sp.', danger: '●●● Élevé', color: '#F0562A', signs: ['Sciure fine (frass) près des bois', 'Galeries dans charpente / parquet', 'Grandes fourmis noires (7 à 15 mm)'], traitement: 'Injection en galeries + insecticide', saison: 'D’avril à septembre', alert: true },
+                { name: 'Fourmi pharaon', latin: 'Monomorium pharaonis', danger: '●●● Critique', color: '#C00000', signs: ['Très petite (1,5 à 2 mm), jaune pâle', 'Nids multiples derrière plinthes', "Présente toute l'année en appartement"], traitement: 'Gel appât exclusivement', saison: "Toute l'année", alert: true },
+                { name: 'Fourmi des pavés', latin: 'Tetramorium sp.', danger: '●● Modéré', color: '#888', signs: ['Petite fourmi brun foncé (3 mm au plus)', 'Nid sous les dalles et les pavés', 'Pistes le long des joints'], traitement: 'Gel appât + traitement du nid', saison: 'Printemps et été' },
               ].map((ant) => (
                 <div key={ant.name} className="rounded-2xl p-6 flex flex-col gap-4" style={{ background: ant.alert ? 'rgba(232,68,26,0.07)' : 'rgba(255,255,255,0.04)', border: ant.alert ? '1px solid rgba(232,68,26,0.25)' : '1px solid rgba(255,255,255,0.08)' }}>
                   <div>
@@ -384,6 +385,8 @@ export default function FourmisPage({ secteur, apres }: { secteur?: Secteur; apr
 
         <MethodesDetaillees bloc={METHODES_FOURMIS} />
 
+        {contenu}
+
         {/* ══════════════════ LOCALISATION ══════════════════ */}
 
         <section className="reveal py-14 md:py-20 px-4 md:px-6" style={{ background: '#080808' }}>
@@ -424,7 +427,7 @@ export default function FourmisPage({ secteur, apres }: { secteur?: Secteur; apr
             <div className="grid md:grid-cols-2 gap-4 mb-8">
               <div className="relative rounded-xl p-5 overflow-hidden" style={{ background: 'rgba(34,197,94,0.07)', border: '1px solid rgba(34,197,94,0.2)' }}>
                 <div className="absolute top-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg,transparent,rgba(34,197,94,0.65),transparent)' }} />
-                <p className="font-bold text-white text-sm mb-2">Printemps (mars–juin) : idéal</p>
+                <p className="font-bold text-white text-sm mb-2">Printemps (mars à juin) : idéal</p>
                 <p style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.8125rem', lineHeight: 1.65 }}>
                   Reprise d&apos;activité après l&apos;hiver. Les colonies sont encore petites.{' '}
                   <strong style={{ color: 'rgba(255,255,255,0.8)' }}>C&apos;est le meilleur moment pour traiter avant l&apos;explosion estivale.</strong>
@@ -432,10 +435,10 @@ export default function FourmisPage({ secteur, apres }: { secteur?: Secteur; apr
               </div>
               <div className="relative rounded-xl p-5 overflow-hidden" style={{ background: 'rgba(251,146,60,0.07)', border: '1px solid rgba(251,146,60,0.2)' }}>
                 <div className="absolute top-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg,transparent,rgba(251,146,60,0.8),transparent)' }} />
-                <p className="font-bold text-white text-sm mb-2">Été (juin–septembre) : urgent</p>
+                <p className="font-bold text-white text-sm mb-2">Été (juin à septembre) : urgent</p>
                 <p style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.8125rem', lineHeight: 1.65 }}>
                   Activité maximale. Invasions massives dans cuisines et garde-mangers.{' '}
-                  <strong style={{ color: 'rgba(255,255,255,0.8)' }}>Appelez immédiatement, chaque jour = centaines de nouvelles fourmis.</strong>
+                  <strong style={{ color: 'rgba(255,255,255,0.8)' }}>Appelez sans attendre : en pleine saison, la colonie grossit chaque semaine.</strong>
                 </p>
               </div>
             </div>
@@ -444,17 +447,21 @@ export default function FourmisPage({ secteur, apres }: { secteur?: Secteur; apr
 
         <GuideDetaille guide={GUIDE_FOURMIS} fond="#0a0a0a" />
 
+        {avantFaq}
+
         {/* ══════════════════ FAQ ══════════════════ */}
 
         <section className="reveal py-12 lg:py-16" style={{ background: '#0d0d0d' }}>
           <div className="max-w-3xl mx-auto px-4">
             <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: '#F0562A', letterSpacing: '.1em' }}>FAQ</p>
-            <h2 className="text-2xl font-black text-white mb-8">Questions fréquentes</h2>
+            <h2 className="text-2xl font-black text-white mb-8">Traitement des fourmis : vos 20 questions, nos réponses</h2>
             <div className="space-y-3">
               {FAQ_FOURMIS_TOUT.map(({ q, a }) => <FAQItem key={q} q={q} a={a} />)}
             </div>
           </div>
         </section>
+
+        {apresFaq}
 
         {/* ══════════════════ CTA FOOTER ══════════════════ */}
         <section className="reveal relative py-14 px-4 sm:px-6 overflow-hidden" style={{ background: ACCENT }}>

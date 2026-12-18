@@ -1,6 +1,6 @@
 // FAQ principale (/faq) : toutes les questions fréquentes du site, avec données structurées FAQPage.
 import { SignaturePage } from '@/components/DatesPage'
-import { Phone, Camera, HelpCircle } from 'lucide-react'
+import { Phone, Camera, HelpCircle } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'

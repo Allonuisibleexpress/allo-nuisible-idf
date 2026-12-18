@@ -6,7 +6,7 @@ import { SAISONS_FAQ } from '@/lib/saisons-faq'
 import { REPERES } from '@/lib/reperes-villes'
 import { MAIRIES } from '@/lib/mairies'
 import { notFound } from 'next/navigation'
-import { Phone, ArrowRight, MapPin, Check } from 'lucide-react'
+import { Phone, ArrowRight, MapPin, Check } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import { PestIcon, type PestKey } from '@/components/PestIcons'
@@ -142,7 +142,7 @@ export default function CommunePage({ params }: { params: Params }) {
                     {pagesVilleListe.map((l) => (
                       <a key={l.href} href={l.href} className="group flex items-center justify-between gap-3 rounded-xl px-5 py-4 hover:bg-white/[0.06]" style={{ background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }}>
                         <span><span className="block text-white font-bold">{l.label}</span><span className="block text-sm" style={{ color: '#F0562A' }}>{l.sous}</span></span>
-                        <ArrowRight className="w-4 h-4 text-white/60 group-hover:translate-x-0.5 transition-transform" />
+                        <ArrowRight className="k-fl" />
                       </a>
                     ))}
                   </div>

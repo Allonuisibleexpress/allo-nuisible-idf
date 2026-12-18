@@ -14,7 +14,7 @@ export type Protocole = {
 }
 
 function g(t: string) {
-  return t.split(/(\*\*[^*]+\*\*)/g).map((m, i) => (m.startsWith('**') ? <strong key={i} className="text-white font-bold">{m.slice(2, -2)}</strong> : m))
+  return t.split(/(\*\*[^*]+\*\*)/g).map((m, i) => (m.startsWith('**') ? <strong key={i} className="k-tb">{m.slice(2, -2)}</strong> : m))
 }
 
 export default function ProtocoleCondense({ p, a }: { p: Protocole; a: string }) {
@@ -26,7 +26,7 @@ export default function ProtocoleCondense({ p, a }: { p: Protocole; a: string })
         <p className="text-white/60 mb-8 max-w-3xl mx-auto text-center leading-relaxed">{g(r(p.intro))}</p>
         <ol className="space-y-4">
           {p.etapes.map((e, i) => (
-            <li key={e.titre} className="rounded-2xl p-5 md:p-6" style={card}>
+            <li key={e.titre} className="rounded-2xl p-5 md:p-6 cs-carte" >
               <div className={e.lien?.photo ? 'grid md:grid-cols-[minmax(0,1fr)_220px] gap-5 items-start' : ''}>
                 <div className="flex gap-4">
                   <span className="flex-shrink-0 w-9 h-9 rounded-full flex items-center justify-center font-black text-white" style={{ background: ACCENT }}>{i + 1}</span>
@@ -37,7 +37,7 @@ export default function ProtocoleCondense({ p, a }: { p: Protocole; a: string })
                   </div>
                 </div>
                 {e.lien?.photo && (
-                  <a href={e.lien.href} className="block rounded-xl overflow-hidden group" style={card}>
+                  <a href={e.lien.href} className="block rounded-xl overflow-hidden group cs-carte" >
                     <div className="relative w-full h-36">
                       <NextImage src={PHOTOS_CHANTIERS[e.lien.photo].src} alt={PHOTOS_CHANTIERS[e.lien.photo].alt} fill sizes="220px" style={{ objectFit: 'cover', objectPosition: (PHOTOS_CHANTIERS[e.lien.photo] as PhotoChantier).cadrage }} />
                     </div>

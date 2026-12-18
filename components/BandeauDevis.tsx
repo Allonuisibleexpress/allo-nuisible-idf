@@ -1,6 +1,6 @@
 // Bandeau « Devis gratuit » des pages ville (demande de l'utilisateur, 08/11/2026 : faire ressortir « devis gratuit »
 // avec le mot-clé du service). Formulations en rotation d'une ville à l'autre pour éviter le texte identique.
-import { Phone } from 'lucide-react'
+import { Phone } from '@/components/icones'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import { prixHref, PRIX_LABELS, prixSlug } from '@/lib/prix-liens'
 

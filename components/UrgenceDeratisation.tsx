@@ -3,7 +3,7 @@
 // Chaque paragraphe existe en 3 versions, choisies selon la ville (même principe que lib/faq-longue-traine.ts), pour éviter
 // le texte identique d'une page à l'autre. Faits déjà publiés et sourcés (Ville de Paris : reproduction dès 8 semaines).
 // Pages centrées (règle du site). Pas de tiret long.
-import { Siren, ShieldCheck, Clock, SprayCan } from 'lucide-react'
+import { Siren, ShieldCheck, Clock, SprayCan } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 
 const h = (s: string) => s.split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7)
@@ -52,7 +52,7 @@ export default function UrgenceDeratisation({ slug, a, cp, perso }: P) {
   return (
     <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>
       <div className="max-w-4xl mx-auto text-center">
-        <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>Urgence · Traitement · Élimination</p>
+        <p className="k-sur" style={{ color: '#F0562A' }}>Urgence · Traitement · Élimination</p>
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-6">{perso?.titre ?? maj(titre)}</h2>
         <div className="space-y-4 text-white/75 leading-relaxed text-base md:text-lg">
           {perso ? perso.paras.map((x) => <p key={x.slice(0, 30)}>{enrichi(x)}</p>) : (
@@ -65,11 +65,11 @@ export default function UrgenceDeratisation({ slug, a, cp, perso }: P) {
         </div>
         <ul className="grid sm:grid-cols-2 gap-4 mt-10 text-left list-none p-0 m-0">
           {points.map((p) => (
-            <li key={p.t} className="rounded-2xl p-5 flex gap-3" style={card}>
+            <li key={p.t} className="rounded-2xl p-5 flex gap-3 cs-carte" >
               <p.icon className="w-6 h-6 flex-shrink-0 mt-0.5" style={{ color: '#F0562A' }} aria-hidden="true" />
               <div>
                 <h3 className="text-white font-black mb-1">{p.t}</h3>
-                <p className="text-white/70 text-sm leading-relaxed">{enrichi(p.x)}</p>
+                <p className="k-p7">{enrichi(p.x)}</p>
               </div>
             </li>
           ))}

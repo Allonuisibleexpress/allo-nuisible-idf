@@ -5,7 +5,7 @@
 // selon la ville pour éviter le texte identique ; données locales (distance, quartiers, code postal) injectées.
 // Photos : vraies photos de chantier (bannière Allo Nuisible IDF) en rotation, photos libres seulement à défaut.
 // Pas de tiret long, pas de chiffre inventé, jamais « naturel / non toxique / sans danger ».
-import { Check, X as Croix, ListChecks } from 'lucide-react'
+import { Check, X as Croix, ListChecks } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 import type { RefonteDerat } from '@/lib/refonte-deratisation'
 import type { BlocsDerat } from '@/lib/blocs-deratisation/types'
@@ -14,7 +14,7 @@ import { REPERES } from '@/lib/reperes-villes'
 import { NOTE_GOOGLE, FICHE_GOOGLE_URL } from '@/lib/avis-google'
 
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
-const surtitre = (t: string) => <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>{t}</p>
+const surtitre = (t: string) => <p className="k-sur" style={{ color: '#F0562A' }}>{t}</p>
 const h = (s: string) => s.split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 11)
 const IPM = { credit: 'NY State IPM Program, Cornell University', licence: 'CC BY 2.0', base: 'https://commons.wikimedia.org/wiki/File:' }
 
@@ -63,7 +63,7 @@ export function RefonteEssentiel({ r, slug, nom, a, cp, de, b }: Ctx) {
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-8">L’essentiel pour se débarrasser des rats {a} : 7 points clés</h2>
         <ol className="space-y-3 text-left list-none p-0 m-0">
           {points.map((p, i) => (
-            <li key={i} className="flex items-start gap-3 rounded-xl p-4" style={card}>
+            <li key={i} className="flex items-start gap-3 rounded-xl p-4 cs-carte" >
               <span className="inline-flex items-center justify-center w-7 h-7 rounded-full font-black text-white text-sm flex-shrink-0" style={{ background: '#B8330D' }}>{i + 1}</span>
               <span className="text-white/80 leading-relaxed">{enrichi(p)}</span>
             </li>
@@ -112,7 +112,7 @@ export function RefonteSignes({ slug, a, b }: Ctx) {
         <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{enrichi(b?.signes.intro ?? 'Repérer tôt la présence de rongeurs permet un traitement plus court. Voici ce que nous cherchons en premier lors du diagnostic. Un doute ? Envoyez une photo, nous identifions gratuitement : voir aussi [rat ou souris : comment reconnaître](/blog/rat-ou-souris-comment-reconnaitre).')}</p>
         <div className="grid md:grid-cols-2 gap-5 text-left">
           {signes.map((s, i) => (
-            <article key={s.t} className="rounded-2xl p-5 md:p-6" style={card}>
+            <article key={s.t} className="rounded-2xl p-5 md:p-6 cs-carte" >
               {s.img && <Figure img={s.img} />}
               <h3 className="text-white font-black text-lg mb-2">{b?.signes.items[i]?.t ?? s.t}</h3>
               <p className="text-white/75 leading-relaxed text-sm md:text-base">{b?.signes.items[i] ? enrichi(b.signes.items[i].x) : s.x[k]}</p>
@@ -144,7 +144,7 @@ export function RefonteSoiMeme({ slug, a, nom, de, b }: Ctx) {
         {surtitre('Faire le bon choix')}
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-4">Dératiser soi-même ou faire appel à un dératiseur {a} ?</h2>
         <p className="text-white/75 max-w-3xl mx-auto leading-relaxed mb-8">{b ? enrichi(b.soiMeme.intro) : intro}</p>
-        <div className="overflow-x-auto rounded-2xl mb-10" style={card}>
+        <div className="overflow-x-auto rounded-2xl mb-10 cs-carte" >
           <table className="w-full text-left text-sm md:text-base">
             <caption className="sr-only">Comparatif : dératiser soi-même ou appeler un dératiseur professionnel</caption>
             <thead><tr className="text-white"><th scope="col" className="p-4 font-black">Critère</th><th scope="col" className="p-4 font-black">Seul</th><th scope="col" className="p-4 font-black" style={{ color: '#F0562A' }}>Avec un dératiseur</th></tr></thead>
@@ -160,7 +160,7 @@ export function RefonteSoiMeme({ slug, a, nom, de, b }: Ctx) {
           </table>
         </div>
         <div className="grid md:grid-cols-2 gap-5 text-left">
-          <div className="rounded-2xl p-6" style={card}>
+          <div className="rounded-2xl p-6 cs-carte" >
             <Figure img={{ src: '/identifier/rebouchage-acces-rongeurs.jpg', alt: 'Passages de câbles rebouchés avec de la laine métallique contre les rongeurs', legende: 'Rebouchage d’un passage de câbles avec de la laine métallique : le geste qui empêche le retour.', credit: IPM.credit, licence: IPM.licence, page: IPM.base + 'Rodent_Exclusion_(10069529336).jpg' }} />
             <h3 className="text-white font-black text-lg mb-2">Ce que vous pouvez faire vous-même</h3>
             <ul className="space-y-2 text-white/75 text-sm leading-relaxed list-none p-0 m-0">
@@ -169,7 +169,7 @@ export function RefonteSoiMeme({ slug, a, nom, de, b }: Ctx) {
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl p-6" style={card}>
+          <div className="rounded-2xl p-6 cs-carte" >
             <Figure img={reel(pick(slug, 'piege', ['ratPiege', 'ratPlaque', 'rongeursGlu'] as PhotoKey[]))} />
             <h3 className="text-white font-black text-lg mb-2">Quand appeler un dératiseur sans attendre</h3>
             <p className="text-white/75 text-sm leading-relaxed">{enrichi(b ? b.soiMeme.quand : k
@@ -223,7 +223,7 @@ export function RefonteLieux({ r, slug, a, nom, le, b }: Ctx) {
         <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{b ? enrichi(b.lieux.intro) : k ? `On ne traite pas une cave d’immeuble comme un pavillon avec jardin. Voici comment nous adaptons notre intervention ${a}, selon votre situation.` : `Le bon dispositif dépend du lieu, des personnes présentes et des animaux. Voici nos réponses, cas par cas, pour ${le ?? nom}.`}</p>
         <div className="grid md:grid-cols-2 gap-5 text-left">
           {lieux.map((l, i) => (
-            <article key={l.t} className="rounded-2xl p-5 md:p-6" style={card}>
+            <article key={l.t} className="rounded-2xl p-5 md:p-6 cs-carte" >
               {l.img && <Figure img={l.img} />}
               <h3 className="flex items-start gap-2 text-white font-black text-lg mb-2"><ListChecks className="w-5 h-5 mt-0.5 flex-shrink-0" style={{ color: '#F0562A' }} aria-hidden="true" />{b?.lieux.items[i]?.t ?? l.t}</h3>
               <p className="text-white/75 leading-relaxed text-sm md:text-base">{enrichi(b?.lieux.items[i]?.x ?? l.x[k])}</p>

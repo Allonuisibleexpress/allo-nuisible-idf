@@ -84,7 +84,7 @@ export default function NosNuisibles() {
 
         {/* Header */}
         <div className="mb-12">
-          <p className="text-xs font-black uppercase tracking-[.15em] mb-3" style={{ color: '#F0562A' }}>
+          <p className="k-sur" style={{ color: '#F0562A' }}>
             Nos interventions
           </p>
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">

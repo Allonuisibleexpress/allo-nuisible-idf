@@ -16,11 +16,11 @@ export default function FaqBloc({ titre, intro, items, fond = '#111', schema = t
         {intro && <p className="text-white/55 text-center mb-8">{intro}</p>}
         <div className={`space-y-3 ${intro ? '' : 'mt-8'}`}>
           {items.map((f, i, liste) => (
-            <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
-              <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">
-                {f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
+            <details key={f.q} className="k-fd group" >
+              <summary className="k-fq">
+                {f.q}<span className="k-fx">+</span>
               </summary>
-              <p className="text-white/65 text-sm leading-relaxed mt-3">{f.a}</p>
+              <p className="k-fr">{f.a}</p>
               <FaqLien wa={i === liste.length - 1} q={f.q} a={f.a} ctx={{ page, ...ctx }} />
             </details>
           ))}

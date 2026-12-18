@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 // Choix rapide en haut de la page « Écologique » (13/11/2026, demande de l'utilisateur) :
 // le client choisit son problème (rongeurs, punaises de lit, autre nuisible) et arrive sur la bonne page.
-import { ArrowRight, Leaf } from 'lucide-react'
+import { ArrowRight, Leaf } from '@/components/icones'
 import { Filigrane } from '@/components/MediasChantier'
 
 const VERT = '#3FB27F'
