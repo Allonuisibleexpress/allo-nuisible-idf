@@ -3,6 +3,7 @@ import DepartementServicePage, { metaDep } from '@/components/DepartementService
 import { DEP_SLUGS, estDep } from '@/lib/departements-services'
 import VilleServicePage, { metaVille } from '@/components/VilleServicePage'
 import { VILLES_CAFARDS, CONFIG_CAFARDS, getVilleCafards } from '@/lib/villes-cafards'
+import { refonteCafards } from '@/lib/refonte-cafards'
 
 export const dynamicParams = false
 
@@ -21,5 +22,5 @@ export default function CafardsVillePage({ params }: { params: { ville: string }
   if (estDep(params.ville)) return <DepartementServicePage s="cafards" d={params.ville} />
   const v = getVilleCafards(params.ville)
   if (!v) notFound()
-  return <VilleServicePage v={v} villes={VILLES_CAFARDS} c={CONFIG_CAFARDS} />
+  return <VilleServicePage v={v} villes={VILLES_CAFARDS} c={CONFIG_CAFARDS} r={refonteCafards(v.slug)} />
 }

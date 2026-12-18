@@ -17,6 +17,7 @@ export type RefontePun = {
   cas: { titre: string; cas: { t: string; x: string }[] } // « Exterminateur de punaises de lit à … : les cas les plus courants »
   quiPaie: { titre: string; paras: string[] }
   local?: { titre: string; paras: string[] } // partie 100 % locale (transports, lieux de passage, logement)
+  especes?: { titre: string; intro: string; items: { nom: string; texte: string; photo: PhotoVille }[] } // 18/12/2026 : cafards, reconnaître l'insecte en photos (components/RefonteCafards.tsx)
   faq: { q: string; a: string }[]
   faqComplete?: boolean // true : FAQ écrite entièrement pour la ville, sans les questions longue traîne communes
   sources: Source[]

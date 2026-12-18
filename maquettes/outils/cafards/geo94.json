@@ -1,0 +1,324 @@
+{
+ "ablon-sur-seine": {
+  "cp": "94480",
+  "nom": "Ablon-sur-Seine",
+  "code": "94001",
+  "population": 5988,
+  "surface": 114.16
+ },
+ "alfortville": {
+  "cp": "94140",
+  "nom": "Alfortville",
+  "code": "94002",
+  "population": 45531,
+  "surface": 367.17
+ },
+ "arcueil": {
+  "cp": "94110",
+  "nom": "Arcueil",
+  "code": "94003",
+  "population": 22200,
+  "surface": 233.47
+ },
+ "boissy-saint-leger": {
+  "cp": "94470",
+  "nom": "Boissy-Saint-Léger",
+  "code": "94004",
+  "population": 17325,
+  "surface": 891.55
+ },
+ "bonneuil-sur-marne": {
+  "cp": "94380",
+  "nom": "Bonneuil-sur-Marne",
+  "code": "94011",
+  "population": 18270,
+  "surface": 549.05
+ },
+ "bry-sur-marne": {
+  "cp": "94360",
+  "nom": "Bry-sur-Marne",
+  "code": "94015",
+  "population": 18503,
+  "surface": 333.61
+ },
+ "cachan": {
+  "cp": "94230",
+  "nom": "Cachan",
+  "code": "94016",
+  "population": 31103,
+  "surface": 278.72
+ },
+ "champigny-sur-marne": {
+  "cp": "94500",
+  "nom": "Champigny-sur-Marne",
+  "code": "94017",
+  "population": 78072,
+  "surface": 1130.32
+ },
+ "charenton-le-pont": {
+  "cp": "94220",
+  "nom": "Charenton-le-Pont",
+  "code": "94018",
+  "population": 28830,
+  "surface": 184.99
+ },
+ "chennevieres-sur-marne": {
+  "cp": "94430",
+  "nom": "Chennevières-sur-Marne",
+  "code": "94019",
+  "population": 18710,
+  "surface": 521.68
+ },
+ "chevilly-larue": {
+  "cp": "94550",
+  "nom": "Chevilly-Larue",
+  "code": "94021",
+  "population": 19826,
+  "surface": 422.39
+ },
+ "choisy-le-roi": {
+  "cp": "94600",
+  "nom": "Choisy-le-Roi",
+  "code": "94022",
+  "population": 45946,
+  "surface": 542.14
+ },
+ "fontenay-sous-bois": {
+  "cp": "94120",
+  "nom": "Fontenay-sous-Bois",
+  "code": "94033",
+  "population": 53757,
+  "surface": 555.99
+ },
+ "fresnes": {
+  "cp": "94260",
+  "nom": "Fresnes",
+  "code": "94034",
+  "population": 29528,
+  "surface": 355.15
+ },
+ "gentilly": {
+  "cp": "94250",
+  "nom": "Gentilly",
+  "code": "94037",
+  "population": 19963,
+  "surface": 118.08
+ },
+ "ivry-sur-seine": {
+  "cp": "94200",
+  "nom": "Ivry-sur-Seine",
+  "code": "94041",
+  "population": 65064,
+  "surface": 611.46
+ },
+ "joinville-le-pont": {
+  "cp": "94340",
+  "nom": "Joinville-le-Pont",
+  "code": "94042",
+  "population": 20525,
+  "surface": 228.52
+ },
+ "l-hay-les-roses": {
+  "cp": "94240",
+  "nom": "L'Haÿ-les-Roses",
+  "code": "94038",
+  "population": 31188,
+  "surface": 389.56
+ },
+ "la-queue-en-brie": {
+  "cp": "94510",
+  "nom": "La Queue-en-Brie",
+  "code": "94060",
+  "population": 12241,
+  "surface": 938.55
+ },
+ "le-kremlin-bicetre": {
+  "cp": "94270",
+  "nom": "Le Kremlin-Bicêtre",
+  "code": "94043",
+  "population": 24110,
+  "surface": 154.09
+ },
+ "le-perreux-sur-marne": {
+  "cp": "94170",
+  "nom": "Le Perreux-sur-Marne",
+  "code": "94058",
+  "population": 35260,
+  "surface": 396.02
+ },
+ "le-plessis-trevise": {
+  "cp": "94420",
+  "nom": "Le Plessis-Trévise",
+  "code": "94059",
+  "population": 21112,
+  "surface": 431.92
+ },
+ "limeil-brevannes": {
+  "cp": "94450",
+  "nom": "Limeil-Brévannes",
+  "code": "94044",
+  "population": 27406,
+  "surface": 694.62
+ },
+ "maisons-alfort": {
+  "cp": "94700",
+  "nom": "Maisons-Alfort",
+  "code": "94046",
+  "population": 56799,
+  "surface": 534.8
+ },
+ "mandres-les-roses": {
+  "cp": "94520",
+  "nom": "Mandres-les-Roses",
+  "code": "94047",
+  "population": 4922,
+  "surface": 336.5
+ },
+ "marolles-en-brie": {
+  "cp": "94440",
+  "nom": "Marolles-en-Brie",
+  "code": "94048",
+  "population": 4781,
+  "surface": 459.55
+ },
+ "nogent-sur-marne": {
+  "cp": "94130",
+  "nom": "Nogent-sur-Marne",
+  "code": "94052",
+  "population": 32455,
+  "surface": 279.86
+ },
+ "noiseau": {
+  "cp": "94880",
+  "nom": "Noiseau",
+  "code": "94053",
+  "population": 4628,
+  "surface": 458.76
+ },
+ "orly": {
+  "cp": "94310",
+  "nom": "Orly",
+  "code": "94054",
+  "population": 24658,
+  "surface": 669.04
+ },
+ "ormesson-sur-marne": {
+  "cp": "94490",
+  "nom": "Ormesson-sur-Marne",
+  "code": "94055",
+  "population": 10977,
+  "surface": 343.31
+ },
+ "perigny": {
+  "cp": "94520",
+  "nom": "Périgny",
+  "code": "94056",
+  "population": 2724,
+  "surface": 276.09
+ },
+ "rungis": {
+  "cp": "94150",
+  "nom": "Rungis",
+  "code": "94065",
+  "population": 5611,
+  "surface": 419.72
+ },
+ "saint-mande": {
+  "cp": "94160",
+  "nom": "Saint-Mandé",
+  "code": "94067",
+  "population": 21071,
+  "surface": 90.5
+ },
+ "saint-maur-des-fosses": {
+  "cp": "94100",
+  "nom": "Saint-Maur-des-Fossés",
+  "code": "94068",
+  "population": 76572,
+  "surface": 1125.56
+ },
+ "saint-maurice": {
+  "cp": "94410",
+  "nom": "Saint-Maurice",
+  "code": "94069",
+  "population": 14506,
+  "surface": 144.79
+ },
+ "santeny": {
+  "cp": "94440",
+  "nom": "Santeny",
+  "code": "94070",
+  "population": 3913,
+  "surface": 1002.58
+ },
+ "sucy-en-brie": {
+  "cp": "94370",
+  "nom": "Sucy-en-Brie",
+  "code": "94071",
+  "population": 27764,
+  "surface": 1038.89
+ },
+ "thiais": {
+  "cp": "94320",
+  "nom": "Thiais",
+  "code": "94073",
+  "population": 32918,
+  "surface": 642.45
+ },
+ "valenton": {
+  "cp": "94460",
+  "nom": "Valenton",
+  "code": "94074",
+  "population": 14406,
+  "surface": 531.37
+ },
+ "villecresnes": {
+  "cp": "94440",
+  "nom": "Villecresnes",
+  "code": "94075",
+  "population": 11647,
+  "surface": 562.01
+ },
+ "villejuif": {
+  "cp": "94800",
+  "nom": "Villejuif",
+  "code": "94076",
+  "population": 60183,
+  "surface": 527.95
+ },
+ "villeneuve-le-roi": {
+  "cp": "94290",
+  "nom": "Villeneuve-le-Roi",
+  "code": "94077",
+  "population": 21000,
+  "surface": 843.84
+ },
+ "villeneuve-saint-georges": {
+  "cp": "94190",
+  "nom": "Villeneuve-Saint-Georges",
+  "code": "94078",
+  "population": 36221,
+  "surface": 807.3
+ },
+ "villiers-sur-marne": {
+  "cp": "94350",
+  "nom": "Villiers-sur-Marne",
+  "code": "94079",
+  "population": 33162,
+  "surface": 431.66
+ },
+ "vincennes": {
+  "cp": "94300",
+  "nom": "Vincennes",
+  "code": "94080",
+  "population": 48193,
+  "surface": 190.34
+ },
+ "vitry-sur-seine": {
+  "cp": "94400",
+  "nom": "Vitry-sur-Seine",
+  "code": "94081",
+  "population": 93963,
+  "surface": 1165.9
+ }
+}

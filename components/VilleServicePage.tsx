@@ -1,4 +1,5 @@
 import { parNom } from '@/lib/tri-villes'
+import { CafEspeces } from '@/components/RefonteCafards'
 import { DatesTexte, PageLd } from '@/components/DatesPage'
 import UrgenceNuisible, { familleDepuisBase } from '@/components/UrgenceNuisible'
 import { filDepartement } from '@/lib/departements-services'
@@ -262,6 +263,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <PunEssentielVille r={r} />
             <PunSociete r={r} />
             <PunQuartiers r={r} />
+            <CafEspeces r={r} />
             <PunLocal r={r} />
           </>
         ) : (<>
@@ -333,7 +335,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
           note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur nos traitements, devis gratuit.${c.basePath === '/destruction-nid-guepes' ? ' Véhicule discret (banalisé) sur demande.' : ''}`} />
 
         {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés, 3 versions par paragraphe) */}
-        {r?.blocs ? <PunBloc b={r.blocs.urgence} sur="Urgence guêpes et frelons" bg="#0d0d0d" /> : familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
+        {r?.blocs ? <PunBloc b={r.blocs.urgence} sur={sl === 'cafards' ? 'Urgence cafards' : 'Urgence guêpes et frelons'} bg="#0d0d0d" /> : familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
         {avisLocaux.length > 0 && <AvisGoogle ordre={avisLocaux} />}
         <AvisDefilants depart={rang + 3} />
         <GalerieChantiersVille famille={profil.famille} slug={v.slug} a={v.a} />
