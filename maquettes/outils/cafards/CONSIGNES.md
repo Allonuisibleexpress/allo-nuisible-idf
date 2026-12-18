@@ -89,3 +89,8 @@ Ne lance **ni build, ni git, ni serveur**, ne touche à **aucun autre fichier** 
 
 ## Compte rendu
 Pour chaque ville : nombre de mots, recopie, les 5 photos choisies, et tout fait du dossier que tu as écarté par prudence.
+
+## Contrôle de syntaxe obligatoire
+Une chaîne coupée par un retour à la ligne casse la construction du site entier. Après verif_caf, lance aussi :
+`/Users/khloe/.local/node-v22.23.3-darwin-arm64/bin/node maquettes/outils/cafards/syntaxe.js`
+Il doit afficher « syntaxe OK ». Aucune chaîne entre apostrophes droites ne doit contenir de retour à la ligne.

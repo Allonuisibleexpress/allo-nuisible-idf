@@ -1,25 +1,37 @@
 // Généré par maquettes/outils/cafards/index_caf.py : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
 import v_alfortville from './alfortville'
+import v_arcueil from './arcueil'
+import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
+import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
+import v_chennevieres_sur_marne from './chennevieres-sur-marne'
+import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
+import v_gentilly from './gentilly'
 import v_ivry_sur_seine from './ivry-sur-seine'
+import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
+import v_le_plessis_trevise from './le-plessis-trevise'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_orly from './orly'
+import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
+import v_saint_maurice from './saint-maurice'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
+import v_valenton from './valenton'
 import v_villejuif from './villejuif'
+import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
@@ -27,25 +39,37 @@ import v_vitry_sur_seine from './vitry-sur-seine'
 
 export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'alfortville': v_alfortville,
+  'arcueil': v_arcueil,
+  'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
+  'bry-sur-marne': v_bry_sur_marne,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
+  'chennevieres-sur-marne': v_chennevieres_sur_marne,
+  'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
+  'gentilly': v_gentilly,
   'ivry-sur-seine': v_ivry_sur_seine,
+  'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
+  'le-plessis-trevise': v_le_plessis_trevise,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'nogent-sur-marne': v_nogent_sur_marne,
   'orly': v_orly,
+  'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
+  'saint-maurice': v_saint_maurice,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
+  'valenton': v_valenton,
   'villejuif': v_villejuif,
+  'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
