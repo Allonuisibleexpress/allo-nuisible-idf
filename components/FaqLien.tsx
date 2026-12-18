@@ -1,9 +1,11 @@
 // Lien de redirection affiché sous une réponse de FAQ (19/11/2026). Voir lib/faq-liens.ts.
 // 20/11/2026 : suivi d'un lien WhatsApp sous chaque réponse, sur tout le site.
+// 18/12/2026 (accord de l'utilisateur) : le lien WhatsApp n'est plus répété sous les 20 réponses, seulement sous la dernière
+// (prop wa), pour réduire le texte identique d'une page à l'autre. Les liens « → … » restent sous chaque réponse.
 import { lienFaq, type CtxFaq } from '@/lib/faq-liens'
 import { LienWhatsApp } from '@/components/LienWhatsApp'
 
-export default function FaqLien({ q, a, ctx }: { q: string; a: string; ctx?: CtxFaq }) {
+export default function FaqLien({ q, a, ctx, wa = false }: { q: string; a: string; ctx?: CtxFaq; wa?: boolean }) {
   const l = lienFaq(q, a, ctx)
   return (
     <>
@@ -12,7 +14,7 @@ export default function FaqLien({ q, a, ctx }: { q: string; a: string; ctx?: Ctx
           → {l.label}
         </a>
       )}
-      <span className="block"><LienWhatsApp texte="Votre cas est différent ? Envoyez une photo sur WhatsApp" /></span>
+      {wa && <span className="block"><LienWhatsApp texte="Votre cas est différent ? Envoyez une photo sur WhatsApp" /></span>}
     </>
   )
 }

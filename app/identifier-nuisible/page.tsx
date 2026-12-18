@@ -221,11 +221,11 @@ export default function IdentifierNuisiblePage() {
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Questions fréquentes</h2>
             <div className="space-y-3">
-              {FAQ.map((f) => (
+              {FAQ.map((f, i, liste) => (
                 <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
                   <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">{f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span></summary>
                   <p className="text-white/65 text-sm leading-relaxed mt-3">{f.a}</p>
-                  <FaqLien q={f.q} a={f.a} ctx={{ page: '/identifier-nuisible' }} />
+                  <FaqLien wa={i === liste.length - 1} q={f.q} a={f.a} ctx={{ page: '/identifier-nuisible' }} />
                 </details>
               ))}
             </div>

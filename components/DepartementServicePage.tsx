@@ -575,11 +575,11 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Vos questions : {c.label.toLowerCase()} {dep.dans}</h2>
             <div className="space-y-3">
-              {faq.map((f) => (
+              {faq.map((f, i, liste) => (
                 <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
                   <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">{rd || rf ? <h3 className="text-base font-bold m-0">{f.q}</h3> : f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span></summary>
                   <p className="text-white/65 text-sm leading-relaxed mt-3">{rd || rf ? enrichi(f.a) : f.a}</p>
-                  <FaqLien q={f.q} a={brut(f.a)} ctx={{ page: `${c.base}/${d}`, base: c.base }} />
+                  <FaqLien wa={i === liste.length - 1} q={f.q} a={brut(f.a)} ctx={{ page: `${c.base}/${d}`, base: c.base }} />
                 </details>
               ))}
             </div>

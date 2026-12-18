@@ -366,13 +366,13 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-black text-white mb-8 text-center">Vos questions sur les punaises de lit {v.a}</h2>
             <div className="space-y-3">
-              {faq.map((f) => (
+              {faq.map((f, i, liste) => (
                 <details key={f.q} className="group rounded-xl px-5 py-4" style={card}>
                   <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">
                     {f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
                   </summary>
                   <p className="text-white/65 text-sm leading-relaxed mt-3">{enrichi(f.a)}</p>
-                  <FaqLien q={f.q} a={brut(f.a)} ctx={{ page: `/punaises-de-lit/${v.slug}`, base: '/punaises-de-lit', slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
+                  <FaqLien wa={i === liste.length - 1} q={f.q} a={brut(f.a)} ctx={{ page: `/punaises-de-lit/${v.slug}`, base: '/punaises-de-lit', slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
                 </details>
               ))}
             </div>

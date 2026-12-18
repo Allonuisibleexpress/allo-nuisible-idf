@@ -419,11 +419,11 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           {/* FAQ */}
           <h2 style={{ fontSize: 'clamp(22px, 4vw, 30px)', fontWeight: 800, color: '#fff', marginTop: '56px', marginBottom: '20px' }}>Questions fréquentes</h2>
           <div style={{ display: 'grid', gap: '14px' }}>
-            {a.faq.map((f, j) => (
+            {a.faq.map((f, j, liste) => (
               <div key={j} style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '12px', padding: '18px 20px' }}>
                 <h3 style={{ fontSize: '15px', fontWeight: 700, color: '#fff', marginBottom: '8px' }}>{f.q}</h3>
                 <p style={{ fontSize: '14px', lineHeight: 1.65, color: 'rgba(255,255,255,0.72)', margin: 0 }}>{inline(f.a, `faq${j}`)}</p>
-                <FaqLien q={f.q} a={f.a} ctx={{ page: `/blog/${a.slug}` }} />
+                <FaqLien wa={j === liste.length - 1} q={f.q} a={f.a} ctx={{ page: `/blog/${a.slug}` }} />
               </div>
             ))}
           </div>

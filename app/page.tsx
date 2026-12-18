@@ -131,13 +131,13 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-black text-white mb-3 text-center">Vos questions, <span style={{ color: '#F0562A' }}>nos réponses</span></h2>
             <p className="text-white/55 text-center mb-10">Prix, délais, garantie : l’essentiel avant d’appeler.</p>
             <div className="space-y-3">
-              {FAQ_ACCUEIL.map((f) => (
+              {FAQ_ACCUEIL.map((f, i, liste) => (
                 <details key={f.q} className="group rounded-xl px-5 py-4" style={{ background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }}>
                   <summary className="cursor-pointer font-bold text-white list-none flex justify-between gap-4">
                     {f.q}<span className="text-white/60 group-open:rotate-45 transition-transform">+</span>
                   </summary>
                   <p className="text-white/65 text-sm leading-relaxed mt-3">{f.a}</p>
-                  <FaqLien q={f.q} a={f.a} ctx={{ page: '/' }} />
+                  <FaqLien wa={i === liste.length - 1} q={f.q} a={f.a} ctx={{ page: '/' }} />
                 </details>
               ))}
             </div>

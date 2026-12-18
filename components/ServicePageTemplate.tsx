@@ -137,7 +137,7 @@ function FaqItem({ q, a }: { q: string; a: string }) {
       {open && (
         <div className="px-6 pb-5 text-sm leading-relaxed" style={{ color: 'rgba(255,255,255,0.72)' }}>
           {a}
-          <div><FaqLien q={q} a={a} ctx={{ page }} /></div>
+          <div><FaqLien wa q={q} a={a} ctx={{ page }} /></div>
         </div>
       )}
     </div>
