@@ -295,7 +295,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
         <PhotoNuisibleVille basePath={c.basePath} a={v.a} />
         <LocalVille slug={v.slug} base={c.basePath} nom={v.nom} titre={c.localTitre ? c.localTitre(v.a, v.nom) : `${c.titre} ${v.a} : ce qui est propre à ${v.nom}`} paras={[...(c.local?.[v.slug] ?? []), ...(LOCAL_POLE_FAMILLES[c.basePath]?.[v.slug] ?? []), ...(c.fiche && (c.local?.[v.slug]?.length ?? 0) < 10 ? c.fiche(v, autres) : [])]} />
         </>)}
-        {sl === 'puces' && <PucesBloc1 slug={v.slug} a={v.a} nom={v.nom} />}
+        {sl === 'puces' && !r && <PucesBloc1 slug={v.slug} a={v.a} nom={v.nom} />}
 
         {/* 12/12/2026 : guêpes et frelons ont chacun leur page ; chaque page renvoie vers l'autre dans la même ville */}
         {c.basePath === '/destruction-nid-frelon' && VILLES_GUEPES.some((x) => x.slug === v.slug) && (
@@ -340,7 +340,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
           note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur nos traitements, devis gratuit.${c.basePath === '/destruction-nid-guepes' ? ' Véhicule discret (banalisé) sur demande.' : ''}`} />
 
         {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés, 3 versions par paragraphe) */}
-        {r?.blocs ? <PunBloc b={r.blocs.urgence} sur={sl === 'cafards' ? 'Urgence cafards' : 'Urgence guêpes et frelons'} bg="#0d0d0d" /> : familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
+        {r?.blocs ? <PunBloc b={r.blocs.urgence} sur={({ cafards: 'Urgence cafards', souris: 'Urgence souris', puces: 'Urgence puces', fourmis: 'Urgence fourmis', chenilles: 'Urgence chenilles' } as Partial<Record<ServiceLocal, string>>)[sl] ?? 'Urgence guêpes et frelons'} bg="#0d0d0d" /> : familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
         {avisLocaux.length > 0 && <AvisGoogle ordre={avisLocaux} />}
         <AvisDefilants depart={rang + 3} />
         <GalerieChantiersVille famille={profil.famille} slug={v.slug} a={v.a} />
@@ -517,7 +517,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
 
         </>)}
 
-        {sl === 'puces' && <PucesBloc2 slug={v.slug} a={v.a} nom={v.nom} />}
+        {sl === 'puces' && !r && <PucesBloc2 slug={v.slug} a={v.a} nom={v.nom} />}
 
         {/* ── GUIDES ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#0d0d0d' }}>

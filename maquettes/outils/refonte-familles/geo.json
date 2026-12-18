@@ -1,0 +1,884 @@
+{
+"ablon-sur-seine": {
+"cp": "94480",
+"nom": "Ablon-sur-Seine",
+"code": "94001",
+"population": 5988,
+"surface": 114.16
+},
+"alfortville": {
+"cp": "94140",
+"nom": "Alfortville",
+"code": "94002",
+"population": 45531,
+"surface": 367.17
+},
+"antony": {
+"cp": "92160",
+"nom": "Antony",
+"code": "92002",
+"population": 64263,
+"surface": 956.17
+},
+"arcueil": {
+"cp": "94110",
+"nom": "Arcueil",
+"code": "94003",
+"population": 22200,
+"surface": 233.47
+},
+"asnieres-sur-seine": {
+"cp": "92600",
+"nom": "Asnières-sur-Seine",
+"code": "92004",
+"population": 93941,
+"surface": 482.12
+},
+"athis-mons": {
+"cp": "91200",
+"nom": "Athis-Mons",
+"code": "91027",
+"population": 36613,
+"surface": 860.6
+},
+"aulnay-sous-bois": {
+"cp": "93600",
+"nom": "Aulnay-sous-Bois",
+"code": "93005",
+"population": 87599,
+"surface": 1615.42
+},
+"bagneux": {
+"cp": "92220",
+"nom": "Bagneux",
+"code": "92007",
+"population": 44572,
+"surface": 418.4
+},
+"bagnolet": {
+"cp": "93170",
+"nom": "Bagnolet",
+"code": "93006",
+"population": 43086,
+"surface": 256.63
+},
+"bobigny": {
+"cp": "93000",
+"nom": "Bobigny",
+"code": "93008",
+"population": 56927,
+"surface": 677.82
+},
+"boissy-saint-leger": {
+"cp": "94470",
+"nom": "Boissy-Saint-Léger",
+"code": "94004",
+"population": 17325,
+"surface": 891.55
+},
+"bonneuil-sur-marne": {
+"cp": "94380",
+"nom": "Bonneuil-sur-Marne",
+"code": "94011",
+"population": 18270,
+"surface": 549.05
+},
+"boulogne-billancourt": {
+"cp": "92100",
+"nom": "Boulogne-Billancourt",
+"code": "92012",
+"population": 119019,
+"surface": 615.22
+},
+"bourg-la-reine": {
+"cp": "92340",
+"nom": "Bourg-la-Reine",
+"code": "92014",
+"population": 21019,
+"surface": 185.83
+},
+"bry-sur-marne": {
+"cp": "94360",
+"nom": "Bry-sur-Marne",
+"code": "94015",
+"population": 18503,
+"surface": 333.61
+},
+"bussy-saint-georges": {
+"cp": "77600",
+"nom": "Bussy-Saint-Georges",
+"code": "77058",
+"population": 27498,
+"surface": 1527.79
+},
+"cachan": {
+"cp": "94230",
+"nom": "Cachan",
+"code": "94016",
+"population": 31103,
+"surface": 278.72
+},
+"champigny-sur-marne": {
+"cp": "94500",
+"nom": "Champigny-sur-Marne",
+"code": "94017",
+"population": 78072,
+"surface": 1130.32
+},
+"champs-sur-marne": {
+"cp": "77420",
+"nom": "Champs-sur-Marne",
+"code": "77083",
+"population": 27451,
+"surface": 768.03
+},
+"charenton-le-pont": {
+"cp": "94220",
+"nom": "Charenton-le-Pont",
+"code": "94018",
+"population": 28830,
+"surface": 184.99
+},
+"chatenay-malabry": {
+"cp": "92290",
+"nom": "Châtenay-Malabry",
+"code": "92019",
+"population": 35825,
+"surface": 636.5
+},
+"chatillon": {
+"cp": "92320",
+"nom": "Châtillon",
+"code": "92020",
+"population": 36705,
+"surface": 292.37
+},
+"chelles": {
+"cp": "77500",
+"nom": "Chelles",
+"code": "77108",
+"population": 54620,
+"surface": 1599.8
+},
+"chennevieres-sur-marne": {
+"cp": "94430",
+"nom": "Chennevières-sur-Marne",
+"code": "94019",
+"population": 18710,
+"surface": 521.68
+},
+"chevilly-larue": {
+"cp": "94550",
+"nom": "Chevilly-Larue",
+"code": "94021",
+"population": 19826,
+"surface": 422.39
+},
+"choisy-le-roi": {
+"cp": "94600",
+"nom": "Choisy-le-Roi",
+"code": "94022",
+"population": 45946,
+"surface": 542.14
+},
+"clamart": {
+"cp": "92140",
+"nom": "Clamart",
+"code": "92023",
+"population": 58576,
+"surface": 875.91
+},
+"clichy": {
+"cp": "92110",
+"nom": "Clichy",
+"code": "92024",
+"population": 64410,
+"surface": 307.94
+},
+"colombes": {
+"cp": "92700",
+"nom": "Colombes",
+"code": "92025",
+"population": 91053,
+"surface": 777.84
+},
+"combs-la-ville": {
+"cp": "77380",
+"nom": "Combs-la-Ville",
+"code": "77122",
+"population": 23350,
+"surface": 1452.18
+},
+"conflans-sainte-honorine": {
+"cp": "78700",
+"nom": "Conflans-Sainte-Honorine",
+"code": "78172",
+"population": 36958,
+"surface": 987.64
+},
+"corbeil-essonnes": {
+"cp": "91100",
+"nom": "Corbeil-Essonnes",
+"code": "91174",
+"population": 54471,
+"surface": 1102.43
+},
+"courbevoie": {
+"cp": "92400",
+"nom": "Courbevoie",
+"code": "92026",
+"population": 82902,
+"surface": 416.04
+},
+"creteil": {
+"cp": "94000",
+"nom": "Créteil",
+"code": "94028",
+"population": 93397,
+"surface": 1141.93
+},
+"dammarie-les-lys": {
+"cp": "77190",
+"nom": "Dammarie-les-Lys",
+"code": "77152",
+"population": 23559,
+"surface": 1025.34
+},
+"epinay-sur-seine": {
+"cp": "93800",
+"nom": "Épinay-sur-Seine",
+"code": "93031",
+"population": 52833,
+"surface": 457.59
+},
+"evry-courcouronnes": {
+"cp": "91000",
+"nom": "Évry-Courcouronnes",
+"code": "91228",
+"population": 66919,
+"surface": 1309.47
+},
+"fontenay-aux-roses": {
+"cp": "92260",
+"nom": "Fontenay-aux-Roses",
+"code": "92032",
+"population": 24070,
+"surface": 253.04
+},
+"fontenay-sous-bois": {
+"cp": "94120",
+"nom": "Fontenay-sous-Bois",
+"code": "94033",
+"population": 53757,
+"surface": 555.99
+},
+"fresnes": {
+"cp": "94260",
+"nom": "Fresnes",
+"code": "94034",
+"population": 29528,
+"surface": 355.15
+},
+"gennevilliers": {
+"cp": "92230",
+"nom": "Gennevilliers",
+"code": "92036",
+"population": 50979,
+"surface": 1162.71
+},
+"gentilly": {
+"cp": "94250",
+"nom": "Gentilly",
+"code": "94037",
+"population": 19963,
+"surface": 118.08
+},
+"houilles": {
+"cp": "78800",
+"nom": "Houilles",
+"code": "78311",
+"population": 33983,
+"surface": 447.58
+},
+"issy-les-moulineaux": {
+"cp": "92130",
+"nom": "Issy-les-Moulineaux",
+"code": "92040",
+"population": 67669,
+"surface": 424.49
+},
+"ivry-sur-seine": {
+"cp": "94200",
+"nom": "Ivry-sur-Seine",
+"code": "94041",
+"population": 65064,
+"surface": 611.46
+},
+"joinville-le-pont": {
+"cp": "94340",
+"nom": "Joinville-le-Pont",
+"code": "94042",
+"population": 20525,
+"surface": 228.52
+},
+"l-hay-les-roses": {
+"cp": "94240",
+"nom": "L'Haÿ-les-Roses",
+"code": "94038",
+"population": 31188,
+"surface": 389.56
+},
+"la-garenne-colombes": {
+"cp": "92250",
+"nom": "La Garenne-Colombes",
+"code": "92035",
+"population": 30197,
+"surface": 178.12
+},
+"la-queue-en-brie": {
+"cp": "94510",
+"nom": "La Queue-en-Brie",
+"code": "94060",
+"population": 12241,
+"surface": 938.55
+},
+"le-kremlin-bicetre": {
+"cp": "94270",
+"nom": "Le Kremlin-Bicêtre",
+"code": "94043",
+"population": 24110,
+"surface": 154.09
+},
+"le-perreux-sur-marne": {
+"cp": "94170",
+"nom": "Le Perreux-sur-Marne",
+"code": "94058",
+"population": 35260,
+"surface": 396.02
+},
+"le-plessis-trevise": {
+"cp": "94420",
+"nom": "Le Plessis-Trévise",
+"code": "94059",
+"population": 21112,
+"surface": 431.92
+},
+"le-vesinet": {
+"cp": "78110",
+"nom": "Le Vésinet",
+"code": "78650",
+"population": 15554,
+"surface": 502.03
+},
+"les-lilas": {
+"cp": "93260",
+"nom": "Les Lilas",
+"code": "93045",
+"population": 23843,
+"surface": 125.58
+},
+"les-mureaux": {
+"cp": "78130",
+"nom": "Les Mureaux",
+"code": "78440",
+"population": 34632,
+"surface": 1237.23
+},
+"levallois-perret": {
+"cp": "92300",
+"nom": "Levallois-Perret",
+"code": "92044",
+"population": 68092,
+"surface": 241.57
+},
+"limeil-brevannes": {
+"cp": "94450",
+"nom": "Limeil-Brévannes",
+"code": "94044",
+"population": 27406,
+"surface": 694.62
+},
+"livry-gargan": {
+"cp": "93190",
+"nom": "Livry-Gargan",
+"code": "93046",
+"population": 47228,
+"surface": 736.74
+},
+"maisons-alfort": {
+"cp": "94700",
+"nom": "Maisons-Alfort",
+"code": "94046",
+"population": 56799,
+"surface": 534.8
+},
+"maisons-laffitte": {
+"cp": "78600",
+"nom": "Maisons-Laffitte",
+"code": "78358",
+"population": 23093,
+"surface": 693.25
+},
+"malakoff": {
+"cp": "92240",
+"nom": "Malakoff",
+"code": "92046",
+"population": 30557,
+"surface": 207.15
+},
+"mandres-les-roses": {
+"cp": "94520",
+"nom": "Mandres-les-Roses",
+"code": "94047",
+"population": 4922,
+"surface": 336.5
+},
+"mantes-la-jolie": {
+"cp": "78200",
+"nom": "Mantes-la-Jolie",
+"code": "78361",
+"population": 43526,
+"surface": 943.48
+},
+"marolles-en-brie": {
+"cp": "94440",
+"nom": "Marolles-en-Brie",
+"code": "94048",
+"population": 4781,
+"surface": 459.55
+},
+"massy": {
+"cp": "91300",
+"nom": "Massy",
+"code": "91377",
+"population": 51729,
+"surface": 939.87
+},
+"meaux": {
+"cp": "77100",
+"nom": "Meaux",
+"code": "77284",
+"population": 56905,
+"surface": 1537.45
+},
+"melun": {
+"cp": "77000",
+"nom": "Melun",
+"code": "77288",
+"population": 45995,
+"surface": 800.45
+},
+"meudon": {
+"cp": "92190",
+"nom": "Meudon",
+"code": "92048",
+"population": 46334,
+"surface": 994.19
+},
+"montigny-le-bretonneux": {
+"cp": "78180",
+"nom": "Montigny-le-Bretonneux",
+"code": "78423",
+"population": 32465,
+"surface": 1070.01
+},
+"montreuil": {
+"cp": "93100",
+"nom": "Montreuil",
+"code": "93048",
+"population": 111934,
+"surface": 890.68
+},
+"montrouge": {
+"cp": "92120",
+"nom": "Montrouge",
+"code": "92049",
+"population": 46324,
+"surface": 207.06
+},
+"nanterre": {
+"cp": "92000",
+"nom": "Nanterre",
+"code": "92050",
+"population": 97783,
+"surface": 1222.48
+},
+"neuilly-sur-seine": {
+"cp": "92200",
+"nom": "Neuilly-sur-Seine",
+"code": "92051",
+"population": 59538,
+"surface": 371.71
+},
+"nogent-sur-marne": {
+"cp": "94130",
+"nom": "Nogent-sur-Marne",
+"code": "94052",
+"population": 32455,
+"surface": 279.86
+},
+"noiseau": {
+"cp": "94880",
+"nom": "Noiseau",
+"code": "94053",
+"population": 4628,
+"surface": 458.76
+},
+"orly": {
+"cp": "94310",
+"nom": "Orly",
+"code": "94054",
+"population": 24658,
+"surface": 669.04
+},
+"ormesson-sur-marne": {
+"cp": "94490",
+"nom": "Ormesson-sur-Marne",
+"code": "94055",
+"population": 10977,
+"surface": 343.31
+},
+"palaiseau": {
+"cp": "91120",
+"nom": "Palaiseau",
+"code": "91477",
+"population": 37471,
+"surface": 1166.44
+},
+"pantin": {
+"cp": "93500",
+"nom": "Pantin",
+"code": "93055",
+"population": 61929,
+"surface": 500.44
+},
+"paris-10": {
+"cp": "75010",
+"nom": "Paris 10e Arrondissement",
+"code": "75110",
+"population": 83873,
+"surface": 288.8
+},
+"paris-11": {
+"cp": "75011",
+"nom": "Paris 11e Arrondissement",
+"code": "75111",
+"population": 138170,
+"surface": 364.82
+},
+"paris-12": {
+"cp": "75012",
+"nom": "Paris 12e Arrondissement",
+"code": "75112",
+"population": 138024,
+"surface": 1637.05
+},
+"paris-13": {
+"cp": "75013",
+"nom": "Paris 13e Arrondissement",
+"code": "75113",
+"population": 181271,
+"surface": 713.37
+},
+"paris-14": {
+"cp": "75014",
+"nom": "Paris 14e Arrondissement",
+"code": "75114",
+"population": 136455,
+"surface": 560.97
+},
+"paris-15": {
+"cp": "75015",
+"nom": "Paris 15e Arrondissement",
+"code": "75115",
+"population": 229713,
+"surface": 846.64
+},
+"paris-16": {
+"cp": "75016",
+"nom": "Paris 16e Arrondissement",
+"code": "75116",
+"population": 159386,
+"surface": 1639.85
+},
+"paris-17": {
+"cp": "75017",
+"nom": "Paris 17e Arrondissement",
+"code": "75117",
+"population": 159212,
+"surface": 566.11
+},
+"paris-18": {
+"cp": "75018",
+"nom": "Paris 18e Arrondissement",
+"code": "75118",
+"population": 183127,
+"surface": 599.13
+},
+"paris-19": {
+"cp": "75019",
+"nom": "Paris 19e Arrondissement",
+"code": "75119",
+"population": 178691,
+"surface": 677.99
+},
+"paris-20": {
+"cp": "75020",
+"nom": "Paris 20e Arrondissement",
+"code": "75120",
+"population": 185140,
+"surface": 599.65
+},
+"paris-5": {
+"cp": "75005",
+"nom": "Paris 5e Arrondissement",
+"code": "75105",
+"population": 55252,
+"surface": 254.14
+},
+"perigny": {
+"cp": "94520",
+"nom": "Périgny",
+"code": "94056",
+"population": 2724,
+"surface": 276.09
+},
+"poissy": {
+"cp": "78300",
+"nom": "Poissy",
+"code": "78498",
+"population": 40983,
+"surface": 1288.18
+},
+"pontault-combault": {
+"cp": "77340",
+"nom": "Pontault-Combault",
+"code": "77373",
+"population": 39096,
+"surface": 1357.49
+},
+"puteaux": {
+"cp": "92800",
+"nom": "Puteaux",
+"code": "92062",
+"population": 44002,
+"surface": 318.99
+},
+"ris-orangis": {
+"cp": "91130",
+"nom": "Ris-Orangis",
+"code": "91521",
+"population": 31189,
+"surface": 836.27
+},
+"rueil-malmaison": {
+"cp": "92500",
+"nom": "Rueil-Malmaison",
+"code": "92063",
+"population": 82874,
+"surface": 1452.83
+},
+"rungis": {
+"cp": "94150",
+"nom": "Rungis",
+"code": "94065",
+"population": 5611,
+"surface": 419.72
+},
+"saint-cloud": {
+"cp": "92210",
+"nom": "Saint-Cloud",
+"code": "92064",
+"population": 29855,
+"surface": 750.91
+},
+"saint-germain-en-laye": {
+"cp": "78100",
+"nom": "Saint-Germain-en-Laye",
+"code": "78551",
+"population": 45931,
+"surface": 5309.05
+},
+"saint-mande": {
+"cp": "94160",
+"nom": "Saint-Mandé",
+"code": "94067",
+"population": 21071,
+"surface": 90.5
+},
+"saint-maur-des-fosses": {
+"cp": "94100",
+"nom": "Saint-Maur-des-Fossés",
+"code": "94068",
+"population": 76572,
+"surface": 1125.56
+},
+"saint-maurice": {
+"cp": "94410",
+"nom": "Saint-Maurice",
+"code": "94069",
+"population": 14506,
+"surface": 144.79
+},
+"sainte-genevieve-des-bois": {
+"cp": "91700",
+"nom": "Sainte-Geneviève-des-Bois",
+"code": "91549",
+"population": 35438,
+"surface": 938.35
+},
+"santeny": {
+"cp": "94440",
+"nom": "Santeny",
+"code": "94070",
+"population": 3913,
+"surface": 1002.58
+},
+"sartrouville": {
+"cp": "78500",
+"nom": "Sartrouville",
+"code": "78586",
+"population": 52763,
+"surface": 847.03
+},
+"savigny-le-temple": {
+"cp": "77176",
+"nom": "Savigny-le-Temple",
+"code": "77445",
+"population": 31148,
+"surface": 1201.65
+},
+"savigny-sur-orge": {
+"cp": "91600",
+"nom": "Savigny-sur-Orge",
+"code": "91589",
+"population": 37601,
+"surface": 697.12
+},
+"sceaux": {
+"cp": "92330",
+"nom": "Sceaux",
+"code": "92071",
+"population": 20884,
+"surface": 359.74
+},
+"sucy-en-brie": {
+"cp": "94370",
+"nom": "Sucy-en-Brie",
+"code": "94071",
+"population": 27764,
+"surface": 1038.89
+},
+"suresnes": {
+"cp": "92150",
+"nom": "Suresnes",
+"code": "92073",
+"population": 48956,
+"surface": 379.65
+},
+"thiais": {
+"cp": "94320",
+"nom": "Thiais",
+"code": "94073",
+"population": 32918,
+"surface": 642.45
+},
+"trappes": {
+"cp": "78190",
+"nom": "Trappes",
+"code": "78621",
+"population": 34689,
+"surface": 1369.24
+},
+"valenton": {
+"cp": "94460",
+"nom": "Valenton",
+"code": "94074",
+"population": 14406,
+"surface": 531.37
+},
+"vanves": {
+"cp": "92170",
+"nom": "Vanves",
+"code": "92075",
+"population": 28622,
+"surface": 155.5
+},
+"versailles": {
+"cp": "78000",
+"nom": "Versailles",
+"code": "78646",
+"population": 84095,
+"surface": 2615.05
+},
+"vigneux-sur-seine": {
+"cp": "91270",
+"nom": "Vigneux-sur-Seine",
+"code": "91657",
+"population": 31466,
+"surface": 897.19
+},
+"villecresnes": {
+"cp": "94440",
+"nom": "Villecresnes",
+"code": "94075",
+"population": 11647,
+"surface": 562.01
+},
+"villejuif": {
+"cp": "94800",
+"nom": "Villejuif",
+"code": "94076",
+"population": 60183,
+"surface": 527.95
+},
+"villeneuve-le-roi": {
+"cp": "94290",
+"nom": "Villeneuve-le-Roi",
+"code": "94077",
+"population": 21000,
+"surface": 843.84
+},
+"villeneuve-saint-georges": {
+"cp": "94190",
+"nom": "Villeneuve-Saint-Georges",
+"code": "94078",
+"population": 36221,
+"surface": 807.3
+},
+"villeparisis": {
+"cp": "77270",
+"nom": "Villeparisis",
+"code": "77514",
+"population": 26946,
+"surface": 833.96
+},
+"villiers-sur-marne": {
+"cp": "94350",
+"nom": "Villiers-sur-Marne",
+"code": "94079",
+"population": 33162,
+"surface": 431.66
+},
+"vincennes": {
+"cp": "94300",
+"nom": "Vincennes",
+"code": "94080",
+"population": 48193,
+"surface": 190.34
+},
+"viry-chatillon": {
+"cp": "91170",
+"nom": "Viry-Châtillon",
+"code": "91687",
+"population": 30838,
+"surface": 611.82
+},
+"vitry-sur-seine": {
+"cp": "94400",
+"nom": "Vitry-sur-Seine",
+"code": "94081",
+"population": 93963,
+"surface": 1165.9
+}
+}
