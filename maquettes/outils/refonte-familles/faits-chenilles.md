@@ -129,9 +129,9 @@ profondeur d'enfouissement chiffrée, pas de nombre de cas recensés (les pages 
   d'infestation à risque, le propriétaire fait procéder à un traitement adapté par une **entreprise spécialisée** ; le
   maire peut mettre en demeure. Source : `FRESNES_ARRETE` (ne pas généraliser à d'autres communes : chaque commune a ou
   non son propre arrêté).
-- Signalement : plateforme nationale **chenille-risque.info** (`ARS_IDF`, `ARS_IDF_DEPLIANT`) ; site
-  **signalement-chenilles-processionnaires.atlasante.fr** ou application « Signalement chenilles » (`SANTE_FR`) ;
-  observatoire national depuis **juin 2021** (`ARS_ARA`).
+- Signalement : **ne cite aucun site ni aucune application de signalement par son nom** (règle du site : aucune
+  plateforme nommée). Écris « la mairie » et, au besoin, « l’ARS Île-de-France rappelle qu’un dispositif national de
+  signalement existe » (`ARS_IDF`) ; observatoire national depuis **juin 2021** (`ARS_ARA`).
 
 ## 6. Méthodes de lutte reconnues
 - Lutte mécanique : détruire les nids **dès qu'ils sont visibles, avant les processions**, sur des arbres de faible
