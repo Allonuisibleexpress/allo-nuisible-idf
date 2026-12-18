@@ -28,9 +28,9 @@ function delai(v: V, quoi: string): QR {
   return {
     q: choix(v.slug, 'dq', [`En combien de temps un technicien peut-il venir ${v.a} ?`, `Pouvez-vous intervenir rapidement ${v.a} ?`, `Intervenez-vous le jour même ${v.a} ?`]),
     a: `${dist ? dist + ' ' : ''}${choix(v.slug, 'da', [
-      `Pour ${quoi}, un technicien peut souvent passer le jour même, 7j/7. Le devis est gratuit.`,
-      `Nous intervenons 7j/7, souvent le jour même pour ${quoi}, avec un devis gratuit.`,
-      `Appelez le 07 68 07 72 19 : pour ${quoi}, une intervention le jour même est souvent possible, 7j/7.`,
+      `Pour ${quoi}, un technicien peut en général passer le jour même, 7j/7. Le devis est gratuit.`,
+      `Nous intervenons 7j/7, généralement le jour même pour ${quoi}, avec un devis gratuit.`,
+      `Appelez le 07 68 07 72 19 : pour ${quoi}, une intervention le jour même est en général possible, 7j/7.`,
     ])}`,
   }
 }

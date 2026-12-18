@@ -168,12 +168,12 @@ const FOURMIS: Record<string, string[]> = {
   ],
   'joinville-le-pont': [
     '### Fourmis à Joinville-le-Pont',
-    'À Joinville-le-Pont, les jardins des bords de **Marne** et des canaux accueillent de nombreuses colonies de fourmis noires. Au printemps, elles entrent par les seuils et les fissures des maisons de **Polangis** et d’**Oudinot**.',
+    'À Joinville-le-Pont, les jardins des bords de **Marne** et des canaux accueillent quantité de colonies de fourmis noires. Au printemps, elles entrent par les seuils et les fissures des maisons de **Polangis** et d’**Oudinot**.',
     'Gel appât sur les pistes, rapporté à la reine : c’est la colonie entière qui est touchée. Résultat en général sous 48 heures.',
   ],
   'paris-12': [
     '### Fourmis dans le 12e',
-    'Dans le 12e, les fourmis viennent souvent des espaces verts (**Bois de Vincennes**, **Parc Floral**, **parc de Bercy**, **Coulée verte**) et des cours intérieures. Elles remontent par les façades et les gaines jusqu’aux cuisines.',
+    'Dans le 12e, les fourmis viennent en général des espaces verts (**Bois de Vincennes**, **Parc Floral**, **parc de Bercy**, **Coulée verte**) et des cours intérieures. Elles remontent par les façades et les gaines jusqu’aux cuisines.',
     'En immeuble ancien, la fourmi pharaon, minuscule et jaune, peut aussi coloniser plusieurs appartements. Nous identifions l’espèce avant de traiter : voir [les espèces de fourmis](/fourmis).',
   ],
   alfortville: [
@@ -183,7 +183,7 @@ const FOURMIS: Record<string, string[]> = {
   ],
   'charenton-le-pont': [
     '### Fourmis à Charenton-le-Pont',
-    'À Charenton-le-Pont, les fourmis viennent souvent du **Bois de Vincennes** voisin et du **parc de Conflans**. Les logements des **franges du Bois** et des rez-de-chaussée sont les plus exposés.',
+    'À Charenton-le-Pont, les fourmis viennent en général du **Bois de Vincennes** voisin et du **parc de Conflans**. Les logements des **franges du Bois** et des rez-de-chaussée sont les plus exposés.',
     'Nous identifions l’espèce (fourmi noire des jardins, fourmi pharaon) puis posons un gel appât adapté. Le résultat se voit en général sous 48 heures.',
   ],
   'saint-mande': [
@@ -203,7 +203,7 @@ const FOURMIS: Record<string, string[]> = {
   ],
   creteil: [
     '### Fourmis à Créteil',
-    'À Créteil, autour du **lac**, de l’**île de loisirs** et des parcs **Dupeyroux** et de **la Brèche**, les colonies de fourmis sont nombreuses. Elles entrent dans les pavillons du **Vieux Créteil** et dans les rez-de-chaussée des résidences.',
+    'À Créteil, autour du **lac**, de l’**île de loisirs** et des parcs **Dupeyroux** et de **la Brèche**, les colonies de fourmis abondent. Elles entrent dans les pavillons du **Vieux Créteil** et dans les rez-de-chaussée des résidences.',
     'Nous posons un gel appât sur les pistes, que les ouvrières rapportent à la reine. Résultat en général sous 48 heures.',
   ],
   'ivry-sur-seine': [
@@ -228,7 +228,7 @@ const FOURMIS: Record<string, string[]> = {
   ],
   villejuif: [
     '### Fourmis à Villejuif',
-    'À Villejuif, le **parc des Hautes Bruyères**, le **parc du 8 mai 1945** et le **parc des Lilas** abritent de nombreuses colonies. Les fourmis entrent ensuite dans les pavillons et les rez-de-chaussée.',
+    'À Villejuif, le **parc des Hautes Bruyères**, le **parc du 8 mai 1945** et le **parc des Lilas** abritent quantité de colonies. Les fourmis entrent ensuite dans les pavillons et les rez-de-chaussée.',
     'Gel appât sur les pistes, adapté à l’espèce. Résultat en général sous 48 heures, dès 120 €.',
   ],
 }
@@ -236,7 +236,7 @@ const FOURMIS: Record<string, string[]> = {
 const PUCES: Record<string, string[]> = {
   'saint-maurice': [
     '### Puces à Saint-Maurice',
-    'Saint-Maurice est notre base : pour des puces dans un appartement du **Plateau** ou une maison des bords de **Marne**, nous intervenons rapidement. En maison, elles viennent souvent du jardin (hérissons, chats errants) ; en appartement, d’un animal ou d’un ancien occupant.',
+    'Saint-Maurice est notre base : pour des puces dans un appartement du **Plateau** ou une maison des bords de **Marne**, nous intervenons rapidement. En maison, elles viennent en général du jardin (hérissons, chats errants) ; en appartement, d’un animal ou d’un ancien occupant.',
     'Le traitement réussit quand l’animal (chez le vétérinaire) et le logement (chez nous) sont traités en même temps. Dès 120 €, second passage si besoin pour les puces qui sortent des cocons. Voir [le cycle de vie de la puce](/blog/cycle-de-vie-puce).',
   ],
   'maisons-alfort': [
@@ -246,17 +246,17 @@ const PUCES: Record<string, string[]> = {
   ],
   'joinville-le-pont': [
     '### Puces à Joinville-le-Pont',
-    'À Joinville-le-Pont, les maisons avec jardin au bord de la **Marne** reçoivent souvent des puces apportées par la faune des berges et les chats du quartier.',
+    'À Joinville-le-Pont, les maisons avec jardin au bord de la **Marne** reçoivent régulièrement des puces apportées par la faune des berges et les chats du quartier.',
     'Les œufs tombent là où l’animal se couche : panier, canapé, tapis. Nous traitons ces zones en priorité, en lien avec le traitement de l’animal par votre vétérinaire.',
   ],
   'paris-12': [
     '### Puces dans le 12e',
-    'Dans le 12e, beaucoup d’appartements anciens ont des parquets à larges fentes : un endroit idéal pour les larves et les cocons de puces. Un chat, un chien ou un ancien occupant avec un animal suffit à lancer une infestation.',
+    'Dans le 12e, bien des appartements anciens ont des parquets à larges fentes : un endroit idéal pour les larves et les cocons de puces. Un chat, un chien ou un ancien occupant avec un animal suffit à lancer une infestation.',
     'Au retour de vacances, des dizaines de puces qui sautent sur les jambes : ce sont des adultes qui attendaient dans leurs cocons. Nous traitons tout le logement, avec un second passage si besoin.',
   ],
   alfortville: [
     '### Puces à Alfortville',
-    'À Alfortville, ville dense, les puces se transmettent souvent par les animaux qui circulent dans les parties communes, ou restent dans un logement après le départ d’un occupant avec un animal.',
+    'À Alfortville, ville dense, les puces se transmettent en général par les animaux qui circulent dans les parties communes, ou restent dans un logement après le départ d’un occupant avec un animal.',
     'Nous traitons sols, textiles et couchage de l’animal, en lien avec votre vétérinaire. Dès 120 €, garantie 1 an.',
   ],
   'charenton-le-pont': [
@@ -276,7 +276,7 @@ const PUCES: Record<string, string[]> = {
   ],
   'nogent-sur-marne': [
     '### Puces à Nogent-sur-Marne',
-    'À Nogent-sur-Marne, les maisons avec jardin des **Hauts de Nogent** reçoivent souvent des puces apportées par les hérissons, les chats du voisinage ou la faune des bords de **Marne**.',
+    'À Nogent-sur-Marne, les maisons avec jardin des **Hauts de Nogent** reçoivent régulièrement des puces apportées par les hérissons, les chats du voisinage ou la faune des bords de **Marne**.',
     'Le panier, le canapé et la voiture de l’animal concentrent œufs et larves : nous les traitons en priorité. Dès 120 €, garantie 1 an.',
   ],
   creteil: [
@@ -301,7 +301,7 @@ const PUCES: Record<string, string[]> = {
   ],
   'vitry-sur-seine': [
     '### Puces à Vitry-sur-Seine',
-    'À Vitry-sur-Seine, nous traitons les puces dans les résidences comme dans les pavillons. En maison, elles viennent souvent du jardin ; en appartement, d’un animal ou d’un ancien occupant.',
+    'À Vitry-sur-Seine, nous traitons les puces dans les résidences comme dans les pavillons. En maison, elles viennent en général du jardin ; en appartement, d’un animal ou d’un ancien occupant.',
     'Après le traitement, passez l’aspirateur tous les jours pendant quelques semaines : les vibrations font sortir les dernières puces de leurs cocons, au contact des surfaces traitées.',
   ],
   villejuif: [

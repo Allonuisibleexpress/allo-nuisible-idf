@@ -80,7 +80,7 @@ const SITUATIONS: Record<Exclude<FamilleVille, 'guepes'>, { titre: (a: string) =
     ],
   },
   puces: {
-    titre: (a) => `Puces ${a} : les situations les plus fréquentes`,
+    titre: (a) => `Puces ${a} : les situations les plus courantes`,
     liste: [
       { t: (a) => `Puces de parquet au retour de vacances ${a}`, x: 'Des adultes attendaient dans leurs cocons : la chaleur et les vibrations de votre retour les font sortir toutes ensemble.', lien: { href: '/blog/puces-tout-savoir', label: 'Les puces expliquées' } },
       { t: (a) => `Puces sans animal ${a}`, x: 'Ancien occupant avec un animal, rongeurs, meuble d’occasion : les cocons peuvent attendre des semaines.' },

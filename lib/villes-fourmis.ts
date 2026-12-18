@@ -42,7 +42,7 @@ export const CONFIG_FOURMIS: VilleServiceConfig = {
       'Dans le bois humide (fenêtres, poutres)',
       'Au pied des murs et dans les pelouses',
     ],
-    signes: 'Signes fréquents : file de fourmis vers la cuisine, petits tas de terre ou de sable aux joints, fourmis ailées au printemps, sciure fine près du bois.',
+    signes: 'Signes courants : file de fourmis vers la cuisine, petits tas de terre ou de sable aux joints, fourmis ailées au printemps, sciure fine près du bois.',
   },
   methodes: [
     { titre: 'Gel appât professionnel', tag: 'Atteint la reine', texte: 'Un appât à action lente, posé en petites gouttes sur les pistes. Les ouvrières le rapportent au nid et le partagent avec les larves et la reine : toute la colonie est touchée.' },
@@ -71,15 +71,15 @@ export const CONFIG_FOURMIS: VilleServiceConfig = {
     {
       titre: 'Une reine ou plusieurs : le traitement change',
       paras: [
-        "Toutes les espèces ne fonctionnent pas de la même façon. Chez certaines, la colonie a **une seule reine** : l'atteindre suffit. Chez d'autres, dites polygynes, il y a **de nombreuses reines**, et la colonie peut se diviser en plusieurs nids : il faut alors un appât adapté, parfois plusieurs passages. Voir [tous les types de fourmis](/fourmis).",
+        "Toutes les espèces ne fonctionnent pas de la même façon. Chez certaines, la colonie a **une seule reine** : l'atteindre suffit. Chez d'autres, dites polygynes, il y a **plusieurs reines**, et la colonie peut se diviser en plusieurs nids : il faut alors un appât adapté, parfois plusieurs passages. Voir [tous les types de fourmis](/fourmis).",
       ],
       table: {
         head: ['Espèce', 'Reines', 'Traitement'],
         rows: [
           ['Fourmi noire des jardins (Lasius niger)', 'Une seule, en général', 'Gel appât sur les pistes, rapporté à la reine'],
-          ['Fourmi pharaon (Monomorium pharaonis)', 'Nombreuses, la colonie se divise', 'Appât adapté uniquement, jamais de spray'],
-          ['Fourmi Tapinoma (Tapinoma magnum)', 'Très nombreuses, supercolonies', 'Appâts, plusieurs passages, action avec les voisins : voir [notre article](/blog/tapinoma-magnum-fourmi-invasive)'],
-          ['Fourmis rouges (Myrmica)', 'Souvent plusieurs', 'Traitement direct du nid'],
+          ['Fourmi pharaon (Monomorium pharaonis)', 'Plusieurs, la colonie se divise', 'Appât adapté uniquement, jamais de spray'],
+          ['Fourmi Tapinoma (Tapinoma magnum)', 'Un très grand nombre, supercolonies', 'Appâts, plusieurs passages, action avec les voisins : voir [notre article](/blog/tapinoma-magnum-fourmi-invasive)'],
+          ['Fourmis rouges (Myrmica)', 'En général plusieurs', 'Traitement direct du nid'],
           ['Fourmi charpentière (Camponotus)', 'Une en général', 'Injection dans les galeries du bois'],
         ],
       },
@@ -130,7 +130,7 @@ const FAQ_COMMUNE = (a: string) => [
   { q: `Combien coûte un traitement contre les fourmis ${a} ?`, a: 'À partir de 120 € TTC. Le prix dépend de l\'espèce, de la surface et du nombre de nids. Le devis est gratuit et vous le connaissez avant toute intervention. Garantie 1 an.' },
   { q: 'Pourquoi le spray ne suffit-il pas ?', a: 'Il tue les ouvrières que vous voyez, mais pas la reine, qui reste dans le nid et continue de pondre. La colonie revient, parfois par un autre chemin. L\'appât professionnel, lui, est rapporté jusqu\'à la reine.' },
   { q: 'Faut-il quitter le logement ?', a: 'Non. Le gel appât est posé en petites gouttes dans les fentes et sur les pistes, sans pulvérisation dans les pièces. Pour un traitement direct du nid à l\'extérieur, vous pouvez rester chez vous.' },
-  { q: 'Combien de passages faut-il ?', a: 'Un seul suffit souvent pour une colonie à une reine. Pour les espèces à plusieurs reines (fourmi pharaon, Tapinoma), un ou plusieurs passages de contrôle sont prévus.' },
+  { q: 'Combien de passages faut-il ?', a: 'Un seul suffit en général pour une colonie à une reine. Pour les espèces à plusieurs reines (fourmi pharaon, Tapinoma), un ou plusieurs passages de contrôle sont prévus.' },
 ]
 
 export type VilleFourmis = Ville & { title: string }
@@ -163,7 +163,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
       'Nous suivons la piste jusqu\'à son origine et posons un gel appât professionnel que les ouvrières rapportent au nid. C\'est ainsi que la reine est atteinte, et que la colonie s\'arrête.',
     ],
     proches: ['Saint-Mandé', 'Fontenay-sous-Bois', 'Nogent-sur-Marne', 'Charenton-le-Pont'],
-    faq: [{ q: 'Des fourmis au 4e étage : d\'où viennent-elles ?', a: 'Souvent d\'un nid installé dans un mur, une gaine ou un faux plafond, parfois depuis la cour ou le rez-de-chaussée. Les ouvrières montent par les gaines techniques et les colonnes. Il faut retrouver la piste pour atteindre le nid.' }, ...FAQ_COMMUNE('à Vincennes')],
+    faq: [{ q: 'Des fourmis au 4e étage : d\'où viennent-elles ?', a: 'En général d\'un nid installé dans un mur, une gaine ou un faux plafond, parfois depuis la cour ou le rez-de-chaussée. Les ouvrières montent par les gaines techniques et les colonnes. Il faut retrouver la piste pour atteindre le nid.' }, ...FAQ_COMMUNE('à Vincennes')],
   },
   {
     slug: 'saint-mande',
@@ -192,7 +192,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     description: 'Fourmis à Saint-Maurice : intervention rapide depuis notre siège. Identification de l\'espèce, appâts jusqu\'à la reine.',
     contexte: [
       'À Saint-Maurice, où se trouve notre siège, nous intervenons contre les fourmis en appartement comme en maison, entre la Marne et le Bois de Vincennes. Le premier geste est toujours le même : identifier l\'espèce, car toutes ne se traitent pas de la même façon.',
-      'Pour la plupart des espèces, la colonie dépend d\'une seule reine : tant qu\'elle vit, elle pond et remplace les ouvrières tuées. Nos appâts sont conçus pour qu\'elle soit atteinte.',
+      'Pour une grande partie des espèces, la colonie dépend d\'une seule reine : tant qu\'elle vit, elle pond et remplace les ouvrières tuées. Nos appâts sont conçus pour qu\'elle soit atteinte.',
       'Depuis notre siège rue du Val d\'Osne, nos techniciens sont sur place rapidement, du quartier du Val d\'Osne aux abords du Bois de Vincennes et des bords de Marne.',
     ],
     proches: ['Charenton-le-Pont', 'Maisons-Alfort', 'Joinville-le-Pont', 'Saint-Maur-des-Fossés'],
@@ -224,7 +224,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Nogent-sur-Marne (94) : traitement et nid',
     description: 'Fourmis à Nogent-sur-Marne : fourmis volantes au printemps, nid tout proche. Localisation du nid et traitement.',
     contexte: [
-      'À Nogent-sur-Marne, beaucoup d\'appels arrivent au printemps et en été, quand des fourmis ailées apparaissent d\'un coup dans une pièce. Ce sont les futures reines et les mâles qui quittent le nid pour s\'accoupler : leur présence prouve qu\'une colonie est installée tout près.',
+      'À Nogent-sur-Marne, bien des appels arrivent au printemps et en été, quand des fourmis ailées apparaissent d\'un coup dans une pièce. Ce sont les futures reines et les mâles qui quittent le nid pour s\'accoupler : leur présence prouve qu\'une colonie est installée tout près.',
       'Nous localisons le nid d\'où elles sortent, puis traitons à l\'appât ou directement dans le nid, selon l\'endroit.',
     ],
     proches: ['Le Perreux-sur-Marne', 'Fontenay-sous-Bois', 'Joinville-le-Pont', 'Vincennes'],
@@ -240,11 +240,11 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis au Perreux-sur-Marne (94) : traitement et nid',
     description: 'Fourmis au Perreux-sur-Marne : maisons avec jardin, fourmis sous les seuils et dans le parquet. Traitement de la piste et du nid.',
     contexte: [
-      'Au Perreux-sur-Marne, dans les maisons avec jardin, les fourmis passent souvent sous les seuils de porte, par les joints de terrasse ou les fentes d\'un parquet ancien. Elles viennent chercher sucre, miettes et eau, puis repartent vers un nid installé dehors ou sous la dalle.',
+      'Au Perreux-sur-Marne, dans les maisons avec jardin, les fourmis passent couramment sous les seuils de porte, par les joints de terrasse ou les fentes d\'un parquet ancien. Elles viennent chercher sucre, miettes et eau, puis repartent vers un nid installé dehors ou sous la dalle.',
       'Nous traitons la piste et le nid quand il est accessible. L\'objectif reste d\'atteindre la reine, faute de quoi la colonie revient.',
     ],
     proches: ['Nogent-sur-Marne', 'Bry-sur-Marne', 'Champigny-sur-Marne', 'Fontenay-sous-Bois'],
-    faq: [{ q: 'Des fourmis sortent du parquet : est-ce grave ?', a: 'Le plus souvent, elles empruntent simplement les fentes entre les lames pour passer. Si vous voyez de la sciure fine, il peut s\'agir d\'une espèce qui creuse le bois humide : une inspection s\'impose.' }, ...FAQ_COMMUNE('au Perreux-sur-Marne')],
+    faq: [{ q: 'Des fourmis sortent du parquet : est-ce grave ?', a: 'En règle générale, elles empruntent simplement les fentes entre les lames pour passer. Si vous voyez de la sciure fine, il peut s\'agir d\'une espèce qui creuse le bois humide : une inspection s\'impose.' }, ...FAQ_COMMUNE('au Perreux-sur-Marne')],
   },
   {
     slug: 'bry-sur-marne',
@@ -290,7 +290,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     contexte: [
       'À Santeny, dans les maisons entourées de jardins et de champs, les fourmilières se trouvent dans les pelouses, sous les pierres et au pied des murs. Tant qu\'elles restent dehors, elles sont utiles ; c\'est quand elles entrent dans la maison qu\'il faut agir.',
       'Nous traitons uniquement les colonies qui envahissent la maison, avec un appât que les ouvrières rapportent jusqu\'à la reine.',
-      'Dans les longères et maisons anciennes, les murs en pierre et les vieux joints offrent de nombreux passages : nous repérons ceux qu\'empruntent les fourmis pour y concentrer l\'appât.',
+      'Dans les longères et maisons anciennes, les murs en pierre et les vieux joints offrent une multitude de passages : nous repérons ceux qu\'empruntent les fourmis pour y concentrer l\'appât.',
       'Village du plateau briard à la limite de la Seine-et-Marne, Santeny est entouré de terres agricoles : après la moisson ou un labour, les colonies dérangées cherchent parfois refuge dans les maisons voisines.',
     ],
     proches: ['Villecresnes', 'Marolles-en-Brie', 'Mandres-les-Roses', 'Périgny'],
@@ -306,7 +306,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Maisons-Alfort (94) : traitement et nid',
     description: 'Fourmis à Maisons-Alfort : après les astuces maison qui échouent : gel appât professionnel jusqu\'à la reine.',
     contexte: [
-      'À Maisons-Alfort, beaucoup d\'habitants ont déjà tout essayé avant de nous appeler : vinaigre, marc de café, craie, spray du supermarché. Ces astuces détournent les fourmis quelques jours, mais ne touchent jamais la reine.',
+      'À Maisons-Alfort, bien des habitants ont déjà tout essayé avant de nous appeler : vinaigre, marc de café, craie, spray du supermarché. Ces astuces détournent les fourmis quelques jours, mais ne touchent jamais la reine.',
       'Notre gel appât professionnel agit lentement : les ouvrières le rapportent au nid, et c\'est toute la colonie, reine comprise, qui est éliminée.',
     ],
     proches: ['Saint-Maurice', 'Alfortville', 'Charenton-le-Pont', 'Créteil'],
@@ -322,9 +322,9 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Joinville-le-Pont (94) : traitement et nid',
     description: 'Fourmis à Joinville-le-Pont : fourmis qui reviennent chaque printemps : traitement de la colonie et de sa reine.',
     contexte: [
-      'À Joinville-le-Pont, les fourmis réapparaissent souvent chaque printemps au même endroit : même fenêtre, même placard. C\'est le signe que la colonie n\'a jamais été détruite et que sa reine a survécu à l\'hiver.',
+      'À Joinville-le-Pont, il arrive que les fourmis réapparaissent chaque printemps au même endroit : même fenêtre, même placard. C\'est le signe que la colonie n\'a jamais été détruite et que sa reine a survécu à l\'hiver.',
       'Nous traitons la colonie dans son ensemble, à l\'appât ou dans le nid, pour rompre ce cycle.',
-      'Les bords de Marne et les jardins en pente douce offrent beaucoup de sols meubles où les fourmis creusent : nous traitons la colonie qui entre, pas les fourmilières utiles du fond du jardin.',
+      'Les bords de Marne et les jardins en pente douce offrent de larges surfaces de sol meuble où les fourmis creusent : nous traitons la colonie qui entre, pas les fourmilières utiles du fond du jardin.',
     ],
     proches: ['Saint-Maurice', 'Saint-Maur-des-Fossés', 'Nogent-sur-Marne', 'Champigny-sur-Marne'],
     faq: [{ q: 'Les fourmis reviennent chaque année : pourquoi ?', a: 'Parce que la colonie a survécu. Les ouvrières meurent en partie l\'hiver, mais la reine vit plusieurs années et relance la colonie au printemps. Seul un traitement qui l\'atteint règle le problème.' }, ...FAQ_COMMUNE('à Joinville-le-Pont')],
@@ -340,10 +340,10 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     description: 'Fourmis à Paris 12e : fourmis pharaon et fourmis noires en appartement. Appât adapté, jamais de spray.',
     contexte: [
       'Dans le 12e, en appartement chauffé toute l\'année, nous rencontrons parfois la fourmi pharaon : minuscule, jaune pâle, elle niche derrière les plinthes, dans les prises et les cloisons. Elle est présente en toute saison, pas seulement au printemps.',
-      'Chaque colonie compte de nombreuses reines : un spray la fait éclater en plusieurs nids. Seul un appât adapté, rapporté par les ouvrières, atteint toutes les reines.',
+      'Chaque colonie compte plusieurs reines : un spray la fait éclater en plusieurs nids. Seul un appât adapté, rapporté par les ouvrières, atteint toutes les reines.',
     ],
     proches: ['Saint-Mandé', 'Charenton-le-Pont', 'Vincennes', 'Paris 11e'],
-    faq: [{ q: 'Qu\'est-ce que la fourmi pharaon ?', a: 'Une très petite fourmi jaune pâle qui vit à l\'intérieur des bâtiments chauffés. Ses colonies comptent de nombreuses reines et se divisent facilement : il ne faut jamais la pulvériser, mais la traiter avec un appât adapté.' }, ...FAQ_COMMUNE('à Paris 12e')],
+    faq: [{ q: 'Qu\'est-ce que la fourmi pharaon ?', a: 'Une très petite fourmi jaune pâle qui vit à l\'intérieur des bâtiments chauffés. Ses colonies comptent plusieurs reines et se divisent facilement : il ne faut jamais la pulvériser, mais la traiter avec un appât adapté.' }, ...FAQ_COMMUNE('à Paris 12e')],
   },
   {
     slug: 'alfortville',
@@ -387,7 +387,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Ivry-sur-Seine (94) : traitement et nid',
     description: 'Fourmis à Ivry-sur-Seine : fourmis dans les salles de bains et cuisines. Appât sur les passages, joints à refaire.',
     contexte: [
-      'À Ivry-sur-Seine, nous trouvons souvent des fourmis dans les salles de bains et autour des éviers : elles cherchent l\'eau autant que le sucre. Les joints abîmés et les passages de tuyaux leur servent de couloir.',
+      'À Ivry-sur-Seine, nous trouvons régulièrement des fourmis dans les salles de bains et autour des éviers : elles cherchent l\'eau autant que le sucre. Les joints abîmés et les passages de tuyaux leur servent de couloir.',
       'Nous traitons à l\'appât le long de ces passages et conseillons de refaire les joints, pour que la colonie ne trouve plus d\'accès.',
       'Dans les logements récents des nouveaux quartiers comme dans les immeubles anciens, une fuite ou une condensation qui dure attire aussi les fourmis : la réparer fait partie de la solution.',
     ],
@@ -404,7 +404,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Saint-Maur-des-Fossés (94) : traitement et nid',
     description: 'Fourmis à Saint-Maur-des-Fossés : maisons et jardins, vigilance sur les fourmis envahissantes. Appâts et plusieurs passages.',
     contexte: [
-      'À Saint-Maur-des-Fossés, ville de maisons et de jardins, il faut rester attentif aux fourmis envahissantes comme Tapinoma magnum, arrivée en France dans les années 2000 et diffusée notamment par les plantes en pot. Ses colonies comptent de très nombreuses reines.',
+      'À Saint-Maur-des-Fossés, ville de maisons et de jardins, il faut rester attentif aux fourmis envahissantes comme Tapinoma magnum, arrivée en France dans les années 2000 et diffusée notamment par les plantes en pot. Ses colonies comptent un très grand nombre de reines.',
       'Contre ces espèces, un traitement ponctuel ne suffit pas : il faut des appâts adaptés, plusieurs passages, et parfois une action avec les voisins.',
     ],
     proches: ['Saint-Maurice', 'Joinville-le-Pont', 'Créteil', 'Champigny-sur-Marne'],
@@ -420,10 +420,10 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Fontenay-sous-Bois (94) : traitement et nid',
     description: 'Fourmis à Fontenay-sous-Bois : fourmis rouges qui piquent, fourmis noires en cuisine. Traitement du nid et des reines.',
     contexte: [
-      'À Fontenay-sous-Bois, nous intervenons dans les maisons, les résidences et les bureaux. Les petites fourmis rousses des pelouses, les myrmicines, piquent quand on s\'assoit près de leur nid : c\'est souvent ce qui pousse les familles à appeler.',
-      'Ces fourmis rouges ont souvent plusieurs reines : nous traitons le nid lui-même, et pas seulement les fourmis qui se promènent.',
+      'À Fontenay-sous-Bois, nous intervenons dans les maisons, les résidences et les bureaux. Les petites fourmis rousses des pelouses, les myrmicines, piquent quand on s\'assoit près de leur nid : c\'est en général ce qui pousse les familles à appeler.',
+      'Ces fourmis rouges ont en général plusieurs reines : nous traitons le nid lui-même, et pas seulement les fourmis qui se promènent.',
       'Si votre jardin borde une pelouse publique ou une résidence, la colonie peut s\'étendre de part et d\'autre de la clôture : nous vous disons s\'il faut prévenir les voisins pour que le traitement tienne.',
-      'Dans les bureaux du Val de Fontenay, les pistes mènent souvent aux cuisines d\'étage et aux distributeurs : nous y posons l\'appât en dehors des heures d\'ouverture.',
+      'Dans les bureaux du Val de Fontenay, les pistes mènent en général aux cuisines d\'étage et aux distributeurs : nous y posons l\'appât en dehors des heures d\'ouverture.',
     ],
     proches: ['Vincennes', 'Nogent-sur-Marne', 'Montreuil', 'Saint-Mandé'],
     faq: [{ q: 'Les fourmis piquent-elles ?', a: 'Certaines oui : les petites fourmis rouges des pelouses piquent, et la piqûre brûle quelques minutes. La fourmi noire des jardins, elle, ne pique pas, mais peut mordre. Dans les deux cas, on traite le nid.' }, ...FAQ_COMMUNE('à Fontenay-sous-Bois')],
@@ -438,11 +438,11 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Vitry-sur-Seine (94) : traitement et nid',
     description: 'Fourmis à Vitry-sur-Seine : grands ensembles, fourmis pharaon. Appât adapté, jamais de pulvérisation.',
     contexte: [
-      'À Vitry-sur-Seine, dans les grands ensembles chauffés, une colonie de fourmis pharaon peut s\'étendre d\'un appartement à l\'autre par les gaines. L\'erreur la plus fréquente est de pulvériser un insecticide : la colonie se divise et se disperse.',
+      'À Vitry-sur-Seine, dans les grands ensembles chauffés, une colonie de fourmis pharaon peut s\'étendre d\'un appartement à l\'autre par les gaines. L\'erreur la plus courante est de pulvériser un insecticide : la colonie se divise et se disperse.',
       'Nous traitons avec un appât adapté, sans pulvérisation, et nous recommandons une action sur tout l\'immeuble quand plusieurs logements sont touchés.',
     ],
     proches: ['Ivry-sur-Seine', 'Alfortville', 'Choisy-le-Roi', 'Villejuif'],
-    faq: [{ q: 'Pourquoi ne pas pulvériser sur les fourmis pharaon ?', a: 'Parce que leurs colonies ont de nombreuses reines et se divisent facilement. Un spray tue des ouvrières, stresse la colonie, et des groupes partent fonder de nouveaux nids ailleurs. L\'appât, lui, est rapporté à toutes les reines.' }, ...FAQ_COMMUNE('à Vitry-sur-Seine')],
+    faq: [{ q: 'Pourquoi ne pas pulvériser sur les fourmis pharaon ?', a: 'Parce que leurs colonies ont plusieurs reines et se divisent facilement. Un spray tue des ouvrières, stresse la colonie, et des groupes partent fonder de nouveaux nids ailleurs. L\'appât, lui, est rapporté à toutes les reines.' }, ...FAQ_COMMUNE('à Vitry-sur-Seine')],
   },
   {
     slug: 'champigny-sur-marne',
@@ -458,7 +458,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
       'Une fois le nid trouvé, nous le traitons directement ou posons l\'appât sur le chemin des ouvrières, pour que la reine soit atteinte.',
     ],
     proches: ['Saint-Maur-des-Fossés', 'Villiers-sur-Marne', 'Chennevières-sur-Marne', 'Joinville-le-Pont'],
-    faq: [{ q: 'Comment trouver le nid ?', a: 'Suivez la file de fourmis dans le sens inverse, aux heures où elles sont actives. Elle mène souvent à une fissure, un seuil ou un joint. Si la piste se perd dans un mur, le technicien prend le relais.' }, ...FAQ_COMMUNE('à Champigny-sur-Marne')],
+    faq: [{ q: 'Comment trouver le nid ?', a: 'Suivez la file de fourmis dans le sens inverse, aux heures où elles sont actives. Elle mène en général à une fissure, un seuil ou un joint. Si la piste se perd dans un mur, le technicien prend le relais.' }, ...FAQ_COMMUNE('à Champigny-sur-Marne')],
   },
   {
     slug: 'villejuif',
@@ -491,7 +491,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
       'Un court-circuit, un disjoncteur qui saute ou un appareil qui grésille peuvent être liés à des fourmis installées dedans : signalez-le au technicien, qui adaptera son intervention.',
     ],
     proches: ['Vitry-sur-Seine', 'Orly', 'Thiais', 'Villeneuve-le-Roi'],
-    faq: [{ q: 'Des fourmis dans une prise électrique : que faire ?', a: 'Ne pulvérisez rien dans la prise. Coupez le courant si vous voyez beaucoup de fourmis, et appelez-nous : nous posons un appât à proximité, que les ouvrières rapportent au nid.' }, ...FAQ_COMMUNE('à Choisy-le-Roi')],
+    faq: [{ q: 'Des fourmis dans une prise électrique : que faire ?', a: 'Ne pulvérisez rien dans la prise. Coupez le courant si vous voyez des fourmis en grand nombre, et appelez-nous : nous posons un appât à proximité, que les ouvrières rapportent au nid.' }, ...FAQ_COMMUNE('à Choisy-le-Roi')],
   },
   {
     slug: 'le-kremlin-bicetre',
@@ -536,7 +536,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Cachan (94) : traitement et nid',
     description: 'Fourmis à Cachan : familles avec enfants. Gel appât en petites gouttes hors de portée, jusqu\'à la reine.',
     contexte: [
-      'À Cachan, beaucoup de familles nous demandent un traitement compatible avec les enfants. Le gel appât est déposé en toutes petites gouttes, dans les fentes et derrière les meubles, là où les enfants n\'ont pas accès.',
+      'À Cachan, bien des familles nous demandent un traitement compatible avec les enfants. Le gel appât est déposé en toutes petites gouttes, dans les fentes et derrière les meubles, là où les enfants n\'ont pas accès.',
       'C\'est aussi la méthode la plus efficace : les ouvrières le rapportent au nid et la reine est atteinte.',
     ],
     proches: ['Arcueil', 'L\'Haÿ-les-Roses', 'Villejuif', 'Fresnes'],
@@ -552,11 +552,11 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Villeneuve-Saint-Georges (94) : traitement et nid',
     description: 'Fourmis à Villeneuve-Saint-Georges : identification de l\'espèce puis traitement adapté pour atteindre la ou les reines.',
     contexte: [
-      'À Villeneuve-Saint-Georges, nous commençons par identifier l\'espèce : fourmi noire des jardins, fourmi pharaon ou fourmi charpentière ne se traitent pas de la même façon. La couleur, la taille et l\'endroit où elles circulent suffisent souvent.',
+      'À Villeneuve-Saint-Georges, nous commençons par identifier l\'espèce : fourmi noire des jardins, fourmi pharaon ou fourmi charpentière ne se traitent pas de la même façon. La couleur, la taille et l\'endroit où elles circulent suffisent dans bien des cas.',
       'Une fois l\'espèce connue, nous choisissons l\'appât ou le traitement du nid le plus adapté pour atteindre la ou les reines.',
     ],
     proches: ['Valenton', 'Villeneuve-le-Roi', 'Limeil-Brévannes', 'Choisy-le-Roi'],
-    faq: [{ q: 'Comment reconnaître l\'espèce de fourmi ?', a: 'Regardez la taille, la couleur et l\'endroit : petite et noire en cuisine au printemps, c\'est souvent la fourmi des jardins ; minuscule et jaune pâle toute l\'année en appartement, la fourmi pharaon ; grande et noire près du bois, une charpentière. Une photo nous aide aussi.' }, ...FAQ_COMMUNE('à Villeneuve-Saint-Georges')],
+    faq: [{ q: 'Comment reconnaître l\'espèce de fourmi ?', a: 'Regardez la taille, la couleur et l\'endroit : petite et noire en cuisine au printemps, c\'est en général la fourmi des jardins ; minuscule et jaune pâle toute l\'année en appartement, la fourmi pharaon ; grande et noire près du bois, une charpentière. Une photo nous aide aussi.' }, ...FAQ_COMMUNE('à Villeneuve-Saint-Georges')],
   },
   {
     slug: 'l-hay-les-roses',
@@ -572,7 +572,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
       'Nous traitons les colonies qui entrent dans la maison et conseillons de lutter contre les pucerons pour éloigner les fourmis des façades.',
     ],
     proches: ['Cachan', 'Fresnes', 'Chevilly-Larue', 'Villejuif'],
-    faq: [{ q: 'Des fourmis sur les rosiers : faut-il s\'inquiéter ?', a: 'Elles y élèvent des pucerons pour leur miellat. Ce n\'est pas grave pour la maison, mais une forte colonie près de la façade finit souvent par entrer. Traitez les pucerons et surveillez les pistes vers la cuisine.' }, ...FAQ_COMMUNE('à L\'Haÿ-les-Roses')],
+    faq: [{ q: 'Des fourmis sur les rosiers : faut-il s\'inquiéter ?', a: 'Elles y élèvent des pucerons pour leur miellat. Ce n\'est pas grave pour la maison, mais une forte colonie près de la façade finit en général par entrer. Traitez les pucerons et surveillez les pistes vers la cuisine.' }, ...FAQ_COMMUNE('à L\'Haÿ-les-Roses')],
   },
   {
     slug: 'villiers-sur-marne',
@@ -584,7 +584,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Villiers-sur-Marne (94) : traitement et nid',
     description: 'Fourmis à Villiers-sur-Marne : appât professionnel, contrôle jusqu\'à disparition des pistes. Garantie 1 an.',
     contexte: [
-      'À Villiers-sur-Marne, après la pose de l\'appât, les fourmis sont souvent plus nombreuses pendant un ou deux jours : elles viennent chercher l\'appât pour le rapporter au nid. C\'est le signe que le traitement fonctionne.',
+      'À Villiers-sur-Marne, après la pose de l\'appât, on voit en général davantage de fourmis pendant un ou deux jours : elles viennent chercher l\'appât pour le rapporter au nid. C\'est le signe que le traitement fonctionne.',
       'Les pistes diminuent ensuite, puis disparaissent quand la reine et le couvain sont atteints. Un passage de contrôle est prévu si besoin.',
     ],
     proches: ['Champigny-sur-Marne', 'Le Plessis-Trévise', 'Bry-sur-Marne', 'Chennevières-sur-Marne'],
@@ -600,7 +600,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Fresnes (94) : traitement et nid',
     description: 'Fourmis à Fresnes : fourmis qui reviennent après un spray. Appât professionnel qui atteint la reine.',
     contexte: [
-      'À Fresnes, beaucoup de familles voient les fourmis disparaître après un spray, puis réapparaître quelques jours plus tard dans une autre pièce. Ce n\'est pas une nouvelle colonie : c\'est la même, qui s\'est déplacée ou divisée.',
+      'À Fresnes, bien des familles voient les fourmis disparaître après un spray, puis réapparaître quelques jours plus tard dans une autre pièce. Ce n\'est pas une nouvelle colonie : c\'est la même, qui s\'est déplacée ou divisée.',
       'Nous remplaçons ces traitements de surface par un appât professionnel, qui atteint la reine et met fin au problème.',
     ],
     proches: ['L\'Haÿ-les-Roses', 'Cachan', 'Chevilly-Larue', 'Thiais'],
@@ -616,9 +616,9 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Limeil-Brévannes (94) : traitement et nid',
     description: 'Fourmis à Limeil-Brévannes : fourmis sous les dalles et terrasses des maisons récentes. Appât aux joints et seuils.',
     contexte: [
-      'À Limeil-Brévannes, dans les quartiers récents, les fourmis nichent souvent sous les dalles de terrasse, les allées pavées et les bordures. Elles remontent par les joints jusqu\'aux portes-fenêtres.',
+      'À Limeil-Brévannes, dans les quartiers récents, les fourmis nichent couramment sous les dalles de terrasse, les allées pavées et les bordures. Elles remontent par les joints jusqu\'aux portes-fenêtres.',
       'Nous traitons à l\'appât au niveau des joints et des seuils, sans soulever les dalles, pour que les ouvrières le rapportent à la reine.',
-      'Après des travaux de terrasse ou d\'aménagement, il est fréquent qu\'une colonie dérangée cherche un nouvel abri contre la maison : c\'est souvent à ce moment que les fourmis apparaissent dans le séjour.',
+      'Après des travaux de terrasse ou d\'aménagement, il est courant qu\'une colonie dérangée cherche un nouvel abri contre la maison : c\'est en général à ce moment que les fourmis apparaissent dans le séjour.',
       'Dans les maisons neuves, les gaines électriques et les passages de câbles dans les cloisons servent aussi de couloirs : nous les inspectons avant de choisir où poser l\'appât.',
     ],
     proches: ['Valenton', 'Boissy-Saint-Léger', 'Villeneuve-Saint-Georges', 'Bonneuil-sur-Marne'],
@@ -638,7 +638,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
       'Si une nouvelle plante est suivie d\'une invasion, nous traitons la colonie avant qu\'elle ne s\'étende au jardin et aux voisins.',
     ],
     proches: ['Choisy-le-Roi', 'Villeneuve-le-Roi', 'Thiais', 'Vitry-sur-Seine'],
-    faq: [{ q: 'Les fourmis peuvent-elles arriver avec une plante en pot ?', a: 'Oui, c\'est même un mode de diffusion connu des fourmis envahissantes. Inspectez la terre des plantes achetées, surtout méditerranéennes, et isolez un pot d\'où sortent beaucoup de fourmis.' }, ...FAQ_COMMUNE('à Orly')],
+    faq: [{ q: 'Les fourmis peuvent-elles arriver avec une plante en pot ?', a: 'Oui, c\'est même un mode de diffusion connu des fourmis envahissantes. Inspectez la terre des plantes achetées, surtout méditerranéennes, et isolez un pot d\'où sortent des fourmis en nombre.' }, ...FAQ_COMMUNE('à Orly')],
   },
   {
     slug: 'arcueil',
@@ -650,7 +650,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Arcueil (94) : traitement et nid',
     description: 'Fourmis à Arcueil : bureaux et logements. Appât hors heures de travail, consignes aux équipes.',
     contexte: [
-      'À Arcueil, nous intervenons dans des bureaux et espaces de travail où les fourmis visitent les cuisines partagées, les fontaines à eau et les poubelles. Les pistes passent souvent par les faux planchers et les goulottes.',
+      'À Arcueil, nous intervenons dans des bureaux et espaces de travail où les fourmis visitent les cuisines partagées, les fontaines à eau et les poubelles. Les pistes passent régulièrement par les faux planchers et les goulottes.',
       'Nous traitons à l\'appât en dehors des heures de travail si besoin, et donnons des consignes simples aux équipes.',
     ],
     proches: ['Cachan', 'Gentilly', 'Le Kremlin-Bicêtre', 'Villejuif'],
@@ -666,7 +666,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Villeneuve-le-Roi (94) : traitement et nid',
     description: 'Fourmis à Villeneuve-le-Roi : pavillons : traitement ciblé de la colonie qui entre, pas de tout le jardin.',
     contexte: [
-      'À Villeneuve-le-Roi, en pavillon, la question revient souvent : faut-il traiter le jardin ou la maison ? Dans la plupart des cas, il suffit de traiter les colonies qui entrent, en suivant leurs pistes jusqu\'au nid.',
+      'À Villeneuve-le-Roi, en pavillon, la question revient régulièrement : faut-il traiter le jardin ou la maison ? En règle générale, il suffit de traiter les colonies qui entrent, en suivant leurs pistes jusqu\'au nid.',
       'Traiter tout le jardin est inutile et ne garantit pas d\'atteindre la bonne reine ; nous ciblons la colonie responsable.',
     ],
     proches: ['Orly', 'Ablon-sur-Seine', 'Choisy-le-Roi', 'Villeneuve-Saint-Georges'],
@@ -682,7 +682,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis au Plessis-Trévise (94) : traitement et nid',
     description: 'Fourmis au Plessis-Trévise : foyers avec animaux, fourmis attirées par les gamelles. Appât hors de portée.',
     contexte: [
-      'Au Plessis-Trévise, beaucoup de maisons abritent chiens et chats. Les fourmis sont attirées par les croquettes et l\'eau des gamelles, et les pistes mènent souvent au coin repas de l\'animal.',
+      'Au Plessis-Trévise, bien des maisons abritent chiens et chats. Les fourmis sont attirées par les croquettes et l\'eau des gamelles, et les pistes mènent en général au coin repas de l\'animal.',
       'Nous posons l\'appât hors de portée des animaux et conseillons de déplacer les gamelles le temps du traitement.',
     ],
     proches: ['Villiers-sur-Marne', 'Chennevières-sur-Marne', 'Champigny-sur-Marne', 'Sucy-en-Brie'],
@@ -714,12 +714,12 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Chennevières-sur-Marne (94) : traitement et nid',
     description: 'Fourmis à Chennevières-sur-Marne : fourmis noires et fourmis rouges des jardins. Traitement adapté à chaque espèce.',
     contexte: [
-      'À Chennevières-sur-Marne, sur les coteaux et dans les jardins, nous rencontrons fourmis noires et petites fourmis rouges. Les rouges piquent et nichent souvent dans les pelouses humides, sous les pierres et les bordures.',
+      'À Chennevières-sur-Marne, sur les coteaux et dans les jardins, nous rencontrons fourmis noires et petites fourmis rouges. Les rouges piquent et nichent couramment dans les pelouses humides, sous les pierres et les bordures.',
       'L\'espèce change le traitement : appât pour les noires qui entrent, traitement direct du nid pour les rouges qui ont plusieurs reines.',
-      'Sur les terrains en pente, l\'eau de pluie ruisselle vers les fondations et les sous-sols : les colonies remontent alors vers les pièces sèches de la maison, souvent au rez-de-chaussée.',
+      'Sur les terrains en pente, l\'eau de pluie ruisselle vers les fondations et les sous-sols : les colonies remontent alors vers les pièces sèches de la maison, en général au rez-de-chaussée.',
     ],
     proches: ['Champigny-sur-Marne', 'Le Plessis-Trévise', 'Sucy-en-Brie', 'Ormesson-sur-Marne'],
-    faq: [{ q: 'Fourmis rouges ou noires : quelle différence ?', a: 'La fourmi noire des jardins ne pique pas et a en général une seule reine. Les petites fourmis rouges piquent et ont souvent plusieurs reines. Le traitement n\'est donc pas le même.' }, ...FAQ_COMMUNE('à Chennevières-sur-Marne')],
+    faq: [{ q: 'Fourmis rouges ou noires : quelle différence ?', a: 'La fourmi noire des jardins ne pique pas et a en général une seule reine. Les petites fourmis rouges piquent et ont en général plusieurs reines. Le traitement n\'est donc pas le même.' }, ...FAQ_COMMUNE('à Chennevières-sur-Marne')],
   },
   {
     slug: 'gentilly',
@@ -763,7 +763,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Boissy-Saint-Léger (94) : traitement et nid',
     description: 'Fourmis à Boissy-Saint-Léger : au-delà de la terre de diatomée : appât professionnel rapporté jusqu\'au nid.',
     contexte: [
-      'À Boissy-Saint-Léger, on nous demande souvent si la terre de diatomée suffit. Elle peut gêner les fourmis sur leur passage, mais elle ne pénètre pas dans le nid : la reine n\'est pas touchée.',
+      'À Boissy-Saint-Léger, on nous demande régulièrement si la terre de diatomée suffit. Elle peut gêner les fourmis sur leur passage, mais elle ne pénètre pas dans le nid : la reine n\'est pas touchée.',
       'Nous traitons à l\'appât professionnel, que les ouvrières rapportent au nid, puis vérifions la disparition des pistes.',
     ],
     proches: ['Sucy-en-Brie', 'Limeil-Brévannes', 'Valenton', 'Santeny'],
@@ -779,7 +779,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     title: 'Fourmis à Valenton (94) : traitement et nid',
     description: 'Fourmis à Valenton : locataires et bailleurs. Traitement du logement, compte rendu avec l\'espèce identifiée.',
     contexte: [
-      'À Valenton, beaucoup de nos clients sont locataires en résidence ou en pavillon. Quand la colonie vient des murs ou des parties communes, le propriétaire ou le bailleur doit être prévenu.',
+      'À Valenton, une bonne partie de nos clients sont locataires en résidence ou en pavillon. Quand la colonie vient des murs ou des parties communes, le propriétaire ou le bailleur doit être prévenu.',
       'Nous traitons le logement et pouvons fournir un compte rendu pour le bailleur, avec l\'espèce identifiée et l\'origine probable de la colonie.',
     ],
     proches: ['Villeneuve-Saint-Georges', 'Limeil-Brévannes', 'Créteil', 'Bonneuil-sur-Marne'],
@@ -790,9 +790,9 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     "À Évry-Courcouronnes, les dalles, les jardinières en béton et les joints des passerelles abritent des nids de fourmis noires, qui entrent dans les logements du rez-de-chaussée et des premiers étages au printemps.",
     "Dans les grandes résidences chauffées toute l'année, on rencontre parfois la fourmi pharaon, minuscule et jaune pâle, qui circule par les gaines et les colonnes. Elle se traite uniquement à l'appât : un spray la fait se disperser en plusieurs colonies.",
   ], ["Ris-Orangis", "Corbeil-Essonnes", "Lisses", "Bondoufle"],
-  { q: "Des fourmis minuscules et jaunes dans ma salle de bains : qu'est-ce que c'est ?", a: "Probablement la fourmi pharaon, fréquente dans les immeubles chauffés. Elle a plusieurs reines et se divise si on la dérange avec un insecticide en spray. Il faut un appât professionnel, posé sur ses pistes, et un ou deux passages de contrôle." }),
+  { q: "Des fourmis minuscules et jaunes dans ma salle de bains : qu'est-ce que c'est ?", a: "Probablement la fourmi pharaon, courante dans les immeubles chauffés. Elle a plusieurs reines et se divise si on la dérange avec un insecticide en spray. Il faut un appât professionnel, posé sur ses pistes, et un ou deux passages de contrôle." }),
   vf("Corbeil-Essonnes", "à Corbeil-Essonnes", 'corbeil-essonnes', D91, [
-    "À Corbeil-Essonnes, les vieux murs en pierre, les jardins en pente et les bords de la Seine et de l'Essonne offrent aux fourmis noires des jardins de nombreux sites de nidification, tout contre les maisons.",
+    "À Corbeil-Essonnes, les vieux murs en pierre, les jardins en pente et les bords de la Seine et de l'Essonne offrent aux fourmis noires des jardins une multitude de sites de nidification, tout contre les maisons.",
     "Les colonnes de fourmis entrent par les seuils, les fissures du carrelage et les joints de fenêtres. Nous suivons la piste jusqu'au nid et posons un gel appât que les ouvrières rapportent à la reine.",
   ], ["Évry-Courcouronnes", "Saint-Germain-lès-Corbeil", "Villabé", "Le Coudray-Montceaux"],
   { q: "Les fourmis sortent d'un mur en pierre : faut-il le démonter ?", a: "Non. L'appât est déposé sur la piste, au plus près de la fissure : les ouvrières l'emportent dans le nid, où il atteint la reine. Une fois la colonie éteinte, on peut rejointoyer la fissure." }),
@@ -805,7 +805,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     "Savigny-sur-Orge est une ville de pavillons avec jardin, au bord de l'Orge. Les fourmis noires y nichent dans les pelouses, les bordures et sous les terrasses, puis entrent dans les maisons dès les beaux jours.",
     "Les vérandas et les cuisines ouvertes sur le jardin sont les premières touchées. Un appât posé sur la piste atteint le nid, même s'il est dehors.",
   ], ["Viry-Châtillon", "Morsang-sur-Orge", "Juvisy-sur-Orge", "Épinay-sur-Orge"],
-  { q: "Pourquoi les fourmis entrent-elles par la véranda ?", a: "La véranda chauffe vite au soleil et touche le jardin : les fourmis entrent par les joints du seuil et des montants. Le nid est souvent juste dehors, sous une dalle ou dans une bordure." }),
+  { q: "Pourquoi les fourmis entrent-elles par la véranda ?", a: "La véranda chauffe vite au soleil et touche le jardin : les fourmis entrent par les joints du seuil et des montants. Le nid est en général juste dehors, sous une dalle ou dans une bordure." }),
   vf("Palaiseau", "à Palaiseau", 'palaiseau', D91, [
     "À Palaiseau, les maisons de la vallée de l'Yvette et de Lozère ont des jardins en pente, des murets et des boiseries : des endroits où les fourmis noires et parfois les fourmis charpentières installent leurs nids.",
     "La fourmi charpentière, plus grosse et noire, creuse le bois humide des terrasses, des poutres et des encadrements. Sa présence demande de chercher le bois abîmé en plus de traiter le nid.",
@@ -817,10 +817,10 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
   ], ["Paray-Vieille-Poste", "Juvisy-sur-Orge", "Morangis", "Ablon-sur-Seine"],
   { q: "Des fourmis dans un local alimentaire : pouvez-vous intervenir sans fermer ?", a: "Oui. L'appât en gel est posé en petites gouttes dans les fentes, hors des surfaces de préparation, sans pulvérisation. L'activité continue et une attestation vous est remise." }),
   vf("Sainte-Geneviève-des-Bois", "à Sainte-Geneviève-des-Bois", 'sainte-genevieve-des-bois', D91, [
-    "Sainte-Geneviève-des-Bois compte de nombreux pavillons avec pelouse et potager. Les fourmis noires y forment de grosses colonies, qui entrent dans les maisons par les seuils et les fissures des dalles.",
+    "Sainte-Geneviève-des-Bois compte un grand nombre de pavillons avec pelouse et potager. Les fourmis noires y forment de grosses colonies, qui entrent dans les maisons par les seuils et les fissures des dalles.",
     "Les pucerons des arbres fruitiers et des rosiers nourrissent ces colonies tout l'été. Traiter le nid, et limiter les pucerons, évite qu'elles reviennent l'année suivante.",
   ], ["Saint-Michel-sur-Orge", "Fleury-Mérogis", "Morsang-sur-Orge", "Villemoisson-sur-Orge"],
-  { q: "Les fourmis et les pucerons sont-ils liés ?", a: "Oui. Les fourmis élèvent les pucerons pour le miellat sucré qu'ils produisent, et les protègent. Beaucoup de pucerons au jardin signifie souvent une grosse colonie de fourmis tout près." }),
+  { q: "Les fourmis et les pucerons sont-ils liés ?", a: "Oui. Les fourmis élèvent les pucerons pour le miellat sucré qu'ils produisent, et les protègent. Une forte présence de pucerons au jardin signale en général une grosse colonie de fourmis tout près." }),
   vf("Vigneux-sur-Seine", "à Vigneux-sur-Seine", 'vigneux-sur-seine', D91, [
     "À Vigneux-sur-Seine, les fourmis noires nichent dans les jardins des pavillons et les espaces verts des résidences, puis entrent dans les logements du rez-de-chaussée par les seuils et les joints.",
     "Dans les immeubles chauffés, une infestation de fourmis pharaon peut toucher plusieurs logements. Il faut alors traiter avec le bailleur, logement par logement, à l'appât.",
@@ -832,10 +832,10 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
   ], ["Évry-Courcouronnes", "Grigny", "Draveil", "Bondoufle"],
   { q: "Les fourmis reviennent chaque printemps : pourquoi ?", a: "Parce que le nid n'a jamais été atteint : le spray tue les ouvrières visibles, pas la reine. Un appât rapporté au nid règle le problème à la source." }),
   vf("Viry-Châtillon", "à Viry-Châtillon", 'viry-chatillon', D91, [
-    "À Viry-Châtillon, les jardins des coteaux de l'Orge et les abords des lacs abritent de nombreuses colonies de fourmis noires, très actives d'avril à septembre.",
+    "À Viry-Châtillon, les jardins des coteaux de l'Orge et les abords des lacs abritent bien des colonies de fourmis noires, très actives d'avril à septembre.",
     "Elles entrent dans les maisons par les seuils, les joints de carrelage et les fissures des murs. Nous suivons la piste, identifions l'espèce et posons l'appât au bon endroit.",
   ], ["Grigny", "Savigny-sur-Orge", "Juvisy-sur-Orge", "Morsang-sur-Orge"],
-  { q: "Des fourmis volantes dans la maison : faut-il s'inquiéter ?", a: "Ce sont les reines et les mâles qui sortent pour s'accoupler, souvent par temps chaud et orageux. Si elles sortent de l'intérieur de la maison, un nid est installé dans un mur ou un plancher : il faut le traiter." }),
+  { q: "Des fourmis volantes dans la maison : faut-il s'inquiéter ?", a: "Ce sont les reines et les mâles qui sortent pour s'accoupler, en général par temps chaud et orageux. Si elles sortent de l'intérieur de la maison, un nid est installé dans un mur ou un plancher : il faut le traiter." }),
   vf("Meaux", "à Meaux", 'meaux', D77, [
     "À Meaux, les maisons du centre ancien et les pavillons des quartiers périphériques voient arriver les fourmis noires dès les premières chaleurs. Elles suivent les plinthes jusqu'à la cuisine, attirées par le sucre.",
     "Les commerces de bouche du centre doivent agir vite : une piste de fourmis en boutique se traite à l'appât, sans pulvérisation près des denrées.",
@@ -845,7 +845,7 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     "À Chelles, les pavillons des bords de Marne et les maisons anciennes autour de l'abbaye ont des jardins où les fourmis noires nichent sous les terrasses et les murets.",
     "Dans les maisons anciennes, les fourmis empruntent les fissures des murs et les vides sous les planchers. Le gel appât, posé sur leur passage, atteint le nid sans démolir.",
   ], ["Vaires-sur-Marne", "Gagny", "Montfermeil", "Brou-sur-Chantereine"],
-  { q: "Les fourmis sortent du plancher : y a-t-il un nid dessous ?", a: "Souvent oui, dans le vide sous le plancher ou dans un mur. L'appât est déposé au plus près de la sortie : les ouvrières le rapportent au nid sans qu'il faille soulever le parquet." }),
+  { q: "Les fourmis sortent du plancher : y a-t-il un nid dessous ?", a: "Dans bien des cas, oui, dans le vide sous le plancher ou dans un mur. L'appât est déposé au plus près de la sortie : les ouvrières le rapportent au nid sans qu'il faille soulever le parquet." }),
   vf("Melun", "à Melun", 'melun', D77, [
     "À Melun, les immeubles anciens du centre et les maisons des coteaux voient les fourmis noires entrer par les cours, les seuils et les joints de façade dès le printemps.",
     "Dans les résidences de Montaigu ou de l'Almont, chauffées en continu, les fourmis pharaon peuvent s'installer dans les gaines. Elles demandent un traitement à l'appât coordonné avec le bailleur.",
@@ -860,19 +860,19 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     "À Savigny-le-Temple, les maisons récentes des lotissements ont des jardins neufs et des dallages où les fourmis s'installent vite. Elles entrent par les joints entre la dalle et les murs.",
     "Le traitement vise la reine : appât sur la piste, et traitement ciblé des sorties de nid au jardin si elles sont visibles.",
   ], ["Cesson", "Nandy", "Vert-Saint-Denis", "Saint-Pierre-du-Perray"],
-  { q: "Ma maison est neuve et j'ai déjà des fourmis : est-ce normal ?", a: "Oui, c'est fréquent. Les terrassements remuent les colonies, qui s'installent dans les remblais autour de la maison et entrent par les joints de dalle. Un traitement à l'appât règle le problème." }),
+  { q: "Ma maison est neuve et j'ai déjà des fourmis : est-ce normal ?", a: "Oui, c'est courant. Les terrassements remuent les colonies, qui s'installent dans les remblais autour de la maison et entrent par les joints de dalle. Un traitement à l'appât règle le problème." }),
   vf("Bussy-Saint-Georges", "à Bussy-Saint-Georges", 'bussy-saint-georges', D77, [
     "À Bussy-Saint-Georges, les maisons de ville et les résidences récentes ont des jardins et des espaces verts où les fourmis noires nichent. Les chantiers voisins les dérangent et les poussent vers les bâtiments.",
     "En appartement, elles entrent par les joints de façade, les menuiseries et les gaines du rez-de-chaussée. Le gel appât, posé discrètement, convient aux familles avec enfants.",
   ], ["Bussy-Saint-Martin", "Collégien", "Montévrain", "Jossigny"],
   { q: "Le traitement contre les fourmis est-il compatible avec des enfants ?", a: "Oui. Le gel appât est posé en petites gouttes dans des fentes inaccessibles, sans pulvérisation dans les pièces. Le technicien vous indique où il est posé." }),
   vf("Champs-sur-Marne", "à Champs-sur-Marne", 'champs-sur-marne', D77, [
-    "À Champs-sur-Marne, les pavillons proches du parc du château et des bords de Marne ont de grands jardins où les fourmis noires sont nombreuses en été.",
+    "À Champs-sur-Marne, les pavillons proches du parc du château et des bords de Marne ont de grands jardins où les fourmis noires abondent en été.",
     "Les résidences étudiantes et les bâtiments de la Cité Descartes peuvent connaître des fourmis dans les cuisines collectives. Nous traitons à l'appât, avec un suivi si besoin.",
   ], ["Noisiel", "Torcy", "Noisy-le-Grand", "Émerainville"],
   { q: "Des fourmis dans une cuisine collective : comment éviter le retour ?", a: "Après le traitement à l'appât, la règle est simple : vaisselle faite, plans de travail nettoyés, poubelles fermées et aucun aliment sucré laissé à l'air libre." }),
   vf("Villeparisis", "à Villeparisis", 'villeparisis', D77, [
-    "À Villeparisis, les pavillons avec jardin et les bords du canal de l'Ourcq offrent aux fourmis noires de nombreux sites de nidification. Elles entrent dans les maisons par les seuils et les fissures des dalles.",
+    "À Villeparisis, les pavillons avec jardin et les bords du canal de l'Ourcq offrent aux fourmis noires bien des sites de nidification. Elles entrent dans les maisons par les seuils et les fissures des dalles.",
     "Dans les maisons avec sous-sol, les fourmis remontent parfois par les gaines et les cloisons. Nous suivons la piste depuis la cuisine jusqu'à son origine.",
   ], ["Mitry-Mory", "Claye-Souilly", "Vaujours", "Courtry"],
   { q: "Les fourmis viennent du sous-sol : est-ce possible ?", a: "Oui, une colonie peut nicher dans les fondations, une cloison ou un vide sous dalle, et remonter par les gaines. On suit la piste et on dépose l'appât au plus près." }),
@@ -882,18 +882,18 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
   ], ["Melun", "Le Mée-sur-Seine", "Boissise-le-Roi", "Chartrettes"],
   { q: "Combien de temps après le traitement les fourmis disparaissent-elles ?", a: "Les ouvrières continuent de venir quelques jours : elles emportent l'appât au nid. C'est normal, il ne faut pas les tuer ni nettoyer l'appât. La piste s'éteint ensuite progressivement." }),
   vf("Combs-la-Ville", "à Combs-la-Ville", 'combs-la-ville', D77, [
-    "À Combs-la-Ville, les jardins de la vallée de l'Yerres et des quartiers pavillonnaires accueillent de nombreuses colonies de fourmis noires, très actives aux beaux jours.",
+    "À Combs-la-Ville, les jardins de la vallée de l'Yerres et des quartiers pavillonnaires accueillent un grand nombre de colonies de fourmis noires, très actives aux beaux jours.",
     "Les maisons anciennes du bas de la ville, plus humides, peuvent attirer des fourmis charpentières dans les boiseries. Le technicien identifie l'espèce avant de traiter.",
   ], ["Moissy-Cramayel", "Quincy-sous-Sénart", "Brie-Comte-Robert", "Lieusaint"],
-  { q: "Comment différencier une fourmi charpentière d'une fourmi noire ?", a: "La charpentière est bien plus grosse, souvent plus d'un centimètre, et laisse de la sciure près du bois qu'elle creuse. La fourmi noire des jardins est petite et suit des pistes vers la nourriture sucrée." }),
+  { q: "Comment différencier une fourmi charpentière d'une fourmi noire ?", a: "La charpentière est bien plus grosse, en général plus d'un centimètre, et laisse de la sciure près du bois qu'elle creuse. La fourmi noire des jardins est petite et suit des pistes vers la nourriture sucrée." }),
   vf("Versailles", "à Versailles", 'versailles', D78, [
     "À Versailles, les immeubles anciens et les hôtels particuliers ont des cours, des jardins et des boiseries où les fourmis s'installent. Elles suivent les plinthes et les parquets jusqu'aux cuisines.",
     "Dans les maisons de Porchefontaine, Montreuil ou Clagny, les jardins abritent la fourmi noire, qui entre au printemps par les seuils et les fenêtres basses.",
   ], ["Le Chesnay-Rocquencourt", "Viroflay", "Saint-Cyr-l'École", "Buc"],
   { q: "Des fourmis dans un parquet ancien : faut-il le déposer ?", a: "Non. L'appât est déposé au bord des lames, là où les fourmis sortent. Les ouvrières le rapportent au nid, sous le parquet ou dans le mur." }),
   vf("Sartrouville", "à Sartrouville", 'sartrouville', D78, [
-    "À Sartrouville, les pavillons avec jardin de la boucle de Seine accueillent beaucoup de fourmis noires. Elles entrent dans les cuisines par les seuils et les passages de tuyaux.",
-    "Dans les résidences du Plateau, les fourmis du rez-de-chaussée viennent souvent des espaces verts au pied des immeubles. L'appât posé sur la piste atteint le nid dehors.",
+    "À Sartrouville, les pavillons avec jardin de la boucle de Seine sont très visités par les fourmis noires. Elles entrent dans les cuisines par les seuils et les passages de tuyaux.",
+    "Dans les résidences du Plateau, les fourmis du rez-de-chaussée viennent en général des espaces verts au pied des immeubles. L'appât posé sur la piste atteint le nid dehors.",
   ], ["Houilles", "Montesson", "Maisons-Laffitte", "Cormeilles-en-Parisis"],
   { q: "Le nid est dehors : pourquoi traiter dedans ?", a: "Parce que c'est sur la piste, à l'intérieur, que les ouvrières prennent l'appât. Elles le rapportent au nid, même dehors. On peut aussi traiter directement le nid s'il est visible." }),
   vf("Saint-Germain-en-Laye", "à Saint-Germain-en-Laye", 'saint-germain-en-laye', D78, [
@@ -920,10 +920,10 @@ export const VILLES_FOURMIS: VilleFourmis[] = [
     "À Trappes, les fourmis noires nichent dans les espaces verts des résidences et les jardins des pavillons. Elles entrent dans les logements du rez-de-chaussée par les seuils et les joints.",
     "Dans les immeubles chauffés, les fourmis pharaon peuvent s'installer dans les gaines. Le traitement à l'appât doit être coordonné avec le bailleur pour atteindre toutes les reines.",
   ], ["Élancourt", "Montigny-le-Bretonneux", "Plaisir", "La Verrière"],
-  { q: "Des fourmis dans un appartement en étage : d'où viennent-elles ?", a: "Souvent d'un nid dans les gaines techniques ou les murs, parfois du pied de l'immeuble. Les fourmis pharaon, elles, vivent entièrement à l'intérieur des bâtiments chauffés." }),
+  { q: "Des fourmis dans un appartement en étage : d'où viennent-elles ?", a: "En général d'un nid dans les gaines techniques ou les murs, parfois du pied de l'immeuble. Les fourmis pharaon, elles, vivent entièrement à l'intérieur des bâtiments chauffés." }),
   vf("Les Mureaux", "aux Mureaux", 'les-mureaux', D78, [
-    "Aux Mureaux, les pavillons des bords de Seine et les espaces verts des quartiers accueillent de nombreuses colonies de fourmis noires, qui entrent dans les cuisines au printemps.",
-    "Dans les résidences, les fourmis du rez-de-chaussée viennent souvent des pieds d'immeuble. L'appât, posé sur la piste intérieure, atteint le nid dehors.",
+    "Aux Mureaux, les pavillons des bords de Seine et les espaces verts des quartiers accueillent bien des colonies de fourmis noires, qui entrent dans les cuisines au printemps.",
+    "Dans les résidences, les fourmis du rez-de-chaussée viennent en général des pieds d'immeuble. L'appât, posé sur la piste intérieure, atteint le nid dehors.",
   ], ["Meulan-en-Yvelines", "Ecquevilly", "Verneuil-sur-Seine", "Bouafle"],
   { q: "Le vinaigre ou le citron suffisent-ils contre les fourmis ?", a: "Ils effacent la piste odorante quelques heures, mais ne touchent pas le nid. Les fourmis trouvent vite un autre chemin. Pour une colonie installée, il faut atteindre la reine." }),
   vf("Houilles", "à Houilles", 'houilles', D78, [

@@ -18,7 +18,7 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
     'À Boulogne-Billancourt, les fourmis entrent surtout dans les appartements en rez-de-chaussée et les maisons avec jardin, du quartier des Princes aux bords de Seine. Elles suivent les plinthes jusqu’à la cuisine, attirées par le sucre et les miettes.',
     'Nous identifions l’espèce, suivons la piste et posons un gel appât que les ouvrières rapportent au nid, jusqu’à la reine. Pas de pulvérisation dans les pièces de vie.',
   ], ['Issy-les-Moulineaux', 'Paris 16e', 'Sèvres', 'Saint-Cloud'],
-  { q: 'Des fourmis au 4e étage : d’où viennent-elles ?', a: 'Souvent d’un nid dans la façade, une jardinière ou un faux plafond. Elles montent par les gaines et les fissures. On suit la piste pour poser l’appât là où elles passent.' }),
+  { q: 'Des fourmis au 4e étage : d’où viennent-elles ?', a: 'En général d’un nid dans la façade, une jardinière ou un faux plafond. Elles montent par les gaines et les fissures. On suit la piste pour poser l’appât là où elles passent.' }),
 
   vf('Nanterre', 'à Nanterre', 'nanterre', D92, [
     'Nanterre compte des pavillons au pied du Mont-Valérien, de grands parcs et des résidences proches de La Défense. Les fourmis noires des jardins entrent dans les maisons au printemps ; dans les grands immeubles chauffés, on rencontre parfois la fourmi pharaon.',
@@ -27,13 +27,13 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
   { q: 'Qu’est-ce que la fourmi pharaon ?', a: 'Une toute petite fourmi jaune pâle qui vit dans les bâtiments chauffés, à plusieurs reines. Elle se divise si on l’agresse avec un spray : il faut un appât lent et plusieurs contrôles.' }),
 
   vf('Asnières-sur-Seine', 'à Asnières-sur-Seine', 'asnieres-sur-seine', D92, [
-    'À Asnières-sur-Seine, les pavillons et leurs jardins, nombreux près des bords de Seine, accueillent la fourmi noire, qui entre dans les cuisines par les seuils et les passages de tuyaux.',
+    'À Asnières-sur-Seine, les pavillons et leurs jardins, très présents près des bords de Seine, accueillent la fourmi noire, qui entre dans les cuisines par les seuils et les passages de tuyaux.',
     'Nous suivons la piste jusqu’à son point d’entrée et posons un gel appât que les ouvrières rapportent au nid. Le résultat est durable, sans pulvérisation dans la maison.',
   ], ['Clichy', 'Gennevilliers', 'Colombes', 'Levallois-Perret'],
   { q: 'Faut-il traiter le jardin pour se débarrasser des fourmis dans la maison ?', a: 'Pas forcément. L’appât posé sur la piste, à l’intérieur, est rapporté au nid même s’il est dehors. Si le nid est visible et proche de la maison, on peut aussi le traiter directement.' }),
 
   vf('Colombes', 'à Colombes', 'colombes', D92, [
-    'Colombes compte de nombreux pavillons avec jardin, potager et terrasse. Les pucerons des rosiers et des arbres fruitiers nourrissent de grosses colonies de fourmis noires, qui finissent par entrer dans les cuisines.',
+    'Colombes compte un grand nombre de pavillons avec jardin, potager et terrasse. Les pucerons des rosiers et des arbres fruitiers nourrissent de grosses colonies de fourmis noires, qui finissent par entrer dans les cuisines.',
     'Le gel appât professionnel, posé sur les pistes, atteint la reine et toute la colonie. Nous vous conseillons aussi sur les accès à fermer pour éviter qu’elles reviennent.',
   ], ['La Garenne-Colombes', 'Asnières-sur-Seine', 'Bois-Colombes', 'Nanterre'],
   { q: 'Les pucerons attirent-ils les fourmis ?', a: 'Oui. Les fourmis élèvent les pucerons pour leur miellat sucré. Un jardin plein de pucerons nourrit de grosses colonies, qui cherchent ensuite d’autres sources de sucre dans la maison.' }),
@@ -45,7 +45,7 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
   { q: 'Des fourmis dans nos bureaux : faut-il fermer ?', a: 'Non. Le gel appât est posé en petites gouttes dans les fentes et sur les pistes, sans pulvérisation. L’activité continue normalement.' }),
 
   vf('Rueil-Malmaison', 'à Rueil-Malmaison', 'rueil-malmaison', D92, [
-    'Rueil-Malmaison compte beaucoup de maisons avec jardin, près de la forêt de la Malmaison et des bords de Seine. On y trouve la fourmi noire, et parfois la fourmi charpentière dans les terrasses et les pergolas en bois humide.',
+    'Rueil-Malmaison compte un grand nombre de maisons avec jardin, près de la forêt de la Malmaison et des bords de Seine. On y trouve la fourmi noire, et parfois la fourmi charpentière dans les terrasses et les pergolas en bois humide.',
     'Nous identifions l’espèce : la fourmi charpentière demande de rechercher le nid dans le bois. Pour la fourmi noire, l’appât posé sur la piste suffit en général.',
   ], ['Nanterre', 'Suresnes', 'Bougival', 'La Celle-Saint-Cloud'],
   { q: 'Des grosses fourmis noires dans le bois de la terrasse : est-ce grave ?', a: 'Ce sont peut-être des fourmis charpentières. Elles creusent le bois humide sans le manger. Il faut trouver le nid et traiter la zone, et régler l’humidité qui les a attirées.' }),
@@ -69,7 +69,7 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
   { q: 'Des fourmis dans mon restaurant : risque-t-on un contrôle ?', a: 'La présence d’insectes est un point d’attention lors d’un contrôle sanitaire. Faites intervenir vite et gardez l’attestation : elle montre que le problème est traité.' }),
 
   vf('Antony', 'à Antony', 'antony', D92, [
-    'Antony compte beaucoup de pavillons avec jardin, près du parc de Sceaux et de la coulée verte. Au printemps, les fourmis noires entrent dans les cuisines par les seuils, les fenêtres basses et les passages de tuyaux.',
+    'Antony compte bien des pavillons avec jardin, près du parc de Sceaux et de la coulée verte. Au printemps, les fourmis noires entrent dans les cuisines par les seuils, les fenêtres basses et les passages de tuyaux.',
     'Nous identifions l’espèce, suivons la piste et posons un gel appât qui atteint la reine. Le traitement se fait sans pulvérisation, même avec enfants et animaux.',
   ], ['Sceaux', 'Bourg-la-Reine', 'Châtenay-Malabry', 'Massy'],
   { q: 'Peut-on traiter les fourmis avec un chien ou un chat à la maison ?', a: 'Oui. Le gel est posé en très petites quantités dans les fentes et hors de portée. Le technicien vous indique les zones à surveiller.' }),
@@ -81,7 +81,7 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
   { q: 'Les fourmis abîment-elles les terrasses en pierre ?', a: 'Non, mais elles déplacent le sable sous les dalles, qui peuvent bouger. Traiter le nid et regarnir les joints limite le problème.' }),
 
   vf('Clamart', 'à Clamart', 'clamart', D92, [
-    'Clamart, en bordure de la forêt de Meudon, compte beaucoup de pavillons avec jardin. Les fourmis noires y sont fréquentes au printemps, et la fourmi charpentière peut s’installer dans les bois humides.',
+    'Clamart, en bordure de la forêt de Meudon, compte un grand nombre de pavillons avec jardin. Les fourmis noires y sont courantes au printemps, et la fourmi charpentière peut s’installer dans les bois humides.',
     'Nous identifions l’espèce, puis traitons au gel appât posé sur les pistes, ou directement dans le nid s’il est accessible.',
   ], ['Meudon', 'Châtillon', 'Issy-les-Moulineaux', 'Le Plessis-Robinson'],
   { q: 'Les fourmis volantes au printemps sont-elles un signe d’infestation ?', a: 'Ce sont des reines et des mâles qui quittent un nid pour en fonder d’autres. S’ils sortent de l’intérieur de la maison, il y a un nid dans les murs ou le sol : il faut le traiter.' }),
@@ -99,10 +99,10 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
   { q: 'Des fourmis sortent d’un muret : faut-il le démolir ?', a: 'Non. Le gel posé sur la piste est rapporté au nid, dans le muret. On peut aussi traiter directement la fissure d’où elles sortent.' }),
 
   vf('Meudon', 'à Meudon', 'meudon', D92, [
-    'Meudon, entre forêt et coteaux de la Seine, compte beaucoup de maisons avec jardin à Bellevue et au Val-Fleury. Fourmis noires et fourmis charpentières y sont fréquentes.',
+    'Meudon, entre forêt et coteaux de la Seine, compte bien des maisons avec jardin à Bellevue et au Val-Fleury. Fourmis noires et fourmis charpentières y sont courantes.',
     'Nous identifions l’espèce et posons un gel appât sur les pistes ; pour la fourmi charpentière, nous recherchons le nid dans le bois.',
   ], ['Clamart', 'Issy-les-Moulineaux', 'Sèvres', 'Vélizy-Villacoublay'],
-  { q: 'Une maison près de la forêt a-t-elle plus de fourmis ?', a: 'Souvent oui : les lisières sont riches en colonies, et le bois mort ou humide attire la fourmi charpentière. Un traitement ciblé et quelques gestes de prévention suffisent en général.' }),
+  { q: 'Une maison près de la forêt a-t-elle plus de fourmis ?', a: 'En général oui : les lisières sont riches en colonies, et le bois mort ou humide attire la fourmi charpentière. Un traitement ciblé et quelques gestes de prévention suffisent en général.' }),
 
   vf('Montrouge', 'à Montrouge', 'montrouge', D92, [
     'À Montrouge, ville très dense, les fourmis entrent dans les appartements du rez-de-chaussée par les cours et les jardinières, et montent parfois dans les étages par les gaines.',
@@ -129,10 +129,10 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
   { q: 'Le vinaigre ou le citron éloignent-ils les fourmis ?', a: 'Ils masquent un temps la piste, mais ne touchent pas le nid. Les fourmis reviennent par un autre chemin. Seul un appât atteint la reine.' }),
 
   vf('Châtenay-Malabry', 'à Châtenay-Malabry', 'chatenay-malabry', D92, [
-    'Châtenay-Malabry, entre la Vallée-aux-Loups, le parc de Sceaux et la forêt de Verrières, compte beaucoup de jardins et d’espaces verts où les fourmis prospèrent.',
+    'Châtenay-Malabry, entre la Vallée-aux-Loups, le parc de Sceaux et la forêt de Verrières, compte une multitude de jardins et d’espaces verts où les fourmis prospèrent.',
     'Nous identifions l’espèce et posons un gel appât sur les pistes, ou traitons directement le nid quand il est proche de la maison.',
   ], ['Antony', 'Sceaux', 'Le Plessis-Robinson', 'Clamart'],
-  { q: 'Pourquoi les fourmis entrent-elles surtout au printemps ?', a: 'Les colonies se réveillent et ont besoin de beaucoup de nourriture pour élever les larves. Les ouvrières explorent plus loin et trouvent la cuisine.' }),
+  { q: 'Pourquoi les fourmis entrent-elles surtout au printemps ?', a: 'Les colonies se réveillent et ont besoin de grandes quantités de nourriture pour élever les larves. Les ouvrières explorent plus loin et trouvent la cuisine.' }),
 
   vf('Malakoff', 'à Malakoff', 'malakoff', D92, [
     'À Malakoff, les petites maisons, les cours et les anciens ateliers ont des sols et des murs où les fourmis circulent sans être vues. Elles sortent dans les cuisines par les fissures.',
@@ -144,10 +144,10 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
     'À Vanves, les fourmis touchent les maisons avec jardin et les appartements du rez-de-chaussée, qu’elles atteignent par les cours, les jardinières et les seuils.',
     'Le gel appât professionnel, posé sur les pistes, atteint la reine et toute la colonie. Le traitement est discret et sans odeur.',
   ], ['Malakoff', 'Issy-les-Moulineaux', 'Paris 15e', 'Clamart'],
-  { q: 'Un seul passage suffit-il ?', a: 'Souvent oui pour une colonie à une reine. Pour les espèces à plusieurs reines, un ou plusieurs passages de contrôle sont prévus.' }),
+  { q: 'Un seul passage suffit-il ?', a: 'En général oui pour une colonie à une reine. Pour les espèces à plusieurs reines, un ou plusieurs passages de contrôle sont prévus.' }),
 
   vf('Sceaux', 'à Sceaux', 'sceaux', D92, [
-    'Sceaux, autour de son grand parc, compte beaucoup de maisons avec jardin. Les fourmis noires y sont nombreuses au printemps et entrent dans les cuisines.',
+    'Sceaux, autour de son grand parc, compte un grand nombre de maisons avec jardin. Les fourmis noires y abondent au printemps et entrent dans les cuisines.',
     'Nous suivons la piste et posons un gel appât qui atteint la reine. Pour un établissement scolaire, l’intervention se fait hors présence des élèves.',
   ], ['Bourg-la-Reine', 'Antony', 'Fontenay-aux-Roses', 'Châtenay-Malabry'],
   { q: 'Les fourmis piquent-elles ?', a: 'Les fourmis noires des jardins mordent rarement et sans danger notable. Le problème est surtout la nuisance et la contamination des aliments.' }),
@@ -159,20 +159,20 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
   { q: 'Que faire en attendant le technicien ?', a: 'Rangez le sucre et les aliments dans des boîtes fermées, mais ne pulvérisez rien et n’effacez pas la piste : le technicien en a besoin pour poser l’appât au bon endroit.' }),
 
   vf('Fontenay-aux-Roses', 'à Fontenay-aux-Roses', 'fontenay-aux-roses', D92, [
-    'Fontenay-aux-Roses, ville verte sur les coteaux, compte beaucoup de jardins, de murets et de résidences entourées de pelouses. Les fourmis y sont fréquentes du printemps à la fin de l’été.',
+    'Fontenay-aux-Roses, ville verte sur les coteaux, compte une multitude de jardins, de murets et de résidences entourées de pelouses. Les fourmis y sont courantes du printemps à la fin de l’été.',
     'Nous identifions l’espèce et posons un gel appât sur les pistes, ou traitons directement le nid quand il est accessible.',
   ], ['Sceaux', 'Bagneux', 'Châtillon', 'Clamart'],
   { q: 'Faut-il traiter chaque année ?', a: 'Pas forcément. Une colonie éliminée ne revient pas. Mais un jardin peut être recolonisé par d’autres nids voisins : quelques gestes de prévention limitent le risque.' }),
 
   vf('La Garenne-Colombes', 'à La Garenne-Colombes', 'la-garenne-colombes', D92, [
-    'La Garenne-Colombes, ville résidentielle, compte beaucoup de maisons avec jardin et de petits immeubles avec cour. Les fourmis noires y entrent dans les cuisines au printemps.',
+    'La Garenne-Colombes, ville résidentielle, compte un grand nombre de maisons avec jardin et de petits immeubles avec cour. Les fourmis noires y entrent dans les cuisines au printemps.',
     'Le gel appât professionnel, posé sur les pistes, atteint la reine. Nous intervenons en général sous 48 heures.',
   ], ['Colombes', 'Courbevoie', 'Bois-Colombes', 'Nanterre'],
   { q: 'Les fourmis peuvent-elles abîmer l’électricité ?', a: 'Certaines espèces s’installent dans les boîtiers électriques chauds. Si vous voyez des fourmis sortir d’une prise ou d’un tableau, signalez-le au technicien.' }),
 
   // ── Seine-Saint-Denis ──
   vf('Montreuil', 'à Montreuil', 'montreuil', D93, [
-    'À Montreuil, les jardins des Murs-à-Pêches, les pavillons du haut Montreuil et les cours des anciens ateliers accueillent beaucoup de fourmis, qui entrent dans les maisons au printemps.',
+    'À Montreuil, les jardins des Murs-à-Pêches, les pavillons du haut Montreuil et les cours des anciens ateliers accueillent quantité de fourmis, qui entrent dans les maisons au printemps.',
     'Nous identifions l’espèce, suivons la piste et posons un gel appât qui atteint la reine, sans pulvérisation dans les pièces.',
   ], ['Bagnolet', 'Vincennes', 'Fontenay-sous-Bois', 'Paris 20e'],
   { q: 'Les murs en pierre attirent-ils les fourmis ?', a: 'Oui. Les murs anciens, chauffés par le soleil, ont des joints creusés où les colonies s’installent. Le gel posé sur la piste est rapporté jusqu’au nid.' }),
@@ -202,13 +202,13 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
   { q: 'De minuscules fourmis jaunes dans la salle de bain : qu’est-ce que c’est ?', a: 'Probablement la fourmi pharaon, qui vit dans les bâtiments chauffés. Ne pulvérisez rien : elle se divise. Un appât lent et plusieurs contrôles sont nécessaires.' }),
 
   vf('Aulnay-sous-Bois', 'à Aulnay-sous-Bois', 'aulnay-sous-bois', D93, [
-    'Au sud d’Aulnay-sous-Bois, les quartiers pavillonnaires et leurs jardins accueillent beaucoup de fourmis noires ; au nord, elles touchent surtout les logements bas des résidences.',
+    'Au sud d’Aulnay-sous-Bois, les quartiers pavillonnaires et leurs jardins accueillent un grand nombre de fourmis noires ; au nord, elles touchent surtout les logements bas des résidences.',
     'Nous identifions l’espèce et posons un gel appât sur les pistes. Le résultat est durable, sans pulvérisation dans la maison.',
   ], ['Sevran', 'Livry-Gargan', 'Villepinte', 'Blanc-Mesnil'],
   { q: 'Combien coûte un traitement des fourmis ?', a: 'À partir de 120 € TTC en appartement. En maison, le traitement de l’extérieur et la recherche du nid sont chiffrés sur devis gratuit.' }),
 
   vf('Livry-Gargan', 'à Livry-Gargan', 'livry-gargan', D93, [
-    'Livry-Gargan, ville surtout pavillonnaire proche de la forêt de Bondy, compte beaucoup de jardins et de potagers. Les fourmis noires y sont nombreuses et entrent dans les cuisines au printemps.',
+    'Livry-Gargan, ville surtout pavillonnaire proche de la forêt de Bondy, compte un grand nombre de jardins et de potagers. Les fourmis noires y abondent et entrent dans les cuisines au printemps.',
     'Nous suivons la piste et posons un gel appât qui atteint la reine. Si le nid est proche de la maison, nous le traitons directement.',
   ], ['Aulnay-sous-Bois', 'Les Pavillons-sous-Bois', 'Clichy-sous-Bois', 'Vaujours'],
   { q: 'Des fourmis dans le potager : faut-il traiter ?', a: 'Pas forcément : dans le jardin, elles ne sont pas nuisibles. On traite quand elles entrent dans la maison ou quand une colonie est installée contre les murs.' }),
@@ -217,7 +217,7 @@ export const VILLES_FOURMIS_9293: VilleFourmis[] = [
     'À Épinay-sur-Seine, les pavillons des bords de Seine et les espaces verts des résidences abritent des fourmis, qui entrent dans les logements bas par les seuils et les fissures.',
     'Le gel appât professionnel, posé sur les pistes, atteint toute la colonie. Pour les bailleurs, nous traitons plusieurs logements le même jour.',
   ], ['Saint-Denis', 'Villetaneuse', 'Pierrefitte-sur-Seine', 'Enghien-les-Bains'],
-  { q: 'Les fourmis sont-elles plus nombreuses près de la Seine ?', a: 'Les sols frais et meubles des bords de Seine conviennent bien à certaines espèces. Mais c’est surtout la présence de jardins et de pucerons qui fait la différence.' }),
+  { q: 'Y a-t-il plus de fourmis près de la Seine ?', a: 'Les sols frais et meubles des bords de Seine conviennent bien à certaines espèces. Mais c’est surtout la présence de jardins et de pucerons qui fait la différence.' }),
 ]
 
 // Contenu local détaillé (bloc LocalVille), rédigé ville par ville.
@@ -232,13 +232,13 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
     'Dans les pavillons du **Mont-Valérien** et du Petit-Nanterre, les jardins et les murets abritent la fourmi noire.',
   ],
   'asnieres-sur-seine': [
-    'Les **bords de Seine** et les jardins des pavillons de la Comète ou des Courtilles abritent beaucoup de colonies de fourmis noires.',
+    'Les **bords de Seine** et les jardins des pavillons de la Comète ou des Courtilles abritent un grand nombre de colonies de fourmis noires.',
     'Dans les immeubles anciens du centre, les fourmis montent depuis les cours plantées par les fissures et les gaines.',
   ],
   'colombes': [
     'Dans le quartier **des Vallées** et autour de la gare du Stade, les immeubles des années 1930 ont des cours pavées dont les joints abritent des colonies.',
     'Autour du **parc Pierre-Lagravère** et dans les quartiers pavillonnaires, les jardins avec potager et rosiers nourrissent de grosses colonies grâce aux pucerons.',
-    'Les maisons avec **sous-sol** sont souvent touchées par des fourmis qui remontent le long des canalisations.',
+    'Les maisons avec **sous-sol** sont régulièrement touchées par des fourmis qui remontent le long des canalisations.',
   ],
   'courbevoie': [
     'Autour du **parc de Bécon** et des jardins des résidences, les fourmis nichent dans les pelouses et les massifs, puis entrent dans les logements du rez-de-chaussée.',
@@ -255,7 +255,7 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
   'issy-les-moulineaux': [
     'Sur l’**île Saint-Germain**, le parc et les jardins familiaux sont riches en colonies, qui gagnent les résidences voisines au printemps.',
     'Dans les **bureaux et sièges d’entreprises** du bord de Seine, les fourmis gagnent les tisaneries et les cuisines d’entreprise. Nous traitons le soir, au gel, sans gêner les équipes, et remettons une attestation au gestionnaire.',
-    'Les **jardins en terrasses des coteaux** et le parc Henri-Barbusse abritent beaucoup de fourmis noires.',
+    'Les **jardins en terrasses des coteaux** et le parc Henri-Barbusse abritent quantité de fourmis noires.',
     'Dans l’**écoquartier du Fort d’Issy**, les toitures végétalisées et les jardinières sont des sites de nid à surveiller.',
   ],
   'clichy': [
@@ -263,7 +263,7 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
     'Les **commerces de bouche** du centre sont parfois touchés : un traitement rapide, avec attestation, évite les problèmes lors d’un contrôle.',
   ],
   'antony': [
-    'La **coulée verte** et le parc de Sceaux tout proche abritent beaucoup de colonies, qui gagnent les jardins des pavillons voisins.',
+    'La **coulée verte** et le parc de Sceaux tout proche abritent bien des colonies, qui gagnent les jardins des pavillons voisins.',
     'Dans les quartiers pavillonnaires comme **Fontaine-Michalon** ou le centre, les terrasses dallées accumulent la chaleur et attirent les fourmis.',
   ],
   'neuilly-sur-seine': [
@@ -271,25 +271,25 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
     'Sur l’**île de la Jatte**, les jardins au bord de l’eau sont aussi concernés.',
   ],
   'clamart': [
-    'La **forêt de Meudon et de Clamart** borde de nombreux jardins : les fourmis y sont nombreuses, notamment la fourmi charpentière dans le bois mort.',
+    'La **forêt de Meudon et de Clamart** borde un grand nombre de jardins : les fourmis y abondent, notamment la fourmi charpentière dans le bois mort.',
     'Dans les pavillons du **Petit-Clamart**, les terrasses et murets abritent la fourmi noire.',
   ],
   'gennevilliers': [
-    'Le **parc des Chanteraines** et les espaces verts des résidences abritent beaucoup de colonies de fourmis.',
+    'Le **parc des Chanteraines** et les espaces verts des résidences abritent un grand nombre de colonies de fourmis.',
     'Les **entrepôts et locaux d’activités** proches du port sont surveillés de près quand ils stockent des denrées.',
   ],
   'suresnes': [
     'Les **jardins en pente** du mont Valérien, avec leurs murets de pierre, sont un habitat idéal pour la fourmi noire.',
-    'La **cité-jardin** compte de nombreux petits jardins où les colonies s’installent contre les maisons.',
+    'La **cité-jardin** compte une multitude de petits jardins où les colonies s’installent contre les maisons.',
   ],
   'meudon': [
-    'La **forêt domaniale de Meudon** et les jardins de Bellevue abritent beaucoup de colonies, dont la fourmi charpentière dans les bois humides.',
+    'La **forêt domaniale de Meudon** et les jardins de Bellevue abritent bien des colonies, dont la fourmi charpentière dans les bois humides.',
     'À **Meudon-la-Forêt**, les espaces verts des résidences sont la principale source de fourmis dans les logements bas.',
   ],
   'montrouge': [
     'Les **toitures-terrasses** et balcons fleuris des immeubles de Montrouge abritent parfois des nids en hauteur : les fourmis descendent alors par les façades jusqu’aux cuisines.',
     'Les **squares** et les cours plantées sont les principaux sites de nid dans cette ville très dense.',
-    'Les **appartements du rez-de-chaussée** sur cour sont les plus souvent touchés au printemps.',
+    'Les **appartements du rez-de-chaussée** sur cour sont les plus régulièrement touchés au printemps.',
   ],
   'bagneux': [
     'Dans les **pavillons en meulière** du vieux Bagneux, les fourmis noires installent leurs nids sous les marches d’entrée et le long des soubassements, puis entrent par les seuils de porte au premier soleil de mars ou d’avril.',
@@ -298,7 +298,7 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
     'Dans les **pavillons** du centre, les jardins et potagers nourrissent les fourmis grâce aux pucerons.',
   ],
   'puteaux': [
-    'Le **parc de l’île de Puteaux** et les jardins des résidences abritent beaucoup de fourmis noires.',
+    'Le **parc de l’île de Puteaux** et les jardins des résidences abritent un grand nombre de fourmis noires.',
     'Les **terrasses et jardinières** des tours sont aussi des sites de nid, parfois en étage.',
   ],
   'chatillon': [
@@ -306,8 +306,8 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
     'Les résidences récentes le long du **tramway** ont des espaces verts en pied d’immeuble qui attirent les fourmis vers les logements bas.',
   ],
   'chatenay-malabry': [
-    'La **Vallée-aux-Loups** et la forêt de Verrières bordent de nombreux jardins où les fourmis sont très présentes.',
-    'La **Butte-Rouge** compte beaucoup d’espaces verts entre les bâtiments, d’où les fourmis gagnent les logements du rez-de-chaussée.',
+    'La **Vallée-aux-Loups** et la forêt de Verrières bordent bien des jardins où les fourmis sont très présentes.',
+    'La **Butte-Rouge** compte un grand nombre d’espaces verts entre les bâtiments, d’où les fourmis gagnent les logements du rez-de-chaussée.',
   ],
   'malakoff': [
     'Les **petits jardins et cours** des maisons et des anciens ateliers abritent des colonies de fourmis noires.',
@@ -315,18 +315,18 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
   ],
   'vanves': [
     'Le **parc Frédéric-Pic** et les jardins des maisons sont les principaux sites de nid à Vanves.',
-    'Les appartements du **rez-de-chaussée sur cour** sont souvent les premiers touchés au printemps.',
+    'Les appartements du **rez-de-chaussée sur cour** sont en général les premiers touchés au printemps.',
   ],
   'sceaux': [
-    'Le **parc de Sceaux**, très grand, abrite d’innombrables colonies : les jardins voisins sont souvent touchés.',
+    'Le **parc de Sceaux**, très grand, abrite d’innombrables colonies : les jardins voisins sont régulièrement touchés.',
     'Les **maisons anciennes** du centre ont des murets et des terrasses où les fourmis s’installent.',
   ],
   'bourg-la-reine': [
-    'Les **jardins des maisons** et la proximité du parc de Sceaux font de Bourg-la-Reine une ville où les fourmis noires sont fréquentes.',
+    'Les **jardins des maisons** et la proximité du parc de Sceaux font de Bourg-la-Reine une ville où les fourmis noires sont courantes.',
     'Les **terrasses dallées** accumulent la chaleur et attirent les colonies contre les maisons.',
   ],
   'fontenay-aux-roses': [
-    'La **coulée verte** et les nombreux jardins des coteaux abritent beaucoup de colonies de fourmis noires.',
+    'La **coulée verte** et les multiples jardins des coteaux abritent un grand nombre de colonies de fourmis noires.',
     'Les **résidences entourées de pelouses** voient les fourmis entrer dans les logements bas.',
   ],
   'la-garenne-colombes': [
@@ -336,10 +336,10 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
   ],
   'montreuil': [
     'Les **Murs-à-Pêches**, anciens murs à espaliers, offrent aux fourmis des joints de pierre chauffés au soleil : un habitat idéal.',
-    'Le **parc Montreau** et les jardins du haut Montreuil abritent aussi beaucoup de colonies.',
+    'Le **parc Montreau** et les jardins du haut Montreuil abritent aussi un grand nombre de colonies.',
   ],
   'pantin': [
-    'Le **parc de la Villette** voisin et les berges du canal de l’Ourcq abritent beaucoup de colonies de fourmis.',
+    'Le **parc de la Villette** voisin et les berges du canal de l’Ourcq abritent bien des colonies de fourmis.',
     'Les **jardins partagés** et les espaces verts des résidences sont des sites de nid au plus près des logements.',
   ],
   'bagnolet': [
@@ -353,17 +353,17 @@ export const LOCAL_FOURMIS_9293: Record<string, string[]> = {
     'Les **cours d’immeuble** plantées attirent les fourmis vers les logements du rez-de-chaussée.',
   ],
   'bobigny': [
-    'Le **parc de la Bergère** et les espaces verts des grands ensembles abritent beaucoup de colonies.',
+    'Le **parc de la Bergère** et les espaces verts des grands ensembles abritent un grand nombre de colonies.',
     'Les **bâtiments chauffés**, comme les locaux collectifs, peuvent abriter la fourmi pharaon.',
   ],
   'aulnay-sous-bois': [
     'Les **commerces du centre commercial** et des zones d’activités demandent un traitement hors des heures d’ouverture, ce que nous faisons sans majoration.',
     'Autour du **vieux pays** et de la gare, les maisons anciennes ont des murs en meulière aux joints creusés : les fourmis y circulent à l’abri et ressortent dans les cuisines par les plinthes.',
-    'Le **parc du Sausset**, l’un des grands parcs du département, et le parc Ballanger abritent beaucoup de colonies de fourmis.',
+    'Le **parc du Sausset**, l’un des grands parcs du département, et le parc Ballanger abritent quantité de colonies de fourmis.',
     'Les **pavillons du sud** de la ville ont des jardins et potagers où les fourmis sont très présentes.',
   ],
   'livry-gargan': [
-    'La **forêt de Bondy** et le parc de la Poudrerie tout proche abritent beaucoup de colonies.',
+    'La **forêt de Bondy** et le parc de la Poudrerie tout proche abritent bien des colonies.',
     'Les **jardins pavillonnaires** et les potagers attirent les fourmis vers les maisons.',
   ],
   'epinay-sur-seine': [

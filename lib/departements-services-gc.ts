@@ -220,9 +220,9 @@ export const CONTENU_GC: Record<ServiceDep, Record<DepGC, Contenu>> = {
   },
   puces: {
     essonne: {
-      accroche: 'Pavillons avec jardin, promenades en forêt, chats qui sortent : dans l’Essonne, les puces arrivent le plus souvent avec les animaux.',
+      accroche: 'Pavillons avec jardin, promenades en forêt, chats qui sortent : dans l’Essonne, les puces arrivent en règle générale avec les animaux.',
       paras: [
-        'Dans l’Essonne, beaucoup de familles vivent en **pavillon avec jardin**, avec chiens et chats. Les **forêts** (Sénart, Dourdan) et les **vallées** sont des lieux de promenade où les animaux croisent d’autres animaux porteurs de puces.',
+        'Dans l’Essonne, bien des familles vivent en **pavillon avec jardin**, avec chiens et chats. Les **forêts** (Sénart, Dourdan) et les **vallées** sont des lieux de promenade où les animaux croisent d’autres animaux porteurs de puces.',
         'Le traitement associe le **vétérinaire**, qui traite l’animal, et notre **traitement du logement**, en deux passages, dès **120 € TTC** pour un appartement.',
       ],
       points: [
@@ -256,7 +256,7 @@ export const CONTENU_GC: Record<ServiceDep, Record<DepGC, Contenu>> = {
     'seine-et-marne': {
       accroche: 'Maisons de campagne, fermes, chats de grange : en Seine-et-Marne, les puces circulent entre animaux, jardins et dépendances.',
       paras: [
-        'En **Seine-et-Marne**, beaucoup de maisons ont un **jardin**, une **grange** ou des **dépendances**, et des animaux qui sortent. Chats de ferme, hérissons et rongeurs entretiennent des **puces** que les animaux de la maison rapportent à l’intérieur.',
+        'En **Seine-et-Marne**, bien des maisons ont un **jardin**, une **grange** ou des **dépendances**, et des animaux qui sortent. Chats de ferme, hérissons et rongeurs entretiennent des **puces** que les animaux de la maison rapportent à l’intérieur.',
         'Nous traitons la **maison** et, si besoin, les **lieux de repos de l’animal** (niche, garage, véranda), en deux passages, pendant que le vétérinaire traite l’animal. Dès **120 € TTC** pour un appartement.',
       ],
       points: [

@@ -80,7 +80,7 @@ const MAISON: Espece[] = [
     nom: 'Fourmi pharaon', latin: 'Monomorium pharaonis',
     aspect: 'Minuscule, jaune pâle.',
     ou: 'Vit à l\'intérieur des bâtiments chauffés, toute l\'année : derrière les plinthes, dans les prises, les cloisons. Peut transporter des bactéries, un problème en milieu de soins.',
-    reines: 'De nombreuses reines', plusieurs: true,
+    reines: 'Plusieurs reines', plusieurs: true,
     traitement: 'Appât adapté uniquement. Jamais de spray : la colonie se divise et se disperse.',
   },
 ]
@@ -90,7 +90,7 @@ const JARDIN: Espece[] = [
     nom: 'Fourmis rouges', latin: 'Myrmica',
     aspect: 'Petites, rousses. Elles piquent, et la piqûre brûle quelques minutes.',
     ou: 'Pelouses humides, sous les pierres, les bordures et les pots.',
-    reines: 'Souvent plusieurs reines', plusieurs: true,
+    reines: 'En général plusieurs reines', plusieurs: true,
     traitement: 'Traitement direct du nid quand elles nichent près de la maison ou d\'une aire de jeux.',
   },
   {
@@ -121,7 +121,7 @@ const ENVAHISSANTES: Espece[] = [
     nom: 'Fourmi Tapinoma', latin: 'Tapinoma magnum',
     aspect: 'Petite, noire et brillante. Dégage une odeur forte quand on l\'écrase.',
     ou: 'Arrivée en France dans les années 2000, elle se diffuse notamment par les plantes en pot. Elle forme des supercolonies qui peuvent couvrir plus de 20 hectares et envahit maisons, jardins et installations électriques.',
-    reines: 'Très nombreuses reines (supercolonies)', plusieurs: true,
+    reines: 'Un très grand nombre de reines (supercolonies)', plusieurs: true,
     traitement: 'Appâts adaptés, plusieurs passages et action avec les voisins : un traitement isolé ne suffit pas.',
     lien: { href: '/blog/tapinoma-magnum-fourmi-invasive', label: 'Tout savoir sur Tapinoma magnum' },
   },
@@ -129,7 +129,7 @@ const ENVAHISSANTES: Espece[] = [
     nom: 'Fourmi des jardins envahissante', latin: 'Lasius neglectus',
     aspect: 'Ressemble à la fourmi noire des jardins, en plus clair.',
     ou: 'Espèce envahissante surveillée en France, qui forme elle aussi des supercolonies dans les parcs et jardins.',
-    reines: 'Très nombreuses reines (supercolonies)', plusieurs: true,
+    reines: 'Un très grand nombre de reines (supercolonies)', plusieurs: true,
     traitement: 'Comme pour Tapinoma : appâts, passages répétés, action coordonnée.',
   },
 ]
@@ -184,9 +184,9 @@ function Groupe({ id, titre, intro, especes, fond }: { id: string; titre: string
 }
 
 const FAQ = [
-  { q: 'Comment savoir quelle fourmi j\'ai chez moi ?', a: 'Regardez la taille, la couleur et l\'endroit : petite et noire en cuisine au printemps, c\'est souvent la fourmi noire des jardins ; minuscule et jaune pâle toute l\'année en appartement, la fourmi pharaon ; grande et noire près du bois, une fourmi charpentière. Envoyez-nous une photo, nous vous aidons à l\'identifier.' },
+  { q: 'Comment savoir quelle fourmi j\'ai chez moi ?', a: 'Regardez la taille, la couleur et l\'endroit : petite et noire en cuisine au printemps, c\'est en général la fourmi noire des jardins ; minuscule et jaune pâle toute l\'année en appartement, la fourmi pharaon ; grande et noire près du bois, une fourmi charpentière. Envoyez-nous une photo, nous vous aidons à l\'identifier.' },
   { q: 'Pourquoi faut-il tuer la reine ?', a: 'Parce que c\'est elle qui pond. Les fourmis que vous voyez sont des ouvrières : la colonie les remplace tant que la reine vit. Un appât à action lente est rapporté au nid par les ouvrières et atteint la reine.' },
-  { q: 'Que faire quand il y a plusieurs reines ?', a: 'Chez la fourmi pharaon, la fourmi Tapinoma ou les fourmis rouges, la colonie a de nombreuses reines et peut se diviser. Il faut un appât adapté, ne jamais pulvériser, et prévoir des passages de contrôle.' },
+  { q: 'Que faire quand il y a plusieurs reines ?', a: 'Chez la fourmi pharaon, la fourmi Tapinoma ou les fourmis rouges, la colonie a plusieurs reines et peut se diviser. Il faut un appât adapté, ne jamais pulvériser, et prévoir des passages de contrôle.' },
   { q: 'Combien de temps vit une reine des fourmis ?', a: 'De 5 à 20 ans selon les espèces, environ 20 ans chez la fourmi noire des jardins, contre 1 à 2 ans pour une ouvrière. C\'est pour cela qu\'une colonie revient chaque année tant que la reine n\'est pas atteinte.' },
   { q: 'Les fourmis volantes sont-elles une espèce à part ?', a: 'Non. Ce sont les futures reines et les mâles d\'une colonie, qui sortent quelques jours par an pour s\'accoupler. Si elles apparaissent à l\'intérieur, le nid est tout proche.' },
   { q: 'Combien de temps faut-il pour se débarrasser des fourmis ?', a: 'Avec un gel appât professionnel posé sur les pistes, le résultat se voit en général sous 48 heures : les ouvrières rapportent l’appât à la reine et à la colonie.' },
@@ -247,17 +247,17 @@ export default function FourmisTypesPage() {
               Les fourmis que vous voyez sont des <strong className="text-white">ouvrières</strong>. La <strong className="text-white">reine</strong> reste cachée dans le nid et pond pendant des années : tant qu&apos;elle vit, la colonie remplace les ouvrières tuées. C&apos;est pour cela que les sprays, le vinaigre ou la craie ne règlent jamais le problème.
             </p>
             <p className="text-white/75 leading-relaxed">
-              La bonne méthode est un <strong className="text-white">appât à action lente</strong> : les ouvrières le rapportent au nid et le partagent avec la reine. Chez les espèces à <strong className="text-white">plusieurs reines</strong> (repérées en orange ci-dessous), il faut les atteindre toutes, sans jamais pulvériser, souvent en plusieurs passages.
+              La bonne méthode est un <strong className="text-white">appât à action lente</strong> : les ouvrières le rapportent au nid et le partagent avec la reine. Chez les espèces à <strong className="text-white">plusieurs reines</strong> (repérées en orange ci-dessous), il faut les atteindre toutes, sans jamais pulvériser, et dans bien des cas en plusieurs passages.
             </p>
           </div>
         </section>
 
         <Groupe id="maison" fond="#0d0d0d" titre="Les fourmis qui entrent dans la maison" especes={MAISON}
-          intro="Voici les espèces que nous traitons le plus souvent dans les appartements et les maisons d'Île-de-France. La couleur, la taille et l'endroit où elles circulent suffisent souvent à les reconnaître." />
+          intro="Voici les espèces que nous traitons le plus couramment dans les appartements et les maisons d'Île-de-France. La couleur, la taille et l'endroit où elles circulent suffisent en général à les reconnaître." />
         <Groupe id="jardin" fond="#080808" titre="Les fourmis du jardin" especes={JARDIN}
-          intro="Au jardin, la plupart des fourmis sont utiles : elles aèrent le sol et mangent d'autres insectes. On n'intervient que lorsqu'une colonie entre dans la maison, niche contre les murs ou pique près d'une aire de jeux." />
+          intro="Au jardin, les fourmis sont pour l'essentiel utiles : elles aèrent le sol et mangent d'autres insectes. On n'intervient que lorsqu'une colonie entre dans la maison, niche contre les murs ou pique près d'une aire de jeux." />
         <Groupe id="envahissantes" fond="#0d0d0d" titre="Les fourmis envahissantes à surveiller" especes={ENVAHISSANTES}
-          intro="Venues d'autres régions, ces espèces forment des supercolonies avec un très grand nombre de reines. Elles progressent en France, souvent avec le commerce de plantes en pot. Au moindre doute, faites identifier l'espèce avant de traiter." />
+          intro="Venues d'autres régions, ces espèces forment des supercolonies avec un très grand nombre de reines. Elles progressent en France, en particulier avec le commerce de plantes en pot. Au moindre doute, faites identifier l'espèce avant de traiter." />
 
         {/* ── TABLEAU ── */}
         <section className="py-14 md:py-20 px-4" style={{ background: '#111' }}>

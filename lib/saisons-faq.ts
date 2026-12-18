@@ -25,7 +25,7 @@ export const SAISONS_FAQ: Record<FamilleVille, { q: string; a: string }[]> = {
   ],
   fourmis: [
     { q: 'Pourquoi y a-t-il plus de fourmis au printemps ?', a: 'Au retour des beaux jours, les colonies se réveillent et les ouvrières cherchent de la nourriture sucrée : c’est la période des longues files dans les cuisines.' },
-    { q: 'D’où viennent les fourmis volantes en été ?', a: 'Ce sont les futures reines et les mâles qui sortent pour s’accoupler, souvent par temps chaud et orageux. S’ils sortent à l’intérieur, le nid est tout proche.' },
+    { q: 'D’où viennent les fourmis volantes en été ?', a: 'Ce sont les futures reines et les mâles qui sortent pour s’accoupler, en général par temps chaud et orageux. S’ils sortent à l’intérieur, le nid est tout proche.' },
     { q: 'Les fourmis restent-elles en hiver ?', a: 'Au jardin, la colonie ralentit. Mais certaines espèces, comme la fourmi pharaon, vivent dans les immeubles chauffés et restent actives toute l’année.' },
   ],
   chenilles: [
@@ -44,7 +44,7 @@ export const SAISONS_FAQ: Record<FamilleVille, { q: string; a: string }[]> = {
     { q: 'Quand faire un traitement anti-acariens ?', a: 'À tout moment, mais beaucoup de familles le font avant l’hiver ou au moment où les symptômes reviennent.' },
   ],
   puces: [
-    { q: 'Y a-t-il plus de puces en été ?', a: 'Oui : la chaleur et l’humidité accélèrent leur cycle. Les infestations deviennent souvent visibles à la fin de l’été et au début de l’automne.' },
+    { q: 'Y a-t-il plus de puces en été ?', a: 'Oui : la chaleur et l’humidité accélèrent leur cycle. Les infestations deviennent en général visibles à la fin de l’été et au début de l’automne.' },
     { q: 'Les puces disparaissent-elles en hiver ?', a: 'Non. Dans un logement chauffé, elles continuent de se développer, et un adulte peut attendre longtemps dans son cocon.' },
     { q: 'Pourquoi des puces au retour des vacances ?', a: 'Des adultes attendaient dans leurs cocons. Votre retour (chaleur, vibrations, gaz carbonique) déclenche leur sortie en masse.' },
   ],

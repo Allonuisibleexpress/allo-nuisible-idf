@@ -354,7 +354,7 @@ export default function FourmisPage({ secteur, apres }: { secteur?: Secteur; apr
         <section className="reveal py-14 md:py-20 px-4 md:px-6" style={{ background: '#0d0d0d' }}>
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-10">
-              <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: '#F0562A', letterSpacing: '.1em' }}>Erreur fréquente</p>
+              <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: '#F0562A', letterSpacing: '.1em' }}>Erreur courante</p>
               <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Pourquoi traiter seul ne fonctionne pas</h2>
               <p className="text-white/60 max-w-2xl mx-auto">Les fourmis que vous voyez ne sont que des ouvrières. La reine et le couvain restent cachés dans le nid.</p>
             </div>

@@ -286,7 +286,7 @@ export const FICHES: Fiche[] = [
     taille: 'environ 2 mm', pieces: ['cuisine', 'humide', 'murs'], danger: 'traiter',
     aspect: 'Minuscule, jaune pâle, presque transparente.',
     signes: 'Présente toute l’année dans les immeubles chauffés : prises, plinthes, salle de bain.',
-    conseil: 'Surtout pas de spray : la colonie, qui a de nombreuses reines, se divise et s’étend.',
+    conseil: 'Surtout pas de spray : la colonie, qui compte plusieurs reines, se divise et s’étend.',
     prix: 'dès 120 € TTC',
     service: { href: '/services/fourmis', label: 'Traitement des fourmis' },
     guide: { href: '/fourmis', label: 'Les 11 types de fourmis' },

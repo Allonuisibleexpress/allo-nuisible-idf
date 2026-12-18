@@ -379,7 +379,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
       'val-de-marne': {
         accroche: 'Maisons avec jardin, bords de Marne, bois de Vincennes : dans le Val-de-Marne, nos animaux ramènent facilement des puces.',
         paras: [
-          'Dans le Val-de-Marne, beaucoup de familles vivent en **pavillon avec jardin** ou promènent leur chien au **bois de Vincennes** et sur les **bords de Marne**. Hérissons, chats du voisinage et rongeurs déposent des puces que votre animal ramène à l’intérieur.',
+          'Dans le Val-de-Marne, bien des familles vivent en **pavillon avec jardin** ou promènent leur chien au **bois de Vincennes** et sur les **bords de Marne**. Hérissons, chats du voisinage et rongeurs déposent des puces que votre animal ramène à l’intérieur.',
           'Basés à **Saint-Maurice**, nous intervenons dans tout le 94 : traitement du logement, du **garage** et des zones de repos de l’animal, en lien avec le vétérinaire.',
         ],
         points: [
@@ -388,15 +388,15 @@ export const SERVICES_DEP: Record<ServiceDep, {
           { t: 'Puces venues du jardin, dans le 94', x: 'Faune et chats errants : on limite leur accès et on traite la maison.' },
         ],
         faq: [
-          { q: 'Intervenez-vous partout dans le Val-de-Marne ?', a: 'Oui, dans les 47 communes, souvent le jour même.' },
+          { q: 'Intervenez-vous partout dans le Val-de-Marne ?', a: 'Oui, dans les 47 communes, en général le jour même.' },
           { q: 'Faut-il traiter le jardin ?', a: 'Le plus important est la maison et l’animal. Au jardin, limitez l’accès des animaux errants.' },
           { q: 'Le traitement est-il garanti ?', a: 'Oui, garanti 1 an.' },
         ],
       },
       'hauts-de-seine': {
-        accroche: 'Bois de Boulogne, bords de Seine, grands appartements : dans les Hauts-de-Seine, les puces arrivent souvent avec nos animaux.',
+        accroche: 'Bois de Boulogne, bords de Seine, grands appartements : dans les Hauts-de-Seine, les puces arrivent en général avec nos animaux.',
         paras: [
-          'Dans les Hauts-de-Seine, les promenades au **bois de Boulogne**, dans les **parcs** et le long de la **Seine** exposent les chiens aux puces. Dans les grands appartements, **tapis épais** et **parquets** offrent ensuite de nombreuses cachettes.',
+          'Dans les Hauts-de-Seine, les promenades au **bois de Boulogne**, dans les **parcs** et le long de la **Seine** exposent les chiens aux puces. Dans les grands appartements, **tapis épais** et **parquets** offrent ensuite quantité de cachettes.',
           'Nos techniciens interviennent dans les **communes du 92**, avec un traitement complet du logement et un **second passage** si nécessaire.',
         ],
         points: [
@@ -407,7 +407,7 @@ export const SERVICES_DEP: Record<ServiceDep, {
         faq: [
           { q: 'Intervenez-vous dans tout le 92 ?', a: 'Oui, dans les communes des Hauts-de-Seine, 7j/7.' },
           { q: 'Le traitement abîme-t-il les tapis ?', a: 'Non, le produit est appliqué en fine couche. Le technicien signale toute matière fragile.' },
-          { q: 'Combien de passages faut-il ?', a: 'Souvent un traitement et un second passage, selon l’infestation.' },
+          { q: 'Combien de passages faut-il ?', a: 'En général un traitement et un second passage, selon l’infestation.' },
         ],
       },
     },

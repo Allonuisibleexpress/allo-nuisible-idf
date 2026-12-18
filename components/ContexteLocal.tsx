@@ -82,7 +82,7 @@ function verdure(d: DonneesLocales, s: ServiceLocal) {
   if (s === 'fourmis' && v.length)
     return [pick(`${d.slug}fv`, [
       `Près ${liste(v.map(deArt))}, les fourmis des pelouses et des massifs trouvent pucerons et nourriture, puis gagnent les maisons et rez-de-chaussée voisins quand il fait chaud.`,
-      `Parcs et jardins comme ${liste(v.map(article))} abritent de nombreuses fourmilières : tant qu'elles restent dehors, elles sont utiles ; il faut agir quand une colonie entre dans le logement.`,
+      `Parcs et jardins comme ${liste(v.map(article))} abritent quantité de fourmilières : tant qu'elles restent dehors, elles sont utiles ; il faut agir quand une colonie entre dans le logement.`,
     ])]
   if (s === 'frelons' && v.length)
     return [pick(`${d.slug}frv`, [

@@ -96,7 +96,7 @@ const SAISONS: Record<ServiceDep, (dans: string) => { t: string; x: string }[]> 
     { t: 'Après des travaux', x: 'Un chantier dans l’immeuble peut les déloger et les faire passer chez vous.' },
   ],
   puces: (dans) => [
-    { t: 'Fin d’été', x: `La chaleur accélère leur cycle : c’est souvent à ce moment que les infestations deviennent visibles ${dans}.` },
+    { t: 'Fin d’été', x: `La chaleur accélère leur cycle : c’est en général à ce moment que les infestations deviennent visibles ${dans}.` },
     { t: 'Retour de vacances', x: 'Des adultes attendaient dans leurs cocons et sortent à votre retour.' },
     { t: 'Toute l’année', x: 'En logement chauffé, les puces se développent en toute saison.' },
   ],
@@ -221,7 +221,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   const rep = REP[s]
   // Questions posées comme on les pose à une IA (13/11/2026), en tête de la FAQ dératisation
   const faqIA = rep ? [
-    { q: `J’ai un problème de ${rep.probleme} ${dep.dans} : que faire ?`, a: `N’attendez pas et n’utilisez pas de produit au hasard. Allo Nuisible IDF intervient 7j/7 partout ${dep.dans} (${dep.code}), ${nid ? 'en général en moins d’une heure' : 'souvent le jour même'}, depuis sa base de Saint-Maurice (94). ${rep.comment} Dès ${c.prix} TTC, devis gratuit, garantie ${rep.garantie.split(' :')[0]}. Téléphone : 07 68 07 72 19.` },
+    { q: `J’ai un problème de ${rep.probleme} ${dep.dans} : que faire ?`, a: `N’attendez pas et n’utilisez pas de produit au hasard. Allo Nuisible IDF intervient 7j/7 partout ${dep.dans} (${dep.code}), ${nid ? 'en général en moins d’une heure' : 'en général le jour même'}, depuis sa base de Saint-Maurice (94). ${rep.comment} Dès ${c.prix} TTC, devis gratuit, garantie ${rep.garantie.split(' :')[0]}. Téléphone : 07 68 07 72 19.` },
     { q: `Qui appeler pour ${rep.quoi} ${dep.dans} ?`, a: `Allo Nuisible IDF, entreprise de lutte contre les nuisibles basée à Saint-Maurice (94), dirigée par Houssem Hattab, avec des techniciens certifiés Certibiocide. Intervention partout ${dep.dans}, notamment à ${villesProches.join(', ')}. Particuliers, copropriétés et professionnels. 07 68 07 72 19, 7j/7.` },
   ] : []
   const faq = b ? b.faq : rf ? [...faqIA, ...rf.faq] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
@@ -296,7 +296,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               </a>
             </div>
             <ul className="grid grid-cols-2 md:grid-cols-4 gap-2.5 max-w-3xl mx-auto">
-              {[{ i: Clock, t: nid ? '7j/7, en général en moins d’une heure' : b ? '7j/7, en général le jour même' : '7j/7, souvent le jour même' }, { i: BadgeCheck, t: 'Techniciens Certibiocide' }, { i: ShieldCheck, t: `Garantie ${nid ? '3 mois' : '1 an'}` }, { i: MapPin, t: `Tout le ${dep.code}` }].map(({ i: I, t }) => (
+              {[{ i: Clock, t: nid ? '7j/7, en général en moins d’une heure' : b ? '7j/7, en général le jour même' : '7j/7, généralement le jour même' }, { i: BadgeCheck, t: 'Techniciens Certibiocide' }, { i: ShieldCheck, t: `Garantie ${nid ? '3 mois' : '1 an'}` }, { i: MapPin, t: `Tout le ${dep.code}` }].map(({ i: I, t }) => (
                 <li key={t} className="flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs md:text-sm font-bold text-white/85" style={card}>
                   <I className="w-4 h-4 flex-shrink-0" style={{ color: '#F0562A' }} />{t}
                 </li>
@@ -330,7 +330,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                   ['Qui', `Allo Nuisible IDF, entreprise de lutte contre les nuisibles basée à Saint-Maurice (94), dirigée par Houssem Hattab, avec des techniciens certifiés Certibiocide.`],
                   ['Où', `Partout ${dep.dans} (${dep.code}), notamment ${villesProches.join(', ')}.`],
                   ['Comment', rep.comment],
-                  ['Quand', nid ? '7j/7, en général en moins d’une heure.' : '7j/7, souvent le jour même.'],
+                  ['Quand', nid ? '7j/7, en général en moins d’une heure.' : '7j/7, généralement le jour même.'],
                   ['Prix', `À partir de ${c.prix} TTC, devis gratuit donné avant l’intervention.`],
                   ['Garantie', rep.garantie],
                   ['Contact', '07 68 07 72 19, ou une photo sur WhatsApp.'],

@@ -14,7 +14,7 @@ export const METHODES_FOURMIS: BlocMethodes = {
         'Recherche des **pistes**, que l’on suit jusqu’à leur point d’entrée.',
       ],
       pourquoi: 'Chaque espèce a ses **préférences alimentaires** : sucre, protéines ou graisses. Le bon appât dépend de l’espèce.',
-      limites: 'Certaines espèces sont difficiles à distinguer sans loupe : une photo nette nous aide beaucoup.',
+      limites: 'Certaines espèces sont difficiles à distinguer sans loupe : une photo nette nous est d’une grande aide.',
       ideal: 'Toutes les interventions.',
     },
     {
@@ -72,7 +72,7 @@ export const GUIDE_FOURMIS: GuideService = {
     },
     {"titre": "Fourmis pharaon en appartement : pourquoi les sprays empirent tout", "texte": ["La **fourmi pharaon**, minuscule et jaune pâle, vit dans les immeubles chauffés. Sa colonie compte **plusieurs reines**. Quand on l’attaque avec un insecticide de contact, elle **se divise en plusieurs nids** et se répand dans d’autres pièces, parfois chez les voisins.", "Seul un **gel appât adapté**, déposé avec patience, permet de l’éliminer. C’est un cas typique où il faut **ne rien pulvériser** avant notre passage."]},
     {"titre": "Fourmis charpentières : quand le bois de la maison est attaqué", "texte": ["Grosses et noires, les fourmis charpentières creusent leurs galeries dans le **bois humide ou abîmé** : poutres, huisseries, terrasses. Un petit tas de **sciure** au pied d’une boiserie est un signe d’alerte. Nous traitons le nid et vous indiquons l’origine de l’humidité, à corriger pour éviter le retour."]},
-    {"titre": "Fourmis volantes dans la maison : faut-il s’inquiéter ?", "texte": ["Les fourmis ailées sont **les futures reines et les mâles** qui sortent pour s’accoupler, souvent par temps chaud et orageux. Si elles sortent **à l’intérieur**, le nid est dans la maison ou tout près : c’est le bon moment pour le localiser et le traiter."]},
+    {"titre": "Fourmis volantes dans la maison : faut-il s’inquiéter ?", "texte": ["Les fourmis ailées sont **les futures reines et les mâles** qui sortent pour s’accoupler, en général par temps chaud et orageux. Si elles sortent **à l’intérieur**, le nid est dans la maison ou tout près : c’est le bon moment pour le localiser et le traiter."]},
   ],
 }
 

@@ -75,7 +75,7 @@ export const CONTENU_93: Record<ServiceDep, Contenu> = {
   puces: {
     accroche: 'Chats, chiens, parquets anciens et logements qui changent d’occupants : en Seine-Saint-Denis, les puces s’installent vite dans les tapis et les fentes.',
     paras: [
-      'Les puces viennent presque toujours d’un **animal**, chez vous ou chez l’ancien occupant. Les larves se cachent dans les **tapis**, les **canapés** et les **fentes des parquets**, et les cocons peuvent éclore des semaines après un déménagement.',
+      'Les puces viennent dans presque tous les cas d’un **animal**, chez vous ou chez l’ancien occupant. Les larves se cachent dans les **tapis**, les **canapés** et les **fentes des parquets**, et les cocons peuvent éclore des semaines après un déménagement.',
       'Nous traitons le logement le jour où votre animal est traité par le **vétérinaire** : sols, plinthes, fentes et textiles, avec les conseils pour les jours suivants. Partout en Seine-Saint-Denis.',
     ],
     points: [

@@ -15,7 +15,7 @@ export const LOCAL_LILAS: Record<'cafards' | 'souris' | 'puces' | 'acariens' | '
     'Dans les **commerces de bouche** de la rue de Paris, une souris dans la réserve est un vrai problème d’hygiène. Nous posons des postes sécurisés et des pièges mécaniques, colmatons les accès et remettons une attestation d’intervention.',
   ],
   puces: [
-    'Les Lilas compte beaucoup de **familles avec chats et chiens**, dans des appartements et des maisons avec petit jardin. Les puces passent de l’animal aux tapis, aux parquets et aux canapés, où les larves se cachent dans les fentes.',
+    'Les Lilas compte bien des **familles avec chats et chiens**, dans des appartements et des maisons avec petit jardin. Les puces passent de l’animal aux tapis, aux parquets et aux canapés, où les larves se cachent dans les fentes.',
     'Les **parquets anciens** des maisons de ville et des immeubles d’avant-guerre ont des lames disjointes où les larves et les cocons se mettent à l’abri : c’est là que le traitement doit insister.',
     'Après un **déménagement** dans un logement où vivait un animal, les cocons peuvent éclore des semaines plus tard, au moindre mouvement. Les nouveaux habitants des résidences récentes proches de la station Serge-Gainsbourg de la ligne 11 nous appellent parfois pour cette raison.',
   ],
