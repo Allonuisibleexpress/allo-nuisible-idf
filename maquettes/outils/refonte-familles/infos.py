@@ -15,6 +15,17 @@ if geo:
     dep = DEPS.get(geo['code'][:2])
     print(f"Insee {geo['code']} · CP {geo['cp']} · {geo['population']} habitants · {geo['surface']/100:.2f} km² · densité {geo['population']/(geo['surface']/100):.0f} hab/km² (geo.api.gouv.fr, source geo('{geo['code']}', '{geo['nom']}'))")
     print(f"Page département de la famille : {F['base']}/{dep}" + ('' if f"{F['base']}/{dep}" in urls else ' (ABSENTE, ne pas lier)'))
+if fam == 'chenilles':
+    dl = open(f'{R}/lib/donnees-locales.ts', encoding='utf-8').read()
+    i = dl.find(f'"{slug}": {{')
+    if i >= 0:
+        bloc = dl[i:i + 4000]
+        ha = re.search(r'"pinsHa": ([\d.]+)', bloc)
+        verts = re.search(r'"verts": \[(.*?)\]', bloc, re.S)
+        print(f"Forêts de pins (IGN BD Forêt V2, source IGN_BDFORET) : {float(ha.group(1)) if ha else 0:.1f} ha" + (" : écrire « la BD Forêt de l’IGN ne recense pas de forêt de pins à <ville> » (nids sur pins isolés, jardins, résidences, alignements)" if not ha or float(ha.group(1)) < 1 else " : écrire « environ N ha » arrondi"))
+        if verts: print('Espaces verts recensés sur OpenStreetMap :', ', '.join(x.strip().strip('"') for x in verts.group(1).split(',') if x.strip()))
+    else:
+        print('Pas de données pins pour cette commune dans lib/donnees-locales.ts : ne cite aucune surface de pins.')
 print(f'Dossier sourcé : maquettes/outils/derat-blocs/dossiers/{slug}.txt')
 print('\n## Pages existantes de la ville (liens permis)')
 for base in ['deratisation','punaises-de-lit','cafards','souris','fourmis','puces','acariens','anthrenes','destruction-nid-guepes','destruction-nid-frelon','chenilles-processionnaires','nettoyage-diogene']:

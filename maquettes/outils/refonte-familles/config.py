@@ -25,6 +25,12 @@ FAMILLES = {
     'especes': 4,
     'service': '/services/fourmis', 'tarifs': '/tarifs/fourmis',
   },
+  'chenilles': {
+    'base': '/chenilles-processionnaires', 'dossier': 'lib/refonte-chenilles-villes', 'modele': 'lib/refonte-chenilles.ts', 'const': 'VILLES_REFONTE_CHENILLES',
+    'societe': 'société de lutte contre les chenilles', 'prix': ['89', '149'],
+    'especes': 4,
+    'service': '/services/chenilles-processionnaires', 'tarifs': '/tarifs/chenilles-processionnaires',
+  },
 }
 MOTS_INTERDITS = ['naturel', 'non toxique', 'sans danger', 'écolog', ' bio ', 'biologique', 'jour même', 'tenue de ville', 'inoffensi',
   'sans risque', '100 %', 'garanti à vie', 'souvent', 'la plupart', 'nombreu', 'beaucoup', 'fréquent', 'majorit', 'presque toujours',
