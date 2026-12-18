@@ -1,7 +1,13 @@
 // Généré par maquettes/outils/refonte-familles/index.py chenilles : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
+import v_boissy_saint_leger from './boissy-saint-leger'
+import v_santeny from './santeny'
 import v_sucy_en_brie from './sucy-en-brie'
+import v_villecresnes from './villecresnes'
 
 export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
+  'boissy-saint-leger': v_boissy_saint_leger,
+  'santeny': v_santeny,
   'sucy-en-brie': v_sucy_en_brie,
+  'villecresnes': v_villecresnes,
 }
