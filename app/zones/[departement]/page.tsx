@@ -122,7 +122,8 @@ export default function DepartementPage({ params }: { params: { departement: str
         {/* ── COMMENT ÇA SE PASSE ── */}
         <section className="py-16 md:py-20 px-4" style={{ background: '#111' }}>
           <div className="max-w-3xl mx-auto">
-            <h2 className="text-2xl md:text-3xl font-black text-white mb-8">Comment ça se passe {d.dans}</h2>
+            <h2 className="text-2xl md:text-3xl font-black text-white mb-4">Urgence nuisibles {d.dans} : comment intervient notre société</h2>
+            <p className="text-white/70 leading-relaxed mb-8">Rats, souris, punaises de lit, cafards ou nid de guêpes : en cas d’<strong className="text-white">urgence</strong> {d.dans}, notre <strong className="text-white">société de lutte contre les nuisibles</strong> vous répond sous 5 minutes. Chaque <strong className="text-white">traitement</strong> est réalisé par un <strong className="text-white">exterminateur</strong> certifié Certibiocide, avec un devis gratuit avant de venir et le même tarif le soir, le week-end et les jours fériés.</p>
             <ol className="space-y-5">
               {[
                 ['Vous nous appelez', `Expliquez-nous la situation au ${PHONE}. On vous pose quelques questions pour identifier le nuisible.`],

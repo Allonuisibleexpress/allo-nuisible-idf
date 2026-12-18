@@ -138,7 +138,7 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       'Pins ou chênes touchés ? Nous intervenons au bon moment de l’année, avec le matériel pour travailler en hauteur.',
       'Un nid blanc et soyeux en haut d’un pin annonce les processions : c’est le moment d’agir.',
     ],
-    etapesTitre: (a) => `Comment nous traitons les chenilles processionnaires ${a}`,
+    etapesTitre: (a) => `Traitement des chenilles processionnaires ${a} : comment intervient notre société de lutte contre les nuisibles`,
     etapes: [
       ['Appel ou photo|Une photo des nids ou des chenilles nous permet de vous conseiller et de fixer le prix.', 'Devis gratuit|Nombre de nids, hauteur, essence de l’arbre : vous avez le tarif avant notre venue.'],
       ['Repérage|Le technicien localise tous les nids et choisit le matériel adapté à la hauteur.', 'Inspection des arbres|Pins et chênes sont contrôlés pour ne laisser aucun nid.'],

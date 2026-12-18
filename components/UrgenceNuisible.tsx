@@ -99,9 +99,9 @@ const FAMILLES: Record<FamilleUrgence, F> = {
     plus: 'La **suppression du foyer** (laine, plumes, poussières de fibres) compte autant que le traitement lui-même.',
   },
   chenilles: {
-    nuisible: 'les chenilles processionnaires', court: 'chenilles processionnaires', urgenceMot: 'urgence chenilles processionnaires', societe: 'société d’échenillage',
-    extTitre: 'spécialiste certifié', socTitre: 'société d’échenillage',
-    exterminateur: 'spécialiste des chenilles processionnaires', traitement: 'traitement des chenilles processionnaires', elimination: 'élimination des nids et des processions',
+    nuisible: 'les chenilles processionnaires', court: 'chenilles processionnaires', urgenceMot: 'urgence chenilles processionnaires', societe: 'société de lutte contre les chenilles processionnaires',
+    extTitre: 'exterminateur certifié', socTitre: 'société d’échenillage',
+    exterminateur: 'exterminateur de chenilles processionnaires', traitement: 'traitement des chenilles processionnaires', elimination: 'élimination des nids et des processions',
     methode: 'écopiège sur le tronc, échenillage et retrait des nids selon la saison', delai: 'rapidement, 7j/7',
     prix: '89 €', garantie: '1 an', tarifs: '/tarifs/chenilles-processionnaires', service: '/services/chenilles-processionnaires',
     situations: 'Une procession au pied d’un pin où jouent des enfants, un chien qui a mâchonné une chenille, des nids blancs dans un chêne',
