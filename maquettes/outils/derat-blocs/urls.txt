@@ -1827,3 +1827,15 @@
 /cafards/marolles-en-brie
 /cafards/noiseau
 /cafards/perigny
+/nettoyage-diogene/vincennes
+/nettoyage-diogene/saint-mande
+/nettoyage-diogene/fontenay-sous-bois
+/nettoyage-diogene/joinville-le-pont
+/nettoyage-diogene/nogent-sur-marne
+/nettoyage-diogene/le-perreux-sur-marne
+/nettoyage-diogene/champigny-sur-marne
+/nettoyage-diogene/bonneuil-sur-marne
+/nettoyage-diogene/choisy-le-roi
+/nettoyage-diogene/ivry-sur-seine
+/nettoyage-diogene/vitry-sur-seine
+/nettoyage-diogene/villejuif
