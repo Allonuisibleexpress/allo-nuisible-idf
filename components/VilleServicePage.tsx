@@ -330,7 +330,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
         )}
 
         <TarifsVille titre={`Quel prix pour ${profil.tarifsObjet} ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''} ?`} prix={premierPrix(c.enBref) ?? PRIX_DEPART[sl] ?? undefined} objet={profil.tarifsObjet} lieu={v.a} intro={r?.blocs ? r.blocs.tarifsIntro : profil.tarifsIntro} lignes={profil.tarifs}
-          note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur nos traitements, devis gratuit.`} />
+          note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur nos traitements, devis gratuit.${c.basePath === '/destruction-nid-guepes' ? ' Véhicule discret (banalisé) sur demande.' : ''}`} />
 
         {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés, 3 versions par paragraphe) */}
         {r?.blocs ? <PunBloc b={r.blocs.urgence} sur="Urgence guêpes et frelons" bg="#0d0d0d" /> : familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}

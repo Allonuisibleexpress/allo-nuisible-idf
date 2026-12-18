@@ -153,7 +153,7 @@ export default function UrgenceNuisible({ famille, slug, a, cp, variante }: { fa
     { icon: Siren, t: v(['Intervention en urgence', 'Urgence 7j/7', 'Disponible 7j/7'], 81), x: `${maj(f.delai)}, sans majoration le soir, le week-end ni les jours fériés.` },
     { icon: SprayCan, t: v([`Traitement dès ${f.prix}`, `${maj(f.traitement)} dès ${f.prix}`, `Prix dès ${f.prix} TTC`], 243), x: `Prix annoncé avant de venir, garantie ${f.garantie}.` },
     { icon: ShieldCheck, t: v(['Technicien Certibiocide', 'Société certifiée', 'Produits autorisés'], 729), x: 'Certification obligatoire pour les produits biocides professionnels ; méthodes sans produit possibles.' },
-    { icon: Clock, t: v(['Attestation fournie', 'Rapport d’intervention', 'Suivi et garantie'], 2187), x: 'Utile pour le bailleur, le syndic, l’assurance ou un contrôle d’hygiène.' },
+    { icon: Clock, t: v(['Attestation fournie', 'Rapport d’intervention', 'Suivi et garantie'], 2187), x: 'Utile pour le bailleur, le syndic, l’assurance ou un contrôle d’hygiène. Véhicule discret (banalisé) sur demande.' },
   ]
 
   return (

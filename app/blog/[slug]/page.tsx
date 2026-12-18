@@ -510,7 +510,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           <section style={{ background: 'rgba(232, 68, 26, 0.1)', border: '2px solid rgba(232, 68, 26, 0.3)', borderRadius: '18px', padding: '36px', marginTop: '56px', textAlign: 'center' }}>
             <h2 style={{ fontSize: '22px', fontWeight: 800, color: '#fff', marginBottom: '12px' }}>{a.cta.title}</h2>
             <p style={{ fontSize: '15px', lineHeight: 1.6, color: 'rgba(255,255,255,0.78)', marginBottom: '10px', maxWidth: '540px', marginLeft: 'auto', marginRight: 'auto' }}>{a.cta.text}</p>
-            <p style={{ fontSize: '14px', fontWeight: 700, color: '#22c55e', marginBottom: '24px' }}>Aucune majoration la nuit, le week-end ni les jours fériés.</p>
+            <p style={{ fontSize: '14px', fontWeight: 700, color: '#22c55e', marginBottom: '24px' }}>Aucune majoration la nuit, le week-end ni les jours fériés. Véhicule discret (banalisé) sur demande.</p>
             <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a href="tel:+33768077219" style={{ display: 'inline-block', background: '#E8441A', color: '#fff', fontWeight: 800, fontSize: '14px', padding: '14px 28px', borderRadius: '10px', textDecoration: 'none' }}>Appeler : 07 68 07 72 19</a>
 <BoutonWhatsApp />
