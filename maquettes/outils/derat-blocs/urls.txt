@@ -1839,3 +1839,15 @@
 /nettoyage-diogene/ivry-sur-seine
 /nettoyage-diogene/vitry-sur-seine
 /nettoyage-diogene/villejuif
+/nettoyage-diogene/arcueil
+/nettoyage-diogene/cachan
+/nettoyage-diogene/gentilly
+/nettoyage-diogene/le-kremlin-bicetre
+/nettoyage-diogene/l-hay-les-roses
+/nettoyage-diogene/fresnes
+/nettoyage-diogene/thiais
+/nettoyage-diogene/orly
+/nettoyage-diogene/chevilly-larue
+/nettoyage-diogene/villeneuve-saint-georges
+/nettoyage-diogene/sucy-en-brie
+/nettoyage-diogene/villiers-sur-marne
