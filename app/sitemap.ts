@@ -30,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = ['', '/contact', '/faq', '/identifier-nuisible', '/nos-interventions', '/blog', '/tarifs', '/professionnels', '/qui-sommes-nous', '/avis', '/auteur/houssem-hattab', '/mairies-collectivites', '/barometre-des-nuisibles-punaises-de-lit-deratisation-2026', ...PAGES_PRIX.map((p) => `/tarifs/${p.slug}`)]
   const services = [
     'cafards-blattes', 'deratisation', 'desinfection', 'fourmis',
-    'guepes-frelons', 'pigeons', 'punaises-de-lit', 'cryogenie-punaises-de-lit', 'chenilles-processionnaires', 'acariens', 'anthrenes', 'nettoyage-diogene', 'puces', 'deratisation-ecologique', 'traitements-sans-produit-chimique',
+    'guepes-frelons', 'pigeons', 'punaises-de-lit', 'cryogenie-punaises-de-lit', 'chenilles-processionnaires', 'acariens', 'anthrenes', 'nettoyage-diogene', 'puces', 'souris', 'deratisation-ecologique', 'traitements-sans-produit-chimique',
   ]
   const legacyPosts = ['punaise-colza-invasion-idf-2026']
 

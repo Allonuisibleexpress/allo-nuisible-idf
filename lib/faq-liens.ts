@@ -17,7 +17,7 @@ export type CtxFaq = {
 type Nuisible = { re: RegExp; base: string | null; service: string; nom: string; le: string }
 const N: Nuisible[] = [
   { re: /\bpunaises?\b/i, base: '/punaises-de-lit', service: '/services/punaises-de-lit', nom: 'Punaises de lit', le: 'les punaises de lit' },
-  { re: /\bsouris\b/i, base: '/souris', service: '/services/deratisation', nom: 'Souris', le: 'les souris' },
+  { re: /\bsouris\b/i, base: '/souris', service: '/services/souris', nom: 'Souris', le: 'les souris' },
   { re: /\brats?\b|dératis|\brongeurs?\b|surmulot/i, base: '/deratisation', service: '/services/deratisation', nom: 'Dératisation', le: 'les rats et les souris' },
   { re: /\bcafards?\b|\bblattes?\b/i, base: '/cafards', service: '/services/cafards-blattes', nom: 'Cafards', le: 'les cafards' },
   { re: /\bfourmis?\b/i, base: '/fourmis', service: '/services/fourmis', nom: 'Fourmis', le: 'les fourmis' },

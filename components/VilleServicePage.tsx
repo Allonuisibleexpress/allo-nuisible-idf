@@ -62,7 +62,7 @@ const MOT_DEVIS: Record<ServiceLocal, string> = { puces: 'traitement des puces',
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 // Angle du texte local (components/ContexteLocal) selon la page service de la famille
 const serviceLocal = (href: string, base?: string): ServiceLocal =>
-  base === '/destruction-nid-guepes' ? 'guepes' : href.includes('puces') ? 'puces' : href.includes('anthrenes') ? 'anthrenes' : href.includes('fourmis') ? 'fourmis' : href.includes('guepes-frelons') ? 'frelons' : href.includes('cafards') ? 'cafards' : href.includes('rongeurs') || href.includes('deratisation') ? 'souris' : href.includes('chenilles') ? 'chenilles' : 'acariens'
+  base === '/destruction-nid-guepes' ? 'guepes' : href.includes('puces') ? 'puces' : href.includes('anthrenes') ? 'anthrenes' : href.includes('fourmis') ? 'fourmis' : href.includes('guepes-frelons') ? 'frelons' : href.includes('cafards') ? 'cafards' : href.includes('souris') || href.includes('rongeurs') || href.includes('deratisation') ? 'souris' : href.includes('chenilles') ? 'chenilles' : 'acariens'
 
 export type Ville = {
   slug: string

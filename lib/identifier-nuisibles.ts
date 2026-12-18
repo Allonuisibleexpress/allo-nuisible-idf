@@ -96,7 +96,7 @@ export const FICHES: Fiche[] = [
     signes: 'Crottes de 3 à 6 mm comme un grain de riz, emballages grignotés, grattements dans les murs ou le faux plafond la nuit.',
     conseil: 'Une souris passe par un trou de la taille d’un crayon : bouchez les passages autour des tuyaux.',
     prix: 'dès 120 € TTC',
-    service: { href: '/services/deratisation', label: 'Dératisation professionnelle' },
+    service: { href: '/services/souris', label: 'Traitement contre les souris' },
     guide: { href: '/blog/souris-par-ou-entrent-elles', label: 'Par où entrent les souris' },
     photo: { src: '/identifier/mus.jpg', credit: 'Ahunt', licence: 'CC0', page: 'https://commons.wikimedia.org/wiki/File:House_mouse_(Mus_musculus)_2732.jpg' },
   },

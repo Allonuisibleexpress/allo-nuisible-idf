@@ -67,7 +67,7 @@ const nextConfig = {
       { source: '/services/punaises-de-lit-ecologique', destination: '/services/cryogenie-punaises-de-lit', permanent: true },
       // Adresses « parent » des pages ville (22/11/2026) : renvoyaient une erreur 404 (vues par Google pour /souris et /cafards)
       { source: '/deratisation', destination: '/services/deratisation', permanent: true },
-      { source: '/souris', destination: '/services/deratisation', permanent: true },
+      { source: '/souris', destination: '/services/souris', permanent: true },
       { source: '/punaises-de-lit', destination: '/services/punaises-de-lit', permanent: true },
       { source: '/cafards', destination: '/services/cafards-blattes', permanent: true },
       { source: '/puces', destination: '/services/puces', permanent: true },

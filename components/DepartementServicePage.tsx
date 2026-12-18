@@ -251,7 +251,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
       {
         '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: c.label, item: `${SITE_URL}${s === 'punaises' ? '/services/punaises-de-lit' : s === 'puces' ? '/services/puces' : s === 'deratisation' || s === 'souris' ? '/services/deratisation' : s === 'cafards' ? '/services/cafards-blattes' : '/services/guepes-frelons'}` },
+          { '@type': 'ListItem', position: 2, name: c.label, item: `${SITE_URL}${s === 'punaises' ? '/services/punaises-de-lit' : s === 'puces' ? '/services/puces' : s === 'souris' ? '/services/souris' : s === 'deratisation' ? '/services/deratisation' : s === 'cafards' ? '/services/cafards-blattes' : '/services/guepes-frelons'}` },
           { '@type': 'ListItem', position: 3, name: dep.nom, item: url },
         ],
       },

@@ -70,7 +70,7 @@ Définition utilisée par Allo Nuisible IDF : un traitement est « écologique �
 const SERVICES = `## Services et prix (TTC, à partir de)
 
 - [Dératisation, rats et souris](${U}/services/deratisation) : dès 120 €. Postes d'appâtage sécurisés, ou sans raticide (piège Ekomille, pièges), accès rebouchés. Garantie 1 an.
-- [Souris](${U}/souris/val-de-marne) : dès 120 €.
+- [Souris](${U}/services/souris) : dès 120 €, postes d'appâtage sécurisés, pièges, passages rebouchés. Garantie 1 an. [Souris dans le Val-de-Marne](${U}/souris/val-de-marne).
 - [Punaises de lit](${U}/services/punaises-de-lit) : dès 290 €, 2 passages inclus. Insecticide professionnel, cryogénie ou vapeur sèche. Garantie 1 an. Détection canine proposée, sur devis.
 - [Cafards et blattes](${U}/services/cafards-blattes) : dès 120 €, gel appât professionnel, 2 passages. Garantie 1 an.
 - [Destruction de nid de guêpes et de frelons](${U}/services/guepes-frelons) : dès 89 € (perche dès 149 €, toiture ou cheminée dès 199 €, nacelle sur devis). Perche jusqu'à 23 m. Intervention sous 1 heure. Garantie 3 mois.

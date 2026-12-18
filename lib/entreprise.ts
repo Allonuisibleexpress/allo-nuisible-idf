@@ -15,6 +15,7 @@ const FICHE_GOOGLE = 'https://maps.google.com/?cid=11887181769674817823'
 const CATALOGUE: { nom: string; service: string; tarif: string; prix: number }[] = [
   { nom: 'Traitement des punaises de lit (2 passages)', service: '/services/punaises-de-lit', tarif: '/tarifs/punaises-de-lit', prix: 290 },
   { nom: 'Dératisation (rats et souris)', service: '/services/deratisation', tarif: '/tarifs/deratisation', prix: 120 },
+  { nom: 'Traitement contre les souris', service: '/services/souris', tarif: '/tarifs/deratisation', prix: 120 },
   { nom: 'Traitement des cafards et blattes', service: '/services/cafards-blattes', tarif: '/tarifs/cafards', prix: 120 },
   { nom: 'Destruction de nid de guêpes ou de frelons', service: '/services/guepes-frelons', tarif: '/tarifs/guepes-frelons', prix: 89 },
   { nom: 'Traitement des fourmis', service: '/services/fourmis', tarif: '/tarifs/fourmis', prix: 120 },

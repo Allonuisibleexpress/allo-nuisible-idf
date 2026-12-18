@@ -11,7 +11,7 @@ const REGLES: Regle[] = [
   { cle: 'punaises', base: '/punaises-de-lit', service: '/services/punaises-de-lit', motif: 'punaises? de lit' },
   { cle: 'chenilles', base: '/chenilles-processionnaires', service: '/services/chenilles-processionnaires', motif: 'chenilles? processionnaires?' },
   { cle: 'cafards', base: '/cafards', service: '/services/cafards-blattes', motif: 'cafards?|blattes?' },
-  { cle: 'souris', base: '/souris', service: '/services/deratisation', motif: 'souris' },
+  { cle: 'souris', base: '/souris', service: '/services/souris', motif: 'souris' },
   { cle: 'rats', base: '/deratisation', service: '/services/deratisation', motif: 'dératisation|rats?|surmulots?|rongeurs?' },
   { cle: 'fourmis', base: '/fourmis', service: '/services/fourmis', motif: 'fourmis?' },
   { cle: 'puces', base: '/puces', service: '/services/puces', motif: 'puces?' },

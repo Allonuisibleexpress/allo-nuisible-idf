@@ -11,6 +11,7 @@ const SERVICES: { path: string; base?: string; nom: string; themes: string[] }[]
   { path: '/services/deratisation-ecologique', base: '/deratisation', nom: 'Dératisation', themes: ['Rongeurs'] },
   { path: '/services/cafards-blattes', base: '/cafards', nom: 'Cafards', themes: ['Cafards'] },
   { path: '/services/puces', base: '/puces', nom: 'Puces', themes: ['Puces'] },
+  { path: '/services/souris', base: '/souris', nom: 'Souris', themes: ['Rongeurs'] },
   { path: '/services/fourmis', nom: 'Fourmis', themes: ['Fourmis'] },
   { path: '/services/acariens', nom: 'Acariens', themes: ['Acariens'] },
   { path: '/services/anthrenes', nom: 'Anthrènes', themes: ['Insectes'] },
@@ -23,7 +24,7 @@ const SERVICES: { path: string; base?: string; nom: string; themes: string[] }[]
 const DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['seine-saint-denis', 'Seine-Saint-Denis (93)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']]
 const LABELS: Record<string, string> = {
   '/services/deratisation': 'Dératisation rats et souris', '/services/punaises-de-lit': 'Punaises de lit', '/services/cryogenie-punaises-de-lit': 'Punaises de lit : traitement écologique par cryogénie', '/services/deratisation-ecologique': 'Dératisation écologique sans raticide',
-  '/services/cafards-blattes': 'Cafards et blattes', '/services/puces': 'Puces', '/services/fourmis': 'Fourmis', '/services/acariens': 'Acariens',
+  '/services/cafards-blattes': 'Cafards et blattes', '/services/puces': 'Puces', '/services/souris': 'Souris', '/services/fourmis': 'Fourmis', '/services/acariens': 'Acariens',
   '/services/chenilles-processionnaires': 'Chenilles processionnaires', '/services/guepes-frelons': 'Guêpes et frelons', '/services/pigeons': 'Pigeons', '/services/desinfection': 'Désinfection', '/services/nettoyage-diogene': 'Nettoyage syndrome de Diogène',
 }
 

@@ -45,6 +45,7 @@ const SERVICES: Record<string, { service: string; base: string; villes: V[]; dep
   '/services/chenilles-processionnaires': { service: 'Chenilles processionnaires', base: '/chenilles-processionnaires', villes: VILLES_CHENILLES },
   '/services/guepes-frelons': { service: 'Nid de frelons', base: '/destruction-nid-frelon', villes: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)), depBase: '/destruction-nid-frelon' },
   '/souris': { service: 'Souris', base: '/souris', villes: VILLES_SOURIS, depBase: '/souris' },
+  '/services/souris': { service: 'Souris', base: '/souris', villes: VILLES_SOURIS, depBase: '/souris' },
   '/services/nettoyage-diogene': { service: 'Nettoyage Diogène', base: '/nettoyage-diogene', villes: VILLES_DIOGENE },
 }
 

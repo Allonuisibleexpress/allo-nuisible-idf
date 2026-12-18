@@ -29,6 +29,7 @@ const services = [
   { label: 'Guêpes & frelons', href: '/services/guepes-frelons' },
   { label: 'Pigeons', href: '/services/pigeons' },
   { label: 'Dératisation / Rongeurs', href: '/services/deratisation' },
+  { label: 'Souris', href: '/services/souris' },
   { label: 'Désinfection', href: '/services/desinfection' },
   { label: 'Nettoyage syndrome de Diogène', href: '/services/nettoyage-diogene' },
   { label: 'Chenilles processionnaires', href: '/services/chenilles-processionnaires' },

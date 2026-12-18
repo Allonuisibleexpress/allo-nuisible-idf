@@ -49,7 +49,7 @@ const FAMILLES: Record<FamilleUrgence, F> = {
     extTitre: 'exterminateur de rongeurs', socTitre: 'société de dératisation',
     exterminateur: 'exterminateur de souris', traitement: 'traitement contre les souris', elimination: 'élimination des souris',
     methode: 'postes d’appâtage sécurisés, pièges mécaniques ou connectés, et rebouchage des passages', delai: 'en général le jour même',
-    prix: '120 €', garantie: '1 an', tarifs: '/tarifs/deratisation', service: '/services/deratisation',
+    prix: '120 €', garantie: '1 an', tarifs: '/tarifs/deratisation', service: '/services/souris',
     situations: 'Des crottes dans les placards, des emballages grignotés, des grattements la nuit dans les cloisons',
     plus: 'Une souris passe par un trou d’environ **6 mm** : nous bouchons chaque accès après la capture.',
   },
