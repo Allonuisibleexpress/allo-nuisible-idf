@@ -40,7 +40,7 @@ def premieres(f):
         trouves = re.findall(r"^\+ {4}slug:\s*'([a-z0-9-]+)'", l)                      # objets { slug: 'x' } (dératisation, fourmis, punaises)
         trouves += re.findall(r"\b(?:ville|villeLocale|vp|vf)\(\s*" + Q + r"\s*,\s*" + Q + r"\s*,\s*'([a-z0-9-]+)'", l)  # ville('Nom', 'à Nom', 'x', ...)
         trouves += re.findall(r"\bvg?\(\s*'([a-z0-9-]+)'", l)                            # v('x', ...) / vg('x', ...) (frelons)
-        trouves += re.findall(r"^\+ {2}'([a-z0-9-]+)'\s*:\s*\{", l)                      # clés de premier niveau 'x': { (refontes)
+        trouves += re.findall(r"^\+ {0,2}'([a-z0-9-]+)'\s*:\s*\{", l)                      # clés de premier niveau 'x': { (refontes)
         trouves += re.findall(r'^\+\s*"slug":\s*"([a-z0-9-]+)"', l)                         # "slug": "x" (lots au format JSON)
         trouves += re.findall(r"^\+\s*'([a-z]+:[a-z0-9-]+)'\s*:", l)                     # clés 'famille:x' (lots du 94)
         if f in LOTS_FICHIERS: trouves += re.findall(r"^\+\s*slug:\s*'([a-z0-9-]+)'", l)
