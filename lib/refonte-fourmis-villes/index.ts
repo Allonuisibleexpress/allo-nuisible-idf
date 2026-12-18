@@ -1,6 +1,8 @@
 // Généré par maquettes/outils/refonte-familles/index.py fourmis : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
 import v_alfortville from './alfortville'
+import v_bry_sur_marne from './bry-sur-marne'
+import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
 import v_creteil from './creteil'
@@ -14,11 +16,14 @@ import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_villejuif from './villejuif'
+import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
 export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'alfortville': v_alfortville,
+  'bry-sur-marne': v_bry_sur_marne,
+  'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
   'creteil': v_creteil,
@@ -32,6 +37,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
   'villejuif': v_villejuif,
+  'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'vitry-sur-seine': v_vitry_sur_seine,
 }
