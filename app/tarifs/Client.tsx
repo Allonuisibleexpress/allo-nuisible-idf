@@ -4,8 +4,7 @@ import FaqBloc from '@/components/FaqBloc'
 import { Phone, CheckCircle, ArrowRight } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import { PestIcon, type PestKey } from '@/components/PestIcons'
-import { prixHref } from '@/lib/prix-liens'
+import { EnBref2027, Estimateur, DetailParNuisible, FacteursPrix, DevisEtDroits, InsectesInutiles, QuiPaie, IndexAZ, SourcesMethode, type FicheTarif } from '@/components/TarifsSections'
 import { MARCHE_2027, RELEVE_PRIX_DATE, RELEVE_PRIX_NB, MOYENNE_MIN, statMarche, liste } from '@/lib/prix-marche-2027'
 
 const LIGNES = MARCHE_2027.map((l) => ({ ...l, ...statMarche(l) }))
@@ -20,126 +19,150 @@ const WA = 'https://wa.me/33768077219'
 // Prix « à partir de », alignés sur la grille publique d'Allo Nuisible Express (consultée le 30/10/2026).
 // 15/12/2026 : page passée en « Prix des nuisibles 2027 » (demande de l'utilisateur) avec comparaison au prix moyen du marché (lib/prix-marche-2027.ts).
 // price = montant de départ en euros ; null = « Sur devis » (cas complexes).
-const services: { name: string; icon: string; href: string; tiers: { label: string; price: string | null; unit?: string; details: string; highlight?: boolean }[] }[] = [
+const services: FicheTarif[] = [
   {
-    name: 'Guêpes & Frelons',
-    icon: 'guepes-frelons',
-    href: '/services/guepes-frelons',
+    name: 'Guêpes & Frelons', slug: 'guepes-frelons', href: '/services/guepes-frelons',
     tiers: [
       { label: 'Nid accessible', price: '89', details: 'Jusqu\'à 5 m environ : auvent, cabanon, haie' },
-      { label: 'Nid en hauteur', price: '149', details: 'Perche télescopique', highlight: true },
+      { label: 'Nid en hauteur', price: '149', details: 'Perche télescopique' },
       { label: 'Nid difficile d\'accès', price: '199', details: 'Toiture, combles, cheminée. Nacelle : sur devis' },
     ],
+    inclus: ['Guêpes, frelon asiatique et frelon européen', 'Destruction du nid en un passage', 'Retour si l’activité dure plus de 48 h', 'Garantie 3 mois si un nouveau nid se forme'],
+    varie: ['La hauteur et l’accès du nid', 'Un nid dans un mur, un coffre de volet ou une cheminée', 'Le nombre de nids'],
+    conseil: { texte: 'ne bouchez jamais l’entrée du nid : les insectes cherchent une autre sortie, parfois vers l’intérieur. Restez à distance en attendant le technicien.', href: '/blog/nid-de-guepes-que-faire', lienTexte: 'Nid de guêpes : que faire ?' },
+    guides: [{ href: '/blog/frelon-asiatique-tout-savoir', label: 'Frelon asiatique : tout savoir' }, { href: '/destruction-nid-guepes/val-de-marne', label: 'Destruction de nid dans le Val-de-Marne' }],
   },
   {
-    name: 'Punaises de lit',
-    icon: 'punaises-de-lit',
-    href: '/services/punaises-de-lit',
+    name: 'Punaises de lit', slug: 'punaises-de-lit', href: '/services/punaises-de-lit',
     tiers: [
       { label: 'Studio ou T1', price: '290', details: '2 passages inclus, inspection de toutes les pièces' },
-      { label: 'T2 ou T3', price: null, details: '2 passages inclus. Insecticide, cryogénie ou vapeur sèche', highlight: true },
+      { label: 'T2 ou T3', price: null, details: '2 passages inclus. Insecticide, cryogénie ou vapeur sèche' },
       { label: 'T4, maison ou forte infestation', price: null, details: '2 passages inclus, prix après inspection' },
     ],
+    inclus: ['2 passages, le second pour les punaises nées des œufs', 'Inspection de toutes les pièces', 'Méthode au choix : insecticide, cryogénie ou vapeur sèche', 'Véhicule discret (banalisé) sur demande', 'Garantie 1 an'],
+    varie: ['Le nombre de pièces touchées', 'Le niveau d’infestation : literie seule ou tout le logement', 'La méthode choisie', 'L’encombrement du logement'],
+    conseil: { texte: 'ne déplacez pas votre matelas ni vos affaires dans une autre pièce, vous risquez d’y emporter les punaises. N’utilisez pas de fumigène.', href: '/blog/preparer-logement-traitement-punaises-de-lit', lienTexte: 'Préparer son logement avant le traitement' },
+    guides: [{ href: '/services/cryogenie-punaises-de-lit', label: 'La cryogénie, sans insecticide' }, { href: '/blog/fumigene-punaises-de-lit', label: 'Fumigène contre les punaises : pourquoi éviter' }],
   },
   {
-    name: 'Cafards & Blattes',
-    icon: 'cafards-blattes',
-    href: '/services/cafards-blattes',
+    name: 'Cafards & Blattes', slug: 'cafards', href: '/services/cafards-blattes',
     tiers: [
       { label: 'T1 ou T2', price: '120', details: 'Gel appât professionnel' },
-      { label: 'Grand logement', price: null, details: 'Ou infestation marquée', highlight: true },
+      { label: 'Grand logement', price: null, details: 'Ou infestation marquée' },
       { label: 'Local professionnel', price: null, details: 'Restaurant, commerce, attestation fournie' },
     ],
+    inclus: ['Gel appât professionnel dans les zones chaudes (cuisine, salle de bain)', 'Identification de l’espèce', 'Conseils pour couper l’eau et la nourriture aux blattes', 'Garantie 1 an'],
+    varie: ['L’espèce : blatte germanique ou orientale', 'Le nombre de pièces touchées', 'Un immeuble entier, avec gaines et vide-ordures'],
+    conseil: { texte: 'évitez les bombes et les fumigènes avant notre passage : ils dispersent les blattes dans les murs et rendent le traitement plus long.', href: '/blog/fumigene-anti-cafard', lienTexte: 'Fumigène anti-cafard : le piège' },
+    guides: [{ href: '/blog/cafards-appartement-causes-solutions', label: 'Cafards en appartement : causes et solutions' }, { href: '/cafards/val-de-marne', label: 'Traitement des cafards dans le Val-de-Marne' }],
   },
   {
-    name: 'Dératisation / Rongeurs',
-    icon: 'deratisation',
-    href: '/services/deratisation',
+    name: 'Dératisation / Rongeurs', slug: 'deratisation', href: '/services/deratisation',
     tiers: [
       { label: 'Appartement', price: '120', details: 'Rats ou souris, postes sécurisés ou pièges' },
-      { label: 'Commerce, restaurant', price: null, details: 'Attestation fournie', highlight: true },
+      { label: 'Commerce, restaurant', price: null, details: 'Attestation fournie' },
       { label: 'Copropriété, contrat annuel', price: null, details: 'Parties communes, passages réguliers' },
     ],
+    inclus: ['Déplacement compris', 'Recherche des entrées des rongeurs', 'Postes d’appâtage sécurisés ou pièges, selon votre choix', 'Garantie 1 an'],
+    varie: ['Rats ou souris', 'Le nombre d’accès à reboucher', 'Une maison avec cave, combles et jardin', 'Le choix d’une dératisation sans raticide'],
+    conseil: { texte: 'ne touchez jamais les crottes à mains nues et ne les balayez pas à sec : le rat est le principal réservoir de la leptospirose en ville.', href: '/blog/crottes-de-rat-ou-de-souris-reconnaitre', lienTexte: 'Crottes de rat ou de souris ?' },
+    guides: [{ href: '/services/deratisation-ecologique', label: 'Dératisation sans raticide' }, { href: '/blog/un-rat-vu-combien-en-tout', label: 'Un rat vu : combien en tout ?' }],
   },
   {
-    name: 'Fourmis',
-    icon: 'fourmis',
-    href: '/services/fourmis',
+    name: 'Fourmis', slug: 'fourmis', href: '/services/fourmis',
     tiers: [
       { label: 'Appartement', price: '120', details: 'Gel appât sur les pistes' },
-      { label: 'Maison avec jardin', price: null, details: 'Intérieur et extérieur', highlight: true },
+      { label: 'Maison avec jardin', price: null, details: 'Intérieur et extérieur' },
       { label: 'Fourmis charpentières', price: null, details: 'Bois, charpente. Supercolonie : sur devis' },
     ],
+    inclus: ['Identification de l’espèce', 'Gel appât posé sur les pistes', 'Recherche du nid et des points d’entrée', 'Garantie 1 an'],
+    varie: ['L’espèce de fourmi', 'Un nid à l’intérieur ou dehors', 'La présence d’une colonie à plusieurs reines'],
+    conseil: { texte: 'ne pulvérisez pas d’insecticide sur les pistes : vous tuez les ouvrières visibles sans atteindre la reine, et la colonie se disperse.', href: '/blog/fourmis-dans-la-cuisine-se-debarrasser', lienTexte: 'Fourmis dans la cuisine' },
+    guides: [{ href: '/fourmis', label: 'Les 11 espèces de fourmis d’Île-de-France' }],
   },
   {
-    name: 'Pigeons',
-    icon: 'pigeons',
-    href: '/services/pigeons',
+    name: 'Pigeons', slug: 'pigeons', href: '/services/pigeons',
     tiers: [
       { label: 'Balcon, rebord', price: '150', details: 'Pics ou filet anti-pigeons, pose comprise' },
-      { label: 'Terrasse, corniches', price: null, details: 'Filet ou pics sur mesure', highlight: true },
+      { label: 'Terrasse, corniches', price: null, details: 'Filet ou pics sur mesure' },
       { label: 'Façade, toiture', price: null, details: 'Étude technique, nacelle si besoin' },
     ],
+    inclus: ['Diagnostic des zones de pose', 'Fourniture et pose des pics ou du filet', 'Garantie 1 an'],
+    varie: ['La hauteur et l’accès', 'Le dispositif : pics ou filet', 'Le besoin d’une nacelle'],
+    conseil: { texte: 'nettoyez les fientes avec des gants et un masque, en les humidifiant d’abord : leurs poussières sèches irritent les voies respiratoires.', href: '/blog/depigeonnage-balcon-filet-nettoyage', lienTexte: 'Dépigeonnage d’un balcon' },
+    guides: [{ href: '/blog/nid-de-pigeon-balcon-enlever', label: 'Nid de pigeon sur le balcon' }],
   },
   {
-    name: 'Désinfection',
-    icon: 'desinfection',
-    href: '/services/desinfection',
+    name: 'Désinfection', slug: 'desinfection', href: '/services/desinfection',
     tiers: [
       { label: 'Studio ou T1', price: '150', details: 'Attestation fournie' },
-      { label: 'T2 ou T3', price: null, details: 'Air et surfaces', highlight: true },
+      { label: 'T2 ou T3', price: null, details: 'Air et surfaces' },
       { label: 'Maison, local professionnel', price: null, details: 'Selon la surface et la contamination' },
     ],
+    inclus: ['Traitement de l’air et des surfaces', 'Attestation de désinfection', 'Garantie 1 an'],
+    varie: ['La taille du logement ou du local', 'Le type de contamination', 'Une désinfection après dératisation'],
+    conseil: { texte: 'aérez et retirez ce qui peut l’être avant notre arrivée ; signalez-nous toute personne fragile dans le logement.' },
+    guides: [],
   },
   {
-    name: 'Nettoyage syndrome de Diogène',
-    icon: 'desinfection',
-    href: '/services/nettoyage-diogene',
+    name: 'Nettoyage syndrome de Diogène', slug: null, href: '/services/nettoyage-diogene',
     tiers: [
       { label: 'Logement encombré', price: null, details: 'Débarras, nettoyage et désinfection compris' },
-      { label: 'Insalubrité sévère', price: null, details: 'Nuisibles traités, garantie 1 an', highlight: true },
+      { label: 'Insalubrité sévère', price: null, details: 'Nuisibles traités, garantie 1 an' },
       { label: 'Bailleurs, syndics, tuteurs', price: null, details: 'Devis au nom du payeur, rapport remis' },
     ],
+    inclus: ['Débarras et évacuation', 'Nettoyage et désinfection', 'Traitement des nuisibles, garanti 1 an', 'Rapport remis au payeur'],
+    varie: ['Le volume à évacuer', 'La présence de rongeurs ou d’insectes', 'L’étage et l’accès'],
+    conseil: { texte: 'quand des rats sont présents, la dératisation se fait avant de vider le logement, pour qu’ils ne partent pas chez les voisins.', href: '/blog/deratisation-logement-syndrome-diogene', lienTexte: 'Vidéo : Diogène et rats' },
+    guides: [],
   },
   {
-    name: 'Chenilles processionnaires',
-    icon: 'chenilles',
-    href: '/services/chenilles-processionnaires',
+    name: 'Chenilles processionnaires', slug: 'chenilles-processionnaires', href: '/services/chenilles-processionnaires',
     tiers: [
       { label: 'Nid accessible', price: '89', details: 'Retrait et destruction du nid' },
-      { label: 'Nid en hauteur', price: '149', details: 'Perche télescopique', highlight: true },
+      { label: 'Nid en hauteur', price: '149', details: 'Perche télescopique' },
       { label: 'Grand arbre, nacelle', price: null, details: 'Selon la hauteur et le nombre de nids' },
     ],
+    inclus: ['Retrait et destruction des nids', 'Équipement contre les poils urticants', 'Conseils pour l’année suivante'],
+    varie: ['La hauteur de l’arbre', 'Le nombre de nids', 'Pin ou chêne'],
+    conseil: { texte: 'ne touchez ni les chenilles ni le nid, même vide : les poils urticants atteignent la peau, les yeux et surtout la gueule des chiens.', href: '/blog/chenilles-processionnaires-cycle-dangers', lienTexte: 'Chenilles : cycle et dangers' },
+    guides: [{ href: '/blog/chenilles-processionnaires-traitement-prevention', label: 'Traitement et prévention' }],
   },
   {
-    name: 'Puces',
-    icon: 'acariens',
-    href: '/services/puces',
+    name: 'Puces', slug: 'puces', href: '/services/puces',
     tiers: [
       { label: 'Appartement', price: '120', details: 'Sols, textiles et couchage de l\'animal' },
-      { label: 'Maison', price: null, details: 'Toutes les pièces, garage et véranda', highlight: true },
+      { label: 'Maison', price: null, details: 'Toutes les pièces, garage et véranda' },
       { label: 'Professionnels', price: null, details: 'Locations meublées, hôtels, pensions' },
     ],
+    inclus: ['Sols, tapis, canapés et couchage de l’animal', 'Conseils pour l’animal', 'Garantie 1 an'],
+    varie: ['La taille du logement', 'La présence d’un animal', 'Un parquet ancien, plein d’interstices'],
+    conseil: { texte: 'faites traiter votre animal chez le vétérinaire le même jour que le logement, sinon les puces reviennent.', href: '/blog/puces-maison-sans-animal', lienTexte: 'Des puces sans animal ?' },
+    guides: [],
   },
   {
-    name: 'Acariens',
-    icon: 'acariens',
-    href: '/services/acariens',
+    name: 'Acariens', slug: 'acariens', href: '/services/acariens',
     tiers: [
       { label: 'Une chambre', price: '120', details: 'Matelas, sommier et oreillers à la vapeur sèche' },
-      { label: 'Logement complet', price: null, details: 'Literie, canapés, tapis, rideaux', highlight: true },
+      { label: 'Logement complet', price: null, details: 'Literie, canapés, tapis, rideaux' },
       { label: 'Professionnels', price: null, details: 'Hôtels, crèches, locations meublées' },
     ],
+    inclus: ['Vapeur sèche sur matelas, sommier et oreillers', 'Conseils d’aération et de lavage', 'Garantie 1 an'],
+    varie: ['Le nombre de chambres', 'Les canapés, tapis et rideaux à traiter'],
+    conseil: { texte: 'aérez la chambre chaque jour et lavez draps et taies à haute température : c’est ce qui fait durer le résultat.', href: '/blog/acariens-matelas', lienTexte: 'Acariens du matelas' },
+    guides: [],
   },
   {
-    name: 'Anthrènes',
-    icon: 'anthrenes',
-    href: '/services/anthrenes',
+    name: 'Anthrènes', slug: 'anthrenes', href: '/services/anthrenes',
     tiers: [
       { label: 'Une pièce', price: '120', details: 'Recherche du foyer et traitement des textiles' },
-      { label: 'Logement complet', price: null, details: 'Plusieurs pièces, tapis, dressings, combles', highlight: true },
+      { label: 'Logement complet', price: null, details: 'Plusieurs pièces, tapis, dressings, combles' },
       { label: 'Professionnels', price: null, details: 'Boutiques, hôtels, collections' },
     ],
+    inclus: ['Recherche du foyer (plinthes, tapis, nids d’oiseaux)', 'Traitement des textiles', 'Garantie 1 an'],
+    varie: ['Le nombre de pièces', 'Les tapis, dressings et combles'],
+    conseil: { texte: 'ne jetez pas vos textiles avant notre passage : ils nous aident à trouver le foyer. Passez l’aspirateur le long des plinthes.', href: '/blog/anthrenes-origine-traitement', lienTexte: 'Anthrènes : origine et traitement' },
+    guides: [],
   },
 ]
 
@@ -226,6 +249,9 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
           </div>
         </div>
 
+        <EnBref2027 />
+        <Estimateur fiches={services} />
+
         {/* PRIX MOYEN 2027 : NOS PRIX FACE AU MARCHÉ */}
         <section id="prix-moyen-2027" className="py-16 md:py-20 px-4 scroll-mt-20" style={{ background: '#080808' }} aria-labelledby="titre-prix-moyen-2027">
           <div className="max-w-5xl mx-auto">
@@ -285,47 +311,9 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
           <h2 className="text-3xl sm:text-4xl font-black text-white text-center leading-tight mb-10">
             Grille des tarifs <span style={{ color: '#F0562A' }}>2027</span> de notre entreprise de désinsectisation
           </h2>
-          <div className="max-w-6xl mx-auto space-y-8">
-            {services.map(({ name, icon, href, tiers }) => (
-              <div key={name} className="rounded-2xl overflow-hidden" style={{ border: '1px solid rgba(255,255,255,0.08)', background: 'rgba(255,255,255,0.02)' }}>
-                {/* Header service */}
-                <div className="flex items-center justify-between px-6 py-4" style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-                  <div className="flex items-center gap-3">
-                    <span className="flex items-center justify-center w-10 h-10 rounded-xl flex-shrink-0" style={{ background: 'rgba(232,68,26,0.09)', border: '1px solid rgba(232,68,26,0.18)', color: '#F0562A' }}>
-                      <PestIcon name={icon as PestKey} size={22} />
-                    </span>
-                    <h2 className="font-black text-white text-base">{name}</h2>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-end gap-x-5 gap-y-2">
-                    {prixHref(href) && (
-                      <a href={prixHref(href)!} className="flex items-center gap-1.5 text-sm font-bold underline underline-offset-2 py-2" style={{ color: '#F0562A' }}>
-                        Prix détaillé <ArrowRight className="w-3.5 h-3.5" />
-                      </a>
-                    )}
-                    <a href={href} className="flex items-center gap-1.5 text-sm font-bold py-2 transition-all hover:opacity-80" style={{ color: '#F0562A' }}>
-                      Voir le service <ArrowRight className="w-3.5 h-3.5" />
-                    </a>
-                  </div>
-                </div>
-                {/* Tiers */}
-                <div className="grid sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x" style={{ borderColor: 'rgba(255,255,255,0.06)' }}>
-                  {tiers.map(({ label, price, unit, details, highlight }) => (
-                    <div key={label} className="p-5 relative"
-                      style={{ background: highlight ? 'rgba(232,68,26,0.05)' : 'transparent' }}>
-                      {highlight && (
-                        <div className="absolute top-0 left-0 right-0 h-0.5" style={{ background: `linear-gradient(90deg,transparent,${ACCENT},transparent)` }} />
-                      )}
-                      <p className="text-white/60 text-xs font-semibold mb-1.5 uppercase tracking-wide">{label}</p>
-                      <p className="font-black mb-1.5" style={{ fontSize: '1.75rem', color: highlight ? ACCENT : '#fff', lineHeight: 1 }}>
-                        {price ? (<><span className="text-white/60 text-sm font-semibold">dès </span>{price} €<span className="text-base">{unit}</span></>) : <span className="text-2xl">Sur devis</span>}
-                      </p>
-                      <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.8rem', lineHeight: 1.5 }}>{details}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
+          <p className="text-white/70 text-center max-w-3xl mx-auto -mt-4 mb-10 leading-relaxed">Pour chaque nuisible : le prix de départ 2027, ce qui passe sur devis, ce qui est compris, ce qui fait varier le prix et le conseil de nos techniciens avant le traitement. En urgence, le prix reste le même.</p>
+          <DetailParNuisible fiches={services} />
+          <FacteursPrix />
 
           {/* Note bas */}
           <div className="max-w-3xl mx-auto mt-10 rounded-2xl px-6 py-5 text-center" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.07)' }}>
@@ -334,6 +322,11 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
             </p>
           </div>
         </section>
+
+        <DevisEtDroits />
+        <InsectesInutiles />
+        <QuiPaie />
+        <IndexAZ />
 
         {/* CTA */}
         <section className="relative py-20 px-4 overflow-hidden" style={{ background: ACCENT }}>
@@ -362,8 +355,18 @@ export default function TarifsPage({ signature }: { signature?: React.ReactNode 
           { q: 'Vos traitements sont-ils garantis ?', a: 'Oui, nos interventions sont garanties 1 an : si les nuisibles reviennent, notre technicien revient.' },
           { q: 'Les prix sont-ils les mêmes à Paris et dans le Val-de-Marne ?', a: 'Oui, nos prix de départ sont les mêmes à Paris et dans le Val-de-Marne.' },
           { q: 'Qui paie le traitement dans un logement loué ?', a: 'Le logement loué doit être exempt de toute infestation d’espèces nuisibles et parasites (loi du 6 juillet 1989, article 6). Prévenez votre propriétaire par écrit dès les premiers signes.' },
+          { q: 'Un traitement en urgence coûte-t-il plus cher ?', a: 'Non. Une intervention en urgence, le soir, le week-end ou un jour férié est facturée au même prix 2027 que le reste de la semaine. Pour un nid de frelons qui menace, appelez directement le 07 68 07 72 19.' },
+          { q: 'Combien coûte un exterminateur en Île-de-France ?', a: `Selon notre relevé du ${RELEVE_PRIX_DATE} auprès de ${RELEVE_PRIX_NB} entreprises franciliennes, le prix de départ moyen tourne autour de 120 à 130 € pour les cafards, les rats, les souris et les fourmis, et autour de 260 € pour un traitement complet des punaises de lit. Nos prix 2027 sont dans le tableau de cette page.` },
+          { q: 'Un devis est-il obligatoire avant une dératisation ou une désinsectisation ?', a: 'Oui. Les prestations de dératisation et de désinsectisation font partie des activités pour lesquelles un devis écrit et détaillé est obligatoire avant l’intervention (fiche service-public.fr « Devis obligatoire »). Sans devis, l’entreprise risque une amende administrative jusqu’à 3 000 € pour un entrepreneur individuel et 15 000 € pour une société.' },
+          { q: 'Que doit contenir le devis d’une entreprise de désinsectisation ?', a: 'La date, le nom et l’adresse de l’entreprise, votre nom et le lieu de l’intervention, la nature exacte de la prestation, le détail en quantité et en prix de chaque prestation et produit, le taux horaire TTC, les frais de déplacement s’il y en a, les totaux HT et TTC, la durée de validité et la mention gratuit ou payant.' },
+          { q: 'Peut-on annuler un traitement signé après un démarchage à domicile ?', a: 'Oui : après un démarchage, vous avez 14 jours pour vous rétracter. Ce délai ne s’applique pas à une intervention d’urgence que vous avez vous-même demandée.' },
+          { q: 'Pourquoi les prix varient-ils autant d’une société de dératisation à l’autre ?', a: 'Parce que tout le monde n’affiche pas la même chose : un passage ou le traitement complet, le déplacement compris ou non, une garantie écrite ou pas. Comparez des devis sur la même base : nombre de passages, garantie, produits ou méthode, et prix TTC.' },
+          { q: 'Pouvez-vous me donner un prix sur photo ?', a: 'Oui. Envoyez une photo sur WhatsApp au 07 68 07 72 19 : un technicien identifie le nuisible et vous donne une estimation. Le prix exact est confirmé par un devis écrit avant l’intervention.' },
+          { q: 'Faut-il payer pour des fourmis volantes ou une araignée ?', a: 'Pas toujours. Fourmis volantes, araignée Nosferatu, punaise diabolique, poisson d’argent ou cloporte ne justifient en général aucun traitement : un conseil suffit. Envoyez une photo, la réponse est gratuite.' },
+          { q: 'Fournissez-vous une attestation pour un commerce ou un bailleur ?', a: 'Oui pour les commerces, restaurants, désinfections et chantiers de syndrome de Diogène : une attestation ou un rapport est remis. Pour un logement loué, le devis peut être établi au nom de celui qui paie.' },
           { q: 'Le traitement écologique coûte-t-il plus cher ?', a: 'Le traitement écologique des punaises de lit par cryogénie commence au même prix, dès 290 € TTC avec 2 passages inclus. La dératisation sans raticide est établie sur devis gratuit, selon les accès à reboucher et le nombre de pièges.' },
         ]} />
+        <SourcesMethode date={RELEVE_PRIX_DATE} nb={RELEVE_PRIX_NB} />
               {signature}
             </main>
       <Footer />
