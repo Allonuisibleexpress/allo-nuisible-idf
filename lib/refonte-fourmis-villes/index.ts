@@ -1,7 +1,9 @@
 // Généré par maquettes/outils/refonte-familles/index.py fourmis : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
+import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
+import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
@@ -25,13 +27,16 @@ import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_thiais from './thiais'
 import v_villejuif from './villejuif'
+import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
 export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
+  'ablon-sur-seine': v_ablon_sur_seine,
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
+  'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'bry-sur-marne': v_bry_sur_marne,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
@@ -55,6 +60,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'saint-maurice': v_saint_maurice,
   'thiais': v_thiais,
   'villejuif': v_villejuif,
+  'villeneuve-le-roi': v_villeneuve_le_roi,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'vitry-sur-seine': v_vitry_sur_seine,
