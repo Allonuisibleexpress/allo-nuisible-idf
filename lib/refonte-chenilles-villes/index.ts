@@ -1,6 +1,7 @@
 // Généré par maquettes/outils/refonte-familles/index.py chenilles : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
 import v_boissy_saint_leger from './boissy-saint-leger'
+import v_bry_sur_marne from './bry-sur-marne'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_la_queue_en_brie from './la-queue-en-brie'
@@ -13,15 +14,18 @@ import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
 import v_perigny from './perigny'
+import v_pontault_combault from './pontault-combault'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_santeny from './santeny'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_villecresnes from './villecresnes'
+import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 
 export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'boissy-saint-leger': v_boissy_saint_leger,
+  'bry-sur-marne': v_bry_sur_marne,
   'champigny-sur-marne': v_champigny_sur_marne,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'la-queue-en-brie': v_la_queue_en_brie,
@@ -34,10 +38,12 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'noiseau': v_noiseau,
   'ormesson-sur-marne': v_ormesson_sur_marne,
   'perigny': v_perigny,
+  'pontault-combault': v_pontault_combault,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'santeny': v_santeny,
   'sucy-en-brie': v_sucy_en_brie,
   'villecresnes': v_villecresnes,
+  'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
 }
