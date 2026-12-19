@@ -9,8 +9,10 @@ import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
 import v_le_vesinet from './le-vesinet'
 import v_limeil_brevannes from './limeil-brevannes'
+import v_maisons_laffitte from './maisons-laffitte'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_meudon from './meudon'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
@@ -20,6 +22,7 @@ import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_santeny from './santeny'
+import v_sceaux from './sceaux'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_versailles from './versailles'
 import v_villecresnes from './villecresnes'
@@ -36,8 +39,10 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'le-plessis-trevise': v_le_plessis_trevise,
   'le-vesinet': v_le_vesinet,
   'limeil-brevannes': v_limeil_brevannes,
+  'maisons-laffitte': v_maisons_laffitte,
   'mandres-les-roses': v_mandres_les_roses,
   'marolles-en-brie': v_marolles_en_brie,
+  'meudon': v_meudon,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'ormesson-sur-marne': v_ormesson_sur_marne,
@@ -47,6 +52,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'santeny': v_santeny,
+  'sceaux': v_sceaux,
   'sucy-en-brie': v_sucy_en_brie,
   'versailles': v_versailles,
   'villecresnes': v_villecresnes,

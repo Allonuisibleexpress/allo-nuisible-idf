@@ -54,6 +54,11 @@ for ph in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         m = re.search(r"photoVille\('%s', '%s', '((?:[^'\\]|\\.)*)', '(?:[^'\\]|\\.)*', '((?:[^'\\]|\\.)*)', '([^']*)', '([^']*)'\)" % (re.escape(slug), re.escape(ph)), t)
         if m:
             found = (m.group(1), m.group(2), m.group(3), "'" + m.group(4) + "'"); break
+        # même forme que la première, mais entre guillemets doubles (pages dératisation de l'ouest)
+        m = re.search(r'src: \'/villes/%s/%s\', alt: "([^"]*)", legende: "[^"]*", credit: "([^"]*)", licence: "([^"]*)", page: ([^}]*?)\s*\}' % (re.escape(slug), re.escape(ph)), t)
+        if m:
+            page = m.group(4).strip().replace('W + "', "'https://commons.wikimedia.org/wiki/File:").replace('"', "'")
+            found = (m.group(1), m.group(2), m.group(3), page); break
     if found:
         print(f"- {ph} | alt d'origine : {found[0]} | crédit : {found[1]} | licence : {found[2]} | page : {found[3]}")
     else:
