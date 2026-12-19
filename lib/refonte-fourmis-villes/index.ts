@@ -3,6 +3,7 @@ import type { RefontePun } from '@/lib/refonte-punaises'
 import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
+import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
@@ -19,6 +20,7 @@ import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
+import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_orly from './orly'
@@ -28,6 +30,7 @@ import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_thiais from './thiais'
 import v_valenton from './valenton'
+import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
@@ -39,6 +42,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'ablon-sur-seine': v_ablon_sur_seine,
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
+  'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'bry-sur-marne': v_bry_sur_marne,
   'cachan': v_cachan,
@@ -55,6 +59,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'l-hay-les-roses': v_l_hay_les_roses,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
+  'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'nogent-sur-marne': v_nogent_sur_marne,
   'orly': v_orly,
@@ -64,6 +69,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'saint-maurice': v_saint_maurice,
   'thiais': v_thiais,
   'valenton': v_valenton,
+  'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
