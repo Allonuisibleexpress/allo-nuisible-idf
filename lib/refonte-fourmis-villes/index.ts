@@ -9,14 +9,17 @@ import v_charenton_le_pont from './charenton-le-pont'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_creteil from './creteil'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
+import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
+import v_l_hay_les_roses from './l-hay-les-roses'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_maisons_alfort from './maisons-alfort'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_orly from './orly'
+import v_rungis from './rungis'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
@@ -36,14 +39,17 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'choisy-le-roi': v_choisy_le_roi,
   'creteil': v_creteil,
   'fontenay-sous-bois': v_fontenay_sous_bois,
+  'fresnes': v_fresnes,
   'gentilly': v_gentilly,
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
+  'l-hay-les-roses': v_l_hay_les_roses,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'maisons-alfort': v_maisons_alfort,
   'nogent-sur-marne': v_nogent_sur_marne,
   'orly': v_orly,
+  'rungis': v_rungis,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
