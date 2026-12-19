@@ -4,6 +4,8 @@ import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
+import v_conflans_sainte_honorine from './conflans-sainte-honorine'
+import v_houilles from './houilles'
 import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
@@ -18,6 +20,7 @@ import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
 import v_perigny from './perigny'
+import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
 import v_rueil_malmaison from './rueil-malmaison'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
@@ -37,6 +40,8 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'bry-sur-marne': v_bry_sur_marne,
   'champigny-sur-marne': v_champigny_sur_marne,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
+  'conflans-sainte-honorine': v_conflans_sainte_honorine,
+  'houilles': v_houilles,
   'la-queue-en-brie': v_la_queue_en_brie,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
@@ -51,6 +56,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'noiseau': v_noiseau,
   'ormesson-sur-marne': v_ormesson_sur_marne,
   'perigny': v_perigny,
+  'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
   'rueil-malmaison': v_rueil_malmaison,
   'saint-germain-en-laye': v_saint_germain_en_laye,
