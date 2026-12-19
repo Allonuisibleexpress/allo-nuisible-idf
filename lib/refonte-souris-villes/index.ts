@@ -1,8 +1,10 @@
 // Généré par maquettes/outils/refonte-familles/index.py souris : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
+import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
 import v_boissy_saint_leger from './boissy-saint-leger'
+import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
@@ -33,15 +35,18 @@ import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_valenton from './valenton'
 import v_villejuif from './villejuif'
+import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
 export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
+  'ablon-sur-seine': v_ablon_sur_seine,
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
   'boissy-saint-leger': v_boissy_saint_leger,
+  'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'bry-sur-marne': v_bry_sur_marne,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
@@ -72,6 +77,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'thiais': v_thiais,
   'valenton': v_valenton,
   'villejuif': v_villejuif,
+  'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
