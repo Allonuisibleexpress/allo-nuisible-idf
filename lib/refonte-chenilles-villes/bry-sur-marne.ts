@@ -25,6 +25,7 @@ import type { RefontePun } from '@/lib/refonte-punaises'
 import { geo, wiki, photoVille, PH_PROCESSION, PH_NID_PIN, PH_CHENE_NID, PH_CHENE_TRONC, WIKI_PIN, WIKI_CHENE, ARS_IDF, ARS_IDF_DEPLIANT, SANTE_FR, ARS_ARA, DSF_PIN, PARIS_CHENILLES, SENAT_DECRET, PREF78_RAMBOUILLET, FRESNES_ARRETE, IGN_BDFORET } from '@/lib/refonte-chenilles-commun'
 
 const GEO = geo('94015', 'Bry-sur-Marne')
+const WIKI_BRY = wiki('Bry-sur-Marne', 'Marne et îles d’Amour et du Moulin, logement en 2020, parcs, écoles, communes voisines')
 const fiche: RefontePun = {
   maj: '2026-12-19',
   accroche: 'Une rivière qui ferme la ville sur deux côtés, deux îles, des coteaux découpés en lotissements depuis 1859 et plus d’un logement sur trois doté d’un terrain : à Bry-sur-Marne, les deux processionnaires urticantes ne manquent pas d’arbres isolés. Une photo nous suffit pour nommer l’espèce ; ensuite nous décrochons et détruisons les poches de soie, puis ceinturons les troncs d’écopièges : aucun produit n’est pulvérisé.',
