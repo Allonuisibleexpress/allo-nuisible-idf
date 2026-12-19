@@ -107,6 +107,7 @@ import IdentifierRongeur from '@/components/blog/IdentifierRongeur'
 import EchelleCrottes from '@/components/blog/EchelleCrottes'
 import BruitsRongeurs from '@/components/blog/BruitsRongeurs'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
+import SourcePrefereeGoogle, { SourcePrefereeGoogleHaut } from '@/components/SourcePrefereeGoogle'
 import { PHARES_92, BOULOGNE } from '@/lib/phares-92'
 import { PHARES_94, CRETEIL } from '@/lib/phares-94'
 
@@ -357,6 +358,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <span>·</span>
               <span>Lecture {a.readMin} min</span>
             </div>
+            <SourcePrefereeGoogleHaut />
             {tv && (
               <div id="video" style={{ marginTop: '28px', scrollMarginTop: '90px' }}><VideosEnHaut videos={a.videos!} titre="" sansFond pageActuelle={`/blog/${a.slug}`} grand natif enteteH2 /></div>
             )}
@@ -517,6 +519,8 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
               <Link href={a.service.href} style={{ display: 'inline-block', background: 'transparent', color: '#fff', fontWeight: 700, fontSize: '14px', padding: '14px 28px', borderRadius: '10px', textDecoration: 'none', border: '1px solid rgba(255,255,255,0.25)' }}>{a.service.label}</Link>
             </div>
           </section>
+
+          <SourcePrefereeGoogle />
 
         </article>
       </main>

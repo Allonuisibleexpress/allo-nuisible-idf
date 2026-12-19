@@ -4,6 +4,7 @@ import FaqBloc from '@/components/FaqBloc'
 import Link from 'next/link'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import SourcePrefereeGoogle, { SourcePrefereeGoogleHaut } from '@/components/SourcePrefereeGoogle'
 
 export default function PunaiseCorzaArticle({ signature }: { signature?: React.ReactNode }) {
   return (
@@ -64,6 +65,7 @@ export default function PunaiseCorzaArticle({ signature }: { signature?: React.R
               <span>·</span>
               <span>Temps de lecture : 8 min</span>
             </div>
+            <SourcePrefereeGoogleHaut />
           </div>
         </section>
 
@@ -403,6 +405,8 @@ export default function PunaiseCorzaArticle({ signature }: { signature?: React.R
               Appeler : 07 68 07 72 19
             </a>
           </section>
+
+          <SourcePrefereeGoogle />
 
         </article>
 
