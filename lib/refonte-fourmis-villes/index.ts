@@ -9,6 +9,7 @@ import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
+import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_creteil from './creteil'
@@ -20,6 +21,7 @@ import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
+import v_le_plessis_trevise from './le-plessis-trevise'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_nogent_sur_marne from './nogent-sur-marne'
@@ -28,6 +30,7 @@ import v_rungis from './rungis'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
+import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_valenton from './valenton'
 import v_villecresnes from './villecresnes'
@@ -48,6 +51,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
+  'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
   'creteil': v_creteil,
@@ -59,6 +63,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'l-hay-les-roses': v_l_hay_les_roses,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
+  'le-plessis-trevise': v_le_plessis_trevise,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'nogent-sur-marne': v_nogent_sur_marne,
@@ -67,6 +72,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
+  'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
   'valenton': v_valenton,
   'villecresnes': v_villecresnes,
