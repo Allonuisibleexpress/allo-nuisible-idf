@@ -10,11 +10,14 @@ import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
 import v_le_vesinet from './le-vesinet'
+import v_les_mureaux from './les-mureaux'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_laffitte from './maisons-laffitte'
 import v_mandres_les_roses from './mandres-les-roses'
+import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_meudon from './meudon'
+import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_neuilly_sur_seine from './neuilly-sur-seine'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
@@ -46,11 +49,14 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
   'le-vesinet': v_le_vesinet,
+  'les-mureaux': v_les_mureaux,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-laffitte': v_maisons_laffitte,
   'mandres-les-roses': v_mandres_les_roses,
+  'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
   'meudon': v_meudon,
+  'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'neuilly-sur-seine': v_neuilly_sur_seine,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
