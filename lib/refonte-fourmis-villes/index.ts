@@ -1,6 +1,7 @@
 // Généré par maquettes/outils/refonte-familles/index.py fourmis : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
 import v_alfortville from './alfortville'
+import v_arcueil from './arcueil'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
@@ -8,8 +9,10 @@ import v_charenton_le_pont from './charenton-le-pont'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_creteil from './creteil'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
+import v_gentilly from './gentilly'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
+import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_maisons_alfort from './maisons-alfort'
 import v_nogent_sur_marne from './nogent-sur-marne'
@@ -25,6 +28,7 @@ import v_vitry_sur_seine from './vitry-sur-seine'
 
 export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'alfortville': v_alfortville,
+  'arcueil': v_arcueil,
   'bry-sur-marne': v_bry_sur_marne,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
@@ -32,8 +36,10 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'choisy-le-roi': v_choisy_le_roi,
   'creteil': v_creteil,
   'fontenay-sous-bois': v_fontenay_sous_bois,
+  'gentilly': v_gentilly,
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
+  'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'maisons-alfort': v_maisons_alfort,
   'nogent-sur-marne': v_nogent_sur_marne,
