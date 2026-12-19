@@ -2,6 +2,7 @@
 import type { RefontePun } from '@/lib/refonte-punaises'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
+import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
@@ -17,9 +18,11 @@ import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
+import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_orly from './orly'
+import v_paris_12 from './paris-12'
 import v_rungis from './rungis'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
@@ -35,6 +38,7 @@ import v_vitry_sur_seine from './vitry-sur-seine'
 export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
+  'boissy-saint-leger': v_boissy_saint_leger,
   'bry-sur-marne': v_bry_sur_marne,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
@@ -50,9 +54,11 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'l-hay-les-roses': v_l_hay_les_roses,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
+  'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'nogent-sur-marne': v_nogent_sur_marne,
   'orly': v_orly,
+  'paris-12': v_paris_12,
   'rungis': v_rungis,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
