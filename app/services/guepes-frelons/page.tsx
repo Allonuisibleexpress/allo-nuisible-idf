@@ -1,3 +1,4 @@
+import EnBrefService from '@/components/EnBrefService'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import { SignaturePage } from '@/components/DatesPage'
 import ListeVillesGuepes from '@/components/ListeVillesGuepes'
@@ -11,7 +12,7 @@ import { secteurService } from '@/lib/secteurs'
 const P = PROFILS.frelons
 const O = OBJET_PRIX['guepes-frelons']
 export default function Page() {
-  return <ServiceGuepesFrelonsClient secteur={secteurService('/services/guepes-frelons')} apres={<>
+  return <ServiceGuepesFrelonsClient secteur={secteurService('/services/guepes-frelons')} enBref={<EnBrefService cle="guepes-frelons" />} apres={<>
     <TarifsVille titre={questionPrix(O, 'en Île-de-France')} prix={P.prix} objet={O} lieu="en Île-de-France" intro={P.tarifsIntro} lignes={P.tarifs} note="Prix TTC. Garantie 3 mois sur la destruction des nids, devis gratuit." />
     <UrgenceNuisible famille="frelons" slug="service-frelons" a="en Île-de-France" variante={0} />
     <ListeVillesGuepes />

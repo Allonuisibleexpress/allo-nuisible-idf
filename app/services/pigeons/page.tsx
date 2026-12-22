@@ -4,6 +4,8 @@ import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
 import { METHODES_PIGEONS, GUIDE_PIGEONS } from '@/lib/contenu-services/exterieur'
+// 22/12/2026 : page complétée (tableau, guide, chiffres, sources, questions)
+import { TABLEAU_PIGEONS, GUIDE_PLUS_PIGEONS, CHIFFRES_PIGEONS, SOURCES_PIGEONS, FAQ_PLUS_PIGEONS } from '@/lib/service-plus/pigeons'
 import ServicePageTemplate, { ServiceData } from '@/components/ServicePageTemplate'
 import { MEDIAS_PIGEONS } from '@/lib/photos-chantiers'
 
@@ -31,7 +33,10 @@ const data: ServiceData = {
     { title: 'Garantie & suivi', text: 'Nos installations sont garanties contre les défauts de pose. En cas de contournement par les pigeons, nous revenons pour ajuster et compléter la protection.' },
   ],
   methodes: METHODES_PIGEONS,
-  guide: GUIDE_PIGEONS,
+  tableau: TABLEAU_PIGEONS,
+  chiffres: CHIFFRES_PIGEONS,
+  sources: SOURCES_PIGEONS,
+  guide: { sections: [...GUIDE_PLUS_PIGEONS, ...GUIDE_PIGEONS.sections] },
   pricing: [
     {
       label: 'Rebord / Corniche',
@@ -60,7 +65,7 @@ const data: ServiceData = {
     vignettes: 'Notre chantier balcon en photos',
   },
   related: { extra: maillageService('/services/pigeons') },
-  faq: FAQ_SERVICES['pigeons'],
+  faq: [...FAQ_SERVICES['pigeons'], ...FAQ_PLUS_PIGEONS],
   ctaTitle: 'Des pigeons envahissants ?\nOn protège votre bien.',
 }
 

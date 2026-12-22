@@ -46,6 +46,8 @@ import { RefonteSociete, RefonteQuartiers, RefonteIntervention, RefonteDeratiseu
 import { faqLongueTraine } from '@/lib/faq-longue-traine'
 // 06/12/2026 : pages frelons + département refaites (même blocs que les pages ville)
 import { refonteFrelonsDep } from '@/lib/refonte-frelons-departements'
+// 22/12/2026 : page punaises de lit Paris refaite (mêmes blocs)
+import { refontePunaisesDep } from '@/lib/refonte-punaises-departements'
 import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal, PunBloc, PunEssentielVille, PunAttenteVille } from '@/components/RefontePunaises'
 import { enrichi } from '@/components/ArticleService'
 import VideosEnHaut from '@/components/VideosEnHaut'
@@ -193,7 +195,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   // 10/12/2026 : textes écrits pour le département (lib/blocs-deratisation/<dep>.json), à la place des blocs communs, comme pour les villes
   const b = rd0 ? blocsDerat(d) : undefined
   const rd = rd0 && b ? { ...rd0, maj: b.maj, intervention: { ...rd0.intervention, etapes: b.intervention }, dératiseur: b.cas ? { ...rd0.dératiseur, cas: b.cas } : rd0.dératiseur, mairie: b.quiFait ? { ...rd0.mairie, paras: b.quiFait } : rd0.mairie } : rd0
-  const rf = s === 'frelons' ? refonteFrelonsDep(d) : s === 'guepes' ? refonteGuepesDep(d) : undefined
+  const rf = s === 'frelons' ? refonteFrelonsDep(d) : s === 'guepes' ? refonteGuepesDep(d) : s === 'punaises' ? refontePunaisesDep(d) : undefined
   const nid = s === 'frelons' || s === 'guepes'
   const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d], b } : undefined
   const url = `${SITE_URL}${c.base}/${d}`
@@ -495,7 +497,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
 
         <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
-        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
+        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : s === 'punaises' ? 'Urgence punaises de lit' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
         <AvisDefilants depart={(d.length + s.length) * 3} />
         {rf?.blocs && (
           <>

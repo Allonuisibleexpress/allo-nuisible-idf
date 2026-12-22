@@ -1,3 +1,4 @@
+import EnBrefService from '@/components/EnBrefService'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import { SignaturePage } from '@/components/DatesPage'
 import { PartenaireUrgencesFourmis } from '@/components/EncadrePartenaire'
@@ -16,7 +17,7 @@ import { CHIFFRES_FOURMIS, SOURCES_FOURMIS } from '@/lib/service-plus/fourmis'
 // 03/12/2026 : bloc prix avec le sous-titre posé comme la question Google (« Quel prix pour … en Île-de-France ? »)
 const P = PROFILS.fourmis
 export default function Page() {
-  return <ServiceFourmisClient secteur={secteurService('/services/fourmis')} apres={<>
+  return <ServiceFourmisClient secteur={secteurService('/services/fourmis')} enBref={<EnBrefService cle="fourmis" />} apres={<>
     <TarifsVille titre={questionPrix(OBJET_PRIX.fourmis, 'en Île-de-France')} prix={P.prix} objet={OBJET_PRIX.fourmis} lieu="en Île-de-France" intro={P.tarifsIntro} lignes={P.tarifs} note="Prix TTC. Garantie 1 an sur nos traitements, devis gratuit." />
     <UrgenceNuisible famille="fourmis" slug="service-fourmis" a="en Île-de-France" variante={0} />
     <PartenaireUrgencesFourmis />

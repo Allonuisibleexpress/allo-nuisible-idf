@@ -163,7 +163,7 @@ const SCHEMA_FRELONS = schemaService({
   ],
 }, '/services/guepes-frelons', FAQ_TOUT)
 
-export default function GuêpesFrelonsPage({ secteur, apres }: { secteur?: Secteur; apres?: React.ReactNode }) {
+export default function GuêpesFrelonsPage({ secteur, apres, enBref }: { secteur?: Secteur; apres?: React.ReactNode; enBref?: React.ReactNode }) {
   const [modalOpen, setModalOpen] = useState(false)
   const openModal = () => setModalOpen(true)
   const closeModal = () => setModalOpen(false)
@@ -349,6 +349,8 @@ export default function GuêpesFrelonsPage({ secteur, apres }: { secteur?: Secte
         </section>
 
         {secteur && <ChoixSecteur secteur={secteur} />}
+        {/* 22/12/2026 : « En bref » (qui, délai, prix), absent de cette page jusque-là */}
+        {enBref}
         {apres}
 
         {/* Vidéos de chantier juste sous le haut de page (19/11/2026) */}

@@ -4,6 +4,8 @@ import { secteurService } from '@/lib/secteurs'
 import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
 import { METHODES_CHENILLES, GUIDE_CHENILLES } from '@/lib/contenu-services/exterieur'
+// 22/12/2026 : page complétée (tableau, guide, chiffres, sources, questions)
+import { TABLEAU_CHENILLES, GUIDE_PLUS_CHENILLES, CHIFFRES_CHENILLES, SOURCES_CHENILLES, FAQ_PLUS_CHENILLES } from '@/lib/service-plus/chenilles'
 import ServicePageTemplate, { ServiceData } from '@/components/ServicePageTemplate'
 import { VILLES_CHENILLES, GUIDES_CHENILLES } from '@/lib/villes-chenilles'
 
@@ -40,13 +42,16 @@ const data: ServiceData = {
     vignettes: 'Nos nids retirés à Versailles, en vidéo',
   },
   methodes: METHODES_CHENILLES,
-  guide: GUIDE_CHENILLES,
+  tableau: TABLEAU_CHENILLES,
+  chiffres: CHIFFRES_CHENILLES,
+  sources: SOURCES_CHENILLES,
+  guide: { sections: [...GUIDE_PLUS_CHENILLES, ...GUIDE_CHENILLES.sections] },
   pricing: [
     { label: 'Jardin', price: '89', description: 'Nid accessible', features: ['Diagnostic', 'Retrait des nids', 'Écopièges si besoin', 'Conseils de prévention'] },
     { label: 'Grand terrain', price: '149', description: 'Nid en hauteur, perche télescopique', features: ['Diagnostic complet', 'Retrait des nids en hauteur', 'Écopièges et pièges à phéromones', 'Calendrier annuel'], highlight: true },
     { label: 'Copropriété', price: 'Sur devis', description: 'Résidences, espaces verts', features: ['Intervention coordonnée', 'Sécurisation des zones', 'Rapport d\'intervention', 'Suivi saisonnier'], cta: 'Demander un devis' },
   ],
-  faq: FAQ_SERVICES['chenilles-processionnaires'],
+  faq: [...FAQ_SERVICES['chenilles-processionnaires'], ...FAQ_PLUS_CHENILLES],
   related: {
     extra: maillageService('/services/chenilles-processionnaires'),
     villes: { title: 'Chenilles processionnaires par ville', links: VILLES_CHENILLES.map((v) => ({ href: `/chenilles-processionnaires/${v.slug}`, label: `Chenilles processionnaires ${v.a} (${v.code})` })) },

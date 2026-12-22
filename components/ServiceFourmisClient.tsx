@@ -67,7 +67,7 @@ const SCHEMA_FOURMIS = schemaService({
   ],
 }, '/services/fourmis', FAQ_FOURMIS_TOUT)
 
-export default function FourmisPage({ secteur, apres, contenu, avantFaq, apresFaq }: { secteur?: Secteur; apres?: React.ReactNode; contenu?: React.ReactNode; avantFaq?: React.ReactNode; apresFaq?: React.ReactNode }) {
+export default function FourmisPage({ secteur, apres, enBref, contenu, avantFaq, apresFaq }: { secteur?: Secteur; apres?: React.ReactNode; enBref?: React.ReactNode; contenu?: React.ReactNode; avantFaq?: React.ReactNode; apresFaq?: React.ReactNode }) {
   const [modalOpen, setModalOpen] = useState(false)
   const [floatVisible, setFloatVisible] = useState(false)
 
@@ -236,6 +236,8 @@ export default function FourmisPage({ secteur, apres, contenu, avantFaq, apresFa
         </section>
 
         {secteur && <ChoixSecteur secteur={secteur} />}
+        {/* 22/12/2026 : « En bref » (qui, délai, prix), absent de cette page jusque-là */}
+        {enBref}
         {apres}
 
         {/* ══════════════════ GARANTIE 1 AN ══════════════════ */}
