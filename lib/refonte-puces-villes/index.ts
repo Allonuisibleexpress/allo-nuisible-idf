@@ -19,11 +19,13 @@ import v_gentilly from './gentilly'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
+import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
+import v_mandres_les_roses from './mandres-les-roses'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
@@ -67,11 +69,13 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
+  'la-queue-en-brie': v_la_queue_en_brie,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
+  'mandres-les-roses': v_mandres_les_roses,
   'marolles-en-brie': v_marolles_en_brie,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
