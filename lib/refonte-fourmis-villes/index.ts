@@ -19,13 +19,16 @@ import v_gentilly from './gentilly'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
+import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
+import v_mandres_les_roses from './mandres-les-roses'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_orly from './orly'
+import v_perigny from './perigny'
 import v_rungis from './rungis'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
@@ -61,13 +64,16 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
+  'la-queue-en-brie': v_la_queue_en_brie,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
+  'mandres-les-roses': v_mandres_les_roses,
   'nogent-sur-marne': v_nogent_sur_marne,
   'orly': v_orly,
+  'perigny': v_perigny,
   'rungis': v_rungis,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
