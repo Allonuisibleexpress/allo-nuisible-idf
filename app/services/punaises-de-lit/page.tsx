@@ -6,6 +6,7 @@ import { pageMetadata } from '@/lib/seo'
 import { maillageService } from '@/lib/maillage-services'
 import { METHODES_PUNAISES, GUIDE_PUNAISES } from '@/lib/contenu-services/punaises'
 import { CONTENU_PUNAISES } from '@/lib/contenu-nuisibles/punaises'
+import { TABLEAU_PUNAISES, CHIFFRES_PUNAISES, SOURCES_PUNAISES_SERVICE } from '@/lib/service-plus/punaises'
 import ServicePageTemplate, { ServiceData } from '@/components/ServicePageTemplate'
 import CyclePunaises from '@/components/CyclePunaises'
 import VideosDetaillees from '@/components/VideosDetaillees'
@@ -58,6 +59,9 @@ const data: ServiceData = {
   ),
   methodes: METHODES_PUNAISES,
   guide: GUIDE_PUNAISES,
+  tableau: TABLEAU_PUNAISES,
+  chiffres: CHIFFRES_PUNAISES,
+  sources: SOURCES_PUNAISES_SERVICE,
   contenu: CONTENU_PUNAISES,
   pricing: [
     {
