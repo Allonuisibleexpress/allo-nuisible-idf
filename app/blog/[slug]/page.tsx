@@ -255,8 +255,8 @@ function renderBlock(b: Block, idx: number) {
                 <tr key={j}>
                   {r.map((c, ci) => (
                     ci === 0
-                      ? <th key={ci} scope="row" style={{ textAlign: 'left', padding: '12px 14px', color: 'rgba(255,255,255,0.78)', borderBottom: '1px solid rgba(255,255,255,0.07)', fontWeight: 600 }}>{c}</th>
-                      : <td key={ci} style={{ padding: '12px 14px', color: 'rgba(255,255,255,0.78)', borderBottom: '1px solid rgba(255,255,255,0.07)', fontWeight: 400 }}>{c}</td>
+                      ? <th key={ci} scope="row" style={{ textAlign: 'left', padding: '12px 14px', color: 'rgba(255,255,255,0.78)', borderBottom: '1px solid rgba(255,255,255,0.07)', fontWeight: 600 }}>{inline(c, `${k}-${j}-${ci}`)}</th>
+                      : <td key={ci} style={{ padding: '12px 14px', color: 'rgba(255,255,255,0.78)', borderBottom: '1px solid rgba(255,255,255,0.07)', fontWeight: 400 }}>{inline(c, `${k}-${j}-${ci}`)}</td>
                   ))}
                 </tr>
               ))}
