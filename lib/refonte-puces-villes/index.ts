@@ -28,6 +28,9 @@ import v_marolles_en_brie from './marolles-en-brie'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
+import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_perigny from './perigny'
+import v_pontault_combault from './pontault-combault'
 import v_rungis from './rungis'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
@@ -73,6 +76,9 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'orly': v_orly,
+  'ormesson-sur-marne': v_ormesson_sur_marne,
+  'perigny': v_perigny,
+  'pontault-combault': v_pontault_combault,
   'rungis': v_rungis,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
