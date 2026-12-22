@@ -4,6 +4,7 @@
 et la date de dernière modification des pages fixes. Écrit lib/dates-pages.json.
 Usage : python3 maquettes/outils/dates-pages.py (depuis la racine du dépôt, serveur local sur 3123 pour lire le plan du site)"""
 import re, json, subprocess, os, sys, urllib.request
+from functools import lru_cache  # 23/12/2026 : même fichier demandé des centaines de fois, réponse gardée en mémoire
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.chdir(R)
 PORT = sys.argv[1] if len(sys.argv) > 1 else '3123'
@@ -27,6 +28,7 @@ def definit(nom):
     return o[0] if o else None
 LOTS_SRC = {fam: [(n, definit(n)) for n in noms] for fam, noms in LOTS.items()}
 LOTS_FICHIERS = {f for v in LOTS_SRC.values() for _, f in v if f}
+@lru_cache(None)
 def ajout_lot(fam_fichier, nom):
     o = git('log', '--reverse', '--format=%as', '-S', '...' + nom, '--', fam_fichier).split()
     return o[0] if o else None
@@ -51,10 +53,12 @@ def contenu(f):
     # page serveur qui enrobe un composant client (Client.tsx) : l'historique du contenu est celui de Client.tsx
     c = os.path.join(os.path.dirname(f), 'Client.tsx')
     return c if os.path.exists(c) else f
+@lru_cache(None)
 def creation(f):
     # la plus ancienne des deux (Client.tsx est vu comme un nouveau fichier par Git, page.tsx garde l'historique)
     d = [o[-1] for g in dict.fromkeys([contenu(f), f]) for o in [git('log', '--diff-filter=A', '--follow', '--format=%as', '--', g).split()] if o]
     return min(d) if d else None
+@lru_cache(None)
 def derniere(f):
     # les changements purement techniques (message « Technique : … ») ne comptent pas comme une mise à jour du contenu
     d = [o for g in dict.fromkeys([contenu(f), f]) for o in [git('log', '-1', '--format=%as', '--invert-grep', '--grep=^Technique :', '--', g).strip()] if o]
