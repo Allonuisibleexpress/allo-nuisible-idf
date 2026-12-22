@@ -5,6 +5,7 @@ import v_bry_sur_marne from './bry-sur-marne'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
+import v_evry_courcouronnes from './evry-courcouronnes'
 import v_houilles from './houilles'
 import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
@@ -16,6 +17,7 @@ import v_maisons_laffitte from './maisons-laffitte'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_massy from './massy'
 import v_meudon from './meudon'
 import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_neuilly_sur_seine from './neuilly-sur-seine'
@@ -33,6 +35,7 @@ import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
 import v_sceaux from './sceaux'
 import v_sucy_en_brie from './sucy-en-brie'
+import v_trappes from './trappes'
 import v_versailles from './versailles'
 import v_villecresnes from './villecresnes'
 import v_villiers_sur_marne from './villiers-sur-marne'
@@ -44,6 +47,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'champigny-sur-marne': v_champigny_sur_marne,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
+  'evry-courcouronnes': v_evry_courcouronnes,
   'houilles': v_houilles,
   'la-queue-en-brie': v_la_queue_en_brie,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
@@ -55,6 +59,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'mandres-les-roses': v_mandres_les_roses,
   'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
+  'massy': v_massy,
   'meudon': v_meudon,
   'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'neuilly-sur-seine': v_neuilly_sur_seine,
@@ -72,6 +77,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'sartrouville': v_sartrouville,
   'sceaux': v_sceaux,
   'sucy-en-brie': v_sucy_en_brie,
+  'trappes': v_trappes,
   'versailles': v_versailles,
   'villecresnes': v_villecresnes,
   'villiers-sur-marne': v_villiers_sur_marne,
