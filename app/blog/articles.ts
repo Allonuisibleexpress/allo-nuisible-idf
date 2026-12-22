@@ -5388,7 +5388,7 @@ export const ARTICLES: Article[] = [
     category: 'Rongeurs',
     readMin: 12,
     tldr: "Un piège à souris se pose au sol, contre le mur, sur le passage des souris : derrière la cuisinière et le réfrigérateur, au fond des placards, sous l'évier, là où l'on trouve crottes et rongements. Le CDC conseille de placer le côté appâté contre le mur, le piège formant un « T » avec lui ; l'Université de Californie (UC IPM) recommande d'espacer les pièges de 3 mètres au plus et de les poser par deux, à 2,5 à 5 cm l'un de l'autre, car une souris s'éloigne rarement de plus de 9 mètres de son nid. Une très petite quantité d'appât suffit ; on contrôle chaque jour.",
-    service: { href: '/services/deratisation', label: 'Traitement contre les souris, devis gratuit' },
+    service: { href: '/services/souris', label: 'Traitement contre les souris, devis gratuit' },
     photos: ['sourisGlu', 'sourisAirbnb'],
     blocks: [
       { t: 'p', x: "Vous avez acheté des tapettes, mis du fromage, et trois jours plus tard elles sont toujours vides alors que les crottes continuent d'apparaître sous l'évier. Dans presque tous les cas, le piège n'est pas en cause : c'est **l'endroit où il est posé**. Une souris ne traverse pas une pièce au hasard. Elle suit toujours les mêmes trajets, le long des murs, à l'abri. Un **piège à souris** posé au milieu du carrelage ou sur le plan de travail a très peu de chances de servir. Voici, sources publiques à l'appui, **où poser un piège à souris**, dans quel sens, avec quel appât et combien en mettre, pour que la capture arrive vite." },
@@ -5759,7 +5759,7 @@ export const ARTICLES: Article[] = [
     category: 'Rongeurs',
     readMin: 12,
     tldr: "Des grattements légers et rapides la nuit dans une cloison, des crottes de quelques millimètres au pied des plinthes et une odeur musquée signalent en général des souris dans les murs. Elles nichent dans des matériaux fibreux, restent rarement à plus de 9 mètres de leur nid et passent sous un jour d'environ 6 mm (Université de Californie, UC IPM). Pour s'en débarrasser : pièges posés le long des murs, tous les 3 mètres au plus, puis rebouchage avec de la laine d'acier ou du grillage ; la mousse expansive ne les arrête pas (UC IPM).",
-    service: { href: '/services/deratisation', label: 'Traitement des souris dans les murs et cloisons, devis gratuit' },
+    service: { href: '/services/souris', label: 'Traitement des souris dans les murs et cloisons, devis gratuit' },
     photos: ['sourisAirbnb', 'sourisGlu'],
     blocks: [
       { t: 'p', x: "Il est deux heures du matin et quelque chose trottine derrière la tête de lit. Le bruit s'arrête quand vous tapez sur la cloison, puis reprend. Dans un appartement ou une maison d'Île-de-France, c'est très couramment une **souris dans le mur** : un animal minuscule, discret le jour, qui a trouvé dans le doublage ou le faux plafond un abri chaud, près de la nourriture. Voici comment en être sûr, comment trouver par où elle passe, et surtout comment **s'en débarrasser sans qu'elle meure dans la cloison**." },
@@ -7922,7 +7922,7 @@ export const ARTICLES: Article[] = [
     category: 'Rongeurs',
     readMin: 8,
     tldr: "Une souris dans la cuisine annonce habituellement une petite famille : la souris grise se reproduit toute l'année, avec une gestation de 18 à 21 jours et en général 5 à 12 petits par portée (Wikipédia). Les bons gestes : mettre toute la nourriture dans des boîtes hermétiques, nettoyer les crottes avec gants, poser des pièges sur les passages, puis boucher les entrées, car une souris passe par un trou d'environ 6 mm (Cornell). Si les traces continuent après quelques jours, faites intervenir un professionnel.",
-    service: { href: '/services/deratisation', label: 'Dératisation et rebouchage des accès, dès 120 €' },
+    service: { href: '/services/souris', label: 'Traitement des souris et rebouchage des accès, dès 120 €' },
     photos: ['sourisAirbnb', 'sourisGlu', 'rongeursGlu'],
     blocks: [
       { t: 'p', x: "Des petites crottes noires dans le tiroir à couverts, un paquet de pâtes grignoté, un grattement derrière le four la nuit : il y a **une souris dans la cuisine**. Et rarement une seule. Voici ce qu'il faut faire **tout de suite**, les **erreurs** qui prolongent le problème, et comment s'en débarrasser **durablement**." },
@@ -10041,7 +10041,7 @@ export const ARTICLES: Article[] = [
     category: 'Rongeurs',
     readMin: 10,
     tldr: "Une souris adulte passe par une ouverture d'environ 6 mm, le diamètre d'un crayon ; un rat par 2 cm. Seul son crâne limite le passage. Les entrées les plus courantes sont les passages de tuyaux et de gaines, le bas des portes, les bouches d'aération et le garage. On les bouche avec de la laine d'acier et un mastic, ou du grillage fin, jamais avec de la mousse expansive seule. Et on bouche après avoir éliminé les souris déjà à l'intérieur.",
-    service: { href: '/services/deratisation', label: 'Dératisation en Île-de-France' },
+    service: { href: '/services/souris', label: 'Traitement des souris en Île-de-France' },
     photos: ['sourisAirbnb', 'sourisGlu'],
     blocks: [
       { t: 'p', x: "**Une souris passe par un trou de 6 mm**, soit la largeur d'un crayon. Un rat passe par 2 cm, à peu près une pièce de 2 €. La raison est anatomique : seul le crâne est rigide, le reste du corps suit. Voilà pourquoi les souris réapparaissent chaque automne dans des maisons qui semblent pourtant « bien fermées »." },

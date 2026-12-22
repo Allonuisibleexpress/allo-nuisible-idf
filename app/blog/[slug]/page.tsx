@@ -267,9 +267,33 @@ function renderBlock(b: Block, idx: number) {
   }
 }
 
+// 22/12/2026 : contact au premier tiers des guides. Le téléphone n'apparaissait qu'à la toute fin de l'article.
+// Pas sur les récits de chantier filmés, ni sur l'article violoniste (1re position sur « recluse méditerranéenne », à ne pas toucher).
+function indexContact(a: { slug: string; blocks: Block[]; videos?: unknown[] }) {
+  const n = a.blocks.length
+  if (n < 12 || (a.videos && a.videos.length > 0) || a.slug === 'araignee-violoniste-france') return n
+  for (let i = Math.floor(n * 0.3); i < n * 0.7; i++) if (a.blocks[i].t === 'h2') return i
+  return n
+}
+
+function ContactMilieu({ service }: { service: { href: string; label: string } }) {
+  return (
+    <aside aria-label="Nous contacter" style={{ background: 'rgba(232, 68, 26, 0.08)', border: '1px solid rgba(232, 68, 26, 0.3)', borderRadius: '16px', padding: '24px', margin: '40px 0', textAlign: 'center' }}>
+      <p style={{ fontSize: '18px', fontWeight: 800, color: '#fff', marginBottom: '8px' }}>Un doute sur ce que vous avez vu chez vous ?</p>
+      <p style={{ fontSize: '15px', lineHeight: 1.6, color: 'rgba(255,255,255,0.78)', marginBottom: '18px' }}>Envoyez-nous une photo par WhatsApp ou appelez-nous : réponse sous 5 min, devis gratuit.</p>
+      <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '14px' }}>
+        <a href="tel:+33768077219" style={{ display: 'inline-block', background: '#E8441A', color: '#fff', fontWeight: 800, fontSize: '14px', padding: '14px 28px', borderRadius: '10px', textDecoration: 'none' }}>Appeler : 07 68 07 72 19</a>
+        <BoutonWhatsApp />
+      </div>
+      <Link href={service.href} style={{ color: '#F0562A', fontSize: '14px', fontWeight: 700, textDecoration: 'underline' }}>{service.label}</Link>
+    </aside>
+  )
+}
+
 export default function ArticlePage({ params }: { params: { slug: string } }) {
   const a = getArticle(params.slug)
   if (!a) notFound()
+  const coupe = indexContact(a)
 
   const url = `https://allonuisibleidf.fr/blog/${a.slug}`
   // Récit filmé : la vidéo est le sujet principal (titre « Vidéo : … » sur deux lignes, vidéo en grand tout en haut)
@@ -389,7 +413,9 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             </div>
           )}
 
-          {a.blocks.map(renderBlock)}
+          {a.blocks.slice(0, coupe).map(renderBlock)}
+          {coupe < a.blocks.length && <ContactMilieu service={a.service} />}
+          {a.blocks.slice(coupe).map((b, i) => renderBlock(b, i + coupe))}
 
           {/* Vraies photos de chantier (en haut de page quand il y a des vidéos) */}
           {a.photos && !a.videos && !a.mediasEnHaut && (
