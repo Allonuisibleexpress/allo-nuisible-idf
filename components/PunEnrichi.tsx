@@ -39,7 +39,7 @@ export function PunEssentiel({ slug, a, cp }: Ctx) {
   )
 }
 
-const SIGNES = [
+export const SIGNES_PHOTOS = [
   { src: '/identifier/cimex.jpg', t: 'La punaise adulte', x: '5 à 7 mm, brune, plate et ovale, brun-rouge après un repas de sang (EPA).', credit: 'CDC, Dr. Gary Alpert', licence: 'Domaine public', page: 'https://commons.wikimedia.org/wiki/File:Adult_bed_bug,_Cimex_lectularius.jpg' },
   { src: '/blog/larve-punaise-de-lit-gorgee.jpg', t: 'Les larves', x: 'De 1,5 à 4,5 mm, pâles, rouge vif après le repas : 5 stades avant l’âge adulte.', credit: 'NY State IPM Program at Cornell University', licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Bed_bug_nymph_after_a_blood_meal_(9789549934).jpg' },
   { src: '/blog/punaise-et-oeufs-dans-un-trou.jpg', t: 'Les œufs', x: 'Environ 1 mm, blanc nacré, collés dans les fentes, les coutures et les trous de vis.', credit: 'Thomas Oldani', licence: 'CC BY 3.0', page: 'https://commons.wikimedia.org/wiki/File:Bedbug_with_eggs.jpg' },
@@ -57,7 +57,7 @@ export function PunSignes({ slug, a }: Ctx) {
         <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-4">{titre}</h2>
         <p className="text-white/70 max-w-3xl mx-auto leading-relaxed mb-10">{enrichi('Inspectez le lit à la lampe : coutures du matelas, lattes, tête de lit, plinthes. Un doute ? Envoyez-nous une photo, l’identification est gratuite. Plus de détails dans [à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble).')}</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
-          {SIGNES.map((s) => (
+          {SIGNES_PHOTOS.map((s) => (
             <figure key={s.t} className="rounded-2xl overflow-hidden m-0 cs-carte" >
               <img src={s.src} alt={`${s.t} : signe de punaises de lit`} loading="lazy" decoding="async" width={600} height={450} className="w-full object-cover" style={{ aspectRatio: '4 / 3', background: '#111' }} />
               <figcaption className="p-4">

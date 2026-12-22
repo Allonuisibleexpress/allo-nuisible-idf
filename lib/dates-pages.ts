@@ -15,6 +15,9 @@ export function datesPage(chemin: string, maj?: string) {
   return { pub: pub!, maj: m! }
 }
 
+// Dernier changement réel d'une page fixe, pour le plan de site (undefined si inconnu)
+export const majFixe = (chemin: string) => jour(MAJ_FIXE[chemin])
+
 export const dateFr = (iso: string) =>
   new Date(iso + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' })
 

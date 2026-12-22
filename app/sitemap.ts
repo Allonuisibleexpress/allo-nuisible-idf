@@ -21,11 +21,24 @@ import { VILLES_ANTHRENES } from '@/lib/villes-anthrenes'
 import { SERVICES_DEP, depsDuService, type ServiceDep } from '@/lib/departements-services'
 import { refonteGuepesDep } from '@/lib/refonte-guepes-departements'
 import { VILLES_PUCES } from '@/lib/villes-puces'
+import { datesArticle, majFixe } from '@/lib/dates-pages'
+import { REFONTE_PUNAISES } from '@/lib/refonte-punaises'
+import { punPlus } from '@/lib/punaises-plus'
+import { refontePunaisesDep } from '@/lib/refonte-punaises-departements'
 
 const BASE = 'https://allonuisibleidf.fr'
 
+// 23/12/2026 : date réelle de mise à jour (la même que celle affichée sur la page), jamais la date de construction
+const modif = (d?: string) => (d ? { lastModified: new Date(d) } : {})
+const majDep = (p: string) => {
+  const [, famille, dep] = p.split('/')
+  const refonte = famille === 'deratisation' ? REFONTE_DERAT_DEP[dep as keyof typeof REFONTE_DERAT_DEP]
+    : famille === 'punaises-de-lit' ? punPlus(`dep-${dep}`) ?? refontePunaisesDep(dep as Parameters<typeof refontePunaisesDep>[0])
+    : undefined
+  return refonte?.maj
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Pas de lastModified (22/11/2026) : la date de construction était envoyée pour toutes les pages, Google l'ignorait
 
   const staticPages = ['', '/contact', '/faq', '/identifier-nuisible', '/nos-interventions', '/blog', '/tarifs', '/professionnels', '/qui-sommes-nous', '/avis', '/auteur/houssem-hattab', '/mairies-collectivites', '/barometre-des-nuisibles-punaises-de-lit-deratisation-2026', ...PAGES_PRIX.map((p) => `/tarifs/${p.slug}`)]
   const services = [
@@ -38,11 +51,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticPages.map((p) => ({
       // Accueil avec « / » final (06/12) : Semrush la voyait orpheline, les liens internes pointent vers « / »
       url: p === '' ? `${BASE}/` : `${BASE}${p}`,
+      ...modif(majFixe(p || '/')),
       changeFrequency: 'weekly' as const,
       priority: p === '' ? 1 : 0.7,
     })),
     ...services.map((s) => ({
       url: `${BASE}/services/${s}`,
+      ...modif(majFixe(`/services/${s}`)),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),
@@ -64,6 +79,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...VILLES_PUNAISES.map((v) => ({
       url: `${BASE}/punaises-de-lit/${v.slug}`,
+      ...modif(punPlus(v.slug)?.maj ?? REFONTE_PUNAISES[v.slug]?.maj),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),
@@ -75,13 +91,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Pages service + département (/deratisation/val-de-marne…)
     ...((Object.keys(SERVICES_DEP) as ServiceDep[]).flatMap((k) => depsDuService(k).filter((d) => k !== 'guepes' || refonteGuepesDep(d)).map((d) => `${SERVICES_DEP[k].base}/${d}`))).map((p) => ({
       url: `${BASE}${p}`,
-      ...(p.startsWith('/deratisation/') && REFONTE_DERAT_DEP[p.split('/')[2] as keyof typeof REFONTE_DERAT_DEP] ? { lastModified: new Date(REFONTE_DERAT_DEP[p.split('/')[2] as keyof typeof REFONTE_DERAT_DEP]!.maj) } : {}),
+      ...modif(majDep(p)),
       changeFrequency: 'monthly' as const,
       priority: 0.9,
     })),
     ...ARTICLES.map((a) => ({
       url: `${BASE}/blog/${a.slug}`,
-      lastModified: new Date(a.date),
+      ...modif(datesArticle(a.slug, a.date).maj),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     })),

@@ -4,6 +4,7 @@
 // Règles : chiffres sourcés (Insee, Ville de Paris, Anses, textes officiels), pas de tiret long, biocides jamais
 // « naturel / sans danger / non toxique », aucune société ni personne nommée, situations types et non faux chantiers.
 import { ANSES_AVIS, STOP_PUNAISES, EPA, KENTUCKY, LOI_89, type RefontePun } from '@/lib/refonte-punaises'
+import { PUNAISES_DEP } from '@/lib/refonte-punaises-dep' // 23/12/2026 : les 7 autres départements, un fichier chacun
 import type { DepSlug } from '@/lib/departements-services'
 
 type Source = RefontePun['sources'][number]
@@ -234,4 +235,4 @@ export const REFONTE_PUNAISES_DEP: Partial<Record<DepSlug, RefontePun>> = {
   },
 }
 
-export const refontePunaisesDep = (d: DepSlug): RefontePun | undefined => REFONTE_PUNAISES_DEP[d]
+export const refontePunaisesDep = (d: DepSlug): RefontePun | undefined => REFONTE_PUNAISES_DEP[d] ?? PUNAISES_DEP[d]

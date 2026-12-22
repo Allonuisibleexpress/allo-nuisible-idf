@@ -137,6 +137,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       description: a.description,
       url,
       type: 'article',
+      publishedTime: datesArticle(a.slug, a.date).pub,
+      modifiedTime: datesArticle(a.slug, a.date).maj,
       locale: 'fr_FR',
       images: [imagePartage],
     },

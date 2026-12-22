@@ -48,6 +48,9 @@ import { faqLongueTraine } from '@/lib/faq-longue-traine'
 import { refonteFrelonsDep } from '@/lib/refonte-frelons-departements'
 // 22/12/2026 : page punaises de lit Paris refaite (mêmes blocs)
 import { refontePunaisesDep } from '@/lib/refonte-punaises-departements'
+import { punPlus } from '@/lib/punaises-plus'
+import { sourceInseeCommune } from '@/lib/punaises-plus/type'
+import { PlusSignes, PlusChiffres, PlusLogements, PlusGuide, PlusCalendrier, PlusChoisir } from '@/components/PunPlus'
 import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal, PunBloc, PunEssentielVille, PunAttenteVille } from '@/components/RefontePunaises'
 import { enrichi } from '@/components/ArticleService'
 import VideosEnHaut from '@/components/VideosEnHaut'
@@ -196,6 +199,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   const b = rd0 ? blocsDerat(d) : undefined
   const rd = rd0 && b ? { ...rd0, maj: b.maj, intervention: { ...rd0.intervention, etapes: b.intervention }, dératiseur: b.cas ? { ...rd0.dératiseur, cas: b.cas } : rd0.dératiseur, mairie: b.quiFait ? { ...rd0.mairie, paras: b.quiFait } : rd0.mairie } : rd0
   const rf = s === 'frelons' ? refonteFrelonsDep(d) : s === 'guepes' ? refonteGuepesDep(d) : s === 'punaises' ? refontePunaisesDep(d) : undefined
+  const plus = s === 'punaises' && rf ? punPlus(`dep-${d}`) : undefined // 23/12/2026 : compléments (tableaux Insee, guide, choisir)
   const nid = s === 'frelons' || s === 'guepes'
   const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d], b } : undefined
   const url = `${SITE_URL}${c.base}/${d}`
@@ -227,7 +231,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
     { q: `J’ai un problème de ${rep.probleme} ${dep.dans} : que faire ?`, a: `N’attendez pas et n’utilisez pas de produit au hasard. Allo Nuisible IDF intervient 7j/7 partout ${dep.dans} (${dep.code}), ${nid ? 'en général en moins d’une heure' : 'en général le jour même'}, depuis sa base de Saint-Maurice (94). ${rep.comment} Dès ${c.prix} TTC, devis gratuit, garantie ${rep.garantie.split(' :')[0]}. Téléphone : 07 68 07 72 19.` },
     { q: `Qui appeler pour ${rep.quoi} ${dep.dans} ?`, a: `Allo Nuisible IDF, entreprise de lutte contre les nuisibles basée à Saint-Maurice (94), dirigée par Houssem Hattab, avec des techniciens certifiés Certibiocide. Intervention partout ${dep.dans}, notamment à ${villesProches.join(', ')}. Particuliers, copropriétés et professionnels. 07 68 07 72 19, 7j/7.` },
   ] : []
-  const faq0 = b ? b.faq : rf ? [...faqIA, ...rf.faq] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
+  const faq0 = b ? b.faq : rf ? [...faqIA, ...rf.faq, ...(plus?.faq ?? [])] : rd ? [...faqIA, ...rd.faq, ...faqLongueTraine(d, dep.dans)] : [
     ...faqIA,
     ...ct.faq,
     ...SAISONS_FAQ[c.famille],
@@ -264,7 +268,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <PageLd chemin={chemin} nom={`${c.h1} ${dep.dans}`} maj={(rd ?? rf)?.maj} />
+      <PageLd chemin={chemin} nom={`${c.h1} ${dep.dans}`} maj={plus?.maj ?? (rd ?? rf)?.maj} />
       <Navbar />
       <main>
         {/* ── HERO ── */}
@@ -412,7 +416,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         </section>
 
         {rd && <RefonteQuartiers r={rd} />}
-        {rf && <><PunQuartiers r={rf} /><PunLocal r={rf} /></>}
+        {rf && <><PunQuartiers r={rf} />{plus && <><PlusChiffres p={plus} /><PlusSignes p={plus} /></>}<PunLocal r={rf} />{plus && <PlusGuide p={plus} />}</>}
         {ctx && <RefonteSignes {...ctx} />}
         {b && <DeratPourquoi b={b} />}
         {CHANTIERS[s].length > 0 && <div id="nos-chantiers"><PhotosChantiers photos={CHANTIERS[s]} titre={`Nos chantiers ${nid ? 'de destruction de nids' : `de ${c.label.toLowerCase()}`} en photos`} intro={`Photos prises par nos techniciens lors de vraies interventions, en Île-de-France.`} fond="#0d0d0d" /></div>}
@@ -485,7 +489,9 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
           </>
         ) : rf?.blocs ? (
           <>
+            {plus && <PlusLogements p={plus} />}
             <PunIntervention r={rf} />
+            {plus && <PlusCalendrier p={plus} />}
             <PunBloc b={rf.blocs.methodes} sur="Le bon traitement" />
             <PunCas r={rf} />
             <PunBloc b={rf.blocs.pourquoi} sur="Nos engagements" bg="#0d0d0d" />
@@ -495,6 +501,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {s === 'deratisation' && <DeratEco a={dep.dans} intro={b ? enrichi(b.eco) : undefined} />}
         {b && <DeratApres b={b} />}
 
+        {plus && <PlusChoisir p={plus} />}
         <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
         {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : s === 'punaises' ? 'Urgence punaises de lit' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
@@ -603,7 +610,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
               </div>
               <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
               <ul className="space-y-1">
-                {(rd ?? rf)!.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="k-lu">{x.label}</a></li>)}
+                {[...(rd ?? rf)!.sources, ...(plus ? [sourceInseeCommune(plus.code, dep.nom)] : [])].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="k-lu">{x.label}</a></li>)}
               </ul>
             </div>
           </section>

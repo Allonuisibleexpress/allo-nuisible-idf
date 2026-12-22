@@ -3,6 +3,10 @@ import { DatesTexte, PageLd } from '@/components/DatesPage'
 import { parNom } from '@/lib/tri-villes'
 import UrgenceNuisible from '@/components/UrgenceNuisible'
 import { refontePunaises } from '@/lib/refonte-punaises'
+// 23/12/2026 : compléments écrits ville par ville (tableaux Insee, logements, guide, calendrier, choisir, questions)
+import { punPlus } from '@/lib/punaises-plus'
+import { sourceInseeCommune } from '@/lib/punaises-plus/type'
+import { PlusSignes, PlusChiffres, PlusLogements, PlusGuide, PlusCalendrier, PlusChoisir } from '@/components/PunPlus'
 import { faqLongueTrainePunaises } from '@/lib/faq-longue-traine-punaises'
 import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal, PunBloc, PunEssentielVille, PunAttenteVille } from '@/components/RefontePunaises'
 import { PunEssentiel, PunSignes, PunMethodes, PunEnAttendant, PunLiensCles, PunPourquoi, PunGarantie, PunPros, PunPrevention, PunMairie } from '@/components/PunEnrichi'
@@ -124,7 +128,8 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
   const autres = voisinesGaranties(VILLES_PUNAISES, v.slug)
   // Refonte page par page (28/11/2026) : dossier local original à la place des blocs communs répétés
   const r = refontePunaises(v.slug)
-  const majIso = r?.maj ?? MAJ_PUNAISES
+  const plus = r?.blocs ? punPlus(v.slug) : undefined
+  const majIso = plus?.maj ?? r?.maj ?? MAJ_PUNAISES
   const chemin = `/punaises-de-lit/${v.slug}`
 
   // Résumé factuel, repris tel quel pour les moteurs et les assistants IA
@@ -145,7 +150,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
   const generalesFaq = v.faq.filter((f) => !v.faq.slice(0, v.faq.length - 2).includes(f))
   const faqBase = [...v.faq.slice(0, v.faq.length - 2), generalesFaq[rang % generalesFaq.length], saisonVille('punaises', v.slug)]
   // 18/11/2026 : 8 questions par page, les nouvelles construites sur les données locales de la ville (lib/faq-locale.ts)
-  const faq = r ? [...r.faq, ...(r.faqComplete ? [] : faqLongueTrainePunaises(v.slug, v.a))] : [...faqBase, ...faqLocalePunaises(v, faqBase)]
+  const faq = r ? [...r.faq, ...(plus?.faq ?? []), ...(r.faqComplete ? [] : faqLongueTrainePunaises(v.slug, v.a))] : [...faqBase, ...faqLocalePunaises(v, faqBase)]
   // Réponses des pages refondues avec **gras** et [liens](/url) : texte brut pour Google et pour l'affichage de la FAQ
   const brut = (s: string) => s.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
   const enBref = [enBrefComplet[0], ...[...generales.slice(db), ...generales.slice(0, db)].slice(0, 3)]
@@ -237,8 +242,10 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
             <PunLiensCles slug={v.slug} a={v.a} nom={v.nom} dep={depDeCode(v.code)} />
             <PunSociete r={r} />
             <PunQuartiers r={r} />
-            <PunSignes slug={v.slug} a={v.a} nom={v.nom} />
+            {plus && <PlusChiffres p={plus} />}
+            {plus ? <PlusSignes p={plus} /> : <PunSignes slug={v.slug} a={v.a} nom={v.nom} />}
             <PunLocal r={r} />
+            {plus && <PlusGuide p={plus} />}
           </>
         ) : (
           <>
@@ -292,7 +299,9 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
         {r ? (
           <>
             {r.blocs ? <PunBloc b={r.blocs.methodes} sur="Le bon traitement" /> : <PunMethodes slug={v.slug} a={v.a} nom={v.nom} />}
+            {plus && <PlusLogements p={plus} />}
             <PunIntervention r={r} />
+            {plus && <PlusCalendrier p={plus} />}
             <PunCas r={r} />
             {r.blocs ? <PunBloc b={r.blocs.pourquoi} sur="Nos engagements" bg="#0d0d0d" /> : <PunPourquoi slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />}
             {r.blocs ? <PunAttenteVille r={r} /> : <PunEnAttendant slug={v.slug} a={v.a} nom={v.nom} />}
@@ -300,6 +309,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
         ) : <ProtocoleCondense p={PROTOCOLE_PUNAISES} a={v.a} />}
 
 
+        {plus && <PlusChoisir p={plus} />}
         <TarifsVille titre={`Quel prix pour un traitement des punaises de lit ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''} ?`} prix="290 €" objet="un traitement des punaises de lit" lieu={v.a}
           intro={r?.blocs ? r.blocs.tarifsIntro : 'Deux passages toujours inclus, quelle que soit la méthode. Le devis est gratuit et le prix est fixé avant l’intervention.'}
           lignes={[
@@ -397,7 +407,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
             <ul className="space-y-1">
-              {(r ? [...r.sources, ...SOURCES_PUNAISES].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i) : SOURCES_PUNAISES).map((s) => (
+              {(r ? [...r.sources, ...(plus ? [sourceInseeCommune(plus.code, v.nom)] : []), ...SOURCES_PUNAISES].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i) : SOURCES_PUNAISES).map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer" className="k-lu">{s.label}</a>
                 </li>
