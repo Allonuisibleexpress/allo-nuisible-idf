@@ -99,3 +99,10 @@ Repères de longueur : signes 200 mots, chiffres 480, logements 380, guide 1 600
 Si un nombre exact et sourcé est refusé, reformule sans ce nombre. Relis ensuite chaque texte (accords, sens, répétitions).
 Ne lance ni build, ni git, ni serveur, ne touche à aucun autre fichier.
 Compte rendu en 5 lignes au plus : villes, mots, recopie, doute éventuel.
+
+## Travail à plusieurs (23/12)
+- Tout script temporaire porte le slug d'une de tes villes dans son nom (le dossier temporaire est partagé).
+- Le numéro officiel 0806 706 806 est admis par le contrôle.
+- Si infos.py signale une fiche Insee absente : ne rédige pas cette ville, signale-la.
+- Les fichiers déjà écrits dans lib/punaises-plus sont des exemples de niveau, jamais une source de phrases.
+- Un exemple inventé doit se lire comme un exemple : « exemple type », « situation type » ou « imaginons » dans le titre ou l'introduction du bloc. Jamais présenté comme un vrai client ni un vrai dossier (« journal d'un traitement », « l'histoire de… »).

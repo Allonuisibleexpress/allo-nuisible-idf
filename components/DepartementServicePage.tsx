@@ -463,7 +463,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                 {parNom(villes).map((v) => (
                   <a key={v.slug} href={`${c.base}/${v.slug}`} className="group rounded-xl px-4 py-3 hover:bg-white/[0.06] cs-carte" >
                     <span className="block text-white font-bold text-sm">{rd || rf ? v.nom : `${c.label} ${v.nom}`}</span>
-                    <span className="block text-white/60 text-xs">{codePostal(v.slug)} · {REPERES[v.slug]?.km ? `${REPERES[v.slug].km.toLocaleString('fr-FR')} km` : 'notre base'}</span>
+                    <span className="block text-white/60 text-xs">{codePostal(v.slug)}{REPERES[v.slug]?.km ? ` · ${REPERES[v.slug].km.toLocaleString('fr-FR')} km` : v.slug === 'saint-maurice' ? ' · notre base' : ''}</span>
                     {rd && accrocheVilleDerat(v.slug) && <span className="block text-white/60 text-xs mt-1 leading-snug">{accrocheVilleDerat(v.slug)}</span>}
                   </a>
                 ))}
