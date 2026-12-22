@@ -1,6 +1,7 @@
 import { CHANTIER_DIOGENE, type PhotoKey } from '@/lib/photos-chantiers'
 import { ARTICLES_INSECTES_ARAIGNEES } from './articles-insectes-araignees'
 import { ARTICLES_AOUTATS } from './articles-aoutats'
+import { ARTICLES_PUCES_PIQURES } from './articles-puces-piqures'
 // Articles du blog Allo Nuisible IDF.
 // Sujets choisis par l'utilisateur (il a levé le 31/10/2026 la contrainte liée au blog d'allonuisibleexpress.fr).
 // Texte riche : **gras** et [ancre](/lien) sont interprétés au rendu.
@@ -6615,6 +6616,7 @@ export const ARTICLES: Article[] = [
     cta: { title: 'Syndic, gardien, copropriétaire : des rats dans les caves ?', text: "Diagnostic des caves et du local à poubelles, postes verrouillés, rebouchage des accès, attestation pour le syndic. Devis gratuit, garantie 1 an, 7j/7 à Paris et en Île-de-France." },
   },
   // Articles du 30/11/2026 (araignées, mouches, moucherons, insectes noirs et marron) : app/blog/articles-insectes-araignees.ts
+  ...ARTICLES_PUCES_PIQURES,
   ...ARTICLES_AOUTATS,
   ...ARTICLES_INSECTES_ARAIGNEES,
   // ── Blog quotidien (tâche planifiée) du 30/11/2026 : 2 sujets de maquettes/outils/blog-a-faire.md.
