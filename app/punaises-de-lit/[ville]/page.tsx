@@ -205,6 +205,9 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
           </div>
         </section>}
 
+        {/* 22/12/2026 : l'essentiel de la ville remonte au-dessus des vidéos (règle « résumé, puis vidéos ») */}
+        {r?.blocs && <PunEssentielVille r={r} />}
+
         {/* Vidéo du chantier dans cette ville, juste sous « En bref » (19/11/2026) */}
         {CHANTIERS_PUNAISES_VILLE[v.slug] && (
           <VideosEnHaut videos={[...(CHANTIERS_PUNAISES_VILLE[v.slug].autres ?? []), CHANTIERS_PUNAISES_VILLE[v.slug].video, ...(CHANTIERS_PUNAISES_VILLE[v.slug].video.src === VIDEO_CRYO_TETE_DE_LIT.src ? [] : [VIDEO_CRYO_TETE_DE_LIT])]} titre={`Notre chantier ${v.a} en vidéo`}
@@ -230,7 +233,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
 
         {r ? (
           <>
-            {r.blocs ? <PunEssentielVille r={r} /> : <PunEssentiel slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />}
+            {!r.blocs && <PunEssentiel slug={v.slug} a={v.a} nom={v.nom} cp={codePostal(v.slug)} />}
             <PunLiensCles slug={v.slug} a={v.a} nom={v.nom} dep={depDeCode(v.code)} />
             <PunSociete r={r} />
             <PunQuartiers r={r} />
