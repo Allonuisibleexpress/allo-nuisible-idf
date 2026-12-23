@@ -19,6 +19,7 @@ import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_colombes from './colombes'
+import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_courbevoie from './courbevoie'
 import v_creteil from './creteil'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
@@ -35,6 +36,7 @@ import v_les_lilas from './les-lilas'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
+import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_meaux from './meaux'
 import v_melun from './melun'
@@ -47,6 +49,7 @@ import v_ormesson_sur_marne from './ormesson-sur-marne'
 import v_pantin from './pantin'
 import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
+import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
 import v_rueil_malmaison from './rueil-malmaison'
 import v_rungis from './rungis'
@@ -89,6 +92,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
   'colombes': v_colombes,
+  'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'courbevoie': v_courbevoie,
   'creteil': v_creteil,
   'fontenay-sous-bois': v_fontenay_sous_bois,
@@ -105,6 +109,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
+  'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
   'meaux': v_meaux,
   'melun': v_melun,
@@ -117,6 +122,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'pantin': v_pantin,
   'paris-12': v_paris_12,
   'perigny': v_perigny,
+  'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
   'rueil-malmaison': v_rueil_malmaison,
   'rungis': v_rungis,
