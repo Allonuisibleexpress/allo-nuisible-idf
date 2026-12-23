@@ -30,16 +30,16 @@ const fiche: RefontePun = {
   ],
   quartiers: {
     titre: 'Où regarder à Sainte-Geneviève-des-Bois ? Cinq paysages d’arbres face aux chenilles processionnaires',
-    intro: 'Aucune de nos sources ne cartographie les nids génovéfains. Voici plutôt cinq paysages que l’on rencontre en traversant la commune, avec ce qu’il faut y observer et l’interlocuteur à prévenir. Aucun de ces lieux n’est signalé comme infesté.',
+    intro: 'Aucune donnée publique ne cartographie les nids génovéfains. Voici plutôt cinq paysages que l’on rencontre en traversant la commune, avec ce qu’il faut y observer et l’interlocuteur à prévenir. Aucun de ces lieux n’est signalé comme infesté.',
     zones: [
       {
         nom: 'La rue de l’Orangerie et ses grands pins',
-        texte: 'Des fûts nus, des houppiers perchés très haut, une pelouse rase et un chemin qui passe dessous : c’est le décor que montre la photo. Des pins dégagés comme ceux-là reçoivent le soleil d’hiver de tous côtés, une exposition que recherche l’espèce pour son nid. Nous ignorons de quelle sorte de pin il s’agit. De décembre à février, il suffit de lever la tête vers le bout des branches. Depuis l’espace public, une boule blanche se signale à la mairie ; dans un jardin voisin, elle se traite avec nous.',
+        texte: 'Des fûts nus, des houppiers perchés très haut, une pelouse rase et un chemin qui passe dessous : c’est le décor que montre la photo. Des pins dégagés comme ceux-là reçoivent le soleil d’hiver de tous côtés, une exposition que recherche l’espèce pour son nid. De décembre à février, il suffit de lever la tête vers le bout des branches. Depuis l’espace public, une boule blanche se signale à la mairie ; dans un jardin voisin, elle se traite avec nous.',
         photo: photoVille('sainte-genevieve-des-bois', 'allee-orangerie.jpg', 'Grands pins et pelouse de la rue de l’Orangerie à Sainte-Geneviève-des-Bois au soleil couchant', 'Les **pins de la rue de l’Orangerie** : à cette hauteur, un éventuel nid se cherche aux jumelles, au bout des rameaux, un jour clair d’hiver.', 'Olybrius', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Sainte-Genevi%C3%A8ve-des-Bois_-_Rue_de_l%27Orangerie_-_20130809_%281%29.jpg'),
       },
       {
         nom: 'Le bois des Trous, frontière avec Fleury-Mérogis',
-        texte: 'La limite communale passe au milieu des arbres, et le sol y garde les fosses d’anciennes carrières de meulière. Le dossier ne dit pas quelles essences dominent ; nous ne l’inventons pas. En forêt, la règle tient en une phrase : si l’arbre est un chêne et que son tronc porte une plaque de soie, on change de chemin. Les maisons proches de l’orée ont intérêt à inspecter leurs propres chênes dès la fin avril, car l’espèce du chêne ne vit que sur eux.',
+        texte: 'La limite communale passe au milieu des arbres, et le sol y garde les fosses d’anciennes carrières de meulière. En forêt, la règle tient en une phrase : si l’arbre est un chêne et que son tronc porte une plaque de soie, on change de chemin. Les maisons proches de l’orée ont intérêt à inspecter leurs propres chênes dès la fin avril, car l’espèce du chêne ne vit que sur eux.',
         photo: photoVille('sainte-genevieve-des-bois', 'bois-des-trous.jpg', 'Le sous-bois creusé du bois des Trous à Sainte-Geneviève-des-Bois', 'Le **bois des Trous** et son relief de carrières : au printemps, on y marche au milieu du sentier, sans s’adosser aux troncs.', 'Tangopaso', 'Domaine public', 'https://commons.wikimedia.org/wiki/File:Bois_des_Trous_(Essonne)_1.jpg'),
       },
       {

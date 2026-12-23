@@ -161,7 +161,7 @@ const fiche: RefontePun = {
         '**Preuve écrite** : attestation pour le gestionnaire et garantie d’un an.',
       ],
     },
-    barometre: 'Combien d’arbres melunais portent un nid ? Nous n’avons trouvé aucun chiffre publié, et nous n’en inventerons pas. Les pourcentages de cette page décrivent les logements et les habitants (Insee) ; les délais de réaction et les consignes proviennent d’organismes de santé. Le mode de vie des deux insectes est raconté dans [cycle et dangers des chenilles processionnaires](/blog/chenilles-processionnaires-cycle-dangers).',
+    barometre: 'Combien d’arbres melunais portent un nid ? Nous n’avons trouvé aucun chiffre publié. Les pourcentages de cette page décrivent les logements et les habitants (Insee) ; les délais de réaction et les consignes proviennent d’organismes de santé. Le mode de vie des deux insectes est raconté dans [cycle et dangers des chenilles processionnaires](/blog/chenilles-processionnaires-cycle-dangers).',
     interventionNote: 'Un gestionnaire veut voir avant de signer ? Montrez-lui notre vidéo tournée à Versailles : des nids retirés d’un pin et de cèdres à l’aide d’une perche télescopique, les pieds au sol, sans nacelle.',
     methodes: {
       titre: 'Du pin de pelouse au chêne de jardin : les traitements contre les chenilles processionnaires à Melun',

@@ -48,7 +48,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'La lisière de Sénart et ses programmes récents',
-        texte: 'Wikipédia raconte que des immeubles sont sortis de terre en bordure de forêt, sur des parcelles longtemps en friche : la **prairie du Poste des Friches**, le **Bois des Vallées**, le **Clos de la Régale**. Y habiter, c’est avoir la forêt pour voisine, avec les règles qui vont avec. Sur un chemin, restez au milieu et tenez le chien près de vous au printemps. Chez vous, notez les arbres de la résidence, pas ceux du bois : ce sont les premiers que vous pouvez faire traiter. Notre dossier ne donne pas la liste des essences de Sénart ; seule une photo nous dira si l’arbre en cause est un chêne.',
+        texte: 'Wikipédia raconte que des immeubles sont sortis de terre en bordure de forêt, sur des parcelles longtemps en friche : la **prairie du Poste des Friches**, le **Bois des Vallées**, le **Clos de la Régale**. Y habiter, c’est avoir la forêt pour voisine, avec les règles qui vont avec. Sur un chemin, restez au milieu et tenez le chien près de vous au printemps. Chez vous, notez les arbres de la résidence, pas ceux du bois : ce sont les premiers que vous pouvez faire traiter. Seule une photo nous dira si l’arbre en cause est un chêne.',
         photo: photoVille('vigneux-sur-seine', 'senart-bois-coupe.jpg', 'Piles de rondins au bord d’un chemin forestier sous des arbres nus, en forêt de Sénart à Vigneux-sur-Seine', 'Des **rondins empilés en forêt de Sénart** : ne laissez ni chien ni enfant grimper sur du bois dont l’écorce porte de la soie, même sèche.', 'Florent Pécassou', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Forêt_de_Sénart,_Vigneux-sur-Seine.jpg'),
       },
       {

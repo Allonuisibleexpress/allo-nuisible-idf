@@ -122,7 +122,7 @@ const fiche: RefontePun = {
     ],
   },
   faq: [
-    { q: 'Y a-t-il plus de chenilles sur le plateau que dans la vallée ?', a: 'Aucune de nos sources ne permet de le dire. Le plateau offre des espaces ouverts où le papillon circule bien, la vallée et le coteau gardent des propriétés de villégiature. Le facteur décisif reste votre arbre : son essence, son isolement, son exposition. Un pin seul dans un jardin de la vallée peut être choisi, un pin serré parmi d’autres sur le plateau peut être épargné.' },
+    { q: 'Y a-t-il plus de chenilles sur le plateau que dans la vallée ?', a: 'Aucune donnée publique ne permet de le dire. Le plateau offre des espaces ouverts où le papillon circule bien, la vallée et le coteau gardent des propriétés de villégiature. Le facteur décisif reste votre arbre : son essence, son isolement, son exposition. Un pin seul dans un jardin de la vallée peut être choisi, un pin serré parmi d’autres sur le plateau peut être épargné.' },
     { q: 'Quel est le prix d’un traitement contre les chenilles à Palaiseau ?', a: 'Comptez **89 € TTC** au départ pour un nid accessible et **149 € TTC** pour un nid pris à la perche. Un parc de villa, une nacelle ou une copropriété passent par un devis gratuit. Les critères sont détaillés dans [nos tarifs chenilles](/tarifs/chenilles-processionnaires).' },
     { q: 'Mon terrain est en forte pente : pouvez-vous intervenir ?', a: 'Cela se décide sur photos, et la réponse est oui dès que le technicien peut se tenir stable. Montrez-nous l’accès, les murs, les marches et la place disponible autour du tronc. Si la perche ne peut pas être maniée correctement, nous proposons une autre solution sur devis.' },
     { q: 'Je loue un studio près du campus : à qui signaler un nid ?', a: 'Au gestionnaire de votre résidence si l’arbre est dans l’enceinte, au service des extérieurs du campus s’il se trouve sur le site, à la mairie s’il borde une rue. Une photo géolocalisée ou une croix sur un plan évite les allers-retours.' },
@@ -158,7 +158,7 @@ const fiche: RefontePun = {
         '**Santé** : 15 ou 112 en cas de détresse, 01 40 05 48 48 pour le centre antipoison.',
       ],
     },
-    barometre: 'Combien d’arbres colonisés à Palaiseau ? Nos sources ne le disent pas, et nous ne donnerons donc pas de chiffre. Les données de cette page décrivent la ville (Insee, Wikipédia) et l’insecte (agences de santé, ministère de l’Agriculture). La biologie de l’espèce qui vise les conifères est racontée dans [la processionnaire du pin](/blog/chenille-processionnaire-du-pin).',
+    barometre: 'Combien d’arbres colonisés à Palaiseau ? Aucun chiffre public ne le dit, et nous préférons ne pas en avancer. Les données de cette page décrivent la ville (Insee, Wikipédia) et l’insecte (agences de santé, ministère de l’Agriculture). La biologie de l’espèce qui vise les conifères est racontée dans [la processionnaire du pin](/blog/chenille-processionnaire-du-pin).',
     interventionNote: 'Dans la vidéo tournée à Versailles, les nids d’un pin puis de plusieurs cèdres sont retirés à la perche, depuis le sol. Un vieil arbre du coteau palaisien peut poser le même problème : atteindre la cime sans installer d’engin.',
     methodes: {
       titre: 'Perche, colliers, pièges à papillons : le bon traitement des chenilles processionnaires à Palaiseau',

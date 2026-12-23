@@ -158,7 +158,7 @@ const fiche: RefontePun = {
         '**La garantie** : un an sur les arbres traités.',
       ],
     },
-    barometre: 'Aucune de nos sources ne compte les nids clodoaldiens, et nous n’en inventons pas le nombre. Les surfaces vertes viennent de Wikipédia, les logements de l’Insee, la situation du bois de Boulogne de la Ville de Paris. Les particularités de l’espèce des parcs et des bois sont décrites dans [la processionnaire du chêne](/blog/chenille-processionnaire-du-chene).',
+    barometre: 'Aucun décompte public des nids clodoaldiens n’existe à notre connaissance. Les surfaces vertes viennent de Wikipédia, les logements de l’Insee, la situation du bois de Boulogne de la Ville de Paris. Les particularités de l’espèce des parcs et des bois sont décrites dans [la processionnaire du chêne](/blog/chenille-processionnaire-du-chene).',
     interventionNote: 'Un exemple réel, filmé à Versailles : un pin et des cèdres débarrassés de leurs nids à la perche télescopique, sans engin sur la pelouse. Un jardin de résidence en pente, à Saint-Cloud, se prête bien à ce travail depuis le sol.',
     methodes: {
       titre: 'Nos méthodes contre les chenilles processionnaires à Saint-Cloud, du patio au grand cèdre',
