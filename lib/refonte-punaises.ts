@@ -51896,7 +51896,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
   },
   massy: {
     maj: '2026-12-01',
-    accroche: 'Trois gares, dont une desservie par les trains à grande vitesse, la Bièvre au nord, les tours de Massy-Opéra, le vieux hameau de Villaine et le château de Vilgénis dans son parc : Massy, aux portes du plateau de Saclay, juxtapose bourg ancien, grands ensembles des années 1960 et quartiers neufs. Contre les punaises de lit, un passage, un contrôle, une année de garantie.',
+    accroche: 'Quatre gares, dont une desservie par les trains à grande vitesse, la Bièvre au nord, les tours de Massy-Opéra, le vieux hameau de Villaine et le château de Vilgénis dans son parc : Massy, aux portes du plateau de Saclay, juxtapose bourg ancien, grands ensembles des années 1960 et quartiers neufs. Contre les punaises de lit, un passage, un contrôle, une année de garantie.',
     societe: {
       titre: 'Société de désinsectisation à Massy (91300) : centre-ville, Villaine, Vilgénis, Massy-Opéra, Atlantis et le Pileu',
       paras: [
