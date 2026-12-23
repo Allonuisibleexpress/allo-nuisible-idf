@@ -29,11 +29,14 @@ import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_montreuil from './montreuil'
 import v_nanterre from './nanterre'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_pantin from './pantin'
+import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
 import v_rungis from './rungis'
 import v_saint_mande from './saint-mande'
@@ -81,11 +84,14 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
   'marolles-en-brie': v_marolles_en_brie,
+  'montreuil': v_montreuil,
   'nanterre': v_nanterre,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'orly': v_orly,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'pantin': v_pantin,
+  'paris-12': v_paris_12,
   'perigny': v_perigny,
   'rungis': v_rungis,
   'saint-mande': v_saint_mande,
