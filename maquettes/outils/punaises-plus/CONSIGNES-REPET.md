@@ -10,3 +10,9 @@ Règles :
 - Garder les liens (mêmes adresses, texte du lien libre), les mots-clés en gras (société ou entreprise de désinsectisation, exterminateur, traitement, urgence, élimination, Certibiocide) et −78 °C, 60 °C, 0806 706 806, etc.
 - Section `faq` : la phrase suit une question, commencer par la même réponse (oui, non, durée). Section `quiPaie` courte : c'est un sous-titre. `etapes`, `faire`, `eviter`, `items`, `liste` : style bref.
 - Interdits : tirets longs, italique, guillemets droits, apostrophe droite (utiliser ’), souvent, la plupart, nombreux, beaucoup, fréquent, majorité, presque toujours, tant de, volontiers, autant de, « naturel », « sans danger », « non toxique », « jour même », toute société ou personne nommée.
+## Organisation (rédacteurs en parallèle)
+- Lire aussi les modèles repet/fait/malakoff.json et repet/fait/les-lilas.json : c'est le niveau attendu.
+- infos.py montre la question à laquelle répond chaque phrase `faq` : la réponse doit toujours coller à la question.
+- Écriture à la main, aucun script ni canevas ; varier aussi les tournures entre les villes du lot. Aucun détail sans source.
+- Fichiers temporaires dans un sous-dossier au nom du lot. Rien d'autre à modifier que repet/<slug>.json ; ni git, ni build, ni « appliquer » ; ne rien déléguer ; tout avec l'outil Bash.
+- À la fin : relire chaque phrase dans sa page, relancer verif sur tout le lot. Compte rendu en 5 lignes au plus.
