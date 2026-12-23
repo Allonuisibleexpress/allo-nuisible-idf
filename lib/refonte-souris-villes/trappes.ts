@@ -12,7 +12,7 @@ const INSEE_TRA = { label: 'Insee, dossier complet, Trappes (78621) : logements 
 
 const fiche: RefontePun = {
   maj: '2026-12-23',
-  accroche: 'En ancien français, une **trape** était un piège : c’est de là que viendrait le nom de Trappes, d’après Wikipédia. Encore faut-il placer le sien au bon endroit. Dans un appartement des Merisiers, une maison des Dents de Scie ou une réserve de commerce, nous lisons le trajet de la souris, nous l’arrêtons, puis nous condamnons son entrée.',
+  accroche: 'En ancien français, une « trape » était un piège : c’est de là que viendrait le nom de Trappes, d’après Wikipédia. Encore faut-il placer le sien au bon endroit. Dans un appartement des Merisiers, une maison des Dents de Scie ou une réserve de commerce, nous lisons le trajet de la souris, nous l’arrêtons, puis nous condamnons son entrée.',
   societe: {
     titre: 'Société de dératisation à Trappes (78190) : l’art de piéger une souris au bon endroit',
     paras: [

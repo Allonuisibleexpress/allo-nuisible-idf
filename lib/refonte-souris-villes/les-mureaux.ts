@@ -11,7 +11,7 @@ const INSEE_MUR = { label: 'Insee, dossier complet, Les Mureaux (78440) : logeme
 
 const fiche: RefontePun = {
   maj: '2026-12-23',
-  accroche: 'Le nom des Mureaux vient du latin **murus**, le mur : « les petits remparts », traduit Wikipédia. Pour une souris, un rempart ne vaut que par son plus petit trou, et 6 mm lui suffisent. Autour d’un tuyau de cuisine, sous une porte de garage ou derrière un doublage, nous trouvons la brèche, nous capturons l’animal et nous refermons le mur.',
+  accroche: 'Le nom des Mureaux vient du latin « murus », le mur : « les petits remparts », traduit Wikipédia. Pour une souris, un rempart ne vaut que par son plus petit trou, et 6 mm lui suffisent. Autour d’un tuyau de cuisine, sous une porte de garage ou derrière un doublage, nous trouvons la brèche, nous capturons l’animal et nous refermons le mur.',
   societe: {
     titre: 'Société de dératisation aux Mureaux (78130) : trouver la brèche avant de poser le piège',
     paras: [
