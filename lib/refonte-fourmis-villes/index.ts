@@ -34,6 +34,7 @@ import v_creteil from './creteil'
 import v_dammarie_les_lys from './dammarie-les-lys'
 import v_epinay_sur_seine from './epinay-sur-seine'
 import v_evry_courcouronnes from './evry-courcouronnes'
+import v_fontenay_aux_roses from './fontenay-aux-roses'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gennevilliers from './gennevilliers'
@@ -43,6 +44,7 @@ import v_issy_les_moulineaux from './issy-les-moulineaux'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
+import v_la_garenne_colombes from './la-garenne-colombes'
 import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
@@ -138,6 +140,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'dammarie-les-lys': v_dammarie_les_lys,
   'epinay-sur-seine': v_epinay_sur_seine,
   'evry-courcouronnes': v_evry_courcouronnes,
+  'fontenay-aux-roses': v_fontenay_aux_roses,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gennevilliers': v_gennevilliers,
@@ -147,6 +150,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
+  'la-garenne-colombes': v_la_garenne_colombes,
   'la-queue-en-brie': v_la_queue_en_brie,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
