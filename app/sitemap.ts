@@ -19,6 +19,7 @@ import { VILLES_ANTHRENES, CONFIG_ANTHRENES } from '@/lib/villes-anthrenes'
 import { SERVICES_DEP, depsDuService, type ServiceDep } from '@/lib/departements-services'
 import { refonteGuepesDep } from '@/lib/refonte-guepes-departements'
 import { refonteCafardsDep } from '@/lib/refonte-cafards-dep'
+import { refonteSourisDep } from '@/lib/refonte-souris-dep'
 import { VILLES_PUCES, CONFIG_PUCES } from '@/lib/villes-puces'
 import { datesArticle, datesPage, majFixe } from '@/lib/dates-pages'
 import { refonteCafards } from '@/lib/refonte-cafards'
@@ -66,6 +67,7 @@ const majDep = (p: string) => {
     : famille === 'destruction-nid-frelon' ? refonteFrelonsDep(dep)?.maj
     : famille === 'destruction-nid-guepes' ? refonteGuepesDep(dep)?.maj
     : famille === 'cafards' ? refonteCafardsDep(dep)?.maj
+    : famille === 'souris' ? refonteSourisDep(dep)?.maj
     : undefined
   return datesPage(p, maj).maj
 }

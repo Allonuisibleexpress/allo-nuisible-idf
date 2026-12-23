@@ -51,6 +51,8 @@ import { refontePunaisesDep } from '@/lib/refonte-punaises-departements'
 import { punPlus } from '@/lib/punaises-plus'
 // 23/12/2026 : pages cafards + département refaites (mêmes blocs que les pages cafards par ville)
 import { refonteCafardsDep } from '@/lib/refonte-cafards-dep'
+// 23/12/2026 : pages souris + département refaites (mêmes blocs)
+import { refonteSourisDep } from '@/lib/refonte-souris-dep'
 import { CafEspeces } from '@/components/RefonteCafards'
 import { sourceInseeCommune } from '@/lib/punaises-plus/type'
 import { PlusSignes, PlusChiffres, PlusLogements, PlusGuide, PlusCalendrier, PlusChoisir } from '@/components/PunPlus'
@@ -201,7 +203,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   // 10/12/2026 : textes écrits pour le département (lib/blocs-deratisation/<dep>.json), à la place des blocs communs, comme pour les villes
   const b = rd0 ? blocsDerat(d) : undefined
   const rd = rd0 && b ? { ...rd0, maj: b.maj, intervention: { ...rd0.intervention, etapes: b.intervention }, dératiseur: b.cas ? { ...rd0.dératiseur, cas: b.cas } : rd0.dératiseur, mairie: b.quiFait ? { ...rd0.mairie, paras: b.quiFait } : rd0.mairie } : rd0
-  const rf = s === 'frelons' ? refonteFrelonsDep(d) : s === 'guepes' ? refonteGuepesDep(d) : s === 'punaises' ? refontePunaisesDep(d) : s === 'cafards' ? refonteCafardsDep(d) : undefined
+  const rf = s === 'frelons' ? refonteFrelonsDep(d) : s === 'guepes' ? refonteGuepesDep(d) : s === 'punaises' ? refontePunaisesDep(d) : s === 'cafards' ? refonteCafardsDep(d) : s === 'souris' ? refonteSourisDep(d) : undefined
   const plus = s === 'punaises' && rf ? punPlus(`dep-${d}`) : undefined // 23/12/2026 : compléments (tableaux Insee, guide, choisir)
   const nid = s === 'frelons' || s === 'guepes'
   const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d], b } : undefined
@@ -419,7 +421,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         </section>
 
         {rd && <RefonteQuartiers r={rd} />}
-        {rf && <><PunQuartiers r={rf} />{s === 'cafards' && <CafEspeces r={rf} />}{plus && <><PlusChiffres p={plus} /><PlusSignes p={plus} /></>}<PunLocal r={rf} />{plus && <PlusGuide p={plus} />}</>}
+        {rf && <><PunQuartiers r={rf} />{(s === 'cafards' || s === 'souris') && <CafEspeces r={rf} />}{plus && <><PlusChiffres p={plus} /><PlusSignes p={plus} /></>}<PunLocal r={rf} />{plus && <PlusGuide p={plus} />}</>}
         {ctx && <RefonteSignes {...ctx} />}
         {b && <DeratPourquoi b={b} />}
         {CHANTIERS[s].length > 0 && <div id="nos-chantiers"><PhotosChantiers photos={CHANTIERS[s]} titre={`Nos chantiers ${nid ? 'de destruction de nids' : `de ${c.label.toLowerCase()}`} en photos`} intro={`Photos prises par nos techniciens lors de vraies interventions, en Île-de-France.`} fond="#0d0d0d" /></div>}
@@ -507,7 +509,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {plus && <PlusChoisir p={plus} />}
         <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
-        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : s === 'punaises' ? 'Urgence punaises de lit' : s === 'cafards' ? 'Urgence cafards' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
+        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : s === 'punaises' ? 'Urgence punaises de lit' : s === 'cafards' ? 'Urgence cafards' : s === 'souris' ? 'Urgence souris' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
         <AvisDefilants depart={(d.length + s.length) * 3} />
         {rf?.blocs && (
           <>
@@ -608,7 +610,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
                 <ShieldCheck className="w-6 h-6 flex-shrink-0" style={{ color: '#F0562A' }} />
                 <div>
                   <p className="k-tb">Rédigé par Houssem Hattab, gérant d&apos;Allo Nuisible IDF, et notre équipe technique</p>
-                  <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des {rf ? 'insecticides' : 'raticides'} professionnels. <DatesTexte chemin={chemin} maj={(rd ?? rf)!.maj} />.</p>
+                  <p className="text-white/55 text-sm">Techniciens titulaires du Certibiocide, la certification obligatoire pour utiliser des {rf && s !== 'souris' ? 'insecticides' : 'raticides'} professionnels. <DatesTexte chemin={chemin} maj={(rd ?? rf)!.maj} />.</p>
                 </div>
               </div>
               <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
