@@ -33,14 +33,17 @@ import v_neuilly_sur_seine from './neuilly-sur-seine'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_palaiseau from './palaiseau'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
 import v_ris_orangis from './ris-orangis'
 import v_rueil_malmaison from './rueil-malmaison'
+import v_saint_cloud from './saint-cloud'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
+import v_sainte_genevieve_des_bois from './sainte-genevieve-des-bois'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
 import v_savigny_le_temple from './savigny-le-temple'
@@ -90,14 +93,17 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'palaiseau': v_palaiseau,
   'perigny': v_perigny,
   'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
   'ris-orangis': v_ris_orangis,
   'rueil-malmaison': v_rueil_malmaison,
+  'saint-cloud': v_saint_cloud,
   'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
+  'sainte-genevieve-des-bois': v_sainte_genevieve_des_bois,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
   'savigny-le-temple': v_savigny_le_temple,

@@ -27,7 +27,7 @@ const fiche: RefontePun = {
     ],
   },
   chiffres: [
-    { valeur: '31,16 %', texte: 'de forêts dans l’occupation des sols de 2018. Toutes ces essences ne nourrissent pas des processionnaires, mais les bords de bois et les arbres détachés du massif méritent un regard.', source: WIKI_DLL },
+    { valeur: '31,16 %', texte: 'de forêts dans l’occupation des sols de 2018. Ces essences ne nourrissent pas toutes des processionnaires, mais les bords de bois et les arbres détachés du massif méritent un regard.', source: WIKI_DLL },
     { valeur: '19,2 ans', texte: 'c’est l’ancienneté moyenne des propriétaires dammariens dans leur logement. Après deux décennies, on connaît ses arbres par cœur : assez pour remarquer une boule de soie inhabituelle, à condition de lever la tête.', source: INSEE_DLL },
     { valeur: '3 582', texte: 'maisons, 34,7 % des logements en 2023. L’Insee ne compte ni leurs jardins ni leurs cèdres ; il indique seulement combien de foyers peuvent avoir à décider sans syndic.', source: INSEE_DLL },
     { valeur: '40 mm', texte: 'au plus pour la chenille du pin, 50 mm pour celle du chêne. Si petite soit-elle, une chenille très velue en file ne se ramasse pas.', source: ARS_IDF_DEPLIANT },
