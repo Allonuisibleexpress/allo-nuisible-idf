@@ -159,7 +159,7 @@ const fiche: RefontePun = {
         '**Quelle suite ?** Contrôle, attestation, garantie d’un an.',
       ],
     },
-    barometre: 'Nous citons l’Insee pour les logements, Wikipédia pour la géographie, et des universités ou des organismes de santé pour l’animal. Le recensement ne compte pas les souris : personne ne dispose d’un nombre fiable pour Saint-Germain-en-Laye, et nous n’en inventons pas. Notre façon de travailler est décrite sur la page [souris, le service](/services/souris).',
+    barometre: 'Nous citons l’Insee pour les logements, Wikipédia pour la géographie, et des universités ou des organismes de santé pour l’animal. Le recensement ne compte pas les souris : personne ne dispose d’un nombre fiable pour Saint-Germain-en-Laye. Notre façon de travailler est décrite sur la page [souris, le service](/services/souris).',
     interventionNote: 'Curieux du résultat d’une pose bien placée ? Le récit illustré d’une [capture dans un appartement parisien](/blog/souris-plaque-engluee-paris-11) montre une plaque, un trajet et une souris. Le logement est à Paris, mais le principe vaut aussi pour un appartement saint-germanois : la plaque va contre le mur, sur le trajet.',
     methodes: {
       titre: 'Contre les souris à Saint-Germain-en-Laye, un matériel choisi pour chaque pièce',
