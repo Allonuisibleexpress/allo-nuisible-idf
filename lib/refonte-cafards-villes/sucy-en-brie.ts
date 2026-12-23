@@ -5,18 +5,18 @@ const GEO = geo('94071', 'Sucy-en-Brie')
 const WIKI_SUCY = wiki('Sucy-en-Brie', 'relief, Morbras, quartiers, logement, transports')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Une maison sur deux, un bas de ville bâti sur d’anciens marais, des résidences autour du Rond d’or et un bourg aux maisons anciennes : à Sucy-en-Brie, le cafard peut être petit et clair dans une cuisine d’appartement, ou gros et sombre dans un sous-sol de pavillon. Nous l’identifions sur photo et traitons à la source, sous-sol compris.',
   societe: {
     titre: 'Société de désinsectisation à Sucy-en-Brie (94370) : une ville de maisons, de coteau et de sous-sols',
     paras: [
       'Sucy-en-Brie compte **27 764 habitants** pour **10,39 km²** (Insee), soit environ **2 670 habitants au km²**. Le centre est perché au bord du **plateau de Brie** ; à l’ouest, un coteau descend vers la **Marne**, au nord la vallée du **Morbras** entaille le plateau, et toute la partie est se perd dans la **forêt de Notre-Dame**. D’après Wikipédia, les espaces verts couvrent **35 %** du territoire. Pour un insecte qui cherche la chaleur et l’humidité, ce paysage compte : il fait la différence entre une maison du plateau et une cave du bas de la ville.',
-      'À Sucy, les maisons sont même légèrement majoritaires : **51,5 %** des logements sont des maisons individuelles, contre **48,1 %** d’appartements (Wikipédia). Dans les pavillons, l’intrus le plus fréquent est la **blatte orientale**, qui monte des caves et des évacuations ; dans les résidences de la **Fosse-Rouge**, de la **Cité-Verte** ou des **Monrois**, c’est la **blatte germanique**, qui suit les colonnes d’eau d’une cuisine à l’autre. Notre **société de désinsectisation** commence donc par nommer l’espèce, avant de choisir le traitement à appliquer.',
+      'À Sucy, les maisons dépassent même de peu les appartements : **51,5 %** des logements sont des maisons individuelles, contre **48,1 %** d’appartements (Wikipédia). Dans les pavillons, nous cherchons d’abord la **blatte orientale**, qui monte des caves et des évacuations ; dans les résidences de la **Fosse-Rouge**, de la **Cité-Verte** ou des **Monrois**, c’est la **blatte germanique**, qui suit les colonnes d’eau d’une cuisine à l’autre. Notre **société de désinsectisation** commence donc par nommer l’espèce, avant de choisir le traitement à appliquer.',
       'Nos techniciens rejoignent Sucy depuis **Saint-Maurice**, en remontant la Marne, et interviennent tous les jours, en soirée comme le week-end, sans majoration. Dans la commune, nous traitons aussi d’autres nuisibles : [rats et souris à Sucy-en-Brie](/deratisation/sucy-en-brie), [punaises de lit à Sucy-en-Brie](/punaises-de-lit/sucy-en-brie), [fourmis à Sucy-en-Brie](/fourmis/sucy-en-brie) et [chenilles processionnaires à Sucy-en-Brie](/chenilles-processionnaires/sucy-en-brie).',
     ],
   },
   chiffres: [
-    { valeur: '51,5 %', texte: 'des logements de Sucy-en-Brie sont des maisons individuelles, d’après Wikipédia. Caves, garages, chaufferies et vides sanitaires : autant de cachettes fraîches et humides pour la blatte orientale.', source: WIKI_SUCY },
+    { valeur: '51,5 %', texte: 'des logements de Sucy-en-Brie sont des maisons individuelles, d’après Wikipédia. Caves, garages, chaufferies et vides sanitaires : la blatte orientale y trouve la fraîcheur et l’humidité qu’elle recherche.', source: WIKI_SUCY },
     { valeur: '35 %', texte: 'du territoire communal est occupé par des espaces verts (forêt de Notre-Dame, parcs, vallée du Morbras). Les cafards n’y vivent pas : ils restent dans les bâtiments, et c’est dans les maisons et leurs sous-sols qu’il faut les chercher.', source: WIKI_SUCY },
     { valeur: '18 à 29 mm', texte: 'la taille d’une blatte orientale adulte, presque noire et luisante, qui ne vole pas. C’est le « gros cafard » des caves et des canalisations, celui que l’on croise dans les sous-sols des pavillons sucyciens.', source: WIKI_ORIENTALE },
     { valeur: '7 jours', texte: 'au minimum avant qu’un gel appât fasse nettement baisser le nombre de blattes germaniques, selon l’université de Californie. Le bon résultat s’apprécie sur plusieurs semaines, pas dès le lendemain.', source: UC_IPM },
@@ -37,7 +37,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Le Grand-Val et la vallée du Morbras',
-        texte: 'Le quartier du **Grand-Val**, surtout pavillonnaire, occupe la vallée du **Morbras**, autour du lac du même nom. Près de l’eau, un sous-sol peut rester frais et humide une bonne partie de l’année. Une blatte orientale qui apparaît dans la buanderie ou au pied de la chaudière vient souvent de là. Nous traitons le sous-sol, les pièces d’eau et les passages de canalisations, puis vous montrons les siphons à garder pleins.',
+        texte: 'Le quartier du **Grand-Val**, surtout pavillonnaire, occupe la vallée du **Morbras**, autour du lac du même nom. Près de l’eau, un sous-sol peut rester frais et humide une bonne partie de l’année. Une blatte orientale qui apparaît dans la buanderie ou au pied de la chaudière a pu monter de là. Nous traitons le sous-sol, les pièces d’eau et les passages de canalisations, puis vous montrons les siphons à garder pleins.',
         photo: photoVille('sucy-en-brie', 'lac-du-grand-val.jpg', 'Le lac du Grand-Val bordé d’arbres et de maisons à Sucy-en-Brie', 'Le **lac du Grand-Val**, dans la vallée du Morbras : autour, des pavillons dont les sous-sols, s’ils sont humides, attirent le **gros cafard noir**.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Lac_Grand_Val_-_Sucy-en-Brie_(FR94)_-_2022-05-07_-_1.jpg'),
       },
       {
@@ -63,7 +63,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'La blatte orientale, l’espèce des sous-sols',
-        texte: 'Elle atteint **18 à 29 mm**, d’un brun presque noir et brillant, avance lentement et **ne vole pas**. Ses lieux de vie : les **caves**, les égouts, les canalisations. Elle entre dans la maison par un siphon desséché, une bonde de garage ou un passage de tuyau. Dans les pavillons du Grand-Val, du bourg ou du bas de la ville, c’est souvent elle.',
+        texte: 'Elle atteint **18 à 29 mm**, d’un brun presque noir et brillant, avance lentement et **ne vole pas**. Ses lieux de vie : les **caves**, les égouts, les canalisations. Elle entre dans la maison par un siphon desséché, une bonde de garage ou un passage de tuyau. Dans les pavillons du Grand-Val, du bourg ou du bas de la ville, c’est la première espèce à envisager quand l’insecte est gros et noir.',
         photo: { ...PH_ORIENTALE, legende: 'Des **blattes orientales**, adultes sombres et jeunes brun-rouge : l’espèce des caves de Sucy.' },
       },
       {
@@ -73,7 +73,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les jeunes, sans ailes',
-        texte: 'À la sortie de l’oothèque, les jeunes mesurent **3 mm environ**, sont **foncés** et n’ont pas d’ailes. Leur petite taille les fait souvent confondre avec d’autres insectes ([les sosies du cafard](/blog/insectes-qui-ressemblent-aux-cafards)). Des jeunes de différentes tailles signalent une colonie bien installée : c’est le moment de faire intervenir un professionnel.',
+        texte: 'À la sortie de l’oothèque, les jeunes mesurent **3 mm environ**, sont **foncés** et n’ont pas d’ailes. Leur petite taille prête à confusion avec d’autres insectes ([les sosies du cafard](/blog/insectes-qui-ressemblent-aux-cafards)). Des jeunes de différentes tailles signalent une colonie bien installée : c’est le moment de faire intervenir un professionnel.',
         photo: { ...PH_JEUNES, legende: 'De **jeunes blattes germaniques** : sombres, sans ailes, à peine quelques millimètres.' },
       },
     ],
@@ -91,26 +91,26 @@ const fiche: RefontePun = {
     titre: 'Traitement des cafards à Sucy-en-Brie (94370) : les quatre temps de notre passage',
     etapes: [
       { t: 'Le diagnostic à distance', x: 'Une image suffit : l’insecte lui-même, les petites traces noires qu’il laisse ou une oothèque. Nous répondons avec le nom de l’espèce, **germanique** ou **orientale**, et le montant : **dès 120 € TTC** pour un T1 ou un T2, sur devis gratuit pour une maison ou une boutique ([nos prix](/tarifs/cafards)).' },
-      { t: 'L’inspection de la maison ou de l’appartement', x: 'En pavillon, le technicien commence souvent par le bas : **cave**, chaufferie, buanderie, siphons de sol, puis cuisine et salle de bains. En appartement, il suit les arrivées d’eau, les plinthes, les charnières de placards et l’arrière de l’électroménager, à la lampe et au miroir.' },
+      { t: 'L’inspection de la maison ou de l’appartement', x: 'En pavillon, le technicien commence par le bas : **cave**, chaufferie, buanderie, siphons de sol, puis cuisine et salle de bains. En appartement, il suit les arrivées d’eau, les plinthes, les charnières de placards et l’arrière de l’électroménager, à la lampe et au miroir.' },
       { t: 'Le traitement ciblé', x: 'Pour la germanique : **gel appât** professionnel posé en points sur les trajets, complété si besoin par une pulvérisation localisée d’insecticide professionnel faite par un technicien **Certibiocide**. Pour l’orientale : traitement du sous-sol, des regards et des pièces d’eau. La **vapeur sèche** complète le travail dans les joints, sans produit.' },
       { t: 'Le contrôle et les documents', x: 'Les œufs déjà pondus peuvent éclore après le passage : nous revenons contrôler selon ce que prévoit le devis et complétons si nécessaire. Vous recevez une **attestation** et bénéficiez d’une **garantie d’un an** sur les pièces traitées.' },
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Sucy-en-Brie (94370) : les demandes les plus courantes',
+    titre: 'Exterminateur de cafards à Sucy-en-Brie (94370) : cinq exemples types',
     cas: [
-      { t: 'Le cafard noir dans la cave d’un pavillon', x: 'Au Grand-Val, dans le bourg ou en bas du coteau, un insecte sombre de 2 à 3 cm qui se promène au sous-sol est presque toujours une **blatte orientale**. Nous traitons la cave et les pièces d’eau, bouchons ou signalons les passages, et vous expliquons comment garder les siphons en eau ([le cafard noir à la maison](/blog/cafard-noir-maison)).' },
-      { t: 'La cuisine d’un appartement près du Rond d’or', x: 'Petits cafards bruns le soir autour de l’évier, de plus en plus nombreux : une colonie de germaniques s’est installée, parfois venue du logement voisin. Gel, colmatage des passages de tuyaux, conseils de rangement, et un constat pour le bailleur si l’immeuble est concerné.' },
+      { t: 'Le cafard noir dans la cave d’un pavillon', x: 'Au Grand-Val, dans le bourg ou en bas du coteau, un insecte sombre de 2 à 3 cm qui se promène au sous-sol a tout de la **blatte orientale**, ce qu’une photo permet de confirmer. Nous traitons la cave et les pièces d’eau, bouchons ou signalons les passages, et vous expliquons comment garder les siphons en eau ([le cafard noir à la maison](/blog/cafard-noir-maison)).' },
+      { t: 'La cuisine d’un appartement près du Rond d’or', x: 'Petits cafards bruns le soir autour de l’évier, un peu plus chaque semaine : une colonie de germaniques s’est installée, parfois venue du logement voisin. Gel, colmatage des passages de tuyaux, conseils de rangement, et un constat pour le bailleur si l’immeuble est concerné.' },
       { t: 'Le commerce de bouche du centre ou du centre gare', x: 'Boulangerie, traiteur, restaurant : chaleur des fours, eau de la plonge, livraisons quotidiennes. Nous traitons hors des heures d’ouverture, tenons un registre et remettons une attestation utile lors d’un contrôle d’hygiène ([plan de lutte contre les nuisibles](/blog/restaurant-plan-lutte-nuisibles)).' },
-      { t: 'Les blattes dans la salle de bains', x: 'Dans une maison ancienne, des cafards qui apparaissent près de la baignoire ou du lavabo montent souvent par une évacuation mal étanche ou un siphon peu utilisé. Nous traitons la pièce et contrôlons les joints autour des tuyaux ([cafards et canalisations](/blog/cafards-salle-de-bain-canalisations)).' },
+      { t: 'Les blattes dans la salle de bains', x: 'Dans une maison ancienne, des cafards qui apparaissent près de la baignoire ou du lavabo ont pu monter par une évacuation mal étanche ou un siphon peu utilisé. Nous traitons la pièce et contrôlons les joints autour des tuyaux ([cafards et canalisations](/blog/cafards-salle-de-bain-canalisations)).' },
       { t: 'Les remèdes maison qui n’ont pas suffi', x: 'Bicarbonate, acide borique, pièges du commerce : ces solutions ralentissent parfois un début d’infestation, mais n’atteignent pas les œufs protégés dans leur capsule. Quand les cafards reviennent après des semaines d’essais, il est temps d’agir sur les cachettes ([ce que valent les remèdes maison](/blog/cafards-remedes-maison-acide-borique-bicarbonate)).' },
     ],
   },
   quiPaie: {
     titre: 'Cafards à Sucy-en-Brie : qui prend en charge le traitement ?',
     paras: [
-      'Si vous êtes propriétaire de votre maison, ce qui est le cas de la majorité des Sucyciens, la question est vite réglée : le traitement est à votre charge, comme l’entretien des canalisations par lesquelles la blatte orientale arrive souvent. Pour une maison mitoyenne, prévenir le voisin évite de voir les insectes revenir par la cave commune ou le mur partagé.',
-      'Côté location, l’article 6 de la loi du 6 juillet 1989 interdit de louer un logement envahi par une **espèce nuisible ou un parasite**. Des blattes repérées à l’entrée dans les lieux, ou très peu de temps après, sont donc en principe l’affaire du bailleur : écrivez-lui en joignant des photos datées. Une fois le bail bien entamé, si l’infestation reste cantonnée à votre logement, la dépense vous revient le plus souvent.',
+      'Si vous habitez la maison dont vous êtes propriétaire, la question est vite réglée : le traitement est à votre charge, comme l’entretien des canalisations privatives par lesquelles la blatte orientale peut remonter. Pour une maison mitoyenne, prévenir le voisin évite de voir les insectes revenir par la cave commune ou le mur partagé.',
+      'Côté location, l’article 6 de la loi du 6 juillet 1989 interdit de louer un logement envahi par une **espèce nuisible ou un parasite**. Des blattes repérées à l’entrée dans les lieux, ou très peu de temps après, sont donc en principe l’affaire du bailleur : écrivez-lui en joignant des photos datées. Une fois le bail bien entamé, si l’infestation reste cantonnée à votre logement, la dépense vous revient en général.',
       'Dans les résidences, si plusieurs logements sont touchés ou si les caves, les gaines et les locaux à déchets sont infestés, c’est au **bailleur** ou au **syndic** d’organiser un traitement d’ensemble. Selon service-public.fr, la désinsectisation des parties communes fait partie des **charges récupérables** auprès des locataires. Notre attestation (espèce, pièces traitées, points d’entrée) appuie votre demande ([qui paie quoi en location](/blog/nuisibles-location-copropriete-qui-paie)).',
     ],
   },
@@ -128,7 +128,7 @@ const fiche: RefontePun = {
     { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Avec le gel seul, non : les points sont placés hors de portée. Après une pulvérisation, il faut en général sortir quelques heures et aérer avant de revenir, particulièrement avec un bébé, une femme enceinte ou des animaux. Le technicien vous indique le délai exact pour le produit employé.' },
     { q: 'Quand les cafards auront-ils disparu ?', a: 'Comptez une semaine au moins avant une diminution nette avec un gel, d’après l’université de Californie, et plusieurs semaines pour en voir la fin. Il est normal d’apercevoir encore quelques blattes au début : elles viennent manger l’appât. Le contrôle prévu au devis sert à traiter les naissances tardives.' },
     { q: 'J’ai utilisé un fumigène la semaine dernière : est-ce un problème ?', a: 'Cela peut compliquer les choses. Le fumigène chasse les blattes vers les recoins et les murs, et laisse un dépôt qui rend le gel moins attirant. Prévenez le technicien : il adaptera les zones de traitement ([pourquoi éviter le fumigène](/blog/fumigene-anti-cafard)).' },
-    { q: 'J’ai trouvé une petite capsule brune à la cave : faut-il s’inquiéter ?', a: 'C’est probablement une oothèque, l’étui des œufs. Celle de la blatte orientale contient 12 à 18 œufs et se trouve souvent près de la nourriture ou dans un recoin humide. Jetez-la dans un sac fermé et prenez-la en photo : elle confirme qu’il faut traiter le sous-sol ([les oothèques en photos](/blog/oeufs-de-cafards-ootheques-reconnaitre)).' },
+    { q: 'J’ai trouvé une petite capsule brune à la cave : faut-il s’inquiéter ?', a: 'C’est probablement une oothèque, l’étui des œufs. Celle de la blatte orientale contient 12 à 18 œufs ; la femelle la dépose près d’une source de nourriture, par exemple dans un recoin humide. Jetez-la dans un sac fermé et prenez-la en photo : elle confirme qu’il faut traiter le sous-sol ([les oothèques en photos](/blog/oeufs-de-cafards-ootheques-reconnaitre)).' },
     { q: 'Les cafards sont-ils un risque pour la santé de ma famille ?', a: 'Ils font la navette entre poubelles, égouts et plans de travail, et laissent derrière eux des souillures. Leurs crottes et les restes de leurs mues contiennent des **allergènes** susceptibles d’aggraver un asthme, chez l’enfant en particulier. Raison de plus pour ne pas laisser la colonie grossir.' },
     { q: 'Existe-t-il une solution sans insecticide ?', a: 'Pour les recoins accessibles, oui : la **vapeur sèche** détruit blattes et capsules dans les joints, derrière la cuisinière et autour des machines. Elle ne suffit pas toujours contre une infestation logée dans les murs ou un sous-sol étendu : nous vous dirons honnêtement s’il faut compléter par du gel.' },
     { q: 'Comment préparer la maison avant votre visite ?', a: 'Dégagez le dessous de l’évier et l’accès au sous-sol, rangez la nourriture dans des boîtes fermées, libérez l’espace autour du réfrigérateur et de la cuisinière pour que le technicien puisse les écarter du mur. Évitez de nettoyer les plinthes à grande eau et de pulvériser un produit dans les jours qui précèdent.' },
@@ -155,7 +155,7 @@ const fiche: RefontePun = {
       points: [
         '**Tarif transparent** : 120 € TTC minimum pour un T1 ou un T2, un devis offert pour les maisons, les grands appartements et les commerces ([nos tarifs](/tarifs/cafards)).',
         '**Deux blattes, deux méthodes** : l’orientale dans les sous-sols des pavillons, la germanique dans les cuisines des appartements et des commerces.',
-        '**Le sous-sol compte** : à Sucy, plus d’un logement sur deux est une maison, avec souvent une cave, une chaufferie ou un garage à inspecter.',
+        '**Le sous-sol compte** : à Sucy, plus d’un logement sur deux est une maison ; s’il y a une cave, une chaufferie ou un garage, nous les inspectons aussi.',
         '**Gel appât** pour la germanique, **traitement du bas de la maison** pour l’orientale, **vapeur sèche** quand on veut éviter tout produit.',
         '**Garantie d’un an** et attestation pour un bailleur, un syndic ou un contrôle d’hygiène.',
         '**En résidence**, caves et locaux à déchets relèvent du bailleur ou du syndic.',
@@ -208,7 +208,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Des cafards reviennent à Sucy-en-Brie ? Ce que prévoit notre garantie',
       paras: [
-        'Avant de retraiter, nous cherchons pourquoi les blattes sont revenues. À Sucy, les causes les plus fréquentes sont un siphon de cave redevenu sec, une cave voisine non traitée dans une maison mitoyenne, un appartement voisin infesté en résidence, ou des œufs éclos après le passage.',
+        'Avant de retraiter, nous cherchons pourquoi les blattes sont revenues. À Sucy, nous vérifions quatre pistes : un siphon de cave redevenu sec, une cave voisine non traitée dans une maison mitoyenne, un appartement voisin infesté en résidence, ou des œufs éclos après le passage.',
         'Pendant **un an**, toute réapparition dans les pièces traitées nous fait revenir pour constater et traiter. Si l’origine est dans les parties communes d’une résidence ou chez un voisin, notre constat écrit vous aide à obtenir un traitement coordonné auprès du **bailleur** ou du **syndic**.',
       ],
     },

@@ -5,19 +5,19 @@ const GEO = geo('94068', 'Saint-Maur-des-Fossés')
 const WIKI_SAINT_MAUR = wiki('Saint-Maur-des-Fossés', 'boucle de la Marne, quartiers, logement, transports')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Une presqu’île cernée par la Marne, un logement sur trois en maison, des commerces à Adamville et à La Varenne, des immeubles à Saint-Maur-Créteil : à Saint-Maur-des-Fossés, les cafards se logent autant au sous-sol qu’en cuisine. Nous trouvons leur refuge, puis traitons au gel, en pulvérisation ciblée ou à la vapeur.',
   societe: {
     titre: 'Société de désinsectisation à Saint-Maur-des-Fossés (94100) : une presqu’île de maisons et de sous-sols',
     paras: [
-      'Saint-Maur-des-Fossés réunit **76 572 habitants** sur **11,26 km²** (Insee) et deux codes postaux : **94100** pour Saint-Maur, **94210** pour La Varenne-Saint-Hilaire. La commune tout entière tient dans le **dernier méandre de la Marne**, peu avant que la rivière ne rejoigne la Seine. Pour les blattes, ce détail géographique compte : beaucoup de sous-sols à deux pas de l’eau, des réseaux d’évacuation anciens, et l’humidité que recherche la **blatte orientale**.',
-      'C’est aussi une ville très résidentielle : en 2021, **33,7 % des logements** étaient des maisons individuelles d’après Wikipédia, une part élevée pour la petite couronne, et les logements sociaux n’y pèsent que 9 % (2022). Les cafards y passent donc volontiers par la **cave**, la buanderie ou le garage avant d’atteindre la cuisine. Dans les immeubles, la **blatte germanique** domine. Notre **société de désinsectisation** commence par faire la différence entre les deux.',
+      'Saint-Maur-des-Fossés réunit **76 572 habitants** sur **11,26 km²** (Insee) et deux codes postaux : **94100** pour Saint-Maur, **94210** pour La Varenne-Saint-Hilaire. La commune tout entière tient dans le **dernier méandre de la Marne**, peu avant que la rivière ne rejoigne la Seine. Pour les blattes, ce détail géographique compte : des sous-sols à deux pas de l’eau, des évacuations à contrôler une par une, et l’humidité que recherche la **blatte orientale**.',
+      'C’est aussi une ville très résidentielle : en 2021, **33,7 % des logements** étaient des maisons individuelles d’après Wikipédia, une part élevée pour la petite couronne, et les logements sociaux n’y pèsent que 9 % (2022). Les cafards peuvent donc y passer par la **cave**, la buanderie ou le garage avant d’atteindre la cuisine. Dans les immeubles, la **blatte germanique** domine. Notre **société de désinsectisation** commence par faire la différence entre les deux.',
       'Notre base de **Saint-Maurice**, commune limitrophe, est à environ 4 km : nous sommes à Saint-Maur comme à La Varenne 7 jours sur 7, en soirée et le week-end, au même prix. Sur la presqu’île, nous traitons aussi d’autres nuisibles : [dératisation à Saint-Maur-des-Fossés](/deratisation/saint-maur-des-fosses), [souris à Saint-Maur-des-Fossés](/souris/saint-maur-des-fosses), [punaises de lit à Saint-Maur-des-Fossés](/punaises-de-lit/saint-maur-des-fosses) et [fourmis à Saint-Maur-des-Fossés](/fourmis/saint-maur-des-fosses). Nous assurons également le [nettoyage des logements en situation de Diogène](/nettoyage-diogene/saint-maur-des-fosses).',
     ],
   },
   chiffres: [
     { valeur: '6 800 hab/km²', texte: 'à Saint-Maur (76 572 habitants sur 11,26 km²) : une densité de ville résidentielle, où caves, sous-sols et buanderies pèsent autant que les cuisines dans la lutte contre les blattes.', source: GEO },
-    { valeur: '33,7 %', texte: 'des logements saint-mauriens sont des maisons (2021, d’après Wikipédia). En pavillon, la blatte orientale entre volontiers par la cave et les canalisations.', source: WIKI_SAINT_MAUR },
+    { valeur: '33,7 %', texte: 'des logements saint-mauriens sont des maisons (2021, d’après Wikipédia). En pavillon, la blatte orientale a deux portes d’entrée à surveiller : la cave et les canalisations.', source: WIKI_SAINT_MAUR },
     { valeur: '18 à 29 mm', texte: 'la taille de la blatte orientale, marron foncé à noire, luisante, incapable de voler : le gros cafard des sous-sols humides, qu’on retrouve dans bien des maisons anciennes.', source: WIKI_ORIENTALE },
     { valeur: '3 mm', texte: 'c’est la taille d’une jeune blatte germanique au sortir de l’oothèque : sombre, sans ailes, elle passe facilement inaperçue au début d’une infestation.', source: WIKI_GERMANIQUE },
   ],
@@ -42,8 +42,8 @@ const fiche: RefontePun = {
       },
       {
         nom: 'La Varenne-Saint-Hilaire et les Mûriers (94210)',
-        texte: 'À l’est de la boucle, **La Varenne** et **les Mûriers** sont des quartiers de grandes maisons avec jardin, autour de la **place du Marché**, de la gare RER La Varenne-Chennevières et de la place des Molènes. Sous-sols aménagés, buanderies, chaufferies, locaux techniques de piscine : autant de pièces chaudes ou humides, peu fréquentées, où les blattes s’installent sans témoin. Le long de l’ancien quai Saint-Hilaire, devenu promenade des Anglais, les maisons au bord de l’eau sont davantage exposées à la blatte orientale.',
-        photo: photoVille('saint-maur-des-fosses', 'promenade-des-anglais.jpg', 'La Marne et un grand arbre au bord de la promenade des Anglais à Saint-Maur-des-Fossés', 'La **promenade des Anglais**, ancien quai Saint-Hilaire : près de la Marne, les sous-sols de La Varenne accueillent plus volontiers la blatte orientale.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Rivi%C3%A8re_Marne_pr%C3%A8s_Promenade_Anglais_-_Saint-Maur-des-Foss%C3%A9s_(FR94)_-_2021-02-19_-_1.jpg'),
+        texte: 'À l’est de la boucle, **La Varenne** et **les Mûriers** sont des quartiers de grandes maisons avec jardin, autour de la **place du Marché**, de la gare RER La Varenne-Chennevières et de la place des Molènes. Sous-sols aménagés, buanderies, chaufferies, locaux techniques de piscine : quand une pièce est chaude ou humide et que personne n’y passe, les blattes s’y installent sans témoin. Le long de l’ancien quai Saint-Hilaire, devenu promenade des Anglais, les maisons au bord de l’eau sont davantage exposées à la blatte orientale.',
+        photo: photoVille('saint-maur-des-fosses', 'promenade-des-anglais.jpg', 'La Marne et un grand arbre au bord de la promenade des Anglais à Saint-Maur-des-Fossés', 'La **promenade des Anglais**, ancien quai Saint-Hilaire : près de la Marne, nous cherchons d’abord la blatte orientale dans les sous-sols de La Varenne.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Rivi%C3%A8re_Marne_pr%C3%A8s_Promenade_Anglais_-_Saint-Maur-des-Foss%C3%A9s_(FR94)_-_2021-02-19_-_1.jpg'),
       },
       {
         nom: 'Champignol et les abords du RER A',
@@ -58,12 +58,12 @@ const fiche: RefontePun = {
     items: [
       {
         nom: 'Blatte germanique : la plus courante en appartement',
-        texte: '**13 à 16 mm**, brun clair, deux **bandes sombres** parallèles juste derrière la tête. Strictement casanière, elle reste près de la chaleur et de l’eau : moteur du réfrigérateur, lave-vaisselle, four, siphon de l’évier. À Saint-Maur, on la trouve dans les immeubles, mais aussi dans les cuisines des maisons, où elle arrive souvent avec un carton ou un appareil.',
+        texte: '**13 à 16 mm**, brun clair, deux **bandes sombres** parallèles juste derrière la tête. Strictement casanière, elle reste près de la chaleur et de l’eau : moteur du réfrigérateur, lave-vaisselle, four, siphon de l’évier. À Saint-Maur, on la trouve dans les immeubles, mais aussi dans les cuisines des maisons, où un carton ou un appareil d’occasion suffit à la faire entrer.',
         photo: { ...PH_GERMANIQUE, legende: 'La **blatte germanique** adulte, brun clair aux deux bandes sombres.' },
       },
       {
         nom: 'Blatte orientale : le cafard sombre des sous-sols',
-        texte: '**18 à 29 mm**, marron foncé à noire, d’aspect brillant. Lente, elle ne vole pas et préfère la fraîcheur humide : **caves**, égouts, regards, vides sanitaires. Elle remonte par une évacuation délaissée ou un trou autour d’un tuyau, et dépose son oothèque (12 à 18 œufs) à proximité de la nourriture. Sur la presqu’île, c’est elle que l’on rencontre le plus souvent au sous-sol des pavillons.',
+        texte: '**18 à 29 mm**, marron foncé à noire, d’aspect brillant. Lente, elle ne vole pas et préfère la fraîcheur humide : **caves**, égouts, regards, vides sanitaires. Elle remonte par une évacuation délaissée ou un trou autour d’un tuyau, et dépose son oothèque (12 à 18 œufs) à proximité de la nourriture. Sur la presqu’île, c’est elle que nous cherchons en premier au sous-sol des pavillons.',
         photo: { ...PH_ORIENTALE, legende: 'Des **blattes orientales**, adultes sombres et jeunes brun-rouge : le cafard des caves.' },
       },
       {
@@ -97,7 +97,7 @@ const fiche: RefontePun = {
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Saint-Maur-des-Fossés (94100) : les cas que nous rencontrons',
+    titre: 'Exterminateur de cafards à Saint-Maur-des-Fossés (94100) : cinq exemples types',
     cas: [
       { t: 'Le pavillon de La Varenne et son sous-sol', x: 'De gros cafards noirs dans la buanderie ou la chaufferie, parfois jusque dans l’entrée : c’est la **blatte orientale**, montée par une évacuation du sous-sol. Nous traitons le sous-sol et les pièces d’eau, contrôlons chaque siphon et indiquons les passages à reboucher ([cafard noir dans la maison](/blog/cafard-noir-maison)).' },
       { t: 'L’appartement d’une résidence à Saint-Maur-Créteil', x: 'De petits cafards bruns dans la cuisine, qui reviennent malgré les produits du commerce. La colonie vit sans doute dans les **gaines** partagées avec les voisins. Traitement en profondeur, repérage des passages et constat écrit, pour que le syndic ou le bailleur organise une action sur la colonne.' },
@@ -119,11 +119,11 @@ const fiche: RefontePun = {
     { q: 'Intervenez-vous à La Varenne-Saint-Hilaire (94210) ?', a: 'Oui, La Varenne fait partie de Saint-Maur-des-Fossés : même équipe, mêmes prix, même disponibilité 7 jours sur 7, des Mûriers à la place du Marché.' },
     { q: 'Pouvez-vous venir en urgence, le soir ou le week-end ?', a: 'Oui, chaque jour, soirées et week-ends inclus, sans supplément. Notre base de Saint-Maurice touche la presqu’île : environ 4 km nous séparent de Saint-Maur. Pour les commerces, nous intervenons avant l’ouverture ou après la fermeture.' },
     { q: 'J’ai de gros cafards noirs dans le sous-sol de ma maison : que faire ?', a: 'Il s’agit très probablement de la **blatte orientale**, attirée par la fraîcheur humide des caves et des canalisations. Remplissez d’eau les siphons peu utilisés, bouchez les trous autour des tuyaux, ôtez les cartons posés au sol, puis envoyez-nous une photo pour un devis.' },
-    { q: 'Ma maison est au bord de la Marne : est-elle plus exposée ?', a: 'Une maison proche de l’eau a souvent un sous-sol plus humide et des évacuations très sollicitées, deux conditions qui plaisent à la blatte orientale. Cela ne signifie pas qu’elle sera infestée : des siphons pleins, des regards fermés et une cave aérée suffisent souvent à la tenir à distance.' },
+    { q: 'Ma maison est au bord de la Marne : est-elle plus exposée ?', a: 'Elle peut l’être : si le sous-sol est humide et que des évacuations restent sans eau, la blatte orientale y trouve ce qu’elle cherche. Cela ne signifie pas que votre maison sera infestée : des siphons pleins, des regards fermés et une cave aérée aident à tenir l’insecte à distance.' },
     { q: 'Traitez-vous les commerces d’Adamville, du Parc et de La Varenne ?', a: 'Oui : restaurants, boulangeries, traiteurs, épiceries. Nous venons en dehors des heures d’ouverture, avec plan de lutte, registre des passages et attestation pour vos contrôles d’hygiène.' },
     { q: 'J’habite une copropriété à Saint-Maur-Créteil et mes voisins ont aussi des cafards : que faire ?', a: 'Prévenez le syndic par écrit : quand plusieurs logements sont touchés, les blattes circulent par les gaines et les colonnes, et seul un traitement coordonné vient à bout du problème. Faites traiter votre logement en même temps et rebouchez les traversées de tuyaux.' },
     { q: 'Je loue ma maison : dois-je la faire traiter avant l’arrivée du locataire ?', a: 'Si vous avez repéré des cafards, oui : la loi vous oblige à louer un logement exempt de nuisibles. Un traitement avant la remise des clés, avec attestation, vous protège en cas de contestation et évite au locataire de commencer son bail avec des blattes.' },
-    { q: 'Des cafards dans la buanderie ou la chaufferie, mais pas dans la cuisine : est-ce possible ?', a: 'Oui, surtout en maison. Ces pièces chaudes ou humides, peu fréquentées, conviennent aux deux espèces. Il faut alors traiter le sous-sol en priorité, avant que les blattes ne montent vers la cuisine.' },
+    { q: 'Des cafards dans la buanderie ou la chaufferie, mais pas dans la cuisine : est-ce possible ?', a: 'Oui, surtout en maison. Ces pièces chaudes ou humides, où l’on passe peu, conviennent aux deux espèces. Il faut alors traiter le sous-sol en priorité, avant que les blattes ne montent vers la cuisine.' },
     { q: 'Comment distinguer un cafard d’un autre insecte ?', a: 'La blatte germanique est brun clair avec deux bandes sombres derrière la tête ; l’orientale est sombre et luisante. Les jeunes, sombres et sans ailes, ressemblent à des fourmis ou à des punaises. Une photo suffit pour trancher ([petit cafard marron clair : lequel ?](/blog/petit-cafard-marron-clair)).' },
     { q: 'Faut-il partir de chez soi pendant le traitement ?', a: 'Pas si l’on utilise uniquement du gel. Après une pulvérisation, en revanche, quittez les lieux quelques heures et ouvrez grand les fenêtres en rentrant, surtout avec des enfants en bas âge, une grossesse ou des animaux. Le technicien vous précise la durée selon le produit.' },
     { q: 'En combien de temps les cafards disparaissent-ils ?', a: 'Selon l’université de Californie, un gel appât fait nettement reculer la population en **7 jours ou plus**. Il faut deux à trois semaines pour que les jeunes nés après le passage soient éliminés à leur tour.' },
@@ -207,7 +207,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Cafards réapparus à Saint-Maur ? Ce que prévoit notre garantie',
       paras: [
-        'Un retour de blattes s’explique toujours. En maison, il s’agit souvent d’un **siphon** resté sec ou d’une **cave** non traitée ; en copropriété, d’un logement voisin ou d’une gaine encore infestés ; parfois, d’oothèques écloses après le passage ou d’une bombe utilisée sur le gel.',
+        'Un retour de blattes a une cause, que nous recherchons avant de retraiter. En maison, nous vérifions s’il s’agit d’un **siphon** resté sec ou d’une **cave** non traitée ; en copropriété, d’un logement voisin ou d’une gaine encore infestés ; ailleurs, d’oothèques écloses après le passage ou d’une bombe utilisée sur le gel.',
         'Pendant **un an**, toute réapparition dans les pièces traitées nous fait revenir pour constater et retraiter. Si la source est dans les parties communes, notre constat aide à obtenir du syndic une désinsectisation de l’immeuble.',
       ],
     },

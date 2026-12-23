@@ -7,7 +7,7 @@ const GEO = geo('94079', 'Villiers-sur-Marne')
 const WIKI = wiki('Villiers-sur-Marne', 'ru de la Lande, sous-sol de marne, quartiers, Hautes-Noues, logement, RER E, ligne 15')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Immeubles des Hautes-Noues, pavillons des Perroquets et du Bois de Gaumont, maisons fissurées par la marne, commerces des Boutareines : à Villiers-sur-Marne, le cafard trouve un abri dans chaque type de bâti. Nous identifions la blatte, localisons son nid, puis choisissons le traitement adapté.',
   societe: {
     titre: 'Société de désinsectisation à Villiers-sur-Marne (94350) : une ville entre tours et pavillons',
@@ -18,7 +18,7 @@ const fiche: RefontePun = {
     ],
   },
   chiffres: [
-    { valeur: '65,7 %', texte: 'des logements villiérains sont des appartements (2020, d’après Wikipédia) : la majorité des habitants partagent canalisations et gaines avec leurs voisins, ce qui conditionne tout traitement contre les blattes.', source: WIKI },
+    { valeur: '65,7 %', texte: 'des logements villiérains sont des appartements (2020, d’après Wikipédia) : près de deux logements sur trois peuvent partager canalisations et gaines avec des voisins, ce qui conditionne tout traitement contre les blattes.', source: WIKI },
     { valeur: '7 682 hab/km²', texte: 'pour 33 162 habitants sur 4,32 km² (Insee) : une densité de ville dense, qui rapproche les cuisines et facilite le passage des cafards d’un logement à l’autre.', source: GEO },
     { valeur: 'Une trentaine', texte: 'd’œufs par capsule chez la blatte germanique (entre 18 et 50 selon les cas). Tant que la mère la transporte, cette réserve d’œufs échappe aux insecticides : un seul passage ne suffit donc jamais à tout éliminer.', source: WIKI_GERMANIQUE },
     { valeur: '15 °C', texte: 'sous ce seuil, d’après l’université Rutgers, une nymphe de blatte germanique cesse de progresser vers le stade adulte. Les pièces chauffées des immeubles et pavillons de Villiers restent bien au-dessus, hiver compris.', source: RUTGERS_1322 },
@@ -39,7 +39,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les Perroquets et le Bois de Gaumont',
-        texte: 'Ces lotissements, comme ceux du **Bois de Gaumont** bâtis dans les **années 1930**, alignent des maisons avec **vides sanitaires**, sous-sols et anciennes canalisations. La marne qui travaille ouvre des fissures dans les dallages et autour des traversées de tuyaux : c’est là que nous trouvons le plus souvent le gros cafard noir. Le traitement porte sur la cave, la buanderie et les pièces d’eau, puis sur le **colmatage** des passages repérés.',
+        texte: 'Ces lotissements, comme ceux du **Bois de Gaumont** bâtis dans les **années 1930**, alignent des maisons avec **vides sanitaires**, sous-sols et anciennes canalisations. La marne qui travaille peut ouvrir des fissures dans les dallages et autour des traversées de tuyaux : c’est là que nous cherchons d’abord le gros cafard noir. Le traitement porte sur la cave, la buanderie et les pièces d’eau, puis sur le **colmatage** des passages repérés.',
         photo: photoVille('villiers-sur-marne', 'cottage-perroquets.jpg', 'Ruelle pavillonnaire du Cottage des Perroquets à Villiers-sur-Marne', 'Le **Cottage des Perroquets** : maisons anciennes, sous-sols et fissures de marne, le terrain favori de la blatte orientale.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Cottage_Perroquets_-_Villiers-sur-Marne_(FR94)_-_2022-03-14_-_1.jpg'),
       },
       {
@@ -49,7 +49,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Le Centre, l’église et les commerces',
-        texte: 'Le quartier du **Centre** regroupe, d’après Wikipédia, le cinéma Le Casino, l’église Saint-Jacques-Saint-Christophe, la mairie, la bibliothèque et le bureau de poste. Autour, commerces de bouche et restauration occupent souvent des **rez-de-chaussée anciens**, avec réserve et cave. Une cuisine professionnelle sous des logements, c’est un risque pour tout l’immeuble : nous traitons volet baissé, en dehors du service, et laissons une **attestation** prête pour l’inspecteur.',
+        texte: 'Le quartier du **Centre** regroupe, d’après Wikipédia, le cinéma Le Casino, l’église Saint-Jacques-Saint-Christophe, la mairie, la bibliothèque et le bureau de poste. Autour, commerces de bouche et restauration occupent des **rez-de-chaussée**, et nous demandons s’il y a une réserve et une cave. Une cuisine professionnelle sous des logements, c’est un risque pour tout l’immeuble : nous traitons volet baissé, en dehors du service, et laissons une **attestation** prête pour l’inspecteur.',
         photo: photoVille('villiers-sur-marne', 'eglise-saint-jacques-saint-christophe.jpg', 'Le clocher de pierre de l’église Saint-Jacques-Saint-Christophe de Villiers-sur-Marne', 'L’église **Saint-Jacques-Saint-Christophe** domine le Centre, où réserves et caves des boutiques méritent une visite.', 'GFreihalter', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Villiers-sur-Marne_(94)_%C3%89glise_Saint-Jacques-Saint-Christophe_486.jpg'),
       },
     ],
@@ -75,7 +75,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les nymphes, ces bébés cafards',
-        texte: 'Les jeunes sortent de l’oothèque en mesurant **environ 3 mm**. Ils sont **sombres**, **sans ailes**, et beaucoup de gens les prennent pour des fourmis noires ou des punaises. Repérer côte à côte des minuscules et des grands signifie que plusieurs générations vivent déjà chez vous : le traitement ne doit plus attendre ([reconnaître un bébé cafard](/blog/bebe-cafard-reconnaitre)).',
+        texte: 'Les jeunes sortent de l’oothèque en mesurant **environ 3 mm**. Ils sont **sombres**, **sans ailes**, et on les prend facilement pour des fourmis noires ou des punaises. Repérer côte à côte des minuscules et des grands signifie que plusieurs générations vivent déjà chez vous : le traitement ne doit plus attendre ([reconnaître un bébé cafard](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: 'Des **nymphes de blatte germanique** : quelques millimètres, sombres et sans ailes.' },
       },
     ],
@@ -83,7 +83,7 @@ const fiche: RefontePun = {
   local: {
     titre: 'Villiers-sur-Marne au quotidien : sous-sol mouvant, égout et grandes surfaces',
     paras: [
-      'Le **sous-sol de marne bleue** est la grande singularité de Villiers. D’après Wikipédia, cette glaise humidifiée par les eaux souterraines rend le sol instable après une sécheresse suivie de pluies, et les constructions s’en trouvent fragilisées. Pour nous, cela se traduit très concrètement : joints de carrelage ouverts, plinthes décollées, gaines qui ne sont plus étanches au passage d’un plancher. Autant de fentes où une blatte se glisse. Dans une maison fissurée, le **colmatage** fait partie intégrante du traitement.',
+      'Le **sous-sol de marne bleue** est la grande singularité de Villiers. D’après Wikipédia, cette glaise humidifiée par les eaux souterraines rend le sol instable après une sécheresse suivie de pluies, et les constructions s’en trouvent fragilisées. Pour nous, cela se traduit très concrètement : joints de carrelage ouverts, plinthes décollées, gaines qui ne sont plus étanches au passage d’un plancher. Une blatte se glisse dans chacune de ces fentes. Dans une maison fissurée, le **colmatage** fait partie intégrante du traitement.',
       'La blatte germanique est un insecte tropical d’origine. L’université Rutgers indique que sous **15 °C** ses nymphes ne parviennent plus à l’âge adulte. Dans un appartement chauffé ou dans la cuisine d’un pavillon, cette limite n’est jamais atteinte, même en janvier. Inutile donc d’espérer que l’hiver règle le problème : un cafard vu en décembre continuera de pondre ([le cycle de vie du cafard](/blog/cycle-de-vie-cafard)).',
       'Villiers est aussi une ville commerçante. Les **Boutareines**, vers Champigny-sur-Marne, accueillent de grandes enseignes, les **Portes de Villiers** un espace commercial le long de l’**A4**, et les **Armoiries** un centre commercial. Les cafards ne se déplacent pas sur les vêtements, mais ils voyagent très bien dans les **cartons**, sous les **palettes** et dans l’**électroménager** d’occasion. Un frigo acheté d’occasion mérite un examen minutieux, arrière et compresseur compris, sur le palier plutôt que dans la cuisine.',
       'Côté statut, **50,9 %** des habitants sont propriétaires de leur logement (2020, d’après Wikipédia), et la ville respecte le seuil de **25 % de logements sociaux** fixé par la loi SRU. Cela compte au moment de savoir qui paie : propriétaire occupant, locataire d’un bailleur social, copropriétaire d’une résidence du Centre. Nous expliquons plus bas qui fait quoi, et notre attestation sert de pièce justificative dans chacun de ces cas.',
@@ -99,7 +99,7 @@ const fiche: RefontePun = {
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Villiers-sur-Marne (94350) : cinq situations fréquentes',
+    titre: 'Exterminateur de cafards à Villiers-sur-Marne (94350) : cinq situations types',
     cas: [
       { t: 'L’appartement des Hautes-Noues où ça revient', x: 'Bombes, pièges, rien n’y fait. La colonie se nourrit chez vous mais se reproduit derrière le coffrage des canalisations, et ressort dès que l’odeur du produit s’estompe. Nous posons le gel au bon endroit, bouchons les passages sous l’évier et vous remettons un écrit à faire suivre au **bailleur**, qui pourra traiter la colonne entière.' },
       { t: 'La maison du Bois de Gaumont et ses blattes noires', x: 'Trois ou quatre gros insectes noirs qui traînent le soir près de la machine à laver, au sous-sol : signature typique de la **blatte orientale**, venue du réseau par un siphon à sec ou une fente du dallage. Nous traitons sous-sol et sanitaires, vérifions chaque évacuation et colmatons ([le cafard noir dans la maison](/blog/cafard-noir-maison)).' },
@@ -112,16 +112,16 @@ const fiche: RefontePun = {
     titre: 'Cafards à Villiers-sur-Marne : à qui revient la facture du traitement ?',
     paras: [
       'Tout part de l’**article 6** de la loi n° 89-462 : un propriétaire bailleur ne peut remettre les clés que d’un logement **exempt de toute infestation d’espèces nuisibles et parasites**. Des blattes découvertes dans les premiers jours ? La dépense lui revient en principe. Gardez une trace écrite, photos à l’appui, et envoyez-la vite.',
-      'Une infestation née en cours de bail et cantonnée à votre appartement reste le plus souvent à vos frais. Mais dès qu’elle s’étend à plusieurs logements, aux caves, aux gaines ou au local à poubelles, l’initiative passe au **bailleur** ou au **syndic**, à l’échelle du bâtiment. La désinsectisation des parties communes compte parmi les **charges récupérables** auprès des locataires, rappelle service-public.fr.',
-      'Propriétaire d’un pavillon aux Perroquets ou près du bois Saint-Martin ? La dépense est la vôtre, mais le problème reste souvent limité à une ou deux pièces, ce qui garde le devis raisonnable. Dans une copropriété, prévenez le syndic dès que plusieurs voisins sont concernés : une seule intervention coordonnée vaut mieux que plusieurs traitements dispersés.',
+      'Une infestation née en cours de bail et cantonnée à votre appartement reste en général à vos frais. Mais dès qu’elle s’étend à plusieurs logements, aux caves, aux gaines ou au local à poubelles, l’initiative passe au **bailleur** ou au **syndic**, à l’échelle du bâtiment. La désinsectisation des parties communes compte parmi les **charges récupérables** auprès des locataires, rappelle service-public.fr.',
+      'Propriétaire d’un pavillon aux Perroquets ou près du bois Saint-Martin ? La dépense est la vôtre, mais si le problème est pris tôt et limité à une ou deux pièces, le devis s’en ressent. Dans une copropriété, prévenez le syndic dès que plusieurs voisins sont concernés : une seule intervention coordonnée vaut mieux que plusieurs traitements dispersés.',
     ],
   },
   faq: [
     { q: 'Que coûte la désinsectisation d’un logement à Villiers-sur-Marne ?', a: 'Un T1 ou un T2 démarre à **120 € TTC**. Maison avec sous-sol, grand appartement ou boutique : le montant se calcule au cas par cas, gratuitement, à partir de vos photos ou d’un appel ([nos tarifs](/tarifs/cafards)).' },
     { q: 'Je vis aux Hautes-Noues : pourquoi mes voisins ont-ils aussi des cafards ?', a: 'Un immeuble empile les cuisines autour des mêmes chutes d’eaux usées et des mêmes gaines techniques, et les blattes circulent derrière les coffrages. Traitez votre appartement, rebouchez les passages sous l’évier, puis prévenez le bailleur pour qu’il intervienne sur toute la cage d’escalier.' },
-    { q: 'Ma maison est fissurée à cause de la marne : est-ce que les cafards entrent par là ?', a: 'C’est possible. Le sous-sol de marne de Villiers fait bouger les constructions et ouvre des fentes dans les dallages et autour des tuyaux. La blatte orientale, qui vit dans les réseaux et les caves, les emprunte volontiers. Nous repérons ces passages pendant l’inspection et vous indiquons lesquels reboucher.' },
+    { q: 'Ma maison est fissurée à cause de la marne : est-ce que les cafards entrent par là ?', a: 'C’est possible. Le sous-sol de marne de Villiers peut faire bouger les constructions et ouvrir des fentes dans les dallages et autour des tuyaux. La blatte orientale, qui vit dans les réseaux et les caves, peut les emprunter. Nous repérons ces passages pendant l’inspection et vous indiquons lesquels reboucher.' },
     { q: 'L’ancien ru de la Lande, devenu égout, attire-t-il les cafards ?', a: 'Les égouts sont l’habitat de prédilection de la blatte orientale, et le ru de la Lande est aujourd’hui canalisé sous la voie ferrée. Cela ne signifie pas que tout le quartier de la gare est infesté, mais un siphon qui sèche ou un regard mal fermé suffit à laisser passer quelques individus. Remettez de l’eau régulièrement dans les évacuations rarement sollicitées.' },
-    { q: 'Intervenez-vous dans les pavillons des Perroquets et du Bois de Gaumont ?', a: 'Oui. Ces maisons des années 1930 ont souvent cave, vide sanitaire et canalisations anciennes. Nous y traitons surtout la blatte orientale au sous-sol, et parfois la blatte germanique dans une cuisine. Le prix dépend du nombre de pièces à traiter et se fixe sur devis.' },
+    { q: 'Intervenez-vous dans les pavillons des Perroquets et du Bois de Gaumont ?', a: 'Oui. Dans ces maisons des années 1930, nous contrôlons la cave, le vide sanitaire et les canalisations anciennes. Nous y cherchons la blatte orientale au sous-sol, et la blatte germanique dans la cuisine. Le prix dépend du nombre de pièces à traiter et se fixe sur devis.' },
     { q: 'Le chantier de la ligne 15 peut-il faire venir des cafards chez moi ?', a: 'Nous n’avons aucune donnée qui le démontre. Ce qui est sûr, c’est que les blattes orientales vivent dans les réseaux souterrains, et que tout ce qui ouvre un passage vers un rez-de-chaussée (siphon sec, regard descellé) leur facilite l’accès. Si vous en voyez près du secteur de la gare, montrez-nous l’insecte en photo.' },
     { q: 'Traitez-vous les commerces des Boutareines, des Portes de Villiers et du Centre ?', a: 'Oui. Calendrier calé sur vos horaires, venue avant ou après l’ouverture, registre tenu à chaque passage et attestation remise : le règlement (CE) n° 852/2004 oblige tout exploitant alimentaire à organiser la lutte contre les nuisibles ([plan de lutte en restaurant](/blog/restaurant-plan-lutte-nuisibles)).' },
     { q: 'J’ai des cafards dans mon garage près du bois Saint-Martin : est-ce que ça vient de la forêt ?', a: 'Très peu probable. La blatte germanique ne vit pas en forêt, seulement dans les bâtiments chauffés. Un garage avec chaudière, cartons et réserves de nourriture lui suffit. Il faut traiter le garage et la cuisine en même temps, et ranger les denrées dans des contenants fermés.' },
@@ -165,7 +165,7 @@ const fiche: RefontePun = {
       ],
     },
     barometre: 'Taille des blattes, nombre d’œufs, délai d’action du gel : ces chiffres proviennent d’universités et de textes officiels. Le détail figure sur notre page consacrée aux [blattes en Île-de-France](/services/cafards-blattes) et dans l’article [cafards en appartement : causes et solutions](/blog/cafards-appartement-causes-solutions).',
-    interventionNote: 'Un insecte vous intrigue sans ressembler tout à fait aux photos ? Comparez-le aux [insectes souvent confondus avec les cafards](/blog/insectes-qui-ressemblent-aux-cafards) avant de nous l’envoyer.',
+    interventionNote: 'Un insecte vous intrigue sans ressembler tout à fait aux photos ? Comparez-le aux [insectes que l’on confond avec les cafards](/blog/insectes-qui-ressemblent-aux-cafards) avant de nous l’envoyer.',
     methodes: {
       titre: 'Gel, pulvérisation, vapeur : quel traitement des cafards à Villiers-sur-Marne ?',
       intro: 'Une cuisine des Hautes-Noues, une cave du Bois de Gaumont et une réserve de commerce ne demandent pas la même réponse. Sur place, le technicien explique ce qu’il compte faire, et pourquoi.',

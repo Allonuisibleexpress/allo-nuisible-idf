@@ -6,12 +6,12 @@ import { geo, wiki, photoVille, PH_GERMANIQUE, PH_ORIENTALE, PH_OOTHEQUE, PH_JEU
 const GEO = geo('94077', 'Villeneuve-le-Roi')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
-  accroche: 'Du plateau de l’aéroport aux berges de la Seine, Villeneuve-le-Roi est d’abord une ville de maisons : sous-sols, caves du Haut-Pays, vides sanitaires des lotissements. Ici, le gros cafard noir des canalisations est aussi fréquent que le petit cafard blond des cuisines. Une photo suffit pour savoir lequel vous héberge ; le traitement vise ensuite son abri exact.',
+  maj: '2026-12-23',
+  accroche: 'Du plateau de l’aéroport aux berges de la Seine, Villeneuve-le-Roi est d’abord une ville de maisons : sous-sols, caves du Haut-Pays, vides sanitaires des lotissements. Ici, il faut penser au gros cafard noir des canalisations comme au petit cafard blond des cuisines. Une photo suffit pour savoir lequel vous héberge ; le traitement vise ensuite son abri exact.',
   societe: {
     titre: 'Société de désinsectisation à Villeneuve-le-Roi (94290) : des cafards de pavillon plus que de tour',
     paras: [
-      'D’après Wikipédia, Villeneuve-le-Roi s’étire **à flanc de coteau**, du plateau où se trouve l’**aéroport d’Orly**, à l’ouest, jusqu’à la **Seine**, en contrebas à l’est. La commune compte **21 000 habitants** sur **8,44 km²** (Insee) et se distingue de ses voisines par un **fort taux de logements pavillonnaires**. Pour qui cherche des blattes, ce paysage compte : une maison a un sous-sol, une chaudière, un cellier, des évacuations qui plongent vers le réseau, autant de recoins qu’un appartement n’a pas.',
+      'D’après Wikipédia, Villeneuve-le-Roi s’étire **à flanc de coteau**, du plateau où se trouve l’**aéroport d’Orly**, à l’ouest, jusqu’à la **Seine**, en contrebas à l’est. La commune compte **21 000 habitants** sur **8,44 km²** (Insee) et se distingue de ses voisines par un **fort taux de logements pavillonnaires**. Pour qui cherche des blattes, ce paysage compte : une maison a un sous-sol, une chaudière, un cellier, des évacuations qui plongent vers le réseau, des recoins qu’un appartement n’a pas.',
       'Deux insectes se partagent donc les maisons villeneuvoises. Le plus petit, la **blatte germanique**, ne quitte guère les pièces chauffées : cuisine, buanderie, salle de bains, en pavillon comme dans les copropriétés récentes du bas de la ville. La **blatte orientale**, grosse et sombre, préfère le **frais humide** des caves, des regards et des siphons. Avant le moindre produit, notre **société de désinsectisation** établit laquelle des deux vous avez : l’une se combat dans la cuisine, l’autre au sous-sol.',
       'Nos techniciens partent de **Saint-Maurice** et rejoignent Villeneuve-le-Roi tous les jours, soirs et week-ends compris. Dans la commune, nous intervenons aussi pour d’autres nuisibles : [souris à Villeneuve-le-Roi](/souris/villeneuve-le-roi), [punaises de lit à Villeneuve-le-Roi](/punaises-de-lit/villeneuve-le-roi), [fourmis à Villeneuve-le-Roi](/fourmis/villeneuve-le-roi), [puces à Villeneuve-le-Roi](/puces/villeneuve-le-roi) et [dératisation à Villeneuve-le-Roi](/deratisation/villeneuve-le-roi).',
     ],
@@ -48,7 +48,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Le Haut-Pays, l’ancien village',
-        texte: 'Le **Haut-Pays** garde, selon Wikipédia, de nombreuses maisons du village agricole qu’était autrefois Villeneuve-le-Roi, autour de l’église Saint-Pierre-Saint-Paul. Dans une maison ancienne, il faut souvent compter avec une **cave**, des canalisations remaniées au fil des générations et des passages de tuyaux mal rebouchés. C’est le terrain idéal de la blatte orientale, qui peut vivre longtemps au sous-sol sans que personne ne la voie à l’étage.',
+        texte: 'Le **Haut-Pays** garde, selon Wikipédia, bon nombre de maisons du village agricole qu’était autrefois Villeneuve-le-Roi, autour de l’église Saint-Pierre-Saint-Paul. Dans une maison ancienne, nous demandons s’il y a une **cave**, si les canalisations ont été remaniées et si les passages de tuyaux sont bien rebouchés. Une cave humide est le terrain idéal de la blatte orientale, qui peut vivre longtemps au sous-sol sans que personne ne la voie à l’étage.',
         photo: photoVille('villeneuve-le-roi', 'lavoir-haut-pays.jpg', 'Le lavoir du Haut-Pays à Villeneuve-le-Roi, toiture de tuiles sur poteaux de bois et bassin de pierre', 'Le **lavoir du Haut-Pays** : sous les vieilles maisons du village, les caves peuvent héberger la blatte orientale.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Lavoir_Haut_Pays_-_Villeneuve-le-Roi_(FR94)_-_2022-06-05_-_1.jpg'),
       },
     ],
@@ -69,11 +69,11 @@ const fiche: RefontePun = {
       },
       {
         nom: 'L’oothèque, la capsule des œufs',
-        texte: 'Brune, allongée comme un grain de riz gonflé. Celle de la blatte germanique, longue d’**environ 6 mm**, abrite **une trentaine d’œufs**, et la mère la transporte jusqu’à peu avant l’éclosion, au bout d’un mois environ. L’orientale abandonne la sienne (**12 à 18 œufs**) à proximité de quoi manger, souvent dans un recoin de cave. Voir le détail : [reconnaître une oothèque](/blog/oeufs-de-cafards-ootheques-reconnaitre).',
+        texte: 'Brune, allongée comme un grain de riz gonflé. Celle de la blatte germanique, longue d’**environ 6 mm**, abrite **une trentaine d’œufs**, et la mère la transporte jusqu’à peu avant l’éclosion, au bout d’un mois environ. L’orientale abandonne la sienne (**12 à 18 œufs**) à proximité de quoi manger, par exemple dans un recoin de cave. Voir le détail : [reconnaître une oothèque](/blog/oeufs-de-cafards-ootheques-reconnaitre).',
         photo: { ...PH_OOTHEQUE, legende: 'Une mère **blatte germanique** transporte son **oothèque**, pleine d’une trentaine d’œufs.' },
       },
       {
-        nom: 'Les jeunes, que l’on prend souvent pour autre chose',
+        nom: 'Les jeunes, que l’on prend facilement pour autre chose',
         texte: 'À l’éclosion, une jeune blatte germanique ne dépasse pas **3 mm** environ ; elle est **foncée**, **dépourvue d’ailes**, et passe facilement pour une fourmi ou une punaise. Si vous voyez des petits de tailles différentes, la colonie se reproduit chez vous depuis plusieurs semaines : c’est le moment de faire appel à un professionnel ([bébé cafard : le reconnaître](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: 'Des **nymphes de blatte germanique**, foncées et sans ailes : le signe d’une colonie qui se reproduit.' },
       },
@@ -82,10 +82,10 @@ const fiche: RefontePun = {
   local: {
     titre: 'Villeneuve-le-Roi au quotidien : caves, chaudières, Seine et cartons',
     paras: [
-      'Dans une maison, il y a souvent deux climats. Le **sous-sol non chauffé** reste frais l’hiver, d’autant que Météo-France range la commune dans une zone à **hiver froid**, selon Wikipédia. La blatte germanique s’y développe mal : sous **15 °C**, ses jeunes n’arrivent plus à l’âge adulte (université Rutgers). Elle se replie donc vers la **chaufferie**, la buanderie ou la cuisine. La blatte orientale supporte bien mieux la fraîcheur, ce qui explique qu’on la trouve encore dans la cave en plein mois de janvier.',
+      'Une maison peut réunir deux climats. Un **sous-sol non chauffé** reste frais l’hiver, d’autant que Météo-France range la commune dans une zone à **hiver froid**, selon Wikipédia. La blatte germanique s’y développe mal : sous **15 °C**, ses jeunes n’arrivent plus à l’âge adulte (université Rutgers). Elle se replie donc vers la **chaufferie**, la buanderie ou la cuisine. La blatte orientale supporte bien mieux la fraîcheur, ce qui explique qu’on la trouve encore dans la cave en plein mois de janvier.',
       'Les **canalisations** sont le point faible des pavillons anciens. Une salle d’eau du sous-sol qui ne sert qu’aux invités, un lavabo de garage, une bonde de sol jamais arrosée : l’eau du siphon s’évapore, et le passage vers le réseau s’ouvre. Verser un verre d’eau, une fois par semaine, dans ces évacuations oubliées est le geste de prévention le plus simple à Villeneuve-le-Roi ([cafards et canalisations](/blog/cafards-salle-de-bain-canalisations)).',
       'Les maisons se vendent, se rénovent, se vident : successions, travaux, déménagements. Les blattes germaniques voyagent dans les **cartons**, les meubles de cuisine démontés et l’**électroménager d’occasion**. Avant de descendre au sous-sol un congélateur récupéré, inspectez la grille du moteur à la lampe. Et ne stockez pas les cartons vides dans la cave : ils gardent l’humidité et servent d’abri.',
-      'Enfin, la ville vit avec ses grands axes, la gare et la proximité de l’aéroport, et ses commerces sont livrés tous les jours. Les cafards ne s’accrochent pas aux vêtements comme les punaises de lit ; ils arrivent avec la **marchandise** et les **emballages**. Pour un restaurant ou une boulangerie, ouvrir les colis hors de la cuisine et jeter les cartons aussitôt limite beaucoup les entrées.',
+      'Enfin, la ville vit avec ses grands axes, la gare et la proximité de l’aéroport, et ses commerces sont livrés tous les jours. Les cafards ne s’accrochent pas aux vêtements comme les punaises de lit ; ils arrivent avec la **marchandise** et les **emballages**. Pour un restaurant ou une boulangerie, ouvrir les colis hors de la cuisine et jeter les cartons aussitôt limite nettement les entrées.',
     ],
   },
   intervention: {
@@ -98,12 +98,12 @@ const fiche: RefontePun = {
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Villeneuve-le-Roi (94290) : situations fréquentes',
+    titre: 'Exterminateur de cafards à Villeneuve-le-Roi (94290) : cinq exemples types',
     cas: [
-      { t: 'Le gros cafard noir au pied de l’escalier de cave', x: 'Lent, luisant, plus de 2 cm : c’est une **blatte orientale**. Elle vient du sous-sol, souvent d’un **regard** ou d’une évacuation de cave. Le traitement porte sur la cave et les pièces humides ; nous vous montrons ensuite quels siphons remettre en eau et quels jours autour des tuyaux reboucher ([cafard noir dans la maison](/blog/cafard-noir-maison)).' },
+      { t: 'Le gros cafard noir au pied de l’escalier de cave', x: 'Lent, luisant, plus de 2 cm : c’est une **blatte orientale**. Nous cherchons son point de départ au sous-sol, à commencer par le **regard** et l’évacuation de cave. Le traitement porte sur la cave et les pièces humides ; nous vous montrons ensuite quels siphons remettre en eau et quels jours autour des tuyaux reboucher ([cafard noir dans la maison](/blog/cafard-noir-maison)).' },
       { t: 'Les petits cafards blonds derrière la chaudière', x: 'Une chaudière murale dans la cuisine ou la buanderie offre chaleur et abri. La blatte germanique s’y installe en colonie, et sort la nuit vers l’évier. Nous posons le gel autour de la chaudière, de l’arrière des meubles et de l’électroménager, sans toucher à l’appareil lui-même.' },
       { t: 'L’appartement neuf du bas de la ville', x: 'Neuf ne veut pas dire protégé : **gaines** et fourreaux de tuyaux font communiquer les logements. Votre appartement est traité, les points d’entrée relevés, et un constat écrit vous permet d’alerter le syndic pour que les logements voisins soient vérifiés.' },
-      { t: 'La boulangerie ou le snack du centre', x: 'Fours, plonge, chambre froide : une cuisine professionnelle ne refroidit jamais vraiment. Nous passons quand la boutique est fermée et tenons le registre des interventions. Un texte européen de 2004 sur l’hygiène alimentaire exige de tout exploitant des procédures écrites de lutte contre les nuisibles ([plan de lutte en restaurant](/blog/restaurant-plan-lutte-nuisibles)).' },
+      { t: 'La boulangerie ou le snack du centre', x: 'Fours, plonge, chambre froide : une cuisine professionnelle ne refroidit jamais vraiment. Nous passons quand la boutique est fermée et tenons le registre des interventions. Un texte européen de 2004 sur l’hygiène alimentaire oblige les exploitants à tenir des procédures écrites de lutte contre les nuisibles ([plan de lutte en restaurant](/blog/restaurant-plan-lutte-nuisibles)).' },
       { t: 'La maison achetée ou louée avec ses cafards', x: 'Les blattes apparaissent dans les jours qui suivent l’emménagement : elles étaient là avant vous. Locataire, photographiez-les, datez les clichés et prévenez le bailleur par courrier : la loi l’oblige à louer un logement débarrassé de ces insectes. Le document que nous remettons après le passage renforce votre dossier ([cafards en appartement, causes et solutions](/blog/cafards-appartement-causes-solutions)).' },
     ],
   },
@@ -118,7 +118,7 @@ const fiche: RefontePun = {
   faq: [
     { q: 'Quel est le prix d’un traitement contre les cafards à Villeneuve-le-Roi ?', a: 'Un T1 ou un T2 se traite **dès 120 € TTC**. Maison avec sous-sol, commerce ou colonie ancienne : devis gratuit, chiffré sur photo ou au téléphone, donc connu avant que nous venions ([tarifs cafards](/tarifs/cafards)).' },
     { q: 'J’habite un pavillon : pourquoi ai-je des cafards alors que je n’ai pas de voisins collés ?', a: 'Parce que dans une maison, les blattes viennent rarement du voisin. Elles arrivent par les **canalisations** (blatte orientale) ou avec des **cartons et appareils** (blatte germanique), puis s’installent au chaud dans la cuisine, la chaufferie ou la buanderie. Le traitement se fait donc chez vous, sans dépendre d’une action collective.' },
-    { q: 'Je vis dans le Haut-Pays, dans une maison ancienne avec cave : que dois-je surveiller ?', a: 'La cave et tout ce qui la relie au réseau : regard, évacuation de sol, passage de tuyaux dans le mur. Les maisons de l’ancien village ont souvent des canalisations modifiées au fil du temps, avec des jours mal rebouchés. C’est l’entrée classique de la **blatte orientale**, qui remonte ensuite vers la salle d’eau ou la cuisine.' },
+    { q: 'Je vis dans le Haut-Pays, dans une maison ancienne avec cave : que dois-je surveiller ?', a: 'La cave et tout ce qui la relie au réseau : regard, évacuation de sol, passage de tuyaux dans le mur. Si des canalisations ont été modifiées au fil du temps, regardez s’il reste des jours mal rebouchés. C’est une entrée classique de la **blatte orientale**, qui remonte ensuite vers la salle d’eau ou la cuisine.' },
     { q: 'Les maisons près de la Seine ont-elles plus de cafards ?', a: 'Elles n’ont pas plus de blattes germaniques, qui dépendent du chauffage et de la nourriture dans la maison. En revanche, un sous-sol humide convient mieux à la **blatte orientale**. Près des darses et de la promenade, nous vérifions donc en priorité les soupiraux, les regards et les évacuations de cave.' },
     { q: 'Les gros cafards noirs dans ma cave montent-ils dans les étages ?', a: 'Oui, la blatte orientale finit par explorer le rez-de-chaussée, surtout la nuit, et se montre dans la buanderie, les toilettes ou la cuisine. Elle reste toutefois attachée aux endroits frais et humides. Traiter uniquement la cuisine ne suffit pas : il faut agir sur la cave et ses accès au réseau.' },
     { q: 'J’ai acheté un appartement neuf dans le bas de la ville et des cafards y circulent déjà : d’où viennent-ils ?', a: 'Un immeuble récent a des **gaines techniques** qui relient les logements, et les blattes s’y déplacent d’un appartement à l’autre. Elles peuvent aussi arriver avec un déménagement. Nous traitons votre logement et notons les passages ; si plusieurs copropriétaires sont touchés, le syndic doit organiser un traitement d’ensemble.' },
@@ -209,7 +209,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Cafards revenus après traitement à Villeneuve-le-Roi : notre garantie',
       paras: [
-        'Si des blattes réapparaissent, nous cherchons la cause avant de retraiter. Dans un pavillon, c’est souvent une **évacuation restée sèche**, une cave non traitée ou un appareil rapporté après le passage ; en copropriété, une **gaine** partagée avec un logement voisin infesté.',
+        'Si des blattes réapparaissent, nous cherchons la cause avant de retraiter. Dans un pavillon, nous vérifions s’il y a une **évacuation restée sèche**, une cave non traitée ou un appareil rapporté après le passage ; en copropriété, une **gaine** partagée avec un logement voisin infesté.',
         'Douze mois durant, un retour des blattes dans les pièces couvertes déclenche une nouvelle visite et un nouveau traitement. Quand la source est dans les parties communes, le compte rendu écrit sert d’appui pour obtenir du syndic une action sur tout l’immeuble.',
       ],
     },
