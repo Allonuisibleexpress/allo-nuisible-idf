@@ -7,7 +7,7 @@ const GEO = geo('94038', 'L’Haÿ-les-Roses')
 const WIKI = wiki('L’Haÿ-les-Roses', 'Bièvre, quartiers, logement, géothermie, transports')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Grandes résidences du Jardin Parisien et de la Vallée-aux-Renards, maisons du fond de vallée au-dessus de la Bièvre enterrée, pavillons et maisons jumelées, quartier du métro 14 en pleine transformation : à L’Haÿ-les-Roses, chaque secteur a ses cafards. Nous identifions la blatte et son nid avant de choisir le traitement.',
   societe: {
     titre: 'Société de désinsectisation à L’Haÿ-les-Roses (94240) : entre vallée de la Bièvre et plateau',
@@ -18,10 +18,10 @@ const fiche: RefontePun = {
     ],
   },
   chiffres: [
-    { valeur: '71,7 %', texte: 'des logements de L’Haÿ-les-Roses sont des appartements (d’après Wikipédia, 2021). Autant de cuisines reliées par des colonnes et des gaines communes, le terrain favori de la blatte germanique.', source: WIKI },
+    { valeur: '71,7 %', texte: 'des logements de L’Haÿ-les-Roses sont des appartements (d’après Wikipédia, 2021). Dans ces immeubles, colonnes et gaines communes relient les cuisines entre elles : le terrain favori de la blatte germanique.', source: WIKI },
     { valeur: 'Depuis 1985', texte: 'L’Haÿ-les-Roses partage avec Chevilly-Larue et Villejuif un vaste réseau de chaleur géothermique (d’après Wikipédia). Dans les logements raccordés, la chaleur reste régulière tout l’hiver, et les blattes en profitent aussi.', source: WIKI },
     { valeur: '8 006 hab/km²', texte: 'à L’Haÿ-les-Roses (31 188 habitants sur 3,90 km²) : une densité de grand centre urbain, où une infestation passe facilement d’un logement à ses voisins.', source: GEO },
-    { valeur: '6 mm', texte: 'à peu près : la longueur de l’étui d’œufs (oothèque) d’une blatte germanique. Il protège une trentaine de futurs cafards, transportés par la mère jusqu’à l’éclosion, hors d’atteinte de la plupart des insecticides (université de Californie).', source: UC_IPM },
+    { valeur: '6 mm', texte: 'à peu près : la longueur de l’étui d’œufs (oothèque) d’une blatte germanique. Il protège une trentaine de futurs cafards, transportés par la mère jusqu’à l’éclosion, largement à l’abri des insecticides tant que la coque reste fermée (université de Californie).', source: UC_IPM },
   ],
   quartiers: {
     titre: 'Cafards à L’Haÿ-les-Roses : de la Bièvre au métro 14, quartier par quartier',
@@ -34,7 +34,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Le Centre et la rue des Tournelles',
-        texte: 'Le village s’est développé à partir de la **rue des Tournelles**, la plus ancienne de la commune ; du château de la Tournelle ne subsiste qu’un pigeonnier. Dans ce centre ancien, autour de l’**église Saint-Léonard**, demeurent des immeubles de rapport et des maisons anciennes, aux canalisations souvent remaniées. Dans ce bâti, les blattes empruntent les **conduits** et les **cloisons creuses** d’un logement à l’autre ; les commerces du centre, eux, reçoivent des livraisons où la blatte germanique voyage volontiers.',
+        texte: 'Le village s’est développé à partir de la **rue des Tournelles**, la plus ancienne de la commune ; du château de la Tournelle ne subsiste qu’un pigeonnier. Dans ce centre ancien, autour de l’**église Saint-Léonard**, demeurent des immeubles de rapport et des maisons anciennes, dont nous vérifions les canalisations et leurs anciens tracés. Dans ce bâti, les blattes empruntent les **conduits** et les **cloisons creuses** d’un logement à l’autre ; les commerces du centre, eux, reçoivent des livraisons dans lesquelles la blatte germanique peut voyager.',
         photo: photoVille('l-hay-les-roses', 'pigeonnier.jpg', 'Le pigeonnier des Tournelles à L’Haÿ-les-Roses', 'Le **pigeonnier des Tournelles**, dans le vieux centre : dans le bâti ancien, les cafards suivent conduits et cloisons creuses.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Pigeonnier_Tournelles_-_L%27Ha%C3%BF-les-Roses_(FR94)_-_2026-10-24_-_1.jpg'),
       },
       {
@@ -44,19 +44,19 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Autour de la station du métro 14',
-        texte: 'Avec l’arrivée de la **ligne 14** à la station L’Haÿ-les-Roses, le quartier se transforme. Une ville mieux desservie, ce sont aussi des arrivées et des départs, donc des **déménagements** : cartons, meubles de cuisine démontés, électroménager acheté d’occasion, autant de moyens de transport pour la blatte germanique. Un immeuble neuf n’est pas à l’abri : une seule colonie apportée dans un carton peut s’y installer, dans des gaines encore propres et bien chauffées.',
+        texte: 'Avec l’arrivée de la **ligne 14** à la station L’Haÿ-les-Roses, le quartier se transforme. Une ville mieux desservie, ce sont aussi des arrivées et des départs, donc des **déménagements** : cartons, meubles de cuisine démontés, électroménager acheté d’occasion, bref tout ce qui sert de moyen de transport à la blatte germanique. Un immeuble neuf n’est pas à l’abri : une seule colonie apportée dans un carton peut s’y installer, dans des gaines encore propres et bien chauffées.',
         photo: photoVille('l-hay-les-roses', 'metro-ligne-14.jpg', 'L’entrée de la station L’Haÿ-les-Roses de la ligne 14', 'L’entrée de la **station de la ligne 14** : dans un quartier en mouvement, les blattes voyagent parfois dans les cartons de déménagement.', 'Matgrt', 'CC BY 4.0', 'https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_L%27Ha%C3%BF-les-Roses_(ligne_14).jpg'),
       },
       {
         nom: 'Les rues de pavillons et de maisons jumelées',
-        texte: 'Un quart des logements de la ville sont des maisons : maisons jumelées d’origine ouvrière, comme avenue du Général-Leclerc, maisons de maître, pavillons avec jardin. Les cafards y sont plus rares qu’en résidence, mais quand ils s’installent, c’est souvent par un **sous-sol** humide, un **siphon** sec ou un appareil ramené d’ailleurs. Une maison se traite du bas vers le haut : cave, buanderie, cuisine, salles d’eau, sans oublier les dépendances.',
+        texte: 'Un quart des logements de la ville sont des maisons : maisons jumelées d’origine ouvrière, comme avenue du Général-Leclerc, maisons de maître, pavillons avec jardin. Aucune colonne commune n’y relie les cuisines entre voisins, mais les cafards peuvent entrer par un **sous-sol** humide, un **siphon** sec ou un appareil ramené d’ailleurs. Une maison se traite du bas vers le haut : cave, buanderie, cuisine, salles d’eau, sans oublier les dépendances.',
         photo: photoVille('l-hay-les-roses', 'maison-avenue-general-leclerc.jpg', 'Une maison jumelée au toit de tuiles, avec cheminées en brique et auvents tuilés, avenue du Général-Leclerc à L’Haÿ-les-Roses', 'Une maison jumelée de l’**avenue du Général-Leclerc** : en pavillon, l’inspection commence par la cave et les siphons.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Maison_2_Avenue_G%C3%A9n%C3%A9ral_Leclerc_-_L%27Ha%C3%BF-les-Roses_(FR94)_-_2026-10-24_-_1.jpg'),
       },
     ],
   },
   especes: {
     titre: 'À L’Haÿ-les-Roses, quelle blatte se cache chez vous ? 4 photos pour le savoir',
-    intro: 'On ne traite pas une blatte de cuisine comme une blatte de cave. Dans un appartement de la Vallée-aux-Renards ou de Lallier, on tombe presque toujours sur la petite espèce couleur caramel ; dans une maison du fond de vallée, l’insecte sombre et massif des égouts gagne du terrain. Ces quatre images aident à faire le tri, et une photo transmise par WhatsApp permet de lever le doute sans frais.',
+    intro: 'On ne traite pas une blatte de cuisine comme une blatte de cave. Dans un appartement de la Vallée-aux-Renards ou de Lallier, on cherche d’abord la petite espèce couleur caramel ; dans une maison du fond de vallée, on pense aussi à l’insecte sombre et massif des égouts. Ces quatre images aident à faire le tri, et une photo transmise par WhatsApp permet de lever le doute sans frais.',
     items: [
       {
         nom: 'La blatte germanique, l’hôte des résidences',
@@ -65,7 +65,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'La blatte orientale, l’habitante des caves',
-        texte: 'Nettement plus grande (**18 à 29 mm**), sombre jusqu’au noir et brillante, elle se traîne plus qu’elle ne court, et ses ailes ne lui permettent pas de voler. Son milieu : les **sous-sols**, les **réseaux d’égout** et les **conduites d’évacuation**. Elle pénètre chez vous par en dessous, via un siphon desséché, une grille de regard ou un tuyau mal jointoyé. Dans les maisons du fond de vallée, au-dessus des réseaux anciens, elle est plus fréquente qu’en étage.',
+        texte: 'Nettement plus grande (**18 à 29 mm**), sombre jusqu’au noir et brillante, elle se traîne plus qu’elle ne court, et ses ailes ne lui permettent pas de voler. Son milieu : les **sous-sols**, les **réseaux d’égout** et les **conduites d’évacuation**. Elle pénètre chez vous par en dessous, via un siphon desséché, une grille de regard ou un tuyau mal jointoyé. Dans les maisons du fond de vallée, au-dessus des réseaux anciens, elle a bien moins de chemin à faire que pour atteindre un étage.',
         photo: { ...PH_ORIENTALE, legende: 'Un groupe de **blattes orientales** : les adultes sont noirs, les jeunes tirent sur le brun-rouge.' },
       },
       {
@@ -75,7 +75,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les jeunes blattes',
-        texte: 'À la sortie de l’oothèque, elles mesurent **environ 3 mm**, sont **noirâtres** et **sans ailes**, si bien que beaucoup d’habitants les confondent avec des fourmis ou des punaises. Elles muent plusieurs fois avant l’âge adulte. Si vous en voyez de plusieurs tailles, plusieurs générations vivent déjà ensemble : le moment est venu d’agir ([bébé cafard : le reconnaître](/blog/bebe-cafard-reconnaitre)).',
+        texte: 'À la sortie de l’oothèque, elles mesurent **environ 3 mm**, sont **noirâtres** et **sans ailes**, si bien qu’un œil non averti les confond avec des fourmis ou des punaises. Elles muent plusieurs fois avant l’âge adulte. Si vous en voyez de plusieurs tailles, plusieurs générations vivent déjà ensemble : le moment est venu d’agir ([bébé cafard : le reconnaître](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: 'De **jeunes blattes germaniques** : noirâtres, sans ailes, quelques millimètres.' },
       },
     ],
@@ -84,8 +84,8 @@ const fiche: RefontePun = {
     titre: 'L’Haÿ-les-Roses en pratique : géothermie, Bièvre et déménagements',
     paras: [
       'Depuis 1985, L’Haÿ-les-Roses, Chevilly-Larue et Villejuif sont reliées par un **réseau de chaleur géothermique**, présenté par Wikipédia comme le plus grand d’Europe en 2015, qui puise une eau chaude très profonde. Pour les habitants, c’est un chauffage régulier ; pour la blatte germanique, c’est un climat idéal. Elle ralentit fortement sous **15 °C** (université Rutgers, voir notre [cycle de vie du cafard](/blog/cycle-de-vie-cafard)) : dans un immeuble tiède de novembre à mars, rien ne freine sa reproduction.',
-      'La **Bièvre** a longtemps été enterrée sur une grande partie de sa traversée de la ville, et une partie l’est encore, sous des jardins et sous l’avenue Victor-Hugo. Les quartiers du fond de vallée gardent un sous-sol plus humide et des réseaux d’évacuation anciens, plusieurs fois repris. C’est là que la **blatte orientale** trouve ses passages : siphon de sol oublié dans une cave, canalisation fissurée, grille de regard descellée. Un seau d’eau dans les siphons chaque semaine et un joint autour des tuyaux ferment déjà beaucoup de portes.',
-      'Les résidences des quartiers du **Jardin Parisien**, de la **Vallée-aux-Renards** ou de **Lallier-Bicêtre** partagent souvent des **vide-ordures** et des locaux à poubelles entre de nombreux logements. Un conduit mal entretenu, tiède et rempli de restes alimentaires devient vite un réservoir de blattes, qui remontent ensuite par les gaines. Fermer ses sacs, ne rien jeter en vrac et signaler tout local sale au gestionnaire sont les meilleurs gestes de prévention.',
+      'La **Bièvre** a longtemps été enterrée sur une grande partie de sa traversée de la ville, et une partie l’est encore, sous des jardins et sous l’avenue Victor-Hugo. Les quartiers du fond de vallée gardent un sous-sol plus humide et des réseaux d’évacuation anciens, plusieurs fois repris. C’est là que la **blatte orientale** trouve ses passages : siphon de sol oublié dans une cave, canalisation fissurée, grille de regard descellée. Un seau d’eau dans les siphons chaque semaine et un joint autour des tuyaux ferment déjà ces trois portes.',
+      'Les résidences des quartiers du **Jardin Parisien**, de la **Vallée-aux-Renards** ou de **Lallier-Bicêtre** ont des parties communes à surveiller : locaux à poubelles et, quand il en reste, **vide-ordures**. Un conduit mal entretenu, tiède et rempli de restes alimentaires devient vite un réservoir de blattes, qui remontent ensuite par les gaines. Fermer ses sacs, ne rien jeter en vrac et signaler tout local sale au gestionnaire sont les meilleurs gestes de prévention.',
       'Enfin, la ville bouge : **métro 14**, tramway T7 à la station Domaine Chérioux tout près de la limite communale, huit lignes de bus, A6 et ex-nationale 20. Les cafards ne voyagent pas sur les personnes, mais dans les **cartons**, les **meubles de cuisine** et l’**électroménager d’occasion**. Avant de brancher un appareil récupéré, examinez à la lampe sa grille arrière et son moteur ; videz et sortez les cartons dès votre arrivée.',
     ],
   },
@@ -99,25 +99,25 @@ const fiche: RefontePun = {
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à L’Haÿ-les-Roses (94240) : les situations que nous rencontrons',
+    titre: 'Exterminateur de cafards à L’Haÿ-les-Roses (94240) : cinq situations types',
     cas: [
-      { t: 'L’appartement d’une grande résidence', x: 'Des blattes autour de l’évier, puis dans la salle de bains, malgré un ménage soigné. Elles viennent de la gaine ou d’un logement voisin. Le gel posé, nous notons les trous de canalisations à reboucher dans un rapport écrit, que vous pourrez adresser au **bailleur** pour obtenir un traitement de l’escalier ou du bâtiment.' },
+      { t: 'L’appartement d’une grande résidence', x: 'Des blattes autour de l’évier, puis dans la salle de bains, malgré un ménage soigné. La gaine et les logements voisins sont les premières pistes. Le gel posé, nous notons les trous de canalisations à reboucher dans un rapport écrit, que vous pourrez adresser au **bailleur** pour obtenir un traitement de l’escalier ou du bâtiment.' },
       { t: 'Le vide-ordures infesté', x: 'Les cafards sortent près de la trappe du vide-ordures, sur le palier. Le conduit est une partie commune : c’est au gestionnaire d’organiser son nettoyage et sa désinsectisation. De notre côté, nous protégeons les logements concernés et apportons un constat écrit qui appuie la demande des locataires.' },
       { t: 'La cave d’une maison près de la Bièvre', x: 'Une grosse blatte noire, lente, trouvée le matin dans la buanderie ou au pied de l’escalier de cave : c’est une **blatte orientale** remontée des canalisations. La cave, la buanderie et les salles d’eau sont traitées, puis chaque évacuation est vérifiée pour repérer celle qui laisse passer l’insecte ([blattes et canalisations](/blog/cafards-salle-de-bain-canalisations)).' },
-      { t: 'Le nouvel arrivant près du métro 14', x: 'Des blattes apparues quelques semaines après un emménagement, souvent arrivées avec un appareil ou un carton. Si le logement est loué et que les cafards étaient là avant vous, le propriétaire doit agir ; sinon, un traitement précoce règle le problème avant que la colonie ne grandisse ([cafards en appartement : causes et solutions](/blog/cafards-appartement-causes-solutions)).' },
-      { t: 'Le restaurant ou le commerce de bouche', x: 'Fours, plonge, réserves et livraisons : une cuisine professionnelle offre chaleur, eau et nourriture en continu. Nous passons cuisine fermée, à rythme fixe, et tenons le cahier de suivi que réclame tout inspecteur : depuis le règlement (CE) 852/2004, un exploitant doit pouvoir montrer comment il tient les nuisibles à distance ([plan de lutte en restauration](/blog/restaurant-plan-lutte-nuisibles)).' },
+      { t: 'Le nouvel arrivant près du métro 14', x: 'Des blattes apparues quelques semaines après un emménagement : un appareil ou un carton a pu les apporter. Si le logement est loué et que les cafards étaient là avant vous, le propriétaire doit agir ; sinon, mieux vaut un traitement précoce, avant que la colonie ne grandisse ([cafards en appartement : causes et solutions](/blog/cafards-appartement-causes-solutions)).' },
+      { t: 'Le restaurant ou le commerce de bouche', x: 'Fours, plonge, réserves et livraisons : une cuisine professionnelle offre chaleur, eau et nourriture en continu. Nous passons cuisine fermée, à rythme fixe, et tenons le cahier de suivi utile en cas d’inspection : selon le règlement (CE) 852/2004, un professionnel de l’alimentation doit pouvoir montrer comment il tient les nuisibles à distance ([plan de lutte en restauration](/blog/restaurant-plan-lutte-nuisibles)).' },
     ],
   },
   quiPaie: {
     titre: 'Cafards à L’Haÿ-les-Roses : qui prend en charge le traitement ?',
     paras: [
       'Tout part de la loi sur les rapports locatifs de 1989 : son article 6 impose au bailleur de fournir un logement **exempt de toute infestation d’espèces nuisibles et parasites**. Des blattes constatées à l’état des lieux d’entrée, ou dans les jours qui suivent, sont donc en principe à la charge du **propriétaire**. Envoyez-lui un écrit daté, photos jointes, et gardez-en une copie.',
-      'Plus tard dans le bail, une infestation cantonnée à votre appartement et liée à son usage reste en général à vos frais. En revanche, dans les grandes résidences de la ville, les blattes viennent souvent des **parties communes** (vide-ordures, local à poubelles, caves, gaines) ou d’autres appartements : le **bailleur** ou le **syndic** doit alors organiser une désinsectisation collective, dont le coût peut être récupéré dans les **charges locatives** (service-public.fr).',
-      'Le traitement le plus efficace, et souvent le moins cher, reste celui qui couvre toute une colonne ou tout un bâtiment le même jour. Notre compte rendu, qui recense pièces traitées et accès découverts, sert souvent aux locataires à étayer une demande commune auprès du gestionnaire ([nuisibles en location : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+      'Plus tard dans le bail, une infestation cantonnée à votre appartement et liée à son usage reste en général à vos frais. En revanche, dans les grandes résidences de la ville, les blattes peuvent venir des **parties communes** (vide-ordures, local à poubelles, caves, gaines) ou d’autres appartements : le **bailleur** ou le **syndic** doit alors organiser une désinsectisation collective, dont le coût peut être récupéré dans les **charges locatives** (service-public.fr).',
+      'Quand plusieurs logements sont touchés, le traitement le plus efficace reste celui qui couvre toute une colonne ou tout un bâtiment le même jour. Notre compte rendu, qui recense pièces traitées et accès découverts, aide les locataires à étayer une demande commune auprès du gestionnaire ([nuisibles en location : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
     ],
   },
   faq: [
-    { q: 'Quel prix pour un traitement des cafards à L’Haÿ-les-Roses ?', a: 'Un studio, un T1 ou un T2 se traite **à partir de 120 € TTC**. Maison, grand appartement ou local professionnel : le montant dépend de la surface et de l’infestation, et nous le chiffrons gratuitement, sur photo ou au téléphone, avant de nous déplacer ([tarifs cafards](/tarifs/cafards)).' },
+    { q: 'Quel prix pour un traitement des cafards à L’Haÿ-les-Roses ?', a: 'Un studio, un T1 ou un T2 se traite **à partir de 120 € TTC**. Maison, grand appartement ou local professionnel : le prix dépend de la surface et de l’infestation, et nous le chiffrons gratuitement, sur photo ou au téléphone, avant de nous déplacer ([tarifs cafards](/tarifs/cafards)).' },
     { q: 'Venez-vous en urgence à L’Haÿ-les-Roses, le soir ou le week-end ?', a: 'Oui. Nos créneaux couvrent toute la semaine, dimanche et soirées inclus, sans majoration. Depuis Saint-Maurice, l’A6 nous amène vite dans la ville. Les restaurants et commerces sont traités en dehors de leurs heures d’accueil du public.' },
     { q: 'J’habite une résidence du Jardin Parisien ou de la Vallée-aux-Renards : pourquoi les cafards reviennent-ils ?', a: 'Parce que les logements d’un même bâtiment sont reliés par les **gaines**, les **colonnes** et parfois un **vide-ordures**. Si un appartement voisin ou une partie commune reste infesté, les blattes reviennent. Traitez votre logement, colmatez les passages de tuyaux et demandez au bailleur une action sur tout le bâtiment.' },
     { q: 'Le chauffage par géothermie favorise-t-il les cafards ?', a: 'Pas plus qu’un autre chauffage, mais il entretient une chaleur régulière dans les immeubles raccordés. Or la blatte germanique ne ralentit vraiment que sous 15 °C : dans un logement chauffé, elle se reproduit tout l’hiver. N’attendez donc pas le froid pour agir.' },
@@ -130,7 +130,7 @@ const fiche: RefontePun = {
     { q: 'Comment savoir si j’ai la petite ou la grosse espèce de cafard ?', a: 'Mesurez à l’œil : autour de 1,5 cm, teinte caramel et deux traits noirs près de la tête, c’est la **blatte germanique** des cuisines. De 2 à 3 cm, sombre et brillante, c’est la **blatte orientale**, qui loge plutôt au sous-sol. Notre article [petit cafard marron clair](/blog/petit-cafard-marron-clair) vous aide à trancher.' },
     { q: 'Faut-il partir de chez soi le temps de l’intervention ?', a: 'Tout dépend de la méthode. Un traitement au gel ne vous oblige pas à partir. Une pulvérisation, si : le technicien vous dira combien de temps rester dehors (en général quelques heures) et vous rappellera d’aérer en rentrant. Signalez-nous un bébé, une grossesse ou des animaux, nous adaptons le protocole.' },
     { q: 'Quand ne verrai-je plus de cafards ?', a: 'Pas en une nuit. Selon les entomologistes de l’université de Californie, un gel appât met **7 jours ou plus** à réduire nettement la population, et le résultat complet se juge sur plusieurs semaines. Croiser encore quelques blattes au début est même bon signe : elles sortent pour se nourrir de l’appât.' },
-    { q: 'Une bombe insecticide peut-elle m’aider en attendant ?', a: 'Elle aggrave souvent la situation. Le produit fait fuir les blattes plus profondément dans les cloisons ou chez les voisins, et il rend notre gel repoussant pour elles. Si une bombe ou un fumigène a déjà servi, prévenez-nous ([fumigène anti-cafard : ce qu’il faut savoir](/blog/fumigene-anti-cafard)).' },
+    { q: 'Une bombe insecticide peut-elle m’aider en attendant ?', a: 'Elle risque surtout d’aggraver la situation. Le produit fait fuir les blattes plus profondément dans les cloisons ou chez les voisins, et il rend notre gel repoussant pour elles. Si une bombe ou un fumigène a déjà servi, prévenez-nous ([fumigène anti-cafard : ce qu’il faut savoir](/blog/fumigene-anti-cafard)).' },
     { q: 'J’ai essayé un gel du supermarché sans résultat : pourquoi ?', a: 'Trois erreurs reviennent : des gouttes trop grosses, placées loin des refuges, ou voisines d’un aérosol qui les a rendues repoussantes. Il ne touche pas non plus les œufs protégés par l’oothèque. Un technicien pose le gel au bon endroit et le combine avec d’autres méthodes ([pourquoi le gel ne marche pas](/blog/gel-anti-cafard-ne-marche-pas)).' },
     { q: 'Les cafards présentent-ils un risque pour la santé ?', a: 'Oui, à deux titres. Ils trottent des vide-ordures et des égouts jusqu’aux plans de travail, en semant des souillures. Et leurs crottes et leurs mues dégagent des **allergènes** capables d’aggraver un asthme, chez les enfants surtout. Dans un logement familial, mieux vaut ne pas laisser la colonie grandir.' },
     { q: 'Existe-t-il un traitement sans insecticide ?', a: 'En partie : la **vapeur sèche** tue blattes et oothèques par la chaleur, au contact, dans les joints de carrelage, sous l’évier et autour des appareils. Elle atteint toutefois mal une colonie logée au fond des gaines d’une résidence ; le technicien vous dira alors s’il faut y ajouter un appât ou une pulvérisation localisée.' },
@@ -210,7 +210,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Des cafards de retour à L’Haÿ-les-Roses ? Notre engagement d’un an',
       paras: [
-        'Une rechute s’explique toujours, et notre premier travail est d’en trouver l’origine. Dans les grandes résidences, il s’agit le plus souvent d’un **logement voisin**, d’une gaine ou d’un vide-ordures non traités ; dans une maison, d’oothèques écloses après le passage, d’un siphon asséché ou de nourriture laissée accessible.',
+        'Une rechute s’explique toujours, et notre premier travail est d’en trouver l’origine. Dans les grandes résidences, nous cherchons du côté d’un **logement voisin**, d’une gaine ou d’un vide-ordures non traités ; dans une maison, du côté d’oothèques écloses après le passage, d’un siphon asséché ou de nourriture laissée accessible.',
         'La garantie court **douze mois** : au moindre retour dans une pièce traitée, nous repassons, vérifions et recommençons. Lorsque la source se trouve dans un vide-ordures, une cave ou chez un voisin, nous le notons par écrit, ce qui pèse dans la demande de traitement collectif adressée au **bailleur** ou au **syndic**.',
       ],
     },

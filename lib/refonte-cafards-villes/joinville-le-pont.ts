@@ -5,7 +5,7 @@ const GEO = geo('94042', 'Joinville-le-Pont')
 const WIKI_VILLE = wiki('Joinville-le-Pont', 'Marne, quartiers, îles, logement, guinguettes, transports')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Une ville coupée en deux par la Marne, des îles, un ru creusé pour les canotiers, des guinguettes et un port de plaisance, des villas nées de maisons de week-end : à Joinville-le-Pont, les cafards se logent aussi bien dans une cuisine de bord de l’eau que dans le sous-sol d’un pavillon de Polangis. Nous sommes juste à côté, à Saint-Maurice.',
   societe: {
     titre: 'Société de désinsectisation à Joinville-le-Pont (94340) : deux rives, deux façons d’attraper des cafards',
@@ -37,7 +37,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Palissy, de l’autre côté de l’avenue Gallieni',
-        texte: 'Le quartier **Palissy** forme avec Polangis le Bas de Joinville, l’avenue du **Général-Gallieni** faisant frontière entre eux. Beaucoup de villas de Joinville sont, selon Wikipédia, d’anciennes maisons de week-end partagées autrefois entre trois ou quatre familles, puis réunifiées. Une maison qui a connu plusieurs cuisines et plusieurs salles d’eau garde parfois des arrivées et des évacuations oubliées : autant de cachettes et de passages pour les blattes.',
+        texte: 'Le quartier **Palissy** forme avec Polangis le Bas de Joinville, l’avenue du **Général-Gallieni** faisant frontière entre eux. Des villas de Joinville sont, selon Wikipédia, d’anciennes maisons de week-end partagées autrefois entre trois ou quatre familles, puis réunifiées. Une maison qui a connu plusieurs cuisines et plusieurs salles d’eau garde parfois des arrivées et des évacuations oubliées, que nous recherchons parce que les blattes s’y cachent et y circulent.',
         photo: photoVille('joinville-le-pont', 'maisons-lucarnes-persiennes.jpg', 'Deux maisons jumelles à lucarnes, persiennes découpées et toit de tuiles à Joinville-le-Pont', 'Deux **maisons jumelles** à lucarnes : entre pavillons accolés, un mur ou une évacuation commune peut faire passer les blattes.', 'GFreihalter', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Joinville-le-Pont_(94)_Maisons_586.jpg'),
       },
       {
@@ -63,7 +63,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'La blatte orientale, l’habitante des sous-sols humides',
-        texte: 'Beaucoup plus massive, **18 à 29 mm**, d’un noir brillant ou d’un brun très sombre, elle marche lentement et ne vole pas. Caves, égouts, conduites et vides sanitaires lui conviennent. Dans une ville bâtie au bord de la Marne, avec ses pavillons de Polangis et de Palissy, c’est souvent elle qui surgit d’un siphon de buanderie ou d’une fente au pied d’un mur de cave.',
+        texte: 'Nettement plus massive, **18 à 29 mm**, d’un noir brillant ou d’un brun très sombre, elle marche lentement et ne vole pas. Caves, égouts, conduites et vides sanitaires lui conviennent. Dans une ville bâtie au bord de la Marne, avec ses pavillons de Polangis et de Palissy, c’est elle que nous soupçonnons quand un gros insecte surgit d’un siphon de buanderie ou d’une fente au pied d’un mur de cave.',
         photo: { ...PH_ORIENTALE, legende: 'Des **blattes orientales**, adultes noires et jeunes plus claires : l’espèce des caves et des pavillons du Bas de Joinville.' },
       },
       {
@@ -92,17 +92,17 @@ const fiche: RefontePun = {
     etapes: [
       { t: 'L’identification', x: 'Tout commence par un cliché pris au téléphone. Germanique ou orientale, appartement ou pavillon : vous connaissez le tarif avant que nous traversions la Marne (**120 € TTC** minimum pour un T1 ou un T2, devis gratuit pour le reste, voir [nos tarifs](/tarifs/cafards)).' },
       { t: 'La recherche des refuges', x: 'En appartement, le technicien inspecte électroménager, meuble d’évier, plinthes et gaines. En pavillon, il commence par le sous-sol : buanderie, chaufferie, siphons de sol, passages de canalisations, vide sous plancher quand il est accessible.' },
-      { t: 'Le traitement', x: 'Un **gel appât** professionnel, posé en très petites quantités sur les trajets des blattes, constitue la base. Si les blattes sont très nombreuses, le technicien **Certibiocide** complète avec un **insecticide professionnel** projeté dans les interstices. Près des denrées, la **vapeur sèche** prend la place du produit.' },
+      { t: 'Le traitement', x: 'Un **gel appât** professionnel, posé en très petites quantités sur les trajets des blattes, constitue la base. Si l’infestation est forte, le technicien **Certibiocide** complète avec un **insecticide professionnel** projeté dans les interstices. Près des denrées, la **vapeur sèche** prend la place du produit.' },
       { t: 'Le contrôle et les documents', x: 'Des jeunes sortiront des oothèques que rien n’atteint : la visite de contrôle, dont le devis fixe les conditions, est là pour eux. Le traitement est **garanti douze mois**, et le document remis sert devant un propriétaire, un syndic ou un inspecteur.' },
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Joinville-le-Pont (94340) : les situations les plus courantes',
+    titre: 'Exterminateur de cafards à Joinville-le-Pont (94340) : cinq situations types',
     cas: [
       { t: 'Des blattes noires dans la buanderie d’un pavillon de Polangis', x: 'Grosses, sombres, lentes, elles sortent le soir près de la machine à laver. Ce sont des **blattes orientales**, montées par un siphon de sol qui ne sert plus. Le traitement porte sur la cave, la buanderie et la salle d’eau ; nous refermons ensuite les passages autour des tuyaux et vous conseillons de remplir ce siphon chaque semaine ([cafards et canalisations](/blog/cafards-salle-de-bain-canalisations)).' },
       { t: 'La cuisine d’un restaurant des bords de Marne', x: 'Réouverture de printemps, et des blattes germaniques derrière le piano de cuisson. Nous passons avant le service, traitons au gel et, si besoin, par pulvérisation ciblée, puis mettons en place un suivi avec registre, conformément au règlement européen sur l’hygiène des denrées alimentaires.' },
-      { t: 'Un appartement près de la gare, avec des voisins touchés', x: 'Dans un immeuble de Joinville-le-Haut, plusieurs logements d’une même colonne voient des cafards. Nous traitons l’appartement de notre client, relevons les passages communs et rédigeons un constat pour le **syndic**, à qui revient le traitement des parties communes ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
-      { t: 'Une villa ancienne aux pièces éloignées', x: 'Des blattes dans une salle d’eau du premier étage, loin de la cuisine : la maison a gardé d’anciennes évacuations de l’époque où elle était partagée. Nous suivons ces réseaux, traitons les points d’eau et repérons les conduits à condamner ([cafard dans la chambre](/blog/cafard-dans-la-chambre)).' },
+      { t: 'Un appartement près de la gare, avec des voisins touchés', x: 'Dans un immeuble de Joinville-le-Haut, plusieurs logements d’une même colonne voient des cafards. Nous traitons l’appartement pour lequel on nous appelle, relevons les passages communs et rédigeons un constat pour le **syndic**, à qui revient le traitement des parties communes ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { t: 'Une villa ancienne aux pièces éloignées', x: 'Des blattes dans une salle d’eau du premier étage, loin de la cuisine : la maison a peut-être gardé d’anciennes évacuations de l’époque où elle était partagée. Nous suivons ces réseaux, traitons les points d’eau et repérons les conduits à condamner ([cafard dans la chambre](/blog/cafard-dans-la-chambre)).' },
       { t: 'Des remèdes maison sans effet', x: 'Acide borique, bicarbonate, pièges du commerce : les blattes diminuent quelques jours puis reviennent. Ces produits n’atteignent pas les œufs. Nous reprenons avec un gel professionnel et un contrôle, et expliquons ce qui n’a pas fonctionné ([les remèdes maison à l’épreuve](/blog/cafards-remedes-maison-acide-borique-bicarbonate)).' },
     ],
   },
@@ -121,7 +121,7 @@ const fiche: RefontePun = {
     { q: 'Mon restaurant des bords de Marne travaille surtout l’été : faut-il un suivi en hiver ?', a: 'Oui. Une cuisine chauffée reste au-dessus de 15 °C, et les blattes germaniques continuent de s’y reproduire (université Rutgers). Même un local froid les freine sans forcément les éliminer. Un contrôle avant la réouverture est le minimum.' },
     { q: 'Ma maison est une ancienne maison de week-end réunifiée : pourquoi des cafards loin de la cuisine ?', a: 'Ces maisons, autrefois partagées entre plusieurs familles, gardent parfois des arrivées d’eau ou des évacuations d’origine. Un siphon oublié qui sèche relie la maison au réseau. Nous cherchons ces points d’eau abandonnés et vous indiquons lesquels condamner.' },
     { q: 'Je vis en copropriété près de la gare du RER A : le syndic doit-il intervenir ?', a: 'Si les blattes viennent des parties communes (caves, local à poubelles, colonnes) ou touchent plusieurs logements, oui. Écrivez au syndic avec photos et dates, et demandez à vos voisins d’en faire autant. Votre logement se traite en parallèle.' },
-    { q: 'Le bois de Vincennes, tout proche, amène-t-il des cafards ?', a: 'Pas ceux des cuisines : la blatte germanique ne vit qu’à l’intérieur des bâtiments. Les cafards de Joinville arrivent surtout par les réseaux d’eaux usées, les caves, les cartons et les appareils d’occasion, pas par la forêt.' },
+    { q: 'Le bois de Vincennes, tout proche, amène-t-il des cafards ?', a: 'Pas ceux des cuisines : la blatte germanique ne vit qu’à l’intérieur des bâtiments. À Joinville, les pistes à suivre sont les réseaux d’eaux usées, les caves, les cartons et les appareils d’occasion, pas la forêt.' },
     { q: 'J’habite sur les quais de la Marne : les cafards remontent-ils de la rivière ?', a: 'Non, pas de la rivière elle-même. Ils viennent des **égouts** et des **caves humides** proches de l’eau, d’où la blatte orientale remonte par les siphons et les fissures. Nous traitons donc la cave, les salles d’eau et les traversées de conduites.' },
     { q: 'Les cafards disparaissent-ils l’hiver à Joinville ?', a: 'Pas dans un logement chauffé. Sous 15 °C, les jeunes blattes germaniques ne deviennent plus adultes, selon l’université Rutgers, mais une maison habitée reste au-dessus de ce seuil. Mieux vaut traiter dès les premiers signes.' },
     { q: 'Quand le gel commence-t-il à faire effet ?', a: 'Une semaine au moins s’écoule avant que la baisse se voie (université de Californie), et le traitement met encore plusieurs semaines à toucher les jeunes nés ensuite. Voir quelques blattes de plus au début est normal : l’appât les fait sortir.' },
@@ -159,7 +159,7 @@ const fiche: RefontePun = {
         '**Trois outils de traitement** : le gel d’abord, l’insecticide pulvérisé dans les fentes si la colonie est grosse, la vapeur quand on veut éviter tout dépôt.',
         '**Un an de garantie** et une attestation remise après l’intervention.',
         '**Restaurants saisonniers** : un suivi toute l’année, contrôle avant la réouverture.',
-        '**Voisins de Saint-Maurice** : nous intervenons vite, urgence comprise, 7 jours sur 7.',
+        '**Voisins de Saint-Maurice** : nous intervenons 7 jours sur 7, urgence comprise.',
       ],
     },
     barometre: 'Les mesures des blattes, la taille de leurs pontes, la température critique et le temps de réponse au gel sont tirés de publications universitaires et de textes officiels (liste en bas). À lire aussi : notre page [cafards et blattes](/services/cafards-blattes) et le guide [de l’œuf à l’adulte](/blog/cycle-de-vie-cafard).',
@@ -209,7 +209,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Cafards de retour à Joinville-le-Pont ? Notre garantie d’un an',
       paras: [
-        'Une réapparition s’explique presque toujours. En copropriété, l’appartement du dessus resté infesté, ou la colonne qui n’a pas reçu de traitement ; en pavillon, un siphon de sous-sol qui a séché ou la maison accolée ; en restauration, une livraison contaminée. Il arrive aussi que des oothèques éclosent après le passage, ou qu’une bombe ait été pulvérisée sur le gel.',
+        'Une réapparition a une explication, que nous cherchons avant de retraiter. En copropriété, l’appartement du dessus resté infesté, ou la colonne qui n’a pas reçu de traitement ; en pavillon, un siphon de sous-sol qui a séché ou la maison accolée ; en restauration, une livraison contaminée. Il arrive aussi que des oothèques éclosent après le passage, ou qu’une bombe ait été pulvérisée sur le gel.',
         'Pendant **un an**, les pièces traitées restent couvertes : nous revenons, recherchons la cause et retraitons. Si l’origine est hors de chez vous, notre constat écrit vous aide à obtenir l’intervention du syndic, du bailleur ou du voisin.',
       ],
     },
@@ -218,7 +218,7 @@ const fiche: RefontePun = {
       intro: 'D’après Wikipédia, les activités touristiques sont importantes autour de la Marne, avec guinguettes et restaurants dansants, sans compter les commerces du centre. Pour tous ces établissements, une lutte organisée contre les nuisibles est une obligation du droit européen de l’hygiène alimentaire.',
       items: [
         { t: 'Guinguettes et restaurants saisonniers', x: 'Contrôle avant la réouverture, passages hors service pendant la saison, registre et attestation pour les contrôles.' },
-        { t: 'Restaurants et snacks à l’année', x: 'Plonge, fourneaux, chambres froides : plan de lutte et fréquence de passage adaptée à l’activité.' },
+        { t: 'Restaurants et snacks à l’année', x: 'Plonge, fourneaux, chambres froides : plan de lutte et calendrier de passages adapté à l’activité.' },
         { t: 'Commerces de bouche', x: 'Boulangeries, épiceries, traiteurs : vérification des arrivages, traitement des arrière-boutiques et des abords des fours.' },
         { t: 'Syndics et bailleurs', x: 'Traitement d’une colonne ou d’un bâtiment entier, sous-sols et locaux à ordures inclus, avec une fiche pour chaque appartement visité.' },
       ],
@@ -236,7 +236,7 @@ const fiche: RefontePun = {
     urgence: {
       titre: 'Urgence cafards à Joinville-le-Pont (94340) : votre exterminateur vient de la commune voisine',
       paras: [
-        'Une colonie si nombreuse qu’elle se montre à midi, une guinguette qui rouvre dans trois jours, un bébé ou un enfant asthmatique sous le même toit : nous considérons ces **urgences** comme prioritaires, week-end compris.',
+        'Une colonie si dense qu’elle se montre à midi, une guinguette qui rouvre dans trois jours, un bébé ou un enfant asthmatique sous le même toit : nous considérons ces **urgences** comme prioritaires, week-end compris.',
         'Un appel au **07 68 07 72 19**, ou une image transmise par WhatsApp, et l’affaire est lancée. Comme nous partons de Saint-Maurice, à deux pas de la limite communale, le prix et l’horaire vous sont donnés tout de suite ; le technicien commence le traitement dès sa première visite, matériel complet à bord.',
       ],
     },

@@ -7,7 +7,7 @@ const GEO = geo('94044', 'Limeil-Brévannes')
 const WIKI = wiki('Limeil-Brévannes', 'deux villages, parcs, coulée verte, hôpital Émile-Roux, Câble 1, transports')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Maisons de moellons du vieux Limeil, pavillons de Brévannes, résidences neuves des Temps Durables, immeubles du quartier Saint-Martin : à Limeil-Brévannes, les blattes ne logent pas au même endroit selon que l’on habite en haut ou en bas de la ville. Nous les identifions, débusquons leur refuge, puis traitons.',
   societe: {
     titre: 'Société de désinsectisation à Limeil-Brévannes (94450) : deux villages, deux façons d’attraper des cafards',
@@ -29,7 +29,7 @@ const fiche: RefontePun = {
     zones: [
       {
         nom: 'Le vieux Limeil, sur le plateau',
-        texte: 'Le bourg d’origine, celui du « village de l’orme » d’après l’étymologie rapportée par Wikipédia, garde autour de l’**église Saint-Martin** des ruelles et des maisons de pierre et de brique. Leurs **caves** sont fraîches, leurs **évacuations** souvent anciennes, et les joints entre moellons ne sont plus toujours étanches. Dans ce décor, le cafard noir trouve facilement son chemin vers la buanderie ou la salle d’eau du rez-de-chaussée.',
+        texte: 'Le bourg d’origine, celui du « village de l’orme » d’après l’étymologie rapportée par Wikipédia, garde autour de l’**église Saint-Martin** des ruelles et des maisons de pierre et de brique. Nous y contrôlons l’humidité des **caves**, l’état des **évacuations** et les joints entre moellons. Si ces joints ne sont plus étanches, le cafard noir trouve facilement son chemin vers la buanderie ou la salle d’eau du rez-de-chaussée.',
         photo: photoVille('limeil-brevannes', 'ruelle-eglise-tourelle.jpg', 'Tour ronde en briques et moellons dans la ruelle de l’Église, au cœur du vieux Limeil à Limeil-Brévannes', 'La **ruelle de l’Église**, dans le vieux Limeil : maçonneries anciennes et caves fraîches conviennent à la blatte orientale.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Tourelle_Ruelle_%C3%89glise_-_Limeil-Br%C3%A9vannes_(FR94)_-_2022-05-06_-_1.jpg'),
       },
       {
@@ -44,7 +44,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'L’écoquartier des Temps Durables',
-        texte: 'Résidences récentes à balcons, parkings, pelouses plantées : un immeuble neuf n’est pas à l’abri des cafards. Ils arrivent le plus souvent avec les **emménagements**, cachés dans un carton, un meuble démonté ou un lave-vaisselle d’occasion. Les gaines techniques et les **parkings souterrains** leur offrent ensuite des couloirs tièdes. Plus on intervient tôt, alors que la colonie tient encore dans un seul appartement, plus le traitement est court.',
+        texte: 'Résidences récentes à balcons, parkings, pelouses plantées : un immeuble neuf n’est pas à l’abri des cafards. Ils peuvent arriver avec les **emménagements**, cachés dans un carton, un meuble démonté ou un lave-vaisselle d’occasion. Les gaines techniques et les **parkings souterrains** leur offrent ensuite des couloirs tièdes. Plus on intervient tôt, alors que la colonie tient encore dans un seul appartement, plus le traitement est court.',
         photo: photoVille('limeil-brevannes', 'temps-durables-vue.jpg', 'Immeubles récents à balcons autour d’un parking et pelouse plantée, quartier des Temps Durables, Limeil-Brévannes', 'Les immeubles des **Temps Durables** : même dans le neuf, des blattes peuvent débarquer avec un carton de déménagement.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Vue_Quartier_Temps_Durables_-_Limeil-Br%C3%A9vannes_(FR94)_-_2025-12-18_-_1.jpg'),
       },
       {
@@ -59,8 +59,8 @@ const fiche: RefontePun = {
     intro: 'Haut ou bas de la ville, maison ancienne ou résidence neuve : l’espèce change, et le protocole aussi. Mettez votre insecte à côté de ces quatre photos. Si vous hésitez encore, prenez-le en photo (même écrasé) et transmettez-la-nous.',
     items: [
       {
-        nom: 'Blatte germanique : la plus fréquente en appartement',
-        texte: 'Un corps de **13 à 16 mm**, une teinte fauve, et sur le thorax **deux rayures foncées** bien visibles. Elle passe sa vie à l’intérieur, là où il fait chaud et humide : sous l’évier, contre le compresseur du frigo, dans la porte du lave-vaisselle. Dans les résidences de Saint-Martin ou des Temps Durables, c’est presque toujours elle. Elle se combat d’abord au **gel appât**.',
+        nom: 'Blatte germanique : la première à chercher en appartement',
+        texte: 'Un corps de **13 à 16 mm**, une teinte fauve, et sur le thorax **deux rayures foncées** bien visibles. Elle passe sa vie à l’intérieur, là où il fait chaud et humide : sous l’évier, contre le compresseur du frigo, dans la porte du lave-vaisselle. Dans les résidences de Saint-Martin ou des Temps Durables, c’est donc elle que nous cherchons d’abord. Elle se combat avant tout au **gel appât**.',
         photo: { ...PH_GERMANIQUE, legende: 'La **blatte germanique** : teinte fauve, deux rayures foncées, l’insecte typique des cuisines d’immeuble.' },
       },
       {
@@ -75,7 +75,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les jeunes blattes',
-        texte: 'À la sortie de l’oothèque, elles ne dépassent pas **3 mm** : sombres, **dépourvues d’ailes**, souvent prises pour des fourmis. Leur présence, surtout mêlée à des adultes, prouve qu’une reproduction est en cours dans le logement. C’est le moment d’appeler, pas d’attendre de voir si ça passe ([le bébé cafard en photos](/blog/bebe-cafard-reconnaitre)).',
+        texte: 'À la sortie de l’oothèque, elles ne dépassent pas **3 mm** : sombres, **dépourvues d’ailes**, elles passent facilement pour des fourmis. Leur présence, surtout mêlée à des adultes, prouve qu’une reproduction est en cours dans le logement. C’est le moment d’appeler, pas d’attendre de voir si ça passe ([le bébé cafard en photos](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: 'De **jeunes blattes germaniques**, sans ailes, de la taille d’une grosse fourmi.' },
       },
     ],
@@ -83,10 +83,10 @@ const fiche: RefontePun = {
   local: {
     titre: 'Limeil-Brévannes au quotidien : quartiers neufs, téléphérique et maisons de pierre',
     paras: [
-      'La ville change vite. Depuis l’arrivée du **Câble 1**, qui relie d’après Wikipédia Villeneuve-Saint-Georges, Limeil-Brévannes et Valenton au métro 8 à Créteil Pointe du Lac, et avec les immeubles des Temps Durables, de nombreux ménages emménagent. Chaque arrivée apporte son lot de cartons et d’appareils. La blatte germanique est un passager clandestin redoutable : une seule femelle porteuse d’oothèque dans un micro-ondes suffit à démarrer une colonie. Dépliez et sortez les cartons dès qu’ils sont vidés.',
+      'La ville change vite. Depuis l’arrivée du **Câble 1**, qui relie d’après Wikipédia Villeneuve-Saint-Georges, Limeil-Brévannes et Valenton au métro 8 à Créteil Pointe du Lac, et avec les immeubles des Temps Durables, de nouveaux ménages emménagent. Chaque arrivée apporte son lot de cartons et d’appareils. La blatte germanique est un passager clandestin redoutable : une seule femelle porteuse d’oothèque dans un micro-ondes suffit à démarrer une colonie. Dépliez et sortez les cartons dès qu’ils sont vidés.',
       'À l’opposé, le **vieux Limeil** et une partie de **Brévannes** conservent des maisons anciennes, comme celles de moellons et de briques que l’on voit rue de la Pente. Ces constructions ont été raccordées aux réseaux au fil du temps, avec des **traversées de murs** pas toujours rebouchées et des **siphons** de cave rarement utilisés. Ce sont les deux portes d’entrée de la blatte orientale : un siphon qui s’assèche en été, un trou autour d’un tuyau.',
       'Le froid, lui, ne règle rien. Les travaux de l’université Rutgers montrent que sous **15 °C** les nymphes de blatte germanique n’atteignent plus le stade adulte. Mais une cuisine ou une salle de bains chauffée reste bien au-dessus de ce seuil d’octobre à avril. Une infestation repérée à la Toussaint sera toujours là à Pâques si personne ne s’en occupe ([les étapes du cycle de vie](/blog/cycle-de-vie-cafard)).',
-      'Enfin, Limeil-Brévannes est une ville d’équipements : l’**hôpital Émile-Roux**, les écoles, les commerces de proximité du centre et des quartiers. Restauration collective, boulangeries et épiceries manipulent des denrées tous les jours, et le règlement européen sur l’hygiène les oblige à prévoir une lutte contre les nuisibles. Pour ces établissements, nous travaillons hors des heures d’ouverture et laissons un registre de chaque passage.',
+      'Enfin, Limeil-Brévannes est une ville d’équipements : l’**hôpital Émile-Roux**, les écoles, les commerces de proximité du centre et des quartiers. Restauration collective, boulangeries et épiceries manipulent des denrées tous les jours, et le règlement européen sur l’hygiène les oblige à prévoir une lutte contre les nuisibles. Pour les commerces et les cuisines collectives, nous travaillons hors des heures d’ouverture et laissons un registre de chaque passage.',
     ],
   },
   intervention: {
@@ -101,28 +101,28 @@ const fiche: RefontePun = {
   cas: {
     titre: 'Exterminateur de cafards à Limeil-Brévannes (94450) : nos interventions types',
     cas: [
-      { t: 'La cuisine d’un immeuble du quartier Saint-Martin', x: 'Des blattes chaque soir autour de la plaque de cuisson, de retour deux semaines après un aérosol. Le nid se trouve en général dans le coffrage des tuyaux, relié aux autres logements. Gel au bon endroit, passages obturés, et un constat pour que le gestionnaire intervienne sur toute la colonne.' },
-      { t: 'L’appartement neuf des Temps Durables', x: 'Quelques semaines après l’emménagement, de petits cafards clairs dans le lave-vaisselle. L’origine : un appareil ou un carton venu d’un logement infesté. L’intervention précoce est la plus simple : une seule pièce touchée, une colonie encore réduite, un traitement au gel souvent suffisant.' },
+      { t: 'La cuisine d’un immeuble du quartier Saint-Martin', x: 'Des blattes chaque soir autour de la plaque de cuisson, de retour deux semaines après un aérosol. Première piste : le coffrage des tuyaux, relié aux autres logements. Gel au bon endroit, passages obturés, et un constat pour que le gestionnaire intervienne sur toute la colonne.' },
+      { t: 'L’appartement neuf des Temps Durables', x: 'Quelques semaines après l’emménagement, de petits cafards clairs dans le lave-vaisselle. L’origine probable : un appareil ou un carton venu d’un logement infesté. L’intervention précoce est la plus simple : une seule pièce touchée, une colonie encore réduite, un traitement qui peut se limiter au gel.' },
       { t: 'La cave d’une maison du vieux Limeil', x: 'De gros insectes noirs, lents, au pied de la chaudière ou près d’une bonde. C’est la **blatte orientale**. Nous traitons la cave, la buanderie et les pièces d’eau, remettons les siphons en eau et vous montrons les traversées à reboucher ([cafard noir : d’où vient-il](/blog/cafard-noir-maison)).' },
       { t: 'La cuisine collective ou le commerce', x: 'Cantine, boulangerie, restaurant : la chaleur des fours et l’humidité de la plonge entretiennent les blattes toute l’année. Nous passons quand les fourneaux sont éteints et tenons un dossier (plan, relevés, attestation) prêt pour l’inspecteur.' },
-      { t: 'Le salon ou la chambre, loin de la cuisine', x: 'Quand on aperçoit des cafards dans une pièce de vie, la colonie a souvent débordé de la cuisine ou suit une gaine. Nous traitons la source et les pièces atteintes, et cherchons ce qui les attire : multiprise chaude, nourriture d’animal, plante arrosée ([cafard dans la chambre](/blog/cafard-dans-la-chambre)).' },
+      { t: 'Le salon ou la chambre, loin de la cuisine', x: 'Quand on aperçoit des cafards dans une pièce de vie, la colonie a pu déborder de la cuisine ou suivre une gaine. Nous traitons la source et les pièces atteintes, et cherchons ce qui les attire : multiprise chaude, nourriture d’animal, plante arrosée ([cafard dans la chambre](/blog/cafard-dans-la-chambre)).' },
     ],
   },
   quiPaie: {
     titre: 'Cafards à Limeil-Brévannes : propriétaire, locataire ou syndic, qui règle le traitement ?',
     paras: [
       'Depuis la loi n° 89-462 du 6 juillet 1989 (**article 6**), le logement loué doit être **exempt de toute infestation d’espèces nuisibles et parasites** au moment de la remise des clés. Un locataire qui découvre des blattes dans les jours suivant son arrivée peut donc demander au bailleur de prendre en charge le traitement. Écrivez-lui en joignant des photos datées.',
-      'La situation change lorsque les cafards apparaissent plus tard et restent cantonnés à un seul logement : la dépense revient alors souvent à l’occupant. En revanche, si plusieurs appartements sont touchés ou si les blattes viennent des **parties communes** (caves, parkings, local à ordures, gaines), le **syndic** ou le **bailleur** doit organiser une désinsectisation de l’immeuble. Ces frais font partie des **charges récupérables**, d’après service-public.fr.',
-      'Pour les nombreux propriétaires de maisons du plateau, de Brévannes ou des abords de la coulée verte, la question ne se pose pas : la facture est pour eux. La bonne nouvelle, c’est qu’une maison individuelle n’a pas de voisins de palier, et qu’une fois la source traitée et les passages obturés, le résultat tient. Dans une résidence, plus les voisins réagissent ensemble, moins le traitement coûte à chacun.',
+      'La situation change lorsque les cafards apparaissent plus tard et restent cantonnés à un seul logement : la dépense revient alors en principe à l’occupant, si l’usage du logement est en cause. En revanche, si plusieurs appartements sont touchés ou si les blattes viennent des **parties communes** (caves, parkings, local à ordures, gaines), le **syndic** ou le **bailleur** doit organiser une désinsectisation de l’immeuble. Ces frais font partie des **charges récupérables**, d’après service-public.fr.',
+      'Pour les propriétaires occupants d’une maison du plateau, de Brévannes ou des abords de la coulée verte, la question ne se pose pas : la facture est pour eux. La bonne nouvelle, c’est qu’une maison individuelle n’a pas de voisins de palier, et qu’une fois la source traitée et les passages obturés, le risque de retour diminue nettement. Dans une résidence, plus les voisins réagissent ensemble, moins la colonie garde de refuges.',
     ],
   },
   faq: [
     { q: 'Combien faut-il prévoir pour faire traiter des cafards à Limeil-Brévannes ?', a: 'La base est de **120 € TTC** pour un T1 ou un T2. Pour une maison avec cave, un logement plus grand ou un local professionnel, nous établissons un devis gratuit à partir de vos photos ([le détail de nos prix](/tarifs/cafards)).' },
-    { q: 'J’habite une maison ancienne du vieux Limeil : pourquoi des cafards noirs à la cave ?', a: 'Les caves des maisons de moellons sont fraîches et humides, et leurs évacuations souvent anciennes. C’est le milieu de la **blatte orientale**, qui remonte par un siphon sec ou un trou autour d’un tuyau. Elle n’envahit généralement pas les étages, mais il faut traiter la cave et colmater les passages.' },
+    { q: 'J’habite une maison ancienne du vieux Limeil : pourquoi des cafards noirs à la cave ?', a: 'Sous une maison de moellons, une cave fraîche et humide, avec une évacuation ancienne, réunit tout ce que ces insectes recherchent. C’est le milieu de la **blatte orientale**, qui remonte par un siphon sec ou un trou autour d’un tuyau. Elle n’envahit généralement pas les étages, mais il faut traiter la cave et colmater les passages.' },
     { q: 'Dans le bas de la ville, à Brévannes, l’humidité du sol favorise-t-elle les blattes ?', a: 'Brévannes occupe une plaine autrefois marécageuse, d’après Wikipédia. L’humidité des sous-sols et des vides sanitaires convient à la blatte orientale. Ce n’est pas une fatalité : des siphons toujours en eau, des regards bien fermés et des traversées de murs rebouchées limitent fortement les entrées.' },
     { q: 'Je viens d’emménager aux Temps Durables et je vois des cafards : comment est-ce possible dans du neuf ?', a: 'Les blattes ne naissent pas dans les murs neufs : elles arrivent avec quelqu’un, cachées dans un carton, un meuble ou un appareil d’occasion, parfois chez un voisin. Le bâtiment récent leur offre ensuite gaines et parkings tièdes. Traitez dès les premiers individus, tant que la colonie est petite.' },
     { q: 'Les immeubles du quartier Saint-Martin sont-ils plus exposés ?', a: 'Tout immeuble collectif l’est davantage qu’une maison, parce que les cuisines communiquent par les colonnes d’eau et les gaines. Dans ce cas, traiter un seul logement ne suffit pas toujours : signalez le problème au gestionnaire pour qu’il organise une action sur la cage ou le bâtiment.' },
-    { q: 'Le Câble 1 et les nouveaux habitants peuvent-ils amener des cafards ?', a: 'Le téléphérique en lui-même, non. Mais tout quartier où beaucoup de gens emménagent voit circuler cartons, meubles et électroménager, les moyens de transport préférés de la blatte germanique. Contrôlez les appareils d’occasion avant de les brancher et ne stockez pas de cartons vides.' },
+    { q: 'Le Câble 1 et les nouveaux habitants peuvent-ils amener des cafards ?', a: 'Le téléphérique en lui-même, non. Mais tout quartier qui accueille de nouveaux habitants voit circuler cartons, meubles et électroménager, les moyens de transport préférés de la blatte germanique. Contrôlez les appareils d’occasion avant de les brancher et ne stockez pas de cartons vides.' },
     { q: 'Les maisons au bord de la coulée verte ou près de la forêt de la Grange ont-elles plus de cafards ?', a: 'Non, la forêt n’est pas un réservoir de cafards d’intérieur : la blatte germanique ne vit qu’en bâtiment chauffé. Dans ces maisons, les blattes s’installent plutôt dans un garage avec chaudière, un cellier ou une buanderie. C’est là que nous regardons en premier, avec la cuisine.' },
     { q: 'Traitez-vous les commerces et la restauration de Limeil-Brévannes ?', a: 'Oui : restaurants, boulangeries, épiceries, cuisines collectives. Le règlement (CE) n° 852/2004 impose aux exploitants alimentaires des procédures de lutte contre les nuisibles. Nous proposons un plan de lutte, un registre et des passages hors service ([le plan de lutte d’un restaurant](/blog/restaurant-plan-lutte-nuisibles)).' },
     { q: 'Faites-vous les interventions en urgence à Limeil-Brévannes ?', a: 'Oui, tous les jours de la semaine, le soir et le week-end, au même prix. Nous considérons comme une **urgence** une cuisine professionnelle envahie, un logement avec un nouveau-né ou une personne fragile : ces demandes passent en tête de planning.' },
@@ -174,7 +174,7 @@ const fiche: RefontePun = {
         { t: 'Pulvérisation localisée', x: 'Réservée aux populations importantes et aux caves, elle consiste à déposer un insecticide professionnel durable là où les blattes se terrent (fissures, arrière des plinthes, gaines). Seul un technicien **Certibiocide** la pratique, et le gel prend le relais ensuite.' },
         { t: 'Vapeur sèche', x: 'Une vapeur à très haute température, presque sans eau, qui tue insectes et oothèques au contact. Utile près des aliments, dans les joints de carrelage et sur les moteurs d’appareils.' },
         { t: 'Obturation des passages', x: 'Traversées de murs dans les maisons anciennes, passages de tuyaux sous l’évier en immeuble, fentes derrière l’électroménager : nous signalons chaque ouverture et indiquons comment la boucher.' },
-        { t: 'À proscrire', x: 'Aérosols et fumigènes du commerce : ils éparpillent les blattes, compliquent le travail du gel et finissent souvent par étendre l’infestation aux pièces voisines.' },
+        { t: 'À proscrire', x: 'Aérosols et fumigènes du commerce : ils éparpillent les blattes, compliquent le travail du gel et risquent d’étendre l’infestation aux pièces voisines.' },
       ],
     },
     pourquoi: {
@@ -185,7 +185,7 @@ const fiche: RefontePun = {
         { t: 'Recherche minutieuse', x: 'Miroir, lampe et démontage : nous allons chercher le nid dans les moteurs et les coffrages, là où les produits vendus en magasin n’arrivent jamais.' },
         { t: 'Produits professionnels autorisés', x: 'Appliqués par des techniciens **Certibiocide**, placés hors de portée des enfants et des animaux.' },
         { t: 'Attestation complète', x: 'Pièces traitées, produits utilisés, passages repérés : un document recevable par un bailleur, un syndic ou un inspecteur d’hygiène.' },
-        { t: 'Proximité', x: 'Depuis Saint-Maurice, nous rejoignons Limeil-Brévannes rapidement et revenons pour le contrôle prévu au devis.' },
+        { t: 'Proximité', x: 'Depuis Saint-Maurice, nous venons à Limeil-Brévannes tous les jours de la semaine et revenons pour le contrôle prévu au devis.' },
       ],
     },
     attente: {
@@ -210,7 +210,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Retour des cafards à Limeil-Brévannes : comment fonctionne la garantie',
       paras: [
-        'Une réapparition n’arrive jamais par hasard. Dans les résidences de Saint-Martin ou des Temps Durables, elle vient souvent d’un **appartement voisin** non traité ; dans les maisons du plateau, d’une **traversée de mur** restée ouverte ou d’une bonde de cave à sec. Il arrive aussi qu’une oothèque éclose tardivement ou qu’un produit du commerce ait été pulvérisé sur le gel.',
+        'Une réapparition n’arrive jamais par hasard. Dans les résidences de Saint-Martin ou des Temps Durables, elle peut venir d’un **appartement voisin** non traité ; dans les maisons du plateau, d’une **traversée de mur** restée ouverte ou d’une bonde de cave à sec. Il arrive aussi qu’une oothèque éclose tardivement ou qu’un produit du commerce ait été pulvérisé sur le gel.',
         'Pendant **un an**, nous revenons sur les pièces traitées pour constater et retraiter. Quand la cause se trouve hors de chez vous, notre rapport sert d’appui auprès du **syndic** ou du **bailleur** pour obtenir un traitement de l’immeuble.',
       ],
     },
@@ -219,7 +219,7 @@ const fiche: RefontePun = {
       intro: 'Restauration, commerces alimentaires, établissements accueillant du public : le règlement européen sur l’hygiène des denrées impose des procédures de lutte contre les nuisibles. Nous les mettons en place et les documentons.',
       items: [
         { t: 'Restaurants et traiteurs', x: 'Sous les pianos, derrière les groupes froids, autour de la plonge : visites programmées entre les services, et un classeur de suivi consultable lors d’un contrôle.' },
-        { t: 'Boulangeries et épiceries', x: 'Fournils chauds, réserves, livraisons : gel dans les zones à risque, inspection des arrivages, fréquence adaptée.' },
+        { t: 'Boulangeries et épiceries', x: 'Fournils chauds, réserves, livraisons : gel dans les zones à risque, inspection des arrivages, visites au rythme de l’activité.' },
         { t: 'Cuisines collectives', x: 'Cantines et offices : interventions planifiées en dehors des repas, compte rendu à chaque visite.' },
         { t: 'Syndics et bailleurs', x: 'Traitement par colonne, par cage ou par bâtiment, caves, parkings et locaux à ordures inclus, avec un bilan par logement.' },
       ],
