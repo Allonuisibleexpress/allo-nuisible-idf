@@ -15,6 +15,8 @@ import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
+import v_corbeil_essonnes from './corbeil-essonnes'
+import v_evry_courcouronnes from './evry-courcouronnes'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
@@ -33,6 +35,7 @@ import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_massy from './massy'
 import v_meaux from './meaux'
 import v_melun from './melun'
 import v_montigny_le_bretonneux from './montigny-le-bretonneux'
@@ -72,6 +75,7 @@ import v_saint_maurice from './saint-maurice'
 import v_sainte_genevieve_des_bois from './sainte-genevieve-des-bois'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
+import v_savigny_sur_orge from './savigny-sur-orge'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_trappes from './trappes'
@@ -103,6 +107,8 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
+  'corbeil-essonnes': v_corbeil_essonnes,
+  'evry-courcouronnes': v_evry_courcouronnes,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gentilly': v_gentilly,
@@ -121,6 +127,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'mandres-les-roses': v_mandres_les_roses,
   'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
+  'massy': v_massy,
   'meaux': v_meaux,
   'melun': v_melun,
   'montigny-le-bretonneux': v_montigny_le_bretonneux,
@@ -160,6 +167,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'sainte-genevieve-des-bois': v_sainte_genevieve_des_bois,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
+  'savigny-sur-orge': v_savigny_sur_orge,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
   'trappes': v_trappes,
