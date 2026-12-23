@@ -20,6 +20,8 @@ import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_champs_sur_marne from './champs-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
+import v_chatenay_malabry from './chatenay-malabry'
+import v_chatillon from './chatillon'
 import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
@@ -56,6 +58,7 @@ import v_levallois_perret from './levallois-perret'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_livry_gargan from './livry-gargan'
 import v_maisons_alfort from './maisons-alfort'
+import v_malakoff from './malakoff'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
@@ -78,6 +81,7 @@ import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
+import v_puteaux from './puteaux'
 import v_ris_orangis from './ris-orangis'
 import v_rueil_malmaison from './rueil-malmaison'
 import v_rungis from './rungis'
@@ -130,6 +134,8 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'champigny-sur-marne': v_champigny_sur_marne,
   'champs-sur-marne': v_champs_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
+  'chatenay-malabry': v_chatenay_malabry,
+  'chatillon': v_chatillon,
   'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
@@ -166,6 +172,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'limeil-brevannes': v_limeil_brevannes,
   'livry-gargan': v_livry_gargan,
   'maisons-alfort': v_maisons_alfort,
+  'malakoff': v_malakoff,
   'mandres-les-roses': v_mandres_les_roses,
   'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
@@ -188,6 +195,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'perigny': v_perigny,
   'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
+  'puteaux': v_puteaux,
   'ris-orangis': v_ris_orangis,
   'rueil-malmaison': v_rueil_malmaison,
   'rungis': v_rungis,
