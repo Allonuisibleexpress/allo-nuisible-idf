@@ -11,6 +11,7 @@ import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
+import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
@@ -29,6 +30,8 @@ import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_meaux from './meaux'
+import v_melun from './melun'
 import v_montreuil from './montreuil'
 import v_nanterre from './nanterre'
 import v_nogent_sur_marne from './nogent-sur-marne'
@@ -66,6 +69,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
+  'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
@@ -84,6 +88,8 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
   'marolles-en-brie': v_marolles_en_brie,
+  'meaux': v_meaux,
+  'melun': v_melun,
   'montreuil': v_montreuil,
   'nanterre': v_nanterre,
   'nogent-sur-marne': v_nogent_sur_marne,
