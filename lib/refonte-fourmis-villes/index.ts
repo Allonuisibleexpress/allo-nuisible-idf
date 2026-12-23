@@ -4,6 +4,7 @@ import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
 import v_asnieres_sur_seine from './asnieres-sur-seine'
+import v_aulnay_sous_bois from './aulnay-sous-bois'
 import v_bagnolet from './bagnolet'
 import v_bobigny from './bobigny'
 import v_boissy_saint_leger from './boissy-saint-leger'
@@ -22,6 +23,7 @@ import v_colombes from './colombes'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_courbevoie from './courbevoie'
 import v_creteil from './creteil'
+import v_epinay_sur_seine from './epinay-sur-seine'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
@@ -34,6 +36,7 @@ import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
 import v_les_lilas from './les-lilas'
 import v_limeil_brevannes from './limeil-brevannes'
+import v_livry_gargan from './livry-gargan'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
@@ -77,6 +80,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
   'asnieres-sur-seine': v_asnieres_sur_seine,
+  'aulnay-sous-bois': v_aulnay_sous_bois,
   'bagnolet': v_bagnolet,
   'bobigny': v_bobigny,
   'boissy-saint-leger': v_boissy_saint_leger,
@@ -95,6 +99,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'courbevoie': v_courbevoie,
   'creteil': v_creteil,
+  'epinay-sur-seine': v_epinay_sur_seine,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gentilly': v_gentilly,
@@ -107,6 +112,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'le-plessis-trevise': v_le_plessis_trevise,
   'les-lilas': v_les_lilas,
   'limeil-brevannes': v_limeil_brevannes,
+  'livry-gargan': v_livry_gargan,
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
   'mantes-la-jolie': v_mantes_la_jolie,
