@@ -14,6 +14,7 @@ import v_bry_sur_marne from './bry-sur-marne'
 import v_bussy_saint_georges from './bussy-saint-georges'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
+import v_champs_sur_marne from './champs-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
 import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
@@ -21,9 +22,11 @@ import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_clichy from './clichy'
 import v_colombes from './colombes'
+import v_combs_la_ville from './combs-la-ville'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_courbevoie from './courbevoie'
 import v_creteil from './creteil'
+import v_dammarie_les_lys from './dammarie-les-lys'
 import v_epinay_sur_seine from './epinay-sur-seine'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
@@ -74,6 +77,7 @@ import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
+import v_villeparisis from './villeparisis'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_vitry_sur_seine from './vitry-sur-seine'
@@ -93,6 +97,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'bussy-saint-georges': v_bussy_saint_georges,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
+  'champs-sur-marne': v_champs_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
   'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
@@ -100,9 +105,11 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'choisy-le-roi': v_choisy_le_roi,
   'clichy': v_clichy,
   'colombes': v_colombes,
+  'combs-la-ville': v_combs_la_ville,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'courbevoie': v_courbevoie,
   'creteil': v_creteil,
+  'dammarie-les-lys': v_dammarie_les_lys,
   'epinay-sur-seine': v_epinay_sur_seine,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
@@ -153,6 +160,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
+  'villeparisis': v_villeparisis,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'vitry-sur-seine': v_vitry_sur_seine,
