@@ -11,6 +11,7 @@ import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_combs_la_ville from './combs-la-ville'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_corbeil_essonnes from './corbeil-essonnes'
+import v_dammarie_les_lys from './dammarie-les-lys'
 import v_evry_courcouronnes from './evry-courcouronnes'
 import v_houilles from './houilles'
 import v_la_queue_en_brie from './la-queue-en-brie'
@@ -25,6 +26,7 @@ import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_massy from './massy'
 import v_meaux from './meaux'
+import v_melun from './melun'
 import v_meudon from './meudon'
 import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_neuilly_sur_seine from './neuilly-sur-seine'
@@ -41,6 +43,7 @@ import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
+import v_savigny_le_temple from './savigny-le-temple'
 import v_savigny_sur_orge from './savigny-sur-orge'
 import v_sceaux from './sceaux'
 import v_sucy_en_brie from './sucy-en-brie'
@@ -65,6 +68,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'combs-la-ville': v_combs_la_ville,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'corbeil-essonnes': v_corbeil_essonnes,
+  'dammarie-les-lys': v_dammarie_les_lys,
   'evry-courcouronnes': v_evry_courcouronnes,
   'houilles': v_houilles,
   'la-queue-en-brie': v_la_queue_en_brie,
@@ -79,6 +83,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'marolles-en-brie': v_marolles_en_brie,
   'massy': v_massy,
   'meaux': v_meaux,
+  'melun': v_melun,
   'meudon': v_meudon,
   'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'neuilly-sur-seine': v_neuilly_sur_seine,
@@ -95,6 +100,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
+  'savigny-le-temple': v_savigny_le_temple,
   'savigny-sur-orge': v_savigny_sur_orge,
   'sceaux': v_sceaux,
   'sucy-en-brie': v_sucy_en_brie,
