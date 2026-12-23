@@ -10,13 +10,16 @@ import v_bry_sur_marne from './bry-sur-marne'
 import v_bussy_saint_georges from './bussy-saint-georges'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
+import v_champs_sur_marne from './champs-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
 import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_combs_la_ville from './combs-la-ville'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_corbeil_essonnes from './corbeil-essonnes'
+import v_dammarie_les_lys from './dammarie-les-lys'
 import v_evry_courcouronnes from './evry-courcouronnes'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
@@ -89,6 +92,7 @@ import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
+import v_villeparisis from './villeparisis'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_viry_chatillon from './viry-chatillon'
@@ -105,13 +109,16 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'bussy-saint-georges': v_bussy_saint_georges,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
+  'champs-sur-marne': v_champs_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
   'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'combs-la-ville': v_combs_la_ville,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'corbeil-essonnes': v_corbeil_essonnes,
+  'dammarie-les-lys': v_dammarie_les_lys,
   'evry-courcouronnes': v_evry_courcouronnes,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
@@ -184,6 +191,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
+  'villeparisis': v_villeparisis,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'viry-chatillon': v_viry_chatillon,
