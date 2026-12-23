@@ -6,6 +6,7 @@ import v_antony from './antony'
 import v_arcueil from './arcueil'
 import v_argenteuil from './argenteuil'
 import v_asnieres_sur_seine from './asnieres-sur-seine'
+import v_athis_mons from './athis-mons'
 import v_aubervilliers from './aubervilliers'
 import v_aulnay_sous_bois from './aulnay-sous-bois'
 import v_bagneux from './bagneux'
@@ -33,6 +34,7 @@ import v_clamart from './clamart'
 import v_clichy from './clichy'
 import v_clichy_sous_bois from './clichy-sous-bois'
 import v_colombes from './colombes'
+import v_corbeil_essonnes from './corbeil-essonnes'
 import v_courbevoie from './courbevoie'
 import v_creteil from './creteil'
 import v_dep_essonne from './dep-essonne'
@@ -45,6 +47,7 @@ import v_dep_val_de_marne from './dep-val-de-marne'
 import v_dep_yvelines from './dep-yvelines'
 import v_drancy from './drancy'
 import v_epinay_sur_seine from './epinay-sur-seine'
+import v_evry_courcouronnes from './evry-courcouronnes'
 import v_fontenay_aux_roses from './fontenay-aux-roses'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_franconville from './franconville'
@@ -79,6 +82,7 @@ import v_malakoff from './malakoff'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_marnes_la_coquette from './marnes-la-coquette'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_massy from './massy'
 import v_meaux from './meaux'
 import v_meudon from './meudon'
 import v_montfermeil from './montfermeil'
@@ -93,6 +97,7 @@ import v_noisy_le_grand from './noisy-le-grand'
 import v_noisy_le_sec from './noisy-le-sec'
 import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_palaiseau from './palaiseau'
 import v_pantin from './pantin'
 import v_paris_1 from './paris-1'
 import v_paris_10 from './paris-10'
@@ -117,6 +122,7 @@ import v_paris_9 from './paris-9'
 import v_perigny from './perigny'
 import v_pontoise from './pontoise'
 import v_puteaux from './puteaux'
+import v_ris_orangis from './ris-orangis'
 import v_romainville from './romainville'
 import v_rosny_sous_bois from './rosny-sous-bois'
 import v_rueil_malmaison from './rueil-malmaison'
@@ -127,8 +133,10 @@ import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_saint_ouen_sur_seine from './saint-ouen-sur-seine'
+import v_sainte_genevieve_des_bois from './sainte-genevieve-des-bois'
 import v_santeny from './santeny'
 import v_sarcelles from './sarcelles'
+import v_savigny_sur_orge from './savigny-sur-orge'
 import v_sceaux from './sceaux'
 import v_sevran from './sevran'
 import v_sevres from './sevres'
@@ -140,6 +148,7 @@ import v_tremblay_en_france from './tremblay-en-france'
 import v_valenton from './valenton'
 import v_vanves from './vanves'
 import v_vaucresson from './vaucresson'
+import v_vigneux_sur_seine from './vigneux-sur-seine'
 import v_ville_d_avray from './ville-d-avray'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
@@ -151,6 +160,7 @@ import v_villepinte from './villepinte'
 import v_villiers_le_bel from './villiers-le-bel'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
+import v_viry_chatillon from './viry-chatillon'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
 const PLUS: Record<string, PunPlus> = {
@@ -160,6 +170,7 @@ const PLUS: Record<string, PunPlus> = {
   'arcueil': v_arcueil,
   'argenteuil': v_argenteuil,
   'asnieres-sur-seine': v_asnieres_sur_seine,
+  'athis-mons': v_athis_mons,
   'aubervilliers': v_aubervilliers,
   'aulnay-sous-bois': v_aulnay_sous_bois,
   'bagneux': v_bagneux,
@@ -187,6 +198,7 @@ const PLUS: Record<string, PunPlus> = {
   'clichy': v_clichy,
   'clichy-sous-bois': v_clichy_sous_bois,
   'colombes': v_colombes,
+  'corbeil-essonnes': v_corbeil_essonnes,
   'courbevoie': v_courbevoie,
   'creteil': v_creteil,
   'dep-essonne': v_dep_essonne,
@@ -199,6 +211,7 @@ const PLUS: Record<string, PunPlus> = {
   'dep-yvelines': v_dep_yvelines,
   'drancy': v_drancy,
   'epinay-sur-seine': v_epinay_sur_seine,
+  'evry-courcouronnes': v_evry_courcouronnes,
   'fontenay-aux-roses': v_fontenay_aux_roses,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'franconville': v_franconville,
@@ -233,6 +246,7 @@ const PLUS: Record<string, PunPlus> = {
   'mandres-les-roses': v_mandres_les_roses,
   'marnes-la-coquette': v_marnes_la_coquette,
   'marolles-en-brie': v_marolles_en_brie,
+  'massy': v_massy,
   'meaux': v_meaux,
   'meudon': v_meudon,
   'montfermeil': v_montfermeil,
@@ -247,6 +261,7 @@ const PLUS: Record<string, PunPlus> = {
   'noisy-le-sec': v_noisy_le_sec,
   'orly': v_orly,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'palaiseau': v_palaiseau,
   'pantin': v_pantin,
   'paris-1': v_paris_1,
   'paris-10': v_paris_10,
@@ -271,6 +286,7 @@ const PLUS: Record<string, PunPlus> = {
   'perigny': v_perigny,
   'pontoise': v_pontoise,
   'puteaux': v_puteaux,
+  'ris-orangis': v_ris_orangis,
   'romainville': v_romainville,
   'rosny-sous-bois': v_rosny_sous_bois,
   'rueil-malmaison': v_rueil_malmaison,
@@ -281,8 +297,10 @@ const PLUS: Record<string, PunPlus> = {
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
   'saint-ouen-sur-seine': v_saint_ouen_sur_seine,
+  'sainte-genevieve-des-bois': v_sainte_genevieve_des_bois,
   'santeny': v_santeny,
   'sarcelles': v_sarcelles,
+  'savigny-sur-orge': v_savigny_sur_orge,
   'sceaux': v_sceaux,
   'sevran': v_sevran,
   'sevres': v_sevres,
@@ -294,6 +312,7 @@ const PLUS: Record<string, PunPlus> = {
   'valenton': v_valenton,
   'vanves': v_vanves,
   'vaucresson': v_vaucresson,
+  'vigneux-sur-seine': v_vigneux_sur_seine,
   'ville-d-avray': v_ville_d_avray,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
@@ -305,6 +324,7 @@ const PLUS: Record<string, PunPlus> = {
   'villiers-le-bel': v_villiers_le_bel,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
+  'viry-chatillon': v_viry_chatillon,
   'vitry-sur-seine': v_vitry_sur_seine,
 }
 export const punPlus = (slug: string): PunPlus | undefined => PLUS[slug]
