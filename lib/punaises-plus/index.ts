@@ -1,11 +1,19 @@
 // Généré par maquettes/outils/punaises-plus/index.py
 import type { PunPlus } from './type'
 import v_alfortville from './alfortville'
+import v_antony from './antony'
+import v_arcueil from './arcueil'
 import v_asnieres_sur_seine from './asnieres-sur-seine'
+import v_aubervilliers from './aubervilliers'
+import v_aulnay_sous_bois from './aulnay-sous-bois'
+import v_bagneux from './bagneux'
 import v_boulogne_billancourt from './boulogne-billancourt'
+import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
+import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_clamart from './clamart'
 import v_clichy from './clichy'
 import v_colombes from './colombes'
 import v_courbevoie from './courbevoie'
@@ -16,40 +24,78 @@ import v_dep_seine_saint_denis from './dep-seine-saint-denis'
 import v_dep_val_d_oise from './dep-val-d-oise'
 import v_dep_val_de_marne from './dep-val-de-marne'
 import v_dep_yvelines from './dep-yvelines'
+import v_drancy from './drancy'
+import v_epinay_sur_seine from './epinay-sur-seine'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
+import v_fresnes from './fresnes'
+import v_gennevilliers from './gennevilliers'
+import v_gentilly from './gentilly'
 import v_issy_les_moulineaux from './issy-les-moulineaux'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
+import v_l_hay_les_roses from './l-hay-les-roses'
+import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_levallois_perret from './levallois-perret'
 import v_maisons_alfort from './maisons-alfort'
 import v_meaux from './meaux'
+import v_meudon from './meudon'
+import v_montreuil from './montreuil'
+import v_montrouge from './montrouge'
 import v_nanterre from './nanterre'
+import v_neuilly_sur_seine from './neuilly-sur-seine'
 import v_nogent_sur_marne from './nogent-sur-marne'
+import v_noisy_le_grand from './noisy-le-grand'
+import v_orly from './orly'
+import v_pantin from './pantin'
+import v_paris_1 from './paris-1'
 import v_paris_10 from './paris-10'
 import v_paris_11 from './paris-11'
 import v_paris_12 from './paris-12'
 import v_paris_13 from './paris-13'
 import v_paris_14 from './paris-14'
 import v_paris_15 from './paris-15'
+import v_paris_17 from './paris-17'
 import v_paris_18 from './paris-18'
 import v_paris_19 from './paris-19'
+import v_paris_2 from './paris-2'
 import v_paris_20 from './paris-20'
+import v_paris_3 from './paris-3'
+import v_paris_4 from './paris-4'
+import v_paris_5 from './paris-5'
+import v_paris_6 from './paris-6'
+import v_paris_7 from './paris-7'
+import v_paris_8 from './paris-8'
+import v_paris_9 from './paris-9'
+import v_puteaux from './puteaux'
 import v_rueil_malmaison from './rueil-malmaison'
+import v_saint_denis from './saint-denis'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
+import v_saint_ouen_sur_seine from './saint-ouen-sur-seine'
+import v_sevran from './sevran'
+import v_suresnes from './suresnes'
+import v_thiais from './thiais'
 import v_villejuif from './villejuif'
 import v_vincennes from './vincennes'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
 const PLUS: Record<string, PunPlus> = {
   'alfortville': v_alfortville,
+  'antony': v_antony,
+  'arcueil': v_arcueil,
   'asnieres-sur-seine': v_asnieres_sur_seine,
+  'aubervilliers': v_aubervilliers,
+  'aulnay-sous-bois': v_aulnay_sous_bois,
+  'bagneux': v_bagneux,
   'boulogne-billancourt': v_boulogne_billancourt,
+  'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
+  'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'clamart': v_clamart,
   'clichy': v_clichy,
   'colombes': v_colombes,
   'courbevoie': v_courbevoie,
@@ -60,29 +106,59 @@ const PLUS: Record<string, PunPlus> = {
   'dep-val-d-oise': v_dep_val_d_oise,
   'dep-val-de-marne': v_dep_val_de_marne,
   'dep-yvelines': v_dep_yvelines,
+  'drancy': v_drancy,
+  'epinay-sur-seine': v_epinay_sur_seine,
   'fontenay-sous-bois': v_fontenay_sous_bois,
+  'fresnes': v_fresnes,
+  'gennevilliers': v_gennevilliers,
+  'gentilly': v_gentilly,
   'issy-les-moulineaux': v_issy_les_moulineaux,
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
+  'l-hay-les-roses': v_l_hay_les_roses,
+  'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'levallois-perret': v_levallois_perret,
   'maisons-alfort': v_maisons_alfort,
   'meaux': v_meaux,
+  'meudon': v_meudon,
+  'montreuil': v_montreuil,
+  'montrouge': v_montrouge,
   'nanterre': v_nanterre,
+  'neuilly-sur-seine': v_neuilly_sur_seine,
   'nogent-sur-marne': v_nogent_sur_marne,
+  'noisy-le-grand': v_noisy_le_grand,
+  'orly': v_orly,
+  'pantin': v_pantin,
+  'paris-1': v_paris_1,
   'paris-10': v_paris_10,
   'paris-11': v_paris_11,
   'paris-12': v_paris_12,
   'paris-13': v_paris_13,
   'paris-14': v_paris_14,
   'paris-15': v_paris_15,
+  'paris-17': v_paris_17,
   'paris-18': v_paris_18,
   'paris-19': v_paris_19,
+  'paris-2': v_paris_2,
   'paris-20': v_paris_20,
+  'paris-3': v_paris_3,
+  'paris-4': v_paris_4,
+  'paris-5': v_paris_5,
+  'paris-6': v_paris_6,
+  'paris-7': v_paris_7,
+  'paris-8': v_paris_8,
+  'paris-9': v_paris_9,
+  'puteaux': v_puteaux,
   'rueil-malmaison': v_rueil_malmaison,
+  'saint-denis': v_saint_denis,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
+  'saint-ouen-sur-seine': v_saint_ouen_sur_seine,
+  'sevran': v_sevran,
+  'suresnes': v_suresnes,
+  'thiais': v_thiais,
   'villejuif': v_villejuif,
   'vincennes': v_vincennes,
   'vitry-sur-seine': v_vitry_sur_seine,
