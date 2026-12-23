@@ -12,6 +12,7 @@ import v_charenton_le_pont from './charenton-le-pont'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
@@ -26,6 +27,7 @@ import v_les_lilas from './les-lilas'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
+import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
@@ -52,6 +54,7 @@ import v_paris_7 from './paris-7'
 import v_paris_8 from './paris-8'
 import v_paris_9 from './paris-9'
 import v_perigny from './perigny'
+import v_poissy from './poissy'
 import v_rungis from './rungis'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
@@ -84,6 +87,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gentilly': v_gentilly,
@@ -98,6 +102,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
+  'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
@@ -124,6 +129,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'paris-8': v_paris_8,
   'paris-9': v_paris_9,
   'perigny': v_perigny,
+  'poissy': v_poissy,
   'rungis': v_rungis,
   'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
