@@ -3,7 +3,10 @@ import type { RefontePun } from '@/lib/refonte-punaises'
 import v_athis_mons from './athis-mons'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bry_sur_marne from './bry-sur-marne'
+import v_bussy_saint_georges from './bussy-saint-georges'
 import v_champigny_sur_marne from './champigny-sur-marne'
+import v_champs_sur_marne from './champs-sur-marne'
+import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_evry_courcouronnes from './evry-courcouronnes'
@@ -48,7 +51,10 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'athis-mons': v_athis_mons,
   'boissy-saint-leger': v_boissy_saint_leger,
   'bry-sur-marne': v_bry_sur_marne,
+  'bussy-saint-georges': v_bussy_saint_georges,
   'champigny-sur-marne': v_champigny_sur_marne,
+  'champs-sur-marne': v_champs_sur_marne,
+  'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'evry-courcouronnes': v_evry_courcouronnes,
