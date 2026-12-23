@@ -7,6 +7,7 @@ import v_athis_mons from './athis-mons'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_bry_sur_marne from './bry-sur-marne'
+import v_bussy_saint_georges from './bussy-saint-georges'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
@@ -66,6 +67,7 @@ import v_paris_8 from './paris-8'
 import v_paris_9 from './paris-9'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
+import v_pontault_combault from './pontault-combault'
 import v_ris_orangis from './ris-orangis'
 import v_rungis from './rungis'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
@@ -75,6 +77,7 @@ import v_saint_maurice from './saint-maurice'
 import v_sainte_genevieve_des_bois from './sainte-genevieve-des-bois'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
+import v_savigny_le_temple from './savigny-le-temple'
 import v_savigny_sur_orge from './savigny-sur-orge'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
@@ -99,6 +102,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'bry-sur-marne': v_bry_sur_marne,
+  'bussy-saint-georges': v_bussy_saint_georges,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
@@ -158,6 +162,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'paris-9': v_paris_9,
   'perigny': v_perigny,
   'poissy': v_poissy,
+  'pontault-combault': v_pontault_combault,
   'ris-orangis': v_ris_orangis,
   'rungis': v_rungis,
   'saint-germain-en-laye': v_saint_germain_en_laye,
@@ -167,6 +172,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'sainte-genevieve-des-bois': v_sainte_genevieve_des_bois,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
+  'savigny-le-temple': v_savigny_le_temple,
   'savigny-sur-orge': v_savigny_sur_orge,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
