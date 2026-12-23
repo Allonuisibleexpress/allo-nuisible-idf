@@ -12,6 +12,13 @@ print(f'# {slug}')
 if geo:
     print(f"Insee {geo['code']} · CP {geo['cp']} · {geo['population']} habitants · {geo['surface']/100:.2f} km² · densité {geo['population']/(geo['surface']/100):.0f} hab/km² (geo.api.gouv.fr, source geo('{geo['code']}', '{geo['nom']}'))")
 print(f'Dossier sourcé : maquettes/outils/derat-blocs/dossiers/{slug}.txt')
+ins = json.load(open(f'{H}/../punaises-plus/insee.json')).get(slug)
+if ins:
+    print(f"\n## Insee, dossier complet (RP 2023) · source à citer : {{ label: 'Insee, dossier complet, {geo['nom'] if geo else slug} ({ins['code']}) : logements et ménages, RP 2023', url: 'https://www.insee.fr/fr/statistiques/2011101?geo=COM-{ins['code']}' }}")
+    for k, v in ins.items():
+        if k == 'code': continue
+        print(f'[{k}]')
+        for l in v: print('  ' + ' | '.join(l))
 print('\n## Pages existantes de la ville (liens permis)')
 for base in ['deratisation','punaises-de-lit','souris','fourmis','puces','acariens','anthrenes','destruction-nid-guepes','destruction-nid-frelon','chenilles-processionnaires','nettoyage-diogene']:
     if f'/{base}/{slug}' in urls: print(f'/{base}/{slug}')

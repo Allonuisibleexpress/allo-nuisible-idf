@@ -94,3 +94,28 @@ Pour chaque ville : nombre de mots, recopie, les 5 photos choisies, et tout fait
 Une chaîne coupée par un retour à la ligne casse la construction du site entier. Après verif_caf, lance aussi :
 `/Users/khloe/.local/node-v22.23.3-darwin-arm64/bin/node maquettes/outils/cafards/syntaxe.js`
 Il doit afficher « syntaxe OK ». Aucune chaîne entre apostrophes droites ne doit contenir de retour à la ligne.
+
+# Mise à jour du 23/12/2026 (prioritaire sur ce qui précède)
+- `maj: '2026-12-23'`. Une ville sans fichier dans `lib/refonte-cafards-villes/` est à écrire ; ne touche jamais au fichier d'une autre ville.
+- infos_caf.py donne désormais les **tableaux Insee RP 2023** (logements, période de construction, pièces, statut, ménages, emménagement, hôtels)
+  avec la source toute prête à ajouter dans `sources`. Appuie-toi dessus : 2 des 4 `chiffres` et plusieurs phrases du texte doivent
+  venir de là (valeur exacte, ou « près de » avec le chiffre exact à côté, aucun calcul approximatif). Un chiffre Insee mesure le
+  logement, jamais les cafards : ne pas laisser croire l'inverse.
+- **Longueur : 5 000 mots écrits au moins** (4 500 pour une commune de moins de 6 000 habitants), sans remplissage.
+- **Mots interdits en plus** (contrôlés) : souvent, la plupart, nombreux/nombreuse, beaucoup, fréquent/fréquemment, majorité, presque toujours,
+  volontiers, prix ferme, « – », et la suite de lettres « tant d » (donc ni « autant de », « pourtant d », « montant de »,
+  « important de », « constant d », « distant de », « restant de »). Le contrôle cherche les lettres, pas les mots.
+- **Exemples** : toute situation inventée se lit comme un exemple (« situation type », « exemple type », « imaginons »), dans le titre
+  ou l'introduction du bloc ; jamais comme un vrai client ou un vrai dossier.
+- **Prestations confirmées** : logements, hôtels, restaurants et commerces, bureaux, foyers, Ehpad, péniches habitées. Rien pour les cliniques,
+  hôpitaux, véhicules, caravanes, bateaux de plaisance.
+- **Conseils juridiques** : prudents. Le bailleur doit un logement exempt de nuisibles (loi de 1989, art. 6) ; ne dis jamais au locataire de payer puis
+  d'envoyer la facture, ni de suspendre son loyer ; conseille l'écrit daté, puis l'ADIL ou le conciliateur, qui aide sans trancher.
+- Réponses « Oui » / « Non » : vérifie que la première phrase répond vraiment à la question posée et qu'elle est exacte.
+- **Paris** : les pages sont par arrondissement (`paris-12` : « Paris 12e », « (75012) », « le 12e »). Le titre de la source geo est
+  `geo('75112', 'Paris 12e arrondissement')`. Page département : `/cafards/paris` (et non val-de-marne). Voisines : arrondissements ou communes
+  réellement limitrophes et existants. Bailleurs sociaux, marques, magasins et restaurants jamais nommés ; monuments, rues, marchés, gares : oui, s'ils sont dans le dossier.
+- Hors 94 : lien vers la page de **son** département (`/cafards/essonne`, `/cafards/yvelines`, `/cafards/seine-et-marne`, `/cafards/seine-saint-denis`), jamais `/cafards/val-de-marne`.
+- Tout script temporaire porte le slug d'une de tes villes dans son nom, et reste dans le dossier temporaire.
+- Compte rendu : 6 lignes au plus.
+- **Bâti d'un lieu précis** : n'affirme rien qui ne soit ni dans le dossier ni dans l'Insee, même plausible (entresol, atelier redécoupé, cave commune…). Écris-le comme une vérification (« nous regardons si… », « quand une cuisine a été déplacée… »), légendes de photos comprises.

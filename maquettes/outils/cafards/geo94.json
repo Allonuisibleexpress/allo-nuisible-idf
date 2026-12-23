@@ -320,5 +320,369 @@
   "code": "94081",
   "population": 93963,
   "surface": 1165.9
+ },
+ "paris-12": {
+  "code": "75112",
+  "nom": "Paris 12e Arrondissement",
+  "cp": "75012",
+  "population": 138024,
+  "surface": 1637.05
+ },
+ "paris-1": {
+  "code": "75101",
+  "nom": "Paris 1er Arrondissement",
+  "cp": "75001",
+  "population": 15114,
+  "surface": 182.73
+ },
+ "paris-2": {
+  "code": "75102",
+  "nom": "Paris 2e Arrondissement",
+  "cp": "75002",
+  "population": 19847,
+  "surface": 99.16
+ },
+ "paris-3": {
+  "code": "75103",
+  "nom": "Paris 3e Arrondissement",
+  "cp": "75003",
+  "population": 32179,
+  "surface": 116.95
+ },
+ "paris-4": {
+  "code": "75104",
+  "nom": "Paris 4e Arrondissement",
+  "cp": "75004",
+  "population": 27332,
+  "surface": 159.51
+ },
+ "paris-5": {
+  "code": "75105",
+  "nom": "Paris 5e Arrondissement",
+  "cp": "75005",
+  "population": 55252,
+  "surface": 254.14
+ },
+ "paris-6": {
+  "code": "75106",
+  "nom": "Paris 6e Arrondissement",
+  "cp": "75006",
+  "population": 40389,
+  "surface": 215.09
+ },
+ "paris-7": {
+  "code": "75107",
+  "nom": "Paris 7e Arrondissement",
+  "cp": "75007",
+  "population": 48015,
+  "surface": 408.5
+ },
+ "paris-8": {
+  "code": "75108",
+  "nom": "Paris 8e Arrondissement",
+  "cp": "75008",
+  "population": 35317,
+  "surface": 387.8
+ },
+ "paris-9": {
+  "code": "75109",
+  "nom": "Paris 9e Arrondissement",
+  "cp": "75009",
+  "population": 57271,
+  "surface": 217.78
+ },
+ "paris-10": {
+  "code": "75110",
+  "nom": "Paris 10e Arrondissement",
+  "cp": "75010",
+  "population": 83873,
+  "surface": 288.8
+ },
+ "paris-11": {
+  "code": "75111",
+  "nom": "Paris 11e Arrondissement",
+  "cp": "75011",
+  "population": 138170,
+  "surface": 364.82
+ },
+ "paris-13": {
+  "code": "75113",
+  "nom": "Paris 13e Arrondissement",
+  "cp": "75013",
+  "population": 181271,
+  "surface": 713.37
+ },
+ "paris-14": {
+  "code": "75114",
+  "nom": "Paris 14e Arrondissement",
+  "cp": "75014",
+  "population": 136455,
+  "surface": 560.97
+ },
+ "paris-15": {
+  "code": "75115",
+  "nom": "Paris 15e Arrondissement",
+  "cp": "75015",
+  "population": 229713,
+  "surface": 846.64
+ },
+ "paris-16": {
+  "code": "75116",
+  "nom": "Paris 16e Arrondissement",
+  "cp": "75016 / 75116",
+  "population": 159386,
+  "surface": 1639.85
+ },
+ "paris-17": {
+  "code": "75117",
+  "nom": "Paris 17e Arrondissement",
+  "cp": "75017",
+  "population": 159212,
+  "surface": 566.11
+ },
+ "paris-18": {
+  "code": "75118",
+  "nom": "Paris 18e Arrondissement",
+  "cp": "75018",
+  "population": 183127,
+  "surface": 599.13
+ },
+ "paris-19": {
+  "code": "75119",
+  "nom": "Paris 19e Arrondissement",
+  "cp": "75019",
+  "population": 178691,
+  "surface": 677.99
+ },
+ "paris-20": {
+  "code": "75120",
+  "nom": "Paris 20e Arrondissement",
+  "cp": "75020",
+  "population": 185140,
+  "surface": 599.65
+ },
+ "creteil": {
+  "code": "94028",
+  "nom": "Créteil",
+  "cp": "94000",
+  "population": 93397,
+  "surface": 1141.93
+ },
+ "versailles": {
+  "code": "78646",
+  "nom": "Versailles",
+  "cp": "78000",
+  "population": 84095,
+  "surface": 2615.05
+ },
+ "sartrouville": {
+  "code": "78586",
+  "nom": "Sartrouville",
+  "cp": "78500",
+  "population": 52763,
+  "surface": 847.03
+ },
+ "saint-germain-en-laye": {
+  "code": "78551",
+  "nom": "Saint-Germain-en-Laye",
+  "cp": "78100 / 78112",
+  "population": 45931,
+  "surface": 5309.05
+ },
+ "mantes-la-jolie": {
+  "code": "78361",
+  "nom": "Mantes-la-Jolie",
+  "cp": "78200",
+  "population": 43526,
+  "surface": 943.48
+ },
+ "poissy": {
+  "code": "78498",
+  "nom": "Poissy",
+  "cp": "78300",
+  "population": 40983,
+  "surface": 1288.18
+ },
+ "conflans-sainte-honorine": {
+  "code": "78172",
+  "nom": "Conflans-Sainte-Honorine",
+  "cp": "78700",
+  "population": 36958,
+  "surface": 987.64
+ },
+ "trappes": {
+  "code": "78621",
+  "nom": "Trappes",
+  "cp": "78190",
+  "population": 34689,
+  "surface": 1369.24
+ },
+ "les-mureaux": {
+  "code": "78440",
+  "nom": "Les Mureaux",
+  "cp": "78130",
+  "population": 34632,
+  "surface": 1237.23
+ },
+ "houilles": {
+  "code": "78311",
+  "nom": "Houilles",
+  "cp": "78800",
+  "population": 33983,
+  "surface": 447.58
+ },
+ "montigny-le-bretonneux": {
+  "code": "78423",
+  "nom": "Montigny-le-Bretonneux",
+  "cp": "78180",
+  "population": 32465,
+  "surface": 1070.01
+ },
+ "evry-courcouronnes": {
+  "code": "91228",
+  "nom": "Évry-Courcouronnes",
+  "cp": "91000 / 91080",
+  "population": 66919,
+  "surface": 1309.47
+ },
+ "corbeil-essonnes": {
+  "code": "91174",
+  "nom": "Corbeil-Essonnes",
+  "cp": "91100",
+  "population": 54471,
+  "surface": 1102.43
+ },
+ "massy": {
+  "code": "91377",
+  "nom": "Massy",
+  "cp": "91300",
+  "population": 51729,
+  "surface": 939.87
+ },
+ "savigny-sur-orge": {
+  "code": "91589",
+  "nom": "Savigny-sur-Orge",
+  "cp": "91600",
+  "population": 37601,
+  "surface": 697.12
+ },
+ "palaiseau": {
+  "code": "91477",
+  "nom": "Palaiseau",
+  "cp": "91120",
+  "population": 37471,
+  "surface": 1166.44
+ },
+ "athis-mons": {
+  "code": "91027",
+  "nom": "Athis-Mons",
+  "cp": "91200",
+  "population": 36613,
+  "surface": 860.6
+ },
+ "sainte-genevieve-des-bois": {
+  "code": "91549",
+  "nom": "Sainte-Geneviève-des-Bois",
+  "cp": "91700",
+  "population": 35438,
+  "surface": 938.35
+ },
+ "vigneux-sur-seine": {
+  "code": "91657",
+  "nom": "Vigneux-sur-Seine",
+  "cp": "91270",
+  "population": 31466,
+  "surface": 897.19
+ },
+ "ris-orangis": {
+  "code": "91521",
+  "nom": "Ris-Orangis",
+  "cp": "91130",
+  "population": 31189,
+  "surface": 836.27
+ },
+ "viry-chatillon": {
+  "code": "91687",
+  "nom": "Viry-Châtillon",
+  "cp": "91170",
+  "population": 30838,
+  "surface": 611.82
+ },
+ "meaux": {
+  "code": "77284",
+  "nom": "Meaux",
+  "cp": "77100",
+  "population": 56905,
+  "surface": 1537.45
+ },
+ "chelles": {
+  "code": "77108",
+  "nom": "Chelles",
+  "cp": "77500",
+  "population": 54620,
+  "surface": 1599.8
+ },
+ "melun": {
+  "code": "77288",
+  "nom": "Melun",
+  "cp": "77000",
+  "population": 45995,
+  "surface": 800.45
+ },
+ "pontault-combault": {
+  "code": "77373",
+  "nom": "Pontault-Combault",
+  "cp": "77340",
+  "population": 39096,
+  "surface": 1357.49
+ },
+ "savigny-le-temple": {
+  "code": "77445",
+  "nom": "Savigny-le-Temple",
+  "cp": "77176",
+  "population": 31148,
+  "surface": 1201.65
+ },
+ "bussy-saint-georges": {
+  "code": "77058",
+  "nom": "Bussy-Saint-Georges",
+  "cp": "77600",
+  "population": 27498,
+  "surface": 1527.79
+ },
+ "champs-sur-marne": {
+  "code": "77083",
+  "nom": "Champs-sur-Marne",
+  "cp": "77420",
+  "population": 27451,
+  "surface": 768.03
+ },
+ "villeparisis": {
+  "code": "77514",
+  "nom": "Villeparisis",
+  "cp": "77270",
+  "population": 26946,
+  "surface": 833.96
+ },
+ "dammarie-les-lys": {
+  "code": "77152",
+  "nom": "Dammarie-les-Lys",
+  "cp": "77190",
+  "population": 23559,
+  "surface": 1025.34
+ },
+ "combs-la-ville": {
+  "code": "77122",
+  "nom": "Combs-la-Ville",
+  "cp": "77380",
+  "population": 23350,
+  "surface": 1452.18
+ },
+ "les-lilas": {
+  "code": "93045",
+  "nom": "Les Lilas",
+  "cp": "93260",
+  "population": 23843,
+  "surface": 125.58
  }
 }

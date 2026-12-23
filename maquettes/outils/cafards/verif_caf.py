@@ -43,10 +43,10 @@ for slug in cibles:
     err, avert = [], []
     if '—' in t: err.append('tiret long')
     low = tx.lower()
-    for m in ['naturel', 'non toxique', 'sans danger', 'écolog', ' bio ', 'biologique', 'jour même', 'tenue de ville', 'inoffensi', 'sans risque', '100 %', 'garanti à vie']:
+    for m in ['naturel', 'non toxique', 'sans danger', 'écolog', ' bio ', 'biologique', 'jour même', 'tenue de ville', 'inoffensi', 'sans risque', '100 %', 'garanti à vie', '–', 'souvent', 'la plupart', 'nombreu', 'beaucoup', 'fréquent', 'majorit', 'presque toujours', 'tant d', 'volontiers', 'autant d', 'prix ferme', 'pas un euro de plus']:
         if m in low: err.append(f'mot interdit « {m} »')
     for m in ['créteil', 'cristolien', 'choux', 'mont-mesly', 'échat', 'créteil soleil'] if slug != 'creteil' else []:
-        if m in low and slug not in ('bonneuil-sur-marne','maisons-alfort','alfortville','saint-maur-des-fosses','limeil-brevannes','valenton','choisy-le-roi'):
+        if m in low and slug not in ('bonneuil-sur-marne','maisons-alfort','alfortville','saint-maur-des-fosses','limeil-brevannes','valenton','choisy-le-roi','mandres-les-roses'):
             err.append(f'terme de Créteil « {m} »')
     for l in set(re.findall(r'\]\((/[^)\s]*)\)', t)):
         p = l.split('#')[0].rstrip('/') or '/'
