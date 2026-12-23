@@ -139,7 +139,7 @@ const fiche: RefontePun = {
     { q: 'Que répondez-vous à une urgence un samedi soir à Corbeil-Essonnes ?', a: 'Que nous travaillons aussi le samedi soir. Appelez, expliquez ce qui presse (nourrisson, câble mordu, cuisine professionnelle) et suivez les premières consignes : fermer la pièce, couper le circuit abîmé, mettre la nourriture sous couvercle. Nous convenons ensuite d’un passage avec vous.' },
     { q: 'Puis-je vous demander une attestation pour mon départ du logement ?', a: 'Oui, une attestation est remise après l’intervention. Elle mentionne le traitement réalisé et peut être jointe à vos échanges avec le bailleur ou au dossier de sortie. Pensez à la demander avant l’état des lieux et à garder une copie avec le devis.' },
     { q: 'Autour de Corbeil-Essonnes, dans quelles villes traitez-vous les souris ?', a: 'Au nord-ouest, à [Évry-Courcouronnes](/souris/evry-courcouronnes). Nous allons aussi dans les autres communes limitrophes, comme Lisses, Villabé, Ormoy, Le Coudray-Montceaux, Étiolles ou Saint-Germain-lès-Corbeil. Tout le secteur est présenté sur la page [traitement des souris en Essonne](/souris/essonne).' },
-    { q: 'Si je déménage, la garantie d’un an me suit-elle ?', a: 'Non, elle concerne l’intervention réalisée dans un lieu précis, pas votre nouvelle adresse. Transmettez l’attestation à votre bailleur ou à l’acquéreur et interrogez-nous sur les conditions écrites au devis. Pour le nouveau logement, faites d’abord le contrôle décrit plus haut.' },
+    { q: 'Si je déménage, la garantie d’un an me suit-elle ?', a: 'La garantie porte sur les zones traitées à l’adresse du devis. Avant de partir, appelez-nous : nous vous dirons ce que prévoit le vôtre. Remettez aussi l’attestation à votre bailleur ou à l’acquéreur. Pour le nouveau logement, faites d’abord le contrôle décrit plus haut.' },
   ],
   faqComplete: true,
   sources: [GEO, INSEE_CORB, WIKI_VILLE, UC_IPM_SOURIS, NEBRASKA_G1105, CDC_NETTOYAGE, SPF_LEPTO, WIKI_HOUSE_MOUSE, LOI_89, SP_DECENT, CHARGES_F947, HYGIENE_852],
@@ -200,7 +200,7 @@ const fiche: RefontePun = {
     },
     tarifsIntro: 'À Corbeil-Essonnes, le prix d’un traitement contre les souris démarre à 120 € TTC pour un appartement, du studio au grand logement selon ce que nous constatons. Maison, cave de résidence, commerce : un devis gratuit fixe le montant avant toute intervention.',
     garantie: {
-      titre: 'Corbeil-Essonnes : un an de garantie attaché au logement traité',
+      titre: 'Corbeil-Essonnes : un an de garantie sur les pièces traitées',
       paras: [
         'Les occupants passent, les murs restent. Notre garantie d’un an vise le lieu où nous sommes intervenus : si des souris s’y montrent de nouveau pendant cette période, contactez-nous et nous reprendrons la recherche des accès, dans les conditions du devis.',
         'Rangez l’attestation avec le bail ou l’acte d’achat. Elle indique qu’un professionnel est passé, et elle évite au prochain occupant de se demander, devant une vieille crotte, si le problème est ancien ou nouveau.',
