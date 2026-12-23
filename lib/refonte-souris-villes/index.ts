@@ -14,6 +14,7 @@ import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
+import v_corbeil_essonnes from './corbeil-essonnes'
 import v_creteil from './creteil'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
@@ -42,6 +43,7 @@ import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
+import v_ris_orangis from './ris-orangis'
 import v_rungis from './rungis'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
@@ -55,6 +57,7 @@ import v_thiais from './thiais'
 import v_trappes from './trappes'
 import v_valenton from './valenton'
 import v_versailles from './versailles'
+import v_vigneux_sur_seine from './vigneux-sur-seine'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
@@ -79,6 +82,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
+  'corbeil-essonnes': v_corbeil_essonnes,
   'creteil': v_creteil,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
@@ -107,6 +111,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'perigny': v_perigny,
   'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
+  'ris-orangis': v_ris_orangis,
   'rungis': v_rungis,
   'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
@@ -120,6 +125,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'trappes': v_trappes,
   'valenton': v_valenton,
   'versailles': v_versailles,
+  'vigneux-sur-seine': v_vigneux_sur_seine,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
