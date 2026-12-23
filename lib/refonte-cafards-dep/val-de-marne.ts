@@ -249,7 +249,7 @@ const fiche: RefontePun = {
       titre: 'Urgence cafards dans le Val-de-Marne (94) : protéger la pièce, puis comprendre d’où ils viennent',
       paras: [
         'Des blattes courent dans votre cuisine ce soir ? Fermez la porte, mettez la nourriture à l’abri, éloignez le lit d’enfant du mur et prenez une photo. N’utilisez pas de fumigène : dans un immeuble, il peut transformer une **urgence** en problème d’étage ([les effets d’un fumigène](/blog/fumigene-anti-cafard)).',
-        'Composez ensuite le **07 68 07 72 19**. Notre **exterminateur** vous dira quand il peut passer et ce que coûtera le traitement. Restaurant avant le service, foyer collectif, logement avec une personne fragile : précisez-le, ces **urgences** sont examinées en premier.',
+        'Composez ensuite le **07 68 07 72 19**. Notre **exterminateur** vous dira quand il peut passer et ce que coûtera le traitement. Restaurant avant le service, foyer collectif, logement avec une personne fragile : précisez-le dès le début de l’appel, pour que nous tenions compte de ces **urgences** dans le planning.',
       ],
     },
     mairieNote: 'Dans le Val-de-Marne, certaines communes disposent d’un service d’hygiène, d’autres orientent simplement les habitants. La mairie s’occupe de ses bâtiments et de l’espace public. Pour votre logement, écrivez au **bailleur** ; pour la cave, la gaine ou le hall, au **syndic**. Un immeuble dégradé dans son ensemble peut être signalé à la commune.',
