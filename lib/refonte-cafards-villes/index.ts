@@ -22,6 +22,7 @@ import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
+import v_les_lilas from './les-lilas'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
@@ -40,7 +41,9 @@ import v_paris_15 from './paris-15'
 import v_paris_16 from './paris-16'
 import v_paris_17 from './paris-17'
 import v_paris_18 from './paris-18'
+import v_paris_19 from './paris-19'
 import v_paris_2 from './paris-2'
+import v_paris_20 from './paris-20'
 import v_paris_3 from './paris-3'
 import v_paris_4 from './paris-4'
 import v_paris_5 from './paris-5'
@@ -88,6 +91,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
+  'les-lilas': v_les_lilas,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
@@ -106,7 +110,9 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'paris-16': v_paris_16,
   'paris-17': v_paris_17,
   'paris-18': v_paris_18,
+  'paris-19': v_paris_19,
   'paris-2': v_paris_2,
+  'paris-20': v_paris_20,
   'paris-3': v_paris_3,
   'paris-4': v_paris_4,
   'paris-5': v_paris_5,
