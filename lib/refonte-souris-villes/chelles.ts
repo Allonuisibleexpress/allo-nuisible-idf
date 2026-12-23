@@ -43,7 +43,7 @@ const fiche: RefontePun = {
         photo: photoVille('chelles', 'gare.jpg', 'Le bâtiment de la gare de Chelles-Gournay', 'La **gare de Chelles-Gournay** : dans un petit logement, l’unique placard sert de réserve, et parfois de refuge à une souris.', 'Eole99', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:GareChelles.jpg'),
       },
       {
-        nom: 'Les Coudreaux, les Abbesses et le mont Chalâts : le garage qui déborde',
+        nom: 'Les Coudreaux, les Abbesses et le mont Châlats : le garage qui déborde',
         texte: 'Ici, ce sont des maisons, des haies hautes et des allées étroites. La voiture couche dehors depuis que le garage a changé de métier : congélateur, vélos trop petits, coussins de terrasse, sapin en plastique. Une seule porte mal ajustée relie ce bazar au jardin. Nous éclairons le bas de cette porte, puis la limite entre le mur et la dalle, enfin les cartons posés directement au sol. Un conseil revient à chaque fois : gardez vos souvenirs, mais surélevez-les et laissez quinze centimètres de vide contre la paroi.',
         photo: photoVille('chelles', 'allee-roitelets.jpg', 'Passage étroit entre une haie à grandes feuilles et une haute haie de thuyas, avec des pylônes au fond, dans un quartier pavillonnaire de Chelles', 'Une **allée entre deux haies** à Chelles : la souris y circule à couvert, et le premier garage encombré lui offre de quoi s’installer.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:All%C3%A9e_Roitelets_-_Chelles_(FR77)_-_2025-02-22_-_1.jpg'),
       },

@@ -16,6 +16,7 @@ import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_combs_la_ville from './combs-la-ville'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_corbeil_essonnes from './corbeil-essonnes'
 import v_creteil from './creteil'
@@ -37,6 +38,7 @@ import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_meaux from './meaux'
 import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
@@ -65,6 +67,7 @@ import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
+import v_villeparisis from './villeparisis'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_viry_chatillon from './viry-chatillon'
@@ -87,6 +90,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'combs-la-ville': v_combs_la_ville,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'corbeil-essonnes': v_corbeil_essonnes,
   'creteil': v_creteil,
@@ -108,6 +112,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'mandres-les-roses': v_mandres_les_roses,
   'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
+  'meaux': v_meaux,
   'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
@@ -136,6 +141,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
+  'villeparisis': v_villeparisis,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'viry-chatillon': v_viry_chatillon,
