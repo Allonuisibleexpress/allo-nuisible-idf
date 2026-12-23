@@ -35,6 +35,7 @@ for ph in sorted(os.listdir(d)) if os.path.isdir(d) else []:
     if not ph.endswith('.jpg'): continue
     found = None
     for f, t in txt.items():
+        if ph not in t: continue  # tous les motifs contiennent le nom de la photo
         m = re.search(r"src: '/villes/%s/%s', alt: '((?:[^'\\]|\\.)*)', legende: '(?:[^'\\]|\\.)*', credit: '((?:[^'\\]|\\.)*)', licence: '([^']*)', page: ([^}]*?)\s*\}" % (re.escape(slug), re.escape(ph)), t)
         if m:
             page = m.group(4).strip().replace("W + '", "'https://commons.wikimedia.org/wiki/File:")
