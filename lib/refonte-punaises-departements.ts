@@ -16,7 +16,7 @@ const a = (n: number) => `[Paris ${n}${n === 1 ? 'er' : 'e'}](/punaises-de-lit/p
 
 export const REFONTE_PUNAISES_DEP: Partial<Record<DepSlug, RefontePun>> = {
   paris: {
-    maj: '2026-12-22',
+    maj: '2026-12-23',
     accroche: 'Studios sous les toits, immeubles d’avant 1919, hôtels, meublés et colocations : à Paris, une punaise de lit change vite d’adresse. Nous traitons les 20 arrondissements en deux passages, au froid, à la vapeur sèche ou avec un insecticide professionnel, depuis notre base de Saint-Maurice, aux portes du 12e.',
     societe: {
       titre: 'Entreprise de traitement des punaises de lit à Paris (75) : les 20 arrondissements, depuis Saint-Maurice',
