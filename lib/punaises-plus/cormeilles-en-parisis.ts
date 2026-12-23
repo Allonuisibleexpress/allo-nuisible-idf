@@ -86,7 +86,7 @@ const plus: PunPlus = {
       ] },
       { t: 'Une nuit à bord ou sous la tente, puis retour à la butte', paras: [
         'La marina a donné des envies de week-end sur l’eau, et le garage abrite déjà une tente et des matelas de mousse. Ces couchages vivent dans un coin sombre onze mois sur douze. On les prête, on les roule humides, on les ressort en juin sans les déplier avant le premier soir.',
-        'Nous n’intervenons pas dans les bateaux ni dans les véhicules, mais un contrôle est à votre portée. Dépliez les coussins de couchette, tâtez les fermetures à glissière, regardez les coutures à la lumière du jour. Faites de même pour les matelas de camping et les plaids, qui se lavent à 60 °C quand l’étiquette l’autorise. **Le bon moment est le retour**, pas la veille du départ suivant.',
+        'Nous traitons les péniches habitées comme un logement ; pour un petit bateau de sortie, un premier contrôle est à votre portée. Dépliez les coussins de couchette, tâtez les fermetures à glissière, regardez les coutures à la lumière du jour. Faites de même pour les matelas de camping et les plaids, qui se lavent à 60 °C quand l’étiquette l’autorise. **Le bon moment est le retour**, pas la veille du départ suivant.',
         'Rangez ensuite ces affaires loin des chambres, dans des bacs fermés, avec la date du dernier usage. Un bac transparent se vérifie en passant. Si vous y voyez un jour une peau vide, ne l’ouvrez pas dans la maison : prenez une photo à travers le plastique et envoyez-la-nous. Nous vous dirons s’il s’agit d’une mue de punaise de lit ou de la dépouille d’un insecte de jardin, tombée là pendant l’hiver.',
       ] },
     ],
