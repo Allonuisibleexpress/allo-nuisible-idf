@@ -23,6 +23,8 @@ import v_colombes from './colombes'
 import v_courbevoie from './courbevoie'
 import v_creteil from './creteil'
 import v_dep_essonne from './dep-essonne'
+import v_dep_hauts_de_seine from './dep-hauts-de-seine'
+import v_dep_paris from './dep-paris'
 import v_dep_seine_et_marne from './dep-seine-et-marne'
 import v_dep_seine_saint_denis from './dep-seine-saint-denis'
 import v_dep_val_d_oise from './dep-val-d-oise'
@@ -115,6 +117,8 @@ const PLUS: Record<string, PunPlus> = {
   'courbevoie': v_courbevoie,
   'creteil': v_creteil,
   'dep-essonne': v_dep_essonne,
+  'dep-hauts-de-seine': v_dep_hauts_de_seine,
+  'dep-paris': v_dep_paris,
   'dep-seine-et-marne': v_dep_seine_et_marne,
   'dep-seine-saint-denis': v_dep_seine_saint_denis,
   'dep-val-d-oise': v_dep_val_d_oise,
