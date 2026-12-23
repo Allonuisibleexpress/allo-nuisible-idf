@@ -1,9 +1,10 @@
 // Contenu long d'une page service (12/11/2026) : sous-titres et paragraphes, avec **gras** et [liens](/url).
 // « ### » en début de paragraphe = sous-titre H3 ; « - » = puce (13/11/2026).
 const ACCENT = '#E8441A'
-export function enrichi(t: string) {
+// 24/12/2026 : un lien placé dans du gras (**[ancre](/url)**) est converti lui aussi.
+export function enrichi(t: string): React.ReactNode[] {
   return t.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g).map((m, i) => {
-    if (m.startsWith('**')) return <strong key={i} className="k-tb">{m.slice(2, -2)}</strong>
+    if (m.startsWith('**')) return <strong key={i} className="k-tb">{m.includes('](') ? enrichi(m.slice(2, -2)) : m.slice(2, -2)}</strong>
     const l = m.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
     if (l) return l[2].startsWith('http')
       ? <a key={i} href={l[2]} target="_blank" rel="noopener" className="font-bold underline" style={{ color: '#F0562A' }}>{l[1]}</a>

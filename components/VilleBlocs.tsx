@@ -1,4 +1,5 @@
 import { ENTREPRISE } from '@/lib/entreprise'
+import { enrichi } from '@/components/ArticleService'
 import { DatesTexte } from '@/components/DatesPage'
 import { GERANT } from '@/lib/seo'
 import { deVille } from '@/lib/elision'
@@ -100,7 +101,7 @@ export function HeroVille({ slug, nom, a, titre, accroche, prix, prixNote, fil, 
           </p>
         )}
 
-        <p className="text-lg md:text-xl text-white/75 max-w-2xl mx-auto leading-relaxed mb-7">{accroche}</p>
+        <p className="text-lg md:text-xl text-white/75 max-w-2xl mx-auto leading-relaxed mb-7">{enrichi(accroche)}</p>
 
         <div className="flex flex-wrap justify-center items-center gap-3 mb-7">
           <span className="inline-flex items-baseline gap-2 rounded-2xl px-5 py-3" style={{ background: 'rgba(232,68,26,0.12)', border: '1.5px solid rgba(232,68,26,0.45)' }}>
@@ -201,7 +202,7 @@ export function TarifsVille({ titre, intro, lignes, note, prix, objet, lieu }: {
           </p>
         )}
         {reponse && <p className="text-white text-lg font-bold mb-3">{reponse}</p>}
-        <p className="text-white/60 mb-8">{intro}</p>
+        <p className="text-white/60 mb-8">{enrichi(intro)}</p>
         {/* Vrai tableau HTML (13/12/2026) : prestation en en-tête de ligne, prix TTC en cellule */}
         <div className="rounded-2xl overflow-hidden text-left cs-carte" >
           <table className="w-full border-collapse">

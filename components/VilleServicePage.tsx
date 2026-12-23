@@ -137,7 +137,7 @@ function inline(text: string) {
   let i = 0
   while ((m = re.exec(text)) !== null) {
     if (m.index > last) out.push(text.slice(last, m.index))
-    if (m[1]) out.push(<strong key={i++} className="k-tb">{m[1]}</strong>)
+    if (m[1]) out.push(<strong key={i++} className="k-tb">{m[1].includes('](') ? enrichi(m[1]) : m[1]}</strong>)
     else out.push(<a key={i++} href={m[3]} className="underline" style={{ color: '#F0562A' }}>{m[2]}</a>)
     last = re.lastIndex
   }
@@ -556,7 +556,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
                   <summary className="k-fq">
                     {f.q}<span className="k-fx">+</span>
                   </summary>
-                  <p className="k-fr">{r ? enrichi(f.a) : f.a}</p>
+                  <p className="k-fr">{enrichi(f.a)}</p>
                   <FaqLien wa={i === liste.length - 1} q={f.q} a={brut(f.a)} ctx={{ page: `${c.basePath}/${v.slug}`, base: c.basePath, slug: v.slug, a: v.a, dep: depDeCode(v.code), existe: existePage }} />
                 </details>
               ))}

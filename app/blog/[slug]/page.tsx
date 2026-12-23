@@ -339,7 +339,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         author: { '@type': 'Person', name: 'Houssem Hattab', jobTitle: 'Gérant', url: 'https://allonuisibleidf.fr/auteur/houssem-hattab', worksFor: { '@type': 'Organization', name: 'Allo Nuisible IDF', url: 'https://allonuisibleidf.fr' } },
         publisher: { '@type': 'Organization', name: 'Allo Nuisible IDF' },
         mainEntityOfPage: url,
-        abstract: a.tldr,
+        abstract: sansMarkdown(a.tldr),
       },
       {
         '@type': 'BreadcrumbList',
@@ -402,7 +402,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           {/* EN BREF */}
           <section style={{ background: 'rgba(232, 68, 26, 0.08)', border: '1px solid rgba(232, 68, 26, 0.25)', borderRadius: '16px', padding: '24px', marginBottom: '48px' }}>
             <h2 style={{ fontSize: '13px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.1em', color: '#F0562A', marginBottom: '12px' }}>En bref</h2>
-            <p style={{ fontSize: '15px', lineHeight: 1.7, color: 'rgba(255,255,255,0.9)', margin: 0 }}>{a.tldr}</p>
+            <p style={{ fontSize: '15px', lineHeight: 1.7, color: 'rgba(255,255,255,0.9)', margin: 0 }}>{inline(a.tldr, 'bref')}</p>
           </section>
 
           {/* Vidéos du chantier juste sous « En bref », puis les photos (19/11/2026) */}

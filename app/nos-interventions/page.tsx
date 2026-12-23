@@ -1,4 +1,5 @@
 import FaqBloc from '@/components/FaqBloc'
+import { enrichi } from '@/components/ArticleService'
 import { SignaturePage } from '@/components/DatesPage'
 import { Phone, ArrowRight, MapPin } from '@/components/icones'
 import Navbar from '@/components/Navbar'
@@ -124,7 +125,7 @@ export default function NosInterventionsPage() {
                             {accroche.charAt(0).toUpperCase() + accroche.slice(1)}
                           </p>
                         )}
-                        <p className="text-white/70 leading-relaxed">{a.tldr}</p>
+                        <p className="text-white/70 leading-relaxed">{enrichi(a.tldr)}</p>
                       </div>
                       <>{(a.videos?.length ?? 0) > 0 && <VideosEnHaut videos={a.videos!} titre="" sansFond />}{(a.photos?.length ?? 0) > 0 && <MediasChantier photos={a.photos} titre="" />}</>
                       <div className="text-center mt-8">
