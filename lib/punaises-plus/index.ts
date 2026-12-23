@@ -1,6 +1,7 @@
 // Généré par maquettes/outils/punaises-plus/index.py
 import type { PunPlus } from './type'
 import v_ablon_sur_seine from './ablon-sur-seine'
+import v_acheres from './acheres'
 import v_alfortville from './alfortville'
 import v_antony from './antony'
 import v_arcueil from './arcueil'
@@ -26,6 +27,7 @@ import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
 import v_chatenay_malabry from './chatenay-malabry'
 import v_chatillon from './chatillon'
+import v_chatou from './chatou'
 import v_chaville from './chaville'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
@@ -53,6 +55,7 @@ import v_domont from './domont'
 import v_drancy from './drancy'
 import v_dugny from './dugny'
 import v_eaubonne from './eaubonne'
+import v_elancourt from './elancourt'
 import v_epinay_sur_seine from './epinay-sur-seine'
 import v_eragny_sur_oise from './eragny-sur-oise'
 import v_ermont from './ermont'
@@ -69,6 +72,7 @@ import v_gentilly from './gentilly'
 import v_gonesse from './gonesse'
 import v_gournay_sur_marne from './gournay-sur-marne'
 import v_goussainville from './goussainville'
+import v_guyancourt from './guyancourt'
 import v_herblay_sur_seine from './herblay-sur-seine'
 import v_houilles from './houilles'
 import v_issy_les_moulineaux from './issy-les-moulineaux'
@@ -83,6 +87,7 @@ import v_la_garenne_colombes from './la-garenne-colombes'
 import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_blanc_mesnil from './le-blanc-mesnil'
 import v_le_bourget from './le-bourget'
+import v_le_chesnay_rocquencourt from './le-chesnay-rocquencourt'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_robinson from './le-plessis-robinson'
@@ -96,9 +101,11 @@ import v_levallois_perret from './levallois-perret'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_livry_gargan from './livry-gargan'
 import v_maisons_alfort from './maisons-alfort'
+import v_maisons_laffitte from './maisons-laffitte'
 import v_malakoff from './malakoff'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
+import v_mantes_la_ville from './mantes-la-ville'
 import v_marnes_la_coquette from './marnes-la-coquette'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_massy from './massy'
@@ -145,9 +152,11 @@ import v_paris_7 from './paris-7'
 import v_paris_8 from './paris-8'
 import v_paris_9 from './paris-9'
 import v_perigny from './perigny'
+import v_plaisir from './plaisir'
 import v_poissy from './poissy'
 import v_pontoise from './pontoise'
 import v_puteaux from './puteaux'
+import v_rambouillet from './rambouillet'
 import v_ris_orangis from './ris-orangis'
 import v_romainville from './romainville'
 import v_rosny_sous_bois from './rosny-sous-bois'
@@ -186,6 +195,7 @@ import v_vanves from './vanves'
 import v_vaucresson from './vaucresson'
 import v_vaujours from './vaujours'
 import v_vaureal from './vaureal'
+import v_velizy_villacoublay from './velizy-villacoublay'
 import v_versailles from './versailles'
 import v_vigneux_sur_seine from './vigneux-sur-seine'
 import v_ville_d_avray from './ville-d-avray'
@@ -205,6 +215,7 @@ import v_vitry_sur_seine from './vitry-sur-seine'
 
 const PLUS: Record<string, PunPlus> = {
   'ablon-sur-seine': v_ablon_sur_seine,
+  'acheres': v_acheres,
   'alfortville': v_alfortville,
   'antony': v_antony,
   'arcueil': v_arcueil,
@@ -230,6 +241,7 @@ const PLUS: Record<string, PunPlus> = {
   'charenton-le-pont': v_charenton_le_pont,
   'chatenay-malabry': v_chatenay_malabry,
   'chatillon': v_chatillon,
+  'chatou': v_chatou,
   'chaville': v_chaville,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
@@ -257,6 +269,7 @@ const PLUS: Record<string, PunPlus> = {
   'drancy': v_drancy,
   'dugny': v_dugny,
   'eaubonne': v_eaubonne,
+  'elancourt': v_elancourt,
   'epinay-sur-seine': v_epinay_sur_seine,
   'eragny-sur-oise': v_eragny_sur_oise,
   'ermont': v_ermont,
@@ -273,6 +286,7 @@ const PLUS: Record<string, PunPlus> = {
   'gonesse': v_gonesse,
   'gournay-sur-marne': v_gournay_sur_marne,
   'goussainville': v_goussainville,
+  'guyancourt': v_guyancourt,
   'herblay-sur-seine': v_herblay_sur_seine,
   'houilles': v_houilles,
   'issy-les-moulineaux': v_issy_les_moulineaux,
@@ -287,6 +301,7 @@ const PLUS: Record<string, PunPlus> = {
   'la-queue-en-brie': v_la_queue_en_brie,
   'le-blanc-mesnil': v_le_blanc_mesnil,
   'le-bourget': v_le_bourget,
+  'le-chesnay-rocquencourt': v_le_chesnay_rocquencourt,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-robinson': v_le_plessis_robinson,
@@ -300,9 +315,11 @@ const PLUS: Record<string, PunPlus> = {
   'limeil-brevannes': v_limeil_brevannes,
   'livry-gargan': v_livry_gargan,
   'maisons-alfort': v_maisons_alfort,
+  'maisons-laffitte': v_maisons_laffitte,
   'malakoff': v_malakoff,
   'mandres-les-roses': v_mandres_les_roses,
   'mantes-la-jolie': v_mantes_la_jolie,
+  'mantes-la-ville': v_mantes_la_ville,
   'marnes-la-coquette': v_marnes_la_coquette,
   'marolles-en-brie': v_marolles_en_brie,
   'massy': v_massy,
@@ -349,9 +366,11 @@ const PLUS: Record<string, PunPlus> = {
   'paris-8': v_paris_8,
   'paris-9': v_paris_9,
   'perigny': v_perigny,
+  'plaisir': v_plaisir,
   'poissy': v_poissy,
   'pontoise': v_pontoise,
   'puteaux': v_puteaux,
+  'rambouillet': v_rambouillet,
   'ris-orangis': v_ris_orangis,
   'romainville': v_romainville,
   'rosny-sous-bois': v_rosny_sous_bois,
@@ -390,6 +409,7 @@ const PLUS: Record<string, PunPlus> = {
   'vaucresson': v_vaucresson,
   'vaujours': v_vaujours,
   'vaureal': v_vaureal,
+  'velizy-villacoublay': v_velizy_villacoublay,
   'versailles': v_versailles,
   'vigneux-sur-seine': v_vigneux_sur_seine,
   'ville-d-avray': v_ville_d_avray,
