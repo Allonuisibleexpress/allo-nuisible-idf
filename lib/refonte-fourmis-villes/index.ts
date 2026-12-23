@@ -19,6 +19,7 @@ import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_clichy from './clichy'
 import v_colombes from './colombes'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_courbevoie from './courbevoie'
@@ -27,6 +28,7 @@ import v_epinay_sur_seine from './epinay-sur-seine'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
+import v_issy_les_moulineaux from './issy-les-moulineaux'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
@@ -35,6 +37,7 @@ import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
 import v_les_lilas from './les-lilas'
+import v_levallois_perret from './levallois-perret'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_livry_gargan from './livry-gargan'
 import v_maisons_alfort from './maisons-alfort'
@@ -95,6 +98,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'clichy': v_clichy,
   'colombes': v_colombes,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'courbevoie': v_courbevoie,
@@ -103,6 +107,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gentilly': v_gentilly,
+  'issy-les-moulineaux': v_issy_les_moulineaux,
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
@@ -111,6 +116,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
   'les-lilas': v_les_lilas,
+  'levallois-perret': v_levallois_perret,
   'limeil-brevannes': v_limeil_brevannes,
   'livry-gargan': v_livry_gargan,
   'maisons-alfort': v_maisons_alfort,
