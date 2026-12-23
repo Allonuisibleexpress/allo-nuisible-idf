@@ -10141,7 +10141,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Périgny-sur-Yerres : pour des punaises de lit, qui rémunère la société de désinsectisation, l’occupant ou son bailleur ?',
       paras: [
         'Propriétaire de votre maison, vous commandez le traitement après un devis gratuit établi pièce par pièce.',
-        'Être locataire vous dispense de payer : la **loi du 6 juillet 1989** a prévu le cas, dans son article 6, en exigeant un logement **libre de tout insecte nuisible et parasite**. Le bailleur assume donc la recherche autant que le traitement, comme le rappelle **stop-punaises.gouv.fr**. Adressez-lui vos photos par écrit ; s’il se tait, vous trouverez de l’aide au **0806 706 806**, puis auprès de la **commission départementale de conciliation**.',
+        'Être locataire vous dispense de payer : la **loi du 6 juillet 1989** a prévu le cas, dans son article 6, en exigeant un logement **libre de toute espèce nuisible et parasite**. Le bailleur assume donc la recherche autant que le traitement, comme le rappelle **stop-punaises.gouv.fr**. Adressez-lui vos photos par écrit ; s’il se tait, vous trouverez de l’aide au **0806 706 806**, puis auprès de la **commission départementale de conciliation**.',
         'En **copropriété**, chaque lot se traite à la charge de son propriétaire ; le syndic s’occupe des parties communes.',
         'Nous intervenons aussi à [Mandres-les-Roses](/punaises-de-lit/mandres-les-roses), [Santeny](/punaises-de-lit/santeny), [Villecresnes](/punaises-de-lit/villecresnes) et [Marolles-en-Brie](/punaises-de-lit/marolles-en-brie). Pour voir plus large que le village : [toutes les communes du Val-de-Marne](/punaises-de-lit/val-de-marne).',
       ],
