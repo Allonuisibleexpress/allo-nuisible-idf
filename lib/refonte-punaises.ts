@@ -54100,7 +54100,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Qui paie la désinsectisation à Saint-Cloud : propriétaire, bailleur, syndic ou gestionnaire',
       paras: [
         'Propriétaire occupant d’un appartement du centre ou d’une maison des pentes : vous réglez l’intervention, d’après le devis accepté en amont.',
-        'Locataire : depuis la loi n° 89-462, un bailleur doit louer un logement décent, et l’article 6 vise expressément les nuisibles et parasites ; le portail **stop-punaises.gouv.fr** en tire la conséquence, la désinsectisation lui incombe. Adressez-lui un courrier illustré de clichés datés. Sans suite, appelez le **0806 706 806**, puis saisissez la commission départementale de conciliation ([le partage des frais](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Locataire : depuis la loi n° 89-462, un bailleur doit louer un logement décent, et l’article 6 vise expressément les nuisibles et parasites ; le portail **stop-punaises.gouv.fr** en tire la conséquence, la désinsectisation lui incombe. Adressez-lui un courrier illustré de clichés datés. Un silence prolongé ? Le **0806 706 806** vous oriente, avant une demande auprès de la commission départementale de conciliation ([le partage des frais](/blog/nuisibles-location-copropriete-qui-paie)).',
         'Immeuble en **copropriété** : couloirs, gaines et locaux techniques relèvent du syndic, l’intérieur de chaque lot de son propriétaire ou de son occupant. Le **règlement sanitaire départemental des Hauts-de-Seine** encadre lui aussi l’entretien des immeubles d’habitation.',
         'Résidence étudiante, foyer, hôtel, chambre d’un établissement de soins : c’est le **gestionnaire** qui mandate et règle l’intervention.',
         'Dans les logements HLM de la ville, le bailleur social est votre interlocuteur ; notre attestation datée lui sert de justificatif. Nos méthodes en détail : [traitement des punaises de lit](/services/punaises-de-lit) ; nos prix : [tarifs](/tarifs).',
@@ -54109,7 +54109,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     faqComplete: true,
     // 11/12/2026 : FAQ écrite pour Saint-Cloud, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Quel prix pour éliminer des punaises de lit dans un studio à Saint-Cloud ?', a: '**290 € TTC** pour un studio ou un T1, les deux passages compris. Pour un appartement plus grand ou une maison des hauteurs, le devis est gratuit et vous parvient par écrit avant toute date ([tarifs punaises de lit](/tarifs/punaises-de-lit)).' },
+      { q: 'Quel prix pour éliminer des punaises de lit dans un studio à Saint-Cloud ?', a: '**290 € TTC** en studio ou en T1 : la visite de contrôle ne donne lieu à aucune seconde facture. Pour un appartement plus grand ou une maison des hauteurs, le devis est gratuit et vous parvient par écrit avant toute date ([tarifs punaises de lit](/tarifs/punaises-de-lit)).' },
       { q: 'J’habite un immeuble du centre rebâti après 1871 : le parquet supporte-t-il la vapeur ?', a: 'Sans souci. Le jet chauffe les rainures entre les lames en y déposant à peine d’humidité, si bien que le bois ne gonfle pas. Pour ces planchers d’époque, c’est notre outil de choix.' },
       { q: 'Ma maison sur la colline compte trois niveaux : faut-il tout traiter ?', a: 'Pas forcément. Le technicien inspecte tous les couchages et l’escalier, puis ne traite que les pièces où il relève des traces. Le devis suit ce constat.' },
       { q: 'Les escaliers de Saint-Cloud compliquent-ils votre venue ?', a: 'Non. Notre matériel est compact et se porte à la main jusqu’aux logements sans ascenseur. Signalez-nous simplement si l’accès se fait par une volée de marches depuis la rue.' },
@@ -54124,7 +54124,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Ma bergère ancienne est touchée : faut-il m’en séparer ?', a: 'Rarement. La neige carbonique traite coutures, capitonnage et dessous du siège sans mouiller le tissu. Si le meuble doit malgré tout partir, emballez-le d’abord sous film plastique.' },
       { q: 'Combien de temps dois-je quitter le logement ?', a: 'Froid et vapeur n’exigent aucune évacuation : la nuit suivante se passe dans votre lit. En cas d’ajout d’insecticide, une demi-journée dehors et des fenêtres grandes ouvertes au retour suffisent.' },
       { q: 'Pourquoi le technicien revient-il deux semaines après ?', a: 'Un œuf logé au fond d’une rainure peut survivre à la séance initiale. Nous revenons donc avant que la larve qui en sort n’ait atteint l’âge adulte et commencé à pondre.' },
-      { q: 'Peut-on se passer de tout produit chimique ?', a: 'Tant que l’infestation est jeune, oui : le froid et la vapeur en viennent à bout. Le recours à un insecticide homologué se limite aux colonies anciennes, en complément ([le froid contre les punaises](/services/cryogenie-punaises-de-lit)).' },
+      { q: 'Un traitement sans aucun insecticide est-il possible ?', a: 'Tant que l’infestation est jeune, oui : le froid et la vapeur en viennent à bout. Le recours à un insecticide homologué se limite aux colonies anciennes, en complément ([le froid contre les punaises](/services/cryogenie-punaises-de-lit)).' },
       { q: 'Mes livres et mes papiers risquent-ils quelque chose ?', a: 'Oui si la bibliothèque est proche du lit. Glissez les ouvrages dans un sac zippé et laissez-les quelques jours au congélateur ; vos dossiers attendent dans une boîte qui ferme bien.' },
       { q: 'Que couvre votre garantie d’un an ?', a: 'Douze mois durant, si l’insecte se remontre dans une pièce que nous avons traitée et que les consignes ont été suivies, le déplacement et la nouvelle séance ne vous coûtent rien ([quand elles reviennent](/blog/punaises-de-lit-reviennent-apres-traitement)).' },
       { q: 'Allez-vous aussi à Boulogne-Billancourt, de l’autre côté du pont ?', a: 'Oui, de même qu’à Sèvres, à Suresnes ou dans le 16e arrondissement. Deux foyers d’une même famille touchés en même temps ? Nous organisons les deux visites à quelques jours d’intervalle.' },
@@ -54173,7 +54173,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       attente: {
         titre: 'Avant notre passage à Saint-Cloud : la préparation',
         faire: [
-          'Passer la literie et les pyjamas en machine à **60 °C** (ou une demi-heure de sèche-linge bien chaud).',
+          'Faire tourner draps, taies et tenues de nuit à **60 °C**, le sèche-linge très chaud pendant une demi-heure faisant aussi l’affaire.',
           'Mettre les habits lavés à l’abri dans des **sacs noués**.',
           'Confier au **congélateur**, quelques jours, doudous et romans de chevet.',
           'Décoller lits et canapés **des murs**.',
@@ -54300,12 +54300,12 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Depuis 1966, Bois-Colombes est jumelée avec la ville bavaroise de **Neu-Ulm**, et près de 600 personnes des deux communes se rencontrent chaque année. Pour une famille qui reçoit ou qui part, le bon réflexe est celui de tout voyage : bagages contrôlés, linge lavé à haute température, couchage d’appoint vérifié après le départ des hôtes.',
         'Déjà très dense, la ville n’a pas de projet d’extension et soutient la rénovation des maisons et des copropriétés. Un chantier est le bon moment pour faire le point : plinthes déposées, gaines ouvertes et meubles déplacés révèlent des cachettes d’ordinaire invisibles.',
         'Le **tramway T1** dessert le nord de la commune depuis octobre 2019, à son terminus des Quatre-Routes, et le Noctilien **N52** assure la desserte de nuit. Notre technicien, lui, vient le soir comme le week-end, sans majoration de prix.',
-        'En France, l’enquête conduite pour l’Anses estime que **11 %** des ménages ont eu des punaises de lit entre 2017 et 2022, pour une dépense moyenne de **866 €** par an et par foyer touché, en partie pour des produits inefficaces. Appeler dès le premier bouton coûte moins cher qu’une saison d’essais.',
+        'L’enquête menée pour l’Anses donne la mesure du problème : **11 %** des ménages français touchés entre 2017 et 2022, et une note moyenne de **866 €** par an pour chaque foyer atteint, dont une part est partie dans des produits sans effet. Appeler dès le premier bouton coûte moins cher qu’une saison d’essais.',
         'Un aérosol de grande surface fait fuir les adultes vers la pièce voisine, ou vers l’appartement d’à côté, et épargne les œufs. Il laisse aussi une odeur persistante et complique notre passage ([un insecticide interdit et dangereux](/blog/insecticide-interdit-sniper-1000-danger)).',
         'Le second passage, une quinzaine de jours après le premier, vise les larves sorties des œufs restés à l’abri. Sans lui, l’**élimination** reste incomplète. Notre page [traitement des punaises de lit](/services/punaises-de-lit) détaille ce protocole en deux temps.',
         'Un sommier à lattes ou un canapé d’angle se traitent sur place : la neige carbonique pénètre les agrafes, les coutures et l’envers du tissu ([un sommier traité au froid](/blog/cryogenie-punaises-de-lit-sommier)). Les descendre sans housse étanche sème des insectes dans l’escalier et le local à encombrants.',
         'Pour choisir une **entreprise de désinsectisation** à Bois-Colombes, vérifiez trois points : un devis écrit qui mentionne la seconde visite, la carte Certibiocide du technicien et une attestation datée remise à la fin. Un prix d’appel qui s’envole une fois la porte franchie doit vous faire refuser.',
-        'Bois-Colombes touche [Asnières-sur-Seine](/punaises-de-lit/asnieres-sur-seine) à l’est et au nord, [Colombes](/punaises-de-lit/colombes) au nord et à l’ouest, [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes) au sud-ouest et [Courbevoie](/punaises-de-lit/courbevoie) au sud. Quand une famille partage ses nuits entre deux de ces adresses, notre **exterminateur de punaises de lit** traite les deux logements dans la même période : c’est la condition d’une **élimination** durable.',
+        'Bois-Colombes touche [Asnières-sur-Seine](/punaises-de-lit/asnieres-sur-seine) à l’est et au nord, [Colombes](/punaises-de-lit/colombes) au nord et à l’ouest, [La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes) au sud-ouest et [Courbevoie](/punaises-de-lit/courbevoie) au sud. Un enfant qui dort une semaine à Colombes, l’autre à Bois-Colombes ? Notre **exterminateur de punaises de lit** passe dans les deux chambres au cours de la même période, faute de quoi l’**élimination** ne tiendrait pas.',
         'Côté tours, nous intervenons dans le quartier d’affaires de [La Défense](/punaises-de-lit/la-defense) et à [Puteaux](/punaises-de-lit/puteaux) ; plus à l’est, à [Levallois-Perret](/punaises-de-lit/levallois-perret) et à [Clichy](/punaises-de-lit/clichy), et jusqu’à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt). Au nord de la presqu’île : [Gennevilliers](/punaises-de-lit/gennevilliers) et [Villeneuve-la-Garenne](/punaises-de-lit/villeneuve-la-garenne).',
       ],
     },
@@ -54314,8 +54314,8 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       etapes: [
         { t: 'La photo', x: 'Un insecte brun et plat, une mue claire ou des points noirs sur une couture : une image suffit pour confirmer et vous donner le prix par écrit, **290 € TTC** pour un studio ou un T1, devis gratuit au-delà.' },
         { t: 'L’inspection', x: 'Lits, canapés, plinthes, prises, cadres, escalier de la maison ; en immeuble, les lots mitoyens si leurs occupants l’acceptent.' },
-        { t: 'Le premier passage', x: '**Neige carbonique** sur la literie, les tissus et les boîtiers électriques, **vapeur sèche** sur les parquets et les bois de lit, **insecticide homologué** en complément, dans les fentes, si la colonie est installée depuis longtemps.' },
-        { t: 'Le retour', x: 'Une quinzaine de jours plus tard, le technicien revient pour les jeunes larves, contrôle chaque pièce et remet l’**attestation** qui ouvre un an de garantie.' },
+        { t: 'Le premier passage', x: 'La literie, les tissus et les boîtiers électriques reçoivent la **neige carbonique** ; les parquets et les bois de lit, la **vapeur sèche** ; les fentes d’une colonie installée de longue date, un complément d’**insecticide homologué**.' },
+        { t: 'Le retour', x: 'Quinze jours environ ont passé : le technicien élimine les jeunes larves, refait le tour des pièces et signe l’**attestation**, point de départ d’une année de garantie.' },
       ],
     },
     cas: {
@@ -54331,20 +54331,20 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     quiPaie: {
       titre: 'Bailleur, syndic ou occupant : qui règle la désinsectisation à Bois-Colombes',
       paras: [
-        'Vous êtes propriétaire et vous habitez le logement : la facture vous revient, sur un devis signé avant notre venue.',
+        'La maison ou l’appartement où vous vivez est à vous : c’est donc vous qui réglez, après avoir signé un devis avant notre passage.',
         'Vous êtes **locataire** : le bailleur prend en charge diagnostic et traitement. La loi n° 89-462 du 6 juillet 1989 lui impose un logement décent, exempt d’espèces nuisibles, et le portail **stop-punaises.gouv.fr** le rappelle ; le **règlement sanitaire départemental des Hauts-de-Seine** encadre de son côté l’hygiène des habitations. Prévenez-le par écrit, photos jointes.',
         'En **copropriété**, chaque propriétaire traite son lot ; les parties communes (gaines, caves, local à poubelles) relèvent du syndic. En foyer, en résidence étudiante ou à l’hôtel, c’est le gestionnaire qui commande l’intervention.',
-        'Sans réponse du bailleur : lettre recommandée, appel au **0806 706 806**, puis saisine de la commission départementale de conciliation. Notre attestation datée appuie votre dossier ([qui paie dans un logement loué](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Un bailleur muet se relance par lettre recommandée ; la ligne **0806 706 806** vous dit quoi faire ensuite, et il reste, en dernier lieu, la commission départementale de conciliation. Notre attestation datée appuie votre dossier ([qui paie dans un logement loué](/blog/nuisibles-location-copropriete-qui-paie)).',
       ],
     },
     faqComplete: true,
     // 11/12/2026 : FAQ écrite pour Bois-Colombes, aucune réponse reprise d’une autre ville.
     faq: [
-      { q: 'Quel est le prix d’un traitement contre les punaises de lit à Bois-Colombes ?', a: 'Pour un studio ou un T1, comptez **290 € TTC**, contre-visite et attestation comprises. Une maison ou un grand appartement fait l’objet d’un devis gratuit, établi pièce par pièce ([grille des tarifs](/tarifs/punaises-de-lit)).' },
+      { q: 'Traiter des punaises de lit à Bois-Colombes, combien cela coûte-t-il ?', a: 'Le forfait studio ou T1 est de **290 € TTC** ; il couvre aussi la contre-visite et l’attestation. Une maison ou un grand appartement fait l’objet d’un devis gratuit, établi pièce par pièce ([grille des tarifs](/tarifs/punaises-de-lit)).' },
       { q: 'Ma maison des Vallées a trois chambres : faut-il toutes les traiter ?', a: 'Nous les inspectons toutes, ainsi que l’escalier et le salon. Le devis précise ensuite les pièces où des traces ont été trouvées et celles qui demandent un traitement.' },
-      { q: 'J’habite un immeuble haussmannien près de la gare : mon parquet risque-t-il d’être abîmé ?', a: 'Non. La vapeur sèche contient très peu d’eau et ne fait pas gonfler les lames. La neige carbonique, elle, passe directement à l’état de gaz sans laisser d’humidité.' },
-      { q: 'Je travaille à La Défense et je voyage pour mon travail : comment éviter d’en ramener ?', a: 'À l’hôtel, posez la valise sur le porte-bagages et regardez la tête de lit avant de défaire vos affaires. Au retour, déballez sur le carrelage et lavez à 60 °C tout ce qui le supporte.' },
-      { q: 'La ligne J ou la ligne L peuvent-elles m’avoir contaminé ?', a: 'C’est peu probable : sans dormeur, l’insecte ne s’installe pas dans une rame. Un individu isolé peut en revanche voyager dans un sac déjà contaminé ailleurs.' },
+      { q: 'J’habite un immeuble haussmannien près de la gare : mon parquet risque-t-il d’être abîmé ?', a: 'Non. Trop peu humide pour gorger le bois, la vapeur sèche laisse les lames bien à plat. La neige carbonique, elle, passe directement à l’état de gaz sans laisser d’humidité.' },
+      { q: 'Je travaille à La Défense et je voyage pour mon travail : comment éviter d’en ramener ?', a: 'À l’hôtel, posez la valise sur le porte-bagages et regardez la tête de lit avant de défaire vos affaires. De retour à Bois-Colombes, ouvrez le bagage sur du carrelage et mettez en machine, à 60 °C, chaque textile qui l’accepte.' },
+      { q: 'La ligne J ou la ligne L peuvent-elles m’avoir contaminé ?', a: 'C’est peu probable : on s’assoit dans une rame, on n’y passe pas ses nuits, et l’insecte ne reste qu’auprès d’un dormeur. Un individu isolé peut en revanche voyager dans un sac déjà contaminé ailleurs.' },
       { q: 'Je loue un logement social du quartier Mermoz : à qui m’adresser ?', a: 'À votre bailleur, par écrit et avec des photos : le traitement est à sa charge. S’il ne répond pas, le 0806 706 806 vous oriente vers les recours.' },
       { q: 'Mon appartement neuf aux Bruyères peut-il avoir des punaises ?', a: 'Oui : l’insecte arrive avec un matelas, un canapé ou une valise, pas avec le béton. Dans le neuf, le froid traite prises et cloisons sans abîmer les finitions.' },
       { q: 'Ma mère âgée vit seule au centre-ville et se gratte la nuit : que vérifier ?', a: 'Soulevez son drap-housse, regardez le passepoil du matelas et le dessous du coussin de son fauteuil. Des points noirs ou un insecte brun suffisent : une photo nous permet de trancher.' },
@@ -54352,14 +54352,14 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Nous rénovons notre appartement en copropriété : est-ce le bon moment pour un contrôle ?', a: 'Oui. Plinthes déposées et meubles déplacés, les cachettes se voient mieux ; une inspection ou une [détection canine](/blog/detection-canine-punaises-de-lit) sur devis lève le doute.' },
       { q: 'Intervenez-vous aussi à Asnières, Colombes et Courbevoie ?', a: 'Oui, ainsi qu’à La Garenne-Colombes et dans le quartier de La Défense. Si deux logements de la même famille sont touchés, nous les traitons dans la même période.' },
       { q: 'Combien de temps dure la première visite ?', a: 'Pour un petit appartement, une demi-journée environ avec le froid et la vapeur. Vous dormez chez vous le soir même.' },
-      { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Non avec la cryogénie ou la vapeur. Si un insecticide est nécessaire dans les fentes, vous sortez quelques heures et vous aérez au retour.' },
+      { q: 'Le jour du traitement, faut-il laisser la maison vide ?', a: 'Non avec la cryogénie ou la vapeur. Si un insecticide est nécessaire dans les fentes, vous sortez quelques heures et vous aérez au retour.' },
       { q: 'Pourquoi le technicien revient-il une quinzaine de jours après ?', a: 'Certains œufs, collés dans un recoin, échappent au premier passage. Le retour supprime les larves qui en sont sorties avant qu’elles ne pondent à leur tour.' },
       { q: 'Mon matelas est-il perdu ?', a: 'En règle générale, non : il se traite au froid, coutures et passepoil compris, puis se protège d’une housse intégrale. S’il doit partir, emballez-le d’abord pour ne pas semer d’insectes dans l’escalier.' },
       { q: 'Les bombes insecticides du commerce peuvent-elles régler le problème ?', a: 'Non. Elles dispersent les adultes, n’atteignent pas les œufs et compliquent ensuite le travail du technicien.' },
       { q: 'Comment distinguer une piqûre de punaise d’une piqûre de moustique ?', a: 'Les boutons de punaise apparaissent après la nuit, en ligne ou en petits groupes, sur les zones découvertes. Le doute se lève en cherchant les traces sur le lit plutôt que sur la peau.' },
-      { q: 'Que couvre la garantie d’un an ?', a: 'Si l’insecte réapparaît dans une pièce traitée, nous revenons sans frais, à condition que les consignes de préparation aient été suivies. L’attestation remise au second passage en fait foi.' },
-      { q: 'Puis-je obtenir un rendez-vous un dimanche ?', a: 'Oui, nous intervenons sept jours sur sept, en soirée comme le week-end, sans majoration. Appelez le 07 68 07 72 19 ou envoyez une photo par WhatsApp.' },
-      { q: 'La mairie de Bois-Colombes peut-elle traiter mon appartement ?', a: 'Non, la désinsectisation d’un logement privé n’est pas une mission de la commune. Le propriétaire, le bailleur ou le syndic mandate un professionnel.' },
+      { q: 'Que couvre la garantie d’un an ?', a: 'Une pièce déjà traitée où l’insecte se montre de nouveau : nous la reprenons gratuitement, dès lors que vous avez suivi les consignes de préparation. L’attestation remise au second passage en fait foi.' },
+      { q: 'Puis-je obtenir un rendez-vous un dimanche ?', a: 'Oui, le dimanche est un jour comme un autre pour nous : sept jours sur sept, le soir aussi, et le prix ne bouge pas. Réservez au 07 68 07 72 19 ; les traces photographiées peuvent aussi nous parvenir par WhatsApp.' },
+      { q: 'La mairie de Bois-Colombes peut-elle traiter mon appartement ?', a: 'Non, la désinsectisation d’un logement privé n’est pas une mission de la commune. Faire venir un professionnel revient au propriétaire, au bailleur ou au syndic, selon le cas.' },
     ],
     sources: [geo('92009', 'Bois-Colombes'), wiki('Bois-Colombes', 'morphologie urbaine, logement, projets d’aménagement, transports, chronologie historique, jumelages, pyramide des âges 2023, enseignement, sports, économie, lieux et monuments'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
@@ -54375,7 +54375,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           '**Véhicule discret**, sur simple demande.',
         ],
       },
-      barometre: 'Part des ménages touchés en France, budget moyen, produits retirés de la vente : le [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) rassemble ces chiffres et leurs sources.',
+      barometre: 'Combien de ménages français sont concernés, ce qu’ils dépensent, quels produits ont quitté les rayons : tout est chiffré et sourcé dans le [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur).',
       interventionNote: 'Des chantiers filmés du début à la fin : [nos interventions](/nos-interventions). Pourquoi le froid vient à bout des œufs : [la cryogénie expliquée](/services/cryogenie-punaises-de-lit).',
       methodes: {
         titre: 'Bois-Colombes : une méthode pour chaque bâti, de la maison bourgeoise au studio des Bruyères',
@@ -54404,7 +54404,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       attente: {
         titre: 'Avant notre passage à Bois-Colombes : la maison ou l’appartement prêt',
         faire: [
-          'Laver draps, taies et pyjamas à **60 °C**, ou les passer **30 minutes** au sèche-linge chaud.',
+          'Mettre le linge de lit et de nuit en machine à **60 °C**, ou lui donner **30 minutes** de sèche-linge bien chaud.',
           'Glisser les vêtements propres dans des **sacs fermés**, à rouvrir après le contrôle.',
           'Placer livres de chevet, peluches et chaussons **trois jours au congélateur**.',
           'Écarter lits, chevets et canapé d’une vingtaine de centimètres des murs.',
@@ -54424,7 +54424,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         titre: 'Si les punaises de lit réapparaissent à Bois-Colombes : un an de garantie',
         paras: [
           'En copropriété, une rechute vient d’abord d’un **lot mitoyen** resté sans traitement ; en maison, d’une **pièce oubliée** ou d’un **nouvel apport** : valise de mission, meuble d’occasion, invité.',
-          'Pendant **douze mois**, toute pièce traitée qui montre de nouveaux signes nous fait revenir sans frais, si la préparation a été respectée ([pourquoi elles reviennent](/blog/punaises-de-lit-reviennent-apres-traitement)).',
+          'De nouveaux signes dans une pièce traitée ? Nous revenons sans rien facturer pendant **douze mois**, pour peu que la préparation ait été faite ([pourquoi elles reviennent](/blog/punaises-de-lit-reviennent-apres-traitement)).',
           'Conservez l’attestation : un notaire, un acheteur ou un futur locataire peut vous la demander.',
         ],
       },
@@ -54457,7 +54457,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           { t: 'Un diagnostic à distance', x: 'Une photo par WhatsApp, une réponse, un prix écrit.' },
           { t: 'Deux visites au même prix', x: 'La contre-visite fait partie du forfait ; une maison se chiffre gratuitement.' },
           { t: 'Un exterminateur de punaises de lit formé', x: 'Technicien Certibiocide, à l’aise dans les maisons à étages comme dans les copropriétés anciennes.' },
-          { t: 'Une société de désinsectisation joignable', x: 'Notre entreprise de désinsectisation reste votre interlocuteur pendant toute l’année de garantie.' },
+          { t: 'Une société de désinsectisation joignable', x: 'Une question six mois après la contre-visite ? Notre entreprise de désinsectisation y répond, et ce jusqu’au dernier jour de garantie.' },
         ],
       },
       mairieNote: 'À Bois-Colombes, aucun service municipal ne désinsectise les logements privés : l’occupant, le bailleur ou le syndic choisit le professionnel, et le 0806 706 806 informe les locataires de leurs droits.',
@@ -54548,7 +54548,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         { t: 'La photo', x: 'Le cliché d’un insecte, d’une mue ou de points noirs sur le matelas, envoyé par WhatsApp, nous permet de confirmer puis de chiffrer par écrit : **290 € TTC** pour un studio ou un T1, devis gratuit au-delà.' },
         { t: 'Le repérage', x: 'Couchages, canapé, plinthes, prises, cadres et rideaux ; en immeuble, les logements contigus si leurs occupants l’acceptent. Un constat daté part chez le bailleur ou le syndic.' },
         { t: 'Le premier passage', x: '**Neige carbonique** vers −78 °C sur les textiles et dans les prises, **vapeur sèche** sur le bois et dans les recoins ; un **insecticide homologué** en complément, dans les fentes, si la colonie est installée depuis longtemps. L’**élimination** commence ce jour-là.' },
-        { t: 'La contre-visite', x: 'Une quinzaine de jours plus tard, le technicien revient pour les larves sorties des œufs, vérifie chaque pièce et remet l’attestation qui ouvre **un an de garantie**.' },
+        { t: 'La contre-visite', x: 'Les derniers œufs ont eu une quinzaine de jours pour éclore : le technicien détruit les larves qui en sont sorties, repasse dans toutes les pièces, puis vous laisse l’attestation, qui fait courir **un an de garantie**.' },
       ],
     },
     cas: {
@@ -54565,30 +54565,30 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Bailleur, syndic ou occupant : qui règle la désinsectisation au Plessis-Robinson',
       paras: [
         'Vous êtes propriétaire et vous habitez le logement : la dépense vous revient, sur la base d’un devis signé avant notre venue.',
-        'Vous êtes locataire, dans le parc social de la cité-jardin ou chez un particulier : c’est au **bailleur** de payer. La loi n° 89-462 du 6 juillet 1989 l’oblige à fournir un logement décent, exempt de nuisibles, et le site stop-punaises.gouv.fr confirme que le traitement est à sa charge. Prévenez-le par écrit, photos jointes.',
+        'Vous êtes locataire, dans le parc social de la cité-jardin ou chez un particulier : c’est au **bailleur** de payer. Décent et sans nuisibles : c’est ainsi que la loi n° 89-462 du 6 juillet 1989 veut le logement qu’il vous loue, et stop-punaises.gouv.fr précise que la désinsectisation est à ses frais. Prévenez-le par écrit, photos jointes.',
         'En **copropriété**, chacun fait traiter son lot ; le **syndic** prend en charge les parties communes atteintes, halls, locaux techniques ou gaines. Le règlement sanitaire départemental des Hauts-de-Seine fixe de son côté des obligations d’entretien des immeubles.',
-        'Résidence étudiante, foyer ou hôtel : le **gestionnaire** fait traiter les chambres. Si votre bailleur tarde, envoyez un recommandé, appelez le **0806 706 806**, puis saisissez la commission départementale de conciliation. Notre attestation datée appuie le dossier.',
+        'Résidence étudiante, foyer ou hôtel : le **gestionnaire** fait traiter les chambres. Un bailleur qui laisse traîner reçoit d’abord un recommandé ; le **0806 706 806** vous guide ensuite, avant la commission départementale de conciliation. Notre attestation datée appuie le dossier.',
       ],
     },
     faqComplete: true,
     // 11/12/2026 : FAQ écrite pour Le Plessis-Robinson, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Quel est le prix d’un traitement contre les punaises de lit au Plessis-Robinson ?', a: 'Un studio ou un T1 revient à **290 € TTC**, contre-visite comprise. Pour un logement plus grand ou une maison, le devis est gratuit, établi après examen de vos photos ([nos tarifs](/tarifs)).' },
+      { q: 'Combien faut-il compter, au Plessis-Robinson, pour faire éliminer des punaises de lit ?', a: 'Le montant est de **290 € TTC** dans un studio ou un T1, et le retour du technicien y est inclus. Pour un logement plus grand ou une maison, le devis est gratuit, établi après examen de vos photos ([nos tarifs](/tarifs)).' },
       { q: 'J’habite un immeuble du Cœur de Ville construit dans les années 1990 : d’où viennent ces punaises ?', a: 'L’âge du bâtiment n’y est pour rien : l’insecte arrive avec un bagage, un meuble ou un visiteur. Dans un immeuble récent, il circule par les gaines électriques, c’est pourquoi nous traitons aussi les prises.' },
       { q: 'Je loue un logement de la cité-jardin : qui reçoit la facture ?', a: 'Votre bailleur social, qui commande et règle l’intervention. Écrivez-lui en joignant des photos. Nous pouvons lui adresser directement un devis, puis un constat daté après notre passage.' },
       { q: 'Les bâtiments de la Pépinière se contaminent-ils entre eux ?', a: 'Pas par la pelouse : un insecte ne traverse pas le terrain d’un immeuble à l’autre. Le risque concerne la même cage d’escalier, où les logements du dessus, du dessous et du palier doivent être vérifiés.' },
-      { q: 'Mon père, qui vit seul près de l’étang Colbert, se gratte depuis des semaines : comment savoir ?', a: 'Soulevez son drap-housse, regardez les coutures du matelas et le dessous du coussin de son fauteuil. Points noirs ou petites peaux claires ? Envoyez-nous une photo ; le traitement peut se faire entièrement sans produit.' },
+      { q: 'Mon père, qui vit seul près de l’étang Colbert, se gratte depuis des semaines : comment savoir ?', a: 'Pendant qu’il prépare le café, défaites un angle de son lit, éclairez les coutures du matelas, puis retournez le coussin du fauteuil où il s’assoit. Points noirs ou petites peaux claires ? Envoyez-nous une photo ; le traitement peut se faire entièrement sans produit.' },
       { q: 'Un établissement de soins du Plessis-Robinson peut-il faire appel à vous ?', a: 'Oui. Le froid traite une chambre sans molécule et permet de la rendre disponible dans la journée. Nous fournissons un plan écrit et une attestation par chambre ([contrats professionnels](/professionnels)).' },
       { q: 'Le tramway T10 ou la ligne B du RER ont-ils pu m’apporter l’insecte ?', a: 'C’est peu probable. Sans dormeur, la punaise ne s’installe pas dans une rame ; elle peut tout au plus voyager dans un sac. Le vrai foyer se trouve là où quelqu’un a passé la nuit.' },
       { q: 'Venez-vous aussi à Robinson, sur les coteaux, et à Novéos ?', a: 'Oui, dans tous les quartiers, de la Pépinière au plateau. Nous arrivons de Saint-Maurice par l’A86, qui longe le sud de la commune.' },
       { q: 'Ma fille, élève au collège Romain-Rolland, revient d’un voyage scolaire avec des boutons : que faire ?', a: 'Ouvrez son sac dans la salle de bains, lavez à 60 °C tout ce qui le supporte et examinez son matelas le lendemain matin. De petites taches noires sur la couture ? Une photo nous suffit pour vous répondre.' },
       { q: 'J’emménage dans une résidence neuve de la ville : quelles vérifications faire ?', a: 'Montez le lit à distance des murs, laissez les cartons hors de la chambre et examinez le sommier après les premières nuits. Une housse intégrale zippée facilite ensuite les contrôles.' },
       { q: 'L’étang Colbert ou le bois de la Solitude peuvent-ils abriter des punaises de lit ?', a: 'Non. La punaise de lit vit exclusivement à l’intérieur, près des personnes qui dorment. Les insectes des berges et des sous-bois appartiennent à d’autres espèces.' },
-      { q: 'La mairie du Plessis-Robinson finance-t-elle la désinsectisation ?', a: 'Non, ce n’est pas une compétence de la commune. L’occupant, le bailleur ou le syndic mandate un professionnel ; les locataires obtiennent des conseils au 0806 706 806.' },
+      { q: 'La mairie du Plessis-Robinson finance-t-elle la désinsectisation ?', a: 'Non, ce n’est pas une compétence de la commune. Occupant, bailleur ou syndic, celui dont c’est le rôle appelle un professionnel ; côté locataires, le 0806 706 806 est de bon conseil.' },
       { q: 'Puis-je rester dans l’appartement pendant l’intervention ?', a: 'Avec le froid et la vapeur, oui : patientez dans une autre pièce. Si un insecticide est appliqué en complément, prévoyez de sortir quelques heures, puis aérez en rentrant.' },
       { q: 'À quoi sert la contre-visite ?', a: 'Les œufs, collés dans les recoins, résistent mieux que les adultes. Le technicien revient une quinzaine de jours plus tard pour détruire les larves écloses entre-temps ([reconnaître et éliminer les œufs](/blog/oeufs-punaises-de-lit-reconnaitre-eliminer)).' },
       { q: 'Combien de temps dure le premier passage dans un T2 ?', a: 'Comptez une demi-journée pour un logement de cette taille. Vous dormez chez vous le soir même, dans des draps propres.' },
-      { q: 'Mon chat ou mon chien risquent-ils quelque chose ?', a: 'La punaise de lit ne vit pas sur les animaux. Pendant le traitement au froid ou à la vapeur, ils restent dans une autre pièce ; si un insecticide est utilisé, ils sortent avec vous et l’aquarium est couvert.' },
+      { q: 'Mon chat ou mon chien risquent-ils quelque chose ?', a: 'Leur pelage n’héberge pas la punaise de lit, qui se cache près de nos matelas. Pendant le traitement au froid ou à la vapeur, ils restent dans une autre pièce ; si un insecticide est utilisé, ils sortent avec vous et l’aquarium est couvert.' },
       { q: 'Proposez-vous un chien détecteur ?', a: 'Oui, sur devis. Il repère les foyers cachés avant une mise en location ou pour confirmer la fin d’un traitement ([détection canine](/blog/detection-canine-punaises-de-lit)).' },
       { q: 'Que se passe-t-il si des punaises réapparaissent ?', a: 'Pendant un an après la contre-visite, nous revenons sans frais dans toute pièce traitée, à condition que les consignes aient été suivies.' },
       { q: 'Intervenez-vous le soir ou le dimanche ?', a: 'Oui, sept jours sur sept, en soirée comme le week-end, au tarif de la semaine.' },
@@ -54616,7 +54616,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         items: [
           { t: 'Cryogénie', x: 'Neige carbonique projetée vers −78 °C sur matelas, sommiers, canapés et boîtiers électriques, sans eau ni résidu.' },
           { t: 'Vapeur sèche', x: 'Plinthes, cadres de lit et parquets : la chaleur entre dans les rainures sans détremper ([la vapeur sèche](/blog/vapeur-seche-punaises-de-lit)).' },
-          { t: 'Insecticide homologué', x: 'En complément seulement, dans les fentes d’une colonie ancienne, jamais dans la chambre d’un nourrisson.' },
+          { t: 'Insecticide homologué', x: 'Un appoint, rien de plus, réservé aux fentes d’une colonie ancienne ; pas une goutte là où dort un nourrisson.' },
           { t: 'Logements contigus', x: 'Contrôlés dans la même période, avec l’accord du gestionnaire, pour que l’insecte ne change pas simplement d’adresse.' },
           { t: 'Ce qu’il faut éviter', x: 'Bombes et fumigènes du commerce, qui dispersent les adultes sans atteindre les œufs.' },
         ],
@@ -54624,7 +54624,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       },
       pourquoi: {
         titre: 'Pourquoi les Robinsonnais font appel à nous',
-        intro: 'Six engagements, du premier appel à la fin de la garantie.',
+        intro: 'Six promesses que vous pouvez nous rappeler jusqu’au dernier jour de garantie.',
         items: [
           { t: 'Un prix écrit', x: 'Envoyé avant la visite.' },
           { t: 'Une seconde visite', x: 'Comprise dans le tarif.' },
@@ -54637,7 +54637,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       attente: {
         titre: 'Avant notre passage au Plessis-Robinson : la préparation',
         faire: [
-          'Laver draps, taies et pyjamas à **60 °C**, ou les passer **30 minutes** au sèche-linge chaud.',
+          'Réserver une machine à **60 °C** au linge de nuit (draps, taies, pyjamas), ou **30 minutes** de sèche-linge chaud.',
           'Enfermer les vêtements propres dans des **sacs plastique**.',
           'Placer peluches et petits objets de chevet **72 heures au congélateur**.',
           'Dégager le tour des lits et l’accès aux **prises**.',
@@ -54690,7 +54690,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           { t: 'Un avis rapide sur photo', x: 'Par WhatsApp ou au 07 68 07 72 19, prix écrit avant le déplacement.' },
           { t: 'Un traitement en deux visites', x: 'La contre-visite est comprise ; au-delà d’un T1, le chiffrage est gratuit.' },
           { t: 'Un exterminateur de punaises de lit certifié', x: 'Technicien Certibiocide, habitué au bâti récent du centre comme aux cités-jardins.' },
-          { t: 'Une société de désinsectisation qui suit le dossier', x: 'Notre entreprise de désinsectisation reste joignable pendant toute l’année de garantie.' },
+          { t: 'Une société de désinsectisation qui reste au bout du fil', x: 'Notre entreprise de désinsectisation reste joignable pendant toute l’année de garantie.' },
         ],
       },
       mairieNote: 'Au Plessis-Robinson, la commune n’intervient pas contre les punaises de lit chez les particuliers : l’occupant, le bailleur ou le syndic mandate une entreprise, et les locataires peuvent se renseigner au 0806 706 806.',
@@ -54704,7 +54704,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       paras: [
         '**26 021 habitants** vivent à Villeneuve-la-Garenne, sur **320 hectares** (Insee, découpage administratif) : un peu plus de **8 100 personnes au km²**. Créée le 9 avril 1929 par détachement de Gennevilliers, c’est la dernière commune formée dans l’ancien département de la Seine. Elle occupe l’extrême nord-est des Hauts-de-Seine, entre Gennevilliers et le fleuve, face à L’Île-Saint-Denis.',
         'Le visage de la ville a changé après 1954. À la suite d’un appel national en faveur des mal-logés, puis du retour des rapatriés d’Algérie en 1962, de grands ensembles sociaux ont été bâtis sur de vastes parcelles. Le logement social y tient une grande place, avec les ensembles de La Caravelle et du quartier Jean-Moulin.',
-        'Notre **entreprise de désinsectisation** part de Saint-Maurice et rejoint la ville par l’A86, qui longe le sud de la commune. Nous venons tous les jours ; une **urgence** signalée le soir, le samedi ou le dimanche ne coûte rien de plus. Les techniciens, certifiés **Certibiocide**, misent d’abord sur le froid de la **cryogénie** et la chaleur de la **vapeur sèche** ; un **insecticide homologué** ne sert qu’en complément, dans les interstices, pour une colonie ancienne. Sur simple demande, nous arrivons en **véhicule discret**.',
+        'Notre **entreprise de désinsectisation** part de Saint-Maurice et rejoint la ville par l’A86, qui longe le sud de la commune. Nous venons tous les jours ; une **urgence** signalée le soir, le samedi ou le dimanche ne coûte rien de plus. Le froid et la chaleur ouvrent la séance : **cryogénie** puis **vapeur sèche**, maniées par des techniciens **Certibiocide**. Si la colonie est ancienne, un **insecticide homologué** vient compléter le travail au fond des interstices. Sur simple demande, nous arrivons en **véhicule discret**.',
         'Ailleurs dans le département : [dératisation dans les Hauts-de-Seine](/deratisation/hauts-de-seine), [souris](/souris/hauts-de-seine), [cafards et blattes](/cafards/hauts-de-seine), [puces](/puces/hauts-de-seine) et, sur la commune, la [destruction de nids de frelons](/destruction-nid-frelon/villeneuve-la-garenne). Vue d’ensemble du 92 : [toutes nos pages punaises de lit des Hauts-de-Seine](/punaises-de-lit/hauts-de-seine).',
       ],
     },
@@ -54769,14 +54769,14 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'À l’échelle nationale, l’Anses relève qu’entre 2017 et 2022 environ un ménage sur neuf a connu une infestation, et qu’un foyer touché dépense en moyenne **866 €** par an. Être locataire ou vivre en appartement figure parmi les facteurs de risque identifiés : à Villeneuve-la-Garenne, c’est le cas d’une grande partie des foyers.',
         'Méfiez-vous des annonces qui promettent un résultat en une heure à prix cassé, puis ajoutent des frais sur place. Une **société de désinsectisation** sérieuse remet un devis écrit, inclut une contre-visite et délivre une attestation ([repérer les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Repérée tôt, une infestation se règle sans insecticide, par le froid et la vapeur ; le produit n’intervient que si la colonie occupe déjà les fentes des murs ou du mobilier ([traiter sans insecticide](/blog/punaises-de-lit-sans-insecticide)).',
-        'Villeneuve-la-Garenne ne touche que deux communes : [Gennevilliers](/punaises-de-lit/gennevilliers), à l’ouest et au sud, et [L’Île-Saint-Denis](/punaises-de-lit/l-ile-saint-denis), sur l’autre rive. Les ponts mènent ensuite à [Saint-Denis](/punaises-de-lit/saint-denis) et à [Épinay-sur-Seine](/punaises-de-lit/epinay-sur-seine). Une famille répartie entre deux de ces villes ? Notre **exterminateur de punaises de lit** organise les deux traitements à quelques jours d’écart, gage d’une **élimination** complète.',
+        'Villeneuve-la-Garenne ne touche que deux communes : [Gennevilliers](/punaises-de-lit/gennevilliers), à l’ouest et au sud, et [L’Île-Saint-Denis](/punaises-de-lit/l-ile-saint-denis), sur l’autre rive. Les ponts mènent ensuite à [Saint-Denis](/punaises-de-lit/saint-denis) et à [Épinay-sur-Seine](/punaises-de-lit/epinay-sur-seine). Une famille répartie entre deux de ces villes ? Notre **exterminateur de punaises de lit** place les deux chantiers à quelques jours d’écart : l’insecte n’a plus de logement de repli, et l’**élimination** est complète.',
         'Dans la boucle nord, nous traitons aussi [Asnières-sur-Seine](/punaises-de-lit/asnieres-sur-seine), [Colombes](/punaises-de-lit/colombes) et [Bois-Colombes](/punaises-de-lit/bois-colombes) ; vers La Défense, [Courbevoie](/punaises-de-lit/courbevoie) et [Nanterre](/punaises-de-lit/nanterre) ; au sud du département, [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt). Le détail de nos méthodes : [désinsectisation des punaises de lit](/services/punaises-de-lit).',
       ],
     },
     intervention: {
       titre: 'Traitement des punaises de lit à Villeneuve-la-Garenne (92390) : du premier message à l’attestation',
       etapes: [
-        { t: 'Premier contact', x: 'Par téléphone ou par WhatsApp, une photo de l’insecte, d’une mue ou de traces sur le matelas. Nous confirmons et donnons un prix écrit : **290 € TTC** pour un studio ou un T1, estimation gratuite pour un logement plus grand.' },
+        { t: 'Premier contact', x: 'Par téléphone ou par WhatsApp, une photo de l’insecte, d’une mue ou de traces sur le matelas. Nous vous disons ce que c’est, puis ce que cela coûte, par écrit : **290 € TTC** en studio ou en T1, chiffrage offert dès que le logement est plus grand.' },
         { t: 'Repérage', x: 'Chambres, canapé, plinthes, prises, chambranles ; dans un grand ensemble, logements voisins avec l’accord des occupants et du bailleur.' },
         { t: 'Séance de traitement', x: 'Froid de la **neige carbonique** sur la literie et les textiles, **vapeur sèche** sur les bois et les jointures et, pour une colonie ancienne seulement, **insecticide homologué** en complément dans les fentes. L’**élimination** démarre dès ce jour-là.' },
         { t: 'Contre-visite', x: 'Une quinzaine de jours après, le technicien repasse pour les larves écloses entre-temps, vérifie chaque pièce et vous remet l’attestation qui déclenche la **garantie d’un an**.' },
@@ -54795,8 +54795,8 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     quiPaie: {
       titre: 'Logement social, copropriété, foyer : qui finance la désinsectisation à Villeneuve-la-Garenne',
       paras: [
-        'Locataire d’un bailleur social ou d’un propriétaire privé : la dépense ne vous incombe pas. Un logement où vivent des punaises n’est pas décent au sens de la loi n° 89-462 du 6 juillet 1989, et **stop-punaises.gouv.fr** confirme que diagnostic et traitement reviennent au bailleur.',
-        'Prévenez-le par écrit, avec des photos datées, et gardez une copie. Le **règlement sanitaire départemental des Hauts-de-Seine** fixe aussi des règles d’hygiène pour les habitations ; faute de réaction, envoyez un recommandé, appelez le **0806 706 806**, puis saisissez la commission de conciliation.',
+        'Locataire d’un bailleur social ou d’un propriétaire privé : la dépense ne vous incombe pas. La loi n° 89-462 du 6 juillet 1989 exige un logement décent, ce qu’il n’est plus quand des punaises y vivent ; recherche et traitement sont donc l’affaire du bailleur, comme l’indique **stop-punaises.gouv.fr**.',
+        'Prévenez-le par écrit, avec des photos datées, et gardez une copie. L’hygiène des habitations relève aussi du **règlement sanitaire départemental des Hauts-de-Seine**. Si rien ne bouge, trois recours s’enchaînent : le recommandé, le **0806 706 806**, la commission de conciliation.',
         'Copropriétaire occupant : le traitement de votre lot est à votre charge ; gaines, caves et locaux communs relèvent du syndic.',
         'Foyer, résidence sociale ou hôtel : c’est le gestionnaire qui commande et règle l’intervention, chambre par chambre.',
       ],
@@ -54816,14 +54816,14 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Habiter près de la Seine ou du parc des Chanteraines attire-t-il les punaises de lit ?', a: 'Non. La punaise de lit ne vit pas dehors : elle ne dépend que des dormeurs. Les insectes du parc ou des berges n’ont aucun rapport avec elle.' },
       { q: 'Intervenez-vous aussi à Gennevilliers et à L’Île-Saint-Denis ?', a: 'Oui, ainsi qu’à Saint-Denis et à Épinay-sur-Seine. Deux logements d’une même famille peuvent être traités à quelques jours d’écart.' },
       { q: 'La mairie de Villeneuve-la-Garenne prend-elle en charge les punaises de lit ?', a: 'Non, la commune ne désinsectise pas les logements des particuliers. Le locataire s’adresse à son bailleur ; le propriétaire occupant mandate lui-même un professionnel.' },
-      { q: 'Combien de temps dure la séance dans un T3 ?', a: 'Comptez une demi-journée environ, selon le nombre de lits et de canapés. Avec le froid ou la vapeur, vous retrouvez votre logement le soir même.' },
+      { q: 'Pour un T3, combien d’heures faut-il prévoir ?', a: 'Comptez une demi-journée environ, selon le nombre de lits et de canapés. Avec le froid ou la vapeur, vous retrouvez votre logement le soir même.' },
       { q: 'Une punaise peut-elle survivre longtemps sans se nourrir ?', a: 'Oui, plusieurs mois dans un logement chauffé, selon l’université du Kentucky. Laisser l’appartement vide quelques semaines ne règle donc rien.' },
       { q: 'Comment savoir si ce sont des punaises ou des puces ?', a: 'La puce saute et pique surtout aux chevilles ; la punaise marche, se cache dans le lit et pique pendant le sommeil. Une photo nous permet de trancher.' },
       { q: 'Que faire en attendant votre venue ?', a: 'Lavez draps et pyjamas à 60 °C, rangez les vêtements propres dans des sacs fermés et continuez à dormir dans votre lit. N’utilisez aucune bombe insecticide.' },
       { q: 'Pourquoi deux visites et pas une seule ?', a: 'Les œufs, abrités dans les fentes, résistent mieux que les adultes. La seconde visite, une quinzaine de jours plus tard, détruit les jeunes larves avant qu’elles ne se reproduisent.' },
-      { q: 'Le résultat est-il garanti ?', a: 'Oui, un an à partir de la contre-visite : une pièce traitée où l’insecte refait surface est reprise gratuitement, pourvu que les consignes de préparation aient été respectées. Gardez l’attestation, elle fait foi.' },
+      { q: 'Le résultat est-il garanti ?', a: 'Oui, pendant un an, compté à partir de la contre-visite : si l’insecte se montre encore dans une pièce traitée, nous la refaisons sans frais, à la condition que le logement ait été préparé comme demandé. Gardez l’attestation, elle fait foi.' },
       { q: 'Proposez-vous un chien détecteur ?', a: 'Oui, la détection canine est possible sur devis, par exemple avant de remettre un logement en location. Elle complète l’inspection visuelle.' },
-      { q: 'Comment vous joindre un soir de semaine ?', a: 'Au 07 68 07 72 19, ou par WhatsApp avec une photo des traces. Nous répondons et fixons un rendez-vous, week-end compris.' },
+      { q: 'Comment vous joindre un soir de semaine ?', a: 'Le soir, le 07 68 07 72 19 reste ouvert ; une photo des traces sur WhatsApp fait gagner du temps. Nous répondons et fixons un rendez-vous, week-end compris.' },
     ],
     sources: [geo('92078', 'Villeneuve-la-Garenne'), wiki('Villeneuve-la-Garenne', 'logement, projets d’aménagement, transports en commun, histoire, histoire industrielle, pyramide des âges 2023, enseignement, santé, sports, lieux et monuments'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
@@ -54847,7 +54847,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         items: [
           { t: 'Le froid', x: 'La neige carbonique, vers −78 °C, saisit œufs, larves et adultes sans eau ni résidu : matelas, lits superposés, peluches, prises.' },
           { t: 'La chaleur', x: 'La vapeur sèche, à très haute température, pénètre jointures, cadres de lit et planchers.' },
-          { t: 'Le produit, en dernier recours', x: 'Un insecticide homologué, en complément, dans les fentes d’une infestation ancienne ; jamais dans une chambre d’enfant.' },
+          { t: 'Le produit, en dernier recours', x: 'L’insecticide homologué complète le froid dans les fentes d’une vieille infestation ; aucune chambre d’enfant n’en reçoit.' },
           { t: 'Le traitement par montée', x: 'Logements voisins d’une même cage traités dans la même période, en lien avec le bailleur.' },
           { t: 'Les produits à bannir', x: 'Fumigènes et sprays du commerce : ils dispersent la colonie et retardent son élimination.' },
         ],
@@ -54868,7 +54868,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       attente: {
         titre: 'Avant la venue du technicien à Villeneuve-la-Garenne : les bons gestes',
         faire: [
-          'Passer draps, housses de couette et pyjamas en machine à **60 °C**, ou **une demi-heure** au sèche-linge.',
+          'Lancer une machine à **60 °C** pour les draps, les housses de couette et les pyjamas, ou bien **une demi-heure** de sèche-linge.',
           'Ranger le linge propre dans des **sacs plastique noués**.',
           'Confier doudous et petits objets au **congélateur pendant trois jours**.',
           'Dégager le tour des lits et le dessous des lits superposés.',
@@ -54920,11 +54920,11 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         items: [
           { t: 'Une réponse sur photo', x: 'WhatsApp, diagnostic, prix écrit.' },
           { t: 'Deux passages compris', x: 'La contre-visite figure dans le forfait ; les grands logements sont chiffrés gratuitement.' },
-          { t: 'Un exterminateur de punaises de lit qui connaît les grands ensembles', x: 'Technicien Certibiocide, habitué aux montées d’escalier comme aux résidences neuves.' },
-          { t: 'Une société de désinsectisation qui suit le dossier', x: 'Notre entreprise de désinsectisation reste disponible jusqu’à la fin de la garantie.' },
+          { t: 'Un exterminateur de punaises de lit formé aux grands ensembles', x: 'Technicien Certibiocide, habitué aux montées d’escalier comme aux résidences neuves.' },
+          { t: 'Une société de désinsectisation attentive jusqu’au bout', x: 'Notre entreprise de désinsectisation reste disponible jusqu’à la fin de la garantie.' },
         ],
       },
-      mairieNote: 'La commune de Villeneuve-la-Garenne n’intervient pas dans les logements privés contre les punaises de lit : le bailleur, le syndic ou l’occupant fait appel à un professionnel, et le 0806 706 806 renseigne les locataires.',
+      mairieNote: 'Les services de Villeneuve-la-Garenne ne traitent pas les punaises de lit chez les habitants. C’est au bailleur, au syndic ou à l’occupant de contacter un professionnel ; un locataire peut poser ses questions au 0806 706 806.',
     },
   },
   'sevres': {
@@ -54971,7 +54971,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         },
         {
           nom: 'L’île Monsieur',
-          texte: 'Site classé, l’**île Monsieur** accueille la base nautique (aviron, canoë-kayak, voile), un chemin de halage et un espace protégé ; son aménagement doit aussi desservir la future gare de la ligne 15. Les insectes des berges ne viennent pas piquer dans les lits. Après un stage sportif avec nuitées, en revanche, le sac de l’enfant s’ouvre dans la salle de bains.',
+          texte: 'Site classé, l’**île Monsieur** accueille la base nautique (aviron, canoë-kayak, voile), un chemin de halage et un espace protégé ; son aménagement doit aussi desservir la future gare de la ligne 15. Les insectes des berges ne viennent pas piquer dans les lits. Un stage d’aviron avec des nuits sur place, c’est autre chose : au retour, on vide le sac de l’enfant dans la salle de bains.',
           photo: { src: '/villes/sevres/ile-monsieur.jpg', alt: 'Pelouse et chemin de bois de l’île Monsieur, au bord de la Seine à Sèvres', legende: 'L’**île Monsieur** et sa base nautique : aucune punaise de lit sur les berges.', credit: 'VVVCFFrance', licence: 'CC BY-SA 4.0', page: W + 'S%C3%A8vres_parc_nautique_de_l%27%C3%AEle_Monsieur.jpg' },
         },
       ],
@@ -55000,7 +55000,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'Le projet d’aménagement de la ville, approuvé en 2007, visait une population stable, avec une quarantaine de logements à construire chaque année. Chaque changement de locataire reste un moment à surveiller. Pour un **propriétaire bailleur**, un contrôle entre deux locataires évite tout débat sur l’origine d’une infestation ; la détection canine se réserve sur devis.',
         'Lors d’un déménagement, d’une rue de Sèvres à une autre ou vers une ville voisine, rien ne part sans tri : linge lavé à 60 °C, cartons neufs, matelas sous housse. Le nouvel appartement se surveille ensuite deux semaines, le temps que d’éventuels œufs éclosent.',
         'À l’échelle nationale, l’enquête menée pour l’Anses évalue à 11 % la part des ménages confrontés à l’insecte de 2017 à 2022, pour une dépense moyenne de **866 €** par an et par foyer touché. Une photo envoyée dès la première piqûre revient moins cher que des semaines d’achats inutiles.',
-        'Les fumigènes et bombes de grande surface chassent les adultes vers les pièces voisines et laissent les œufs intacts. Dans un immeuble de la RD 910 comme dans un pavillon des Bruyères, ils déplacent le problème au lieu de le régler, et rendent notre passage plus long.',
+        'Fumigènes et aérosols du supermarché font déguerpir les adultes dans la pièce d’à côté, sans abîmer un seul œuf. Dans un immeuble de la RD 910 comme dans un pavillon des Bruyères, ils déplacent le problème au lieu de le régler, et rendent notre passage plus long.',
         'La veille de notre venue : draps, taies et pyjamas à 60 °C ou au sèche-linge, vêtements propres en sacs fermés, livres de chevet et peluches trois jours au congélateur, lits décollés des cloisons. Gardez votre chambre : dormir ailleurs disperserait les insectes.',
         'Pour choisir une **entreprise de désinsectisation** à Sèvres, trois pièces suffisent : un devis écrit avant le rendez-vous, le numéro Certibiocide du technicien et la mention du second passage. Un tarif d’appel qui enfle une fois la porte ouverte doit vous faire raccrocher ([repérer les arnaques](/blog/arnaques-deratisation-nuisibles)).',
         'Quand deux appartements d’un même escalier sont touchés, notre **exterminateur de punaises de lit** programme les deux traitements dans la même période, puis revient pour les deux contrôles. Sans cette coordination, l’**élimination** reste fragile, car l’insecte repasse par les gaines dès qu’un logement voisin l’héberge encore.',
@@ -55009,7 +55009,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     intervention: {
       titre: 'Traitement des punaises de lit à Sèvres (92310) : quatre temps, deux visites',
       etapes: [
-        { t: 'Une photo, un prix', x: 'Envoyez par WhatsApp l’insecte, une mue ou les points noirs du drap. Nous confirmons et chiffrons par écrit : **290 € TTC** pour un studio ou un T1, devis gratuit au-delà.' },
+        { t: 'Une photo, un prix', x: 'Envoyez par WhatsApp l’insecte, une mue ou les points noirs du drap. Vous avez en retour un diagnostic et un chiffre écrit : **290 € TTC** pour les studios et les T1, devis offert pour les surfaces supérieures.' },
         { t: 'L’inspection', x: 'Sommier, matelas, canapé, plinthes, prises, cadres et tringles ; en immeuble, logements mitoyens avec l’accord du bailleur ou du syndic.' },
         { t: 'Le froid et la vapeur', x: 'Neige carbonique vers −78 °C sur tissus et boîtiers électriques, vapeur sèche sur bois et moulures ; **insecticide homologué** en complément, dans les fentes, si la colonie est ancienne.' },
         { t: 'Le retour vers le quinzième jour', x: 'Le second passage cible les larves sorties des œufs ; l’attestation datée ouvre ensuite la **garantie d’un an**.' },
@@ -55028,9 +55028,9 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     quiPaie: {
       titre: 'Qui règle la désinsectisation à Sèvres : bailleur, syndic ou occupant',
       paras: [
-        'Vous êtes propriétaire et vous habitez le logement : la facture vous revient, sur devis signé avant notre venue.',
-        'Locataire, dans le parc social de la RD 910 comme chez un particulier : le **bailleur** paie. La loi n° 89-462 du 6 juillet 1989 exige un logement décent, exempt de nuisibles, et le portail stop-punaises.gouv.fr confirme que le traitement lui incombe. Prévenez-le par écrit, photos jointes.',
-        'En **copropriété**, chaque propriétaire traite son lot et le **syndic** se charge des parties communes atteintes. En résidence étudiante, en foyer ou à l’hôtel, la dépense revient au **gestionnaire** de l’établissement. Le **règlement sanitaire départemental des Hauts-de-Seine** fixe aussi des règles d’hygiène pour les immeubles d’habitation.',
+        'Propriétaire de l’appartement ou de la maison où vous dormez, vous payez l’intervention, sur la base d’un devis que vous aurez signé avant notre arrivée.',
+        'Locataire, dans le parc social de la RD 910 comme chez un particulier : le **bailleur** paie. Un logement décent est un logement sans nuisibles, selon la loi n° 89-462 du 6 juillet 1989 ; le portail stop-punaises.gouv.fr en déduit que la désinsectisation est à la charge du bailleur. Prévenez-le par écrit, photos jointes.',
+        'La **copropriété** partage les rôles : à chacun son lot, au **syndic** les parties communes où l’insecte a été vu. En résidence étudiante, en foyer ou à l’hôtel, la dépense revient au **gestionnaire** de l’établissement. Autre texte utile, le **règlement sanitaire départemental des Hauts-de-Seine**, qui pose des règles d’hygiène pour les immeubles habités.',
         'Sans réponse du bailleur : lettre recommandée, ligne **0806 706 806**, puis commission départementale de conciliation des Hauts-de-Seine. Notre attestation datée appuie votre dossier ([locataire, propriétaire, syndic : le détail](/blog/nuisibles-location-copropriete-qui-paie)).',
       ],
     },
@@ -55040,23 +55040,23 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Quel prix pour traiter des punaises de lit à Sèvres ?', a: 'Pour un studio ou un T1 sévrien, comptez **290 € TTC**, second passage compris. Une maison des coteaux ou un grand appartement se chiffre gratuitement, sur photos ou après visite ([nos tarifs](/tarifs)).' },
       { q: 'J’habite près du pont de Sèvres : venez-vous aussi à Boulogne-Billancourt ?', a: 'Oui, sur les deux rives. Si votre famille vit de l’autre côté du pont et présente aussi des piqûres, nous organisons les deux visites à quelques jours d’écart.' },
       { q: 'Je loue un logement social le long de la RD 910 : qui paie ?', a: 'Votre bailleur. Écrivez-lui en joignant des photos datées ; un logement infesté ne répond pas aux critères de décence de la loi de 1989.' },
-      { q: 'Je rentre de la maternité de l’hôpital de Sèvres : peut-on traiter la chambre du bébé ?', a: 'Oui, sans aucun insecticide. Berceau, matelas et tapis d’éveil sont traités au froid ou à la vapeur, et la pièce se réoccupe dans la journée.' },
+      { q: 'Je rentre de la maternité de l’hôpital de Sèvres : peut-on traiter la chambre du bébé ?', a: 'Oui, sans aucun insecticide. Le froid ou la vapeur passe sur le berceau, le matelas et le tapis d’éveil, et la chambre est rendue à bébé dans la journée.' },
       { q: 'Ma mère âgée vit seule à Sèvres et se gratte la nuit : que vérifier ?', a: 'Soulevez le drap-housse et regardez les coutures du matelas et du fauteuil, à la recherche de points noirs ou de petites mues. Envoyez-nous une photo : nous confirmons à distance, avant tout déplacement.' },
       { q: 'Mon enfant revient d’un échange avec le lycée Jean-Pierre-Vernant : faut-il s’inquiéter ?', a: 'Seulement en cas de piqûres ou de traces sur sa literie. Par précaution, défaites la valise sur un sol carrelé et lavez le linge à 60 °C dès l’arrivée.' },
-      { q: 'Le tram T2 ou le Transilien peuvent-ils transmettre des punaises de lit ?', a: 'Le risque reste faible : sans dormeur, l’insecte ne s’installe pas dans une rame. Il peut tout au plus voyager dans un sac, d’où l’intérêt de surveiller la literie à la maison.' },
+      { q: 'Le tram T2 ou le Transilien peuvent-ils transmettre des punaises de lit ?', a: 'Le risque reste faible : personne ne passe la nuit dans une rame, et sans dormeur aucun insecte n’y élit domicile. Il peut tout au plus voyager dans un sac, d’où l’intérêt de surveiller la literie à la maison.' },
       { q: 'J’ai acheté un fauteuil ancien au marché d’art : comment l’inspecter ?', a: 'Avant de le rentrer, examinez à la lampe coutures, sangles et dessous de l’assise. Au moindre point noir, laissez-le dehors sous housse et envoyez-nous une photo.' },
       { q: 'Les insectes de l’île Monsieur ou du parc de Brimborion peuvent-ils être des punaises de lit ?', a: 'Non. La punaise de lit ne vit pas en plein air ; elle reste près des lits et des canapés. Les punaises des jardins, vertes ou brunes, ne piquent pas l’homme.' },
       { q: 'Ma maison sur le coteau compte trois niveaux : faut-il tout traiter ?', a: 'Nous inspectons toutes les chambres, l’escalier et les canapés, puis nous traitons les pièces où l’insecte est présent. Le devis détaille ce qui est traité, étage par étage.' },
       { q: 'Intervenez-vous aussi à Chaville, Meudon et Saint-Cloud ?', a: 'Oui, ainsi qu’à Ville-d’Avray, Viroflay et Issy-les-Moulineaux. Quand deux foyers liés sont touchés, nous coordonnons les dates.' },
-      { q: 'La mairie de Sèvres prend-elle en charge le traitement ?', a: 'Non, la commune n’intervient pas dans les logements privés. Le propriétaire, le bailleur ou le syndic mandate un professionnel ; le 0806 706 806 oriente les locataires.' },
+      { q: 'La mairie de Sèvres prend-elle en charge le traitement ?', a: 'Non, la commune n’intervient pas dans les logements privés. Selon le logement, c’est le propriétaire, le bailleur ou le syndic qui appelle un professionnel ; un locataire perdu dans les démarches compose le 0806 706 806.' },
       { q: 'Faut-il quitter le logement pendant l’intervention ?', a: 'Pas avec le froid ou la vapeur : vous restez chez vous et dormez dans votre lit le soir. Seul l’insecticide, quand il se révèle utile, impose quelques heures dehors puis une aération.' },
       { q: 'Pourquoi le technicien revient-il une quinzaine de jours plus tard ?', a: 'Les œufs, collés dans les fentes, éclosent après la première séance. Le retour du technicien supprime ces jeunes larves avant qu’elles ne pondent à leur tour ([le cycle de vie](/blog/cycle-de-vie-punaise-de-lit)).' },
       { q: 'Mon matelas est-il perdu ?', a: 'En règle générale, non : le froid traite coutures et passepoil, puis une housse intégrale l’isole. S’il doit vraiment partir, emballez-le avant de le descendre.' },
       { q: 'Mon chat ou mon chien risquent-ils quelque chose ?', a: 'Ils ne servent pas d’hôtes à la punaise de lit. Pendant la cryogénie, ils patientent dans une autre pièce ; si un produit est appliqué, ils quittent le logement avec vous pour quelques heures, bocal à poissons recouvert.' },
       { q: 'Peut-on repérer des punaises de lit avec un chien détecteur ?', a: 'Oui, la détection canine est possible sur devis. Elle sert surtout avant une mise en location ou pour vérifier un logement après traitement.' },
       { q: 'Une punaise de lit peut-elle jeûner longtemps ?', a: 'Plusieurs mois dans un logement chauffé. Fermer l’appartement pendant les vacances ne suffit donc pas à s’en débarrasser.' },
-      { q: 'Que couvre la garantie d’un an ?', a: 'Pendant douze mois après la contre-visite, si l’insecte réapparaît dans une pièce traitée, nous revenons sans frais, consignes suivies. L’attestation fait foi.' },
-      { q: 'Comment obtenir un rendez-vous rapide ?', a: 'Appelez le **07 68 07 72 19** ou envoyez une photo par WhatsApp. Nous fixons la date ensemble, soir et week-end compris, sans majoration.' },
+      { q: 'Que couvre la garantie d’un an ?', a: 'Toute pièce traitée où l’insecte ressort au cours des douze mois qui suivent la contre-visite : nous la reprenons gratuitement, si vous avez respecté les consignes. L’attestation fait foi.' },
+      { q: 'Comment obtenir un rendez-vous rapide ?', a: 'Téléphonez au **07 68 07 72 19** ; si vous ne pouvez pas parler, WhatsApp et une photo suffisent. Nous fixons la date ensemble, soir et week-end compris, sans majoration.' },
     ],
     sources: [geo('92072', 'Sèvres'), wiki('Sèvres', 'localisation, relief, voies routières, transports en commun, morphologie urbaine, logement, histoire, pyramide des âges 2023, enseignement, santé, sports, culture, économie, lieux et monuments, parcs et forêts'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
@@ -55072,7 +55072,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           '**Véhicule discret** sur simple demande.',
         ],
       },
-      barometre: 'Part des foyers français touchés, budget moyen, produits retirés de la vente : le [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) rassemble les chiffres officiels, sources à l’appui.',
+      barometre: 'Et ailleurs en France ? Le [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) donne la part des foyers touchés, le budget moyen et les produits retirés de la vente, à partir de chiffres officiels et sourcés.',
       interventionNote: 'Des chantiers filmés de bout en bout : [nos interventions en vidéo](/nos-interventions). Le principe de la neige carbonique : [notre page cryogénie](/services/cryogenie-punaises-de-lit).',
       methodes: {
         titre: 'Méthodes à Sèvres : du parquet de la Grande-Rue à la chambre du nouveau-né',
@@ -55101,7 +55101,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       attente: {
         titre: 'Avant notre passage à Sèvres : la préparation',
         faire: [
-          'Laver draps, taies et pyjamas à **60 °C**, ou les passer **30 minutes** au sèche-linge chaud.',
+          'Régler la machine sur **60 °C** pour les draps, les taies et les pyjamas, ou le sèche-linge sur chaud pendant **30 minutes**.',
           'Glisser les vêtements propres dans des **sacs fermés**.',
           'Placer peluches et livres de chevet **72 heures au congélateur**.',
           'Décoller lits et canapés **des murs**.',
@@ -55121,7 +55121,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         titre: 'Rechute à Sèvres : comment joue la garantie d’un an',
         paras: [
           'Dans un immeuble de la RD 910, une rechute s’explique d’abord par un **appartement mitoyen** resté sans traitement ; dans une maison des coteaux, par un **nouvel apport** : valise, meuble chiné, invité.',
-          'Pendant **douze mois**, nous revenons sans frais dans toute pièce traitée où l’insecte réapparaît, consignes respectées, jusqu’à son **élimination** ([pourquoi elles reviennent](/blog/punaises-de-lit-reviennent-apres-traitement)).',
+          'L’insecte revient dans une pièce traitée ? Durant **douze mois**, nous aussi, et sans facture, jusqu’à l’**élimination**, pourvu que les consignes aient été tenues ([pourquoi elles reviennent](/blog/punaises-de-lit-reviennent-apres-traitement)).',
           'Conservez l’attestation : elle rassure un futur locataire, un acquéreur ou le syndic.',
         ],
       },
@@ -55168,7 +55168,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       paras: [
         'Chaville compte **20 594 habitants** (Insee) pour **3,57 km²**, et la forêt en couvre **44 %** : Fausses-Reposes au nord-ouest, Meudon au sud-est. Entre les deux, la ville s’étire le long de l’ancienne route royale de Paris à Versailles, devenue l’avenue Roger-Salengro.',
         'D’après Wikipédia, la commune comptait **10 406 logements** en 2022 : **76,1 %** d’appartements et **21,2 %** de maisons individuelles. Villas en meulière, pavillons des années 1930, maisons ouvrières et petits collectifs se côtoient. Cette mixité oblige à adapter la méthode : on ne traite pas une maison de trois niveaux comme un deux-pièces en étage.',
-        'Depuis Saint-Maurice (94), notre **société de désinsectisation** rejoint Chaville par la RN 118 ou la RD 910. Les demandes d’**urgence** sont acceptées en soirée, le samedi et le dimanche, au tarif normal. Le **traitement** commence par la **cryogénie** et la **vapeur sèche** ; un **insecticide homologué** ne vient qu’en renfort, pour une colonie ancienne. Nos techniciens détiennent le **Certibiocide**, et un **véhicule discret** se gare devant chez vous sur simple demande.',
+        'Depuis Saint-Maurice (94), notre **société de désinsectisation** rejoint Chaville par la RN 118 ou la RD 910. Les demandes d’**urgence** sont acceptées en soirée, le samedi et le dimanche, au tarif normal. Glace carbonique d’abord (la **cryogénie**), jet de **vapeur sèche** ensuite : voilà la base du **traitement**, et l’**insecticide homologué** reste un renfort, sorti contre les colonies anciennes. Nos techniciens détiennent le **Certibiocide**, et un **véhicule discret** se gare devant chez vous sur simple demande.',
         'À Chaville, nous détruisons aussi les [nids de frelons](/destruction-nid-frelon/chaville) ; dans le reste du département, nous luttons contre les [rongeurs](/deratisation/hauts-de-seine), les [souris](/souris/hauts-de-seine), les [cafards](/cafards/hauts-de-seine) et les [puces](/puces/hauts-de-seine). Les autres communes du 92 : [punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine).',
       ],
     },
@@ -55231,7 +55231,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         '**Hier, un hameau de convalescence.** Entre 811 et 831, l’évêque de Paris a créé ici un hameau pour les convalescents de l’Hôtel-Dieu, d’après Wikipédia. Les lits chavillois méritent toujours de l’attention : un drap-housse soulevé une fois par semaine suffit à repérer les premières traces ([les taches noires sur les draps](/blog/taches-noires-draps-punaises-de-lit)).',
         '**Les guinguettes d’autrefois.** Au début du XXe siècle, trains et tramway amenaient le dimanche des Parisiens vers les forêts, les restaurants et les guinguettes de Chaville. Aujourd’hui, le risque ne vient pas des promenades mais des nuits passées hors de chez soi : hôtel, location meublée, chambre d’amis d’un proche.',
         '**Pente et cuvette.** Pour rejoindre la ville depuis la RN 118, la rue du Pavé-des-Gardes impose une pente de 14 %. Le coteau de Fausses-Reposes, exposé au sud, profite de plus de soleil que celui de Meudon. Pour la punaise de lit, l’exposition ne change rien : elle vit à température de chambre, été comme hiver.',
-        '**Les œufs, l’ennemi discret.** Blanchâtres, d’environ un millimètre, collés dans les fentes du sommier ou les plis du matelas, ils résistent aux bombes du commerce. C’est pour eux que notre technicien repasse une quinzaine de jours après la première séance ([reconnaître les œufs](/blog/oeufs-punaises-de-lit-reconnaitre-eliminer)).',
+        '**Les œufs, l’ennemi discret.** Blanchâtres, d’environ un millimètre, collés dans les fentes du sommier ou les plis du matelas, ils résistent aux bombes du commerce. Ce sont eux qui justifient la seconde visite, programmée environ quinze jours après la première ([reconnaître les œufs](/blog/oeufs-punaises-de-lit-reconnaitre-eliminer)).',
         '**Le matelas, à garder.** Descendre un matelas infesté sans l’emballer sème des insectes dans l’escalier et sur le trottoir. Le froid traite coutures et passepoil ; une housse intégrale zippée l’isole ensuite ([faut-il jeter son matelas](/blog/punaises-de-lit-faut-il-jeter-son-matelas)).',
         '**Avec ou sans produit.** Une infestation repérée tôt se règle au froid et à la vapeur seuls ([sans insecticide](/blog/punaises-de-lit-sans-insecticide)). Pour une colonie installée depuis des mois, un insecticide homologué complète le travail dans les fentes, puis la pièce s’aère avant le retour des occupants ([l’insecticide en appartement](/blog/punaises-de-lit-traitement-insecticide-appartement)).',
         '**Les logements vides.** En 2022, 6,1 % des logements de Chaville étaient vacants. Entre deux locataires, un contrôle de la literie et des plinthes, complété au besoin par une détection canine sur devis, protège le propriétaire comme le futur occupant.',
@@ -55244,7 +55244,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     intervention: {
       titre: 'Traitement des punaises de lit à Chaville (92370) : le déroulé, de la photo à l’attestation',
       etapes: [
-        { t: 'Premier contact', x: 'Vous nous adressez une photo par WhatsApp ; nous identifions l’insecte et vous donnons un prix écrit, **290 € TTC** pour un studio ou un T1, estimation gratuite pour une maison.' },
+        { t: 'Premier contact', x: 'Une photo arrive sur WhatsApp, nous mettons un nom sur l’insecte, puis un montant par écrit : **290 € TTC** en studio ou en T1, chiffrage offert pour une maison.' },
         { t: 'Repérage', x: 'Lits, canapés, plinthes, prises et escalier ; dans un immeuble, les lots qui jouxtent le vôtre, si leurs occupants l’acceptent.' },
         { t: 'Première séance', x: '**Cryogénie** vers −78 °C sur la literie, les textiles et les prises, **vapeur sèche** sur les boiseries ; en complément et dans les fentes seulement, un **insecticide homologué** pour une colonie ancienne.' },
         { t: 'Contre-visite', x: 'Environ quinze jours plus tard, le technicien traite les larves écloses, vérifie chaque pièce et remet l’attestation qui ouvre douze mois de garantie.' },
@@ -55264,41 +55264,41 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Punaises de lit à Chaville : qui paie le traitement selon votre situation',
       paras: [
         'Propriétaire occupant, en maison ou en appartement : vous financez l’intervention, sur la base d’un devis signé.',
-        'Locataire : la dépense incombe au **bailleur**. L’article 6 de la loi du 6 juillet 1989 impose un logement décent, exempt de toute infestation, et stop-punaises.gouv.fr le rappelle. Un courrier accompagné de photos datées lance la démarche.',
+        'Locataire : la dépense incombe au **bailleur**. Un logement loué doit être décent, donc sans infestation : c’est l’article 6 de la loi du 6 juillet 1989, que cite aussi le site stop-punaises.gouv.fr. Un courrier accompagné de photos datées lance la démarche.',
         'Copropriété : chaque copropriétaire fait traiter son lot, le **syndic** gère les parties communes infestées. Résidence étudiante, foyer, hôtel : c’est au **gestionnaire** de faire venir un professionnel. Le **règlement sanitaire départemental des Hauts-de-Seine** pose en outre des règles d’entretien et d’hygiène des habitations.',
-        'Propriétaire silencieux : lettre recommandée, puis **0806 706 806**, puis commission départementale de conciliation. Notre attestation sert de preuve ([qui paie quoi](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Votre courrier reste sans réponse ? Envoyez un recommandé, appelez le **0806 706 806**, et saisissez en dernier lieu la commission départementale de conciliation. Notre attestation sert de preuve ([qui paie quoi](/blog/nuisibles-location-copropriete-qui-paie)).',
       ],
     },
     faqComplete: true,
     // 11/12/2026 : FAQ écrite pour Chaville, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Combien coûte une désinsectisation à Chaville ?', a: '**290 € TTC** pour un studio ou un T1, contre-visite comprise. Pour une maison de plusieurs niveaux, nous établissons un devis gratuit, pièce par pièce ([grille de prix](/tarifs/punaises-de-lit)).' },
-      { q: 'J’habite une maison en meulière : le traitement abîme-t-il les boiseries ?', a: 'Non. La vapeur sèche contient très peu d’eau et la neige carbonique se sublime sans laisser de trace. Parquets, lambris et escaliers anciens restent intacts.' },
+      { q: 'Combien coûte une désinsectisation à Chaville ?', a: '**290 € TTC** si vous vivez en studio ou en T1, et la contre-visite ne s’ajoute pas à la note. Pour une maison de plusieurs niveaux, nous établissons un devis gratuit, pièce par pièce ([grille de prix](/tarifs/punaises-de-lit)).' },
+      { q: 'J’habite une maison en meulière : le traitement abîme-t-il les boiseries ?', a: 'Non. L’une, la vapeur sèche, mouille à peine ; l’autre, la neige carbonique, passe à l’état de gaz et ne dépose rien sur le bois. Parquets, lambris et escaliers anciens restent intacts.' },
       { q: 'Je viens d’emménager dans une résidence neuve près de la gare Chaville-Rive-Droite : puis-je avoir des punaises ?', a: 'Oui, si l’insecte est arrivé avec vos meubles ou ceux d’un voisin. Un immeuble neuf ne protège de rien : envoyez-nous une photo de la moindre trace.' },
-      { q: 'Une promenade en forêt de Fausses-Reposes ou de Meudon peut-elle ramener des punaises de lit ?', a: 'Non, la punaise de lit ne vit pas en forêt. Les insectes rapportés d’une balade appartiennent à d’autres espèces, que nous identifions sur photo.' },
+      { q: 'Une promenade en forêt de Fausses-Reposes ou de Meudon peut-elle ramener des punaises de lit ?', a: 'Non, chênes et sous-bois ne lui conviennent pas : la punaise de lit a besoin d’un dormeur. Les insectes rapportés d’une balade appartiennent à d’autres espèces, que nous identifions sur photo.' },
       { q: 'Mon fils étudie à Nanterre et rentre le week-end : comment éviter qu’il ramène l’insecte ?', a: 'Son linge passe à 60 °C dès l’arrivée et son sac reste hors de la chambre. S’il a des piqûres, nous traitons sa chambre d’étudiant et la maison familiale à quelques jours d’intervalle.' },
       { q: 'Je prends la ligne L chaque jour pour La Défense : suis-je exposé ?', a: 'Très peu : une rame n’offre ni lit ni dormeur. Le vrai risque reste un séjour à l’hôtel ou chez des proches infestés.' },
-      { q: 'La mairie de Chaville peut-elle intervenir chez moi ?', a: 'Non, la commune ne traite pas les logements privés. Le 0806 706 806 informe les locataires sur leurs droits et sur les démarches.' },
+      { q: 'La mairie de Chaville peut-elle intervenir chez moi ?', a: 'Non, un logement privé sort du champ d’action de la commune. Le 0806 706 806 informe les locataires sur leurs droits et sur les démarches.' },
       { q: 'Où consulter pour des piqûres quand on habite Chaville ?', a: 'Votre médecin traitant ou un pharmacien peut soulager les démangeaisons. Le Centre hospitalier des Quatre-Villes, à Sèvres et à Saint-Cloud, reste l’établissement le plus proche, avec des urgences à Saint-Cloud.' },
       { q: 'Intervenez-vous à Viroflay, Vélizy-Villacoublay et Ville-d’Avray ?', a: 'Oui, ainsi qu’à Sèvres, Meudon et Versailles. Si deux foyers proches sont touchés, nous alignons les rendez-vous.' },
       { q: 'Mon appartement près de la gare Chaville-Vélizy est vide entre deux locataires : que faire ?', a: 'Faites contrôler literie, plinthes et prises avant l’entrée du nouvel occupant. La détection canine, sur devis, complète l’inspection visuelle.' },
       { q: 'Mon enfant, en maternelle, a des boutons le matin : quelle méthode ?', a: 'Uniquement le froid et la vapeur, sans insecticide dans sa chambre. Ses peluches passent trois jours au congélateur, et il retrouve son lit le soir.' },
-      { q: 'Comment savoir si ce sont bien des punaises de lit ?', a: 'Cherchez des points noirs sur les coutures, de petites peaux claires ou un insecte brun et plat. Une photo nette nous suffit pour confirmer.' },
+      { q: 'Comment savoir si ce sont bien des punaises de lit ?', a: 'Trois indices à chercher à la lampe : un semis de points noirs le long des coutures, des mues claires et fines, un insecte brun aplati. Une photo nette nous suffit pour confirmer.' },
       { q: 'Pourquoi deux passages ?', a: 'Les œufs résistent mieux que les adultes et éclosent dans les jours qui suivent la première séance. Le second passage supprime ces jeunes larves avant qu’elles ne deviennent adultes.' },
       { q: 'Puis-je rester chez moi pendant l’intervention ?', a: 'Oui : le froid et la vapeur ne vous obligent pas à partir, et vous retrouvez votre lit le soir. Seule une application d’insecticide demande de sortir quelques heures, fenêtres ouvertes au retour.' },
       { q: 'Faut-il jeter ses vêtements ?', a: 'Non : un lavage à 60 °C ou trente minutes de sèche-linge chaud suffisent. Les pièces fragiles vont trois jours au congélateur, dans un sac fermé.' },
       { q: 'Mes voisins doivent-ils être prévenus ?', a: 'En immeuble, c’est préférable : nous indiquons au syndic ou au bailleur les logements à vérifier. Votre identité peut rester confidentielle.' },
       { q: 'Les produits vendus en grande surface sont-ils efficaces ?', a: 'Non : bombes et fumigènes dispersent les adultes et épargnent les œufs. En immeuble, ils poussent l’insecte vers les voisins et compliquent le traitement professionnel.' },
       { q: 'Venez-vous avec un véhicule identifiable ?', a: 'Sur simple demande, nous venons avec un véhicule discret. Rien ne signale alors notre passage à votre entourage.' },
-      { q: 'Que se passe-t-il si les punaises reviennent après le traitement ?', a: 'Pendant un an après l’attestation, nous revenons sans frais dans les pièces traitées, si les consignes ont été suivies. Une rechute s’explique en général par un logement voisin ou un nouvel apport.' },
-      { q: 'Comment vous joindre le week-end ?', a: 'Par téléphone au **07 68 07 72 19** ou par WhatsApp, photo à l’appui. Nous intervenons sept jours sur sept, soir et dimanche compris, sans majoration.' },
+      { q: 'Des punaises réapparaissent après votre passage : quelle suite donnez-vous ?', a: 'Pendant un an après l’attestation, nous revenons sans frais dans les pièces traitées, si les consignes ont été suivies. Une rechute s’explique en général par un logement voisin ou un nouvel apport.' },
+      { q: 'Comment vous joindre le week-end ?', a: 'Le samedi comme le dimanche, le **07 68 07 72 19** est ouvert ; WhatsApp aussi, si vous préférez nous montrer une photo. Nous intervenons sept jours sur sept, soir et dimanche compris, sans majoration.' },
     ],
     sources: [geo('92022', 'Chaville'), wiki('Chaville', 'localisation, communes limitrophes, relief, hydrographie, milieux boisés, habitat et logement 2022, projets d’aménagement, voies routières, desserte ferroviaire, bus, histoire, enseignement, santé, sports, pyramide des âges 2023, lieux et monuments'), ANSES_AVIS, STOP_PUNAISES, LOI_89, EPA, KENTUCKY],
     blocs: {
       essentiel: {
         titre: 'Punaises de lit à Chaville (92370) : l’essentiel en sept points',
         points: [
-          '**290 € TTC** pour un studio ou un T1, contre-visite incluse ([tous nos tarifs](/tarifs)).',
+          '**290 € TTC** le studio ou le T1, et le retour du technicien est dans ce prix ([tous nos tarifs](/tarifs)).',
           '**Maisons sur plusieurs niveaux** : devis gratuit, pièce par pièce.',
           '**Enfants** : froid et vapeur uniquement.',
           '**Locataires** : la facture revient au propriétaire.',
@@ -55307,15 +55307,15 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           '**Discrétion** : véhicule banalisé sur simple demande.',
         ],
       },
-      barometre: 'Nombre de foyers touchés en France, dépenses moyennes, produits interdits : notre [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) réunit les données publiques, avec leurs sources.',
-      interventionNote: 'Nos techniciens à l’œuvre : [nos interventions filmées](/nos-interventions). Tout savoir sur le froid : [la cryogénie contre les punaises de lit](/services/cryogenie-punaises-de-lit).',
+      barometre: 'Vous aimez les chiffres vérifiables ? Foyers atteints en France, budget moyen, produits interdits : les données publiques et leurs sources sont dans le [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur).',
+      interventionNote: 'Nos techniciens à l’œuvre : [nos interventions filmées](/nos-interventions). Comment le froid tue l’insecte et ses œufs : [la cryogénie contre les punaises de lit](/services/cryogenie-punaises-de-lit).',
       methodes: {
         titre: 'Chaville : nos techniques, de la villa en meulière à la résidence neuve',
         intro: 'Bois anciens, cloisons récentes, chambre d’enfant : nous choisissons l’outil selon la pièce.',
         items: [
           { t: 'Neige carbonique', x: 'Le choc thermique vers −78 °C tue tous les stades de l’insecte, sans eau ni produit ([cryogénie](/services/cryogenie-punaises-de-lit)).' },
           { t: 'Vapeur sèche', x: 'Pour les boiseries, les lames de parquet et les montants de lit des maisons anciennes du coteau.' },
-          { t: 'Insecticide homologué', x: 'Seulement en complément, dans les fentes d’une infestation ancienne, jamais dans une chambre d’enfant.' },
+          { t: 'Insecticide homologué', x: 'Un simple complément, glissé dans les fentes quand l’infestation est ancienne ; les chambres d’enfant en sont exclues.' },
           { t: 'Inspection de la maison entière', x: 'Chambres, escalier, canapés : aucune pièce laissée de côté ([notre méthode](/services/punaises-de-lit)).' },
           { t: 'À proscrire', x: 'Fumigènes et diffuseurs du commerce, qui éparpillent l’infestation.' },
         ],
@@ -55336,7 +55336,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       attente: {
         titre: 'Préparer sa maison ou son appartement à Chaville avant notre passage',
         faire: [
-          'Passer draps et housses à **60 °C** ou **une demi-heure** au sèche-linge.',
+          'Laver draps et housses à **60 °C**, à défaut leur donner **une demi-heure** de sèche-linge.',
           'Enfermer le linge propre dans des **sacs neufs**.',
           'Mettre doudous et petits objets **trois jours au congélateur**.',
           'Écarter les lits **des cloisons**.',
@@ -55370,7 +55370,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         ],
       },
       prevention: {
-        titre: 'Chaville : six habitudes pour tenir les punaises de lit à distance',
+        titre: 'Six gestes à adopter à Chaville pour ne pas ramener de punaises de lit',
         intro: 'Achats d’occasion, voyages, étudiants qui rentrent le week-end : ce qui protège une maison.',
         liste: [
           '**Meuble chiné** : examiné dehors avant d’entrer.',
@@ -55389,10 +55389,10 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           { t: 'Une réponse sur photo', x: 'Identification par WhatsApp et devis écrit.' },
           { t: 'Le contrôle compris', x: 'Le second passage fait partie de chaque traitement ; pour une maison, l’estimation est gratuite.' },
           { t: 'Un exterminateur de punaises de lit certifié', x: 'Technicien Certibiocide, habitué aux maisons comme aux immeubles.' },
-          { t: 'Une société de désinsectisation qui suit le dossier', x: 'Notre entreprise de désinsectisation reste votre interlocuteur pendant l’année de garantie.' },
+          { t: 'Une société de désinsectisation fidèle à votre dossier', x: 'Douze mois de garantie, un seul numéro : notre entreprise de désinsectisation suit votre logement du premier appel au dernier jour.' },
         ],
       },
-      mairieNote: 'À Chaville, l’hôtel de ville ne prend pas en charge les punaises de lit dans les logements : c’est au propriétaire, au bailleur ou au syndic de mandater un professionnel ; le 0806 706 806 conseille les locataires.',
+      mairieNote: 'L’hôtel de ville de Chaville ne désinsectise pas les logements. Propriétaire, bailleur ou syndic, chacun fait appel à un professionnel pour ce qui le regarde, et les locataires trouvent conseil au 0806 706 806.',
     },
   },
   'garches': {
@@ -55476,7 +55476,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     intervention: {
       titre: 'Traitement des punaises de lit à Garches (92380) : du premier cliché à l’attestation',
       etapes: [
-        { t: 'Montrer', x: 'Un cliché de l’insecte, d’une mue ou des déjections, transmis par WhatsApp. Nous confirmons, puis chiffrons : **290 € TTC** dès le studio ou le T1, devis gratuit pour un pavillon.' },
+        { t: 'Montrer', x: 'Photographiez ce que vous avez sous les yeux, insecte, mue ou déjections, et envoyez l’image sur WhatsApp. Nous confirmons, puis chiffrons : **290 € TTC** dès le studio ou le T1, devis gratuit pour un pavillon.' },
         { t: 'Chercher', x: 'Chambres, salon, escalier, combles aménagés ; en immeuble, les lots voisins si le syndic et leurs occupants sont d’accord.' },
         { t: 'Traiter', x: 'Le froid (**neige carbonique**, autour de −78 °C) pour la literie, les coussins et les prises ; la **vapeur sèche** pour les marches, plinthes et lattes ; en complément, un **insecticide homologué** dans les interstices d’une colonie ancienne.' },
         { t: 'Revenir', x: 'Une quinzaine de jours après, seconde séance contre les larves écloses, vérification pièce par pièce et **attestation** remise : la garantie de douze mois démarre.' },
@@ -55505,7 +55505,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     faqComplete: true,
     // 11/12/2026 : FAQ écrite pour Garches, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Combien coûte un traitement contre les punaises de lit à Garches ?', a: 'Le tarif part de **290 € TTC** quand il s’agit d’un studio ou d’un T1, et la contre-visite est déjà dedans. Un pavillon fait l’objet d’un devis gratuit, établi d’après les pièces touchées ([grille de tarifs](/tarifs/punaises-de-lit)).' },
+      { q: 'Punaises de lit à Garches : à quel tarif faut-il s’attendre ?', a: 'Le tarif part de **290 € TTC** quand il s’agit d’un studio ou d’un T1, et la contre-visite est déjà dedans. Un pavillon fait l’objet d’un devis gratuit, établi d’après les pièces touchées ([grille de tarifs](/tarifs/punaises-de-lit)).' },
       { q: 'Mon pavillon date du début du XXe siècle : l’escalier en bois peut-il être traité ?', a: 'Oui. La vapeur sèche pénètre sous les nez de marche et dans les jointures sans détremper le bois. Nous l’employons aussi sur les planchers et les plinthes anciennes.' },
       { q: 'Un proche est hospitalisé à Raymond-Poincaré et je loge en meublé : quelles précautions ?', a: 'Gardez la valise fermée sur un support, loin du lit, et examinez la tête de lit et les coutures du matelas à la lampe le premier soir. De retour chez vous, défaites les bagages dans la salle de bains.' },
       { q: 'Vous déplacez-vous dans tous les quartiers de Garches ?', a: 'Oui : Buzenval, La Verboise, Les Bures, Côte Saint-Louis, Mairie, Petit Garches, Porte-Jaune et Poincaré. Le prix ne dépend pas du quartier, mais du logement et des pièces atteintes.' },
@@ -55522,7 +55522,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Pourquoi deux visites et pas une seule ?', a: 'Les œufs, collés à leur support, résistent mieux que les adultes. La deuxième visite, environ quinze jours plus tard, cible les larves sorties entre-temps.' },
       { q: 'Mes animaux doivent-ils quitter la maison ?', a: 'Avec le froid ou la vapeur, il suffit de les garder dans une autre pièce pendant le passage. Si un insecticide est appliqué, chien et chat sortent quelques heures et l’aquarium reste couvert.' },
       { q: 'Le traitement laisse-t-il une odeur ?', a: 'Aucune avec la neige carbonique ou la vapeur. Avec un insecticide, une aération de quelques heures la dissipe.' },
-      { q: 'Que se passe-t-il si les punaises reviennent dans l’année ?', a: 'Prévenez-nous : durant l’année couverte, la nouvelle séance dans une pièce déjà traitée ne vous est pas facturée, dès lors que la préparation demandée a été respectée.' },
+      { q: 'Les punaises se montrent à nouveau quelques mois plus tard : que faites-vous ?', a: 'Prévenez-nous : durant l’année couverte, la nouvelle séance dans une pièce déjà traitée ne vous est pas facturée, dès lors que la préparation demandée a été respectée.' },
       { q: 'Intervenez-vous aussi à Vaucresson et à Marnes-la-Coquette ?', a: 'Oui, comme à Saint-Cloud, à Rueil-Malmaison et à Ville-d’Avray. Pour une famille répartie sur deux communes, nous coordonnons les deux interventions.' },
       { q: 'La mairie de Garches peut-elle traiter mon logement ?', a: 'Non, ce n’est pas une compétence communale. Selon votre statut, la démarche vous revient, ou revient à votre bailleur ou à votre syndic ; si vous louez, la ligne nationale 0806 706 806 vous explique vos recours.' },
     ],
@@ -55636,13 +55636,13 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       paras: [
         'Ville-d’Avray compte **11 089 habitants** pour **3,69 km²**, d’après les données de l’Insee diffusées par l’État, soit environ **3 000 habitants au km²**. Plus de **60 %** du territoire échappe à l’urbanisation (espaces agricoles, forestiers ou non artificialisés), et la **forêt de Fausses-Reposes** forme à elle seule toute la surface boisée de la commune (Wikipédia, occupation des sols 2017).',
         'L’habitat y reste pourtant collectif avant tout : en 2021, Wikipédia recense **5 342 logements**, dont **83,2 %** d’appartements et **14,6 %** de maisons individuelles. Les **grands ensembles** de la Ronce et de la Prairie, élevés entre 1960 et 1970, ont fait doubler la population en dix ans, et d’anciennes grandes propriétés du XIXe siècle portent depuis la fin des années 1960 des résidences entourées de verdure.',
-        'Basée à Saint-Maurice, dans le Val-de-Marne, notre **société de désinsectisation** se rend à Ville-d’Avray sept jours sur sept, le soir, le samedi et le dimanche compris, sans supplément ; une demande en **urgence**, pour un enfant ou un parent âgé piqué chaque nuit, reçoit le premier créneau libre. Le **traitement** repose sur deux techniques sans produit, la **cryogénie** (neige carbonique vers −78 °C) et la **vapeur sèche** ; un **insecticide homologué** s’y ajoute en complément lorsque l’infestation est ancienne. Techniciens **Certibiocide**, véhicule discret si vous le demandez.',
+        'Basée à Saint-Maurice, dans le Val-de-Marne, notre **société de désinsectisation** se rend à Ville-d’Avray sept jours sur sept, le soir, le samedi et le dimanche compris, sans supplément ; une demande en **urgence**, pour un enfant ou un parent âgé piqué chaque nuit, reçoit le premier créneau libre. Le **traitement** se passe de produit dans un premier temps : la **cryogénie** projette une neige carbonique vers −78 °C, la **vapeur sèche** prend le relais, et seule une infestation ancienne appelle en complément un **insecticide homologué**. Techniciens **Certibiocide**, véhicule discret si vous le demandez.',
         'Rats, souris, cafards ou puces : nos pages départementales couvrent aussi la commune ([dératisation](/deratisation/hauts-de-seine), [souris](/souris/hauts-de-seine), [cafards](/cafards/hauts-de-seine), [puces](/puces/hauts-de-seine)). Près des étangs et en lisière de forêt, nous retirons les [nids de frelons à Ville-d’Avray](/destruction-nid-frelon/ville-d-avray). Pour l’ensemble du 92 : [les punaises de lit dans les Hauts-de-Seine](/punaises-de-lit/hauts-de-seine).',
       ],
     },
     chiffres: [
       { valeur: '83,2 %', texte: 'd’appartements parmi les 5 342 logements recensés en 2021 : même dans une commune boisée, l’immeuble collectif domine (Wikipédia).', source: wiki('Ville-d’Avray', 'habitat et logement') },
-      { valeur: '19,4 %', texte: 'des habitants avaient plus de 64 ans en 2023, contre 15,6 % pour l’ensemble des Hauts-de-Seine (Wikipédia).', source: wiki('Ville-d’Avray', 'pyramide des âges') },
+      { valeur: '19,4 %', texte: 'des Dagovéraniens avaient passé 64 ans en 2023 ; dans les Hauts-de-Seine pris en bloc, la part n’est que de 15,6 % (Wikipédia).', source: wiki('Ville-d’Avray', 'pyramide des âges') },
       { valeur: '60,3 %', texte: 'du territoire non artificialisé en 2017 (espaces agricoles et forestiers pour l’essentiel), la forêt de Fausses-Reposes formant tout l’espace boisé (Wikipédia).', source: wiki('Ville-d’Avray', 'occupation des sols') },
       { valeur: '12,36 %', texte: 'de logements sociaux en 2019, contre 2,97 % en 2002 (Wikipédia) : pour ces locataires, le bailleur finance le traitement.', source: wiki('Ville-d’Avray', 'habitat et logement') },
     ],
@@ -55703,14 +55703,14 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         '**À l’échelle nationale.** Un foyer sur neuf aurait connu l’insecte entre 2017 et 2022 selon les travaux menés pour l’Anses, et la facture moyenne atteint **866 €** par an pour un ménage touché. Une photo envoyée au premier bouton suspect, elle, ne coûte rien.',
         '**Combien de temps ?** Deux visites espacées d’une quinzaine de jours, puis quelques semaines de surveillance des draps : c’est le calendrier habituel d’une infestation prise à temps ([durée du traitement](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).',
         '**Choisir son prestataire.** Une **entreprise de désinsectisation** sérieuse annonce son prix par écrit, inscrit la seconde visite sur le devis, envoie un technicien Certibiocide et remet une attestation datée. Si l’on vous parle de produit miracle ou de tarif révisé une fois sur place, passez votre chemin.',
-        '**Les communes voisines.** Ville-d’Avray est entourée de [Sèvres](/punaises-de-lit/sevres), [Chaville](/punaises-de-lit/chaville), [Saint-Cloud](/punaises-de-lit/saint-cloud), [Marnes-la-Coquette](/punaises-de-lit/marnes-la-coquette) et, côté Yvelines, de [Versailles](/punaises-de-lit/versailles) et de Viroflay. Quand deux foyers d’une même famille sont touchés, notre **exterminateur de punaises de lit** les traite dans la même période, condition d’une **élimination** complète. Nous intervenons aussi au [Chesnay-Rocquencourt](/punaises-de-lit/le-chesnay-rocquencourt).',
+        '**Les communes voisines.** Ville-d’Avray est entourée de [Sèvres](/punaises-de-lit/sevres), [Chaville](/punaises-de-lit/chaville), [Saint-Cloud](/punaises-de-lit/saint-cloud), [Marnes-la-Coquette](/punaises-de-lit/marnes-la-coquette) et, côté Yvelines, de [Versailles](/punaises-de-lit/versailles) et de Viroflay. Grands-parents à Sèvres, enfants à Ville-d’Avray, piqûres des deux côtés ? Notre **exterminateur de punaises de lit** rapproche les deux chantiers, car une **élimination** complète se joue dans les deux foyers à la fois. Nous intervenons aussi au [Chesnay-Rocquencourt](/punaises-de-lit/le-chesnay-rocquencourt).',
         '**Vers La Défense et Boulogne.** Le Transilien conduit en quelques stations au quartier d’affaires : nous y traitons les punaises de lit à [Nanterre](/punaises-de-lit/nanterre) et à [Suresnes](/punaises-de-lit/suresnes), ainsi qu’à [Boulogne-Billancourt](/punaises-de-lit/boulogne-billancourt), sous-préfecture située à six kilomètres. Nos méthodes en détail : [traitement des punaises de lit](/services/punaises-de-lit).',
       ],
     },
     intervention: {
       titre: 'Traitement des punaises de lit à Ville-d’Avray (92410) : de la première photo à l’attestation',
       etapes: [
-        { t: 'Premier contact', x: 'Vous nous envoyez sur WhatsApp la photo d’un insecte, d’une tache ou d’une mue. Nous confirmons, puis vous recevez un prix écrit : **290 € TTC** pour un studio ou un T1, estimation gratuite pour un logement plus grand.' },
+        { t: 'Premier contact', x: 'Insecte, tache ou mue : photographiez votre trouvaille de près et confiez l’image à WhatsApp. Le diagnostic posé, le prix vous parvient noir sur blanc : **290 € TTC** en studio ou en T1, évaluation sans frais au-dessus.' },
         { t: 'Visite d’inspection', x: 'Literie, sommiers, fauteuils, plinthes, tringles, prises ; dans un immeuble de la Ronce ou de la Prairie, les appartements accolés si leurs occupants l’acceptent.' },
         { t: 'Séance de traitement', x: '**Cryogénie** vers −78 °C pour les textiles et les boîtiers électriques, **vapeur sèche** pour le bois et les recoins ; **insecticide homologué** en complément, dans les fentes, face à une colonie ancienne. L’**élimination** démarre dès cette séance.' },
         { t: 'Retour de vérification', x: 'Une quinzaine de jours plus tard, le second passage atteint les jeunes larves sorties des œufs ; une attestation datée ouvre alors **douze mois de garantie**.' },
@@ -55730,15 +55730,15 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Ville-d’Avray : qui finance le traitement, du propriétaire occupant au résident d’établissement',
       paras: [
         'Propriétaire occupant, d’une maison ou d’un appartement : vous réglez l’intervention, après acceptation d’un devis écrit.',
-        'Locataire : le **bailleur** paie. La loi n° 89-462 du 6 juillet 1989 l’oblige à louer un logement décent, exempt de nuisibles, et stop-punaises.gouv.fr précise que la désinsectisation lui incombe. Un courrier avec photos datées lance la démarche ([les règles entre locataire, propriétaire et syndic](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Locataire : le **bailleur** paie. Il vous doit un logement décent, sans nuisibles, au titre de la loi n° 89-462 du 6 juillet 1989 ; faire désinsectiser est donc son affaire, précise stop-punaises.gouv.fr. Un courrier avec photos datées lance la démarche ([les règles entre locataire, propriétaire et syndic](/blog/nuisibles-location-copropriete-qui-paie)).',
         '**Copropriété** : chaque copropriétaire fait traiter son lot, le **syndic** se charge des halls, caves et gaines concernés ; le règlement sanitaire départemental des Hauts-de-Seine encadre l’entretien des immeubles d’habitation.',
-        'Résidence étudiante, foyer, hôtel ou établissement d’hébergement : c’est le **gestionnaire** qui fait intervenir. Bailleur silencieux ? Lettre recommandée, puis le **0806 706 806**, puis la commission départementale de conciliation.',
+        'Résidence étudiante, foyer, hôtel ou établissement d’hébergement : c’est le **gestionnaire** qui fait intervenir. Bailleur silencieux ? Un recommandé marque le début de la démarche ; le **0806 706 806** vous éclaire sur la suite, qui peut mener à la commission départementale de conciliation.',
       ],
     },
     faqComplete: true,
     // 11/12/2026 : FAQ écrite pour Ville-d’Avray, aucune réponse reprise d’une autre page.
     faq: [
-      { q: 'Combien coûte l’élimination des punaises de lit à Ville-d’Avray ?', a: '**290 € TTC** pour un studio ou un T1, les deux visites comprises. Au-delà, nous chiffrons gratuitement à partir de vos photos ([grille des tarifs](/tarifs)).' },
+      { q: 'Combien coûte l’élimination des punaises de lit à Ville-d’Avray ?', a: '**290 € TTC**, visite de vérification comprise, dès lors que vous habitez un studio ou un T1. Au-delà, nous chiffrons gratuitement à partir de vos photos ([grille des tarifs](/tarifs)).' },
       { q: 'Ma maison est en lisière de la forêt de Fausses-Reposes : la forêt peut-elle être en cause ?', a: 'Non. La punaise de lit ne vit pas dans les bois, seulement dans les logements. Elle est entrée avec une personne, un bagage ou un meuble.' },
       { q: 'J’habite un immeuble de la Prairie : faut-il prévenir le gestionnaire ?', a: 'Oui, sans tarder. Les appartements voisins doivent être vérifiés, sinon l’insecte revient d’à côté. Nous pouvons adresser au gestionnaire un constat daté.' },
       { q: 'Je suis locataire à la Ronce : est-ce à moi de payer ?', a: 'Non, la dépense revient à votre bailleur, tenu de louer un logement décent. Écrivez-lui avec des photos ; s’il ne réagit pas, le 0806 706 806 vous oriente.' },
@@ -55747,7 +55747,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'J’ai pris le Transilien à la gare de Sèvres-Ville-d’Avray : ai-je pu ramener des punaises ?', a: 'Le risque est très faible. Une rame n’offre ni lit ni dormeur ; l’insecte voyage plutôt dans une valise qui a passé la nuit dans un logement infesté.' },
       { q: 'Mon fils, au collège La Fontaine-du-Roy, rentre d’un séjour avec des boutons : comment réagir ?', a: 'Sac vidé dans la baignoire, vêtements à 60 °C, duvet au sèche-linge chaud. Si des points noirs apparaissent sur son matelas les jours suivants, photographiez-les et envoyez-les-nous.' },
       { q: 'Les punaises vertes qui entrent chez moi près des étangs sont-elles des punaises de lit ?', a: 'Non : ce sont des punaises de jardin, attirées par la chaleur à l’automne. Elles ne piquent pas et ne s’installent pas dans les lits.' },
-      { q: 'La mairie de Ville-d’Avray peut-elle traiter mon logement ?', a: 'Non, la commune ne prend pas en charge les infestations chez les particuliers. Il revient à l’occupant, au bailleur ou au syndic de choisir un professionnel.' },
+      { q: 'La mairie de Ville-d’Avray peut-elle traiter mon logement ?', a: 'Non, la commune ne prend pas en charge les infestations chez les particuliers. Le choix d’un professionnel appartient à l’habitant, à son bailleur ou au syndic.' },
       { q: 'Venez-vous dans tous les secteurs de Ville-d’Avray ?', a: 'Oui : la Ronce, la Prairie, le centre, Thierry-Saint-Cloud, la côte d’Argent et les maisons de la rue de Versailles. Le rendez-vous se fixe dès votre appel.' },
       { q: 'Ma maison compte une chambre d’amis rarement utilisée : faut-il la traiter ?', a: 'Nous l’inspectons toujours. Une pièce peu occupée peut abriter des insectes à jeun depuis des mois, prêts à piquer le prochain invité.' },
       { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Pas avec la cryogénie ou la vapeur : vous restez dans une pièce non traitée. Si un insecticide est appliqué en complément, sortez quelques heures, puis aérez.' },
@@ -55815,7 +55815,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           'Recevoir des **visiteurs** pour la nuit.',
           'Laver en **programme froid**.',
         ],
-        note: 'La liste complète, pièce par pièce : [préparer son logement avant le traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
+        note: 'Chambre, salon, entrée : le détail des préparatifs se trouve dans [préparer son logement avant le traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
       },
       tarifsIntro: 'À Ville-d’Avray, vous connaissez le montant avant notre venue ; il couvre les deux visites.',
       garantie: {
@@ -55855,7 +55855,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           { t: 'Avis sur photo', x: 'Envoyez-la sur WhatsApp ou appelez le 07 68 07 72 19 ; tarif écrit avant de venir.' },
           { t: 'Deux visites, un prix', x: 'Le retour de vérification est compris ; un grand logement se chiffre sans frais.' },
           { t: 'Un exterminateur de punaises de lit qualifié', x: 'Technicien Certibiocide, aussi à l’aise dans une maison ancienne que dans un immeuble collectif.' },
-          { t: 'Une société de désinsectisation présente après le traitement', x: 'Notre entreprise de désinsectisation reste votre interlocuteur pendant les douze mois de garantie.' },
+          { t: 'Une société de désinsectisation encore là des mois après', x: 'Notre entreprise de désinsectisation reste votre interlocuteur pendant les douze mois de garantie.' },
         ],
       },
       mairieNote: 'La commune de Ville-d’Avray n’assure pas la désinsectisation des logements privés : occupants, bailleurs et syndics font appel à une entreprise spécialisée ; le 0806 706 806 répond aux questions des locataires.',
@@ -55939,9 +55939,9 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     intervention: {
       titre: 'Traitement des punaises de lit à Vaucresson (92420) : quatre temps, de la photo à l’attestation',
       etapes: [
-        { t: 'La photo', x: 'Un insecte brun et plat, une mue, des points noirs sur un passepoil : envoyée sur WhatsApp, l’image nous suffit pour confirmer. Le prix suit par écrit : **290 € TTC** pour un studio ou un T1, devis gratuit pour une maison.' },
+        { t: 'La photo', x: 'Un insecte brun et plat, une mue, des points noirs sur un passepoil : envoyée sur WhatsApp, l’image nous suffit pour confirmer. Reste le prix, que vous lisez avant de décider : **290 € TTC** en studio ou en T1, devis offert pour une villa.' },
         { t: 'L’inspection', x: 'Toutes les pièces où l’on dort : chambres, chambre d’amis, convertible, lit d’appoint, puis meubles anciens, plinthes et prises. En immeuble, les lots voisins avec l’accord du syndic.' },
-        { t: 'Le premier passage', x: '**Neige carbonique** vers −78 °C sur literie, tissus, capitons et meubles, **vapeur sèche** sur parquets et cadres de lit ; **insecticide homologué** en complément, dans les fentes, si la colonie est ancienne.' },
+        { t: 'Le premier passage', x: 'Literie, tissus, capitons et meubles passent sous la **neige carbonique**, à −78 °C environ ; parquets et cadres de lit, sous la **vapeur sèche**. Colonie ancienne : un **insecticide homologué** complète, au creux des fentes.' },
         { t: 'Le retour', x: 'Une quinzaine de jours plus tard, le technicien revient contre les larves sorties des derniers œufs, vérifie chaque couchage et remet l’**attestation** qui ouvre la garantie d’un an.' },
       ],
     },
@@ -55959,7 +55959,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Bailleur, syndic, propriétaire : qui règle la désinsectisation à Vaucresson',
       paras: [
         'Vous habitez votre maison ou votre appartement : la facture vous revient, sur devis signé avant toute intervention.',
-        'Vous êtes locataire, dans le privé ou dans l’un des 272 logements HLM de la commune : la loi n° 89-462 du 6 juillet 1989 impose au bailleur un logement décent, exempt de nuisibles, et le site **stop-punaises.gouv.fr** confirme que le traitement est à sa charge. Prévenez-le par courrier avec photos ; sans réponse, le **0806 706 806** et la commission départementale de conciliation vous orientent ([location et copropriété](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Vous louez à un particulier ou occupez l’un des 272 logements HLM de Vaucresson : la loi n° 89-462 du 6 juillet 1989 vous garantit un logement décent, débarrassé des nuisibles, et **stop-punaises.gouv.fr** met le traitement au compte du bailleur. Prévenez-le par courrier avec photos ; sans réponse, le **0806 706 806** et la commission départementale de conciliation vous orientent ([location et copropriété](/blog/nuisibles-location-copropriete-qui-paie)).',
         'En **copropriété**, chaque propriétaire traite son lot et le **syndic** prend en charge les parties communes concernées ; le règlement sanitaire départemental des Hauts-de-Seine encadre l’hygiène des immeubles. Dans un établissement d’accueil ou un hébergement collectif, c’est le gestionnaire qui commande l’intervention.',
         'Notre attestation datée vous sert de preuve face au bailleur, au syndic ou, plus tard, devant un notaire. Le détail de nos forfaits figure sur la page [tarifs](/tarifs/punaises-de-lit).',
       ],
@@ -55973,16 +55973,16 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Notre villa des années 1920 a des placards intégrés : comment les traitez-vous ?', a: 'Ils sont vidés, puis leurs angles, charnières et étagères reçoivent le jet de froid. Les vêtements partent en machine à 60 °C ou au congélateur selon leur fragilité ([traiter les vêtements](/blog/traiter-vetements-punaises-de-lit)).' },
       { q: 'Je prends le Transilien L à la gare de Vaucresson chaque jour : suis-je exposé ?', a: 'Le risque est très faible : la punaise de lit ne vit pas dans un wagon, faute de dormeur. Elle s’attrape là où l’on dort, à l’hôtel, chez des proches ou avec un meuble d’occasion.' },
       { q: 'Je loue un logement HLM à Vaucresson : à qui m’adresser ?', a: 'À votre bailleur social, par écrit, photos à l’appui. C’est à lui de commander et de payer le traitement, comme pour tout logement loué.' },
-      { q: 'Ma mère vit seule près de la chapelle Sainte-Hélène et se gratte la nuit : comment vérifier ?', a: 'Soulevez le drap-housse et éclairez les coutures du matelas et le dessous du sommier. Des points noirs, une mue claire ou un petit insecte brun : envoyez-nous la photo, nous confirmons à distance.' },
-      { q: 'Nous rentrons d’un long séjour à l’étranger : quels gestes adopter ?', a: 'Ouvrez les valises sur un sol carrelé, loin des chambres, et lavez tout le linge à 60 °C. Passez les coutures des bagages à l’aspirateur, sac jeté aussitôt dans un sac fermé.' },
+      { q: 'Ma mère vit seule près de la chapelle Sainte-Hélène et se gratte la nuit : comment vérifier ?', a: 'Lampe en main, retirez un coin du drap-housse, suivez les coutures du matelas, puis regardez sous le sommier. Des points noirs, une mue claire ou un petit insecte brun : envoyez-nous la photo, nous confirmons à distance.' },
+      { q: 'Nous rentrons d’un long séjour à l’étranger : quels gestes adopter ?', a: 'Défaites les valises dans une pièce carrelée, à distance des lits, et faites tourner des machines à 60 °C jusqu’au dernier vêtement. Passez les coutures des bagages à l’aspirateur, sac jeté aussitôt dans un sac fermé.' },
       { q: 'Nous louons notre maison pendant l’été : faut-il la faire contrôler ?', a: 'Oui, après le départ des locataires, en particulier les literies et le canapé. Une détection canine ou une inspection visuelle évite de découvrir l’infestation à votre retour.' },
       { q: 'Notre maison est restée fermée six mois : les punaises sont-elles mortes ?', a: 'Pas forcément : l’adulte survit plusieurs mois sans se nourrir dans un logement tempéré. Mieux vaut un contrôle avant de réinstaller toute la famille.' },
-      { q: 'La forêt de Fausses-Reposes ou notre jardin peuvent-ils apporter des punaises de lit ?', a: 'Non. Les punaises vertes ou brunes du jardin sont d’autres espèces, qui ne piquent pas l’homme. La punaise de lit ne vit qu’à l’intérieur, près des dormeurs.' },
+      { q: 'La forêt de Fausses-Reposes ou notre jardin peuvent-ils apporter des punaises de lit ?', a: 'Non. Au jardin vivent d’autres punaises, vertes ou brunes, qui se désintéressent de l’homme et ne le piquent pas. Celle des lits vit à l’intérieur, à quelques pas de l’oreiller.' },
       { q: 'Intervenez-vous le samedi ou en soirée à Vaucresson ?', a: 'Oui, tous les jours de la semaine, en soirée comme le week-end, au même tarif. Il suffit de nous indiquer le créneau qui vous convient.' },
       { q: 'Mon fils revient d’un voyage scolaire du collège avec des boutons : que faire ?', a: 'Videz son sac dans la baignoire et lavez tout à 60 °C. Si les boutons forment des lignes ou des petits groupes et que d’autres apparaissent, inspectez son lit et envoyez-nous une photo.' },
       { q: 'Que fait le chien détecteur dans une grande maison ?', a: 'Il parcourt chaque pièce, meubles compris, et marque les points où il sent l’insecte. Proposé sur devis, il évite de traiter à l’aveugle une maison entière.' },
       { q: 'Pourquoi deux passages et pas un seul ?', a: 'Une partie des œufs, collés dans les fentes, résiste au premier passage. Le technicien revient une quinzaine de jours plus tard pour supprimer les larves écloses avant qu’elles ne pondent à leur tour.' },
-      { q: 'La mairie de Vaucresson s’occupe-t-elle des punaises de lit ?', a: 'Non, le traitement d’un logement privé n’est pas une mission de la commune. Le résident, le bailleur ou le syndic fait appel à un professionnel, et le 0806 706 806 conseille les locataires.' },
+      { q: 'La mairie de Vaucresson s’occupe-t-elle des punaises de lit ?', a: 'Non, le traitement d’un logement privé n’est pas une mission de la commune. À chaque occupant, bailleur ou syndic de choisir son professionnel ; les locataires disposent d’une ligne de conseil, le 0806 706 806.' },
       { q: 'Pouvons-nous dormir dans la chambre le soir même ?', a: 'Oui avec la cryogénie et la vapeur sèche. Si un insecticide homologué est employé dans les fentes, nous vous indiquons le temps d’aération avant de réoccuper la pièce.' },
       { q: 'Combien de temps dure l’intervention dans une maison ?', a: 'Tout dépend du nombre de couchages et de meubles à traiter. Le technicien l’annonce avec le devis, pour que vous puissiez organiser la journée.' },
       { q: 'Venez-vous aussi à Garches et à La Celle-Saint-Cloud ?', a: 'Oui, ainsi qu’à Saint-Cloud, Marnes-la-Coquette, Rueil-Malmaison et Versailles. Si deux logements d’une même famille sont touchés, nous coordonnons les deux visites.' },
@@ -55993,7 +55993,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       essentiel: {
         titre: 'Vaucresson (92420) : le traitement des punaises de lit en bref',
         points: [
-          '**Studio ou T1** : **290 € TTC**, maison sur devis gratuit ([tarifs](/tarifs/punaises-de-lit)).',
+          '**290 € TTC** pour **un studio ou un T1**, chiffrage offert pour une maison ([tarifs](/tarifs/punaises-de-lit)).',
           '**Toutes les chambres** inspectées, chambre d’amis comprise.',
           '**Meubles anciens** traités au froid, sans résidu.',
           '**Deux passages**, le second une quinzaine de jours après.',
@@ -56002,7 +56002,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           '**Véhicule discret** sur simple demande.',
         ],
       },
-      barometre: 'Foyers concernés en France, dépense moyenne, produits retirés du marché : le [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) rassemble les chiffres publics, sources à l’appui.',
+      barometre: 'Pour prendre du recul, ouvrez le [Baromètre des nuisibles 2026](/barometre-des-nuisibles-punaises-de-lit-deratisation-2026#punaises-ampleur) : part des foyers atteints en France, dépense moyenne, produits retirés du marché, chaque donnée publique avec sa source.',
       interventionNote: 'Des chantiers filmés : [nos interventions](/nos-interventions). Le froid expliqué pas à pas : [la cryogénie contre les punaises de lit](/services/cryogenie-punaises-de-lit).',
       methodes: {
         titre: 'Vaucresson : quelles techniques pour une villa, un meuble ancien ou un appartement',
@@ -56031,7 +56031,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       attente: {
         titre: 'Préparer votre maison de Vaucresson avant notre arrivée',
         faire: [
-          'Passer draps, housses et pyjamas à **60 °C** ou au sèche-linge bien chaud.',
+          'Donner au linge de lit et aux pyjamas un cycle à **60 °C** ou un passage au sèche-linge très chaud.',
           'Ranger les vêtements lavés dans des **sacs neufs fermés**.',
           'Vider les tiroirs des **commodes** et chevets proches des lits.',
           'Placer livres, peluches et petits objets **trois jours au congélateur**.',
@@ -56051,7 +56051,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         titre: 'Punaises de lit de retour à Vaucresson : votre garantie d’un an',
         paras: [
           'Dans une maison, une rechute vient d’une **pièce peu occupée** restée hors du traitement ou d’un **nouvel apport** : valise, invité, meuble acheté en brocante. En appartement, elle vient plutôt d’un lot voisin non traité.',
-          'Durant **un an**, toute réapparition dans une pièce traitée nous fait revenir sans frais, jusqu’à l’**élimination** complète, dès lors que les consignes ont été suivies ([pourquoi elles reviennent](/blog/punaises-de-lit-reviennent-apres-traitement)).',
+          'Si l’insecte reparaît dans une pièce traitée, le nouveau passage est gratuit : cet engagement tient **un an**, vise l’**élimination** complète et suppose que vous ayez appliqué les consignes ([pourquoi elles reviennent](/blog/punaises-de-lit-reviennent-apres-traitement)).',
           'Conservez l’attestation : elle rassure un futur acquéreur ou un locataire.',
         ],
       },
@@ -56075,7 +56075,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           '**Maison fermée** : contrôle avant de la rouvrir.',
           '**Housse intégrale** sur les matelas de la maison.',
         ],
-        note: 'Toutes les portes d’entrée de l’insecte : [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit).',
+        note: 'Valise, brocante, invité : pour savoir par où l’insecte entre dans une maison, lisez [comment attrape-t-on des punaises de lit ?](/blog/comment-attrape-t-on-des-punaises-de-lit).',
       },
       urgence: {
         titre: 'Urgence punaises de lit à Vaucresson : un exterminateur disponible',
@@ -56084,10 +56084,10 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           { t: 'Une réponse sur photo', x: 'Envoyée sur WhatsApp, elle nous permet de confirmer et de chiffrer.' },
           { t: 'Un prix tout compris', x: 'Seconde visite incluse ; une maison se chiffre gratuitement.' },
           { t: 'Un exterminateur de punaises de lit pour maisons et villas', x: 'Technicien Certibiocide, habitué aux grandes demeures et au mobilier ancien.' },
-          { t: 'Une société de désinsectisation joignable toute l’année', x: 'Notre entreprise de désinsectisation reste à votre écoute pendant les douze mois de garantie.' },
+          { t: 'Une société de désinsectisation qui répond en toute saison', x: 'Notre entreprise de désinsectisation reste à votre écoute pendant les douze mois de garantie.' },
         ],
       },
-      mairieNote: 'La mairie de Vaucresson n’intervient pas dans les logements privés contre les punaises de lit : l’occupant, le bailleur ou le syndic mandate un professionnel ; le 0806 706 806 informe les locataires de leurs droits.',
+      mairieNote: 'Punaises de lit dans un logement privé de Vaucresson : la mairie n’envoie personne. L’occupant, son bailleur ou le syndic contacte un professionnel, et un locataire peut faire le point sur ses droits au 0806 706 806.',
     },
   },
   'marnes-la-coquette': {
@@ -56098,7 +56098,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       paras: [
         'Avec **1 752 habitants** (Insee) pour **347 hectares**, soit à peine 500 habitants au km², Marnes-la-Coquette est la commune la moins peuplée et la moins dense du département, et même de toute la petite couronne, rappelle Wikipédia. Elle s’étire entre deux collines boisées : la forêt de Fausses-Reposes d’un côté, le coteau du parc de Saint-Cloud de l’autre.',
         'Ici, pas de tours ni de grands ensembles. En 2003, l’espace rural occupait **48 %** du territoire et l’espace bâti **32 %** à peine. Décrite par Wikipédia comme très cossue, la commune compte de grandes maisons sur jardin, avec pièces de réception, étage des enfants et chambres d’invités. Pour notre **société de désinsectisation**, cela veut dire une inspection longue, couchage après couchage, plutôt qu’un traitement expédié en une heure.',
-        'Notre équipe part de Saint-Maurice (94) et vient à Marnes-la-Coquette chaque jour de la semaine, le soir et le week-end compris, au même prix. En cas d’**urgence**, appelez : nous cherchons le créneau le plus proche. Nos techniciens **Certibiocide** misent d’abord sur le froid (**cryogénie**, neige carbonique vers −78 °C) et la **vapeur sèche** ; un **insecticide homologué** ne vient qu’en complément, pour une colonie ancienne. Dans une commune aussi petite, la discrétion compte : **véhicule discret** sur simple demande.',
+        'Notre équipe part de Saint-Maurice (94) et vient à Marnes-la-Coquette chaque jour de la semaine, le soir et le week-end compris, au même prix. En cas d’**urgence**, appelez : nous cherchons le créneau le plus proche. Titulaires du **Certibiocide**, nos techniciens laissent pourtant le produit pour la fin : la neige carbonique à −78 °C environ (**cryogénie**) et la **vapeur sèche** font l’essentiel, l’**insecticide homologué** complète si la colonie est ancienne. Dans une commune aussi petite, la discrétion compte : **véhicule discret** sur simple demande.',
         'Sur place, nous traitons aussi les [nids de frelons](/destruction-nid-frelon/marnes-la-coquette). Rats, souris, blattes et puces relèvent de nos pages pour le département : [dératisation dans le 92](/deratisation/hauts-de-seine), [souris](/souris/hauts-de-seine), [cafards](/cafards/hauts-de-seine), [puces](/puces/hauts-de-seine). Vue d’ensemble : [les punaises de lit, commune par commune, dans le 92](/punaises-de-lit/hauts-de-seine).',
       ],
     },
@@ -56168,7 +56168,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     intervention: {
       titre: 'Traitement des punaises de lit à Marnes-la-Coquette (92430) : comment se déroule notre venue',
       etapes: [
-        { t: 'Vous nous écrivez', x: 'Photo d’un insecte, d’une tache ou d’une mue sur WhatsApp : nous confirmons, puis chiffrons. **290 € TTC** pour un studio ou un T1 ; une maison fait l’objet d’un devis gratuit.' },
+        { t: 'Vous nous écrivez', x: 'Photo d’un insecte, d’une tache ou d’une mue sur WhatsApp : nous confirmons, puis chiffrons. Studios et T1 sont à **290 € TTC** ; une maison de plusieurs chambres reçoit un devis, offert lui aussi.' },
         { t: 'Nous cherchons', x: 'Chaque lit, chaque canapé, les chambres d’invités, le dressing, les meubles proches des couchages, plinthes et prises comprises.' },
         { t: 'Nous traitons', x: 'Froid de la **neige carbonique** sur literie, tissus et bois, **vapeur sèche** sur parquets et cadres, **insecticide homologué** en complément, dans les fentes, si l’infestation est ancienne. L’**élimination** démarre dès ce jour.' },
         { t: 'Nous revenons', x: 'Environ quinze jours plus tard, contre les larves écloses entre-temps ; contrôle de chaque pièce et **attestation** de fin, point de départ de la garantie d’un an.' },
@@ -56188,7 +56188,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Propriétaire, locataire, gestionnaire : qui finance le traitement à Marnes-la-Coquette',
       paras: [
         'Propriétaire occupant d’une maison marnoise : la dépense vous incombe, sur la base d’un devis accepté avant le premier passage.',
-        'Locataire d’une maison ou d’un appartement : c’est au bailleur de payer. La loi n° 89-462 du 6 juillet 1989 lui impose de louer un logement décent, exempt de nuisibles, et **stop-punaises.gouv.fr** rappelle que la désinsectisation lui revient. Écrivez-lui en joignant des photos datées ; en l’absence de réponse, composez le **0806 706 806**, puis saisissez la commission départementale de conciliation ([location ou copropriété : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+        'Locataire d’une maison ou d’un appartement : c’est au bailleur de payer. Louer un logement décent, donc sans nuisibles, est une obligation posée par la loi n° 89-462 du 6 juillet 1989 ; faire désinsectiser est son rôle, confirme **stop-punaises.gouv.fr**. Écrivez-lui en joignant des photos datées ; en l’absence de réponse, composez le **0806 706 806**, puis saisissez la commission départementale de conciliation ([location ou copropriété : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
         'Dans un immeuble en **copropriété**, chaque lot est traité par son propriétaire, tandis que le **syndic** s’occupe des parties communes ; le règlement sanitaire départemental des Hauts-de-Seine fixe les règles d’hygiène des bâtiments. Une structure d’accueil, un foyer ou un hébergement collectif fait intervenir son gestionnaire.',
         'Dans tous les cas, notre attestation datée prouve que le traitement a été fait : un argument utile face à un bailleur, à un syndic ou lors d’une vente.',
       ],
@@ -56197,15 +56197,15 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     // 11/12/2026 : FAQ écrite pour Marnes-la-Coquette, aucune réponse reprise d’une autre page.
     faq: [
       { q: 'Nous habitons une grande propriété à Marnes-la-Coquette : comment établissez-vous le prix ?', a: 'Après une photo et quelques questions sur le nombre de chambres et de canapés, nous envoyons un devis gratuit. Le forfait de 290 € TTC concerne un studio ou un T1 ; pour une maison, seules les pièces touchées sont chiffrées ([tarifs détaillés](/tarifs/punaises-de-lit)).' },
-      { q: 'Marnes-la-Coquette est une très petite commune : vous déplacez-vous quand même ?', a: 'Oui, comme partout dans le 92, tous les jours de la semaine. Appelez le 07 68 07 72 19 ou envoyez une photo sur WhatsApp pour fixer un rendez-vous.' },
+      { q: 'Marnes-la-Coquette est une très petite commune : vous déplacez-vous quand même ?', a: 'Oui, comme partout dans le 92, tous les jours de la semaine. Le rendez-vous se prend au 07 68 07 72 19 ; sur WhatsApp, une photo de l’insecte ouvre la conversation.' },
       { q: 'Nos chevaux sont au haras de Jardy : peuvent-ils ramener des punaises de lit ?', a: 'Non. La punaise de lit se nourrit de sang humain et ne s’installe ni sur les chevaux ni dans les écuries. Elle voyage dans les bagages après une nuit dans un lit infesté.' },
       { q: 'Notre fils va au lycée à Saint-Cloud en bus : est-ce un risque ?', a: 'Le trajet lui-même ne présente quasiment aucun risque. Restez attentifs au retour d’un voyage scolaire avec nuitées : sac déballé hors de la chambre, linge lavé à 60 °C.' },
       { q: 'Des insectes entrent par les fenêtres en automne depuis la forêt de Fausses-Reposes : sont-ce des punaises de lit ?', a: 'Presque certainement non : il s’agit de punaises des bois, plus grandes, vertes ou grises, qui cherchent un abri pour l’hiver. Elles ne piquent pas et ne se cachent pas dans les matelas.' },
-      { q: 'Notre maison de bourg du XIXe siècle a des parquets d’origine : la vapeur les abîme-t-elle ?', a: 'Non, la vapeur sèche contient très peu d’eau et sèche en quelques minutes. Le technicien l’applique joint par joint, sans détremper le bois ni le vernis.' },
-      { q: 'Je loue une maison à Marnes-la-Coquette : qui doit payer ?', a: 'Votre propriétaire, puisqu’un logement infesté n’est pas décent au sens de la loi de 1989. Prévenez-le par écrit avec des photos avant toute intervention.' },
+      { q: 'Notre maison de bourg du XIXe siècle a des parquets d’origine : la vapeur les abîme-t-elle ?', a: 'Non, le jet de vapeur sèche dépose si peu d’eau que le parquet est sec au bout de quelques minutes. Le technicien l’applique joint par joint, sans détremper le bois ni le vernis.' },
+      { q: 'Je loue une maison à Marnes-la-Coquette : qui doit payer ?', a: 'Votre propriétaire : la loi de 1989 lui demande un logement décent, et une maison infestée ne l’est plus. Prévenez-le par écrit avec des photos avant toute intervention.' },
       { q: 'La mairie de Marnes-la-Coquette peut-elle prendre en charge le traitement ?', a: 'Non, la commune n’intervient pas dans les logements privés : l’occupant ou le bailleur choisit un professionnel. La ligne nationale 0806 706 806 renseigne les locataires sur leurs droits.' },
       { q: 'Un établissement comme La Gentilhommière peut-il être traité sans fermer ?', a: 'Oui. Nous traitons au froid pièce après pièce, selon un calendrier fixé avec la direction, et chaque chambre peut être réutilisée le jour même.' },
-      { q: 'Nous recevons des proches venus de l’étranger : comment préparer la chambre d’invités ?', a: 'Une housse intégrale sur le matelas et un porte-bagages pour leurs valises suffisent à limiter le risque. Après leur départ, regardez les coutures du matelas et le dessous du sommier.' },
+      { q: 'Nous recevons des proches venus de l’étranger : comment préparer la chambre d’invités ?', a: 'Une housse intégrale sur le matelas et un porte-bagages pour leurs valises suffisent à limiter le risque. Une fois la chambre libérée, passez la lampe sur les coutures du matelas, puis sous le sommier.' },
       { q: 'Notre matelas haut de gamme doit-il partir à la déchetterie ?', a: 'Non dans la quasi-totalité des cas : il se traite sur place par le froid. S’il doit vraiment être jeté, emballez-le d’abord dans un film plastique pour ne pas semer l’insecte.' },
       { q: 'Peut-on traiter un canapé en velours ou en cuir ?', a: 'Oui. La neige carbonique ne mouille pas le tissu et ne tache pas le cuir. Nous traitons les coutures, le dessous et l’intérieur des coussins.' },
       { q: 'Comment distinguer une piqûre de punaise de lit d’une piqûre de moustique ou de tique ?', a: 'Les piqûres de punaise surviennent pendant le sommeil, en ligne ou en petits groupes de trois ou quatre, sur les zones découvertes. Une tique reste accrochée à la peau ; un moustique se remarque en été et ne laisse aucune trace sur les draps.' },
@@ -56222,7 +56222,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       essentiel: {
         titre: 'Punaises de lit à Marnes-la-Coquette (92430) : ce qu’il faut retenir',
         points: [
-          '**290 € TTC** pour un studio ou un T1, devis gratuit pour une maison ([tous nos prix](/tarifs)).',
+          '**290 € TTC** en studio ou en T1 ; les maisons sont chiffrées sans frais ([tous nos prix](/tarifs)).',
           '**Recherche complète** : chaque lit, chaque canapé.',
           '**Literie de qualité** conservée, traitée sur place.',
           '**Second passage** une quinzaine de jours après le premier.',
@@ -56273,15 +56273,15 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           'Envoyer le linge **chez des proches**.',
           'Passer l’aspirateur **sans jeter le sac** aussitôt.',
         ],
-        note: 'Toutes les étapes : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
+        note: 'La marche à suivre, de la literie au dressing : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
       },
       tarifsIntro: 'À Marnes-la-Coquette, chaque devis est écrit et gratuit, la seconde visite y figure dès le départ.',
       garantie: {
         titre: 'Marnes-la-Coquette : si l’insecte réapparaît dans l’année',
         paras: [
           'Dans une maison de plusieurs étages, une récidive vient d’une **pièce oubliée** (salle de jeux, bureau, lit d’appoint rangé au grenier) ou d’un **nouvel apport** : valise, invité, fauteuil chiné.',
-          'Pendant **douze mois**, si l’insecte reparaît dans une pièce traitée, nous revenons gratuitement jusqu’à l’**élimination** totale, dès lors que la préparation a été respectée.',
-          'Gardez précieusement l’attestation : elle compte lors d’une vente ou d’une mise en location.',
+          'Une pièce traitée où l’insecte ressort est reprise à nos frais pendant **douze mois**, jusqu’à son **élimination** totale ; seule condition, avoir préparé la maison comme convenu.',
+          'Rangez l’attestation avec l’acte de propriété : le jour où vous vendez ou louez, elle parle pour la maison.',
         ],
       },
       pros: {
@@ -56313,7 +56313,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           { t: 'Diagnostic à distance', x: 'Une photo sur WhatsApp, une réponse et un devis écrit.' },
           { t: 'Deux visites au même prix', x: 'La seconde est comprise dès le départ.' },
           { t: 'Un exterminateur de punaises de lit pour les grandes maisons', x: 'Technicien Certibiocide, habitué aux propriétés de plusieurs étages.' },
-          { t: 'Une société de désinsectisation qui suit votre dossier', x: 'Notre entreprise de désinsectisation reste joignable toute l’année de garantie.' },
+          { t: 'Une société de désinsectisation à vos côtés pendant un an', x: 'Notre entreprise de désinsectisation reste joignable toute l’année de garantie.' },
         ],
       },
       mairieNote: 'La mairie de Marnes-la-Coquette ne traite pas les logements des particuliers : c’est à l’occupant, au bailleur ou au gestionnaire de faire appel à un professionnel ; le 0806 706 806 informe les locataires.',
@@ -56327,7 +56327,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       paras: [
         'La Défense n’est pas une commune : c’est un quartier d’affaires de **160 hectares**, partagé entre **Puteaux**, **Courbevoie**, **Nanterre** et **La Garenne-Colombes**, et ceinturé par un boulevard circulaire à sens unique. D’après Wikipédia, il réunissait en 2025 environ **2 800 entreprises**, **200 000 salariés**, **70 000 étudiants** et **50 000 habitants**, répartis notamment dans **61 immeubles de grande hauteur**, avec **600 000 m²** de logements.',
         'Face aux punaises de lit, ce quartier a deux visages. En journée, des centaines de milliers de personnes traversent les gares et les plateaux de bureaux, où l’insecte ne trouve personne d’endormi à piquer. La nuit, restent les **tours d’habitation**, les **résidences étudiantes**, les **hôtels** et les **hôtels-résidences** : c’est là qu’une colonie prend racine, à partir d’une valise ou d’un sac de voyage.',
-        'Notre **société de désinsectisation** part de Saint-Maurice (94) et rejoint le quartier tous les jours, soirées et week-ends compris, sans majoration. En cas d’**urgence**, une photo envoyée par WhatsApp suffit pour un premier diagnostic. Le **traitement** s’appuie sur la **cryogénie** (neige carbonique, vers −78 °C) et la **vapeur sèche** ; un **insecticide homologué** n’intervient qu’en complément, dans les fentes, face à une colonie ancienne. Techniciens **Certibiocide**, **véhicule discret** sur simple demande. Méthodes et prix : [traitement des punaises de lit](/services/punaises-de-lit), [cryogénie](/services/cryogenie-punaises-de-lit), [nos tarifs](/tarifs).',
+        'Notre **société de désinsectisation** part de Saint-Maurice (94) et rejoint le quartier tous les jours, soirées et week-ends compris, sans majoration. En cas d’**urgence**, une photo envoyée par WhatsApp suffit pour un premier diagnostic. Deux outils portent le **traitement** : la **cryogénie**, qui projette une neige carbonique à −78 °C environ, et la **vapeur sèche**. L’**insecticide homologué** les complète au fond des fentes, quand la colonie a déjà de l’âge. Techniciens **Certibiocide**, **véhicule discret** sur simple demande. Méthodes et prix : [traitement des punaises de lit](/services/punaises-de-lit), [cryogénie](/services/cryogenie-punaises-de-lit), [nos tarifs](/tarifs).',
         'Chaque commune du quartier a sa page détaillée : [punaises de lit à Puteaux](/punaises-de-lit/puteaux), [à Courbevoie](/punaises-de-lit/courbevoie), [à Nanterre](/punaises-de-lit/nanterre) et [à La Garenne-Colombes](/punaises-de-lit/la-garenne-colombes). Les rongeurs des parkings et des quais de livraison sous la dalle ont la leur : [dératisation à La Défense](/deratisation/la-defense). Dans tout le département, nous traitons aussi [rats](/deratisation/hauts-de-seine), [souris](/souris/hauts-de-seine), [cafards](/cafards/hauts-de-seine) et [puces](/puces/hauts-de-seine).',
       ],
     },
@@ -56371,7 +56371,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     local: {
       titre: 'Vivre, étudier et voyager à La Défense : hôtels, résidences, tours et lignes de transport',
       paras: [
-        'Le quartier ne se résume pas aux bureaux : dès l’origine, ses concepteurs ont réservé une part de l’espace à des **immeubles d’habitation**, et Wikipédia y recense aujourd’hui **50 000 habitants**. Dans une tour, la punaise de lit ne prend pas l’ascenseur ; elle chemine le long des gaines, des colonnes techniques et des plinthes. Nous traitons l’appartement d’où vient l’alerte, puis nous contrôlons ceux du dessus, du dessous et du palier, avec l’accord du gestionnaire.',
+        'Le quartier ne se résume pas aux bureaux : dès l’origine, ses concepteurs ont réservé une part de l’espace à des **immeubles d’habitation**, et Wikipédia y recense aujourd’hui **50 000 habitants**. Dans une tour, la punaise de lit ne prend pas l’ascenseur ; elle chemine le long des gaines, des colonnes techniques et des plinthes. L’appartement qui a donné l’alerte est traité en premier ; avec le feu vert du gestionnaire, nous sonnons ensuite un étage plus haut, un étage plus bas et aux portes du palier.',
         'Une particularité juridique est née ici : en 1962, pour pallier les limites de la copropriété dans les immeubles de grande hauteur, le service juridique de l’aménageur et un notaire ont mis au point la **division en volumes**. Dans une tour ainsi organisée, demandez au gestionnaire qui commande les interventions dans les parties communes ; à l’intérieur de votre logement, le **traitement** relève du propriétaire ou, si vous louez, du bailleur.',
         'Une étude de 2006 citée par Wikipédia dressait le portrait des résidents : **34 %** de cadres, **28 %** de retraités, **22 %** d’employés. Chez une personne âgée qui vit seule en tour, des démangeaisons répétées passent pour une allergie ou une peau sèche. Un proche peut soulever le drap-housse, éclairer les coutures du matelas et nous adresser la photo : le diagnostic se fait à distance, sans déplacement.',
         'La liste des hôtels publiée par Wikipédia compte **22 établissements**, du deux-étoiles au cinq-étoiles ; le plus grand aligne **507 chambres**. Le quartier totalise environ **3 000 chambres** pour quelque **2 millions de touristes d’affaires** par an. Dans un hôtel, la punaise se cache derrière la tête de lit, dans le passepoil du matelas, sous le cadre du sommier ou dans une goulotte électrique ([des punaises introuvables dans un hôtel](/blog/punaises-de-lit-introuvables-goulotte-hotel)).',
@@ -56403,10 +56403,10 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
     intervention: {
       titre: 'Traitement des punaises de lit à La Défense (92) : quatre étapes, de la photo à l’attestation',
       etapes: [
-        { t: 'La photo', x: 'Un insecte brun et plat, une mue, des points noirs sur un drap d’hôtel ou de résidence : envoyez le cliché par WhatsApp. Nous confirmons et donnons le prix par écrit, **290 € TTC** pour un studio ou un T1.' },
+        { t: 'La photo', x: 'Un insecte brun et plat, une mue, des points noirs sur un drap d’hôtel ou de résidence : envoyez le cliché par WhatsApp. Diagnostic et montant vous parviennent ensemble, par écrit : **290 € TTC** en studio ou en T1.' },
         { t: 'L’inspection', x: 'Matelas, sommier, tête de lit, canapé, prises, plinthes ; en tour ou en résidence, les logements et chambres qui touchent la pièce, avec l’accord du gestionnaire.' },
-        { t: 'Le traitement', x: '**Cryogénie** à la neige carbonique sur la literie et les tissus, **vapeur sèche** sur les cadres de lit et les plinthes, **insecticide homologué** en complément dans les fentes si la colonie est ancienne. L’**élimination** commence dès ce passage.' },
-        { t: 'Le second passage', x: 'Une quinzaine de jours plus tard, contre les larves sorties des œufs, puis remise de l’**attestation** qui ouvre la **garantie d’un an**.' },
+        { t: 'Le traitement', x: 'Literie et tissus sous la neige carbonique (**cryogénie**), cadres de lit et plinthes à la **vapeur sèche** ; pour une colonie ancienne, les fentes reçoivent en plus un **insecticide homologué**. L’**élimination** commence dès ce passage.' },
+        { t: 'Le second passage', x: 'Il a lieu environ quinze jours après le premier et vise les larves écloses entre-temps ; l’**attestation** signée ce jour-là lance la **garantie d’un an**.' },
       ],
     },
     cas: {
@@ -56423,7 +56423,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Hôtel, résidence étudiante, tour d’habitation : qui paie les punaises de lit à La Défense',
       paras: [
         'Dans un **hôtel**, un hôtel-résidence ou une **résidence étudiante**, c’est le **gestionnaire** qui commande et règle le traitement des chambres : le client ou l’étudiant signale le problème, photos à l’appui, sans rien avancer.',
-        'Locataire d’un appartement dans une tour ou une résidence du quartier : la dépense incombe au **bailleur**. La loi n° 89-462 du 6 juillet 1989 exige un logement décent, exempt de nuisibles et de parasites, et le portail **stop-punaises.gouv.fr** confirme que le traitement est à sa charge. Courrier recommandé, photos datées ; sans suite, le **0806 706 806** et la commission départementale de conciliation vous orientent.',
+        'Locataire d’un appartement dans une tour ou une résidence du quartier : la dépense incombe au **bailleur**. Nuisibles et parasites n’ont pas leur place dans un logement décent, dit la loi n° 89-462 du 6 juillet 1989 ; le traitement lui revient donc, ce que **stop-punaises.gouv.fr** écrit aussi. Réclamez l’intervention en recommandé, photos datées dans l’enveloppe ; à défaut de réponse, le **0806 706 806** vous conseille et la commission départementale de conciliation examine votre dossier.',
         'En **copropriété**, ou dans une tour divisée en volumes, chaque propriétaire fait traiter son lot ; le syndic ou le gestionnaire de l’ensemble prend en charge les parties communes. Le **règlement sanitaire départemental des Hauts-de-Seine** fixe en outre les règles d’hygiène applicables aux immeubles.',
         'Propriétaire occupant : la facture est pour vous, sur devis signé avant toute intervention. Le détail des recours et des obligations : [qui paie dans une location ou une copropriété](/blog/nuisibles-location-copropriete-qui-paie).',
       ],
@@ -56443,7 +56443,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'Dans une tour divisée en volumes, qui commande le traitement ?', a: 'Chaque propriétaire traite son logement, ou son bailleur s’il est loué. Pour les parties communes, adressez-vous au gestionnaire de l’ensemble immobilier, qui sait à qui revient la décision.' },
       { q: 'Venez-vous le soir, quand le quartier se vide ?', a: 'Oui, en soirée et le week-end, sans majoration. Pour un hôtel ou une résidence, nous calons le passage sur le départ des clients.' },
       { q: 'Vous occupez-vous aussi des rats sous la dalle ?', a: 'Oui : parkings, quais de livraison et locaux à déchets relèvent de notre service de [dératisation à La Défense](/deratisation/la-defense). Souris et cafards se traitent aussi, partout dans le département.' },
-      { q: 'Quel prix pour un studio dans une tour du quartier ?', a: '**290 € TTC** pour un studio ou un T1, second passage et attestation compris. Pour un grand appartement ou plusieurs chambres, le devis est gratuit.' },
+      { q: 'Quel prix pour un studio dans une tour du quartier ?', a: '**290 € TTC** en studio comme en T1 : ce prix réunit les deux passages et l’attestation. Pour un grand appartement ou plusieurs chambres, le devis est gratuit.' },
       { q: 'Pourquoi revenir une quinzaine de jours après ?', a: 'Certains œufs, collés au fond d’une fente, échappent au premier passage. Le second rendez-vous détruit les larves qui en sortent, avant qu’elles ne pondent à leur tour.' },
       { q: 'Je suis enceinte : le traitement reste-t-il possible ?', a: 'Oui, sans produit : froid et vapeur viennent à bout d’une infestation récente. Signalez-le à la prise de rendez-vous ; aucun insecticide ne sera employé chez vous.' },
       { q: 'Que faire la veille de votre venue ?', a: 'Draps et pyjamas à 60 °C, habits propres dans des sacs fermés, peluches et petits objets trois jours au congélateur, lits écartés des murs. Continuez à dormir dans votre lit.' },
@@ -56474,7 +56474,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         items: [
           { t: 'Cryogénie', x: 'La neige carbonique, vers −78 °C, tue adultes, larves et œufs au contact, sans eau ni résidu : matelas, têtes de lit, rideaux occultants ([la cryogénie](/services/cryogenie-punaises-de-lit)).' },
           { t: 'Vapeur sèche', x: 'Pour les cadres de lit, les plinthes, les moquettes et les joints de mobilier ; très peu d’eau, aucun produit.' },
-          { t: 'Insecticide homologué', x: 'En complément seulement, dans les fentes d’une colonie ancienne, jamais dans un berceau ; quelques heures d’aération suivent.' },
+          { t: 'Insecticide homologué', x: 'Un renfort pour les fentes d’une colonie ancienne, interdit de berceau ; comptez ensuite quelques heures fenêtres ouvertes.' },
           { t: 'Contrôle des voisins', x: 'Chambres contiguës à l’hôtel, colonne de logements en tour, avec le gestionnaire.' },
           { t: 'Ce qu’il faut éviter', x: 'Diffuseurs et bombes du commerce, qui dispersent l’infestation ([le danger des fumigènes](/blog/insecticide-interdit-sniper-1000-danger)).' },
         ],
@@ -56495,8 +56495,8 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       attente: {
         titre: 'Avant notre passage à La Défense : préparer l’appartement ou la chambre',
         faire: [
-          'Laver draps et housses à **60 °C**, ou **30 minutes** au sèche-linge chaud.',
-          'Ranger les vêtements propres dans des **sacs fermés**.',
+          'Passer le linge de lit à **60 °C**, ou lui accorder **30 minutes** de sèche-linge réglé sur chaud.',
+          'Plier les habits lavés dans des **sacs que l’on ferme**.',
           'Placer peluches, livres et chargeurs **trois jours au congélateur**.',
           'Écarter lits et canapés des cloisons.',
           'Continuer à **dormir chez vous**.',
@@ -56508,7 +56508,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
           'Recevoir quelqu’un **pour la nuit**.',
           'Les lavages **à basse température**.',
         ],
-        note: 'La liste complète, pièce par pièce : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
+        note: 'Du dressing à la salle de bains, chaque geste est détaillé : [préparer son logement avant un traitement](/blog/preparer-logement-traitement-punaises-de-lit).',
       },
       tarifsIntro: 'À La Défense, le prix vous parvient par écrit avant le rendez-vous ; pour plusieurs chambres d’hôtel ou de résidence, le devis les détaille une à une.',
       garantie: {
@@ -56548,7 +56548,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         items: [
           { t: 'Un diagnostic sur photo', x: 'Envoyée par WhatsApp, avec un prix écrit en retour.' },
           { t: 'Le second passage inclus', x: 'Il fait partie de chaque traitement ; un grand logement ou un étage d’hôtel s’estime gratuitement.' },
-          { t: 'Un exterminateur de punaises de lit habitué aux tours', x: 'Technicien Certibiocide, logement et voisins contrôlés.' },
+          { t: 'Un exterminateur de punaises de lit qui travaille étage par étage', x: 'Technicien Certibiocide, logement et voisins contrôlés.' },
           { t: 'Une société de désinsectisation joignable', x: 'Notre entreprise de désinsectisation suit votre dossier jusqu’au second passage, puis pendant un an.' },
         ],
       },
