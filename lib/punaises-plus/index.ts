@@ -22,6 +22,7 @@ import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
 import v_chatenay_malabry from './chatenay-malabry'
 import v_chatillon from './chatillon'
+import v_chaville from './chaville'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
@@ -44,6 +45,7 @@ import v_fontenay_aux_roses from './fontenay-aux-roses'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gagny from './gagny'
+import v_garches from './garches'
 import v_gennevilliers from './gennevilliers'
 import v_gentilly from './gentilly'
 import v_issy_les_moulineaux from './issy-les-moulineaux'
@@ -55,6 +57,7 @@ import v_la_garenne_colombes from './la-garenne-colombes'
 import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
+import v_le_plessis_robinson from './le-plessis-robinson'
 import v_le_plessis_trevise from './le-plessis-trevise'
 import v_levallois_perret from './levallois-perret'
 import v_limeil_brevannes from './limeil-brevannes'
@@ -62,6 +65,7 @@ import v_livry_gargan from './livry-gargan'
 import v_maisons_alfort from './maisons-alfort'
 import v_malakoff from './malakoff'
 import v_mandres_les_roses from './mandres-les-roses'
+import v_marnes_la_coquette from './marnes-la-coquette'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_meaux from './meaux'
 import v_meudon from './meudon'
@@ -83,6 +87,7 @@ import v_paris_12 from './paris-12'
 import v_paris_13 from './paris-13'
 import v_paris_14 from './paris-14'
 import v_paris_15 from './paris-15'
+import v_paris_16 from './paris-16'
 import v_paris_17 from './paris-17'
 import v_paris_18 from './paris-18'
 import v_paris_19 from './paris-19'
@@ -109,14 +114,18 @@ import v_saint_ouen_sur_seine from './saint-ouen-sur-seine'
 import v_santeny from './santeny'
 import v_sceaux from './sceaux'
 import v_sevran from './sevran'
+import v_sevres from './sevres'
 import v_stains from './stains'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_suresnes from './suresnes'
 import v_thiais from './thiais'
 import v_valenton from './valenton'
 import v_vanves from './vanves'
+import v_vaucresson from './vaucresson'
+import v_ville_d_avray from './ville-d-avray'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
+import v_villeneuve_la_garenne from './villeneuve-la-garenne'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
 import v_villepinte from './villepinte'
@@ -147,6 +156,7 @@ const PLUS: Record<string, PunPlus> = {
   'charenton-le-pont': v_charenton_le_pont,
   'chatenay-malabry': v_chatenay_malabry,
   'chatillon': v_chatillon,
+  'chaville': v_chaville,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
@@ -169,6 +179,7 @@ const PLUS: Record<string, PunPlus> = {
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gagny': v_gagny,
+  'garches': v_garches,
   'gennevilliers': v_gennevilliers,
   'gentilly': v_gentilly,
   'issy-les-moulineaux': v_issy_les_moulineaux,
@@ -180,6 +191,7 @@ const PLUS: Record<string, PunPlus> = {
   'la-queue-en-brie': v_la_queue_en_brie,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
+  'le-plessis-robinson': v_le_plessis_robinson,
   'le-plessis-trevise': v_le_plessis_trevise,
   'levallois-perret': v_levallois_perret,
   'limeil-brevannes': v_limeil_brevannes,
@@ -187,6 +199,7 @@ const PLUS: Record<string, PunPlus> = {
   'maisons-alfort': v_maisons_alfort,
   'malakoff': v_malakoff,
   'mandres-les-roses': v_mandres_les_roses,
+  'marnes-la-coquette': v_marnes_la_coquette,
   'marolles-en-brie': v_marolles_en_brie,
   'meaux': v_meaux,
   'meudon': v_meudon,
@@ -208,6 +221,7 @@ const PLUS: Record<string, PunPlus> = {
   'paris-13': v_paris_13,
   'paris-14': v_paris_14,
   'paris-15': v_paris_15,
+  'paris-16': v_paris_16,
   'paris-17': v_paris_17,
   'paris-18': v_paris_18,
   'paris-19': v_paris_19,
@@ -234,14 +248,18 @@ const PLUS: Record<string, PunPlus> = {
   'santeny': v_santeny,
   'sceaux': v_sceaux,
   'sevran': v_sevran,
+  'sevres': v_sevres,
   'stains': v_stains,
   'sucy-en-brie': v_sucy_en_brie,
   'suresnes': v_suresnes,
   'thiais': v_thiais,
   'valenton': v_valenton,
   'vanves': v_vanves,
+  'vaucresson': v_vaucresson,
+  'ville-d-avray': v_ville_d_avray,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
+  'villeneuve-la-garenne': v_villeneuve_la_garenne,
   'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
   'villepinte': v_villepinte,
