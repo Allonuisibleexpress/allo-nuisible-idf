@@ -3,6 +3,7 @@ import type { RefontePun } from '@/lib/refonte-punaises'
 import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
+import v_athis_mons from './athis-mons'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_bry_sur_marne from './bry-sur-marne'
@@ -33,6 +34,7 @@ import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_palaiseau from './palaiseau'
 import v_paris_1 from './paris-1'
 import v_paris_10 from './paris-10'
 import v_paris_11 from './paris-11'
@@ -60,6 +62,7 @@ import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
+import v_sainte_genevieve_des_bois from './sainte-genevieve-des-bois'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
 import v_sucy_en_brie from './sucy-en-brie'
@@ -78,6 +81,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'ablon-sur-seine': v_ablon_sur_seine,
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
+  'athis-mons': v_athis_mons,
   'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'bry-sur-marne': v_bry_sur_marne,
@@ -108,6 +112,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'noiseau': v_noiseau,
   'orly': v_orly,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'palaiseau': v_palaiseau,
   'paris-1': v_paris_1,
   'paris-10': v_paris_10,
   'paris-11': v_paris_11,
@@ -135,6 +140,7 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
+  'sainte-genevieve-des-bois': v_sainte_genevieve_des_bois,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
   'sucy-en-brie': v_sucy_en_brie,
