@@ -7,7 +7,10 @@ import v_asnieres_sur_seine from './asnieres-sur-seine'
 import v_aubervilliers from './aubervilliers'
 import v_aulnay_sous_bois from './aulnay-sous-bois'
 import v_bagneux from './bagneux'
+import v_bagnolet from './bagnolet'
+import v_bobigny from './bobigny'
 import v_boissy_saint_leger from './boissy-saint-leger'
+import v_bondy from './bondy'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_boulogne_billancourt from './boulogne-billancourt'
 import v_bry_sur_marne from './bry-sur-marne'
@@ -34,16 +37,19 @@ import v_drancy from './drancy'
 import v_epinay_sur_seine from './epinay-sur-seine'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
+import v_gagny from './gagny'
 import v_gennevilliers from './gennevilliers'
 import v_gentilly from './gentilly'
 import v_issy_les_moulineaux from './issy-les-moulineaux'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
+import v_la_courneuve from './la-courneuve'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_levallois_perret from './levallois-perret'
 import v_limeil_brevannes from './limeil-brevannes'
+import v_livry_gargan from './livry-gargan'
 import v_maisons_alfort from './maisons-alfort'
 import v_meaux from './meaux'
 import v_meudon from './meudon'
@@ -53,6 +59,7 @@ import v_nanterre from './nanterre'
 import v_neuilly_sur_seine from './neuilly-sur-seine'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noisy_le_grand from './noisy-le-grand'
+import v_noisy_le_sec from './noisy-le-sec'
 import v_orly from './orly'
 import v_pantin from './pantin'
 import v_paris_1 from './paris-1'
@@ -75,6 +82,7 @@ import v_paris_7 from './paris-7'
 import v_paris_8 from './paris-8'
 import v_paris_9 from './paris-9'
 import v_puteaux from './puteaux'
+import v_rosny_sous_bois from './rosny-sous-bois'
 import v_rueil_malmaison from './rueil-malmaison'
 import v_saint_denis from './saint-denis'
 import v_saint_mande from './saint-mande'
@@ -82,6 +90,7 @@ import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_saint_ouen_sur_seine from './saint-ouen-sur-seine'
 import v_sevran from './sevran'
+import v_stains from './stains'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_suresnes from './suresnes'
 import v_thiais from './thiais'
@@ -89,6 +98,7 @@ import v_valenton from './valenton'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
+import v_villepinte from './villepinte'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_vitry_sur_seine from './vitry-sur-seine'
@@ -101,7 +111,10 @@ const PLUS: Record<string, PunPlus> = {
   'aubervilliers': v_aubervilliers,
   'aulnay-sous-bois': v_aulnay_sous_bois,
   'bagneux': v_bagneux,
+  'bagnolet': v_bagnolet,
+  'bobigny': v_bobigny,
   'boissy-saint-leger': v_boissy_saint_leger,
+  'bondy': v_bondy,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'boulogne-billancourt': v_boulogne_billancourt,
   'bry-sur-marne': v_bry_sur_marne,
@@ -128,16 +141,19 @@ const PLUS: Record<string, PunPlus> = {
   'epinay-sur-seine': v_epinay_sur_seine,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
+  'gagny': v_gagny,
   'gennevilliers': v_gennevilliers,
   'gentilly': v_gentilly,
   'issy-les-moulineaux': v_issy_les_moulineaux,
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
+  'la-courneuve': v_la_courneuve,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'levallois-perret': v_levallois_perret,
   'limeil-brevannes': v_limeil_brevannes,
+  'livry-gargan': v_livry_gargan,
   'maisons-alfort': v_maisons_alfort,
   'meaux': v_meaux,
   'meudon': v_meudon,
@@ -147,6 +163,7 @@ const PLUS: Record<string, PunPlus> = {
   'neuilly-sur-seine': v_neuilly_sur_seine,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noisy-le-grand': v_noisy_le_grand,
+  'noisy-le-sec': v_noisy_le_sec,
   'orly': v_orly,
   'pantin': v_pantin,
   'paris-1': v_paris_1,
@@ -169,6 +186,7 @@ const PLUS: Record<string, PunPlus> = {
   'paris-8': v_paris_8,
   'paris-9': v_paris_9,
   'puteaux': v_puteaux,
+  'rosny-sous-bois': v_rosny_sous_bois,
   'rueil-malmaison': v_rueil_malmaison,
   'saint-denis': v_saint_denis,
   'saint-mande': v_saint_mande,
@@ -176,6 +194,7 @@ const PLUS: Record<string, PunPlus> = {
   'saint-maurice': v_saint_maurice,
   'saint-ouen-sur-seine': v_saint_ouen_sur_seine,
   'sevran': v_sevran,
+  'stains': v_stains,
   'sucy-en-brie': v_sucy_en_brie,
   'suresnes': v_suresnes,
   'thiais': v_thiais,
@@ -183,6 +202,7 @@ const PLUS: Record<string, PunPlus> = {
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
+  'villepinte': v_villepinte,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'vitry-sur-seine': v_vitry_sur_seine,
