@@ -4,6 +4,8 @@ import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
 import v_asnieres_sur_seine from './asnieres-sur-seine'
+import v_bagnolet from './bagnolet'
+import v_bobigny from './bobigny'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_boulogne_billancourt from './boulogne-billancourt'
@@ -26,6 +28,7 @@ import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
+import v_les_lilas from './les-lilas'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
@@ -65,6 +68,8 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
   'asnieres-sur-seine': v_asnieres_sur_seine,
+  'bagnolet': v_bagnolet,
+  'bobigny': v_bobigny,
   'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'boulogne-billancourt': v_boulogne_billancourt,
@@ -87,6 +92,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
+  'les-lilas': v_les_lilas,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
