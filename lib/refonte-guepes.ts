@@ -40128,8 +40128,8 @@ export const REFONTE_GUEPES: Record<string, RefontePun> = {
         },
         {
           nom: 'Un escalier sur le coteau de Mons',
-          texte: 'Une allée pavée qui se termine par des marches de béton grimpant la pente, une pelouse plantée d’arbres à gauche, un grillage à droite. Ces escaliers relient le bas de Mons au plateau. Le talus herbeux, chauffé par le soleil de l’après-midi, convient aux guêpes qui nichent dans le sol : si plusieurs insectes plongent dans l’herbe au même point, ne vous arrêtez pas pour regarder et passez de l’autre côté de la rampe.',
-          photo: { src: '/villes/athis-mons/escalier-coteau.jpg', alt: 'Allée pavée et escalier de béton montant le coteau à Athis-Mons, entre une pelouse arborée et un grillage', legende: 'Un **escalier du coteau**, entre pelouse et grillage.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Montagne_Athis_-_Athis-Mons_(FR91)_-_2024-04-14_-_2.jpg' },
+          texte: 'Une allée goudronnée qui se termine par des marches de béton grimpant la pente, une pelouse plantée d’arbres à gauche, un grillage à droite. Ces escaliers relient le bas de Mons au plateau. Le talus herbeux, chauffé par le soleil de l’après-midi, convient aux guêpes qui nichent dans le sol : si plusieurs insectes plongent dans l’herbe au même point, ne vous arrêtez pas pour regarder et passez de l’autre côté de la rampe.',
+          photo: { src: '/villes/athis-mons/escalier-coteau.jpg', alt: 'Allée goudronnée et escalier de béton montant le coteau à Athis-Mons, entre une pelouse arborée et un grillage', legende: 'Un **escalier du coteau**, entre pelouse et grillage.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Rue_Montagne_Athis_-_Athis-Mons_(FR91)_-_2024-04-14_-_2.jpg' },
         },
         {
           nom: 'Le vieux mur d’une ruelle en pente',

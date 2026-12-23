@@ -55172,8 +55172,8 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         },
         {
           nom: 'Le parc de l’Hôtel-de-Ville',
-          texte: 'Pelouses, grands arbres et façade classique à fronton au fond : le **parc de l’Hôtel-de-Ville**, l’un des espaces verts du centre cités par Wikipédia. Les vieux arbres du parc portent, certaines années, des nids de frelons asiatiques à la cime.',
-          photo: { src: '/villes/palaiseau/hotel-de-ville-parc.jpg', alt: 'Le parc de l’hôtel de ville de Palaiseau, ses pelouses et ses grands arbres', legende: 'Le **parc de l’Hôtel-de-Ville**.', credit: 'Cyrilb1881', licence: 'CC BY-SA 3.0', page: W + 'H%C3%B4teldeVilleParcPalaiseau.JPG' },
+          texte: 'Façade classique à fronton sculpté, volets blancs, vasques fleuries au bord de la pelouse : l’hôtel de ville donne sur le **parc de l’Hôtel-de-Ville**, l’un des espaces verts du centre cités par Wikipédia. Les vieux arbres du parc portent, certaines années, des nids de frelons asiatiques à la cime.',
+          photo: { src: '/villes/palaiseau/hotel-de-ville-parc.jpg', alt: 'La façade de l’hôtel de ville de Palaiseau côté parc, fronton sculpté, volets blancs et vasques fleuries', legende: 'L’**hôtel de ville**, côté parc.', credit: 'Cyrilb1881', licence: 'CC BY-SA 3.0', page: W + 'H%C3%B4teldeVilleParcPalaiseau.JPG' },
         },
         {
           nom: 'La vallée de l’Yvette depuis les hauteurs',
