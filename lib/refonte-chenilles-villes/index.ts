@@ -1,5 +1,6 @@
 // Généré par maquettes/outils/refonte-familles/index.py chenilles : une entrée par fichier <slug>.ts de ce dossier.
 import type { RefontePun } from '@/lib/refonte-punaises'
+import v_athis_mons from './athis-mons'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_champigny_sur_marne from './champigny-sur-marne'
@@ -33,6 +34,7 @@ import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
+import v_savigny_sur_orge from './savigny-sur-orge'
 import v_sceaux from './sceaux'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_trappes from './trappes'
@@ -40,8 +42,10 @@ import v_versailles from './versailles'
 import v_villecresnes from './villecresnes'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
+import v_viry_chatillon from './viry-chatillon'
 
 export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
+  'athis-mons': v_athis_mons,
   'boissy-saint-leger': v_boissy_saint_leger,
   'bry-sur-marne': v_bry_sur_marne,
   'champigny-sur-marne': v_champigny_sur_marne,
@@ -75,6 +79,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
+  'savigny-sur-orge': v_savigny_sur_orge,
   'sceaux': v_sceaux,
   'sucy-en-brie': v_sucy_en_brie,
   'trappes': v_trappes,
@@ -82,4 +87,5 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'villecresnes': v_villecresnes,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
+  'viry-chatillon': v_viry_chatillon,
 }
