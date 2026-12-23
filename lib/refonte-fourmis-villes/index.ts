@@ -7,6 +7,7 @@ import v_arcueil from './arcueil'
 import v_asnieres_sur_seine from './asnieres-sur-seine'
 import v_athis_mons from './athis-mons'
 import v_aulnay_sous_bois from './aulnay-sous-bois'
+import v_bagneux from './bagneux'
 import v_bagnolet from './bagnolet'
 import v_bobigny from './bobigny'
 import v_boissy_saint_leger from './boissy-saint-leger'
@@ -61,8 +62,10 @@ import v_marolles_en_brie from './marolles-en-brie'
 import v_massy from './massy'
 import v_meaux from './meaux'
 import v_melun from './melun'
+import v_meudon from './meudon'
 import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_montreuil from './montreuil'
+import v_montrouge from './montrouge'
 import v_nanterre from './nanterre'
 import v_neuilly_sur_seine from './neuilly-sur-seine'
 import v_nogent_sur_marne from './nogent-sur-marne'
@@ -89,6 +92,7 @@ import v_savigny_le_temple from './savigny-le-temple'
 import v_savigny_sur_orge from './savigny-sur-orge'
 import v_sceaux from './sceaux'
 import v_sucy_en_brie from './sucy-en-brie'
+import v_suresnes from './suresnes'
 import v_thiais from './thiais'
 import v_trappes from './trappes'
 import v_valenton from './valenton'
@@ -113,6 +117,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'asnieres-sur-seine': v_asnieres_sur_seine,
   'athis-mons': v_athis_mons,
   'aulnay-sous-bois': v_aulnay_sous_bois,
+  'bagneux': v_bagneux,
   'bagnolet': v_bagnolet,
   'bobigny': v_bobigny,
   'boissy-saint-leger': v_boissy_saint_leger,
@@ -167,8 +172,10 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'massy': v_massy,
   'meaux': v_meaux,
   'melun': v_melun,
+  'meudon': v_meudon,
   'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'montreuil': v_montreuil,
+  'montrouge': v_montrouge,
   'nanterre': v_nanterre,
   'neuilly-sur-seine': v_neuilly_sur_seine,
   'nogent-sur-marne': v_nogent_sur_marne,
@@ -195,6 +202,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'savigny-sur-orge': v_savigny_sur_orge,
   'sceaux': v_sceaux,
   'sucy-en-brie': v_sucy_en_brie,
+  'suresnes': v_suresnes,
   'thiais': v_thiais,
   'trappes': v_trappes,
   'valenton': v_valenton,
