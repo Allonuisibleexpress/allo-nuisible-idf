@@ -3,8 +3,10 @@ import type { RefontePun } from '@/lib/refonte-punaises'
 import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
+import v_asnieres_sur_seine from './asnieres-sur-seine'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
+import v_boulogne_billancourt from './boulogne-billancourt'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
@@ -27,6 +29,7 @@ import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_nanterre from './nanterre'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
@@ -52,8 +55,10 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'ablon-sur-seine': v_ablon_sur_seine,
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
+  'asnieres-sur-seine': v_asnieres_sur_seine,
   'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
+  'boulogne-billancourt': v_boulogne_billancourt,
   'bry-sur-marne': v_bry_sur_marne,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
@@ -76,6 +81,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
   'marolles-en-brie': v_marolles_en_brie,
+  'nanterre': v_nanterre,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'orly': v_orly,
