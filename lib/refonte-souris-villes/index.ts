@@ -12,6 +12,7 @@ import v_charenton_le_pont from './charenton-le-pont'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_creteil from './creteil'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
@@ -35,7 +36,9 @@ import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
 import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
+import v_poissy from './poissy'
 import v_rungis from './rungis'
+import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
@@ -65,6 +68,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'creteil': v_creteil,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
@@ -88,7 +92,9 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'ormesson-sur-marne': v_ormesson_sur_marne,
   'paris-12': v_paris_12,
   'perigny': v_perigny,
+  'poissy': v_poissy,
   'rungis': v_rungis,
+  'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
