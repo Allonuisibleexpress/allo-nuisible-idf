@@ -16,7 +16,7 @@ const cre = (f: string, alt: string, legende: string, credit: string, licence: s
 
 export const REFONTE_CAFARDS: Record<string, RefontePun> = {
   creteil: {
-    maj: '2026-12-18',
+    maj: '2026-12-23',
     accroche: 'Tours des Choux et du Mont-Mesly, résidences étudiantes, cuisines de Créteil Soleil, maisons du Vieux Créteil : à Créteil, la blatte germanique profite de la chaleur des immeubles et de leurs gaines. Nous cherchons le foyer avant de traiter, en gel ou en pulvérisation ciblée.',
     societe: {
       titre: 'Société de désinsectisation à Créteil (94000) : une ville d’immeubles, donc de gaines',
@@ -27,7 +27,7 @@ export const REFONTE_CAFARDS: Record<string, RefontePun> = {
       ],
     },
     chiffres: [
-      { valeur: '8 100 hab/km²', texte: 'à Créteil (93 397 habitants sur 11,4 km²) : beaucoup de logements empilés, donc beaucoup de cuisines reliées par les mêmes colonnes.', source: CRE_GEO },
+      { valeur: '8 100 hab/km²', texte: 'à Créteil (93 397 habitants sur 11,4 km²) : des logements empilés, donc des cuisines reliées par les mêmes colonnes.', source: CRE_GEO },
       { valeur: '13 à 16 mm', texte: 'c’est la taille d’une blatte germanique adulte, brun clair avec deux bandes sombres derrière la tête : le cafard que l’on trouve dans presque tous les appartements.', source: WIKI_GERMANIQUE },
       { valeur: '30 000', texte: 'individus en un an : la descendance possible d’une seule femelle de blatte germanique dans de bonnes conditions, selon l’université de Californie. D’où l’intérêt d’agir dès les premiers signes.', source: UC_IPM },
       { valeur: '7 jours', texte: 'ou plus : le temps qu’il faut à un gel appât pour faire baisser nettement le nombre de cafards visibles (université de Californie). Un résultat qui se juge sur deux à trois semaines, pas en une nuit.', source: UC_IPM },
@@ -43,7 +43,7 @@ export const REFONTE_CAFARDS: Record<string, RefontePun> = {
         },
         {
           nom: 'Le Mont-Mesly et ses résidences',
-          texte: 'Au **Mont-Mesly**, construit à partir de 1955 sur le point culminant de la ville, beaucoup de résidences ont un **local à poubelles** en pied d’immeuble et, pour les plus anciennes, des **vide-ordures**. Ce sont des points de départ fréquents : un sac déchiré dans le conduit suffit à nourrir une colonie. Le traitement des parties communes se décide avec le **syndic** ou le bailleur, en même temps que celui des logements touchés.',
+          texte: 'Au **Mont-Mesly**, construit à partir de 1955 sur le point culminant de la ville, des résidences ont un **local à poubelles** en pied d’immeuble et, pour les plus anciennes, des **vide-ordures**. Ce sont des points de départ à surveiller : un sac déchiré dans le conduit suffit à nourrir une colonie. Le traitement des parties communes se décide avec le **syndic** ou le bailleur, en même temps que celui des logements touchés.',
           photo: cre('rue-juliette-savar.jpg', 'Immeubles, balcons et arbres alignés rue Juliette-Savar au Mont-Mesly à Créteil', 'La **rue Juliette-Savar**, au Mont-Mesly : en résidence, le local à déchets et les gaines se traitent avec les logements.', 'Chabe01', 'CC BY-SA 4.0', 'Rue_Juliette_Savar_-_Cr%C3%A9teil_(FR94)_-_2025-07-28_-_1.jpg'),
         },
         {
@@ -58,7 +58,7 @@ export const REFONTE_CAFARDS: Record<string, RefontePun> = {
         },
         {
           nom: 'Le Vieux Créteil et les bords de Marne',
-          texte: 'Dans le **Vieux Créteil**, autour du colombier et le long de la **Marne**, les maisons et petits immeubles anciens ont des **caves**, des **regards** et des canalisations d’un autre âge. On y croise plus souvent la **blatte orientale**, grosse, sombre et lente, qui remonte des égouts et des sous-sols humides. Elle se traite autrement : contrôle des siphons et des passages de tuyaux, puis traitement ciblé de la cave et des pièces d’eau.',
+          texte: 'Dans le **Vieux Créteil**, autour du colombier et le long de la **Marne**, les maisons et petits immeubles anciens ont des **caves**, des **regards** et des canalisations d’un autre âge. On y croise davantage la **blatte orientale**, grosse, sombre et lente, qui remonte des égouts et des sous-sols humides. Elle se traite autrement : contrôle des siphons et des passages de tuyaux, puis traitement ciblé de la cave et des pièces d’eau.',
           photo: cre('colombier-vieux-creteil.jpg', 'La tour ronde en pierre du colombier de Créteil, au pied d’un immeuble', 'Le **colombier** du Vieux Créteil : dans le bâti ancien, caves et canalisations attirent plutôt la blatte orientale.', 'Poulpy', 'CC BY-SA 3.0', 'Colombier,_Cr%C3%A9teil_-_01.jpg'),
         },
       ],
@@ -69,7 +69,7 @@ export const REFONTE_CAFARDS: Record<string, RefontePun> = {
       items: [
         {
           nom: 'La blatte germanique, le cafard des appartements',
-          texte: '**13 à 16 mm**, brun clair, **deux bandes sombres** derrière la tête. Elle vit uniquement à l’intérieur, près de la chaleur et de l’eau : cuisine, salle de bains, moteurs d’électroménager. C’est elle que nous traitons dans la grande majorité des logements cristoliens, surtout au **gel appât**.',
+          texte: '**13 à 16 mm**, brun clair, **deux bandes sombres** derrière la tête. Elle vit uniquement à l’intérieur, près de la chaleur et de l’eau : cuisine, salle de bains, moteurs d’électroménager. Dans un appartement cristolien, c’est l’espèce à chercher en premier, et elle se traite surtout au **gel appât**.',
           photo: { src: '/blog/blatte-germanique-adulte.jpg', alt: 'Blatte germanique adulte brun clair avec deux bandes sombres derrière la tête', legende: 'La **blatte germanique** adulte : petite, brun clair, deux bandes sombres.', credit: 'Len Worthington', licence: 'CC BY-SA 2.0', page: 'https://commons.wikimedia.org/wiki/File:Blattella_germanica_(Linnaeus,_1767)_German_Cockroach_(24516339107).jpg' },
         },
         {
@@ -93,8 +93,8 @@ export const REFONTE_CAFARDS: Record<string, RefontePun> = {
       titre: 'Créteil en pratique : vide-ordures, chauffage collectif et déménagements',
       paras: [
         'Le **chauffage collectif** des résidences cristoliennes maintient les cuisines au chaud tout l’hiver. Or la blatte germanique cesse presque de se développer sous **15 °C** (université Rutgers, citée dans notre [guide du cycle de vie](/blog/cycle-de-vie-cafard)) : dans un immeuble chauffé, elle se reproduit toute l’année. C’est pourquoi un cafard aperçu en janvier à Créteil n’a rien d’étonnant, et ne disparaîtra pas avec le froid.',
-        'Les **vide-ordures** encore en service dans certaines résidences sont un point faible connu. Le conduit relie tous les étages, reste tiède et reçoit des restes alimentaires. Fermer ses sacs, ne jamais jeter en vrac et signaler un local sale au gestionnaire limite beaucoup les blattes. Si le conduit est infesté, seul un traitement des **parties communes** règle le problème, et c’est au bailleur ou au syndic de l’organiser.',
-        'Créteil déménage beaucoup : rentrée universitaire, mutations, changements de résidence. Les cafards voyagent dans les **cartons**, l’**électroménager d’occasion** et les meubles de cuisine. Avant d’installer un réfrigérateur ou un micro-ondes récupéré, regardez l’arrière et la grille du moteur à la lampe ; videz les cartons dès l’arrivée et sortez-les le jour même.',
+        'Les **vide-ordures** encore en service dans certaines résidences sont un point faible connu. Le conduit relie tous les étages, reste tiède et reçoit des restes alimentaires. Fermer ses sacs, ne jamais jeter en vrac et signaler un local sale au gestionnaire prive les blattes d’une bonne part de leur nourriture. Si le conduit est infesté, seul un traitement des **parties communes** règle le problème, et c’est au bailleur ou au syndic de l’organiser.',
+        'À Créteil, les occasions de déménager ne manquent pas : rentrée universitaire, mutations, changements de résidence. Les cafards voyagent dans les **cartons**, l’**électroménager d’occasion** et les meubles de cuisine. Avant d’installer un réfrigérateur ou un micro-ondes récupéré, regardez l’arrière et la grille du moteur à la lampe ; videz les cartons dès l’arrivée et sortez-les aussitôt.',
         'Enfin, la ville est un nœud de transports (ligne 8 et ses quatre stations, RER D à Créteil-Pompadour, TVM, téléphérique Câble 1 depuis Pointe du Lac) et de commerces. Les blattes ne voyagent pas sur les gens comme les punaises de lit, mais elles circulent avec les **livraisons** et les **marchandises**. Pour un commerce, contrôler les cartons à la réception est le geste le plus rentable.',
       ],
     },
@@ -108,13 +108,13 @@ export const REFONTE_CAFARDS: Record<string, RefontePun> = {
       ],
     },
     cas: {
-      titre: 'Exterminateur de cafards à Créteil (94000) : les cas que nous traitons le plus',
+      titre: 'Exterminateur de cafards à Créteil (94000) : cinq situations types',
       cas: [
-        { t: 'Le studio d’étudiant près de l’université', x: 'Quelques cafards le soir autour de la kitchenette, puis de plus en plus. Le foyer est presque toujours dans le **frigo top** ou le **micro-ondes**, au chaud près du moteur. Gel ciblé, nettoyage des miettes sous les appareils, et le logement est réglé sans quitter les lieux.' },
+        { t: 'Le studio d’étudiant près de l’université', x: 'Quelques cafards le soir autour de la kitchenette, puis de plus en plus. Nous cherchons d’abord le foyer dans le **frigo top** ou le **micro-ondes**, au chaud près du moteur. Gel ciblé, nettoyage des miettes sous les appareils, et le problème peut se régler sans quitter les lieux.' },
         { t: 'La cuisine d’une tour reliée aux voisins', x: 'Le locataire traite seul, ça revient. Normal : la colonie vit dans la **gaine** et ressort chez tous les voisins. Nous traitons le logement, notons les points d’entrée (passage de tuyau sous l’évier, coffrage) et rédigeons un constat que le locataire transmet au bailleur pour une action par colonne.' },
         { t: 'Le restaurant ou le snack', x: 'Moteurs de chambre froide, plonge, dessous des fourneaux : une cuisine professionnelle offre chaleur et humidité jour et nuit. Traitement en dehors du service, **suivi régulier**, registre et attestation. Le règlement européen sur l’hygiène alimentaire impose des procédures de lutte contre les nuisibles ([notre guide](/blog/restaurant-plan-lutte-nuisibles)).' },
         { t: 'Le gros cafard noir dans la cave d’une maison', x: 'Dans le Vieux Créteil ou près de la Marne, un gros cafard sombre et lent est en général une **blatte orientale**. Elle vit dans les caves, les regards et les canalisations. Nous traitons la cave et les pièces d’eau, et vérifions les **siphons secs** et les trous autour des tuyaux ([cafard noir dans la maison](/blog/cafard-noir-maison)).' },
-        { t: 'Le logement où l’on vient d’emménager', x: 'Des blattes dès les premiers jours, dans un logement qu’on vient de louer : l’infestation était souvent là avant vous. Prenez des photos datées et écrivez au propriétaire, qui doit fournir un logement exempt de nuisibles. Notre attestation de passage sert de preuve ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+        { t: 'Le logement où l’on vient d’emménager', x: 'Des blattes dès les premiers jours, dans un logement qu’on vient de louer : l’infestation était sans doute là avant vous. Prenez des photos datées et écrivez au propriétaire, qui doit fournir un logement exempt de nuisibles. Notre attestation de passage sert de preuve ([qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
       ],
     },
     quiPaie: {
@@ -122,7 +122,7 @@ export const REFONTE_CAFARDS: Record<string, RefontePun> = {
       paras: [
         'La loi du 6 juillet 1989 (article 6) oblige le bailleur à remettre au locataire un logement **exempt de toute infestation d’espèces nuisibles et parasites**. Si les cafards étaient là à l’entrée dans les lieux, ou s’ils apparaissent très vite, c’est en principe au **propriétaire** de payer le traitement. Écrivez-lui avec photos et date : c’est votre meilleure preuve.',
         'En cours de bail, quand l’infestation se limite à votre logement et vient d’un défaut d’entretien, le traitement est en général à votre charge. Quand elle touche **plusieurs logements** ou les **parties communes** (local à poubelles, vide-ordures, caves, gaines), c’est au **bailleur** ou au **syndic** d’organiser une désinsectisation d’ensemble. La désinsectisation des parties communes fait partie des **charges récupérables** sur les locataires (service-public.fr).',
-        'En pratique, à Créteil, le plus efficace est souvent de prévenir en même temps le gestionnaire de la résidence et les voisins de palier : un traitement coordonné par colonne coûte moins cher et marche mieux que dix traitements isolés. Notre attestation précise les pièces traitées et les points d’entrée repérés, ce qui aide à obtenir cette action collective.',
+        'En pratique, à Créteil, le plus efficace est de prévenir en même temps le gestionnaire de la résidence et les voisins de palier : un traitement coordonné par colonne coûte moins cher et marche mieux que dix traitements isolés. Notre attestation précise les pièces traitées et les points d’entrée repérés, ce qui aide à obtenir cette action collective.',
       ],
     },
     faq: [
