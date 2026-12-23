@@ -53,6 +53,7 @@ import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
 import v_la_courneuve from './la-courneuve'
+import v_la_defense from './la-defense'
 import v_la_garenne_colombes from './la-garenne-colombes'
 import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
@@ -187,6 +188,7 @@ const PLUS: Record<string, PunPlus> = {
   'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
   'la-courneuve': v_la_courneuve,
+  'la-defense': v_la_defense,
   'la-garenne-colombes': v_la_garenne_colombes,
   'la-queue-en-brie': v_la_queue_en_brie,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,

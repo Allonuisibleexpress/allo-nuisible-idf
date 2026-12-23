@@ -52,9 +52,9 @@ export function PlusSignes({ p }: { p: PunPlus }) {
 export const PlusChiffres = ({ p }: { p: PunPlus }) => (
   <S id="chiffres-ville">
     <H sur="Les chiffres vérifiés" titre={p.chiffres.titre} intro={p.chiffres.intro} />
-    <Table legende={p.chiffres.titre} head={['Ce que mesure l’Insee', 'Valeur', 'Ce que cela change face aux punaises']} rows={p.chiffres.lignes.map((l) => [l.i, `**${l.v}**`, l.x])} />
+    <Table legende={p.chiffres.titre} head={[p.source?.tete ?? 'Ce que mesure l’Insee', 'Valeur', 'Ce que cela change face aux punaises']} rows={p.chiffres.lignes.map((l) => [l.i, `**${l.v}**`, l.x])} />
     <p className="k-p7 mt-5 max-w-3xl mx-auto">{enrichi(p.chiffres.note)}</p>
-    <p className="text-white/55 text-xs mt-2">Source : <a className="underline" target="_blank" rel="noopener noreferrer" href={urlInsee(p.code)}>Insee, dossier complet, {p.code.startsWith('DEP-') ? `département ${p.code.slice(4)}` : `commune ${p.code}`}</a>.</p>
+    <p className="text-white/55 text-xs mt-2">Source : <a className="underline" target="_blank" rel="noopener noreferrer" href={p.source?.url ?? urlInsee(p.code)}>{p.source?.label ?? `Insee, dossier complet, ${p.code.startsWith('DEP-') ? `département ${p.code.slice(4)}` : `commune ${p.code}`}`}</a>.</p>
   </S>
 )
 export const PlusLogements = ({ p }: { p: PunPlus }) => (

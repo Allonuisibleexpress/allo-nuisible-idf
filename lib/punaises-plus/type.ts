@@ -5,6 +5,7 @@ export type LigneChiffre = { i: string; v: string; x: string }
 export type PunPlus = {
   maj: string
   code: string // code Insee, pour la source
+  source?: { tete: string; label: string; url: string } // sans fiche Insee (La Défense)
   signes: { titre: string; intro: string; items: string[] } // 6 légendes, ordre : adulte, larves, œufs, taches, piqûres, foyer
   chiffres: { titre: string; intro: string; lignes: LigneChiffre[]; note: string }
   logements: { titre: string; intro: string; lignes: { l: string; risque: string; methode: string; preparer: string }[]; fin: string }

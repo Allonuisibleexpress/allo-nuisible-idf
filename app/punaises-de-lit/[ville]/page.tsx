@@ -407,7 +407,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
             <ul className="space-y-1">
-              {(r ? [...r.sources, ...(plus ? [sourceInseeCommune(plus.code, v.nom)] : []), ...SOURCES_PUNAISES].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i) : SOURCES_PUNAISES).map((s) => (
+              {(r ? [...r.sources, ...(plus ? [plus.source ?? sourceInseeCommune(plus.code, v.nom)] : []), ...SOURCES_PUNAISES].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i) : SOURCES_PUNAISES).map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer" className="k-lu">{s.label}</a>
                 </li>
