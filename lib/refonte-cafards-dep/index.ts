@@ -2,12 +2,16 @@
 import type { RefontePun } from '@/lib/refonte-punaises'
 import v_essonne from './essonne'
 import v_hauts_de_seine from './hauts-de-seine'
+import v_paris from './paris'
+import v_seine_saint_denis from './seine-saint-denis'
 import v_val_de_marne from './val-de-marne'
 import v_yvelines from './yvelines'
 
 export const CAFARDS_DEP: Record<string, RefontePun> = {
   'essonne': v_essonne,
   'hauts-de-seine': v_hauts_de_seine,
+  'paris': v_paris,
+  'seine-saint-denis': v_seine_saint_denis,
   'val-de-marne': v_val_de_marne,
   'yvelines': v_yvelines,
 }
