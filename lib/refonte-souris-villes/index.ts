@@ -16,6 +16,7 @@ import v_creteil from './creteil'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
+import v_houilles from './houilles'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
@@ -26,6 +27,7 @@ import v_le_plessis_trevise from './le-plessis-trevise'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
+import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
@@ -38,6 +40,7 @@ import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_santeny from './santeny'
+import v_sartrouville from './sartrouville'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_valenton from './valenton'
@@ -66,6 +69,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gentilly': v_gentilly,
+  'houilles': v_houilles,
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
@@ -76,6 +80,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
+  'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
@@ -88,6 +93,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
   'santeny': v_santeny,
+  'sartrouville': v_sartrouville,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
   'valenton': v_valenton,
