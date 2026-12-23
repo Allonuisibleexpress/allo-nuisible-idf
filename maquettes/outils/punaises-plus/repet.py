@@ -60,9 +60,10 @@ def verif(s):
         for s2, M in AUTRES.items():
             if s2 != s and len(g) and len(g & M) / len(g) > .3: E.append(f'{i} trop proche de la réécriture de {s2}'); break
     return E
-def autres():
+def autres(lot=None):  # à l'application : seulement les villes déjà faites et le lot (premier arrivé, premier servi)
     A = {}
     for f in glob.glob(D + '*.json') + glob.glob(D + 'fait/*.json'):
+        if lot is not None and '/fait/' not in f and os.path.basename(f)[:-5] not in lot: continue
         try: A[os.path.basename(f)[:-5]] = {g for x in json.load(open(f, encoding='utf-8')).values() for g in G(W(x))}
         except Exception as e: print('illisible', f, e)
     return A
@@ -82,7 +83,7 @@ elif a[0] == 'verif':
         E = verif(s); k += len(E); print(s, ':', 'OK' if not E else 'ERREURS'); [print('   ', e) for e in E]
     sys.exit(bool(k))
 elif a[0] == 'appliquer':
-    AUTRES = autres(); C = []
+    AUTRES = autres(a[1:]); C = []
     for s in a[1:]:
         E = verif(s)
         if E: sys.exit(f'{s} : {E[:3]}')
