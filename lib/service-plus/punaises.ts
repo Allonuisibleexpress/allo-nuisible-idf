@@ -15,6 +15,7 @@ export const TABLEAU_PUNAISES = {
   head: ['Département', 'Appartements', 'Ménages locataires', 'Installés depuis moins de 2 ans', 'Chambres d’hôtel', 'Ce que nous vérifions d’abord'],
   rows: [
     ['Paris (75)', '97,0 %', '61,9 %', '171 296 ménages', '87 546', 'Parquets anciens, studios, logements du dessus et du dessous'],
+    ['Hauts-de-Seine (92)', '88,1 %', '54,4 %', '94 637 ménages', '17 532', 'Studios meublés, immeubles hauts, valises de déplacement'],
     ['Val-de-Marne (94)', '77,5 %', '54,0 %', '69 531 ménages', '7 965', 'Gaines et paliers, canapés-lits, logements mitoyens'],
     ['Seine-Saint-Denis (93)', '75,7 %', '60,5 %', '71 996 ménages', '12 634', 'Grands immeubles : plan des étages avec le bailleur'],
     ['Yvelines (78)', '58,2 %', '39,8 %', '65 180 ménages', '7 637', 'Chambre d’amis, valises, maisons à étages'],
@@ -52,6 +53,7 @@ export const SOURCES_PUNAISES_SERVICE: BlocSources = {
     { org: 'Université du Kentucky', titre: 'Bed bugs, fiche ENTFACT-636', href: KY },
     { org: 'Wikipédia', titre: 'Punaise de lit (biologie, ponte)', href: 'https://fr.wikipedia.org/wiki/Punaise_de_lit' },
     { org: 'Insee', titre: 'Dossier complet, Paris (75)', href: I('75') },
+    { org: 'Insee', titre: 'Dossier complet, Hauts-de-Seine (92)', href: I('92') },
     { org: 'Insee', titre: 'Dossier complet, Val-de-Marne (94)', href: I('94') },
     { org: 'Insee', titre: 'Dossier complet, Seine-Saint-Denis (93)', href: I('93') },
     { org: 'Insee', titre: 'Dossier complet, Yvelines (78)', href: I('78') },
