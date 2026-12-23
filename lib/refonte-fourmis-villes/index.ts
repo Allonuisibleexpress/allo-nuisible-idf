@@ -12,6 +12,7 @@ import v_bobigny from './bobigny'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_boulogne_billancourt from './boulogne-billancourt'
+import v_bourg_la_reine from './bourg-la-reine'
 import v_bry_sur_marne from './bry-sur-marne'
 import v_bussy_saint_georges from './bussy-saint-georges'
 import v_cachan from './cachan'
@@ -84,10 +85,12 @@ import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
 import v_savigny_le_temple from './savigny-le-temple'
 import v_savigny_sur_orge from './savigny-sur-orge'
+import v_sceaux from './sceaux'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_trappes from './trappes'
 import v_valenton from './valenton'
+import v_vanves from './vanves'
 import v_versailles from './versailles'
 import v_vigneux_sur_seine from './vigneux-sur-seine'
 import v_villecresnes from './villecresnes'
@@ -113,6 +116,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'boulogne-billancourt': v_boulogne_billancourt,
+  'bourg-la-reine': v_bourg_la_reine,
   'bry-sur-marne': v_bry_sur_marne,
   'bussy-saint-georges': v_bussy_saint_georges,
   'cachan': v_cachan,
@@ -185,10 +189,12 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'sartrouville': v_sartrouville,
   'savigny-le-temple': v_savigny_le_temple,
   'savigny-sur-orge': v_savigny_sur_orge,
+  'sceaux': v_sceaux,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
   'trappes': v_trappes,
   'valenton': v_valenton,
+  'vanves': v_vanves,
   'versailles': v_versailles,
   'vigneux-sur-seine': v_vigneux_sur_seine,
   'villecresnes': v_villecresnes,
