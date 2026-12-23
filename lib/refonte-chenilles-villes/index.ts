@@ -10,6 +10,7 @@ import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_combs_la_ville from './combs-la-ville'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
+import v_corbeil_essonnes from './corbeil-essonnes'
 import v_evry_courcouronnes from './evry-courcouronnes'
 import v_houilles from './houilles'
 import v_la_queue_en_brie from './la-queue-en-brie'
@@ -33,6 +34,7 @@ import v_ormesson_sur_marne from './ormesson-sur-marne'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
+import v_ris_orangis from './ris-orangis'
 import v_rueil_malmaison from './rueil-malmaison'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
@@ -44,6 +46,7 @@ import v_sceaux from './sceaux'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_trappes from './trappes'
 import v_versailles from './versailles'
+import v_vigneux_sur_seine from './vigneux-sur-seine'
 import v_villecresnes from './villecresnes'
 import v_villeparisis from './villeparisis'
 import v_villiers_sur_marne from './villiers-sur-marne'
@@ -61,6 +64,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'combs-la-ville': v_combs_la_ville,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
+  'corbeil-essonnes': v_corbeil_essonnes,
   'evry-courcouronnes': v_evry_courcouronnes,
   'houilles': v_houilles,
   'la-queue-en-brie': v_la_queue_en_brie,
@@ -84,6 +88,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'perigny': v_perigny,
   'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
+  'ris-orangis': v_ris_orangis,
   'rueil-malmaison': v_rueil_malmaison,
   'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
@@ -95,6 +100,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'sucy-en-brie': v_sucy_en_brie,
   'trappes': v_trappes,
   'versailles': v_versailles,
+  'vigneux-sur-seine': v_vigneux_sur_seine,
   'villecresnes': v_villecresnes,
   'villeparisis': v_villeparisis,
   'villiers-sur-marne': v_villiers_sur_marne,
