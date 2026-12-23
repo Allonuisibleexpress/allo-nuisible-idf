@@ -25,6 +25,7 @@ import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
+import v_les_lilas from './les-lilas'
 import v_les_mureaux from './les-mureaux'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
@@ -39,6 +40,7 @@ import v_ormesson_sur_marne from './ormesson-sur-marne'
 import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
+import v_pontault_combault from './pontault-combault'
 import v_rungis from './rungis'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
@@ -50,6 +52,7 @@ import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_trappes from './trappes'
 import v_valenton from './valenton'
+import v_versailles from './versailles'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
@@ -84,6 +87,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
+  'les-lilas': v_les_lilas,
   'les-mureaux': v_les_mureaux,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
@@ -98,6 +102,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'paris-12': v_paris_12,
   'perigny': v_perigny,
   'poissy': v_poissy,
+  'pontault-combault': v_pontault_combault,
   'rungis': v_rungis,
   'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
@@ -109,6 +114,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'thiais': v_thiais,
   'trappes': v_trappes,
   'valenton': v_valenton,
+  'versailles': v_versailles,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
