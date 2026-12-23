@@ -7,10 +7,14 @@ import v_asnieres_sur_seine from './asnieres-sur-seine'
 import v_aubervilliers from './aubervilliers'
 import v_aulnay_sous_bois from './aulnay-sous-bois'
 import v_bagneux from './bagneux'
+import v_boissy_saint_leger from './boissy-saint-leger'
+import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_boulogne_billancourt from './boulogne-billancourt'
+import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
+import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_clamart from './clamart'
@@ -37,6 +41,7 @@ import v_l_hay_les_roses from './l-hay-les-roses'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_levallois_perret from './levallois-perret'
+import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_meaux from './meaux'
 import v_meudon from './meudon'
@@ -75,9 +80,14 @@ import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_saint_ouen_sur_seine from './saint-ouen-sur-seine'
 import v_sevran from './sevran'
+import v_sucy_en_brie from './sucy-en-brie'
 import v_suresnes from './suresnes'
 import v_thiais from './thiais'
+import v_valenton from './valenton'
 import v_villejuif from './villejuif'
+import v_villeneuve_le_roi from './villeneuve-le-roi'
+import v_villeneuve_saint_georges from './villeneuve-saint-georges'
+import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
@@ -89,10 +99,14 @@ const PLUS: Record<string, PunPlus> = {
   'aubervilliers': v_aubervilliers,
   'aulnay-sous-bois': v_aulnay_sous_bois,
   'bagneux': v_bagneux,
+  'boissy-saint-leger': v_boissy_saint_leger,
+  'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'boulogne-billancourt': v_boulogne_billancourt,
+  'bry-sur-marne': v_bry_sur_marne,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
+  'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
   'clamart': v_clamart,
@@ -119,6 +133,7 @@ const PLUS: Record<string, PunPlus> = {
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'levallois-perret': v_levallois_perret,
+  'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'meaux': v_meaux,
   'meudon': v_meudon,
@@ -157,9 +172,14 @@ const PLUS: Record<string, PunPlus> = {
   'saint-maurice': v_saint_maurice,
   'saint-ouen-sur-seine': v_saint_ouen_sur_seine,
   'sevran': v_sevran,
+  'sucy-en-brie': v_sucy_en_brie,
   'suresnes': v_suresnes,
   'thiais': v_thiais,
+  'valenton': v_valenton,
   'villejuif': v_villejuif,
+  'villeneuve-le-roi': v_villeneuve_le_roi,
+  'villeneuve-saint-georges': v_villeneuve_saint_georges,
+  'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'vitry-sur-seine': v_vitry_sur_seine,
 }
