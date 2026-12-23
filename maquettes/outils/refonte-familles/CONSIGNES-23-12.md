@@ -23,3 +23,4 @@
   (relis ta ligne d'import) ; ne lance pas tsc, il est fait après toi. Puis **relis chaque page en entier** : sens, accords, doublons, faits non sourcés.
 - Scripts temporaires : dans le dossier temporaire, avec un slug de tes villes dans le nom.
 - Compte rendu : 6 lignes au plus (mots, recopie, faits douteux écartés).
+- **Pas de coulisses** : jamais « le dossier », « nos sources ne disent pas », « notre documentation », « nous ne l'inventons pas », « la photo de la fiche ». Si une information manque, n'en parle pas ou invite à vérifier.
