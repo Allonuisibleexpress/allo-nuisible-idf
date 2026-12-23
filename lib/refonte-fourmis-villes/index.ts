@@ -17,6 +17,8 @@ import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_colombes from './colombes'
+import v_courbevoie from './courbevoie'
 import v_creteil from './creteil'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
@@ -44,6 +46,7 @@ import v_ormesson_sur_marne from './ormesson-sur-marne'
 import v_pantin from './pantin'
 import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
+import v_rueil_malmaison from './rueil-malmaison'
 import v_rungis from './rungis'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
@@ -81,6 +84,8 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'colombes': v_colombes,
+  'courbevoie': v_courbevoie,
   'creteil': v_creteil,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
@@ -108,6 +113,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'pantin': v_pantin,
   'paris-12': v_paris_12,
   'perigny': v_perigny,
+  'rueil-malmaison': v_rueil_malmaison,
   'rungis': v_rungis,
   'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
