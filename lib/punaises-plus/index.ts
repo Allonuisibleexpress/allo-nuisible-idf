@@ -28,6 +28,7 @@ import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
 import v_clamart from './clamart'
 import v_clichy from './clichy'
+import v_clichy_sous_bois from './clichy-sous-bois'
 import v_colombes from './colombes'
 import v_courbevoie from './courbevoie'
 import v_creteil from './creteil'
@@ -56,10 +57,13 @@ import v_la_courneuve from './la-courneuve'
 import v_la_defense from './la-defense'
 import v_la_garenne_colombes from './la-garenne-colombes'
 import v_la_queue_en_brie from './la-queue-en-brie'
+import v_le_blanc_mesnil from './le-blanc-mesnil'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_robinson from './le-plessis-robinson'
 import v_le_plessis_trevise from './le-plessis-trevise'
+import v_les_lilas from './les-lilas'
+import v_les_pavillons_sous_bois from './les-pavillons-sous-bois'
 import v_levallois_perret from './levallois-perret'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_livry_gargan from './livry-gargan'
@@ -70,9 +74,11 @@ import v_marnes_la_coquette from './marnes-la-coquette'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_meaux from './meaux'
 import v_meudon from './meudon'
+import v_montfermeil from './montfermeil'
 import v_montreuil from './montreuil'
 import v_montrouge from './montrouge'
 import v_nanterre from './nanterre'
+import v_neuilly_sur_marne from './neuilly-sur-marne'
 import v_neuilly_sur_seine from './neuilly-sur-seine'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
@@ -103,6 +109,7 @@ import v_paris_8 from './paris-8'
 import v_paris_9 from './paris-9'
 import v_perigny from './perigny'
 import v_puteaux from './puteaux'
+import v_romainville from './romainville'
 import v_rosny_sous_bois from './rosny-sous-bois'
 import v_rueil_malmaison from './rueil-malmaison'
 import v_rungis from './rungis'
@@ -120,12 +127,14 @@ import v_stains from './stains'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_suresnes from './suresnes'
 import v_thiais from './thiais'
+import v_tremblay_en_france from './tremblay-en-france'
 import v_valenton from './valenton'
 import v_vanves from './vanves'
 import v_vaucresson from './vaucresson'
 import v_ville_d_avray from './ville-d-avray'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
+import v_villemomble from './villemomble'
 import v_villeneuve_la_garenne from './villeneuve-la-garenne'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
@@ -163,6 +172,7 @@ const PLUS: Record<string, PunPlus> = {
   'choisy-le-roi': v_choisy_le_roi,
   'clamart': v_clamart,
   'clichy': v_clichy,
+  'clichy-sous-bois': v_clichy_sous_bois,
   'colombes': v_colombes,
   'courbevoie': v_courbevoie,
   'creteil': v_creteil,
@@ -191,10 +201,13 @@ const PLUS: Record<string, PunPlus> = {
   'la-defense': v_la_defense,
   'la-garenne-colombes': v_la_garenne_colombes,
   'la-queue-en-brie': v_la_queue_en_brie,
+  'le-blanc-mesnil': v_le_blanc_mesnil,
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-robinson': v_le_plessis_robinson,
   'le-plessis-trevise': v_le_plessis_trevise,
+  'les-lilas': v_les_lilas,
+  'les-pavillons-sous-bois': v_les_pavillons_sous_bois,
   'levallois-perret': v_levallois_perret,
   'limeil-brevannes': v_limeil_brevannes,
   'livry-gargan': v_livry_gargan,
@@ -205,9 +218,11 @@ const PLUS: Record<string, PunPlus> = {
   'marolles-en-brie': v_marolles_en_brie,
   'meaux': v_meaux,
   'meudon': v_meudon,
+  'montfermeil': v_montfermeil,
   'montreuil': v_montreuil,
   'montrouge': v_montrouge,
   'nanterre': v_nanterre,
+  'neuilly-sur-marne': v_neuilly_sur_marne,
   'neuilly-sur-seine': v_neuilly_sur_seine,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
@@ -238,6 +253,7 @@ const PLUS: Record<string, PunPlus> = {
   'paris-9': v_paris_9,
   'perigny': v_perigny,
   'puteaux': v_puteaux,
+  'romainville': v_romainville,
   'rosny-sous-bois': v_rosny_sous_bois,
   'rueil-malmaison': v_rueil_malmaison,
   'rungis': v_rungis,
@@ -255,12 +271,14 @@ const PLUS: Record<string, PunPlus> = {
   'sucy-en-brie': v_sucy_en_brie,
   'suresnes': v_suresnes,
   'thiais': v_thiais,
+  'tremblay-en-france': v_tremblay_en_france,
   'valenton': v_valenton,
   'vanves': v_vanves,
   'vaucresson': v_vaucresson,
   'ville-d-avray': v_ville_d_avray,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
+  'villemomble': v_villemomble,
   'villeneuve-la-garenne': v_villeneuve_la_garenne,
   'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
