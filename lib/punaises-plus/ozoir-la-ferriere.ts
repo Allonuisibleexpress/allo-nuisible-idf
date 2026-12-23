@@ -78,7 +78,7 @@ const plus: PunPlus = {
         paras: [
           'La RN 4 un dimanche soir de fin août, le coffre plein à craquer, des enfants endormis à l’arrière. À l’arrivée, on monte tout d’un coup et l’on verra demain. Ce « demain » laisse une nuit entière à un insecte pour quitter la doublure d’une valise et rejoindre le lit le plus proche. Mieux vaut décider **avant de partir** de ce que l’on fera en rentrant.',
           'Rangez une pile de grands sacs dans la poche de la portière. Le matin du départ, là-bas, le linge sale et le linge douteux y entrent directement. À la maison, les sacs vont à la buanderie, les valises vides restent au garage, et chacun ne monte que sa brosse à dents. Le reste attendra la lumière du jour. Aspirez l’intérieur des bagages, passez la lampe dans les poches filet, vérifiez les roulettes.',
-          'La voiture elle-même intrigue nos lecteurs. Nous ne traitons pas les véhicules, mais rien ne vous empêche de regarder les sièges enfants, les plis des housses et le tapis de coffre après un séjour douteux. L’article [punaises de lit et voiture](/blog/punaises-de-lit-voiture) fait le point sur ce sujet. Enfin, souvenez-vous que deux semaines d’absence n’affament aucune colonie : si des piqûres existaient en juillet, elles reprendront à la rentrée.',
+          'La voiture elle-même intrigue nos lecteurs. Prenez cinq minutes pour regarder les sièges enfants, les plis des housses et le tapis de coffre après un séjour douteux. L’article [punaises de lit et voiture](/blog/punaises-de-lit-voiture) fait le point sur ce sujet. Enfin, souvenez-vous que deux semaines d’absence n’affament aucune colonie : si des piqûres existaient en juillet, elles reprendront à la rentrée.',
         ],
       },
       {
