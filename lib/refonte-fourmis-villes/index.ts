@@ -72,6 +72,7 @@ import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
+import v_ris_orangis from './ris-orangis'
 import v_rueil_malmaison from './rueil-malmaison'
 import v_rungis from './rungis'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
@@ -88,6 +89,7 @@ import v_thiais from './thiais'
 import v_trappes from './trappes'
 import v_valenton from './valenton'
 import v_versailles from './versailles'
+import v_vigneux_sur_seine from './vigneux-sur-seine'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
@@ -95,6 +97,7 @@ import v_villeneuve_saint_georges from './villeneuve-saint-georges'
 import v_villeparisis from './villeparisis'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
+import v_viry_chatillon from './viry-chatillon'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
 export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
@@ -170,6 +173,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'perigny': v_perigny,
   'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
+  'ris-orangis': v_ris_orangis,
   'rueil-malmaison': v_rueil_malmaison,
   'rungis': v_rungis,
   'saint-germain-en-laye': v_saint_germain_en_laye,
@@ -186,6 +190,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'trappes': v_trappes,
   'valenton': v_valenton,
   'versailles': v_versailles,
+  'vigneux-sur-seine': v_vigneux_sur_seine,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
@@ -193,5 +198,6 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'villeparisis': v_villeparisis,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
+  'viry-chatillon': v_viry_chatillon,
   'vitry-sur-seine': v_vitry_sur_seine,
 }
