@@ -1401,7 +1401,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Société de désinsectisation à Ablon-sur-Seine (94480) : une ville de maisons, au bord de la Seine',
       paras: [
         'Ablon-sur-Seine compte **5 988 habitants** sur **1,1 km²** (Insee). Commune **résidentielle** à l’urbanisme surtout **pavillonnaire**, elle compte **62,4 %** de **propriétaires**, bien plus que la moyenne du Val-de-Marne (45,1 %, chiffres repris par Wikipédia). Dans une maison ablonaise, une punaise ramenée de voyage peut se faire oublier plusieurs semaines avant de coloniser d’autres chambres.',
-        'De notre dépôt de Saint-Maurice, nous descendons vers Ablon par les bords de Seine : la ville est petite, mais nous y venons aussi en général que nécessaire, dimanches compris. Les propriétaires ablonais nous demandent en général un traitement **sans produit** sur la literie (**cryogénie**, **vapeur sèche**) et, parfois, un **véhicule discret** : notre **société de désinsectisation** propose les deux.',
+        'De notre dépôt de Saint-Maurice, nous descendons vers Ablon par les bords de Seine : la ville est petite, mais nous y venons chaque fois qu’il le faut, dimanches compris. Les propriétaires ablonais nous demandent en général un traitement **sans produit** sur la literie (**cryogénie**, **vapeur sèche**) et, parfois, un **véhicule discret** : notre **société de désinsectisation** propose les deux.',
         'Nous intervenons aussi à Ablon contre les rongeurs : [dératisation à Ablon-sur-Seine](/deratisation/ablon-sur-seine). Les communes voisines sont détaillées plus bas.',
       ],
     },
@@ -1498,7 +1498,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       { q: 'J’achète en général sur les brocantes : comment éviter les punaises ?', a: 'Inspectez chaque meuble dehors, à la lampe : coutures, assemblages, dessous des tiroirs. Refusez tout matelas ou sommier d’occasion, et passez les textiles achetés au sèche-linge avant de les ranger.' },
       { q: 'La mairie d’Ablon-sur-Seine peut-elle traiter mon logement ?', a: 'Non : la commune ne désinfeste pas les logements privés. Si vous louez un logement indigne, elle saura vers qui vous diriger ; le **0806 706 806**, ligne nationale Info logement indigne, le fait aussi.' },
       { q: 'Comment reconnaître des punaises de lit ?', a: 'Cherchez de petits points noirs le long des coutures du matelas, des peaux de mue dorées et des œufs blancs d’un millimètre collés au bois du lit. L’insecte adulte est plat, brun, gros comme un pépin de pomme ([à quoi ressemble une punaise de lit](/blog/punaise-de-lit-a-quoi-ca-ressemble)).' },
-      { q: 'Peut-on traiter sans insecticide ?', a: 'Oui, très en général dans les maisons d’Ablon : la [cryogénie](/services/cryogenie-punaises-de-lit) sur la literie et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) sur le bois tuent punaises et œufs au contact. L’insecticide ne vient en renfort que pour une colonie installée de longue date.' },
+      { q: 'Peut-on traiter sans insecticide ?', a: 'Oui, et les maisons d’Ablon s’y prêtent bien : la [cryogénie](/services/cryogenie-punaises-de-lit) sur la literie et la [vapeur sèche](/blog/vapeur-seche-punaises-de-lit) sur le bois tuent punaises et œufs au contact. L’insecticide ne vient en renfort que pour une colonie installée de longue date.' },
       { q: 'Pourquoi le second passage est-il indispensable ?', a: 'Parce qu’un œuf caché au fond d’un assemblage de lit peut échapper au premier. Il éclot dans les deux semaines, et le second passage supprime la jeune punaise avant qu’elle ne ponde à son tour ([combien de temps pour s’en débarrasser](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).' },
       { q: 'Que faut-il préparer dans la maison ?', a: 'Le linge de lit et les vêtements des chambres concernées, lavés à 60 °C puis rangés en sacs fermés ; les lits décollés des murs ; les dessous de lit dégagés. Notre [check-list](/blog/preparer-logement-traitement-punaises-de-lit) vous guide pièce par pièce.' },
       { q: 'Doit-on sortir de la maison pendant le traitement ?', a: 'Non, tant que nous n’utilisons que le froid et la vapeur, chacun peut rester à la maison. Si un insecticide est appliqué, sortez le temps de la pose, laissez aérer quelques heures, puis retrouvez votre lit pour la nuit.' },
@@ -4835,7 +4835,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         },
         {
           nom: 'Les stations Hôpital Bicêtre (ligne 14) et Le Kremlin-Bicêtre (ligne 7)',
-          texte: 'Depuis 2024, la **ligne 14** marque l’arrêt à **Hôpital Bicêtre**, et la **ligne 7** dessert la station **Le Kremlin-Bicêtre**. Orly n’est plus qu’à quelques minutes : les valises abondent à transiter par la ville. Au retour d’un vol, ouvrez la vôtre dans la salle de bains, jamais sur le lit, et envoyez le linge directement en machine.',
+          texte: 'Depuis 2024, la **ligne 14** marque l’arrêt à **Hôpital Bicêtre**, et la **ligne 7** dessert la station **Le Kremlin-Bicêtre**. Orly n’est plus qu’à quelques minutes : des valises transitent chaque jour par la ville. Au retour d’un vol, ouvrez la vôtre dans la salle de bains, jamais sur le lit, et envoyez le linge directement en machine.',
           photo: { src: '/villes/le-kremlin-bicetre/station-hopital-bicetre.jpg', alt: 'La station Hôpital Bicêtre de la ligne 14 au Kremlin-Bicêtre', legende: 'La **station Hôpital Bicêtre**, ligne 14 : avec Orly tout proche, bien des valises transitent par la ville.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Station_H%C3%B4pital_Bic%C3%AAtre_M%C3%A9tro_Paris_-_Le_Kremlin-Bic%C3%AAtre_(FR94)_-_2024-06-26_-_1.jpg' },
         },
         {
@@ -6438,7 +6438,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         },
         {
           nom: 'Les pavillons et la Colline Cacao',
-          texte: 'Les **pavillons**, construits pour énormément dans les années 1990, entourent des espaces verts comme le parc de la **Colline Cacao**, aménagé sur une ancienne carrière d’argile. Dans une maison familiale, nous faisons le tour de toutes les chambres, du bureau converti, du canapé-lit, car la punaise suit les dormeurs où qu’ils soient.',
+          texte: 'Les **pavillons**, construits en grande partie dans les années 1990, entourent des espaces verts comme le parc de la **Colline Cacao**, aménagé sur une ancienne carrière d’argile. Dans une maison familiale, nous faisons le tour de toutes les chambres, du bureau converti, du canapé-lit, car la punaise suit les dormeurs où qu’ils soient.',
           photo: { src: '/villes/rungis/parc-colline-cacao.jpg', alt: 'Le parc de la Colline Cacao à Rungis', legende: 'Le parc de la **Colline Cacao**, entouré de maisons : chaque couchage de la famille est inspecté.', credit: 'besopha', licence: 'CC BY-SA 2.0', page: W + 'Parc_Colline_Cacao_Rungis.jpg' },
         },
         {
@@ -6457,7 +6457,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       titre: 'Rungis au quotidien : hôtels de l’aéroport, salariés de la zone, familles des pavillons',
       paras: [
         'Les hôtels installés autour de Rungis accueillent des passagers en transit, des équipages et des salariés en déplacement. Une chambre d’hôtel est un lieu où une punaise peut changer de valise d’une nuit à l’autre. Pour l’établissement, la priorité est d’agir avant la prochaine réservation ; pour le voyageur, d’examiner le lit avant de défaire son sac ([nos conseils voyage](/blog/comment-attrape-t-on-des-punaises-de-lit)).',
-        'Le **pôle d’Orly**, auquel Rungis appartient, rassemble selon Wikipédia plus de **15 000 entreprises** et **173 000 salariés**. Bien des entre eux voyagent pour leur travail. Si un collaborateur rentre d’un séminaire avec des piqûres, la bonne réaction consiste à faire inspecter son domicile, pas à désinfecter les bureaux par principe.',
+        'Le **pôle d’Orly**, auquel Rungis appartient, rassemble selon Wikipédia plus de **15 000 entreprises** et **173 000 salariés**. Une partie d’entre eux voyagent pour leur travail. Si un collaborateur rentre d’un séminaire avec des piqûres, la bonne réaction consiste à faire inspecter son domicile, pas à désinfecter les bureaux par principe.',
         'Si l’entreprise s’inquiète, une **détection canine**, sur devis, permet de vérifier les vestiaires, les salles de repos ou un véhicule de service sans tout traiter à l’aveugle. Un traitement n’a de sens que là où des insectes sont trouvés : c’est plus efficace et moins coûteux.',
         'Pour se déplacer, les Rungissois disposent de la gare **Rungis-La Fraternelle** sur le **RER C**, de six arrêts du tramway **T7** et de la station **Thiais-Orly** du **métro 14**, en limite de commune. Une punaise qui s’accroche à un voyageur dans les transports reste un événement peu probable ; le vrai risque se trouve à destination, dans le lit où l’on dort ([les transports en commun](/blog/punaises-de-lit-transports-en-commun)).',
         'Dans une **maison**, l’infestation commence en général par une chambre, celle où une valise ou un meuble a été posé. Si personne ne réagit, elle gagne ensuite les autres pièces où l’on dort. C’est pourquoi nous inspectons toutes les chambres, même celles où personne ne se plaint de boutons : certaines personnes ne réagissent pas aux piqûres.',
@@ -15411,7 +15411,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         titre: 'Punaises revenues à Malakoff ? Notre garantie d’un an',
         paras: [
           'Dans une ville de maisons mitoyennes et d’immeubles serrés, une rechute s’explique d’abord par un **voisin** non traité ; ensuite par un **nouvel apport** (déménagement, meuble chiné) ou par un vêtement oublié dans un placard.',
-          'Pendant **douze mois**, un simple signalement de votre part suffit : si une punaise réapparaît dans une pièce traitée et que la préparation avait été suivie, le technicien revient gratuitement, aussi en général que nécessaire ([pourquoi elles reviennent](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).',
+          'Pendant **douze mois**, un simple signalement de votre part suffit : si une punaise réapparaît dans une pièce traitée et que la préparation avait été suivie, le technicien revient gratuitement, autant de fois que nécessaire ([pourquoi elles reviennent](/blog/punaises-de-lit-combien-de-temps-pour-s-en-debarrasser)).',
           'Si l’insecte vient d’à côté, le constat le mentionne, ce qui donne au syndic ou au bailleur de quoi agir.',
         ],
       },

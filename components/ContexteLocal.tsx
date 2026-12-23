@@ -55,7 +55,7 @@ function eau(d: DonneesLocales, s: ServiceLocal) {
       `La présence ${pl ? 'de cours d\'eau' : 'd\'un cours d\'eau'} (${e}) compte pour la dératisation : le surmulot recherche l'humidité des berges et circule par les réseaux d'eaux pluviales et d'égouts jusqu'aux sous-sols.`,
     ])
   if (s === 'souris')
-    return `${majuscule(e)} ${pl ? 'passent' : 'passe'} par ${d.paris ? 'l\'arrondissement' : 'la commune'} : près de l'eau, on rencontre plus en général le rat brun que la souris. Un diagnostic permet de savoir à quel rongeur vous avez affaire, car le traitement n'est pas le même.`
+    return `${majuscule(e)} ${pl ? 'passent' : 'passe'} par ${d.paris ? 'l\'arrondissement' : 'la commune'} : près de l'eau, on rencontre davantage le rat brun que la souris. Un diagnostic permet de savoir à quel rongeur vous avez affaire, car le traitement n'est pas le même.`
   return null
 }
 
