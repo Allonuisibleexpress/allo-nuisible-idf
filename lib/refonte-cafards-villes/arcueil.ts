@@ -5,7 +5,7 @@ const GEO = geo('94003', 'Arcueil')
 const WIKI_VILLE = wiki('Arcueil', 'vallée de la Bièvre, habitat HLM, cité-jardin, commerces, transports')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Résidences HLM de sept étages au plus, cité-jardin de pavillons accolés, vieilles fermes du centre, commerces de l’avenue Laplace et de l’ex-RN20 : Arcueil empile les époques sur les deux versants de la Bièvre, et les blattes profitent de chacune. Nous partons du bâtiment pour choisir le traitement.',
   societe: {
     titre: 'Société de désinsectisation à Arcueil (94110) : une vallée, trois siècles de bâti',
@@ -27,7 +27,7 @@ const fiche: RefontePun = {
     zones: [
       {
         nom: 'Le Chaperon-Vert et les résidences HLM',
-        texte: 'Arcueil compte environ **38 %** de son parc locatif en HLM, dans des cités qui dépassent rarement **sept étages** : le **Chaperon-Vert**, partagé avec Gentilly, mais aussi les résidences des Irlandais, Auguste-Delaune, Clément-Ader, Raspail ou Émile-Zola. Un immeuble bas compte moins d’appartements par colonne qu’une tour, mais plusieurs cages d’escalier y partagent souvent caves et local à ordures. Les blattes circulent alors autant à l’horizontale, par le sous-sol, qu’à la verticale. Notre écrit de fin de visite aide le locataire à obtenir du bailleur un traitement de l’ensemble.',
+        texte: 'Arcueil compte environ **38 %** de son parc locatif en HLM, dans des cités qui dépassent rarement **sept étages** : le **Chaperon-Vert**, partagé avec Gentilly, mais aussi les résidences des Irlandais, Auguste-Delaune, Clément-Ader, Raspail ou Émile-Zola. Un immeuble bas compte moins d’appartements par colonne qu’une tour, mais lorsque plusieurs cages d’escalier partagent les caves et le local à ordures, les blattes y circulent autant à l’horizontale, par le sous-sol, qu’à la verticale. Notre écrit de fin de visite aide le locataire à obtenir du bailleur un traitement de l’ensemble.',
         photo: photoVille('arcueil', 'avenue-chaperon-vert.jpg', 'L’avenue du Chaperon-Vert à Arcueil', 'L’**avenue du Chaperon-Vert** : dans les résidences basses, les caves communes relient parfois plusieurs cages d’escalier, et les blattes avec.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Avenue_Chaperon_Vert_-_Arcueil_(FR94)_-_2022-05-15_-_1.jpg'),
       },
       {
@@ -38,7 +38,7 @@ const fiche: RefontePun = {
       {
         nom: 'Laplace, la gare et l’avenue commerçante',
         texte: 'Le quartier **Laplace** s’organise autour de la gare du **RER B** et de l’**avenue Laplace**, l’un des deux pôles de commerces de proximité de la ville selon Wikipédia. Restaurants, épiceries et boulangeries y reçoivent chaque matin cartons et cagettes, le moyen de transport favori de la blatte germanique. Une réserve encombrée derrière une boutique, chauffée par les vitrines réfrigérées, lui offre gîte et couvert. Nous intervenons rideau baissé, avec un registre et une attestation pour l’inspection sanitaire.',
-        photo: photoVille('arcueil', 'gare-rer-b-laplace.jpg', 'La gare de Laplace sur la ligne B du RER à Arcueil', 'La **gare de Laplace**, sur le RER B : autour, les commerces livrés chaque jour, porte d’entrée fréquente des blattes germaniques.', 'ArséniureDeGallium', 'CC BY-SA 2.5', 'https://commons.wikimedia.org/wiki/File:RER_B-Laplace1.jpg'),
+        photo: photoVille('arcueil', 'gare-rer-b-laplace.jpg', 'La gare de Laplace sur la ligne B du RER à Arcueil', 'La **gare de Laplace**, sur le RER B : autour, les commerces livrés chaque jour, une porte d’entrée possible pour les blattes germaniques.', 'ArséniureDeGallium', 'CC BY-SA 2.5', 'https://commons.wikimedia.org/wiki/File:RER_B-Laplace1.jpg'),
       },
       {
         nom: 'Le fond de vallée, de la rue de la Convention au parc du Coteau',
@@ -47,14 +47,14 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Le centre historique, entre l’église Saint-Denys et les aqueducs',
-        texte: 'Autour de l’église **Saint-Denys**, de la **maison des Gardes** et jusqu’aux **aqueducs Médicis et Belgrand** qui séparent Arcueil de Cachan, le vieux centre garde des fermes, des maisons anciennes et des cours. C’est aussi le second pôle commerçant de la ville. Dans ces bâtiments, les caves voûtées, les murs de pierre et les réseaux plusieurs fois repris laissent des interstices partout. Le technicien y passe autant de temps au sous-sol qu’en cuisine.',
+        texte: 'Autour de l’église **Saint-Denys**, de la **maison des Gardes** et jusqu’aux **aqueducs Médicis et Belgrand** qui séparent Arcueil de Cachan, le vieux centre garde des fermes, des maisons anciennes et des cours. C’est aussi le second pôle commerçant de la ville. Dans ces bâtiments, une cave voûtée, un mur de pierre ou un réseau plusieurs fois repris laissent facilement des interstices. Le technicien y examine le sous-sol aussi longuement que la cuisine.',
         photo: photoVille('arcueil', 'ferme-rue-de-la-fontaine.jpg', 'Ancienne ferme aux toits de tuiles brunes, porte charretière verte et volets bleus rue de la Fontaine à Arcueil', 'Une **ancienne ferme**, rue de la Fontaine : dans le bâti ancien du centre, caves et vieux réseaux comptent autant que la cuisine.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Ferme_18-20_Rue_Fontaine_-_Arcueil_(FR94)_-_2026-10-18_-_1.jpg'),
       },
     ],
   },
   especes: {
     titre: 'Quel cafard avez-vous à Arcueil ? Quatre photos pour trancher',
-    intro: 'Dans une cuisine de résidence HLM, on trouve presque toujours la petite blatte claire ; dans le cellier d’une maison du fond de vallée, plus souvent la grosse noire. Les deux ne se cachent pas au même endroit et ne se traitent pas pareil. Regardez ces images, ou envoyez-nous un cliché du vôtre.',
+    intro: 'Dans une cuisine de résidence HLM, on s’attend à la petite blatte claire ; dans le cellier d’une maison du fond de vallée, plutôt à la grosse noire. Les deux ne se cachent pas au même endroit et ne se traitent pas pareil. Regardez ces images, ou envoyez-nous un cliché du vôtre.',
     items: [
       {
         nom: 'Blatte germanique : petite, claire, rapide',
@@ -73,7 +73,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les jeunes : minuscules et sans ailes',
-        texte: 'Tout juste éclos, ils ne dépassent guère **3 mm**, foncés et **dépourvus d’ailes**. Ils se montrent près de l’évier ou sous le micro-ondes, souvent pris pour des fourmis. Des jeunes de tailles variées, c’est le signe d’une reproduction en cours ([reconnaître un bébé cafard](/blog/bebe-cafard-reconnaitre)).',
+        texte: 'Tout juste éclos, ils ne dépassent guère **3 mm**, foncés et **dépourvus d’ailes**. Ils se montrent près de l’évier ou sous le micro-ondes, où on les prend pour des fourmis. Des jeunes de tailles variées, c’est le signe d’une reproduction en cours ([reconnaître un bébé cafard](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: 'Des **jeunes blattes germaniques** : foncées, sans ailes, à peine quelques millimètres.' },
       },
     ],
@@ -81,7 +81,7 @@ const fiche: RefontePun = {
   local: {
     titre: 'Arcueil de près : bâti d’époques mêlées, axes commerçants et rivière couverte',
     paras: [
-      'Sur un même trottoir arcueillais se suivent parfois un immeuble de brique, une maison de maître, une résidence en béton et une ancienne friche réhabilitée. Pour la blatte germanique, la jonction entre deux bâtiments d’époques différentes est souvent une aubaine : un mur repris, un fourreau de câble mal rebouché, une gaine ajoutée après coup. Lors de la visite, nous regardons donc aussi les **murs mitoyens** et les **traversées de réseaux**, pas seulement l’évier.',
+      'Sur un même trottoir arcueillais se suivent parfois un immeuble de brique, une maison de maître, une résidence en béton et une ancienne friche réhabilitée. Pour la blatte germanique, la jonction entre deux bâtiments d’époques différentes peut être une aubaine : un mur repris, un fourreau de câble mal rebouché, une gaine ajoutée après coup. Lors de la visite, nous regardons donc aussi les **murs mitoyens** et les **traversées de réseaux**, pas seulement l’évier.',
       'L’ex-**RN 20**, devenue **RD 920**, concentre l’activité commerciale de l’ouest de la ville, avec un centre commercial de taille modeste et, au carrefour de la **Vache-Noire**, l’un des cinq plus grands centres commerciaux du Val-de-Marne d’après Wikipédia. Ce n’est pas un foyer en soi, mais un flux : livraisons, emballages, appareils achetés et transportés. Déballer un micro-ondes neuf dans l’entrée et descendre le carton aussitôt évite d’offrir un abri à une éventuelle passagère clandestine.',
       'La Bièvre, elle, n’a jamais quitté le fond de la vallée. Canalisée puis couverte sur une grande partie de la commune, elle ne se voit qu’au parc du Coteau, mais son lit enterré et les collecteurs voisins entretiennent une humidité que recherche la **blatte orientale**. Dans les rez-de-chaussée et les caves du bas d’Arcueil, un siphon de sol qui n’est jamais rempli peut suffire à la faire monter : un verre d’eau par semaine dans chaque siphon inutilisé est une précaution qui ne coûte rien.',
       'Enfin, les immeubles collectifs sont chauffés tout l’hiver. Or la blatte germanique ne bloque son développement qu’en dessous de **15 °C**, d’après l’université Rutgers : dans un appartement chauffé, ses générations s’enchaînent sans répit d’une saison à l’autre. Un cafard vu en décembre près d’un radiateur n’est pas un égaré, c’est le signal d’une colonie qui prospère ([cafards en appartement : causes et solutions](/blog/cafards-appartement-causes-solutions)).',
@@ -97,9 +97,9 @@ const fiche: RefontePun = {
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Arcueil (94110) : les demandes qui reviennent',
+    titre: 'Exterminateur de cafards à Arcueil (94110) : cinq exemples types',
     cas: [
-      { t: 'Un appartement de résidence HLM, des blattes chez les voisins aussi', x: 'Plusieurs locataires d’une même cage en voient, chacun traite de son côté avec des produits du commerce, sans résultat. Les blattes vont et viennent par la cave et les colonnes. Nous traitons le logement de notre client et listons les passages, pour que le bailleur organise une intervention par bâtiment ([qui doit payer ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { t: 'Un appartement de résidence HLM, des blattes chez les voisins aussi', x: 'Plusieurs locataires d’une même cage en voient, chacun traite de son côté avec des produits du commerce, sans résultat. Les blattes vont et viennent par la cave et les colonnes. Nous traitons le logement de la personne qui nous appelle et listons les passages, pour que le bailleur organise une intervention par bâtiment ([qui doit payer ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
       { t: 'Une maison de la cité-jardin', x: 'Le voisin de rangée a eu des cafards l’an dernier, ils sont maintenant chez vous. Entre pavillons accolés, la colonie passe par le mur mitoyen et les évacuations. Nous traitons la maison, colmatons les traversées de tuyaux et conseillons de vérifier les autres pavillons du groupe.' },
       { t: 'Un restaurant de l’avenue Laplace', x: 'Plonge, hotte, chambre froide et réserve : une cuisine professionnelle cumule chaleur, eau et denrées. Nous passons en dehors du service, organisons un suivi régulier et remettons au gérant les pièces écrites attendues par la réglementation européenne sur l’hygiène des aliments ([plan de lutte pour restaurant](/blog/restaurant-plan-lutte-nuisibles)).' },
       { t: 'Le gros cafard noir dans une vieille maison du centre', x: 'Un insecte noir, lent, de plus de deux centimètres, au bas des marches qui mènent au sous-sol : voilà une **blatte orientale**. Nous traitons la cave, le cellier et les pièces d’eau, vérifions regards et siphons, et vous indiquons les fissures à reboucher ([cafard noir dans la maison](/blog/cafard-noir-maison)).' },
@@ -109,7 +109,7 @@ const fiche: RefontePun = {
   quiPaie: {
     titre: 'Cafards à Arcueil : qui doit financer le traitement, du bailleur social au locataire ?',
     paras: [
-      'Avec **45 %** de logements sociaux en 2010, la question se pose souvent face à un bailleur social. La règle de départ est la même pour tous : l’article 6 de la loi du 6 juillet 1989 oblige le propriétaire à louer un logement **exempt de toute infestation d’espèces nuisibles et parasites**. Des blattes présentes à la remise des clés, ou repérées aussitôt après l’emménagement, engagent donc sa responsabilité, et sa bourse.',
+      'Avec **45 %** de logements sociaux en 2010, la question se pose en premier lieu face à un bailleur social. La règle de départ est la même pour tous : l’article 6 de la loi du 6 juillet 1989 oblige le propriétaire à louer un logement **exempt de toute infestation d’espèces nuisibles et parasites**. Des blattes présentes à la remise des clés, ou repérées aussitôt après l’emménagement, engagent donc en principe sa responsabilité, et sa bourse.',
       'En cours de location, on regarde d’où vient le problème. Un foyer limité à votre cuisine, sans lien avec le reste de l’immeuble, relève en général de votre entretien. Une infestation qui part de la **cave commune**, du **local à ordures** ou d’une **colonne** partagée doit être traitée par le **bailleur** ou le **syndic**. Les dépenses de désinsectisation des parties communes entrent dans les **charges récupérables** (service-public.fr), réparties ensuite entre locataires.',
       'Dans la cité-jardin ou une maison louée du centre, il n’y a pas de parties communes : le propriétaire est votre seul interlocuteur. Écrivez-lui, joignez des photos datées et, après notre passage, notre attestation, qui indique les pièces traitées et l’origine probable. C’est la pièce qui fait avancer un dossier.',
     ],
@@ -123,7 +123,7 @@ const fiche: RefontePun = {
     { q: 'Traitez-vous les commerces de l’avenue Laplace et du centre historique ?', a: 'Bien sûr, de la sandwicherie à l’épicerie fine. Le passage a lieu boutique fermée, et l’exploitant conserve plan de lutte, cahier des visites et attestation. Le règlement (CE) 852/2004 fait des procédures contre les nuisibles une obligation pour les exploitants alimentaires.' },
     { q: 'Je vis dans une vieille maison près de l’église Saint-Denys : d’où viennent ces gros cafards noirs ?', a: 'Très probablement du sous-sol. La **blatte orientale** vit dans les caves, les regards et les canalisations, et entre par une fissure, un trou autour d’un tuyau ou un siphon sec. Le traitement porte sur la cave et les pièces d’eau, avec colmatage des passages.' },
     { q: 'Traitez-vous les bureaux et leurs espaces de restauration à Arcueil ?', a: 'Oui. Une cafétéria, une kitchenette d’étage ou un distributeur offrent chaleur, eau et miettes. Nous intervenons en dehors des heures de travail, et le traitement s’accompagne d’une attestation pour le gestionnaire de l’immeuble.' },
-    { q: 'J’ai acheté un appareil d’occasion et je vois des cafards depuis : est-ce lié ?', a: 'C’est fréquent : la blatte germanique se cache dans les moteurs et les recoins chauds de l’électroménager. Débranchez l’appareil, inspectez-le à la lampe à l’extérieur du logement, et envoyez-nous une photo. Ne le déplacez pas dans une autre pièce, vous y déplaceriez la colonie.' },
+    { q: 'J’ai acheté un appareil d’occasion et je vois des cafards depuis : est-ce lié ?', a: 'C’est tout à fait possible : la blatte germanique se cache dans les moteurs et les recoins chauds de l’électroménager. Débranchez l’appareil, inspectez-le à la lampe à l’extérieur du logement, et envoyez-nous une photo. Ne le déplacez pas dans une autre pièce, vous y déplaceriez la colonie.' },
     { q: 'Le froid de l’hiver suffit-il à faire partir les cafards ?', a: 'Pas dans un logement chauffé. Selon l’université Rutgers, la blatte germanique ne cesse de se développer qu’en dessous de 15 °C environ, une température qu’une cuisine habitée n’atteint pas. La colonie continue donc de grossir pendant tout l’hiver.' },
     { q: 'Au bout de combien de temps le gel fait-il effet ?', a: 'L’université de Californie compte au moins **sept jours** avant une diminution visible, et il faut plusieurs semaines pour toucher les jeunes nés après le passage. Quelques blattes de plus dans les premiers jours, c’est l’appât qui les attire hors de leur cachette.' },
     { q: 'Mon chat ou mon chien peut-il rester à la maison ?', a: 'Avec le gel, oui : il est placé dans des recoins hors de leur portée. Si une pulvérisation est nécessaire, éloignez les animaux pendant la durée indiquée par le technicien, retirez les gamelles et couvrez l’aquarium éventuel. Signalez-nous vos animaux dès l’appel.' },
@@ -204,17 +204,17 @@ const fiche: RefontePun = {
       ],
       note: 'Pour savoir si ce que vous avez vu est un jeune cafard : [bébé cafard : le reconnaître](/blog/bebe-cafard-reconnaitre).',
     },
-    tarifsIntro: 'À Arcueil, le montant dépend de la surface concernée, de l’espèce, de l’importance de la colonie et du type de lieu (appartement, pavillon, commerce, bureau). Nous vous le donnons dès l’échange de photos ou l’appel, bien avant de nous déplacer.',
+    tarifsIntro: 'À Arcueil, le prix dépend de la surface concernée, de l’espèce, de l’importance de la colonie et du type de lieu (appartement, pavillon, commerce, bureau). Nous vous le donnons dès l’échange de photos ou l’appel, bien avant de nous déplacer.',
     garantie: {
       titre: 'Cafards revenus à Arcueil ? Comment fonctionne notre garantie',
       paras: [
-        'Si des blattes se montrent de nouveau, nous en cherchons d’abord la raison. En résidence, l’explication tient souvent à un appartement voisin jamais traité, ou à la cave partagée ; dans la cité-jardin, le pavillon d’à côté ; dans le centre ancien, un siphon ou une fissure de cave. Parfois aussi, des œufs ont éclos après le traitement, ou un produit du commerce a gâché le gel.',
+        'Si des blattes se montrent de nouveau, nous en cherchons d’abord la raison. En résidence, nous pensons d’abord à un appartement voisin jamais traité, ou à la cave partagée ; dans la cité-jardin, au pavillon d’à côté ; dans le centre ancien, à un siphon ou à une fissure de cave. Parfois aussi, des œufs ont éclos après le traitement, ou un produit du commerce a gâché le gel.',
         'Pendant **un an**, chaque pièce traitée reste couverte : un retour des blattes nous fait repasser pour constater, puis retraiter. Quand l’origine est extérieure à votre logement, notre constat écrit le précise, ce qui vous permet de demander au bailleur, au syndic ou au voisin d’agir à son tour.',
       ],
     },
     pros: {
       titre: 'Commerces, bureaux et bailleurs d’Arcueil : contrats de suivi contre les cafards',
-      intro: 'Entre l’avenue Laplace, le centre historique, l’ex-RN 20 et les nombreuses entreprises de la commune, Arcueil compte beaucoup de lieux où l’on cuisine et stocke des denrées. Le règlement européen sur l’hygiène alimentaire impose aux exploitants une lutte organisée contre les nuisibles.',
+      intro: 'Entre l’avenue Laplace, le centre historique, l’ex-RN 20 et les entreprises de la commune, Arcueil ne manque pas de lieux où l’on cuisine et stocke des denrées. Le règlement européen sur l’hygiène alimentaire impose aux exploitants une lutte organisée contre les nuisibles.',
       items: [
         { t: 'Restaurants et snacks', x: 'Interventions hors service, plan de lutte, registre des passages et attestations pour les contrôles sanitaires.' },
         { t: 'Commerces de bouche', x: 'Boulangeries, épiceries, primeurs : contrôle des arrivages et des arrière-boutiques, appâts posés près des fours et des groupes froids.' },

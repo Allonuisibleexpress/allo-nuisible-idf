@@ -7,7 +7,7 @@ const GEO = geo('94015', 'Bry-sur-Marne')
 const WIKI = wiki('Bry-sur-Marne', 'village du port, lotissements de 1859 à 1899, logement en 2020, RER A, INA, studios')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Vieux village de la Grande Rue et de la rue du Four, maisons des quais face aux îles, pavillons des coteaux issus des lotissements du XIXe siècle, bureaux et écoles des hauts de Bry : à Bry-sur-Marne, la blatte ne choisit pas le même refuge partout. Nous l’identifions, localisons son abri et adaptons le traitement.',
   societe: {
     titre: 'Société de désinsectisation à Bry-sur-Marne (94360) : du port médiéval aux hauts de Bry',
@@ -19,8 +19,8 @@ const fiche: RefontePun = {
   },
   chiffres: [
     { valeur: '35,3 %', texte: 'des logements bryards sont des maisons individuelles (2020, d’après Wikipédia). Pour plus d’un tiers des foyers, la chasse aux blattes commence donc au sous-sol, près des évacuations, plutôt que dans la cuisine.', source: WIKI },
-    { valeur: '64,4 %', texte: 'des habitants de Bry sont propriétaires de leur logement, contre 44,8 % dans le Val-de-Marne (d’après Wikipédia). Dans la plupart des foyers, c’est l’occupant qui commande et règle le traitement.', source: WIKI },
-    { valeur: '13 à 16 mm', texte: 'la longueur d’une blatte germanique adulte, couleur miel avec deux traits sombres derrière la tête. C’est l’espèce des cuisines d’appartement, celle que l’on retrouve dans la plupart des immeubles de la commune.', source: WIKI_GERMANIQUE },
+    { valeur: '64,4 %', texte: 'des habitants de Bry sont propriétaires de leur logement, contre 44,8 % dans le Val-de-Marne (d’après Wikipédia). Dans ces foyers, c’est l’occupant qui commande et règle le traitement.', source: WIKI },
+    { valeur: '13 à 16 mm', texte: 'la longueur d’une blatte germanique adulte, couleur miel avec deux traits sombres derrière la tête. C’est l’espèce des cuisines d’appartement, celle que nous cherchons en premier dans les immeubles de la commune.', source: WIKI_GERMANIQUE },
     { valeur: '7 jours', texte: 'au minimum avant qu’un appât en gel fasse nettement reculer les cafards, selon l’université de Californie. Le résultat s’apprécie sur deux ou trois semaines : la patience fait partie du traitement.', source: UC_IPM },
   ],
   quartiers: {
@@ -29,12 +29,12 @@ const fiche: RefontePun = {
     zones: [
       {
         nom: 'Le vieux village : Grande Rue et rue du Four',
-        texte: 'C’est le noyau médiéval de Bry, formé autour du port et du bac : la **Grande Rue**, la **rue du Four** et le bas de l’avenue du Général-Leclerc gardent la trace des demeures bourgeoises et des maisons paysannes d’autrefois. Dans un bâti de cet âge, les évacuations ont souvent été reprises au fil des rénovations ; un raccord mal jointé ou une traversée de mur restée ouverte suffisent à laisser monter la blatte orientale depuis le réseau.',
+        texte: 'C’est le noyau médiéval de Bry, formé autour du port et du bac : la **Grande Rue**, la **rue du Four** et le bas de l’avenue du Général-Leclerc gardent la trace des demeures bourgeoises et des maisons paysannes d’autrefois. Dans un bâti de cet âge, nous regardons si les évacuations ont été reprises au fil des rénovations : un raccord mal jointé ou une traversée de mur restée ouverte suffisent à laisser monter la blatte orientale depuis le réseau.',
         photo: photoVille('bry-sur-marne', 'grande-rue.jpg', 'La Grande Rue de Bry-sur-Marne', 'La **Grande Rue**, cœur du village ancien : dans ces maisons d’un autre âge, on vérifie évacuations et raccords.', 'Aridd', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Bry-sur-Marne_grande_rue.jpg'),
       },
       {
         nom: 'Les quais de Marne et les îles',
-        texte: 'Le long des quais **Adrien-Mentienne** et **Louis-Ferber**, les maisons font face à la rivière et aux îles d’Amour et du Moulin. La Marne n’envoie pas de cafards chez vous : la blatte des cuisines vit uniquement dans les bâtiments chauffés. En revanche, un rez-de-chaussée ou un sous-sol proche de l’eau reste souvent plus humide, ce qui convient à l’espèce orientale. Nous y contrôlons les siphons, les regards et le pied des canalisations.',
+        texte: 'Le long des quais **Adrien-Mentienne** et **Louis-Ferber**, les maisons font face à la rivière et aux îles d’Amour et du Moulin. La Marne n’envoie pas de cafards chez vous : la blatte des cuisines vit uniquement dans les bâtiments chauffés. En revanche, un rez-de-chaussée ou un sous-sol proche de l’eau peut rester plus humide, ce qui convient à l’espèce orientale. Nous y contrôlons les siphons, les regards et le pied des canalisations.',
         photo: photoVille('bry-sur-marne', 'quai-adrien-mentienne-marne.jpg', 'Le quai Adrien-Mentienne au bord de la Marne à Bry-sur-Marne', 'Le **quai Adrien-Mentienne** : face à la Marne, les sous-sols humides sont le premier endroit à inspecter.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Quai_Adrien_Mentienne_-_Bry-sur-Marne_(FR94)_-_2021-10-04_-_1.jpg'),
       },
       {
@@ -56,7 +56,7 @@ const fiche: RefontePun = {
   },
   especes: {
     titre: 'À quel cafard avez-vous affaire à Bry-sur-Marne ? 4 photos de référence',
-    intro: 'Dans un appartement près du RER, il s’agit presque toujours de la petite blatte des cuisines. Dans la cave d’une maison de la Grande Rue ou des coteaux, c’est plus souvent la grande blatte foncée. Ces quatre images aident à faire la différence ; votre propre photo, envoyée sur WhatsApp, nous permet de confirmer.',
+    intro: 'Dans un appartement près du RER, la petite blatte des cuisines est la première suspecte. Dans la cave d’une maison de la Grande Rue ou des coteaux, nous pensons plutôt à la grande blatte foncée. Ces quatre images aident à faire la différence ; votre propre photo, envoyée sur WhatsApp, nous permet de confirmer.',
     items: [
       {
         nom: 'La blatte germanique, discrète et couleur miel',
@@ -75,7 +75,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les jeunes, minuscules et pressés',
-        texte: 'À l’éclosion, ils mesurent **environ 3 mm**, sont **noirâtres** et **dépourvus d’ailes**. Ils filent dès que la lumière s’allume et passent pour des fourmis aux yeux de beaucoup. Si vous en voyez de plusieurs tailles, la colonie compte déjà plusieurs générations et se renouvelle chez vous : le traitement s’impose ([bébé cafard : le repérer](/blog/bebe-cafard-reconnaitre)).',
+        texte: 'À l’éclosion, ils mesurent **environ 3 mm**, sont **noirâtres** et **dépourvus d’ailes**. Ils filent dès que la lumière s’allume et passent aisément pour des fourmis. Si vous en voyez de plusieurs tailles, la colonie compte déjà plusieurs générations et se renouvelle chez vous : le traitement s’impose ([bébé cafard : le repérer](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: 'Des **jeunes blattes germaniques** : noirâtres, sans ailes, longues de quelques millimètres.' },
       },
     ],
@@ -83,7 +83,7 @@ const fiche: RefontePun = {
   local: {
     titre: 'Bry-sur-Marne au quotidien : maisons anciennes, logements fermés, RER et livraisons',
     paras: [
-      'Les lotissements successifs, de 1859 à 1899, ont laissé à Bry des maisons conçues à l’origine comme villégiatures. Ce patrimoine fait le charme de la ville, mais une maison de cet âge a souvent ses fragilités : sous-sol à demi enterré, évacuations raccordées à différentes époques, traversées de murs pas toujours rebouchées. La blatte orientale profite de chacune de ces failles. Avant de traiter, nous suivons le trajet de l’eau usée, de la cuisine au regard, pour trouver le point d’entrée.',
+      'Les lotissements successifs, de 1859 à 1899, ont laissé à Bry des maisons conçues à l’origine comme villégiatures. Ce patrimoine fait le charme de la ville, mais une maison de cet âge peut avoir ses fragilités : sous-sol à demi enterré, évacuations raccordées à différentes époques, traversées de murs pas toujours rebouchées. La blatte orientale profite de chacune de ces failles. Avant de traiter, nous suivons le trajet de l’eau usée, de la cuisine au regard, pour trouver le point d’entrée.',
       'D’après Wikipédia, **5,9 %** des logements de Bry étaient vacants en 2020, et **2,8 %** étaient des résidences secondaires, une proportion supérieure à celle du département. Un logement fermé plusieurs semaines a un point faible bien connu : l’eau des siphons s’évapore, et la garde d’eau qui bloque les remontées des égouts disparaît. Au retour, faites couler de l’eau dans chaque évacuation avant même de défaire vos valises ; c’est la meilleure barrière contre l’espèce orientale.',
       'Dans les immeubles, le problème est différent. La blatte germanique, celle des cuisines, a besoin d’une température élevée et reste active toute l’année dans un logement chauffé. Une colonie installée derrière l’évier d’un appartement peut gagner les logements voisins par les passages de canalisations et les coffrages. Nous traitons votre cuisine et votre salle de bains, et nous vous disons franchement quand une action à l’échelle de l’immeuble est nécessaire ([cafards en appartement : causes et solutions](/blog/cafards-appartement-causes-solutions)).',
       'Entre la gare du **RER A**, sur la branche de Marne-la-Vallée - Chessy, et la station **Villiers - Champigny - Bry** de la ligne 15, prévue au sud de la commune, Bry est bien reliée, et chaque emménagement apporte son lot de cartons. Les cafards ne voyagent pas sur les gens, mais dans les **cartons de déménagement**, les colis et l’électroménager d’occasion. Ouvrez les cartons dès l’arrivée, inspectez à la lampe l’arrière des appareils récupérés, et ne laissez pas s’accumuler les emballages à la cave ou au garage.',
@@ -99,7 +99,7 @@ const fiche: RefontePun = {
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Bry-sur-Marne (94360) : les demandes les plus fréquentes',
+    titre: 'Exterminateur de cafards à Bry-sur-Marne (94360) : cinq situations types',
     cas: [
       { t: 'La cave d’une maison du vieux village', x: 'De grandes blattes noires près de la chaudière ou du compteur d’eau, surtout la nuit. C’est l’**espèce orientale**, remontée par une évacuation. Nous traitons la cave et les pièces d’eau, repérons le raccord ou le regard défaillant et vous indiquons comment le fermer ([le cafard noir dans la maison](/blog/cafard-noir-maison)).' },
       { t: 'Le retour après plusieurs semaines d’absence', x: 'Résidence secondaire ou logement resté fermé : au retour, des cafards au rez-de-chaussée. Les siphons se sont vidés, ouvrant la voie aux remontées. Nous traitons, remettons les gardes d’eau en état et vous expliquons comment éviter que cela recommence au prochain départ.' },
@@ -119,13 +119,13 @@ const fiche: RefontePun = {
   faq: [
     { q: 'Quel budget prévoir pour un traitement des cafards à Bry-sur-Marne ?', a: 'Comptez **120 € TTC** au minimum pour un T1 ou un T2. Pour une maison avec cave, un grand appartement ou un local professionnel, le prix est établi sur devis gratuit, en fonction des pièces touchées et de l’importance de la colonie. Vous le connaissez avant notre arrivée ([nos tarifs cafards](/tarifs/cafards)).' },
     { q: 'Intervenez-vous en urgence à Bry, tard le soir ou le dimanche ?', a: 'Oui, nous travaillons tous les jours, soirées et week-ends compris, au tarif habituel. Bry est tout près de notre base de Saint-Maurice. Pour les restaurants et les bureaux, nous proposons des créneaux en dehors des heures d’ouverture.' },
-    { q: 'Ma maison est sur les quais, face à la Marne : la rivière amène-t-elle des cafards ?', a: 'Non, la blatte des cuisines ne vit que dans les bâtiments chauffés et ne vient pas de la rivière. Mais un sous-sol proche de l’eau reste souvent humide, ce qui plaît à l’espèce orientale, venue des réseaux. Surveillez les siphons, les regards et les traversées de canalisations.' },
-    { q: 'J’habite une maison ancienne de la Grande Rue : pourquoi des blattes dans la cave ?', a: 'Dans un bâti ancien, les évacuations ont souvent été modifiées au fil du temps. Un raccord fissuré, un regard qui ferme mal ou un trou autour d’un tuyau laissent passer la **blatte orientale** depuis le réseau. Nous les repérons, traitons la cave et vous indiquons quoi reboucher.' },
+    { q: 'Ma maison est sur les quais, face à la Marne : la rivière amène-t-elle des cafards ?', a: 'Non, la blatte des cuisines ne vit que dans les bâtiments chauffés et ne vient pas de la rivière. Mais un sous-sol proche de l’eau garde facilement l’humidité, ce qui plaît à l’espèce orientale, venue des réseaux. Surveillez les siphons, les regards et les traversées de canalisations.' },
+    { q: 'J’habite une maison ancienne de la Grande Rue : pourquoi des blattes dans la cave ?', a: 'Dans un bâti ancien, les évacuations ont pu être modifiées au fil du temps. Un raccord fissuré, un regard qui ferme mal ou un trou autour d’un tuyau laissent passer la **blatte orientale** depuis le réseau. Nous les repérons, traitons la cave et vous indiquons quoi reboucher.' },
     { q: 'Je rentre après des semaines d’absence et je trouve des cafards : que s’est-il passé ?', a: 'L’eau des siphons s’est évaporée pendant votre absence, et la barrière qui bloque les remontées des égouts a disparu. Faites couler de l’eau dans toutes les évacuations, puis envoyez-nous une photo. Avant votre prochain départ, un bouchon sur les siphons peu utilisés limite le risque.' },
     { q: 'Mon pavillon des coteaux date de la fin du XIXe siècle : faut-il un traitement particulier ?', a: 'Pas un produit particulier, mais une inspection plus large. Dans ces maisons, le niveau inférieur reçoit toutes les évacuations : chaufferie, buanderie, cave. C’est là que nous cherchons d’abord, avant de traiter la cuisine et les salles d’eau.' },
     { q: 'J’ai un restaurant dans le centre de Bry : quelles obligations ?', a: 'Le règlement (CE) n° 852/2004 oblige les exploitants du secteur alimentaire à mettre en place des procédures contre les nuisibles. Il vous faut un suivi documenté : passages réguliers, registre, attestations. Nous intervenons après le service ou avant l’ouverture.' },
     { q: 'Traitez-vous les bureaux et salles de pause des hauts de Bry ?', a: 'Oui. Une salle de pause avec réfrigérateur, micro-ondes et évier offre aux blattes les mêmes conditions qu’une cuisine. Nous intervenons hors des heures de présence, avec du gel posé hors de portée, et remettons un rapport au gestionnaire des locaux.' },
-    { q: 'Je suis propriétaire occupant : est-ce à moi de payer ?', a: 'Oui, c’est votre cas comme celui d’une majorité de Bryards (64,4 % de propriétaires selon Wikipédia). Gardez l’attestation : elle prouve qu’un traitement professionnel a été réalisé.' },
+    { q: 'Je suis propriétaire occupant : est-ce à moi de payer ?', a: 'Oui, vous êtes dans le même cas que près de deux Bryards sur trois (64,4 % de propriétaires selon Wikipédia). Gardez l’attestation : elle prouve qu’un traitement professionnel a été réalisé.' },
     { q: 'J’habite un appartement près du RER : pourquoi les voisins en ont-ils aussi ?', a: 'Parce que, dans un immeuble, les cuisines communiquent par les passages de canalisations et les coffrages. Une colonie installée chez un voisin peut gagner votre logement. Faites traiter le vôtre, bouchez les trous autour des tuyaux et prévenez le syndic pour une action sur la colonne.' },
     { q: 'Germanique ou orientale : comment trancher soi-même ?', a: 'Tout se joue sur le gabarit et la teinte. **13 à 16 mm**, couleur miel, deux lignes noires derrière la tête : germanique, l’espèce des cuisines, traitée surtout au gel. **18 à 29 mm**, brun-noir et luisante : orientale, l’espèce des caves, traitée au niveau des évacuations.' },
     { q: 'Le gel agit-il tout de suite ?', a: 'Non. L’université de Californie table sur une bonne semaine, **7 jours** au moins, avant un recul visible, et l’on parle de fin du problème au bout de quinze jours à trois semaines. Les blattes aperçues les premiers jours viennent manger l’appât : laissez-les faire ([pourquoi le gel du commerce déçoit](/blog/gel-anti-cafard-ne-marche-pas)).' },
@@ -181,7 +181,7 @@ const fiche: RefontePun = {
       items: [
         { t: 'Un prix donné à l’avance', x: 'Sur photo, dès 120 € TTC pour un petit logement, sur devis gratuit au-delà, sans supplément une fois sur place.' },
         { t: 'Une identification fiable', x: 'Germanique, orientale ou simple insecte égaré : nous savons ce que nous traitons avant d’ouvrir la mallette.' },
-        { t: 'Une inspection jusqu’à la cave', x: 'Dans les maisons de Bry, le foyer est souvent au niveau bas : nous suivons les évacuations jusqu’au regard.' },
+        { t: 'Une inspection jusqu’à la cave', x: 'Dans les maisons de Bry, le foyer peut se cacher au niveau bas : nous suivons les évacuations jusqu’au regard.' },
         { t: 'Des produits autorisés', x: 'Techniciens **Certibiocide**, produits homologués en France, appliqués hors de portée des enfants et des animaux.' },
         { t: 'Une attestation complète', x: 'Pièces traitées, passages repérés, conseils de prévention : un document valable pour le syndic, le bailleur ou un contrôle.' },
         { t: 'Une équipe proche', x: 'Depuis Saint-Maurice, Bry n’est qu’à un pont de distance : le passage de contrôle s’organise facilement.' },
@@ -209,7 +209,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Des cafards de retour à Bry-sur-Marne ? Ce que couvre notre garantie',
       paras: [
-        'Quand des blattes reviennent, nous cherchons la cause avant de retraiter. Dans les maisons anciennes de Bry, c’est souvent un **siphon vidé** ou un raccord d’évacuation défaillant au sous-sol ; en immeuble, un **logement voisin** non traité ; ailleurs, des capsules écloses après le passage ou un aérosol vaporisé sur le gel.',
+        'Quand des blattes reviennent, nous cherchons la cause avant de retraiter. Dans les maisons anciennes de Bry, nous pensons d’abord à un **siphon vidé** ou à un raccord d’évacuation défaillant au sous-sol ; en immeuble, à un **logement voisin** non traité ; ailleurs, à des capsules écloses après le passage ou à un aérosol vaporisé sur le gel.',
         'Douze mois durant, notre exterminateur revient sur simple appel si un insecte se remontre dans une pièce couverte. Quand la source est collective, le rapport rédigé lors de la visite donne au syndic ou au bailleur de quoi engager une campagne sur tout le bâtiment.',
       ],
     },
@@ -228,8 +228,8 @@ const fiche: RefontePun = {
       items: [
         { t: 'Les siphons', x: 'Chaque semaine, un peu d’eau dans les évacuations peu utilisées ; avant une longue absence, un bouchon sur les siphons de sol.' },
         { t: 'Les évacuations et les regards', x: 'Faites vérifier les raccords fissurés et les regards qui ferment mal, surtout dans les maisons anciennes.' },
-        { t: 'La cuisine', x: 'Aliments en boîtes, miettes ramassées, évier séché le soir, poubelle fermée et sortie souvent.' },
-        { t: 'Les emballages', x: 'Pas de stock de cartons à la cave ou au garage : les capsules d’œufs s’y fixent volontiers.' },
+        { t: 'La cuisine', x: 'Aliments en boîtes, miettes ramassées, évier séché le soir, poubelle fermée et sortie régulièrement.' },
+        { t: 'Les emballages', x: 'Pas de stock de cartons à la cave ou au garage : les capsules d’œufs s’y fixent facilement.' },
         { t: 'Le contrôle', x: 'Une plaque engluée sous l’évier et une autre au sous-sol : le moindre retour se voit immédiatement.' },
       ],
     },

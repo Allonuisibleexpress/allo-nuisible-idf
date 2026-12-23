@@ -4,7 +4,7 @@ import { geo, wiki, photoVille, PH_GERMANIQUE, PH_ORIENTALE, PH_OOTHEQUE, PH_JEU
 const GEO = geo('94018', 'Charenton-le-Pont')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Presque uniquement des appartements, une ville coupée par les voies ferrées et l’A4, un confluent, un sous-sol creusé d’anciennes carrières : à Charenton-le-Pont, les cafards passent d’un logement à l’autre par les gaines des copropriétés. Notre base de Saint-Maurice est juste à côté ; nous trouvons le foyer, puis nous traitons.',
   societe: {
     titre: 'Société de désinsectisation à Charenton-le-Pont (94220) : une petite ville très dense, de la Seine au bois',
@@ -46,23 +46,23 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Valmy, Pasteur et la ligne 8 jusqu’au bois',
-        texte: 'Au nord, l’**avenue de Gravelle** longe le bois de Vincennes en traversant les quartiers de Valmy et du Centre ; Wikipédia y décrit de nombreux hôtels particuliers et immeubles de styles très variés. Plus bas, la **ligne 8** dessert la ville aux stations **Liberté** et **Charenton - Écoles**. Grands appartements anciens comme studios récents ont le même point faible : une cuisine reliée aux voisins par les descentes d’eau. C’est là que nous concentrons l’inspection.',
+        texte: 'Au nord, l’**avenue de Gravelle** longe le bois de Vincennes en traversant les quartiers de Valmy et du Centre ; Wikipédia y décrit des hôtels particuliers et des immeubles de styles très variés. Plus bas, la **ligne 8** dessert la ville aux stations **Liberté** et **Charenton - Écoles**. Grands appartements anciens comme studios récents ont le même point faible : une cuisine reliée aux voisins par les descentes d’eau. C’est là que nous concentrons l’inspection.',
         photo: photoVille('charenton-le-pont', 'metro-charenton-ecoles.jpg', 'La salle des billets de la station Charenton-Écoles, sur la ligne 8', 'La station **Charenton - Écoles** : les immeubles desservis par la ligne 8 sont faits presque uniquement d’appartements.', 'Poudou99', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Station_m%C3%A9tro_Charenton-Ecoles_-_20130606_180223.jpg'),
       },
     ],
   },
   especes: {
     titre: 'Identifier votre cafard à Charenton-le-Pont : 4 photos de comparaison',
-    intro: 'Dans une ville d’appartements comme Charenton, la plupart des cafards que l’on nous montre sont des blattes germaniques. Mais près de la Seine et de la Marne, la blatte orientale existe aussi, et elle ne se traite pas au même endroit. Comparez, puis envoyez-nous une photo.',
+    intro: 'Dans une ville d’appartements comme Charenton, la blatte germanique est l’espèce à laquelle nous pensons d’abord. Mais près de la Seine et de la Marne, la blatte orientale existe aussi, et elle ne se traite pas au même endroit. Comparez, puis envoyez-nous une photo.',
     items: [
       {
         nom: 'Blatte germanique : la petite brune des cuisines',
-        texte: 'Adulte, elle mesure **13 à 16 mm**. Sa couleur brun clair et ses **deux bandes noires** sur le dos, juste derrière la tête, la distinguent. Elle reste à l’intérieur, collée aux sources de chaleur et d’humidité : moteur du réfrigérateur, lave-vaisselle, dessous d’évier, joints de la salle de bains. Dans les copropriétés charentonnaises, c’est elle que nous traitons presque toujours.',
+        texte: 'Adulte, elle mesure **13 à 16 mm**. Sa couleur brun clair et ses **deux bandes noires** sur le dos, juste derrière la tête, la distinguent. Elle reste à l’intérieur, collée aux sources de chaleur et d’humidité : moteur du réfrigérateur, lave-vaisselle, dessous d’évier, joints de la salle de bains. Dans les copropriétés charentonnaises, c’est elle que nous cherchons en premier.',
         photo: { ...PH_GERMANIQUE, legende: 'La **blatte germanique** : brun clair, deux bandes sombres, l’habitante des cuisines d’immeuble.' },
       },
       {
         nom: 'Blatte orientale : la grosse noire des sous-sols',
-        texte: 'Elle atteint **18 à 29 mm**, elle est marron foncé à noire, luisante, lente, et ne vole pas. Elle fréquente les **caves**, les égouts et les canalisations, et pénètre dans les logements par le bas. Nous la rencontrons surtout dans les rez-de-chaussée et les sous-sols proches des quais.',
+        texte: 'Elle atteint **18 à 29 mm**, elle est marron foncé à noire, luisante, lente, et ne vole pas. Elle occupe les **caves**, les égouts et les canalisations, et pénètre dans les logements par le bas. Nous la cherchons surtout dans les rez-de-chaussée et les sous-sols proches des quais.',
         photo: { ...PH_ORIENTALE, legende: 'La **blatte orientale** : grosse, sombre et brillante, un cafard de cave plus qu’un cafard d’étage.' },
       },
       {
@@ -80,10 +80,10 @@ const fiche: RefontePun = {
   local: {
     titre: 'Ce qui favorise les cafards à Charenton-le-Pont : copropriétés, sous-sols et grands axes',
     paras: [
-      'Charenton est une ville de copropriétés. Avec près de **98 % d’appartements**, presque chaque logement partage avec d’autres une descente d’eaux usées, une gaine de ventilation, un local à déchets et une cave. La blatte germanique profite de ces continuités : elle longe les tuyaux, traverse les cloisons par les passages de canalisations et se retrouve trois étages plus haut. C’est pourquoi un traitement isolé, sans regard sur les logements voisins, échoue si souvent dans les immeubles charentonnais.',
+      'Charenton est une ville de copropriétés. Avec près de **98 % d’appartements**, presque chaque logement partage avec d’autres une descente d’eaux usées, une gaine de ventilation, un local à déchets et une cave. La blatte germanique profite de ces continuités : elle longe les tuyaux, traverse les cloisons par les passages de canalisations et se retrouve trois étages plus haut. C’est pourquoi un traitement isolé, sans regard sur les logements voisins, a de fortes chances d’échouer dans un immeuble charentonnais.',
       'Le sous-sol de la ville est particulier. La toponymie rappelle l’extraction de la pierre de liais au bourg des Carrières, l’un des trois noyaux anciens de la ville. Les blattes ne vivent pas dans les carrières, mais les **caves anciennes**, les murs épais et les réseaux remaniés de ces quartiers offrent des fissures et des passages entre bâtiments. Quand une infestation remonte toujours du même angle de cuisine, il faut chercher en dessous.',
       'La ville est traversée par la **tranchée ferroviaire** venue de la gare de Lyon depuis 1848, qui la coupe en deux parties reliées par des ponts et des passerelles, et longée par l’**autoroute A4**, large de dix voies, qui la sépare de la Seine et de la Marne (Wikipédia). Ces grands ouvrages n’amènent pas de cafards dans les cuisines, mais ils créent des façades exposées, des locaux techniques et des parkings où les déchets s’accumulent parfois : des points à inclure dans un traitement de résidence.',
-      'Enfin, le logement est très chauffé et souvent petit. L’université Rutgers indique que la blatte germanique ne se développe presque plus sous **15 °C** ; aucune cuisine charentonnaise n’en approche en hiver. Ajoutez des **livraisons** quotidiennes, des cartons stockés faute de place et des déménagements fréquents : les conditions sont réunies pour qu’une poignée de blattes devienne une colonie. Notre [guide du cycle de vie du cafard](/blog/cycle-de-vie-cafard) explique à quelle vitesse cela se produit.',
+      'Enfin, la chaleur des logements joue en faveur de l’insecte. L’université Rutgers indique que la blatte germanique ne se développe presque plus sous **15 °C** ; une cuisine chauffée n’en approche pas, même en hiver. Ajoutez des **livraisons** quotidiennes, des cartons stockés faute de place et des déménagements : les conditions sont réunies pour qu’une poignée de blattes devienne une colonie. Notre [guide du cycle de vie du cafard](/blog/cycle-de-vie-cafard) explique à quelle vitesse cela se produit.',
     ],
   },
   intervention: {
@@ -96,13 +96,13 @@ const fiche: RefontePun = {
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Charenton-le-Pont (94220) : les demandes les plus courantes',
+    titre: 'Exterminateur de cafards à Charenton-le-Pont (94220) : cinq demandes types',
     cas: [
       { t: 'Le studio près de la ligne 8', x: 'Une kitchenette, un réfrigérateur sous le plan de travail, un micro-ondes qui ne bouge jamais : les blattes s’installent dans la chaleur des moteurs. Un traitement au gel bien placé, l’appareil nettoyé et les miettes supprimées suffisent en général à régler un petit logement en une visite.' },
-      { t: 'L’immeuble où tout le monde en a', x: 'Plusieurs voisins se plaignent, chacun traite de son côté, rien ne change. Dans ce cas, la colonie occupe les gaines communes. Nous traitons votre appartement, notons les points d’entrée et rédigeons un constat que le syndic peut utiliser pour organiser une désinsectisation de toute la colonne.' },
+      { t: 'L’immeuble où tout le monde en a', x: 'Plusieurs voisins se plaignent, chacun traite de son côté, rien ne change. Dans ce cas, la colonie occupe probablement les gaines communes. Nous traitons votre appartement, notons les points d’entrée et rédigeons un constat que le syndic peut utiliser pour organiser une désinsectisation de toute la colonne.' },
       { t: 'La boutique alimentaire en rez-de-chaussée', x: 'Réserve sans fenêtre, vitrine réfrigérée, cartons de livraison : un commerce de bouche attire la germanique. Le règlement (CE) 852/2004 impose des procédures de lutte contre les nuisibles. Nous intervenons hors des heures d’ouverture, avec un registre et des attestations ([plan de lutte en restauration](/blog/restaurant-plan-lutte-nuisibles)).' },
-      { t: 'Le gros cafard sombre dans la salle de bains', x: 'Au rez-de-chaussée, près des quais, un insecte noir et lent sortant d’une bonde est en général une **blatte orientale**. Nous traitons les pièces d’eau et la cave, contrôlons les siphons et indiquons les trous à reboucher autour des canalisations ([cafards et canalisations](/blog/cafards-salle-de-bain-canalisations)).' },
-      { t: 'L’appartement que l’on vient de louer', x: 'Des blattes visibles dès la première semaine : elles étaient là avant vous. Photographiez-les, datez vos photos et écrivez au bailleur, tenu de louer un logement sans nuisibles. Notre attestation de passage complète votre dossier ([nuisibles en location : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
+      { t: 'Le gros cafard sombre dans la salle de bains', x: 'Au rez-de-chaussée, près des quais, un insecte noir et lent qui sort d’une bonde est en général une **blatte orientale**. Nous traitons les pièces d’eau et la cave, contrôlons les siphons et indiquons les trous à reboucher autour des canalisations ([cafards et canalisations](/blog/cafards-salle-de-bain-canalisations)).' },
+      { t: 'L’appartement que l’on vient de louer', x: 'Des blattes visibles dès la première semaine : elles étaient sans doute là avant vous. Photographiez-les, datez vos photos et écrivez au bailleur, tenu de louer un logement sans nuisibles. Notre attestation de passage complète votre dossier ([nuisibles en location : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).' },
     ],
   },
   quiPaie: {
@@ -115,12 +115,12 @@ const fiche: RefontePun = {
   },
   faq: [
     { q: 'Combien faut-il prévoir pour des cafards à Charenton-le-Pont ?', a: 'Comptez **à partir de 120 € TTC** pour un T1 ou un T2. Pour un logement plus grand, une forte infestation, une cave à traiter ou un local professionnel, nous établissons un devis gratuit sur photo ou par téléphone avant tout déplacement ([prix d’un traitement anti-cafards](/tarifs/cafards)).' },
-    { q: 'Pourquoi les cafards sont-ils si fréquents dans les copropriétés de Charenton ?', a: 'Parce que la ville est presque entièrement faite d’appartements (97,8 % en 2021 selon Wikipédia) et très dense. Les cuisines sont reliées par les descentes d’eau et les gaines, chauffées toute l’année : la blatte germanique y passe facilement d’un logement à l’autre.' },
-    { q: 'J’habite une tour du quartier Bercy : faut-il traiter tout l’immeuble ?', a: 'Pas forcément tout l’immeuble, mais souvent la colonne de cuisines concernée. Si vos voisins du dessus ou du dessous ont aussi des blattes, un traitement isolé de votre appartement ne tiendra pas. Faites traiter votre logement et transmettez notre constat au syndic pour une action groupée.' },
+    { q: 'Pourquoi les cafards circulent-ils si facilement dans les copropriétés de Charenton ?', a: 'Parce que la ville est presque entièrement faite d’appartements (97,8 % en 2021 selon Wikipédia) et très dense. Les cuisines sont reliées par les descentes d’eau et les gaines, chauffées toute l’année : la blatte germanique y passe sans peine d’un logement à l’autre.' },
+    { q: 'J’habite une tour du quartier Bercy : faut-il traiter tout l’immeuble ?', a: 'Pas forcément tout l’immeuble, mais la colonne de cuisines concernée mérite au moins un contrôle. Si vos voisins du dessus ou du dessous ont aussi des blattes, un traitement isolé de votre appartement risque de ne pas tenir. Faites traiter votre logement et transmettez notre constat au syndic pour une action groupée.' },
     { q: 'Intervenez-vous dans les commerces et restaurants autour de Bercy 2 et du centre ?', a: 'Oui, avant l’ouverture ou après la fermeture. Nous établissons un plan de lutte, tenons un registre des passages et remettons une attestation à présenter lors d’un contrôle d’hygiène, comme le prévoit le règlement européen sur l’hygiène des denrées alimentaires.' },
     { q: 'Mon immeuble ancien du centre a des caves profondes : les cafards viennent-ils de là ?', a: 'C’est possible, surtout si vous êtes au rez-de-chaussée ou au premier étage et que vous voyez de gros cafards sombres. Les caves anciennes, avec leurs fissures et leurs vieilles canalisations, conviennent à la blatte orientale. Nous vérifions le sous-sol quand l’origine semble venir d’en bas.' },
     { q: 'Le passé de carrières de Charenton favorise-t-il les blattes ?', a: 'D’anciennes carrières ne sont pas un habitat de blattes domestiques, qui ont besoin de chaleur, d’eau et de nourriture. Ce sont plutôt les caves, les murs épais et les réseaux anciens des quartiers concernés qui offrent des passages entre bâtiments. C’est là que nous cherchons.' },
-    { q: 'J’habite près de la Marne ou de la Seine : y a-t-il plus de cafards ?', a: 'Pas plus de blattes germaniques, qui vivent dans les cuisines quel que soit le quartier. En revanche, les sous-sols proches des quais sont plus souvent visités par la **blatte orientale**, qui suit les égouts et les canalisations. Gardez les siphons de cave en eau et signalez au syndic tout regard mal fermé.' },
+    { q: 'J’habite près de la Marne ou de la Seine : y a-t-il plus de cafards ?', a: 'Pas plus de blattes germaniques, qui vivent dans les cuisines quel que soit le quartier. En revanche, les sous-sols proches des quais sont davantage exposés à la **blatte orientale**, qui suit les égouts et les canalisations. Gardez les siphons de cave en eau et signalez au syndic tout regard mal fermé.' },
     { q: 'Je vis en studio près de Liberté ou de Charenton - Écoles : est-ce compliqué à traiter ?', a: 'Non, un petit logement se traite en une visite et vous n’avez pas à partir longtemps. Dégagez l’accès à l’évier, au réfrigérateur et aux plaques avant notre arrivée. Si les blattes étaient là à votre emménagement, prévenez le propriétaire, qui doit en principe payer.' },
     { q: 'Au bout de combien de temps les cafards disparaissent-ils ?', a: 'Avec un gel, la baisse devient nette après **une semaine ou plus** (université de Californie), et l’on juge le résultat sur deux à trois semaines. Voir encore quelques blattes juste après le passage est normal : attirées par l’appât, elles sortent avant de mourir.' },
     { q: 'Faut-il sortir du logement pendant l’intervention ?', a: 'Avec le gel, non : il est posé en petites quantités, hors de portée. Après une pulvérisation, on vous demande de quitter les pièces traitées quelques heures, puis d’aérer. Le technicien précise la durée selon le produit et la présence d’enfants, d’une femme enceinte ou d’animaux.' },
@@ -130,7 +130,7 @@ const fiche: RefontePun = {
     { q: 'Avez-vous une solution sans insecticide ?', a: 'Oui, la **vapeur sèche**, qui tue blattes et œufs par la chaleur dans les joints et les recoins accessibles. Elle convient bien près des aliments. Contre une colonie logée dans une gaine ou un doublage, elle ne suffit pas seule : nous vous le disons honnêtement au diagnostic.' },
     { q: 'Que faire avant l’arrivée du technicien ?', a: 'Vider le placard sous l’évier, ranger la vaisselle et les aliments dans des contenants fermés, dégager l’arrière des appareils si possible, passer l’aspirateur sans laver les plinthes à grande eau. Et ne rien pulvériser dans les jours précédents.' },
     { q: 'Et si les blattes reviennent quelques mois plus tard ?', a: 'Le traitement est **garanti un an** sur les pièces traitées. Nous revenons constater, chercher la cause (logement voisin, oothèque éclose, nourriture accessible) et retraiter. Si la source est dans les parties communes, notre rapport aide à obtenir une intervention du syndic.' },
-    { q: 'Le gel vendu en grande surface ne marche pas : est-ce normal ?', a: 'Assez souvent, oui. Mal placé, posé en trop grosse quantité ou à côté d’une surface traitée à la bombe, il est ignoré par les blattes. Dans un immeuble, il ne traite pas non plus les colonies voisines. Le professionnel combine l’appât avec la recherche du foyer et, si besoin, d’autres méthodes ([gel anti-cafard qui ne marche pas](/blog/gel-anti-cafard-ne-marche-pas)).' },
+    { q: 'Le gel vendu en grande surface ne marche pas : est-ce normal ?', a: 'Cela n’a rien d’étonnant. Mal placé, posé en trop grosse quantité ou à côté d’une surface traitée à la bombe, il est ignoré par les blattes. Dans un immeuble, il ne traite pas non plus les colonies voisines. Le professionnel combine l’appât avec la recherche du foyer et, si besoin, d’autres méthodes ([gel anti-cafard qui ne marche pas](/blog/gel-anti-cafard-ne-marche-pas)).' },
     { q: 'Traitez-vous les appartements entre deux locations ?', a: 'Oui, et c’est le meilleur moment : logement vide, accès facile aux placards et à l’électroménager. Pour un propriétaire, l’attestation remise après le traitement montre que le bien a été loué exempt de nuisibles, comme le demande la loi de 1989.' },
     { q: 'Intervenez-vous aussi autour de Charenton-le-Pont ?', a: 'Oui, dans toutes les communes limitrophes : [Saint-Maurice](/cafards/saint-maurice), où se trouve notre base, [Maisons-Alfort](/cafards/maisons-alfort), [Alfortville](/cafards/alfortville), [Ivry-sur-Seine](/cafards/ivry-sur-seine) et le [12e arrondissement de Paris](/cafards/paris-12). Plus largement, nous couvrons tout le [Val-de-Marne](/cafards/val-de-marne).' },
     { q: 'Comment obtenir une intervention à Charenton, y compris en urgence ?', a: 'Composez le **07 68 07 72 19** ou envoyez une photo sur WhatsApp. Nous travaillons 7 jours sur 7, soirs et week-ends au même tarif. Les **urgences** (restaurant avant un contrôle, nourrisson dans le logement, blattes visibles en plein jour) passent en priorité.' },
@@ -157,7 +157,7 @@ const fiche: RefontePun = {
         '**Près des quais**, les caves et les rez-de-chaussée peuvent abriter la blatte orientale.',
         '**Gel appât** en premier, **pulvérisation ciblée** pour une forte infestation, **vapeur sèche** sans produit près des aliments.',
         '**Garantie un an**, attestation pour le bailleur, le syndic ou une inspection d’hygiène.',
-        '**En copropriété**, gaines, caves et local à déchets relèvent du syndic : un traitement par colonne est souvent la clé.',
+        '**En copropriété**, gaines, caves et local à déchets relèvent du syndic : mieux vaut lui demander un traitement par colonne.',
         '**Base à Saint-Maurice**, commune voisine : 7 jours sur 7, soirs et week-ends compris.',
       ],
     },
@@ -207,7 +207,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Retour des cafards à Charenton-le-Pont : notre garantie d’un an',
       paras: [
-        'Si des blattes réapparaissent, nous commençons par en comprendre la raison. Dans une ville aussi dense que Charenton, c’est souvent un **logement mitoyen** ou une **gaine commune** jamais traités ; parfois des oothèques écloses après le passage, un sac de croquettes ouvert ou un appât recouvert d’un produit du commerce.',
+        'Si des blattes réapparaissent, nous commençons par en comprendre la raison. Dans une ville aussi dense que Charenton, nous contrôlons d’abord le **logement mitoyen** et la **gaine commune** ; viennent ensuite des oothèques écloses après le passage, un sac de croquettes ouvert ou un appât recouvert d’un produit du commerce.',
         'Pendant **un an**, toute réapparition dans les pièces traitées nous fait revenir pour constater et retraiter. Quand l’origine se situe hors de votre logement, notre compte rendu vous permet de demander au syndic ou au bailleur un traitement de la colonne ou de l’immeuble.',
       ],
     },

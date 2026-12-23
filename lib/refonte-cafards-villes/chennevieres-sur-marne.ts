@@ -7,7 +7,7 @@ const GEO = geo('94019', 'Chennevières-sur-Marne')
 const WIKI = wiki('Chennevières-sur-Marne', 'relief, six quartiers, logement, galeries du sous-sol, économie, transports')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Bourg ancien serré autour de l’église Saint-Pierre, sentiers des coteaux qui dévalent vers la Marne, résidences du Bois-l’Abbé, ateliers de la zone d’activités, plateau des Bordes : à Chennevières-sur-Marne, chaque quartier cache ses blattes à sa façon. Nous les identifions, remontons jusqu’au nid et traitons en conséquence.',
   societe: {
     titre: 'Société de désinsectisation à Chennevières-sur-Marne (94430) : une ville en balcon sur la Marne',
@@ -34,7 +34,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Le Moulin et les coteaux',
-        texte: 'Les **coteaux de Chennevières**, site classé, sont parcourus d’escaliers et de sentiers piétons qui relient les rues étagées et offrent la vue sur la vallée. Une maison bâtie dans une pente comporte fréquemment un niveau à demi enterré côté amont. C’est dans ce niveau, près de la chaudière, du cumulus ou du lave-linge, que nos techniciens trouvent le plus souvent la grosse blatte sombre, montée par une évacuation dont le siphon s’est asséché.',
+        texte: 'Les **coteaux de Chennevières**, site classé, sont parcourus d’escaliers et de sentiers piétons qui relient les rues étagées et offrent la vue sur la vallée. Une maison bâtie dans une pente peut comporter un niveau à demi enterré côté amont. C’est dans ce niveau, près de la chaudière, du cumulus ou du lave-linge, que nos techniciens cherchent d’abord la grosse blatte sombre, montée par une évacuation dont le siphon s’est asséché.',
         photo: photoVille('chennevieres-sur-marne', 'escalier-croix-saint-vincent.jpg', 'L’escalier entre le chemin de la Croix-Saint-Vincent et le sentier des Hélaines, avec vue sur la vallée', 'L’escalier de la **Croix-Saint-Vincent** : sur les coteaux, les maisons bâties dans la pente ont des pièces à demi enterrées, appréciées des blattes orientales.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Escalier_Liaison_Chemin_Croix_Saint_Vincent_Sentier_H%C3%A9laines_-_Chennevi%C3%A8res-sur-Marne_(FR94)_-_2022-04-09_-_1.jpg'),
       },
       {
@@ -56,7 +56,7 @@ const fiche: RefontePun = {
   },
   especes: {
     titre: 'Identifier votre cafard à Chennevières-sur-Marne : les 4 photos qui tranchent',
-    intro: 'Au Bois-l’Abbé ou dans une résidence du centre, c’est presque toujours la petite espèce des cuisines. Dans le niveau enterré d’une maison des coteaux, c’est plutôt la grande espèce sombre. Comparez avec ces images ; si le doute persiste, votre photo sur WhatsApp suffit pour que nous la nommions.',
+    intro: 'Au Bois-l’Abbé ou dans une résidence du centre, on pense d’abord à la petite espèce des cuisines. Dans le niveau enterré d’une maison des coteaux, on pense plutôt à la grande espèce sombre. Comparez avec ces images ; si le doute persiste, votre photo sur WhatsApp suffit pour que nous la nommions.',
     items: [
       {
         nom: 'La blatte germanique, le cafard des logements chauffés',
@@ -75,7 +75,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les nymphes, ces « bébés cafards »',
-        texte: 'Les jeunes sortent de l’œuf à **environ 3 mm**, **sans ailes**, presque **noirs**. On les prend volontiers pour des fourmis ou des punaises, ce qui retarde souvent l’appel. Des tailles différentes visibles le même soir indiquent que plusieurs pontes ont déjà abouti : la colonie est en place ([bébé cafard : comment le reconnaître](/blog/bebe-cafard-reconnaitre)).',
+        texte: 'Les jeunes sortent de l’œuf à **environ 3 mm**, **sans ailes**, presque **noirs**. On les prend aisément pour des fourmis ou des punaises, et l’appel s’en trouve retardé. Des tailles différentes visibles le même soir indiquent que plusieurs pontes ont déjà abouti : la colonie est en place ([bébé cafard : comment le reconnaître](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: 'Des **jeunes blattes** de quelques millimètres : sombres, sans ailes, très mobiles.' },
       },
     ],
@@ -83,9 +83,9 @@ const fiche: RefontePun = {
   local: {
     titre: 'Chennevières-sur-Marne en pratique : pentes, brocantes, ateliers et bus',
     paras: [
-      'Construire sur un coteau impose des compromis : une partie de la maison s’appuie sur le terrain, l’autre est en surplomb. Le niveau inférieur, souvent occupé par un garage, une buanderie ou une chaufferie, reçoit les évacuations de toute la maison. Un siphon de sol qui ne voit jamais d’eau finit par se vider et ouvre un passage direct vers le réseau. C’est la porte d’entrée classique de la blatte orientale dans les pavillons canavérois, bien plus que les fenêtres ou les jardins.',
+      'Construire sur un coteau impose des compromis : une partie de la maison s’appuie sur le terrain, l’autre est en surplomb. Le niveau inférieur, quand il abrite un garage, une buanderie ou une chaufferie, peut recevoir les évacuations de toute la maison. Un siphon de sol qui ne voit jamais d’eau finit par se vider et ouvre un passage direct vers le réseau. C’est la porte d’entrée classique de la blatte orientale dans les pavillons canavérois, bien plus que les fenêtres ou les jardins.',
       'La **brocante du centre-ville**, organisée en mai et en octobre, fait partie des rendez-vous de la commune. On y trouve de belles affaires, mais un buffet de cuisine, un micro-ondes ou un petit frigo d’occasion peuvent aussi transporter des oothèques collées dans un recoin. Avant de rentrer un appareil chez vous, retournez-le, éclairez les grilles et le compartiment moteur, et passez l’aspirateur dans les rainures : deux minutes de vérification évitent un traitement complet.',
-      'D’après Wikipédia, la commune comptait **1 601 établissements** actifs fin 2015, dont près d’un sur cinq dans le commerce et la réparation automobile, et une part importante dans la construction. Garages, ateliers et entrepôts de la zone d’activités ont leurs coins repas, leurs vestiaires chauffés et leurs distributeurs de boissons : autant d’endroits où une blatte apportée dans un carton ou un sac de chantier peut s’installer. Pour ces locaux, nous proposons un passage hors des heures de travail.',
+      'D’après Wikipédia, la commune comptait **1 601 établissements** actifs fin 2015, dont près d’un sur cinq dans le commerce et la réparation automobile, et une part importante dans la construction. Garages, ateliers et entrepôts de la zone d’activités ont leurs coins repas, leurs vestiaires chauffés et leurs distributeurs de boissons : ce sont des endroits où une blatte apportée dans un carton ou un sac de chantier peut s’installer. Pour ces locaux, nous proposons un passage hors des heures de travail.',
       'La ville n’a pas de gare sur son territoire : on rejoint le RER à **La Varenne - Chennevières**, sur la commune voisine de Saint-Maur-des-Fossés, ou par les bus 208B, 208S et 308 et les lignes du réseau local. Les blattes ne s’accrochent pas aux voyageurs comme les punaises de lit, mais elles circulent avec les cartons, les courses en vrac et les colis. Le réflexe utile : déballer dès l’arrivée et sortir les emballages au lieu de les entasser au garage.',
     ],
   },
@@ -101,7 +101,7 @@ const fiche: RefontePun = {
   cas: {
     titre: 'Exterminateur de cafards à Chennevières-sur-Marne (94430) : 5 situations typiques',
     cas: [
-      { t: 'La maison sur la pente et sa buanderie', x: 'Une grande blatte foncée, la nuit, entre le lave-linge et la chaudière du niveau bas. Le diagnostic est presque toujours le même : **blatte orientale** et siphon sec. Nous traitons la pièce et les évacuations, puis vous montrons comment fermer la route ([cafards et canalisations](/blog/cafards-salle-de-bain-canalisations)).' },
+      { t: 'La maison sur la pente et sa buanderie', x: 'Une grande blatte foncée, la nuit, entre le lave-linge et la chaudière du niveau bas. Le diagnostic type tient en deux points : **blatte orientale** et siphon sec. Nous traitons la pièce et les évacuations, puis vous montrons comment fermer la route ([cafards et canalisations](/blog/cafards-salle-de-bain-canalisations)).' },
       { t: 'L’appartement où les insectes reviennent par la gaine', x: 'Au Bois-l’Abbé comme dans les résidences du centre, un locataire traite seul, voit les blattes disparaître une semaine, puis revenir. Elles vivent dans la colonne commune. Nous traitons votre logement, bouchons les passages accessibles et rédigeons un constat à transmettre au bailleur pour un traitement par colonne.' },
       { t: 'Le meuble de brocante', x: 'Un buffet ou un petit électroménager acheté d’occasion, et quelques semaines plus tard, de petits cafards bruns autour de lui. Les oothèques ont voyagé avec l’objet. Nous traitons le meuble et la pièce, et vérifions que la colonie ne s’est pas étendue à la cuisine.' },
       { t: 'Le garage ou l’atelier de la zone d’activités', x: 'Des blattes dans le coin repas, derrière la machine à café ou dans les vestiaires. Nous intervenons en dehors des horaires, posons le gel près des sources de chaleur et d’eau, et remettons une attestation pour votre dossier d’entreprise.' },
@@ -113,20 +113,20 @@ const fiche: RefontePun = {
     paras: [
       'Selon Wikipédia, **57,6 %** des ménages canavérois possédaient leur résidence principale en 2014. Pour eux, la réponse est simple : la dépense incombe à l’occupant-propriétaire. Côté locataires, c’est la loi n° 89-462 du 6 juillet 1989 qui s’applique : son article 6 exige un logement **exempt de toute infestation d’espèces nuisibles et parasites** au moment de la remise des clés. Insectes déjà présents à l’emménagement, ou apparus dans la foulée : la note revient en principe au propriétaire.',
       'En cours de location, tout dépend de l’origine. Un foyer limité à un logement, lié à son usage, se traite généralement aux frais de l’occupant. Dès que les insectes viennent des **parties communes** (gaines, caves, local à déchets) ou touchent plusieurs logements d’une même résidence, c’est au **bailleur** ou au **syndic** de lancer une désinsectisation globale, dont le coût peut ensuite être réparti dans les **charges récupérables** (service-public.fr).',
-      'Le bon réflexe, quelle que soit votre situation : des photos datées, un courrier ou un courriel au propriétaire ou au gestionnaire, et l’attestation que nous remettons après le passage. Notre article [qui paie en location et en copropriété ?](/blog/nuisibles-location-copropriete-qui-paie) passe en revue les cas les plus fréquents.',
+      'Le bon réflexe, quelle que soit votre situation : des photos datées, un courrier ou un courriel au propriétaire ou au gestionnaire, et l’attestation que nous remettons après le passage. Notre article [qui paie en location et en copropriété ?](/blog/nuisibles-location-copropriete-qui-paie) passe en revue les principaux cas de figure.',
     ],
   },
   faq: [
     { q: 'Combien coûte l’élimination des cafards à Chennevières-sur-Marne ?', a: 'Le tarif démarre à **120 € TTC** pour un T1 ou un T2. Pour une maison de coteau sur plusieurs niveaux, un grand appartement ou un local professionnel, nous établissons un devis gratuit selon la surface et le degré d’infestation. Le montant est fixé avant de venir ([nos tarifs cafards](/tarifs/cafards)).' },
     { q: 'Venez-vous en urgence à Chennevières, en soirée ou le week-end ?', a: 'Oui. Nos équipes tournent toute la semaine, dimanche inclus, et le tarif du soir est celui de la journée. Chennevières est à deux pas de notre base de Saint-Maurice. Pour un restaurant ou un atelier, nous calons le rendez-vous en dehors de vos horaires d’activité.' },
     { q: 'Ma maison est construite dans la pente des coteaux : pourquoi des cafards au niveau bas ?', a: 'Parce que ce niveau reçoit toutes les évacuations et reste frais et humide. Une **blatte orientale** remonte facilement par un siphon de sol à sec ou un regard mal ajusté. Versez de l’eau dans chaque évacuation peu utilisée, puis faites-nous parvenir une photo : nous traitons la pièce et les points d’entrée.' },
-    { q: 'J’habite le bourg, dans une maison ancienne avec cave : est-ce un risque ?', a: 'Une cave ancienne reliée aux évacuations attire surtout l’espèce orientale, qui aime le frais et l’humidité. Le risque baisse beaucoup si les regards ferment bien, si les traversées de tuyaux sont rebouchées et si rien ne s’y décompose. Nous inspectons la cave lors de notre passage.' },
+    { q: 'J’habite le bourg, dans une maison ancienne avec cave : est-ce un risque ?', a: 'Une cave ancienne reliée aux évacuations attire surtout l’espèce orientale, qui aime le frais et l’humidité. Le risque baisse nettement si les regards ferment bien, si les traversées de tuyaux sont rebouchées et si rien ne s’y décompose. Nous inspectons la cave lors de notre passage.' },
     { q: 'Je suis locataire au Bois-l’Abbé : à qui signaler des cafards ?', a: 'D’abord à votre bailleur, par écrit et avec photos. Si les insectes viennent des gaines, des caves ou du local à déchets, ou s’ils touchent vos voisins, c’est à lui d’organiser un traitement de l’immeuble. Si le logement était infesté à votre arrivée, la loi du 6 juillet 1989 le rend responsable.' },
     { q: 'Habiter près de la Marne attire-t-il les cafards ?', a: 'Pas directement. La rivière n’abrite pas de blattes de cuisine, qui ne vivent que dans les bâtiments chauffés. Ce sont plutôt les sous-sols humides et les réseaux d’assainissement qui favorisent l’espèce orientale. Dans les maisons basses des bords de Marne, surveillez donc les siphons et les regards.' },
     { q: 'J’ai acheté un meuble à la brocante du centre-ville : comment éviter d’importer des cafards ?', a: 'Inspectez-le avant de le rentrer : retournez-le, éclairez les angles, les tiroirs et, pour un appareil, le compartiment moteur. Passez l’aspirateur dans les rainures et jetez le sac aussitôt. Une petite capsule brune collée dans un recoin est une oothèque : dans le doute, envoyez-nous une photo.' },
     { q: 'Traitez-vous les garages et ateliers de la zone d’activités ?', a: 'Oui. Coins repas, vestiaires, machines à café et réserves chauffées attirent les blattes dans les locaux professionnels. Nous intervenons hors des heures de travail, avec un gel posé près des sources de chaleur et d’eau, et remettons une attestation pour votre dossier.' },
     { q: 'Mon restaurant est dans le centre : que doit contenir mon plan de lutte ?', a: 'Le règlement (CE) n° 852/2004 impose aux exploitants alimentaires des procédures contre les nuisibles. Concrètement : un prestataire identifié, un plan des points de contrôle, un calendrier de passages, un registre et les attestations, à présenter en cas d’inspection. Nous le construisons avec vous.' },
-    { q: 'Je possède ma maison : est-ce à moi de payer le traitement ?', a: 'Oui, si vous l’occupez. C’est la situation d’une majorité de foyers canavérois (57,6 % de ménages propriétaires en 2014, selon Wikipédia). Si vous la louez, en revanche, des blattes présentes à l’entrée du locataire sont à votre charge.' },
+    { q: 'Je possède ma maison : est-ce à moi de payer le traitement ?', a: 'Oui, si vous l’occupez. C’est la situation de plus d’un foyer canavérois sur deux (57,6 % de ménages propriétaires en 2014, selon Wikipédia). Si vous la louez, en revanche, des blattes présentes à l’entrée du locataire sont en principe à votre charge.' },
     { q: 'Petite blatte noisette ou grande blatte noire : quelle différence pour le traitement ?', a: 'La petite (**13 à 16 mm**, deux rayures sombres derrière la tête) est la germanique : elle se traite au gel, dans la cuisine et la salle de bains. La grande (**18 à 29 mm**, presque noire) est l’orientale : on agit sur les évacuations, la cave et le niveau bas de la maison.' },
     { q: 'En combien de temps le gel fait-il effet ?', a: 'D’après l’université de Californie, il faut **7 jours ou plus** pour constater une nette diminution, et deux à trois semaines pour en voir la fin. Les insectes aperçus juste après le passage sont en train de consommer l’appât : ne les écrasez pas près des gouttes ([quand le gel ne marche pas](/blog/gel-anti-cafard-ne-marche-pas)).' },
     { q: 'Je vois de minuscules cafards noirs : sont-ils dangereux ou différents ?', a: 'Ce sont très probablement des **jeunes blattes**, de 3 mm environ, sans ailes. Leur présence signifie que la colonie se reproduit dans le logement. Ils se traitent comme les adultes, mais demandent de surveiller les éclosions suivantes, d’où l’intérêt du passage de contrôle.' },
@@ -209,7 +209,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Retour des cafards à Chennevières-sur-Marne ? Ce que prévoit notre garantie',
       paras: [
-        'Si des blattes reparaissent, nous commençons par en chercher la raison. Dans les maisons des coteaux, c’est souvent un **siphon redevenu sec** au niveau bas ; dans les résidences, un **appartement voisin** resté infesté ; ailleurs, des capsules écloses après le passage, des aliments laissés à découvert ou un aérosol vaporisé sur le gel.',
+        'Si des blattes reparaissent, nous commençons par en chercher la raison. Dans les maisons des coteaux, le premier suspect est un **siphon redevenu sec** au niveau bas ; dans les résidences, un **appartement voisin** resté infesté ; ailleurs, des capsules écloses après le passage, des aliments laissés à découvert ou un aérosol vaporisé sur le gel.',
         'La couverture dure **douze mois** : un insecte revu dans une pièce traitée, et notre exterminateur repasse, constate, complète. Lorsque l’origine est collective (gaine, cave, logement mitoyen), le compte rendu que nous rédigeons sert d’appui pour réclamer au gestionnaire une campagne sur tout le bâtiment.',
       ],
     },

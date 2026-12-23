@@ -7,7 +7,7 @@ import { geo, wiki, photoVille, PH_GERMANIQUE, PH_ORIENTALE, PH_OOTHEQUE, PH_JEU
 const GEO = geo('94004', 'Boissy-Saint-Léger')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Immeubles de la Haie Griselle, vieux bourg autour de l’église Saint-Léger, pavillons en bordure du domaine de Grosbois : à Boissy-Saint-Léger, chaque type d’habitat a ses blattes et ses cachettes. Nous partons de votre type de logement pour trouver leur refuge, et c’est là que porte le traitement.',
   societe: {
     titre: 'Société de désinsectisation à Boissy-Saint-Léger (94470) : trois visages de ville, trois façons de chercher',
@@ -44,19 +44,19 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les rues pavillonnaires',
-        texte: 'Rue Stéphanie, allée des Vignes et dans bien d’autres rues, Boissy compte de nombreux quartiers de **maisons individuelles**. Ici, pas de gaine commune : quand des blattes apparaissent, elles ont été apportées (carton de déménagement, meuble, appareil récupéré) ou elles sont remontées par une évacuation. Le diagnostic se fait donc pièce par pièce, du garage à la cuisine, en passant par la buanderie et la chaufferie.',
-        photo: photoVille('boissy-saint-leger', 'rue-stephanie-pavillons.jpg', 'Une rue de pavillons à Boissy-Saint-Léger', 'Une **rue de pavillons** : dans une maison, les cafards arrivent souvent avec un carton ou un appareil, rarement de chez le voisin.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Rue_St%C3%A9phanie_-_Boissy-Saint-L%C3%A9ger_(FR94)_-_2022-05-06_-_1.jpg'),
+        texte: 'Rue Stéphanie, allée des Vignes et dans bien d’autres rues, Boissy aligne ses **maisons individuelles**. Ici, pas de gaine commune : quand des blattes apparaissent, elles ont été apportées (carton de déménagement, meuble, appareil récupéré) ou elles sont remontées par une évacuation. Le diagnostic se fait donc pièce par pièce, du garage à la cuisine, en passant par la buanderie et la chaufferie.',
+        photo: photoVille('boissy-saint-leger', 'rue-stephanie-pavillons.jpg', 'Une rue de pavillons à Boissy-Saint-Léger', 'Une **rue de pavillons** : sans gaine partagée avec le voisin, on cherche d’abord le carton ou l’appareil qui a pu apporter les cafards.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Rue_St%C3%A9phanie_-_Boissy-Saint-L%C3%A9ger_(FR94)_-_2022-05-06_-_1.jpg'),
       },
       {
         nom: 'Les lisières du domaine de Grosbois',
-        texte: 'Le **domaine de Grosbois** abrite, d’après Wikipédia, un centre d’entraînement pour chevaux de course et un **musée du trot**. Pour les maisons qui le bordent, la question revient souvent : les cafards viennent-ils des bois ? Pas la blatte germanique, qui ne survit qu’à l’intérieur des bâtiments chauffés. Beaucoup d’insectes de lisière ou de jardin leur ressemblent pourtant : une photo nous permet de lever le doute avant tout traitement.',
+        texte: 'Le **domaine de Grosbois** abrite, d’après Wikipédia, un centre d’entraînement pour chevaux de course et un **musée du trot**. Pour les maisons qui le bordent, une question se pose : les cafards viennent-ils des bois ? Pas la blatte germanique, qui ne survit qu’à l’intérieur des bâtiments chauffés. Des coléoptères et d’autres insectes de lisière ou de jardin leur ressemblent pourtant : une photo nous permet de lever le doute avant tout traitement.',
         photo: photoVille('boissy-saint-leger', 'hippodrome-grosbois.jpg', 'Les pistes d’entraînement du domaine de Grosbois à Boissy-Saint-Léger', 'Les **pistes de Grosbois** : en lisière du domaine, bien des insectes pris pour des cafards n’en sont pas.', 'Tupungato', 'CC BY 3.0', 'https://commons.wikimedia.org/wiki/File:013_Hippodrome_de_Grosbois_and_Domaine_de_Grosbois_-_racecourse_in_Boissy-Saint-L%C3%A9ger,_France.jpg'),
       },
     ],
   },
   especes: {
     titre: 'Identifier les cafards à Boissy-Saint-Léger : les 4 images à comparer',
-    intro: 'Un appartement de la Haie Griselle et une cave du vieux bourg n’hébergent pas les mêmes blattes, et ne se traitent pas pareil. Trois indices suffisent souvent : la taille, la teinte et la pièce où l’insecte se montre. Sinon, une photo, même floue, nous éclaire.',
+    intro: 'Un appartement de la Haie Griselle et une cave du vieux bourg n’hébergent pas les mêmes blattes, et ne se traitent pas pareil. Trois indices orientent le diagnostic : la taille, la teinte et la pièce où l’insecte se montre. Sinon, une photo, même floue, nous éclaire.',
     items: [
       {
         nom: 'La blatte germanique, petite et blonde',
@@ -65,16 +65,16 @@ const fiche: RefontePun = {
       },
       {
         nom: 'La blatte orientale, celle des caves anciennes',
-        texte: 'Grande (**18 à 29 mm**), très sombre, presque noire, au reflet brillant. Elle est lente et **incapable de voler**. Elle fréquente **caves**, **égouts** et **canalisations**, et entre dans la maison par une bonde de sol desséchée ou autour d’un tuyau. Dans les bâtisses du vieux bourg et les sous-sols de pavillons, c’est elle qu’on voit filer le long d’un mur, la nuit.',
+        texte: 'Grande (**18 à 29 mm**), très sombre, presque noire, au reflet brillant. Elle est lente et **incapable de voler**. Elle vit dans les **caves**, les **égouts** et les **canalisations**, et entre dans la maison par une bonde de sol desséchée ou autour d’un tuyau. Dans les bâtisses du vieux bourg et les sous-sols de pavillons, c’est elle qu’on voit filer le long d’un mur, la nuit.',
         photo: { ...PH_ORIENTALE, legende: 'Des **blattes orientales**, grandes et sombres : elles se plaisent dans la fraîcheur des caves.' },
       },
       {
         nom: 'L’oothèque, la capsule d’œufs',
-        texte: 'Petit étui brun et strié. Chez la germanique, ses **6 mm** environ abritent de 18 à 50 œufs, **une trentaine** le plus souvent ; la mère le garde sur elle jusqu’à peu avant l’éclosion, après un mois d’incubation environ. L’orientale dépose le sien (12 à 18 œufs) non loin d’une source de nourriture. Pour le reconnaître : [œufs de cafards et oothèques](/blog/oeufs-de-cafards-ootheques-reconnaitre).',
+        texte: 'Petit étui brun et strié. Chez la germanique, ses **6 mm** environ abritent de 18 à 50 œufs, **une trentaine** en général ; la mère le garde sur elle jusqu’à peu avant l’éclosion, après un mois d’incubation environ. L’orientale dépose le sien (12 à 18 œufs) non loin d’une source de nourriture. Pour le reconnaître : [œufs de cafards et oothèques](/blog/oeufs-de-cafards-ootheques-reconnaitre).',
         photo: { ...PH_OOTHEQUE, legende: 'Une **oothèque** encore accrochée à sa mère, une blatte germanique.' },
       },
       {
-        nom: 'Les jeunes blattes, souvent confondues',
+        nom: 'Les jeunes blattes, prises pour d’autres insectes',
         texte: 'Les nouveau-nés font **3 mm environ**, sont **brun foncé** et **sans ailes**. Ils grossissent par mues successives, si bien qu’on voit cohabiter des individus de toutes tailles. Ce mélange de générations est le meilleur indice d’une infestation installée, qui ne partira pas sans traitement ([les bébés cafards en photos](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: 'Des **jeunes blattes germaniques** de quelques millimètres : plusieurs tailles, plusieurs générations.' },
       },
@@ -94,17 +94,17 @@ const fiche: RefontePun = {
     etapes: [
       { t: 'Le chiffrage à distance', x: 'À partir d’une image (insecte, déjections en petits points noirs, étui d’œufs), nous nommons l’espèce et fixons le montant sans nous déplacer : **dès 120 € TTC** pour un T1 ou un T2, devis offert pour plus grand ([prix détaillés](/tarifs/cafards)).' },
       { t: 'L’inspection ciblée', x: 'En appartement, le technicien commence par la cuisine et la salle de bains : électroménager, évier, plinthes, coffrages, colonnes. En maison, il descend aussi au garage, à la cave et à la chaufferie. Dans un commerce, il passe en revue réserve, plonge et dessous des équipements chauds.' },
-      { t: 'Le traitement adapté', x: 'Le gel professionnel est déposé dans les interstices et sur les trajets des insectes, qui l’emportent jusqu’à leur refuge. Face à une population nombreuse, le technicien **Certibiocide** ajoute un insecticide professionnel appliqué point par point. La **vapeur sèche**, sans produit, sert pour les joints et les surfaces proches des aliments.' },
+      { t: 'Le traitement adapté', x: 'Le gel professionnel est déposé dans les interstices et sur les trajets des insectes, qui l’emportent jusqu’à leur refuge. Face à une infestation étendue, le technicien **Certibiocide** ajoute un insecticide professionnel appliqué point par point. La **vapeur sèche**, sans produit, sert pour les joints et les surfaces proches des aliments.' },
       { t: 'Le contrôle et la garantie', x: 'Une nouvelle génération peut sortir des oothèques après notre passage. Un retour de contrôle, si le devis le prévoit, permet de la traiter avant qu’elle ne se reproduise. Une **garantie de douze mois** accompagne l’intervention, avec un document écrit à remettre à votre bailleur, à votre syndic ou aux services d’hygiène.' },
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Boissy-Saint-Léger (94470) : les demandes qui reviennent',
+    titre: 'Exterminateur de cafards à Boissy-Saint-Léger (94470) : cinq situations types',
     cas: [
-      { t: 'L’appartement de la Haie Griselle où ils reviennent toujours', x: 'Le locataire a déjà tout essayé ; les blattes réapparaissent en quelques semaines. La raison tient souvent à la **cage d’escalier** : d’autres logements reliés par les mêmes conduites sont touchés. Nous traitons le sien, notons les entrées (fourreau de tuyau, coffrage, plinthe décollée) et rédigeons un constat pour le gestionnaire.' },
+      { t: 'L’appartement de la Haie Griselle où ils reviennent toujours', x: 'Le locataire a déjà tout essayé ; les blattes réapparaissent en quelques semaines. Nous regardons alors du côté de la **cage d’escalier** : d’autres logements reliés par les mêmes conduites sont peut-être touchés. Nous traitons son appartement, notons les entrées (fourreau de tuyau, coffrage, plinthe décollée) et rédigeons un constat pour le gestionnaire.' },
       { t: 'La maison du bourg et son cafard noir', x: 'Un insecte noir, long de plus de deux centimètres, qui traverse la cuisine à pas lents : la **blatte orientale**. Elle n’a rien à voir avec un défaut de ménage ; elle vient du sous-sol. Nous traitons la cave, contrôlons les évacuations et désignons les passages à reboucher ([le gros cafard noir dans la maison](/blog/cafard-noir-maison)).' },
       { t: 'Le snack près de la gare', x: 'Friteuse, plonge, réserve de boissons : de la chaleur et de l’eau en continu. Les passages se font rideau baissé ; chacun est consigné, et le plan de lutte reste à disposition des inspecteurs. Le règlement européen de 2004 sur l’hygiène alimentaire impose ces procédures à tout exploitant ([plan de lutte pour un restaurant](/blog/restaurant-plan-lutte-nuisibles)).' },
-      { t: 'Le pavillon après un déménagement', x: 'Quelques blattes claires dans la cuisine, quelques semaines après l’arrivée des cartons ou d’un réfrigérateur d’occasion. La colonie est encore jeune : un gel bien placé, l’inspection des appareils et le tri des emballages suffisent souvent à la stopper.' },
+      { t: 'Le pavillon après un déménagement', x: 'Quelques blattes claires dans la cuisine, quelques semaines après l’arrivée des cartons ou d’un réfrigérateur d’occasion. Si la colonie est encore jeune, un gel bien placé, l’inspection des appareils et le tri des emballages ont de bonnes chances de la stopper.' },
       { t: 'L’insecte venu du jardin', x: 'Près de Grosbois ou au fond d’un jardin arboré, il arrive qu’on nous envoie la photo d’un insecte qui n’est pas une blatte : coléoptère, punaise de jardin, grillon. Nous vous le disons tout de suite, sans traitement inutile ([ces insectes qui ressemblent aux cafards](/blog/insectes-qui-ressemblent-aux-cafards)).' },
     ],
   },
@@ -112,8 +112,8 @@ const fiche: RefontePun = {
     titre: 'Cafards à Boissy-Saint-Léger : à qui revient le coût du traitement ?',
     paras: [
       'Tout part, pour un locataire, d’un texte : la loi de 1989, dont l’article 6 exige que le bailleur fournisse un logement **exempt de toute infestation d’espèces nuisibles et parasites**. Des blattes relevées lors de l’état des lieux, ou peu après l’emménagement, sont donc en principe à sa charge. Signalez-les par écrit, photos datées à l’appui.',
-      'Dans un immeuble comme ceux de la Haie Griselle, la question dépasse souvent un seul appartement. Quand plusieurs logements ou les **parties communes** (colonnes, local à déchets, caves) sont concernés, il appartient au **bailleur** ou au **syndic** de faire traiter tout le bâtiment. La dépense liée aux parties communes peut ensuite être refacturée aux locataires au titre des **charges récupérables** (service-public.fr).',
-      'En revanche, une infestation apparue en cours de bail et limitée à votre logement reste, le plus souvent, à la charge de l’occupant. Pour un propriétaire de pavillon, la question ne se pose pas. Dans tous les cas, notre attestation détaille les pièces traitées et l’espèce, ce qui évite les discussions ([nuisibles en location : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
+      'Dans un immeuble comme ceux de la Haie Griselle, la question peut dépasser un seul appartement. Quand plusieurs logements ou les **parties communes** (colonnes, local à déchets, caves) sont concernés, il appartient au **bailleur** ou au **syndic** de faire traiter tout le bâtiment. La dépense liée aux parties communes peut ensuite être refacturée aux locataires au titre des **charges récupérables** (service-public.fr).',
+      'En revanche, une infestation apparue en cours de bail et limitée à votre logement reste, en principe, à la charge de l’occupant. Pour un propriétaire de pavillon, la question ne se pose pas. Dans tous les cas, notre attestation détaille les pièces traitées et l’espèce, ce qui évite les discussions ([nuisibles en location : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
     ],
   },
   faq: [
@@ -121,7 +121,7 @@ const fiche: RefontePun = {
     { q: 'J’habite à la Haie Griselle : pourquoi mes voisins et moi avons tous des cafards ?', a: 'Parce que les appartements d’un même immeuble partagent des **colonnes d’eau** et des **gaines** par lesquelles les blattes circulent. Une seule cuisine infestée suffit à alimenter toute une cage d’escalier. Le traitement de votre logement doit s’accompagner d’un signalement au gestionnaire pour que les voisins soient traités aussi.' },
     { q: 'Le gestionnaire de mon immeuble doit-il intervenir contre les cafards ?', a: 'Oui, dès que l’infestation touche plusieurs logements ou les parties communes. Adressez-lui un courrier ou un courriel daté, illustré, en citant les appartements voisins touchés. Le traitement des parties communes est à sa charge, puis répercuté dans les charges récupérables.' },
     { q: 'Ma maison du vieux bourg a une cave : est-ce l’origine des cafards ?', a: 'Très probablement, s’il s’agit d’un **gros cafard sombre et lent**. La blatte orientale vit dans les caves humides et les canalisations, et remonte la nuit. Nous inspectons le sous-sol, les regards et les évacuations, et traitons la cave avant les pièces de vie.' },
-    { q: 'J’habite en lisière de Grosbois : les bois de Grosbois amènent-ils des cafards ?', a: 'Non pour la blatte germanique, la plus répandue : elle ne vit pas à l’extérieur et a besoin d’un bâtiment chauffé. En revanche, de nombreux insectes des bois et des jardins lui ressemblent. Envoyez-nous une photo : nous vous dirons gratuitement s’il s’agit vraiment d’une blatte.' },
+    { q: 'J’habite en lisière de Grosbois : les bois de Grosbois amènent-ils des cafards ?', a: 'Non pour la blatte germanique, la plus répandue : elle ne vit pas à l’extérieur et a besoin d’un bâtiment chauffé. En revanche, certains insectes des bois et des jardins lui ressemblent. Envoyez-nous une photo : nous vous dirons gratuitement s’il s’agit vraiment d’une blatte.' },
     { q: 'Traitez-vous les commerces et snacks autour de la gare ?', a: 'Oui. Nous venons avant l’ouverture ou après la fermeture ; chaque visite figure au registre, et l’attestation vous suit en cas d’inspection. Le rythme des passages est fixé selon l’activité : plus une cuisine tourne, plus le suivi doit être serré.' },
     { q: 'Je viens d’emménager dans un pavillon et je vois des cafards : que faire ?', a: 'Prenez des photos datées. Si vous êtes locataire, prévenez le propriétaire par écrit : un logement doit être livré sans nuisibles. Si vous êtes propriétaire, contrôlez les appareils et cartons arrivés avec vous, puis faites traiter rapidement, tant que la colonie est petite.' },
     { q: 'Les anciennes maisons du bourg sont-elles plus exposées ?', a: 'À la blatte orientale, oui : caves fraîches, canalisations anciennes, jours autour des tuyaux. À la blatte germanique, pas davantage qu’un appartement : elle suit surtout la tiédeur, l’humidité et les restes alimentaires d’une cuisine.' },
@@ -130,7 +130,7 @@ const fiche: RefontePun = {
     { q: 'Doit-on sortir de chez soi pendant l’intervention ?', a: 'Pas pour un gel appât : il est déposé en gouttes discrètes, à l’abri des mains. Si le technicien pulvérise, il vous fera patienter hors des pièces concernées quelques heures, fenêtres ouvertes au retour. Signalez-nous la présence d’enfants en bas âge, d’une grossesse ou d’animaux.' },
     { q: 'Pourquoi vois-je encore des cafards juste après le traitement ?', a: 'C’est attendu. Le gel agit en quelques jours : les blattes sortent, le consomment, puis meurent à l’abri. Il faut au moins une semaine, d’après l’université de Californie, pour un recul franc. Évitez de les écraser sur les zones de gel et de nettoyer ces endroits.' },
     { q: 'Un fumigène peut-il me dépanner en attendant ?', a: 'Non, il vous desservirait. Sa fumée chasse les insectes dans les cloisons ou chez les voisins, et ses dépôts dégoûtent les blattes du gel posé ensuite. Notre intervention en devient plus longue ([fumigène anti-cafard : nos explications](/blog/fumigene-anti-cafard)).' },
-    { q: 'Le gel du supermarché ne marche pas : pourquoi ?', a: 'Il est souvent appliqué en gros cordons loin des cachettes, ou à proximité d’un spray dont l’odeur le rend repoussant. La concentration et la formulation comptent aussi. Un technicien place de petits points là où passent réellement les blattes ([pourquoi le gel anti-cafard échoue](/blog/gel-anti-cafard-ne-marche-pas)).' },
+    { q: 'Le gel du supermarché ne marche pas : pourquoi ?', a: 'Regardez d’abord comment il a été posé : en gros cordons loin des cachettes, ou à proximité d’un spray dont l’odeur le rend repoussant, il perd son intérêt. La concentration et la formulation comptent aussi. Un technicien place de petits points là où passent réellement les blattes ([pourquoi le gel anti-cafard échoue](/blog/gel-anti-cafard-ne-marche-pas)).' },
     { q: 'Les cafards présentent-ils un danger pour les enfants ?', a: 'Venus des tuyaux, ils se promènent ensuite sur la vaisselle et les aliments. Leurs crottes et leurs mues portent des **allergènes**, susceptibles d’aggraver un asthme. Dans un foyer avec de jeunes enfants, mieux vaut agir dès les premiers signes.' },
     { q: 'Avez-vous une méthode sans insecticide ?', a: 'Oui : la **vapeur sèche**, sans substance chimique, élimine insectes et étuis d’œufs logés dans les joints, à l’arrière de la gazinière ou autour de l’évier. Elle donne de bons résultats sur une infestation accessible ; pour une colonie retranchée derrière un coffrage, il faut y ajouter un gel, et nous vous le disons.' },
     { q: 'Que couvre votre garantie ?', a: 'Pendant **un an**, toute réapparition dans les pièces couvertes nous fait revenir pour vérifier et traiter de nouveau. La garantie suppose de respecter les consignes données : aliments enfermés, poubelle fermée, aucun spray sur les zones de gel. Une attestation vous est remise le jour du passage.' },
@@ -160,7 +160,7 @@ const fiche: RefontePun = {
         '**Immeuble** : à la Haie Griselle comme ailleurs, les blattes circulent par les colonnes ; le gestionnaire doit être prévenu.',
         '**Maison ancienne** : la cave et les évacuations sont la porte d’entrée de la blatte orientale.',
         '**Trois outils** : le gel d’abord, l’insecticide localisé si nécessaire, la vapeur pour se passer de produit.',
-        '**Photo d’abord** : beaucoup d’insectes de jardin ressemblent aux cafards.',
+        '**Photo d’abord** : plusieurs insectes de jardin ressemblent aux cafards.',
         '**Garantie d’un an**, attestation pour bailleur, syndic ou contrôle sanitaire.',
         '**Tous les jours**, y compris soir et week-end, au même prix.',
       ],

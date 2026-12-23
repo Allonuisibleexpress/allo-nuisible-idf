@@ -7,7 +7,7 @@ const GEO = geo('94011', 'Bonneuil-sur-Marne')
 const WIKI_PORT = wiki('Port de Bonneuil-sur-Marne', 'deuxième plateforme multimodale d’Île-de-France, histoire, conteneurs, accès routier')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Tours de la cité Fabien, immeubles de la cité jaune, entrepôts et darses du port, maisons de moellons autour de l’église Saint-Martin et du Rancy : à Bonneuil-sur-Marne, chaque cafard a son quartier. Nous reconnaissons l’espèce, remontons jusqu’au nid, puis traitons au plus juste.',
   societe: {
     titre: 'Société de désinsectisation à Bonneuil-sur-Marne (94380) : la ville du port face aux blattes',
@@ -29,12 +29,12 @@ const fiche: RefontePun = {
     zones: [
       {
         nom: 'La cité Fabien et ses tours',
-        texte: 'Dans une tour, une dizaine de cuisines ou plus s’alignent à la verticale autour d’une même descente d’eaux usées. La blatte germanique profite de ce couloir tiède pour passer d’un appartement à l’autre. Un locataire qui traite seul obtient souvent un répit de quelques semaines, puis les insectes reviennent du dessus ou du dessous. Nous traitons le logement, bouchons les passages sous l’évier et rédigeons un constat destiné au **bailleur**.',
+        texte: 'Dans une tour, une dizaine de cuisines ou plus s’alignent à la verticale autour d’une même descente d’eaux usées. La blatte germanique profite de ce couloir tiède pour passer d’un appartement à l’autre. Un locataire qui traite seul obtient au mieux un répit, car les insectes peuvent revenir du dessus ou du dessous. Nous traitons le logement, bouchons les passages sous l’évier et rédigeons un constat destiné au **bailleur**.',
         photo: photoVille('bonneuil-sur-marne', 'cite-fabien-rue-jacques-brel.jpg', 'Les tours de la cité Fabien vues depuis la rue Jacques-Brel à Bonneuil-sur-Marne', 'Les tours de la **cité Fabien**, vues de la rue Jacques-Brel : en hauteur, les blattes circulent le long des descentes d’eaux usées.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Rue_Jacques_Brel_-_Bonneuil-sur-Marne_(FR94)_-_2022-04-15_-_1.jpg'),
       },
       {
         nom: 'La cité jaune, rue Maçonnes',
-        texte: 'Dans cette cité comme dans tout ensemble d’habitat collectif, les **caves**, les **locaux à poubelles** et les gaines sont communs à de nombreux logements. Quand le local à ordures est mal entretenu ou que les sacs y sont déposés ouverts, une colonie peut s’y développer et coloniser les appartements du rez-de-chaussée, puis des étages. La solution passe par un traitement coordonné des parties communes et des logements atteints.',
+        texte: 'Dans cette cité comme dans tout ensemble d’habitat collectif, les **caves**, les **locaux à poubelles** et les gaines sont partagés entre tous les logements. Quand le local à ordures est mal entretenu ou que les sacs y sont déposés ouverts, une colonie peut s’y développer et coloniser les appartements du rez-de-chaussée, puis des étages. La solution passe par un traitement coordonné des parties communes et des logements atteints.',
         photo: photoVille('bonneuil-sur-marne', 'cite-jaune-rue-maconnes.jpg', 'Rue Maçonnes, cité jaune, à Bonneuil-sur-Marne', 'La **rue Maçonnes**, dans la cité jaune : caves et locaux à ordures se traitent en même temps que les logements touchés.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Rue_Ma%C3%A7onnes_-_Bonneuil-sur-Marne_(FR94)_-_2022-04-15_-_1.jpg'),
       },
       {
@@ -56,7 +56,7 @@ const fiche: RefontePun = {
   },
   especes: {
     titre: 'Cafards à Bonneuil-sur-Marne : identifier l’espèce en 4 photos',
-    intro: 'Dans un appartement de la cité Fabien, on trouve presque toujours la petite blatte claire des cuisines ; dans la cave d’une maison de moellons, plutôt le gros cafard noir. Les deux ne se combattent pas de la même manière. Confrontez votre insecte à ces photos, ou faites-nous suivre votre cliché.',
+    intro: 'Dans un appartement de la cité Fabien, on pense d’abord à la petite blatte claire des cuisines ; dans la cave d’une maison de moellons, plutôt au gros cafard noir. Les deux ne se combattent pas de la même manière. Confrontez votre insecte à ces photos, ou faites-nous suivre votre cliché.',
     items: [
       {
         nom: 'La blatte germanique des cuisines',
@@ -65,7 +65,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'La blatte orientale des caves',
-        texte: 'Mesurant **18 à 29 mm**, d’un brun profond presque noir et d’un aspect luisant, elle avance lentement et ne vole pas. Elle fréquente les **caves**, les **égouts** et les canalisations. À Bonneuil, on la rencontre surtout dans le bâti ancien du centre et autour du Rancy, où elle remonte par les évacuations.',
+        texte: 'Mesurant **18 à 29 mm**, d’un brun profond presque noir et d’un aspect luisant, elle avance lentement et ne vole pas. Elle habite les **caves**, les **égouts** et les canalisations. À Bonneuil, nous la cherchons surtout dans le bâti ancien du centre et autour du Rancy, où elle peut remonter par les évacuations.',
         photo: { ...PH_ORIENTALE, legende: 'Groupe de **blattes orientales** : adultes noirs et luisants, jeunes plus rougeâtres.' },
       },
       {
@@ -75,7 +75,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Les bébés cafards',
-        texte: 'À l’éclosion, la jeune blatte mesure **à peu près 3 mm**, est **foncée** et **n’a pas d’ailes**. On la confond volontiers avec une fourmi ou une punaise de lit. Des jeunes de différentes tailles au même endroit indiquent une colonie qui se renouvelle : il faut intervenir avant la génération suivante ([bébé cafard : comment le reconnaître](/blog/bebe-cafard-reconnaitre)).',
+        texte: 'À l’éclosion, la jeune blatte mesure **à peu près 3 mm**, est **foncée** et **n’a pas d’ailes**. On la confond aisément avec une fourmi ou une punaise de lit. Des jeunes de différentes tailles au même endroit indiquent une colonie qui se renouvelle : il faut intervenir avant la génération suivante ([bébé cafard : comment le reconnaître](/blog/bebe-cafard-reconnaitre)).',
         photo: { ...PH_JEUNES, legende: '**Jeunes blattes germaniques** : foncées, sans ailes, longues de quelques millimètres.' },
       },
     ],
@@ -84,7 +84,7 @@ const fiche: RefontePun = {
     titre: 'Bonneuil-sur-Marne en pratique : port, poids lourds, Marne et Morbras',
     paras: [
       'Le port est né de la Première Guerre mondiale : d’après Wikipédia, il voyait déjà transiter en 1918 du matériel militaire et du charbon, puis l’activité économique s’est développée dès les années 1920. À partir de 1967, le trafic fluvial représente plus de la moitié de l’activité, et un terminal à conteneurs ouvre en 1978. Pour la lutte contre les blattes, retenez ceci : un site où entrent et sortent chaque jour des marchandises doit contrôler ses **arrivages**, car c’est par là que les insectes s’introduisent dans les réserves.',
-      'Les poids lourds sont nombreux. Wikipédia rappelle que l’accès au port depuis l’A86 est difficile et qu’une liaison de **2 km** entre la RN406 et le port est prévue d’ici 2027. Pour les entreprises de logistique et les commerces qu’elles livrent, une palette infestée peut contaminer une réserve entière. Nous conseillons de ne pas stocker les cartons de livraison au contact des denrées et de les évacuer vite.',
+      'Le port vit au rythme des poids lourds. Wikipédia rappelle que l’accès au port depuis l’A86 est difficile et qu’une liaison de **2 km** entre la RN406 et le port est prévue d’ici 2027. Pour les entreprises de logistique et les commerces qu’elles livrent, une palette infestée peut contaminer une réserve entière. Nous conseillons de ne pas stocker les cartons de livraison au contact des denrées et de les évacuer vite.',
       'La ville est au bord de la **Marne**, dont un bras, le **bras du Chapitre**, coule à Bonneuil, et l’on y trouve aussi le **Morbras**, petite rivière longée par un chemin. L’eau en plein air n’est pas un problème de cafards : la blatte germanique ne vit pas dehors, et l’orientale préfère les réseaux enterrés. Ce sont les **égouts** et les **caves** humides qui comptent. Dans les rez-de-chaussée et les sous-sols, maintenir les siphons en eau reste le geste de base.',
       'Côté transports, la gare **Sucy - Bonneuil** du RER A dessert la commune, d’après l’article Wikipédia de Limeil-Brévannes qui la mentionne. Les blattes ne s’accrochent pas aux voyageurs comme peuvent le faire les punaises de lit, mais elles suivent les meubles, les appareils d’occasion et les sacs de courses posés dans un local infesté. Avant d’installer un frigo récupéré, inspectez la grille arrière et le compresseur avec une lampe ([cafards en appartement : causes et solutions](/blog/cafards-appartement-causes-solutions)).',
     ],
@@ -94,12 +94,12 @@ const fiche: RefontePun = {
     etapes: [
       { t: 'Le chiffrage sur photo', x: 'Adressez-nous l’image d’un insecte, de crottes ou d’une capsule d’œufs. Nous en déduisons l’espèce et l’étendue probable, puis fixons le prix par écrit : **dès 120 € TTC** pour un T1 ou un T2, sur devis gratuit pour une maison, un local ou un entrepôt ([nos tarifs](/tarifs/cafards)).' },
       { t: 'La traque', x: 'Lampe frontale et miroir télescopique : le technicien inspecte l’arrière des appareils, le caisson de l’évier, les gonds des placards, les coffrages et les plinthes. En maison ancienne, il descend à la cave ; en entreprise, il passe en revue vestiaires, salle de pause et réserves.' },
-      { t: 'Le traitement', x: 'Le **gel appât** est posé en micro-gouttes sur les passages. Face à une colonie nombreuse, un technicien **Certibiocide** traite en plus les interstices et les gaines par **pulvérisation ciblée**, toujours à distance des zones de préparation. Les angles encrassés et les joints passent enfin à la **vapeur sèche**, sans produit.' },
+      { t: 'Le traitement', x: 'Le **gel appât** est posé en micro-gouttes sur les passages. Quand la colonie est trop étendue pour le gel seul, un technicien **Certibiocide** traite en plus les interstices et les gaines par **pulvérisation ciblée**, toujours à distance des zones de préparation. Les angles encrassés et les joints passent enfin à la **vapeur sèche**, sans produit.' },
       { t: 'Le contrôle et l’attestation', x: 'Une partie des œufs éclot après le premier passage : la visite de contrôle prévue au devis sert à finir le travail. Les pièces traitées bénéficient d’une **garantie d’un an**, et vous recevez une attestation à faire valoir auprès de votre propriétaire, de la copropriété ou d’un inspecteur.' },
     ],
   },
   cas: {
-    titre: 'Exterminateur de cafards à Bonneuil-sur-Marne (94380) : situations rencontrées',
+    titre: 'Exterminateur de cafards à Bonneuil-sur-Marne (94380) : cinq situations types',
     cas: [
       { t: 'Un appartement de la cité Fabien envahi malgré les sprays', x: 'Chaque nuit, des petites blattes claires autour de l’évier et dans le four. Les sprays les ont simplement repoussées dans la gaine. Nous plaçons le gel là où elles vivent, rebouchons les passages de tuyaux et remettons un écrit pour que le bailleur traite les logements voisins.' },
       { t: 'Le local à poubelles d’un immeuble de la cité jaune', x: 'Des cafards dans le local, puis chez les habitants du rez-de-chaussée. Le traitement des parties communes revient au **gestionnaire** ; de notre côté, nous traitons les logements touchés en même temps, pour éviter que les blattes ne se replient de l’un vers l’autre.' },
@@ -171,11 +171,11 @@ const fiche: RefontePun = {
       titre: 'Gel, pulvérisation ou vapeur : le bon traitement des cafards à Bonneuil-sur-Marne',
       intro: 'Une cuisine de la cité Fabien, la cave d’une maison de moellons et la salle de pause d’un entrepôt du port demandent des réponses différentes. Le technicien vous explique son choix avant d’agir.',
       items: [
-        { t: 'Gel appât', x: 'Des micro-dépôts sur les trajets des blattes, qui le rapportent au nid où il atteint le reste de la colonie. Les chercheurs de l’université de Californie obtiennent avec les appâts de meilleurs résultats qu’avec les pulvérisations. Pourquoi les gels du commerce échouent souvent : [notre explication](/blog/gel-anti-cafard-ne-marche-pas).' },
+        { t: 'Gel appât', x: 'Des micro-dépôts sur les trajets des blattes, qui le rapportent au nid où il atteint le reste de la colonie. Les chercheurs de l’université de Californie obtiennent avec les appâts de meilleurs résultats qu’avec les pulvérisations. Pourquoi un gel du commerce peut échouer : [notre explication](/blog/gel-anti-cafard-ne-marche-pas).' },
         { t: 'Pulvérisation ciblée', x: 'Pour les infestations installées et les caves : un insecticide professionnel à action prolongée, réservé aux titulaires du **Certibiocide**, déposé au fond des fissures et derrière les plinthes, avant que le gel ne prenne la suite.' },
         { t: 'Vapeur sèche', x: 'Très chaude et peu humide, elle détruit les insectes et leurs oothèques au contact, sans produit : utile près des aliments et dans les cuisines professionnelles.' },
         { t: 'Colmatage', x: 'Passages de tuyaux, coffrages, traversées de murs dans les maisons anciennes : nous signalons chaque ouverture, car un traitement sans colmatage laisse la porte ouverte.' },
-        { t: 'Ce qu’il ne faut pas faire', x: 'Utiliser bombes et fumigènes du commerce : ils dispersent la colonie, gênent le gel et étendent souvent l’infestation aux logements voisins.' },
+        { t: 'Ce qu’il ne faut pas faire', x: 'Utiliser bombes et fumigènes du commerce : ils dispersent la colonie, gênent le gel et risquent d’étendre l’infestation aux logements voisins.' },
       ],
     },
     pourquoi: {
@@ -211,7 +211,7 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Les cafards reviennent à Bonneuil-sur-Marne ? Notre garantie d’un an',
       paras: [
-        'Une réinfestation a une cause qu’il faut trouver. Dans les cités, c’est souvent un **logement voisin** ou un **local à ordures** resté infesté ; en maison, une bonde sèche ou un tuyau mal scellé ; en entreprise, une **livraison** contaminée. Viennent ensuite les oothèques écloses après le passage ou un produit du commerce pulvérisé sur le gel.',
+        'Une réinfestation a une cause qu’il faut trouver. Dans les cités, nous contrôlons d’abord le **logement voisin** et le **local à ordures** ; en maison, la bonde sèche ou le tuyau mal scellé ; en entreprise, la dernière **livraison**. Viennent ensuite les oothèques écloses après le passage ou un produit du commerce pulvérisé sur le gel.',
         'Pendant les **douze mois** suivants, un appel nous fait revenir dans les pièces couvertes. Et si la source se trouve dans une colonne ou chez le voisin, nos observations écrites donnent du poids à votre demande d’intervention collective auprès du **bailleur** ou du **syndic**.',
       ],
     },

@@ -6,7 +6,7 @@ const WIKI_CL = wiki('Chevilly-Larue', 'géographie, secteurs, quartiers, logeme
 const WIKI_MIN = wiki('Marché d’intérêt national de Rungis', 'superficie, horaires, secteurs')
 
 const fiche: RefontePun = {
-  maj: '2026-12-18',
+  maj: '2026-12-23',
   accroche: 'Des pavillons de Larue aux immeubles du quartier Sorbiers-Saussaie, avec la moitié nord du marché de Rungis au milieu : Chevilly-Larue vit au rythme des denrées et des cartons qui circulent. Nous identifions la blatte, trouvons d’où elle vient et traitons maisons, appartements et locaux professionnels.',
   societe: {
     titre: 'Société de désinsectisation à Chevilly-Larue (94550) : une commune entre pavillons, cités et marché de gros',
@@ -28,7 +28,7 @@ const fiche: RefontePun = {
     zones: [
       {
         nom: 'Larue et les rues pavillonnaires',
-        texte: 'À l’ouest, **Larue** est majoritairement pavillonnaire. Dans une maison, il n’y a pas de colonne d’eau partagée avec dix voisins : quand des blattes s’installent, elles sont arrivées par un **siphon** asséché (douche d’étage, évier de garage, buanderie), par un **regard** du jardin ou dans un carton. Nous inspectons la cuisine, les pièces d’eau, le garage et le sous-sol s’il existe, et nous traitons en fonction de l’espèce trouvée.',
+        texte: 'À l’ouest, **Larue** est un quartier surtout pavillonnaire. Dans une maison, il n’y a pas de colonne d’eau partagée avec dix voisins : quand des blattes s’installent, elles sont arrivées par un **siphon** asséché (douche d’étage, évier de garage, buanderie), par un **regard** du jardin ou dans un carton. Nous inspectons la cuisine, les pièces d’eau, le garage et le sous-sol s’il existe, et nous traitons en fonction de l’espèce trouvée.',
         photo: photoVille('chevilly-larue', 'maison-rue-des-alouettes.jpg', 'Pavillon blanc aux arcs de brique, marquise et chevrons de bois apparents, rue des Alouettes à Chevilly-Larue', 'Un pavillon de la **rue des Alouettes** : dans une maison, la blatte vient d’une canalisation ou d’un carton, jamais d’un palier.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Maison_28_Rue_Alouettes_-_Chevilly-Larue_(FR94)_-_2022-06-03_-_1.jpg'),
       },
       {
@@ -43,7 +43,7 @@ const fiche: RefontePun = {
       },
       {
         nom: 'Bretagne, la ligne 14 et le tramway T7',
-        texte: 'Depuis 2024, la **ligne 14** dessert les stations **Chevilly-Larue** et L’Haÿ-les-Roses ; le **tramway T7**, ouvert en 2013, compte cinq arrêts dans la commune, dont **Bretagne** et **Moulin Vert** (Wikipédia). Les blattes, elles, ne prennent pas les transports : pour elles, le moment critique reste l’emménagement : cartons, meubles en kit et électroménager d’occasion apportent souvent les premières femelles et leurs capsules d’œufs.',
+        texte: 'Depuis 2024, la **ligne 14** dessert les stations **Chevilly-Larue** et L’Haÿ-les-Roses ; le **tramway T7**, ouvert en 2013, compte cinq arrêts dans la commune, dont **Bretagne** et **Moulin Vert** (Wikipédia). Les blattes, elles, ne prennent pas les transports. Pour elles, le moment critique reste l’emménagement : cartons, meubles en kit et électroménager d’occasion peuvent apporter les premières femelles et leurs capsules d’œufs.',
         photo: photoVille('chevilly-larue', 'metro-14-tramway-t7.jpg', 'La station Chevilly-Larue de la ligne 14 et le tramway T7', 'La station **Chevilly-Larue**, ligne 14 et T7 : les blattes ne voyagent pas en métro, mais dans les cartons de déménagement.', 'Idris2000', 'CC BY 4.0', 'https://commons.wikimedia.org/wiki/File:Chevilly-Larue_M%C3%A9tro_14_Tramway_T7_2024_07.jpg'),
       },
       {
@@ -59,7 +59,7 @@ const fiche: RefontePun = {
     items: [
       {
         nom: 'La blatte germanique, la petite des cuisines',
-        texte: 'Robe beige, **13 à 16 mm**, deux lignes noires longitudinales sur le bouclier qui précède les ailes. Le dehors lui est fatal en hiver, aussi ne quitte-t-elle pas les logements tièdes et humides : arrière du réfrigérateur, socle du lave-vaisselle, dessous de l’évier, fentes d’un plan de travail. C’est l’espèce majoritaire dans les appartements chevillais.',
+        texte: 'Robe beige, **13 à 16 mm**, deux lignes noires longitudinales sur le bouclier qui précède les ailes. Le dehors lui est fatal en hiver, aussi ne quitte-t-elle pas les logements tièdes et humides : arrière du réfrigérateur, socle du lave-vaisselle, dessous de l’évier, fentes d’un plan de travail. Dans un appartement chevillais, c’est elle que nous cherchons d’abord.',
         photo: { ...PH_GERMANIQUE, legende: 'La **blatte germanique** et ses deux lignes noires : l’espèce des appartements de Chevilly-Larue.' },
       },
       {
@@ -73,19 +73,19 @@ const fiche: RefontePun = {
         photo: { ...PH_OOTHEQUE, legende: 'Femelle germanique et son **oothèque** : une capsule qui voyage avec la mère et résiste aux produits.' },
       },
       {
-        nom: 'Les jeunes, souvent pris pour d’autres insectes',
-        texte: 'À l’éclosion, les nymphes mesurent **environ 3 mm**, sont foncées et sans ailes. Le premier réflexe est souvent de penser à des fourmis. Si les tailles varient d’un individu à l’autre, la colonie a déjà enchaîné plusieurs mues : il faut intervenir avant que les adultes ne s’aventurent en pleine lumière ([bébé cafard : comment le reconnaître](/blog/bebe-cafard-reconnaitre)).',
-        photo: { ...PH_JEUNES, legende: '**Nymphes** de germanique : quelques millimètres, sombres, sans ailes, souvent confondues avec des fourmis.' },
+        nom: 'Les jeunes, que l’on prend pour d’autres insectes',
+        texte: 'À l’éclosion, les nymphes mesurent **environ 3 mm**, sont foncées et sans ailes. À première vue, on pense à des fourmis. Si les tailles varient d’un individu à l’autre, la colonie a déjà enchaîné plusieurs mues : il faut intervenir avant que les adultes ne s’aventurent en pleine lumière ([bébé cafard : comment le reconnaître](/blog/bebe-cafard-reconnaitre)).',
+        photo: { ...PH_JEUNES, legende: '**Nymphes** de germanique : quelques millimètres, sombres, sans ailes, à ne pas confondre avec des fourmis.' },
       },
     ],
   },
   local: {
     titre: 'Chevilly-Larue au quotidien : marché de gros, plateau sans rivière et chantiers',
     paras: [
-      'Le **marché d’intérêt national de Rungis** occupe le centre de la commune. Wikipédia le décrit comme le plus grand marché de produits agricoles au monde : fruits et légumes, viandes, produits de la mer, produits laitiers, fleurs. Il travaille surtout la nuit, vers 3 ou 4 heures, et ses rayons se vident vers 11 heures. Ce que cela change pour nous : beaucoup de restaurateurs, commerçants et transporteurs de la région manipulent cagettes, cartons et palettes. Tout emballage qui a séjourné dans un entrepôt chaud peut cacher une femelle ou une capsule, d’où l’intérêt d’un **contrôle à réception** systématique dans une cuisine professionnelle.',
+      'Le **marché d’intérêt national de Rungis** occupe le centre de la commune. Wikipédia le décrit comme le plus grand marché de produits agricoles au monde : fruits et légumes, viandes, produits de la mer, produits laitiers, fleurs. Il travaille surtout la nuit, vers 3 ou 4 heures, et ses rayons se vident vers 11 heures. Ce que cela change pour nous : des restaurateurs, des commerçants et des transporteurs de la région en rapportent cagettes, cartons et palettes. Tout emballage qui a séjourné dans un entrepôt chaud peut cacher une femelle ou une capsule, d’où l’intérêt d’un **contrôle à réception** systématique dans une cuisine professionnelle.',
       'La commune est posée sur le **plateau de Longboyau**, entre 83 et 94 mètres d’altitude, sans aucun cours d’eau (Wikipédia). On en conclut parfois qu’il n’y a pas de « gros cafards noirs » : c’est faux. La blatte orientale n’a pas besoin d’une rivière, elle vit dans les **égouts** et les **canalisations** des bâtiments. Dans un pavillon, elle remonte par une évacuation peu utilisée ; dans un immeuble, par le sous-sol.',
-      'La ville se transforme. La cité Anatole-France a été reconstruite en un nouveau quartier, Anatole-Les Meuniers, dont les premières résidences ont ouvert fin 2016 (Wikipédia) ; la ligne 14 est arrivée en 2024. Les déménagements qui accompagnent ces changements sont la première porte d’entrée des blattes germaniques dans un logement neuf : elles voyagent dans les cartons, sous les tiroirs, dans les moteurs d’appareils. Déballer vite, sortir les cartons et inspecter l’électroménager d’occasion à la lampe évitent la plupart des ennuis.',
-      'Enfin, Chevilly-Larue est un carrefour : l’**A6** la traverse, l’A86 passe à proximité et la **RN 7** marque sa limite est. Wikipédia recensait **1 208 entreprises** sur la commune en 2010, dont une large majorité dans le commerce, les transports et les services. Entrepôts, cuisines de restauration et locaux de stockage alimentaire ont des obligations précises contre les nuisibles : nous les aidons à les tenir ([plan de lutte en restauration](/blog/restaurant-plan-lutte-nuisibles)).',
+      'La ville se transforme. La cité Anatole-France a été reconstruite en un nouveau quartier, Anatole-Les Meuniers, dont les premières résidences ont ouvert fin 2016 (Wikipédia) ; la ligne 14 est arrivée en 2024. Les déménagements qui accompagnent ces changements sont une porte d’entrée possible des blattes germaniques dans un logement neuf : elles voyagent dans les cartons, sous les tiroirs, dans les moteurs d’appareils. Déballer vite, sortir les cartons et inspecter l’électroménager d’occasion à la lampe réduisent nettement le risque.',
+      'Enfin, Chevilly-Larue est un carrefour : l’**A6** la traverse, l’A86 passe à proximité et la **RN 7** marque sa limite est. Wikipédia recensait **1 208 entreprises** sur la commune en 2010, surtout dans le commerce, les transports et les services. Entrepôts, cuisines de restauration et locaux de stockage alimentaire ont des obligations précises contre les nuisibles : nous les aidons à les tenir ([plan de lutte en restauration](/blog/restaurant-plan-lutte-nuisibles)).',
     ],
   },
   intervention: {
@@ -101,17 +101,17 @@ const fiche: RefontePun = {
     titre: 'Exterminateur de cafards à Chevilly-Larue (94550) : les demandes types',
     cas: [
       { t: 'Le pavillon où les blattes sortent du garage', x: 'De gros insectes sombres le soir près de la porte du sous-sol ou dans la buanderie. Ce sont des **blattes orientales** remontées d’une évacuation peu utilisée. Le niveau inférieur et les tampons sont traités, les bondes remises en eau, et vous repartez avec la liste des trous à combler ([cafard noir dans la maison](/blog/cafard-noir-maison)).' },
-      { t: 'L’appartement d’une résidence du nord de Chevilly', x: 'Des blattes couleur noisette près de l’évier, toujours plus nombreuses en dépit des bombes achetées au supermarché. Elles empruntent la colonne : agir chez un seul locataire ne règle rien. Gel bien placé, trous bouchés, puis rapport écrit destiné au bailleur pour réclamer une opération sur toute la cage.' },
+      { t: 'L’appartement d’une résidence du nord de Chevilly', x: 'Des blattes couleur noisette près de l’évier, qui gagnent du terrain en dépit des bombes achetées au supermarché. Elles empruntent la colonne : agir chez un seul locataire ne règle rien. Gel bien placé, trous bouchés, puis rapport écrit destiné au bailleur pour réclamer une opération sur toute la cage.' },
       { t: 'Le restaurant qui s’approvisionne en gros', x: 'Des blattes aperçues dans la réserve, entre les cagettes. Intervention entre deux services, mise en place d’un **contrôle des livraisons**, d’un plan écrit et d’un cahier de suivi, et remise de l’attestation qu’un inspecteur d’hygiène voudra voir.' },
       { t: 'Le logement neuf près du tramway', x: 'Un mois ou deux après la remise des clés, de petites blattes se montrent près du lave-linge ou du four, arrivées avec un appareil ou des cartons. Un foyer jeune se traite vite et bien, à condition d’agir avant qu’il atteigne les gaines ([gel du commerce : pourquoi il échoue](/blog/gel-anti-cafard-ne-marche-pas)).' },
-      { t: 'La maison achetée ou louée qui était inoccupée', x: 'Wikipédia comptait **6,3 %** de logements vacants dans la commune en 2022. Une maison restée fermée a souvent des siphons secs et parfois une colonie installée sans témoin. Remise en eau des évacuations, recherche du foyer, traitement adapté à l’espèce avant d’emménager.' },
+      { t: 'La maison achetée ou louée qui était inoccupée', x: 'Wikipédia comptait **6,3 %** de logements vacants dans la commune en 2022. Une maison restée fermée peut avoir des siphons secs, voire une colonie installée sans témoin. Remise en eau des évacuations, recherche du foyer, traitement adapté à l’espèce avant d’emménager.' },
     ],
   },
   quiPaie: {
     titre: 'Cafards à Chevilly-Larue : qui doit payer le traitement ?',
     paras: [
       'Locataire d’un appartement ou d’une maison à Chevilly-Larue ? Votre propriétaire devait vous louer un bien **exempt de toute infestation d’espèces nuisibles et parasites**, selon l’article 6 de la loi de 1989 sur les baux d’habitation. Des blattes présentes dès votre arrivée relèvent donc, en principe, de sa poche. Gardez des clichés horodatés et adressez-lui un courrier sans tarder.',
-      'Une fois installé, si les insectes n’envahissent que votre logement, la dépense vous incombe le plus souvent. Mais dans les résidences du nord de Chevilly, dès que caves, locaux à déchets, colonnes ou plusieurs foyers sont concernés, c’est au **bailleur** ou au **syndic** de prendre les choses en main, quitte à répercuter le coût : service-public.fr range la désinsectisation des **parties communes** parmi les charges que l’on peut récupérer sur les occupants.',
+      'Une fois installé, si les insectes n’envahissent que votre logement, la dépense vous incombe en principe. Mais dans les résidences du nord de Chevilly, dès que caves, locaux à déchets, colonnes ou plusieurs foyers sont concernés, c’est au **bailleur** ou au **syndic** de prendre les choses en main, quitte à répercuter le coût : service-public.fr range la désinsectisation des **parties communes** parmi les charges que l’on peut récupérer sur les occupants.',
       'Pour un pavillon, la question est plus simple : le propriétaire occupant paie, le locataire d’une maison paie en cours de bail sauf infestation antérieure à son arrivée. Dans tous les cas, notre attestation décrit l’espèce, les pièces traitées et l’origine probable, ce qui facilite la discussion ([nuisibles en location : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)).',
     ],
   },
@@ -120,7 +120,7 @@ const fiche: RefontePun = {
     { q: 'Pouvez-vous intervenir en urgence à Chevilly-Larue le soir ou le week-end ?', a: 'Oui. Une urgence peut tomber un dimanche soir : nos équipes travaillent tous les jours, et le tarif reste celui de la semaine. Le premier créneau libre vous est proposé dès votre appel. Pour une entreprise, nous venons quand l’activité est arrêtée.' },
     { q: 'Je suis grossiste ou transporteur près du marché de Rungis : intervenez-vous dans les locaux professionnels ?', a: 'Oui, dans les entrepôts, réserves et locaux de stockage, en dehors de vos heures de travail. Le marché vivant surtout la nuit, nos passages peuvent se faire en journée, une fois l’activité retombée. Vous recevez les pièces qu’attend un auditeur : plan écrit, carnet de visites, attestation, conformément au droit européen de l’hygiène alimentaire.' },
     { q: 'Mon restaurant s’approvisionne en cagettes et cartons : comment éviter d’importer des blattes ?', a: 'Inspectez la marchandise à son arrivée, pas une fois rangée : ouvrez les cartons à l’extérieur de la cuisine, ne stockez pas les emballages vides, videz les cagettes dans des bacs propres. Un gel posé dans les zones chaudes de la réserve et un suivi régulier complètent la prévention.' },
-    { q: 'Ma maison est à Larue : par où entrent les cafards ?', a: 'Rarement par les murs, presque toujours par les **évacuations** (siphon de garage, de buanderie ou de douche peu utilisée), les **regards** du jardin et ce que vous rentrez (cartons, appareils, bois). Un filet d’eau hebdomadaire dans chaque bonde inutilisée et un joint autour des tuyaux suffisent souvent à fermer la route.' },
+    { q: 'Ma maison est à Larue : par où entrent les cafards ?', a: 'Rarement par les murs, plutôt par les **évacuations** (siphon de garage, de buanderie ou de douche peu utilisée), les **regards** du jardin et ce que vous rentrez (cartons, appareils, bois). Un filet d’eau hebdomadaire dans chaque bonde inutilisée et un joint autour des tuyaux ferment déjà une partie des accès.' },
     { q: 'J’habite aux Sorbiers ou à la Saussaie : pourquoi les cafards reviennent-ils ?', a: 'Votre logement est relié aux autres par les descentes d’eau et les conduits techniques. Tant qu’un appartement de la même colonne héberge une colonie, les insectes reviennent. Nous traitons chez vous, puis rédigeons un compte rendu que vous transmettez au bailleur pour réclamer une opération sur l’ensemble de la cage.' },
     { q: 'Pas de rivière à Chevilly-Larue : pourquoi des blattes noires ?', a: 'Elles sortent des **réseaux d’assainissement**. La blatte orientale vit dans les égouts, les canalisations et les caves, pas au bord de l’eau. Elle remonte par une évacuation qui sèche ou un tampon mal ajusté, ce qui explique sa présence dans les sous-sols et garages de pavillons.' },
     { q: 'Nous avons emménagé dans une résidence neuve d’Anatole-Les Meuniers : est-ce normal de voir des cafards ?', a: 'Pas normal, mais courant : les déménagements transportent des blattes dans les colis, les meubles démontés et les appareils. Un immeuble neuf n’a généralement qu’un seul point de départ, et une intervention rapide l’éteint avant que les conduits soient gagnés. Signalez-le aussi au gestionnaire si plusieurs logements sont touchés.' },
@@ -209,13 +209,13 @@ const fiche: RefontePun = {
     garantie: {
       titre: 'Cafards de retour à Chevilly-Larue ? Ce que prévoit notre garantie',
       paras: [
-        'En résidence, un retour vient le plus souvent d’un **logement voisin** ou d’une **colonne** non traitée ; en pavillon, d’un siphon qui sèche ou d’un regard mal fermé. Restent les explications domestiques : capsules arrivées à terme après la visite, restes de repas oubliés, spray envoyé sur l’appât.',
+        'En résidence, un retour fait d’abord penser à un **logement voisin** ou à une **colonne** non traitée ; en pavillon, à un siphon qui sèche ou à un regard mal fermé. Restent les explications domestiques : capsules arrivées à terme après la visite, restes de repas oubliés, spray envoyé sur l’appât.',
         'Sur **douze mois**, toute réapparition dans une pièce couverte nous fait revenir pour constater et traiter de nouveau. Lorsque l’origine est collective, notre rapport donne du poids à votre demande auprès du **bailleur** ou du **syndic**.',
       ],
     },
     pros: {
       titre: 'Restaurants, commerces et entrepôts de Chevilly-Larue : un suivi contre les cafards',
-      intro: 'Dans une commune qui accueille une partie du marché de Rungis et de nombreuses entreprises de commerce et de transport, la lutte contre les nuisibles fait partie du métier. En matière alimentaire, le texte européen de 2004 sur l’hygiène oblige chaque exploitant à organiser cette lutte.',
+      intro: 'Dans une commune qui accueille une partie du marché de Rungis et des entreprises de commerce et de transport, la lutte contre les nuisibles fait partie du métier. En matière alimentaire, le texte européen de 2004 sur l’hygiène oblige chaque exploitant à organiser cette lutte.',
       items: [
         { t: 'Restaurants et traiteurs', x: 'Cuisine, plonge, réserve : traitement hors service, contrôle des livraisons, plan de lutte et registre.' },
         { t: 'Grossistes et entrepôts', x: 'Zones de stockage, quais, locaux chauffés : passages planifiés en dehors des heures d’activité, attestation pour les audits.' },
