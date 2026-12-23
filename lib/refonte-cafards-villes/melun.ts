@@ -207,7 +207,7 @@ const fiche: RefontePun = {
       ],
       note: 'Vous vous demandez à quelle vitesse la situation peut évoluer ? Consultez [le cycle de vie du cafard](/blog/cycle-de-vie-cafard), de l’étui à l’adulte.',
     },
-    tarifsIntro: 'Le trois-pièces est le format le plus répandu à Melun : **6 900** résidences principales, soit 35,0 %. Notre prix de départ concerne les T1 et les T2 ; au-dessus, un devis gratuit précise l’étendue du traitement, pièce par pièce. Si le bailleur ou le syndic paie, nous l’établissons à son nom, avec l’adresse du logement et votre contact pour le rendez-vous.',
+    tarifsIntro: 'Le trois-pièces est le format le plus répandu à Melun : 6 900 résidences principales, soit 35,0 %. Notre prix de départ concerne les T1 et les T2 ; au-dessus, un devis gratuit précise l’étendue du traitement, pièce par pièce. Si le bailleur ou le syndic paie, nous l’établissons à son nom, avec l’adresse du logement et votre contact pour le rendez-vous.',
     garantie: {
       titre: 'Garantie d’un an contre les cafards à Melun : rouvrir le dossier, simplement',
       paras: [

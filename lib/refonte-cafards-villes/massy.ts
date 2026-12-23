@@ -207,7 +207,7 @@ const fiche: RefontePun = {
       ],
       note: 'Vous avez déjà essayé un gel du commerce ? Notez sa marque et la date de pose sur votre téléphone, puis lisez [pourquoi un gel peut échouer](/blog/gel-anti-cafard-ne-marche-pas).',
     },
-    tarifsIntro: 'À Massy, l’appartement de trois pièces arrive en tête : **7 881** résidences principales, soit 33,5 % (Insee). Il se chiffre sur devis, comme les surfaces supérieures. Envoyez vos photos pendant la pause déjeuner ; vous pourrez lire notre proposition le soir, ligne par ligne, sans avoir perdu une demi-journée. Elle précise le traitement retenu, les pièces concernées, la visite de contrôle et l’horaire convenu.',
+    tarifsIntro: 'À Massy, l’appartement de trois pièces arrive en tête : 7 881 résidences principales, soit 33,5 % (Insee). Il se chiffre sur devis, comme les surfaces supérieures. Envoyez vos photos pendant la pause déjeuner ; vous pourrez lire notre proposition le soir, ligne par ligne, sans avoir perdu une demi-journée. Elle précise le traitement retenu, les pièces concernées, la visite de contrôle et l’horaire convenu.',
     garantie: {
       titre: 'Douze mois de garantie à Massy : et si un cafard repasse à 23 heures ?',
       paras: [

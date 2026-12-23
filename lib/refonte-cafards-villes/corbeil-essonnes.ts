@@ -207,7 +207,7 @@ const fiche: RefontePun = {
       ],
       note: 'Pour comprendre combien de générations peuvent se suivre en une saison, lisez [le cycle de vie du cafard](/blog/cycle-de-vie-cafard).',
     },
-    tarifsIntro: 'La surface compte, la cave aussi. À Corbeil-Essonnes, **6 678** résidences principales ont trois pièces, le format le plus répandu, et 3 505 en ont cinq ou davantage. Nous chiffrons donc sur photos : nombre de points d’eau, accès au sous-sol, présence d’un commerce. Le devis est gratuit et vous gardez le temps de réfléchir.',
+    tarifsIntro: 'La surface compte, la cave aussi. À Corbeil-Essonnes, 6 678 résidences principales ont trois pièces, le format le plus répandu, et 3 505 en ont cinq ou davantage. Nous chiffrons donc sur photos : nombre de points d’eau, accès au sous-sol, présence d’un commerce. Le devis est gratuit et vous gardez le temps de réfléchir.',
     garantie: {
       titre: 'La garantie d’un an contre les cafards : un second regard si la piste se rouvre',
       paras: [

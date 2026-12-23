@@ -207,7 +207,7 @@ const fiche: RefontePun = {
       ],
       note: 'Vous en voyez dans une chambre d’enfant ? Lisez [pourquoi un cafard entre dans la chambre](/blog/cafard-dans-la-chambre).',
     },
-    tarifsIntro: 'Dans le 15e, **69 421** résidences principales sur 124 797 ont une ou deux pièces, et le prix de départ correspond aux deux plus petits formats. La présence d’enfants ou d’un animal change surtout la façon de poser les appâts : signalez-la, le devis gratuit en tiendra compte dès le départ.',
+    tarifsIntro: 'Dans le 15e, 69 421 résidences principales sur 124 797 ont une ou deux pièces, et le prix de départ correspond aux deux plus petits formats. La présence d’enfants ou d’un animal change surtout la façon de poser les appâts : signalez-la, le devis gratuit en tiendra compte dès le départ.',
     garantie: {
       titre: 'Un cafard revient chez vous ? Un an de garantie pour toute la maisonnée',
       paras: [

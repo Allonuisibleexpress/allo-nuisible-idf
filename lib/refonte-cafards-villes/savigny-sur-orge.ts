@@ -207,7 +207,7 @@ const fiche: RefontePun = {
       ],
       note: 'Votre appât n’a rien donné ? Avant d’en racheter, lisez [les raisons d’échec d’un gel anti-cafard](/blog/gel-anti-cafard-ne-marche-pas), puis comparez avec votre plan.',
     },
-    tarifsIntro: 'Les petits formats existent aussi à Savigny-sur-Orge : **3 519** résidences principales ont une ou deux pièces et relèvent du prix de départ. Pour une maison, nous comptons les niveaux, les points d’eau et les dépendances plutôt que les mètres carrés seuls. Le devis est gratuit et distingue notre intervention des finitions que vous préférez réaliser.',
+    tarifsIntro: 'Les petits formats existent aussi à Savigny-sur-Orge : 3 519 résidences principales ont une ou deux pièces et relèvent du prix de départ. Pour une maison, nous comptons les niveaux, les points d’eau et les dépendances plutôt que les mètres carrés seuls. Le devis est gratuit et distingue notre intervention des finitions que vous préférez réaliser.',
     garantie: {
       titre: 'Un an de garantie contre les cafards : ce qui reste couvert quand vous reprenez les travaux',
       paras: [

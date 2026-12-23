@@ -207,7 +207,7 @@ const fiche: RefontePun = {
       ],
       note: 'Vous avez trouvé un petit étui brun au fond d’un tiroir ? Notre article sur les [œufs de cafards](/blog/oeufs-de-cafards-ootheques-reconnaitre) aide à savoir s’il est encore plein.',
     },
-    tarifsIntro: 'À Meaux, **7 494** résidences principales ont une ou deux pièces, le format qui correspond à notre prix de départ. Pour les autres, le devis dépend du nombre de points d’eau, de l’étendue de la colonie et de l’accès aux meubles. Un logement encore vide se prépare plus vite : pensez à nous l’indiquer.',
+    tarifsIntro: 'À Meaux, 7 494 résidences principales ont une ou deux pièces, le format qui correspond à notre prix de départ. Pour les autres, le devis dépend du nombre de points d’eau, de l’étendue de la colonie et de l’accès aux meubles. Un logement encore vide se prépare plus vite : pensez à nous l’indiquer.',
     garantie: {
       titre: 'De l’emménagement au premier anniversaire : un an de garantie contre les cafards à Meaux',
       paras: [
