@@ -5,6 +5,7 @@ import v_alfortville from './alfortville'
 import v_antony from './antony'
 import v_arcueil from './arcueil'
 import v_asnieres_sur_seine from './asnieres-sur-seine'
+import v_athis_mons from './athis-mons'
 import v_aulnay_sous_bois from './aulnay-sous-bois'
 import v_bagnolet from './bagnolet'
 import v_bobigny from './bobigny'
@@ -65,6 +66,7 @@ import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_palaiseau from './palaiseau'
 import v_pantin from './pantin'
 import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
@@ -76,6 +78,7 @@ import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
+import v_sainte_genevieve_des_bois from './sainte-genevieve-des-bois'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
 import v_savigny_le_temple from './savigny-le-temple'
@@ -100,6 +103,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'antony': v_antony,
   'arcueil': v_arcueil,
   'asnieres-sur-seine': v_asnieres_sur_seine,
+  'athis-mons': v_athis_mons,
   'aulnay-sous-bois': v_aulnay_sous_bois,
   'bagnolet': v_bagnolet,
   'bobigny': v_bobigny,
@@ -160,6 +164,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'noiseau': v_noiseau,
   'orly': v_orly,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'palaiseau': v_palaiseau,
   'pantin': v_pantin,
   'paris-12': v_paris_12,
   'perigny': v_perigny,
@@ -171,6 +176,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
+  'sainte-genevieve-des-bois': v_sainte_genevieve_des_bois,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
   'savigny-le-temple': v_savigny_le_temple,
