@@ -53066,12 +53066,12 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         {
           nom: 'Le sentier de la Revanche',
           texte: 'Chemin de terre, arbustes aux couleurs d’automne, plaine à perte de vue : la **colline de la Revanche**, butte artificielle en partie sur Trappes, point culminant des Yvelines et de toute l’Île-de-France selon Wikipédia. À l’automne, les nids de frelons asiatiques se découvrent dans les arbres dénudés.',
-          photo: { src: '/villes/trappes/vue-revanche.jpg', alt: 'Un sentier de terre entre des arbustes d’automne sur la colline de la Revanche, la plaine de Trappes au loin', legende: 'La **colline de la Revanche**.', credit: 'Colette PARENT', licence: 'CC BY-SA 4.0', page: W + 'Revanche_240731859_3135997993343227_1111357549638551526_n.jpg' },
+          photo: { src: '/villes/trappes/vue-colline.jpg', alt: 'Un sentier de terre entre des arbustes d’automne sur la colline de la Revanche, la plaine de Trappes au loin', legende: 'La **colline de la Revanche**.', credit: 'Rémih', licence: 'CC BY-SA 4.0', page: W + 'Trappes_%40_Colline_d%27%C3%89lancourt.jpg' },
         },
         {
           nom: 'Trappes vue de la colline',
           texte: 'Friche fleurie au premier plan, immeubles et pavillons en contrebas, ciel dégagé : la **ville** vue depuis les hauteurs voisines. Le paysage mêle grands ensembles rénovés, quartiers pavillonnaires et zones d’activité.',
-          photo: { src: '/villes/trappes/vue-colline.jpg', alt: 'Vue de Trappes depuis une colline voisine, une friche fleurie au premier plan et des immeubles au loin', legende: 'Trappes vue de la **colline**.', credit: 'Rémih', licence: 'CC BY-SA 4.0', page: W + 'Trappes_%40_Colline_d%27%C3%89lancourt.jpg' },
+          photo: { src: '/villes/trappes/vue-revanche.jpg', alt: 'Vue de Trappes depuis une colline voisine, une friche fleurie au premier plan et des immeubles au loin', legende: 'Trappes vue de la **colline**.', credit: 'Colette PARENT', licence: 'CC BY-SA 4.0', page: W + 'Revanche_240731859_3135997993343227_1111357549638551526_n.jpg' },
         },
         {
           nom: 'L’étang de Saint-Quentin',
@@ -54073,22 +54073,22 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         {
           nom: 'Le bassin de l’Oseraie',
           texte: 'Pièce d’eau ceinte d’une grille arrondie, reflets d’arbres, maison au fond : le **bassin du parc de l’Oseraie**. Guêpes et frelons viennent y boire par temps chaud ; un va-et-vient régulier trahit un nid à moins de quelques centaines de mètres.',
-          photo: { src: '/villes/les-mureaux/oseraie-bassin.jpg', alt: 'Le bassin du parc de l’Oseraie entouré d’une grille noire arrondie, avec la maison du parc à l’arrière-plan', legende: 'Le **bassin** du parc de l’Oseraie.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Parc_de_l%27Oseraie_3.JPG' },
+          photo: { src: '/villes/les-mureaux/oseraie-puits.jpg', alt: 'Le bassin du parc de l’Oseraie entouré d’une grille noire arrondie, avec la maison du parc à l’arrière-plan', legende: 'Le **bassin** du parc de l’Oseraie.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Parc_de_l%27Oseraie_5.JPG' },
         },
         {
           nom: 'Le vieux puits de l’Oseraie',
           texte: 'Margelle de pierre, linteau massif, maison à colombages derrière la haie : le **puits** du parc de l’Oseraie. Les vieilles maçonneries creusées par le temps abritent des colonies de guêpes qu’un promeneur ne soupçonne pas.',
-          photo: { src: '/villes/les-mureaux/oseraie-puits.jpg', alt: 'Un ancien puits de pierre dans le parc de l’Oseraie aux Mureaux, avec une maison à colombages derrière la haie', legende: 'Le **vieux puits** du parc.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Parc_de_l%27Oseraie_5.JPG' },
+          photo: { src: '/villes/les-mureaux/oseraie-allee.jpg', alt: 'Un ancien puits de pierre dans le parc de l’Oseraie aux Mureaux, avec une maison à colombages derrière la haie', legende: 'Le **vieux puits** du parc.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Parc_de_l%27Oseraie_6.JPG' },
         },
         {
           nom: 'Les murs anciens de l’Oseraie',
           texte: 'Vasque de pierre, pans de mur en moellons, allée qui tourne sous les arbres : un coin des **murs anciens** du parc. Chaque joint dégradé peut devenir l’entrée d’un nid de guêpes logé dans la maçonnerie.',
-          photo: { src: '/villes/les-mureaux/oseraie-mur.jpg', alt: 'Une vasque de pierre et des pans de mur en moellons au bord d’une allée du parc de l’Oseraie', legende: 'Les **murs anciens** et la vasque du parc.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Parc_de_l%27Oseraie_2.JPG' },
+          photo: { src: '/villes/les-mureaux/oseraie-bassin.jpg', alt: 'Une vasque de pierre et des pans de mur en moellons au bord d’une allée du parc de l’Oseraie', legende: 'Les **murs anciens** et la vasque du parc.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Parc_de_l%27Oseraie_3.JPG' },
         },
         {
           nom: 'Les allées fleuries de l’Oseraie',
-          texte: 'Marronniers en fleurs, pelouse tondue, jeunes arbres alignés : les **allées** du parc, aménagé en **1874**. Les fleurs du printemps nourrissent les reines fondatrices ; les fruits mûrs de la fin d’été attirent les ouvrières.',
-          photo: { src: '/villes/les-mureaux/oseraie-allee.jpg', alt: 'Une allée du parc de l’Oseraie bordée de marronniers en fleurs roses et de pelouses', legende: 'Les **allées fleuries** du parc de l’Oseraie.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Parc_de_l%27Oseraie_6.JPG' },
+          texte: 'Massif d’arbustes en fleurs, pelouse, allée claire au pied de la maison : les **allées** du parc, aménagé en **1874**. Les fleurs du printemps nourrissent les reines fondatrices ; les fruits mûrs de la fin d’été attirent les ouvrières.',
+          photo: { src: '/villes/les-mureaux/oseraie-mur.jpg', alt: 'La maison du parc de l’Oseraie derrière un massif d’arbustes en fleurs roses et blanches, une pelouse et une allée claire', legende: 'Les **allées fleuries** du parc de l’Oseraie.', credit: 'PHILDIC', licence: 'Domaine public', page: W + 'Parc_de_l%27Oseraie_2.JPG' },
         },
         {
           nom: 'Le chemin le long de l’Oseraie',

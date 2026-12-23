@@ -71,7 +71,7 @@ const fiche: RefontePun = {
       {
         nom: 'La colline de la Revanche et ses sentiers',
         texte: 'La **colline de la Revanche** est une butte artificielle dont une partie se trouve sur la commune. En mai et en juin, un chêne dont l’écorce se couvre d’une nappe soyeuse se contourne, et l’on prévient la mairie. Une fois arrachées par le vent, leurs soies peuvent parcourir plusieurs dizaines à centaines de mètres, rappelle Wikipédia.',
-        photo: photoVille('trappes', 'vue-revanche.jpg', 'Un sentier de terre entre des arbustes d’automne sur la colline de la Revanche, la plaine de Trappes au loin', 'Un **sentier de la colline de la Revanche** : en promenade, un arbre au tronc tapissé de soie se contourne largement.', 'Colette PARENT', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Revanche_240731859_3135997993343227_1111357549638551526_n.jpg'),
+        photo: photoVille('trappes', 'vue-colline.jpg', 'Un sentier de terre entre des arbustes d’automne sur la colline de la Revanche, la plaine de Trappes au loin', 'Un **sentier de la colline de la Revanche** : en promenade, un arbre au tronc tapissé de soie se contourne largement.', 'Rémih', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Trappes_%40_Colline_d%27%C3%89lancourt.jpg'),
       },
     ],
   },
