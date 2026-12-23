@@ -53,13 +53,16 @@ import v_paris_8 from './paris-8'
 import v_paris_9 from './paris-9'
 import v_perigny from './perigny'
 import v_rungis from './rungis'
+import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_santeny from './santeny'
+import v_sartrouville from './sartrouville'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_valenton from './valenton'
+import v_versailles from './versailles'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
@@ -122,13 +125,16 @@ export const VILLES_REFONTE_CAFARDS: Record<string, RefontePun> = {
   'paris-9': v_paris_9,
   'perigny': v_perigny,
   'rungis': v_rungis,
+  'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
   'santeny': v_santeny,
+  'sartrouville': v_sartrouville,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
   'valenton': v_valenton,
+  'versailles': v_versailles,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
