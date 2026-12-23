@@ -2,6 +2,7 @@
 import type { RefontePun } from '@/lib/refonte-punaises'
 import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
+import v_antony from './antony'
 import v_arcueil from './arcueil'
 import v_asnieres_sur_seine from './asnieres-sur-seine'
 import v_aulnay_sous_bois from './aulnay-sous-bois'
@@ -20,6 +21,7 @@ import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_clamart from './clamart'
 import v_clichy from './clichy'
 import v_colombes from './colombes'
 import v_combs_la_ville from './combs-la-ville'
@@ -32,6 +34,7 @@ import v_epinay_sur_seine from './epinay-sur-seine'
 import v_evry_courcouronnes from './evry-courcouronnes'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
+import v_gennevilliers from './gennevilliers'
 import v_gentilly from './gentilly'
 import v_houilles from './houilles'
 import v_issy_les_moulineaux from './issy-les-moulineaux'
@@ -57,6 +60,7 @@ import v_melun from './melun'
 import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_montreuil from './montreuil'
 import v_nanterre from './nanterre'
+import v_neuilly_sur_seine from './neuilly-sur-seine'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
@@ -93,6 +97,7 @@ import v_vitry_sur_seine from './vitry-sur-seine'
 export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'ablon-sur-seine': v_ablon_sur_seine,
   'alfortville': v_alfortville,
+  'antony': v_antony,
   'arcueil': v_arcueil,
   'asnieres-sur-seine': v_asnieres_sur_seine,
   'aulnay-sous-bois': v_aulnay_sous_bois,
@@ -111,6 +116,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'clamart': v_clamart,
   'clichy': v_clichy,
   'colombes': v_colombes,
   'combs-la-ville': v_combs_la_ville,
@@ -123,6 +129,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'evry-courcouronnes': v_evry_courcouronnes,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
+  'gennevilliers': v_gennevilliers,
   'gentilly': v_gentilly,
   'houilles': v_houilles,
   'issy-les-moulineaux': v_issy_les_moulineaux,
@@ -148,6 +155,7 @@ export const VILLES_REFONTE_FOURMIS: Record<string, RefontePun> = {
   'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'montreuil': v_montreuil,
   'nanterre': v_nanterre,
+  'neuilly-sur-seine': v_neuilly_sur_seine,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'orly': v_orly,
