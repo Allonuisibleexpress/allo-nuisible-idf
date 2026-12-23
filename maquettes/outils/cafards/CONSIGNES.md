@@ -119,3 +119,4 @@ Il doit afficher « syntaxe OK ». Aucune chaîne entre apostrophes droites ne d
 - Tout script temporaire porte le slug d'une de tes villes dans son nom, et reste dans le dossier temporaire.
 - Compte rendu : 6 lignes au plus.
 - **Bâti d'un lieu précis** : n'affirme rien qui ne soit ni dans le dossier ni dans l'Insee, même plausible (entresol, atelier redécoupé, cave commune…). Écris-le comme une vérification (« nous regardons si… », « quand une cuisine a été déplacée… »), légendes de photos comprises.
+- N'écris pas non plus que l'entreprise **ne fait pas** telle prestation (plaisance, véhicules, cliniques…) : on n'en parle simplement pas.
