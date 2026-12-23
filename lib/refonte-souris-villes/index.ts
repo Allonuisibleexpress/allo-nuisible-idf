@@ -7,9 +7,12 @@ import v_athis_mons from './athis-mons'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_bry_sur_marne from './bry-sur-marne'
+import v_bussy_saint_georges from './bussy-saint-georges'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
+import v_champs_sur_marne from './champs-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
+import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
@@ -75,9 +78,12 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'bry-sur-marne': v_bry_sur_marne,
+  'bussy-saint-georges': v_bussy_saint_georges,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
+  'champs-sur-marne': v_champs_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
+  'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
