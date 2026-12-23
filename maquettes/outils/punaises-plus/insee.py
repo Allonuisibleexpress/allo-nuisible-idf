@@ -29,28 +29,30 @@ def lire(f):
     x = open(f, encoding='utf-8').read() if os.path.exists(f) else ''
     if '<table' not in x: return None
     i = x.rfind('POP T1 -', 0, x.find('<table')); return {k: tab(x[max(0, i):], n) for k, n in TABS.items()}
-def complet(d):  # l'Insee sert parfois une page avec des cases vides ou « nd » : on la refuse
-    if not d or any(not v for v in d.values()): return False
+PETITES = {'92047'}  # Marnes-la-Coquette : l'Insee ne publie pas le tableau des ménages (moins de 2 000 habitants)
+def complet(d, code=''):  # l'Insee sert parfois une page avec des cases vides ou « nd » : on la refuse
+    if not d or any(not v for k, v in d.items() if not (k == 'menages' and code in PETITES)): return False
     m = {'categories': 5, 'types': 5, 'pieces': 7, 'construction': 7, 'emmenagement': 7, 'statut': 7, 'menages': 11, 'hotels': 8, 'population': 9}
+    if code in PETITES: m.pop('menages')
     if any(len(d[k]) < n for k, n in m.items()): return False
     return not any(c in ('nd', '') for k in m if k != 'statut' for l in d[k] for c in l) and not any(c in ('nd', '') for l in d['statut'][1:] for c in l)
 def dl(s):
     f = C + K[s] + '.html'
-    if complet(lire(f)): return
-    for k in range(5):
+    if complet(lire(f), K[s]): return
+    for k in range(40):
         if time.time() - T0 > MAX: return
         try:
             b = urllib.request.urlopen(urllib.request.Request('https://www.insee.fr/fr/statistiques/2011101?geo=' + ('' if K[s].startswith('DEP') else 'COM-') + K[s], headers={'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'fr'}), timeout=30).read()
             if len(b) > 200000:
                 open(f + '.tmp', 'wb').write(b)
-                if complet(lire(f + '.tmp')): os.replace(f + '.tmp', f); return
+                if complet(lire(f + '.tmp'), K[s]): os.replace(f + '.tmp', f); return
         except Exception: pass
-        time.sleep(2)
+        time.sleep(20)
 L = ['dep-' + d for d in DEPS] + [s for s in slugs if s in K]
 with ThreadPoolExecutor(4) as e: list(e.map(dl, L))
 D = {}
 for s in L:
     d = lire(C + K[s] + '.html')
-    if complet(d): D[s] = {'code': K[s], **d}
+    if complet(d, K[s]): D[s] = {'code': K[s], **d}
 json.dump(D, open(H + '/insee.json', 'w'), ensure_ascii=False)
 print(len(D), '/', len(L), 'fiches complètes ; manquent :', [s for s in L if s not in D])

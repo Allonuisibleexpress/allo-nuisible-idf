@@ -106,3 +106,5 @@ Compte rendu en 5 lignes au plus : villes, mots, recopie, doute éventuel.
 - Si infos.py signale une fiche Insee absente : ne rédige pas cette ville, signale-la.
 - Les fichiers déjà écrits dans lib/punaises-plus sont des exemples de niveau, jamais une source de phrases.
 - Un exemple inventé doit se lire comme un exemple : « exemple type », « situation type » ou « imaginons » dans le titre ou l'introduction du bloc. Jamais présenté comme un vrai client ni un vrai dossier (« journal d'un traitement », « l'histoire de… »).
+- Prestations : n'attribue à l'entreprise que ce qui figure dans ces consignes ou sur la page (logements, hôtels, bureaux, foyers). Pas de traitement de bateau, de caravane, de camping-car, de véhicule ni d'établissement de soins : au plus un conseil de contrôle au lecteur.
+- Vise 3 300 mots : 3 200 est un minimum, pas une cible.
