@@ -25,11 +25,13 @@ import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
+import v_les_mureaux from './les-mureaux'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
@@ -46,6 +48,7 @@ import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
+import v_trappes from './trappes'
 import v_valenton from './valenton'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
@@ -81,11 +84,13 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
+  'les-mureaux': v_les_mureaux,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
   'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
+  'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'orly': v_orly,
@@ -102,6 +107,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'sartrouville': v_sartrouville,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
+  'trappes': v_trappes,
   'valenton': v_valenton,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
