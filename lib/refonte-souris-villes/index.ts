@@ -21,6 +21,7 @@ import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_corbeil_essonnes from './corbeil-essonnes'
 import v_creteil from './creteil'
 import v_dammarie_les_lys from './dammarie-les-lys'
+import v_evry_courcouronnes from './evry-courcouronnes'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
@@ -39,6 +40,7 @@ import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_massy from './massy'
 import v_meaux from './meaux'
 import v_melun from './melun'
 import v_montigny_le_bretonneux from './montigny-le-bretonneux'
@@ -46,6 +48,7 @@ import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_palaiseau from './palaiseau'
 import v_paris_12 from './paris-12'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
@@ -56,6 +59,7 @@ import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
+import v_sainte_genevieve_des_bois from './sainte-genevieve-des-bois'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
 import v_savigny_le_temple from './savigny-le-temple'
@@ -98,6 +102,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'corbeil-essonnes': v_corbeil_essonnes,
   'creteil': v_creteil,
   'dammarie-les-lys': v_dammarie_les_lys,
+  'evry-courcouronnes': v_evry_courcouronnes,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gentilly': v_gentilly,
@@ -116,6 +121,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'mandres-les-roses': v_mandres_les_roses,
   'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
+  'massy': v_massy,
   'meaux': v_meaux,
   'melun': v_melun,
   'montigny-le-bretonneux': v_montigny_le_bretonneux,
@@ -123,6 +129,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'noiseau': v_noiseau,
   'orly': v_orly,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'palaiseau': v_palaiseau,
   'paris-12': v_paris_12,
   'perigny': v_perigny,
   'poissy': v_poissy,
@@ -133,6 +140,7 @@ export const VILLES_REFONTE_SOURIS: Record<string, RefontePun> = {
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
+  'sainte-genevieve-des-bois': v_sainte_genevieve_des_bois,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
   'savigny-le-temple': v_savigny_le_temple,
