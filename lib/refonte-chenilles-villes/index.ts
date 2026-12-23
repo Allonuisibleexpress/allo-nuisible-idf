@@ -8,6 +8,7 @@ import v_champigny_sur_marne from './champigny-sur-marne'
 import v_champs_sur_marne from './champs-sur-marne'
 import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
+import v_combs_la_ville from './combs-la-ville'
 import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_evry_courcouronnes from './evry-courcouronnes'
 import v_houilles from './houilles'
@@ -22,6 +23,7 @@ import v_mandres_les_roses from './mandres-les-roses'
 import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_massy from './massy'
+import v_meaux from './meaux'
 import v_meudon from './meudon'
 import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_neuilly_sur_seine from './neuilly-sur-seine'
@@ -43,6 +45,7 @@ import v_sucy_en_brie from './sucy-en-brie'
 import v_trappes from './trappes'
 import v_versailles from './versailles'
 import v_villecresnes from './villecresnes'
+import v_villeparisis from './villeparisis'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_viry_chatillon from './viry-chatillon'
@@ -56,6 +59,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'champs-sur-marne': v_champs_sur_marne,
   'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
+  'combs-la-ville': v_combs_la_ville,
   'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'evry-courcouronnes': v_evry_courcouronnes,
   'houilles': v_houilles,
@@ -70,6 +74,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
   'massy': v_massy,
+  'meaux': v_meaux,
   'meudon': v_meudon,
   'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'neuilly-sur-seine': v_neuilly_sur_seine,
@@ -91,6 +96,7 @@ export const VILLES_REFONTE_CHENILLES: Record<string, RefontePun> = {
   'trappes': v_trappes,
   'versailles': v_versailles,
   'villecresnes': v_villecresnes,
+  'villeparisis': v_villeparisis,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'viry-chatillon': v_viry_chatillon,
