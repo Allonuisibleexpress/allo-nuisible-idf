@@ -19,6 +19,7 @@ export const GUIDES_PUNAISES: Record<string, string> = {
   'vapeur-seche-punaises-de-lit': 'Vapeur sèche : efficacité et limites',
   'insecticide-punaises-de-lit': 'Insecticide : le traitement choc',
   'punaises-de-lit-airbnb-location-courte-duree': 'Airbnb : traiter en urgence et relouer vite',
+  'punaises-de-lit-airbnb-que-faire-voyageur': 'Punaises de lit dans un Airbnb : que faire quand on est voyageur',
   'terre-de-diatomee-punaises-de-lit': 'Terre de diatomée : efficace ou piège ?',
 }
 

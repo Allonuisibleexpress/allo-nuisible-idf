@@ -48,6 +48,7 @@ const SUJETS: { re: RegExp; fam: string[]; href: string; label: string }[] = [
   { re: /berges?|marne|seine|canal|égouts?|canalisations?/, fam: ['/deratisation'], href: '/blog/rat-mode-de-vie', label: 'Le mode de vie du rat' },
   { re: /mort-aux-rats|raticide|poison/, fam: RONGEURS, href: '/blog/deratisation-sans-mort-aux-rats', label: 'Dératisation sans mort-aux-rats' },
   { re: /piqûres?|piqures?|boutons?|démange/, fam: ['/punaises-de-lit'], href: '/blog/piqures-de-punaises-de-lit', label: 'Piqûres de punaises de lit en photos' },
+  { re: /(rentr|retour|revien|rapport|ramen)[^?]*(voyage|vacances|séjour)|hébergement de vacances|location de vacances/, fam: ['/punaises-de-lit'], href: '/blog/punaises-de-lit-airbnb-que-faire-voyageur', label: 'Punaises de lit dans un Airbnb : que faire en 10 étapes' },
   { re: /vêtements?|linge|valises?|bagages?/, fam: ['/punaises-de-lit'], href: '/blog/traiter-vetements-punaises-de-lit', label: 'Traiter ses vêtements contre les punaises' },
   { re: /courte durée|airbnb|location|\bloue\b/, fam: ['/punaises-de-lit'], href: '/blog/punaises-de-lit-airbnb-location-courte-duree', label: 'Punaises de lit en location courte durée' },
   { re: /courte durée|airbnb|location|\bloue\b|gîte/, fam: ['/souris'], href: '/blog/souris-airbnb-saint-maur-des-fosses', label: 'Souris dans un Airbnb : notre intervention' },

@@ -156,7 +156,7 @@ export const DOSSIERS_PUNAISES: Record<string, BlocDossier[]> = {
     { t: 'ul', items: [
       "**Particuliers** : appartement ou maison, 2 passages inclus, dès 290 € TTC.",
       "**Copropriétés et bailleurs** : inspection des logements voisins, traitement coordonné, attestations.",
-      "**Hôtels, résidences, locations courte durée** : interventions discrètes, chambre par chambre. Voir [Airbnb et location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree).",
+      "**Hôtels, résidences, locations courte durée** : interventions discrètes, chambre par chambre. Voir [Airbnb et location courte durée](/blog/punaises-de-lit-airbnb-location-courte-duree), et côté voyageur [que faire en cas de punaises dans un Airbnb](/blog/punaises-de-lit-airbnb-que-faire-voyageur).",
       "**Crèches, écoles, foyers** : traitement sans insecticide possible, hors présence du public.",
     ] },
     ...PRIX('dans le Val-de-Marne'),
