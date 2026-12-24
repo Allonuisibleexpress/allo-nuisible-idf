@@ -11302,7 +11302,7 @@ export const ARTICLES: Article[] = [
     date: '2026-10-31',
     category: 'Punaises de lit',
     readMin: 28,
-    tldr: "En location courte durée, chaque nuit bloquée coûte des réservations. Contre les punaises de lit, nous utilisons un protocole mixte : cryogénie et vapeur sèche pour traiter la literie et les textiles sans produit, complétées par une légère barrière insecticide ciblée, appliquée seulement sur les zones de passage. Ce n'est pas un traitement chimique complet, mais cette barrière garde une action rémanente contre les punaises qui éclosent après le passage. Elle est renouvelée lors du deuxième passage. Le logement est relouable rapidement, après le court temps de séchage indiqué par le technicien.",
+    tldr: "Un voyageur signale des punaises de lit dans votre Airbnb : répondez-lui par écrit dans l'heure, bloquez le calendrier, emballez le linge sur place et ne pulvérisez rien. Faites ensuite intervenir une entreprise spécialisée : cryogénie et vapeur sèche sur la literie et les textiles, puis légère barrière insecticide ciblée sur les zones de passage, renouvelée au deuxième passage. Le logement est relouable après le court temps de séchage indiqué par le technicien, si le contrôle ne montre plus de signe. Les règles d'Airbnb exigent un logement exempt de nuisibles et la plateforme peut demander la preuve que le problème est résolu : gardez photos et facture. Sa garantie dommages des hôtes exclut les dégâts causés par les insectes. Chez Allo Nuisible IDF : à partir de 290 € TTC pour un studio, 2 passages inclus, garantie 1 an.",
     service: { href: '/services/punaises-de-lit', label: 'Traitement des punaises de lit en Île-de-France' },
     photos: ['litCryo', 'creteilLattes1', 'litEnfant'],
     blocks: [

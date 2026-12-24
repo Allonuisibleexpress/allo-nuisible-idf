@@ -315,6 +315,7 @@ function dossierPunaises() {
     `#### Cryogénie : questions fréquentes`, CRYO_FAQ.map((f) => `- ${f.q} ${f.a}`).join('\n'),
     art('cryogenie-punaises-de-lit'), art('vapeur-seche-punaises-de-lit'), art('punaises-de-lit-sans-insecticide'), art('insecticide-punaises-de-lit'),
     art('detection-canine-punaises-de-lit'), art('traiter-vetements-punaises-de-lit'), art('terre-de-diatomee-punaises-de-lit'), art('acariens-ou-punaises-de-lit'),
+    art('punaises-de-lit-airbnb-que-faire-voyageur'), art('punaises-de-lit-airbnb-location-courte-duree'),
   ].filter(Boolean).map(n2).join('\n\n')
 }
 
