@@ -3,6 +3,7 @@ import type { RefontePun } from '@/lib/refonte-punaises'
 import v_ablon_sur_seine from './ablon-sur-seine'
 import v_alfortville from './alfortville'
 import v_arcueil from './arcueil'
+import v_athis_mons from './athis-mons'
 import v_boissy_saint_leger from './boissy-saint-leger'
 import v_bonneuil_sur_marne from './bonneuil-sur-marne'
 import v_bry_sur_marne from './bry-sur-marne'
@@ -40,6 +41,7 @@ import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_palaiseau from './palaiseau'
 import v_paris_10 from './paris-10'
 import v_paris_11 from './paris-11'
 import v_paris_12 from './paris-12'
@@ -57,6 +59,7 @@ import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
+import v_savigny_sur_orge from './savigny-sur-orge'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_valenton from './valenton'
@@ -67,12 +70,14 @@ import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
+import v_viry_chatillon from './viry-chatillon'
 import v_vitry_sur_seine from './vitry-sur-seine'
 
 export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'ablon-sur-seine': v_ablon_sur_seine,
   'alfortville': v_alfortville,
   'arcueil': v_arcueil,
+  'athis-mons': v_athis_mons,
   'boissy-saint-leger': v_boissy_saint_leger,
   'bonneuil-sur-marne': v_bonneuil_sur_marne,
   'bry-sur-marne': v_bry_sur_marne,
@@ -110,6 +115,7 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'noiseau': v_noiseau,
   'orly': v_orly,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'palaiseau': v_palaiseau,
   'paris-10': v_paris_10,
   'paris-11': v_paris_11,
   'paris-12': v_paris_12,
@@ -127,6 +133,7 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'saint-maurice': v_saint_maurice,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
+  'savigny-sur-orge': v_savigny_sur_orge,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
   'valenton': v_valenton,
@@ -137,5 +144,6 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
+  'viry-chatillon': v_viry_chatillon,
   'vitry-sur-seine': v_vitry_sur_seine,
 }
