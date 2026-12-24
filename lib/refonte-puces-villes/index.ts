@@ -48,6 +48,11 @@ import v_paris_12 from './paris-12'
 import v_paris_13 from './paris-13'
 import v_paris_14 from './paris-14'
 import v_paris_15 from './paris-15'
+import v_paris_16 from './paris-16'
+import v_paris_17 from './paris-17'
+import v_paris_18 from './paris-18'
+import v_paris_19 from './paris-19'
+import v_paris_20 from './paris-20'
 import v_paris_5 from './paris-5'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
@@ -122,6 +127,11 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'paris-13': v_paris_13,
   'paris-14': v_paris_14,
   'paris-15': v_paris_15,
+  'paris-16': v_paris_16,
+  'paris-17': v_paris_17,
+  'paris-18': v_paris_18,
+  'paris-19': v_paris_19,
+  'paris-20': v_paris_20,
   'paris-5': v_paris_5,
   'perigny': v_perigny,
   'poissy': v_poissy,
