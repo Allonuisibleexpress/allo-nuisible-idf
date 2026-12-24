@@ -13,6 +13,7 @@ import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_conflans_sainte_honorine from './conflans-sainte-honorine'
 import v_corbeil_essonnes from './corbeil-essonnes'
 import v_creteil from './creteil'
 import v_evry_courcouronnes from './evry-courcouronnes'
@@ -26,9 +27,11 @@ import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
+import v_les_mureaux from './les-mureaux'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
+import v_mantes_la_jolie from './mantes-la-jolie'
 import v_marolles_en_brie from './marolles-en-brie'
 import v_massy from './massy'
 import v_meaux from './meaux'
@@ -37,10 +40,15 @@ import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_paris_10 from './paris-10'
 import v_paris_11 from './paris-11'
 import v_paris_12 from './paris-12'
+import v_paris_13 from './paris-13'
+import v_paris_14 from './paris-14'
 import v_paris_15 from './paris-15'
+import v_paris_5 from './paris-5'
 import v_perigny from './perigny'
+import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
 import v_rungis from './rungis'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
@@ -75,6 +83,7 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'conflans-sainte-honorine': v_conflans_sainte_honorine,
   'corbeil-essonnes': v_corbeil_essonnes,
   'creteil': v_creteil,
   'evry-courcouronnes': v_evry_courcouronnes,
@@ -88,9 +97,11 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
+  'les-mureaux': v_les_mureaux,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
+  'mantes-la-jolie': v_mantes_la_jolie,
   'marolles-en-brie': v_marolles_en_brie,
   'massy': v_massy,
   'meaux': v_meaux,
@@ -99,10 +110,15 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'noiseau': v_noiseau,
   'orly': v_orly,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'paris-10': v_paris_10,
   'paris-11': v_paris_11,
   'paris-12': v_paris_12,
+  'paris-13': v_paris_13,
+  'paris-14': v_paris_14,
   'paris-15': v_paris_15,
+  'paris-5': v_paris_5,
   'perigny': v_perigny,
+  'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
   'rungis': v_rungis,
   'saint-germain-en-laye': v_saint_germain_en_laye,
