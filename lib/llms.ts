@@ -212,7 +212,9 @@ function faqServices() {
 function faqComplete() {
   const gen = FAQ_GENERALE.map((r) => `### ${r.titre}\n\n${r.items.map((f) => `- ${f.q} ${f.a}`).join('\n')}`)
   const serv = faqServices().map(({ slug, tout }) => `### ${NOMS_FAQ_SERVICES[slug]} (${U}/services/${slug})\n\n${tout.map((f) => `- ${f.q} ${f.a}`).join('\n')}`)
-  return n2(`## Toutes les questions fréquentes du site\n\nRéponses publiées sur la [FAQ](${U}/faq) et sur chaque page service, reprises à l'identique.\n\n${[...gen, ...serv].join('\n\n')}`)
+  // 24/12/2026 : « En bref » et FAQ de la page prix punaises de lit
+  const prix = PAGES_PRIX.filter((x) => x.slug === 'punaises-de-lit').map((x) => `### Prix ${x.nom} (${U}/tarifs/${x.slug})\n\n${[...x.enBref.map((e) => `- ${e.q} ${e.r}`), ...x.faq.map((f) => `- ${f.q} ${f.a}`)].join('\n')}`)
+  return n2(`## Toutes les questions fréquentes du site\n\nRéponses publiées sur la [FAQ](${U}/faq) et sur chaque page service et sur la page prix des punaises de lit, reprises à l'identique.\n\n${[...gen, ...serv, ...prix].join('\n\n')}`)
 }
 export const nbQuestions = () => FAQ_GENERALE.reduce((n, r) => n + r.items.length, 0) + faqServices().reduce((n, s) => n + s.tout.length, 0)
 
