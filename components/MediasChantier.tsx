@@ -53,7 +53,7 @@ export default function MediasChantier({
             <figure key={cle} style={{ margin: 0 }}>
               <a href={p.src} target="_blank" rel="noopener" style={{ display: 'block', ...tuile }}>
                 <NextImage src={p.src} alt={p.alt} fill sizes="(max-width: 768px) 33vw, 250px" style={{ objectFit: 'cover', objectPosition: (PHOTOS_CHANTIERS[cle] as PhotoChantier).cadrage }} />
-                <Filigrane />
+                {!(p as PhotoChantier).banniere && <Filigrane />}
               </a>
               {legendes && <figcaption style={legende}>{p.legende}</figcaption>}
             </figure>

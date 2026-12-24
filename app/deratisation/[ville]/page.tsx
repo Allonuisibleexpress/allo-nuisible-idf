@@ -53,7 +53,7 @@ import { existePage, depDeCode } from '@/lib/villes-famille'
 import DossierLocal from '@/components/DossierLocal'
 import { DOSSIERS_DERATISATION } from '@/lib/dossiers-deratisation'
 import VignettesChantier from '@/components/VignettesChantier'
-import { CHANTIER_DIOGENE, CHANTIER_SOURIS_PARIS_11 } from '@/lib/photos-chantiers'
+import { CHANTIER_DIOGENE, CHANTIER_RAT_PARIS_16, CHANTIER_SOURIS_PARIS_11, PHOTOS_CHANTIERS } from '@/lib/photos-chantiers'
 import { refonteDerat } from '@/lib/refonte-deratisation'
 import { blocsDerat } from '@/lib/blocs-deratisation'
 import { DeratPourquoi, DeratSaisons, DeratErreurs, DeratApres } from '@/components/DeratBlocsPlus'
@@ -180,6 +180,13 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
         publisher: { '@id': 'https://allonuisibleidf.fr/#entreprise' },
         about: { '@type': 'Thing', name: 'Dératisation' },
       },
+      ...(v.slug === CHANTIER_RAT_PARIS_16.ville ? CHANTIER_RAT_PARIS_16.photos.map((k) => ({
+        '@type': 'ImageObject',
+        contentUrl: `${SITE_URL}${PHOTOS_CHANTIERS[k].src}`,
+        name: PHOTOS_CHANTIERS[k].alt,
+        caption: PHOTOS_CHANTIERS[k].legende,
+        creditText: 'Allo Nuisible IDF',
+      })) : []),
       {
         '@type': 'FAQPage',
         mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: brut(f.a) } })),
@@ -227,6 +234,22 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             </p>
           </div>
         </section>
+
+        {/* 24/12/2026 : maison dératisée à Paris 16e, rongeurs morts récupérés au deuxième passage */}
+        {v.slug === CHANTIER_RAT_PARIS_16.ville && (
+          <section id="chantier-paris-16" className="py-12 md:py-16 px-4 scroll-mt-20" style={{ background: '#0d0d0d' }}>
+            <div className="max-w-3xl mx-auto text-center">
+              <p className="text-xs font-bold uppercase tracking-widest mb-3" style={{ color: '#F0562A' }}>
+                Intervention du <time dateTime={CHANTIER_RAT_PARIS_16.date}>15 décembre 2026</time>
+              </p>
+              <h2 className="text-2xl md:text-3xl font-black text-white mb-4">Rats dans une maison à Paris 16e : les rongeurs morts récupérés au deuxième passage</h2>
+              <p className="text-white/75 leading-relaxed mb-8">
+                Nous avons <strong className="text-white">dératisé une maison dans le 16e arrondissement de Paris</strong>. Ces photos ont été prises lors de notre <strong className="text-white">deuxième passage</strong> : notre équipe est revenue sur place pour <strong className="text-white">récupérer les rongeurs morts</strong> après le traitement.
+              </p>
+              <MediasChantier photos={CHANTIER_RAT_PARIS_16.photos} titre="" />
+            </div>
+          </section>
+        )}
 
         {/* Vidéos du chantier, juste sous « En bref » (19/11/2026) */}
         {v.slug === CHANTIER_DIOGENE.ville && (

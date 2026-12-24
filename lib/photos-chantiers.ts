@@ -7,6 +7,7 @@ export interface PhotoChantier {
   alt: string
   legende: string
   cadrage?: string // object-position quand la photo est recadrée en vignette
+  banniere?: boolean // bannière « Allo Nuisible IDF » déjà incrustée : pas de second logo par-dessus
 }
 
 export const PHOTOS_CHANTIERS = {
@@ -90,6 +91,19 @@ export const PHOTOS_CHANTIERS = {
     src: '/chantiers/rat-capture-technicien.jpg',
     alt: 'Technicien en combinaison et masque à cartouches tenant un rat mort dans un logement très encombré',
     legende: 'Rat ramassé après la dératisation d’un logement très encombré',
+  },
+  // 24/12/2026 : dératisation d'une maison à Paris 16e, rongeurs morts récupérés au deuxième passage (bannière et date incrustées)
+  ratMaison16a: {
+    src: '/chantiers/rat-mort-deratisation-maison-paris-16-1.jpg',
+    alt: 'Rat mort tenu par la queue avec un gant, après la dératisation d’une maison à Paris 16e',
+    legende: 'Rat mort ramassé au deuxième passage, dans une maison à Paris 16e (15 décembre 2026)',
+    banniere: true,
+  },
+  ratMaison16b: {
+    src: '/chantiers/rat-mort-deratisation-maison-paris-16-2.jpg',
+    alt: 'Technicien ganté tenant un rat mort devant une maison à Paris 16e, lors du deuxième passage de dératisation',
+    legende: 'Le technicien récupère le rongeur devant la maison, à Paris 16e (15 décembre 2026)',
+    banniere: true,
   },
   ratPiege: {
     src: '/chantiers/rat-piege-mecanique.jpg',
@@ -285,9 +299,16 @@ export const CHANTIER_DIOGENE = {
   ],
 }
 
+// 24/12/2026 : maison dératisée à Paris 16e, rongeurs morts récupérés au deuxième passage (page dératisation Paris 16e)
+export const CHANTIER_RAT_PARIS_16 = {
+  ville: 'paris-16',
+  date: '2026-12-15',
+  photos: ['ratMaison16a', 'ratMaison16b'] as PhotoKey[],
+}
+
 // Médias de dératisation affichés sur toutes les pages dératisation (miniatures en haut, galerie au milieu).
 export const MEDIAS_DERATISATION = {
-  photos: ['ratDiogene', 'trouRat1', 'ratPiege', 'ratPlaque', 'rongeursGlu'] as PhotoKey[],
+  photos: ['ratDiogene', 'trouRat1', 'ratPiege', 'ratPlaque', 'rongeursGlu', 'ratMaison16a'] as PhotoKey[],
   videos: CHANTIER_DIOGENE.videos,
 }
 
