@@ -122,6 +122,8 @@ for fb in ['app/blog/articles.ts', 'app/blog/articles-insectes-araignees.ts']:
                 # article qui contient la ligne n (le slug est à la 2e ligne de l'objet)
                 avant = [s for (k, s) in debuts if k - 1 <= n]
                 if avant: blog[avant[-1]] = d
+# 24/12/2026 : page prix punaises, contenu propre dans ses fichiers (le modèle commun aux 11 pages prix ne suffit pas)
+maj['/tarifs/punaises-de-lit'] = max(d for d in [maj.get('/tarifs/punaises-de-lit')] + [derniere(f'lib/prix-nuisibles/{x}.ts') for x in ('punaises', 'punaises-plus')] if d)
 json.dump({'pub': pub, 'maj': maj, 'blog': blog}, open('lib/dates-pages.json', 'w'), ensure_ascii=False, indent=0, sort_keys=True)
 manq = [u for u in urls if (not u.startswith('/blog/') or os.path.exists('app' + u + '/page.tsx')) and u not in pub]
 os.makedirs('/private/tmp/claude-501/s/164254526589/scratchpad/eeat', exist_ok=True); json.dump(sans, open('/private/tmp/claude-501/s/164254526589/scratchpad/eeat/sans.json', 'w')); print('repli sur la date du fichier :', len(sans))
