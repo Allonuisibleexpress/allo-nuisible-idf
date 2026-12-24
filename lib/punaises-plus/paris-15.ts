@@ -1,7 +1,7 @@
 import type { PunPlus } from './type'
 
 const plus: PunPlus = {
-  maj: '2026-12-23',
+  maj: '2026-12-24',
   code: '75115',
   signes: {
     titre: 'Punaises de lit à Paris 15e : l’enquête commence par six petites pièces à conviction',

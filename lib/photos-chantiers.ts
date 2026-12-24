@@ -375,6 +375,11 @@ export const CHANTIERS_PUNAISES_VILLE: Record<string, { titre: string; photos?: 
     titre: 'Énorme infestation de punaises de lit à Paris 16e : la vidéo choc, punaises vivantes en gros plan du matelas au sommier',
     video: { src: '/chantiers/punaises-de-lit-paris-16-gros-plan-video.mp4', legende: 'Paris 16e (75016) : énorme infestation de punaises de lit. Punaises vivantes et gorgées de sang filmées en gros plan sur le matelas, puis traitement du matelas et du sommier, à Paris 16e.', banniere: true, apercu: 27.2 },
   },
+  // 24/12/2026 : nébulisation préventive avant l'emménagement d'un client à Paris 15e
+  'paris-15': {
+    titre: 'Notre chantier à Paris 15e : un appartement vide traité avant l’emménagement',
+    video: { src: '/chantiers/nebulisation-punaises-de-lit-appartement-vide-paris-15-video.mp4', legende: 'Paris 15e : nébulisation préventive contre les punaises de lit, dans un appartement vide, avant l’emménagement du client', banniere: true },
+  },
   'paris-12': {
     titre: 'Notre chantier à Paris 12e : le résultat du premier passage',
     video: { src: '/chantiers/punaises-paris-12-infestation-video.mp4', legende: 'Punaises mortes au sol : résultat du premier passage, avant le deuxième (Paris 12e)', banniere: true },
