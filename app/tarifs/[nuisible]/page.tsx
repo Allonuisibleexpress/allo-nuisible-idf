@@ -54,7 +54,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
   const url = `${SITE_URL}/tarifs/${p.slug}`
   const prixNum = parseFloat(p.prixDes)
   const jsonLd = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'WebPage', '@id': `${url}#page`, url, name: p.titreSeo, inLanguage: 'fr-FR', author: { '@id': GERANT['@id'] }, about: { '@id': `${url}#service` } },
+    { '@type': 'WebPage', '@id': `${url}#page`, url, name: p.titreSeo, inLanguage: 'fr-FR', ...(p.slug === 'punaises-de-lit' ? { abstract: p.enBref.map((e) => `${e.q} ${e.r}`).join(' ') } : {}), author: { '@id': GERANT['@id'] }, about: { '@id': `${url}#service` } },
     { '@type': 'Service', '@id': `${url}#service`, name: p.h1, provider: { '@id': `${SITE_URL}/#entreprise` }, areaServed: { '@type': 'AdministrativeArea', name: 'Île-de-France' },
       offers: { '@type': 'Offer', priceCurrency: 'EUR', price: prixNum, priceSpecification: { '@type': 'PriceSpecification', minPrice: prixNum, priceCurrency: 'EUR', valueAddedTaxIncluded: true }, availability: 'https://schema.org/InStock', priceValidUntil: '2027-12-31' } },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE_URL }, { '@type': 'ListItem', position: 2, name: 'Tarifs', item: `${SITE_URL}/tarifs` }, { '@type': 'ListItem', position: 3, name: `Prix ${p.nom}`, item: url }] },
@@ -248,7 +248,24 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
         {/* Sections longues propres au nuisible */}
         {(p.complements ?? []).map((c, i) => (
           <section key={c.titre} className="px-4 py-14" style={{ background: i % 2 ? '#0d0d0d' : '#080808' }}>
-            <div className="max-w-3xl mx-auto"><H2>{c.titre}</H2>{c.paras.map((t) => <Para key={t.slice(0, 30)} t={t} />)}</div>
+            <div className="max-w-3xl mx-auto"><H2>{c.titre}</H2>{c.paras.map((t) => <Para key={t.slice(0, 30)} t={t} />)}
+              {c.img && (
+                <figure className="my-6 text-center">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={c.img.src} alt={c.img.alt} loading="lazy" className="mx-auto rounded-2xl w-auto max-w-full" style={{ maxHeight: 460 }} />
+                  <figcaption className="text-white/60 text-sm mt-3">{riche(c.img.legende)}</figcaption>
+                </figure>
+              )}
+              {c.table && (
+                <div className="overflow-x-auto rounded-2xl my-6 cs-carte" tabIndex={0} role="region" aria-label={c.titre}>
+                  <table className="w-full text-sm text-left">
+                    <thead><tr className="text-white" style={{ background: 'rgba(232,68,26,0.12)' }}>{c.table.head.map((h) => <th key={h} scope="col" className="px-4 py-3 font-black">{h}</th>)}</tr></thead>
+                    <tbody>{c.table.rows.map((r) => <tr key={r[0]} className="border-t border-white/10 text-white/80">{r.map((x, j) => j === 0 ? <th key={j} scope="row" className="px-4 py-3 font-bold text-white">{riche(x)}</th> : <td key={j} className="px-4 py-3">{riche(x)}</td>)}</tr>)}</tbody>
+                  </table>
+                </div>
+              )}
+              {(c.apres ?? []).map((t) => <Para key={t.slice(0, 30)} t={t} />)}
+            </div>
           </section>
         ))}
 
@@ -313,6 +330,15 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
         )}
 
         <FaqBloc titre={`Questions sur le prix : ${p.nom}`} items={faq2027 ? [faq2027, ...p.faq] : p.faq} page={`/tarifs/${p.slug}`} fond="#0d0d0d" />
+
+        {p.sources && (
+          <section className="px-4 pt-12">
+            <div className="max-w-3xl mx-auto text-center">
+              <h2 className="font-black text-white text-lg mb-3">Sources</h2>
+              <ul className="grid gap-1.5 text-sm">{p.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 text-white/75 hover:text-white">{x.label}</a></li>)}</ul>
+            </div>
+          </section>
+        )}
 
         {/* Guides et autres prix */}
         <section className="px-4 py-14">

@@ -30,5 +30,6 @@ export type PagePrix = {
   faq: { q: string; a: string }[]
   guides: { href: string; label: string }[]
   // Sections longues propres à chaque nuisible (lib/prix-nuisibles/complements.ts)
-  complements?: { titre: string; paras: string[] }[]
+  complements?: { titre: string; paras: string[]; img?: { src: string; alt: string; legende: string }; table?: { head: string[]; rows: string[][] }; apres?: string[] }[]
+  sources?: { label: string; url: string }[]
 }
