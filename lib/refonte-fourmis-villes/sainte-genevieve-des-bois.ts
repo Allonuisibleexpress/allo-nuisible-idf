@@ -67,7 +67,7 @@ const fiche: RefontePun = {
     items: [
       {
         nom: 'La fourmi noire des jardins (Lasius niger)',
-        texte: '**Vous pouvez commencer seul.** Rangez les aliments, suivez la file, dégagez la façade. Pour une petite file, un appât du commerce, employé selon sa notice et laissé en place, peut être tenté. Ces ouvrières de **3 à 5 mm** forment une colonie de **5 000 à 15 000** fourmis selon la saison, avec une reine qui vit environ vingt ans. Si rien n’a bougé après une dizaine de jours, ou si la file change de pièce, faites-nous signe.',
+        texte: '**Vous pouvez commencer seul.** Rangez les aliments, suivez la file, dégagez la façade. Notez aussi l’heure et le sens de circulation : ce relevé nous servira si la file persiste. Ces ouvrières de **3 à 5 mm** forment une colonie de **5 000 à 15 000** fourmis selon la saison, avec une reine qui vit environ vingt ans. Si rien n’a bougé après une dizaine de jours, ou si la file change de pièce, faites-nous signe.',
         photo: { ...PH_LASIUS, legende: 'La **fourmi noire des jardins** : dans un pavillon génovéfain, les premiers gestes sont à la portée de chacun.' },
       },
       {
@@ -109,7 +109,7 @@ const fiche: RefontePun = {
     titre: 'Exterminateur de fourmis à Sainte-Geneviève-des-Bois (91700) : cinq situations types, avec ou sans nous',
     cas: [
       { t: 'Situation type 1 : réglée en famille', x: 'Une dizaine de fourmis noires sous un pot de confiture. L’étagère est lavée après la photo, le pot fermé, le joint de la fenêtre remplacé. Dix jours plus tard, plus rien. Aucun devis à signer, et c’est très bien ainsi.' },
-      { t: 'Situation type 2 : bien commencée, à terminer ensemble', x: 'Le propriétaire a trouvé la file, dégagé la terrasse et posé une boîte du commerce. Les ouvrières passent à côté. Le nid se trouve en réalité sous l’escalier du perron. Nous changeons d’appât et traitons cette fourmilière ; lui rejointoie la marche une fois la file disparue.' },
+      { t: 'Situation type 2 : bien commencée, à terminer ensemble', x: 'Le propriétaire a trouvé la file, dégagé la terrasse et enfermé le sucre. Les ouvrières reviennent pourtant chaque soir. Le nid se trouve en réalité sous l’escalier du perron. Nous posons un appât adapté et traitons cette fourmilière ; lui rejointoie la marche une fois la file disparue.' },
       { t: 'Situation type 3 : compliquée par trop de produits', x: 'Poudre sur le seuil, aérosol sous l’évier, vinaigre partout. La colonne s’est divisée et ne touche plus à aucun appât. Nous demandons d’arrêter, de rincer ce qui doit l’être et d’attendre qu’une piste nette se reforme avant d’agir.' },
       { t: 'Situation type 4 : à ne pas ouvrir soi-même', x: 'Un poteau de carport laisse tomber de la sciure et de grosses fourmis en sortent le soir. Le bricoleur a déjà la scie en main. L’**exterminateur** traite d’abord les galeries ; la pièce de bois se change ensuite, et son pied est isolé de la terre humide.' },
       { t: 'Situation type 5 : hors de portée d’un seul locataire', x: 'Des points jaunes autour d’un robinet, au troisième étage d’une résidence chauffée. L’occupant nettoie depuis des semaines. La bonne décision consiste à photographier, à écrire au bailleur et à faire vérifier les logements voisins, car le nid n’est peut-être pas chez lui.' },

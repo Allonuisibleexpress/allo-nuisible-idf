@@ -92,7 +92,7 @@ const fiche: RefontePun = {
     titre: 'Se débarrasser des fourmis à Antony soi-même : jusqu’où aller, quand passer la main ?',
     paras: [
       '**Ce qui marche avec deux mains et une lampe.** Suivre la file à rebours, de l’assiette jusqu’au trou, est le premier conseil de l’université du Kentucky, et personne n’est mieux placé que l’habitant pour le faire. Comptez une demi-heure, un soir calme. Essuyez ensuite le plan de travail, enfermez le sucre, rincez la poubelle. Attendez deux jours. Si rien ne revient, vous avez eu affaire à des éclaireuses, et cette page peut se refermer.',
-      '**Ce qui marche à moitié.** Une boîte-appât du commerce, employée selon sa notice, repose sur la même idée que notre gel : laisser les ouvrières rapporter la nourriture. Elle peut suffire sur une petite file venue du jardin. Elle déçoit quand l’espèce n’en veut pas, quand on la pose à côté du passage ou quand on vaporise en même temps. Donnez-lui une chance, une seule, sans rien ajouter autour.',
+      '**Ce qui marche à moitié.** Reboucher la fente par où sort la file donne satisfaction un jour ou deux, puis les ouvrières trouvent un autre passage, parfois dans la pièce voisine. Le joint est utile, mais à la fin, une fois la colonie traitée. Même remarque pour le grand nettoyage à l’eau savonneuse : il efface la piste, pas le nid. Gardez ces deux gestes pour après, et photographiez la file avant d’y toucher.',
       '**Ce qui ne marche pas.** La bombe vide le carrelage et laisse le nid intact, explique l’université de Californie. Le fumigène remplit la pièce de brouillard, sans atteindre les insectes cachés, d’après l’université du Kentucky. L’eau bouillante versée entre deux dalles abîme surtout la plante d’à côté et peut vous brûler. Quant à l’essence dans un trou, encore évoquée au détour d’une clôture, n’y pensez pas : c’est un incendie en attente.',
       '**Le bon moment pour appeler.** Nous retenons cinq signaux : une file qui se reforme après une semaine d’efforts, des fourmis jaune pâle, de la sciure, des insectes ailés dans une pièce fermée, plusieurs logements touchés. Un seul suffit. L’hiver, qualifié de froid dans la description du climat antonien par Wikipédia, donne un indice de plus : une fourmi active en janvier dans un appartement a probablement son nid au chaud. Pour comprendre ce qui se joue sous terre, lisez [mode de vie et reproduction des fourmis](/blog/fourmis-tout-savoir-mode-de-vie-reproduction).',
     ],
@@ -251,7 +251,7 @@ const fiche: RefontePun = {
     urgence: {
       titre: 'Urgence fourmis à Antony (92160) : quand il ne faut plus bricoler',
       paras: [
-        'Des ailés qui sortent d’une plinthe, une file dans le lit d’un enfant, une réserve de restaurant envahie, un bois porteur qui s’effrite : ces quatre **urgences** ne se règlent pas avec une boîte du commerce. Appelez le **07 68 07 72 19**, y compris le soir et le week-end.',
+        'Des ailés qui sortent d’une plinthe, une file dans le lit d’un enfant, une réserve de restaurant envahie, un bois porteur qui s’effrite : ces quatre **urgences** ne se règlent pas avec une éponge et un joint. Appelez le **07 68 07 72 19**, y compris le soir et le week-end.',
         'Une poutre qui cède sous la main relève aussi d’un homme de l’art : éloignez-vous de la zone et prévenez un charpentier. Votre **exterminateur** s’occupera de l’insecte, pas de la solidité de l’ouvrage.',
       ],
     },
