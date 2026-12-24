@@ -21,6 +21,7 @@ import v_evry_courcouronnes from './evry-courcouronnes'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
+import v_houilles from './houilles'
 import v_ivry_sur_seine from './ivry-sur-seine'
 import v_joinville_le_pont from './joinville-le-pont'
 import v_l_hay_les_roses from './l-hay-les-roses'
@@ -28,6 +29,7 @@ import v_la_queue_en_brie from './la-queue-en-brie'
 import v_le_kremlin_bicetre from './le-kremlin-bicetre'
 import v_le_perreux_sur_marne from './le-perreux-sur-marne'
 import v_le_plessis_trevise from './le-plessis-trevise'
+import v_les_lilas from './les-lilas'
 import v_les_mureaux from './les-mureaux'
 import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
@@ -37,6 +39,7 @@ import v_marolles_en_brie from './marolles-en-brie'
 import v_massy from './massy'
 import v_meaux from './meaux'
 import v_melun from './melun'
+import v_montigny_le_bretonneux from './montigny-le-bretonneux'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
@@ -67,6 +70,7 @@ import v_sartrouville from './sartrouville'
 import v_savigny_sur_orge from './savigny-sur-orge'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
+import v_trappes from './trappes'
 import v_valenton from './valenton'
 import v_versailles from './versailles'
 import v_villecresnes from './villecresnes'
@@ -100,6 +104,7 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gentilly': v_gentilly,
+  'houilles': v_houilles,
   'ivry-sur-seine': v_ivry_sur_seine,
   'joinville-le-pont': v_joinville_le_pont,
   'l-hay-les-roses': v_l_hay_les_roses,
@@ -107,6 +112,7 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'le-kremlin-bicetre': v_le_kremlin_bicetre,
   'le-perreux-sur-marne': v_le_perreux_sur_marne,
   'le-plessis-trevise': v_le_plessis_trevise,
+  'les-lilas': v_les_lilas,
   'les-mureaux': v_les_mureaux,
   'limeil-brevannes': v_limeil_brevannes,
   'maisons-alfort': v_maisons_alfort,
@@ -116,6 +122,7 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'massy': v_massy,
   'meaux': v_meaux,
   'melun': v_melun,
+  'montigny-le-bretonneux': v_montigny_le_bretonneux,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'orly': v_orly,
@@ -146,6 +153,7 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'savigny-sur-orge': v_savigny_sur_orge,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
+  'trappes': v_trappes,
   'valenton': v_valenton,
   'versailles': v_versailles,
   'villecresnes': v_villecresnes,
