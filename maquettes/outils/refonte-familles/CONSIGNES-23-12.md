@@ -24,3 +24,13 @@
 - Scripts temporaires : dans le dossier temporaire, avec un slug de tes villes dans le nom.
 - Compte rendu : 6 lignes au plus (mots, recopie, faits douteux écartés).
 - **Pas de coulisses** : jamais « le dossier », « nos sources ne disent pas », « notre documentation », « nous ne l'inventons pas », « la photo de la fiche ». Si une information manque, n'en parle pas ou invite à vérifier.
+
+# Ajouts du 24/12/2026 pour les PUCES (prioritaires sur CONSIGNES-puces.md)
+- `maj: '2026-12-24'`. Fiches : `/private/tmp/claude-501/s/164254526589/scratchpad/inf/puces-<slug>.txt`.
+- **Décision du propriétaire** : ne jamais conseiller ni laisser entendre qu'un produit du commerce (fumigène, bombe, poudre, collier, répulsif) peut suffire.
+  On peut dire pourquoi un fumigène déçoit (`KENTUCKY_602`), sans inventer de reproche.
+- Animal : son traitement relève du **vétérinaire**, nous ne le traitons pas. Aucun nom de médicament ni conseil de dose. Santé humaine : en cas de réaction, médecin ou pharmacien.
+- Aucune promesse de prix en plus de « dès 120 € TTC pour un appartement », ni « second passage compris ou gratuit », ni règle de garantie en cas de vente ou de déménagement.
+- Aucun récit présenté comme vrai (« nos clients de… », « nous avons vu… ») : « exemple type », « situation type », « imaginons ».
+- Photos : **ouvre chaque photo choisie** (public/villes/<slug>/…) et vérifie que l'alt et la légende décrivent ce qu'on voit ; ne prends pas un hôpital ou une clinique.
+- Angle de la section `local` et structure des paragraphes : propres à chaque ville. Sont déjà pris (94) les titres « X au quotidien : … » et « X au fil de l'année / des saisons : … » : n'en fais plus.
