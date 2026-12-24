@@ -3,7 +3,7 @@
 // entre appeler, écrire sur WhatsApp ou remplir le formulaire. S'ouvre par l'événement « ouvrirChoixDevis » ou par
 // n'importe quel lien vers « #devis ».
 import { useEffect, useRef, useState } from 'react'
-import { Phone, MessageCircle, FileText, X } from 'lucide-react'
+import { Phone, MessageCircle, FileText, X } from '@/components/icones'
 import { lienWa } from '@/components/LienWhatsApp'
 
 export const ouvrirChoixDevis = () => window.dispatchEvent(new CustomEvent('ouvrirChoixDevis'))

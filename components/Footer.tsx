@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import { DEPARTEMENTS_IDF } from '@/lib/departements'
 import { CHAINE_YOUTUBE, PAGE_FACEBOOK, COMPTE_INSTAGRAM, COMPTE_PINTEREST, COMPTE_TIKTOK } from '@/lib/youtube'
-import { Phone, Mail, MapPin, ArrowUp } from 'lucide-react'
+import { Phone, Mail, MapPin, ArrowUp } from '@/components/icones'
 import FormulaireDemande from '@/components/FormulaireDemande'
 import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 

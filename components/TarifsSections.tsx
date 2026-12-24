@@ -3,7 +3,7 @@
 // Règles respectées : seul le premier palier affiche un prix « dès » (sauf guêpes, frelons et chenilles),
 // jamais de surface ni de prix au mètre, aucun concurrent cité, sources publiques uniquement, pas de tiret long.
 import { useState } from 'react'
-import { ArrowRight, CheckCircle, AlertTriangle, MessageCircle } from 'lucide-react'
+import { ArrowRight, CheckCircle, AlertTriangle, MessageCircle } from '@/components/icones'
 
 const WA = 'https://wa.me/33768077219'
 const OR = '#F0562A'

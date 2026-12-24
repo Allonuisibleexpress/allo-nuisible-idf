@@ -2,7 +2,7 @@
 // Bandeau « Satisfaction client » : les vrais avis Google défilent en continu (pause au survol).
 // Les avis sont affichés après chargement, pour ne pas répéter le même long texte dans le HTML de chaque page ville.
 import { useEffect, useState } from 'react'
-import { Star } from 'lucide-react'
+import { Star } from '@/components/icones'
 import { AVIS_DEFILANTS } from '@/lib/avis-defilants'
 import { NOTE_GOOGLE, FICHE_GOOGLE_URL } from '@/lib/avis-google'
 

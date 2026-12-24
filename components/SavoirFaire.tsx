@@ -10,7 +10,7 @@ import {
   CreditCard,
   Smile,
   MapPin,
-} from 'lucide-react'
+} from '@/components/icones'
 
 const items = [
   { icon: Lightbulb, label: 'Solution radicale & durable' },

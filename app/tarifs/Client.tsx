@@ -1,7 +1,7 @@
 'use client'
 
 import FaqBloc from '@/components/FaqBloc'
-import { Phone, CheckCircle, ArrowRight } from 'lucide-react'
+import { Phone, CheckCircle, ArrowRight } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import { EnBref2027, Estimateur, DetailParNuisible, FacteursPrix, DevisEtDroits, InsectesInutiles, QuiPaie, IndexAZ, SourcesMethode, type FicheTarif } from '@/components/TarifsSections'

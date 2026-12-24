@@ -16,6 +16,7 @@ const nextConfig = {
   // Réglages de sécurité envoyés avec chaque page (13/11/2026)
   async headers() {
     return [
+      { source: '/icones.svg', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
       {
         source: '/:path*',
         headers: [

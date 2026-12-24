@@ -3,7 +3,7 @@
 // gros bouton lecture, étiquettes « nuisible » et « Intervention réelle », titre et petite description en dessous.
 // La vidéo ne se charge qu'au clic (aucun téléchargement à l'ouverture de la page).
 import { useState } from 'react'
-import { Play, Youtube, MapPin, ArrowRight } from 'lucide-react'
+import { Play, Youtube, MapPin, ArrowRight } from '@/components/icones'
 import type { FicheVideo } from '@/lib/videos-fiches'
 import LecteurVideo from '@/components/LecteurVideo'
 

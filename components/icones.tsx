@@ -1,16 +1,85 @@
 'use client'
-// 18/12/2026 : icônes servies comme composants client. Dans un composant serveur, une icône lucide est écrite
-// deux fois dans la page (le SVG dans le HTML, puis tout son arbre dans la charge RSC de Next.js) ; importée
-// d'ici, la charge RSC ne contient plus qu'une référence de quelques octets. Les composants serveur importent
-// leurs icônes depuis '@/components/icones' au lieu de 'lucide-react'.
-import {
-  AlertTriangle, ArrowRight, BadgeCheck, BookOpen, Building2, CalendarDays, Camera, Check, CheckCircle2, ClipboardList,
-  Clock, Crown, ExternalLink, FileText, Hand, HelpCircle, Landmark, Leaf, ListChecks, MapPin, MessageCircle, Phone,
-  PhoneCall, Play, Quote, Ruler, Search, ShieldCheck, Siren, SprayCan, Star, Users, X, Youtube,
-} from 'lucide-react'
+// Fichier fabriqué par maquettes/outils/icones-sprite.mjs (24/12/2026) : ne pas modifier à la main.
+// Les dessins (lucide, licence ISC) sont dans public/icones.svg, chargé une fois puis gardé en cache ; la page n'écrit plus
+// qu'une courte référence par icône. Composants client : la charge RSC de Next.js ne contient pas le SVG.
+import type { CSSProperties, SVGProps } from 'react'
 
-export {
-  AlertTriangle, ArrowRight, BadgeCheck, BookOpen, Building2, CalendarDays, Camera, Check, CheckCircle2, ClipboardList,
-  Clock, Crown, ExternalLink, FileText, Hand, HelpCircle, Landmark, Leaf, ListChecks, MapPin, MessageCircle, Phone,
-  PhoneCall, Play, Quote, Ruler, Search, ShieldCheck, Siren, SprayCan, Star, Users, X, Youtube,
+type P = SVGProps<SVGSVGElement> & { size?: number }
+const ic = (n: string) => function Icone({ size, className, style, ...p }: P) {
+  const s: CSSProperties | undefined = size ? { width: size, height: size, ...style } : style
+  return <svg className={className ? `ic ${className}` : 'ic'} style={s} aria-hidden="true" {...p}><use href={`/icones.svg?v=1#${n}`} /></svg>
 }
+
+export type LucideIcon = ReturnType<typeof ic>
+
+export const AlertTriangle = ic('AlertTriangle')
+export const ArrowLeft = ic('ArrowLeft')
+export const ArrowRight = ic('ArrowRight')
+export const ArrowUp = ic('ArrowUp')
+export const Award = ic('Award')
+export const Baby = ic('Baby')
+export const BadgeCheck = ic('BadgeCheck')
+export const Ban = ic('Ban')
+export const BedDouble = ic('BedDouble')
+export const BookOpen = ic('BookOpen')
+export const Briefcase = ic('Briefcase')
+export const Bug = ic('Bug')
+export const Building = ic('Building')
+export const Building2 = ic('Building2')
+export const CalendarDays = ic('CalendarDays')
+export const Camera = ic('Camera')
+export const Check = ic('Check')
+export const CheckCircle = ic('CheckCircle')
+export const CheckCircle2 = ic('CheckCircle2')
+export const ChevronDown = ic('ChevronDown')
+export const ClipboardCheck = ic('ClipboardCheck')
+export const ClipboardList = ic('ClipboardList')
+export const Clock = ic('Clock')
+export const CreditCard = ic('CreditCard')
+export const Crown = ic('Crown')
+export const ExternalLink = ic('ExternalLink')
+export const FileText = ic('FileText')
+export const FlaskConical = ic('FlaskConical')
+export const Grid3x3 = ic('Grid3x3')
+export const Hand = ic('Hand')
+export const HardHat = ic('HardHat')
+export const HeartPulse = ic('HeartPulse')
+export const HelpCircle = ic('HelpCircle')
+export const Home = ic('Home')
+export const Landmark = ic('Landmark')
+export const Leaf = ic('Leaf')
+export const Lightbulb = ic('Lightbulb')
+export const ListChecks = ic('ListChecks')
+export const Lock = ic('Lock')
+export const Mail = ic('Mail')
+export const MapPin = ic('MapPin')
+export const Menu = ic('Menu')
+export const MessageCircle = ic('MessageCircle')
+export const Microscope = ic('Microscope')
+export const Phone = ic('Phone')
+export const PhoneCall = ic('PhoneCall')
+export const Play = ic('Play')
+export const Quote = ic('Quote')
+export const RefreshCw = ic('RefreshCw')
+export const Repeat = ic('Repeat')
+export const RotateCcw = ic('RotateCcw')
+export const Ruler = ic('Ruler')
+export const Search = ic('Search')
+export const Send = ic('Send')
+export const ShieldCheck = ic('ShieldCheck')
+export const ShoppingCart = ic('ShoppingCart')
+export const Siren = ic('Siren')
+export const Smile = ic('Smile')
+export const SprayCan = ic('SprayCan')
+export const Star = ic('Star')
+export const Store = ic('Store')
+export const Tag = ic('Tag')
+export const Thermometer = ic('Thermometer')
+export const ThumbsUp = ic('ThumbsUp')
+export const Users = ic('Users')
+export const UtensilsCrossed = ic('UtensilsCrossed')
+export const Wind = ic('Wind')
+export const Wrench = ic('Wrench')
+export const X = ic('X')
+export const Youtube = ic('Youtube')
+export const Zap = ic('Zap')

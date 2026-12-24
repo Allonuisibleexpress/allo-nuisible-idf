@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
-import { Search, RotateCcw, ArrowLeft, ArrowRight, Phone, Camera, Ruler } from 'lucide-react'
+import { Search, RotateCcw, ArrowLeft, ArrowRight, Phone, Camera, Ruler } from '@/components/icones'
 import { FICHES, PIECES, DANGERS, ETAPES, ficheParId, type Fiche, type Piece } from '@/lib/identifier-nuisibles'
 
 const ACCENT = '#E8441A'

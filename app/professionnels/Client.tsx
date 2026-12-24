@@ -4,7 +4,7 @@ import FaqBloc from '@/components/FaqBloc'
 import {
   Phone, CheckCircle, ArrowRight, ShieldCheck, FileText, Star,
   UtensilsCrossed, BedDouble, ShoppingCart, Building2, Baby, HeartPulse, Building, HardHat,
-} from 'lucide-react'
+} from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 

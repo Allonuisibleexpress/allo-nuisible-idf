@@ -7,8 +7,8 @@ export function enrichi(t: string): React.ReactNode[] {
     if (m.startsWith('**')) return <strong key={i} className="k-tb">{m.includes('](') ? enrichi(m.slice(2, -2)) : m.slice(2, -2)}</strong>
     const l = m.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
     if (l) return l[2].startsWith('http')
-      ? <a key={i} href={l[2]} target="_blank" rel="noopener" className="font-bold underline" style={{ color: '#F0562A' }}>{l[1]}</a>
-      : <a key={i} href={l[2]} className="font-bold underline" style={{ color: '#F0562A' }}>{l[1]}</a>
+      ? <a key={i} href={l[2]} target="_blank" rel="noopener" className="k-a">{l[1]}</a>
+      : <a key={i} href={l[2]} className="k-a">{l[1]}</a>
     return m
   })
 }

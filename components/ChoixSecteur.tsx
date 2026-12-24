@@ -3,7 +3,7 @@
 // alphabétique), qui mène à la page locale. Toutes les listes sont dans le HTML (Google suit tous les liens) ;
 // seul le département choisi est affiché.
 import { useState } from 'react'
-import { MapPin, ArrowRight } from 'lucide-react'
+import { MapPin, ArrowRight } from '@/components/icones'
 import type { Secteur } from '@/lib/secteurs'
 
 export default function ChoixSecteur({ secteur }: { secteur: Secteur }) {

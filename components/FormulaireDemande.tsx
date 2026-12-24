@@ -4,7 +4,7 @@
 // déjà écrits ; le visiteur n'a plus qu'à appuyer sur « Envoyer ». Nuisible et ville préremplis d'après la page.
 import { useState, useEffect } from 'react'
 import { usePathname } from 'next/navigation'
-import { Phone, MessageCircle, Send, PhoneCall, CheckCircle2 } from 'lucide-react'
+import { Phone, MessageCircle, Send, PhoneCall, CheckCircle2 } from '@/components/icones'
 import { envoyerDemande } from '@/lib/envoi-formulaire'
 
 const NUMERO = '33768077219'

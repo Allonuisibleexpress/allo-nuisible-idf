@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
-import { Phone, Search, Wrench, ClipboardCheck } from 'lucide-react'
+import { Phone, Search, Wrench, ClipboardCheck } from '@/components/icones'
 
 const steps = [
   {

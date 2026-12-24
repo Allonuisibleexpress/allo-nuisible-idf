@@ -1,6 +1,6 @@
 'use client'
 
-import { Phone, ShieldCheck, ArrowRight } from 'lucide-react'
+import { Phone, ShieldCheck, ArrowRight } from '@/components/icones'
 
 const ACCENT = '#E8441A'
 const PHONE = '07 68 07 72 19'

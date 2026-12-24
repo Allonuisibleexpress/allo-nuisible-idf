@@ -4,7 +4,7 @@
 // ensuite la barre de contrôle du navigateur apparaît (pause, avance, plein écran) et le gros bouton revient à chaque pause.
 // À utiliser pour TOUTE vidéo du site, dans un conteneur en position relative.
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
-import { Play } from 'lucide-react'
+import { Play } from '@/components/icones'
 
 export default function LecteurVideo({ src, poster, titre, muet = false, auto = false, className, style }: {
   src: string

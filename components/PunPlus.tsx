@@ -15,7 +15,6 @@ const S = ({ id, bg = '#080808', children }: { id?: string; bg?: string; childre
   <section id={id} className="py-14 md:py-20 px-4 scroll-mt-20" style={{ background: bg }}><div className="max-w-5xl mx-auto text-center">{children}</div></section>
 )
 // Sur téléphone, chaque ligne devient une fiche (l'intitulé de colonne vient de data-l, en CSS)
-const LAB = "before:content-[attr(data-l)] before:block before:text-[11px] before:font-bold before:uppercase before:tracking-wide before:text-white/50 md:before:hidden"
 const Table = ({ legende, head, rows }: { legende: string; head: string[]; rows: string[][] }) => (
   <div className="rounded-2xl overflow-hidden text-left cs-carte">
     <table className="w-full text-sm block md:table">
@@ -23,7 +22,7 @@ const Table = ({ legende, head, rows }: { legende: string; head: string[]; rows:
       <thead className="hidden md:table-header-group"><tr className="text-white" style={{ background: 'rgba(232,68,26,0.12)' }}>{head.map((x) => <th key={x} scope="col" className="p-3 font-black">{x}</th>)}</tr></thead>
       <tbody className="block md:table-row-group">{rows.map((r) => (
         <tr key={r[0]} className="block md:table-row align-top p-4 md:p-0" style={{ borderTop: '1px solid rgba(255,255,255,0.07)' }}>
-          {r.map((c, i) => i === 0 ? <th key={i} scope="row" className="block md:table-cell pb-2 md:p-3 font-bold text-white text-base md:text-sm">{c}</th> : <td key={i} data-l={head[i]} className={`block md:table-cell pb-2 md:p-3 text-white/75 leading-relaxed ${LAB}`}>{enrichi(c)}</td>)}
+          {r.map((c, i) => i === 0 ? <th key={i} scope="row" className="k-th">{c}</th> : <td key={i} data-l={head[i]} className="k-td">{enrichi(c)}</td>)}
         </tr>
       ))}</tbody>
     </table>

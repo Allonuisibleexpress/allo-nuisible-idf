@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
-import { ArrowRight, Building2, ClipboardList, Search, Award } from 'lucide-react'
+import { ArrowRight, Building2, ClipboardList, Search, Award } from '@/components/icones'
 
 const points = [
   { icon: ClipboardList, text: 'Conformité HACCP & normes ERP' },

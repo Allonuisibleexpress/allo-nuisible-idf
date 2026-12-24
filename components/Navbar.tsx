@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { useState, useEffect, useRef } from 'react'
-import { Menu, X, ChevronDown, Phone, Leaf } from 'lucide-react'
+import { Menu, X, ChevronDown, Phone, Leaf } from '@/components/icones'
 import { usePathname } from 'next/navigation'
 
 /* Pages de service disponibles */

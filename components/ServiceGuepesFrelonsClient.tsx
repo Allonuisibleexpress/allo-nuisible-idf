@@ -12,7 +12,7 @@ import { envoyerSurWhatsApp } from '@/lib/envoi-whatsapp'
 import {
   Phone, ShieldCheck, Star, ChevronDown, ArrowRight,
   AlertTriangle, Clock, FileText, Briefcase, RefreshCw, X
-} from 'lucide-react'
+} from '@/components/icones'
 import ArticleService from '@/components/ArticleService'
 import VideosDetaillees from '@/components/VideosDetaillees'
 import { FRELONS_ARTICLE, FRELONS_VIDEOS, FRELONS_VIDEOS_INTRO, FRELONS_FAQ_PLUS } from '@/lib/contenu-services/frelons'

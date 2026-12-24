@@ -2,7 +2,7 @@
 
 import { envoyerDemande, lienSecours } from '@/lib/envoi-formulaire'
 import { useEffect, useRef, useState } from 'react'
-import { Phone, Mail, Clock, MapPin, Send, CheckCircle2 } from 'lucide-react'
+import { Phone, Mail, Clock, MapPin, Send, CheckCircle2 } from '@/components/icones'
 
 const nuisibleTypes = [
   'Punaises de lit',

@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import { envoyerSurWhatsApp } from '@/lib/envoi-whatsapp'
 import { usePathname } from 'next/navigation'
-import { X, Phone } from 'lucide-react'
+import { X, Phone } from '@/components/icones'
 
 const ACCENT = '#E8441A'
 const PHONE_HREF = 'tel:+33768077219'

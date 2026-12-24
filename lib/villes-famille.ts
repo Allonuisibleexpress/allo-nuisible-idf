@@ -16,6 +16,7 @@ import { CENTRES } from './centres-villes'
 import { POLE } from './pole-saint-maurice'
 import { PHARES_92, BOULOGNE } from './phares-92'
 import { PHARES_94, CRETEIL } from './phares-94'
+import { PHARES_VILLES } from './phares-villes'
 
 type V = { slug: string; nom: string; code: string }
 const simple = (l: { slug: string; nom: string; code: string }[]): V[] => l.map(({ slug, nom, code }) => ({ slug, nom, code }))
@@ -89,6 +90,11 @@ export function villesAutresDepartements(basePath: string, slug: string, code: s
   if (code !== '75') for (const s of ['paris-11', 'paris-13', 'paris-20']) {
     const v = avecKm.find((x) => x.slug === s)
     if (v && !proches.some((x) => x.slug === s)) proches.push(v)
+  }
+  // 24/12/2026 : villes à mettre en avant pour ce nuisible (lib/phares-villes.ts)
+  for (const p of PHARES_VILLES) {
+    const v = p.base === basePath ? avecKm.find((x) => x.slug === p.slug) : undefined
+    if (v && !proches.some((x) => x.slug === v.slug)) proches.push(v)
   }
   const pris = new Set(proches.map((v) => v.slug))
   // Rotation : 4 villes du 92 (sauf sur les pages du 92), puis 3 villes des autres départements hors 94 (le 94 est déjà très relié)

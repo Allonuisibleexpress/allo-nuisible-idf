@@ -7,6 +7,7 @@ import { villesDuDepartement, villesPoleService, villesAutresDepartements } from
 import LienEcologique from '@/components/LienEcologique'
 import { parNom } from '@/lib/tri-villes'
 import PunaisesPhares92 from '@/components/PunaisesPhares92'
+import { PHARES_VILLES } from '@/lib/phares-villes'
 
 const ACCENT = '#E8441A'
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
@@ -73,6 +74,9 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
               <a href={`/zones/${dep.slug}`} className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-white/80" style={{ border: '1px solid rgba(255,255,255,0.15)' }}>
                 Tous nos services {dep.dans} <ArrowRight className="w-4 h-4" />
               </a>
+              {PHARES_VILLES.filter((p) => p.code === code && p.base !== basePath && p.slug !== slug).map((p) => (
+                <a key={p.base} href={`${p.base}/${p.slug}`} className="ln-pastille">{p.texte}</a>
+              ))}
             </div>
             {memeDep.length > 0 && (
               <div className="mt-8">

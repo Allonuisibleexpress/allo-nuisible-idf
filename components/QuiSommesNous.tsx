@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { ArrowRight, Award, Users, Clock, MapPin } from 'lucide-react'
+import { ArrowRight, Award, Users, Clock, MapPin } from '@/components/icones'
 import { DEPARTEMENTS_IDF } from '@/lib/departements'
 
 const stats = [

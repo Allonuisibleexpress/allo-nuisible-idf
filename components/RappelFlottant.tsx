@@ -5,7 +5,7 @@
 // Le formulaire de rappel part par e-mail (lib/envoi-formulaire.ts).
 import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
-import { Phone, PhoneCall, X, ChevronDown, CheckCircle2, MessageCircle, Clock, BadgeCheck, Zap, ArrowLeft } from 'lucide-react'
+import { Phone, PhoneCall, X, ChevronDown, CheckCircle2, MessageCircle, Clock, BadgeCheck, Zap, ArrowLeft } from '@/components/icones'
 import { envoyerDemande, telValide, lienSecours, type Demande } from '@/lib/envoi-formulaire'
 import { NUISIBLES, nuisibleDeLaPage } from '@/components/FormulaireDemande'
 import { lienWa } from '@/components/LienWhatsApp'

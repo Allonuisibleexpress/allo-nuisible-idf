@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight } from '@/components/icones'
 import { PestIcon, type PestKey } from '@/components/PestIcons'
 
 const ACCENT = '#E8441A'

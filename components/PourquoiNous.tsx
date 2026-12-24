@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
-import { Award, Leaf, Tag, Clock, ShieldCheck, ThumbsUp } from 'lucide-react'
+import { Award, Leaf, Tag, Clock, ShieldCheck, ThumbsUp } from '@/components/icones'
 
 const reasons = [
   {

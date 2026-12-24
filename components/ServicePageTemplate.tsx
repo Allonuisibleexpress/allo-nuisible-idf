@@ -13,7 +13,7 @@ import {
   FlaskConical, Repeat, Store, Building2, MapPin, Lock, Zap, Microscope,
   Search, ClipboardList, Home, UtensilsCrossed, Grid3x3, HeartPulse, Wind,
   SprayCan, Bug, Thermometer, type LucideIcon,
-} from 'lucide-react'
+} from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import PhotosChantiers from '@/components/PhotosChantiers'
