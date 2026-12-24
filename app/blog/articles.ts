@@ -2,6 +2,7 @@ import { CHANTIER_DIOGENE, type PhotoKey } from '@/lib/photos-chantiers'
 import { ARTICLES_INSECTES_ARAIGNEES } from './articles-insectes-araignees'
 import { ARTICLES_AOUTATS } from './articles-aoutats'
 import { ARTICLES_PUCES_PIQURES } from './articles-puces-piqures'
+import { ARTICLES_VOISIN_OCCASION } from './articles-voisin-occasion'
 // Articles du blog Allo Nuisible IDF.
 // Sujets choisis par l'utilisateur (il a levé le 31/10/2026 la contrainte liée au blog d'allonuisibleexpress.fr).
 // Texte riche : **gras** et [ancre](/lien) sont interprétés au rendu.
@@ -42,6 +43,7 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+  ...ARTICLES_VOISIN_OCCASION,
   // ── 18/12/2026 : le rat taupier (campagnol terrestre), 14 800 recherches par mois selon AnswerThePublic.
   // Sources lues le 18/12/2026 : BSV Nouvelle-Aquitaine hors-série Campagnols (DRAAF et chambre régionale d'agriculture, 2023), note nationale BSV campagnols (DGAL, 2012),
   // plaquette Campagnol terrestre (FREDON Auvergne-Rhône-Alpes, 2022), PAR campagnols (DRAAF Bourgogne-Franche-Comté, 2023), arrêté du 14 mai 2014 (AIDA, Ineris), TAXREF v18 (MNHN, INPN),
