@@ -20,6 +20,7 @@ import { SERVICES_DEP, depsDuService, type ServiceDep } from '@/lib/departements
 import { refonteGuepesDep } from '@/lib/refonte-guepes-departements'
 import { refonteCafardsDep } from '@/lib/refonte-cafards-dep'
 import { refonteSourisDep } from '@/lib/refonte-souris-dep'
+import { refontePucesDep } from '@/lib/refonte-puces-dep'
 import { VILLES_PUCES, CONFIG_PUCES } from '@/lib/villes-puces'
 import { datesArticle, datesPage, majFixe } from '@/lib/dates-pages'
 import { refonteCafards } from '@/lib/refonte-cafards'
@@ -68,6 +69,7 @@ const majDep = (p: string) => {
     : famille === 'destruction-nid-guepes' ? refonteGuepesDep(dep)?.maj
     : famille === 'cafards' ? refonteCafardsDep(dep)?.maj
     : famille === 'souris' ? refonteSourisDep(dep)?.maj
+    : famille === 'puces' ? refontePucesDep(dep)?.maj
     : undefined
   return datesPage(p, maj).maj
 }

@@ -161,7 +161,7 @@ const fiche: RefontePun = {
         '**Garantie 1 an**, techniciens Certibiocide, 7 jours sur 7.',
       ],
     },
-    barometre: 'Les critères de piqûres viennent de l’ARS Île-de-France et de l’université du Kentucky, la description des puces d’organismes universitaires, les logements de l’Insee. Nous ne disposons d’aucun comptage d’insectes par quartier. Pour comparer les boutons en images, ouvrez [punaise, puce ou moustique : les indices](/blog/piqures-punaise-puce-ou-moustique-difference).',
+    barometre: 'Les critères de piqûres viennent de l’ARS Île-de-France et de l’université du Kentucky, la description des puces d’organismes universitaires, les logements de l’Insee. Pour comparer les boutons en images, ouvrez [punaise, puce ou moustique : les indices](/blog/piqures-punaise-puce-ou-moustique-difference).',
     interventionNote: 'Votre dossier désigne bien la puce ? La page [traitement des puces par un professionnel](/services/puces) en montre la suite. Il hésite encore ? Envoyez-le tel quel, avec ses contradictions : elles nous apprennent où regarder.',
     methodes: {
       titre: 'Se débarrasser des puces à Viry-Châtillon : pourquoi la méthode dépend du diagnostic',
