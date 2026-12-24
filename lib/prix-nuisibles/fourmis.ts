@@ -70,7 +70,7 @@ export const PRIX_FOURMIS: PagePrix = {
   ],
   soiMeme: [
     'Les **sprays** donnent une satisfaction immédiate, mais ils ne tuent que les ouvrières visibles, une petite partie de la colonie. La reine continue à pondre.',
-    'Les **boîtes d’appâts** du commerce peuvent marcher contre quelques fourmis noires des jardins. Contre la fourmi pharaon, les charpentières ou une grosse colonie, elles ne suffisent pas.',
+    'Les **boîtes d’appâts** du commerce sont posées sans connaître l’espèce ni l’emplacement du nid. Le bon appât dépend de la fourmi : une photo nous permet de l’identifier avant de choisir le traitement.',
     'Les astuces (vinaigre, craie, marc de café) peuvent dévier une piste quelques jours, sans toucher le nid.',
     'Ce qui aide : ne rien laisser de sucré à l’air libre, essuyer les miettes, boucher les fissures des seuils et des plinthes, et noter d’où viennent les fourmis avant notre passage.',
   ],

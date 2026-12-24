@@ -177,7 +177,7 @@ const PROPRE: Partial<Record<Famille, string>> = {
 }
 
 const DIY: Record<Famille, string> = {
-  fourmis: 'Pour une petite piste qui vient de dehors, un gel du commerce bien placé peut suffire. Dès que les fourmis reviennent, sortent des prises ou sont minuscules et nombreuses, faites appel à une {ent} : les bombes tuent quelques ouvrières, pas la reine, et la colonie se déplace. Un exterminateur professionnel suit les pistes jusqu’au nid.',
+  fourmis: 'Nous vous le déconseillons, même pour une petite piste : tant que la reine est vivante, la colonie continue. Dès les premières fourmis dans la maison, faites appel à une {ent} : les bombes tuent quelques ouvrières, pas la reine, et la colonie se déplace. Un exterminateur professionnel suit les pistes jusqu’au nid.',
   souris: 'Un piège du commerce attrape une souris de passage, rarement tout un groupe. Une {ent} cherche les accès, les rebouche et pose des postes sécurisés au bon endroit ; les répulsifs à ultrasons ne règlent pas une infestation installée. Faire venir un exterminateur évite des mois d’essais avec des pièges.',
   puces: 'Les sprays du commerce traitent la surface, rarement les larves cachées dans les fentes du parquet et sous les meubles. Une {ent} traite tout le logement avec un produit qui agit aussi sur les larves. Un exterminateur ne remplace pas le vétérinaire : l’animal doit être traité le même jour.',
   cafards: 'Les bombes et fumigènes du commerce dispersent les cafards dans les gaines et chez les voisins, sans atteindre les oothèques. Une {ent} dépose un gel professionnel au bon endroit et revient pour le second passage. Si vous en voyez le jour, n’attendez pas : faites venir un exterminateur.',
