@@ -9,10 +9,13 @@ import v_bry_sur_marne from './bry-sur-marne'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
+import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
 import v_chevilly_larue from './chevilly-larue'
 import v_choisy_le_roi from './choisy-le-roi'
+import v_corbeil_essonnes from './corbeil-essonnes'
 import v_creteil from './creteil'
+import v_evry_courcouronnes from './evry-courcouronnes'
 import v_fontenay_sous_bois from './fontenay-sous-bois'
 import v_fresnes from './fresnes'
 import v_gentilly from './gentilly'
@@ -27,20 +30,29 @@ import v_limeil_brevannes from './limeil-brevannes'
 import v_maisons_alfort from './maisons-alfort'
 import v_mandres_les_roses from './mandres-les-roses'
 import v_marolles_en_brie from './marolles-en-brie'
+import v_massy from './massy'
+import v_meaux from './meaux'
+import v_melun from './melun'
 import v_nogent_sur_marne from './nogent-sur-marne'
 import v_noiseau from './noiseau'
 import v_orly from './orly'
 import v_ormesson_sur_marne from './ormesson-sur-marne'
+import v_paris_11 from './paris-11'
+import v_paris_12 from './paris-12'
+import v_paris_15 from './paris-15'
 import v_perigny from './perigny'
 import v_pontault_combault from './pontault-combault'
 import v_rungis from './rungis'
+import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
 import v_santeny from './santeny'
+import v_sartrouville from './sartrouville'
 import v_sucy_en_brie from './sucy-en-brie'
 import v_thiais from './thiais'
 import v_valenton from './valenton'
+import v_versailles from './versailles'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
@@ -59,10 +71,13 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
+  'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
   'chevilly-larue': v_chevilly_larue,
   'choisy-le-roi': v_choisy_le_roi,
+  'corbeil-essonnes': v_corbeil_essonnes,
   'creteil': v_creteil,
+  'evry-courcouronnes': v_evry_courcouronnes,
   'fontenay-sous-bois': v_fontenay_sous_bois,
   'fresnes': v_fresnes,
   'gentilly': v_gentilly,
@@ -77,20 +92,29 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'maisons-alfort': v_maisons_alfort,
   'mandres-les-roses': v_mandres_les_roses,
   'marolles-en-brie': v_marolles_en_brie,
+  'massy': v_massy,
+  'meaux': v_meaux,
+  'melun': v_melun,
   'nogent-sur-marne': v_nogent_sur_marne,
   'noiseau': v_noiseau,
   'orly': v_orly,
   'ormesson-sur-marne': v_ormesson_sur_marne,
+  'paris-11': v_paris_11,
+  'paris-12': v_paris_12,
+  'paris-15': v_paris_15,
   'perigny': v_perigny,
   'pontault-combault': v_pontault_combault,
   'rungis': v_rungis,
+  'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
   'santeny': v_santeny,
+  'sartrouville': v_sartrouville,
   'sucy-en-brie': v_sucy_en_brie,
   'thiais': v_thiais,
   'valenton': v_valenton,
+  'versailles': v_versailles,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
