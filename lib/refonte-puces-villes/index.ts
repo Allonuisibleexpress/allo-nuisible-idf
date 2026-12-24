@@ -10,6 +10,7 @@ import v_bry_sur_marne from './bry-sur-marne'
 import v_bussy_saint_georges from './bussy-saint-georges'
 import v_cachan from './cachan'
 import v_champigny_sur_marne from './champigny-sur-marne'
+import v_champs_sur_marne from './champs-sur-marne'
 import v_charenton_le_pont from './charenton-le-pont'
 import v_chelles from './chelles'
 import v_chennevieres_sur_marne from './chennevieres-sur-marne'
@@ -63,11 +64,13 @@ import v_paris_5 from './paris-5'
 import v_perigny from './perigny'
 import v_poissy from './poissy'
 import v_pontault_combault from './pontault-combault'
+import v_ris_orangis from './ris-orangis'
 import v_rungis from './rungis'
 import v_saint_germain_en_laye from './saint-germain-en-laye'
 import v_saint_mande from './saint-mande'
 import v_saint_maur_des_fosses from './saint-maur-des-fosses'
 import v_saint_maurice from './saint-maurice'
+import v_sainte_genevieve_des_bois from './sainte-genevieve-des-bois'
 import v_santeny from './santeny'
 import v_sartrouville from './sartrouville'
 import v_savigny_le_temple from './savigny-le-temple'
@@ -77,10 +80,12 @@ import v_thiais from './thiais'
 import v_trappes from './trappes'
 import v_valenton from './valenton'
 import v_versailles from './versailles'
+import v_vigneux_sur_seine from './vigneux-sur-seine'
 import v_villecresnes from './villecresnes'
 import v_villejuif from './villejuif'
 import v_villeneuve_le_roi from './villeneuve-le-roi'
 import v_villeneuve_saint_georges from './villeneuve-saint-georges'
+import v_villeparisis from './villeparisis'
 import v_villiers_sur_marne from './villiers-sur-marne'
 import v_vincennes from './vincennes'
 import v_viry_chatillon from './viry-chatillon'
@@ -97,6 +102,7 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'bussy-saint-georges': v_bussy_saint_georges,
   'cachan': v_cachan,
   'champigny-sur-marne': v_champigny_sur_marne,
+  'champs-sur-marne': v_champs_sur_marne,
   'charenton-le-pont': v_charenton_le_pont,
   'chelles': v_chelles,
   'chennevieres-sur-marne': v_chennevieres_sur_marne,
@@ -150,11 +156,13 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'perigny': v_perigny,
   'poissy': v_poissy,
   'pontault-combault': v_pontault_combault,
+  'ris-orangis': v_ris_orangis,
   'rungis': v_rungis,
   'saint-germain-en-laye': v_saint_germain_en_laye,
   'saint-mande': v_saint_mande,
   'saint-maur-des-fosses': v_saint_maur_des_fosses,
   'saint-maurice': v_saint_maurice,
+  'sainte-genevieve-des-bois': v_sainte_genevieve_des_bois,
   'santeny': v_santeny,
   'sartrouville': v_sartrouville,
   'savigny-le-temple': v_savigny_le_temple,
@@ -164,10 +172,12 @@ export const VILLES_REFONTE_PUCES: Record<string, RefontePun> = {
   'trappes': v_trappes,
   'valenton': v_valenton,
   'versailles': v_versailles,
+  'vigneux-sur-seine': v_vigneux_sur_seine,
   'villecresnes': v_villecresnes,
   'villejuif': v_villejuif,
   'villeneuve-le-roi': v_villeneuve_le_roi,
   'villeneuve-saint-georges': v_villeneuve_saint_georges,
+  'villeparisis': v_villeparisis,
   'villiers-sur-marne': v_villiers_sur_marne,
   'vincennes': v_vincennes,
   'viry-chatillon': v_viry_chatillon,
