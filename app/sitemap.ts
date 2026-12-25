@@ -23,6 +23,7 @@ import { refonteGuepesDep } from '@/lib/refonte-guepes-departements'
 import { refonteCafardsDep } from '@/lib/refonte-cafards-dep'
 import { refonteSourisDep } from '@/lib/refonte-souris-dep'
 import { refontePucesDep } from '@/lib/refonte-puces-dep'
+import { refonteMitesDep } from '@/lib/refonte-mites-dep'
 import { VILLES_PUCES, CONFIG_PUCES } from '@/lib/villes-puces'
 import { datesArticle, datesPage, majFixe } from '@/lib/dates-pages'
 import { refonteCafards } from '@/lib/refonte-cafards'
@@ -73,6 +74,7 @@ const majDep = (p: string) => {
     : famille === 'cafards' ? refonteCafardsDep(dep)?.maj
     : famille === 'souris' ? refonteSourisDep(dep)?.maj
     : famille === 'puces' ? refontePucesDep(dep)?.maj
+    : famille === 'mites' ? refonteMitesDep(dep)?.maj
     : undefined
   return datesPage(p, maj).maj
 }

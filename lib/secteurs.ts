@@ -40,7 +40,7 @@ const SERVICES: Record<string, { service: string; base: string; villes: V[]; dep
   '/services/deratisation-ecologique': { service: 'Dératisation', base: '/deratisation', villes: VILLES_DERATISATION, depBase: '/deratisation' },
   '/services/cafards-blattes': { service: 'Cafards', base: '/cafards', villes: VILLES_CAFARDS, depBase: '/cafards' },
   '/services/puces': { service: 'Puces', base: '/puces', villes: VILLES_PUCES, depBase: '/puces' },
-  '/services/mites': { service: 'Mites', base: '/mites', villes: VILLES_MITES },
+  '/services/mites': { service: 'Mites', base: '/mites', villes: VILLES_MITES, depBase: '/mites' },
   '/services/fourmis': { service: 'Fourmis', base: '/fourmis', villes: VILLES_FOURMIS },
   '/services/acariens': { service: 'Acariens', base: '/acariens', villes: VILLES_ACARIENS },
   '/services/anthrenes': { service: 'Anthrènes', base: '/anthrenes', villes: VILLES_ANTHRENES },

@@ -5,13 +5,15 @@ import type { FamilleVille } from './services-ville'
 import { CONTENU_GC } from './departements-services-gc'
 import { CONTENU_93 } from './departements-services-93'
 import { CONTENU_95 } from './departements-services-95'
+import { DEPS_MITES } from './refonte-mites-dep/liste'
 
 export type DepSlug = 'paris' | 'val-de-marne' | 'hauts-de-seine' | 'seine-saint-denis' | 'essonne' | 'yvelines' | 'seine-et-marne' | 'val-d-oise'
 export type ServiceDepBase = 'deratisation' | 'punaises' | 'frelons' | 'cafards' | 'souris' | 'puces'
 // 13/12/2026 : « guepes » (/destruction-nid-guepes/<dép>) n'existe que pour les départements listés dans DEPS_GUEPES
-export type ServiceDep = ServiceDepBase | 'guepes'
+// 25/12/2026 : « mites » (/mites/<dép>), seulement les départements dont la page est écrite (lib/refonte-mites-dep/liste.ts)
+export type ServiceDep = ServiceDepBase | 'guepes' | 'mites'
 export const DEPS_GUEPES: DepSlug[] = ['val-de-marne', 'paris', 'hauts-de-seine', 'seine-saint-denis', 'val-d-oise', 'essonne', 'seine-et-marne', 'yvelines']
-export const depsDuService = (s: ServiceDep): DepSlug[] => (s === 'guepes' ? DEPS_GUEPES : DEP_SLUGS)
+export const depsDuService = (s: ServiceDep): DepSlug[] => (s === 'guepes' ? DEPS_GUEPES : s === 'mites' ? DEPS_MITES : DEP_SLUGS)
 export const pageDepExiste = (s: ServiceDep, d: DepSlug) => depsDuService(s).includes(d)
 
 export const DEPS: Record<DepSlug, { nom: string; code: string; dans: string; de: string; population: number; communes: string; zone: string }> = {
@@ -340,6 +342,18 @@ export const SERVICES_DEP: Record<ServiceDep, {
       },
     },
   },
+  mites: {
+    famille: 'mites', base: '/mites', label: 'Mites', motCle: 'Mites', h1: 'Traitement contre les mites', prix: '120 €', prixNum: '120',
+    prixNote: 'Une pièce, cuisine ou penderie. Devis gratuit.', suffixes: [' : cuisine et vêtements, dès 120 €', ' : traitement dès 120 €, 7j/7', ' : traitement dès 120 €', ' : dès 120 €', ''],
+    description: (dans, code) => `Mites alimentaires et mites des vêtements ${dans} (${code}) : foyer recherché et traité par un technicien certifié. Dès 120 € TTC, garantie 1 an.`,
+    etapes: [],
+    tarifs: [
+      { label: 'Une pièce', prix: 'dès 120 €', detail: 'Cuisine ou penderie' },
+      { label: 'Logement complet', prix: 'sur devis', detail: 'Cuisine, chambres, cave ou grenier' },
+      { label: 'Local professionnel', prix: 'sur devis', detail: 'Intervention planifiée, attestation' },
+    ],
+    contenu: {} as Record<DepSlug, Contenu>, // rempli plus bas (secours) ; non affiché : la page mites du département est entièrement écrite (lib/refonte-mites-dep)
+  },
   puces: {
     famille: 'puces', base: '/puces', label: 'Puces', motCle: 'Puces', h1: 'Traitement contre les puces', prix: '120 €', prixNum: '120',
     prixNote: 'Appartement, sols et textiles traités. Devis gratuit.', suffixes: [' : traitement dès 120 €, 7j/7', ' : traitement dès 120 €', ' : dès 120 €, 7j/7', ' : traitement 7j/7', ' : traitement', ''],
@@ -487,14 +501,16 @@ export const SERVICES_DEP: Record<ServiceDep, {
 }
 
 SERVICES_DEP.guepes.contenu = SERVICES_DEP.frelons.contenu
+SERVICES_DEP.mites.contenu = SERVICES_DEP.puces.contenu
 
 // Fil d'Ariane hiérarchique (13/11/2026) : Accueil › Service › Département › Ville.
 // Uniquement pour les familles qui ont une page par département et les 6 départements concernés.
-const BASES_AVEC_DEP = ['/deratisation', '/punaises-de-lit', '/destruction-nid-frelon', '/cafards', '/puces', '/souris', '/destruction-nid-guepes']
+const BASES_AVEC_DEP = ['/deratisation', '/punaises-de-lit', '/destruction-nid-frelon', '/cafards', '/puces', '/souris', '/destruction-nid-guepes', '/mites']
 const CODE_VERS_DEP: Record<string, DepSlug> = { '75': 'paris', '94': 'val-de-marne', '92': 'hauts-de-seine', '93': 'seine-saint-denis', '91': 'essonne', '78': 'yvelines', '77': 'seine-et-marne', '95': 'val-d-oise' }
 export function filDepartement(base: string, code: string): { href: string; label: string } | undefined {
   const d = CODE_VERS_DEP[code]
   if (!d || !BASES_AVEC_DEP.includes(base) || !(d in DEPS)) return undefined
   if (base === '/destruction-nid-guepes' && !DEPS_GUEPES.includes(d)) return undefined
+  if (base === '/mites' && !DEPS_MITES.includes(d)) return undefined
   return { href: `${base}/${d}`, label: DEPS[d].nom }
 }

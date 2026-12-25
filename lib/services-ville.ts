@@ -10,6 +10,7 @@ import { VILLES_ANTHRENES } from './villes-anthrenes'
 import { VILLES_CHENILLES } from './villes-chenilles'
 import { VILLES_FRELONS, frelonsIndexee } from './villes-frelons'
 import { VILLES_PUCES } from './villes-puces'
+import { DEPS_MITES } from './refonte-mites-dep/liste'
 import { VILLES_MITES } from './villes-mites'
 import { VILLES_DIOGENE } from './villes-diogene'
 import { VILLES_GUEPES } from './villes-guepes'
@@ -39,7 +40,7 @@ const FAMILLES: { id: FamilleVille; base: string; label: string; prix: string; s
 // Autres services disponibles dans la même ville (la famille de la page courante est exclue)
 // 30/11/2026 : si la ville n'a pas sa page pour une famille couverte par une page département (cafards, frelons, souris,
 // puces, punaises, dératisation), on renvoie vers la page du département : maillage des pages département peu liées.
-const FAMILLES_DEP: Partial<Record<FamilleVille, true>> = { deratisation: true, punaises: true, frelons: true, cafards: true, souris: true, puces: true }
+const FAMILLES_DEP: Partial<Record<FamilleVille, true>> = { deratisation: true, punaises: true, frelons: true, cafards: true, souris: true, puces: true, mites: true }
 let CODES: Map<string, string> | undefined
 function codeVille(slug: string) {
   if (!CODES) {
@@ -54,7 +55,7 @@ export function autresServicesVille(slug: string, sauf: FamilleVille): { href: s
   const ville = FAMILLES.filter((f) => f.id !== sauf && f.slugs.includes(slug)).map((f) => ({ href: `${f.base}/${slug}`, label: f.label, prix: f.prix }))
   const code = codeVille(slug)
   const d = DEP_SLUGS.find((x) => DEPS[x].code === code)
-  const dep = d ? FAMILLES.filter((f) => f.id !== sauf && FAMILLES_DEP[f.id] && !f.slugs.includes(slug)).map((f) => ({ href: `${f.base}/${d}`, label: f.label, prix: f.prix, dep: DEPS[d].dans })) : []
+  const dep = d ? FAMILLES.filter((f) => f.id !== sauf && FAMILLES_DEP[f.id] && (f.id !== 'mites' || DEPS_MITES.includes(d)) && !f.slugs.includes(slug)).map((f) => ({ href: `${f.base}/${d}`, label: f.label, prix: f.prix, dep: DEPS[d].dans })) : []
   return [...ville, ...dep]
 }
 

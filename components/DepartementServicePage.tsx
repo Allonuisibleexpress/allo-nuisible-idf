@@ -55,6 +55,9 @@ import { refonteCafardsDep } from '@/lib/refonte-cafards-dep'
 import { refonteSourisDep } from '@/lib/refonte-souris-dep'
 // 24/12/2026 : pages puces + département (mêmes blocs)
 import { refontePucesDep } from '@/lib/refonte-puces-dep'
+// 25/12/2026 : pages mites + département (mêmes blocs)
+import { refonteMitesDep } from '@/lib/refonte-mites-dep'
+import { VILLES_MITES } from '@/lib/villes-mites'
 import { CafEspeces } from '@/components/RefonteCafards'
 import { sourceInseeCommune } from '@/lib/punaises-plus/type'
 import { PlusSignes, PlusChiffres, PlusLogements, PlusGuide, PlusCalendrier, PlusChoisir } from '@/components/PunPlus'
@@ -73,7 +76,7 @@ const nf = (n: number) => n.toLocaleString('fr-FR')
 const NUISIBLES: Record<ServiceDep, string[]> = {
   deratisation: ['rat', 'souris'], souris: ['souris', 'rat'], punaises: ['punaise-de-lit', 'puce'],
   cafards: ['blatte-germanique', 'blatte-orientale'], frelons: ['frelon-asiatique', 'frelon-europeen', 'guepe'], puces: ['puce', 'acarien'],
-  guepes: ['guepe', 'frelon-europeen'],
+  guepes: ['guepe', 'frelon-europeen'], mites: ['mite-alimentaire', 'mite-vetements'],
 }
 // Vraies photos de chantier (celles des pages services), par nuisible
 const CHANTIERS: Record<ServiceDep, PhotoKey[]> = {
@@ -84,6 +87,7 @@ const CHANTIERS: Record<ServiceDep, PhotoKey[]> = {
   frelons: ['frelonsPerche', 'frelonsArbre', 'nidGuepes', 'toit'],
   puces: [],
   guepes: ['nidGuepes', 'toit', 'frelonsPerche'],
+  mites: [],
 }
 
 // À quelle saison ? (connaissances courantes, sans chiffre)
@@ -114,6 +118,7 @@ const SAISONS: Record<ServiceDep, (dans: string) => { t: string; x: string }[]> 
     { t: 'Toute l’année', x: 'En logement chauffé, les puces se développent en toute saison.' },
   ],
   guepes: (dans) => SAISONS.frelons(dans),
+  mites: () => [], // non affiché : la page est entièrement écrite
   frelons: (dans) => [
     { t: 'Printemps', x: `Une reine seule fonde un petit nid ${dans}, souvent abrité : c’est le moment le plus simple pour le détruire.` },
     { t: 'Fin d’été', x: 'La colonie est à son maximum : nids volumineux et insectes plus agressifs.' },
@@ -148,6 +153,7 @@ const VARIANTES: Record<ServiceDep, (nom: string, code: string, dans: string) =>
     { t: `Désinsectisation blattes ${code}`, x: 'Blatte germanique en cuisine ou blatte orientale des caves : le traitement s’adapte à l’espèce.' },
     { t: `Plan de lutte anti-cafards ${code} pour les pros`, x: 'Restaurants, boulangeries, cuisines d’entreprise : passages hors service et attestation pour vos contrôles d’hygiène.' },
   ],
+  mites: () => [], // non affiché : la page est entièrement écrite
   puces: (nom, code, dans) => [
     { t: `Traitement puces ${code}`, x: `Insecticide professionnel sur les sols et les textiles, ${dans}, en lien avec le vétérinaire.` },
     { t: `Société anti-puces ${nom}`, x: 'Une entreprise locale certifiée Certibiocide, avec des avis vérifiables et un devis gratuit.' },
@@ -164,7 +170,7 @@ const VARIANTES: Record<ServiceDep, (nom: string, code: string, dans: string) =>
 
 const VILLES: Record<ServiceDep, { slug: string; nom: string }[]> = {
   punaises: VILLES_PUNAISES, deratisation: VILLES_DERATISATION, souris: VILLES_SOURIS, cafards: VILLES_CAFARDS,
-  frelons: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)), puces: VILLES_PUCES, guepes: VILLES_GUEPES,
+  frelons: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)), puces: VILLES_PUCES, guepes: VILLES_GUEPES, mites: VILLES_MITES,
 }
 const villesDuDep = (s: ServiceDep, d: DepSlug) =>
   VILLES[s].filter((v) => codePostal(v.slug).startsWith(DEPS[d].code)).sort((a, b) => (REPERES[a.slug]?.km ?? 99) - (REPERES[b.slug]?.km ?? 99))
@@ -195,7 +201,7 @@ import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 // 19/11/2026 (demande de l'utilisateur) : « traitement » + nuisible + lieu dans un sous-titre de chaque page
 const TRAITEMENT_DEP: Record<string, string> = {
   deratisation: 'Dératisation et traitement des rats et souris', punaises: 'Traitement des punaises de lit', cafards: 'Traitement des cafards',
-  puces: 'Traitement des puces', souris: 'Traitement des souris', frelons: 'Destruction de nid de frelons et de guêpes', guepes: 'Destruction de nid de guêpes',
+  puces: 'Traitement des puces', souris: 'Traitement des souris', frelons: 'Destruction de nid de frelons et de guêpes', guepes: 'Destruction de nid de guêpes', mites: 'Traitement des mites',
 }
 
 export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: DepSlug }) {
@@ -205,7 +211,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   // 10/12/2026 : textes écrits pour le département (lib/blocs-deratisation/<dep>.json), à la place des blocs communs, comme pour les villes
   const b = rd0 ? blocsDerat(d) : undefined
   const rd = rd0 && b ? { ...rd0, maj: b.maj, intervention: { ...rd0.intervention, etapes: b.intervention }, dératiseur: b.cas ? { ...rd0.dératiseur, cas: b.cas } : rd0.dératiseur, mairie: b.quiFait ? { ...rd0.mairie, paras: b.quiFait } : rd0.mairie } : rd0
-  const rf = s === 'frelons' ? refonteFrelonsDep(d) : s === 'guepes' ? refonteGuepesDep(d) : s === 'punaises' ? refontePunaisesDep(d) : s === 'cafards' ? refonteCafardsDep(d) : s === 'souris' ? refonteSourisDep(d) : s === 'puces' ? refontePucesDep(d) : undefined
+  const rf = s === 'frelons' ? refonteFrelonsDep(d) : s === 'guepes' ? refonteGuepesDep(d) : s === 'punaises' ? refontePunaisesDep(d) : s === 'cafards' ? refonteCafardsDep(d) : s === 'souris' ? refonteSourisDep(d) : s === 'puces' ? refontePucesDep(d) : s === 'mites' ? refonteMitesDep(d) : undefined
   const plus = s === 'punaises' && rf ? punPlus(`dep-${d}`) : undefined // 23/12/2026 : compléments (tableaux Insee, guide, choisir)
   const nid = s === 'frelons' || s === 'guepes'
   const ctx = rd ? { r: rd, slug: d, nom: dep.nom, a: dep.dans, cp: dep.code, de: dep.de, le: LE_DEP[d], b } : undefined
@@ -213,7 +219,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   const chemin = `${c.base}/${d}`
   const autresDeps = DEP_SLUGS.filter((x) => x !== d && pageDepExiste(s, x))
   // Articles du blog sur le même nuisible (13/11/2026)
-  const CAT: Record<string, string> = { deratisation: 'Rongeurs', souris: 'Rongeurs', punaises: 'Punaises de lit', frelons: 'Guêpes et frelons', guepes: 'Guêpes et frelons', cafards: 'Cafards', puces: 'Puces' }
+  const CAT: Record<string, string> = { deratisation: 'Rongeurs', souris: 'Rongeurs', punaises: 'Punaises de lit', frelons: 'Guêpes et frelons', guepes: 'Guêpes et frelons', cafards: 'Cafards', puces: 'Puces', mites: 'Mites' }
   const articlesDep = ARTICLES.filter((x) => x.category === CAT[s]).sort((x, y) => y.date.localeCompare(x.date)).slice(0, 9)
   const autresServices = (Object.keys(SERVICES_DEP) as ServiceDep[]).filter((x) => x !== s && pageDepExiste(x, d))
   const villesProches = villes.slice(0, 6).map((v) => v.nom)
@@ -229,6 +235,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
     punaises: { probleme: 'punaises de lit', quoi: 'des punaises de lit', comment: 'Inspection, puis insecticide professionnel, cryogénie ou vapeur sèche (sans biocide), en 2 passages inclus.', garantie: '1 an : si les punaises reviennent, le technicien revient.' },
     cafards: { probleme: 'cafards', quoi: 'des cafards', comment: 'Gel appât professionnel, insecticide ciblé et vapeur sèche dans les recoins, en 2 passages.', garantie: '1 an : si les cafards reviennent, le technicien revient.' },
     puces: { probleme: 'puces', quoi: 'des puces', comment: 'Traitement de tout le logement, sols et textiles, avec un insecticide professionnel qui agit aussi sur les larves ; l’animal est traité par le vétérinaire.', garantie: '1 an : si les puces reviennent, le technicien revient.' },
+    mites: { probleme: 'mites', quoi: 'des mites', comment: 'Identification sur photo, recherche du foyer (denrée ou textile), tri, aspiration, vapeur sèche, froid pour les textiles et insecticide ciblé dans les fentes.', garantie: '1 an : si les mites reviennent, le technicien revient.' },
     guepes: { probleme: 'nid de guêpes', quoi: 'un nid de guêpes', comment: 'Produit professionnel injecté par l’entrée du nid par un technicien en tenue de protection intégrale, à la perche télescopique si le nid est en hauteur, nid retiré quand il est accessible.', garantie: '3 mois : si un nouveau nid se forme chez vous, le technicien revient.' },
     frelons: { probleme: 'nid de guêpes ou de frelons', quoi: 'un nid de guêpes ou de frelons', comment: 'Nid traité au cœur par un technicien en tenue de protection intégrale, à la perche, sur la toiture ou depuis notre camion nacelle.', garantie: '3 mois : si un nouveau nid se forme chez vous, le technicien revient.' },
   }
@@ -264,7 +271,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
       {
         '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: c.label, item: `${SITE_URL}${s === 'punaises' ? '/services/punaises-de-lit' : s === 'puces' ? '/services/puces' : s === 'souris' ? '/services/souris' : s === 'deratisation' ? '/services/deratisation' : s === 'cafards' ? '/services/cafards-blattes' : '/services/guepes-frelons'}` },
+          { '@type': 'ListItem', position: 2, name: c.label, item: `${SITE_URL}${s === 'punaises' ? '/services/punaises-de-lit' : s === 'puces' ? '/services/puces' : s === 'mites' ? '/services/mites' : s === 'souris' ? '/services/souris' : s === 'deratisation' ? '/services/deratisation' : s === 'cafards' ? '/services/cafards-blattes' : '/services/guepes-frelons'}` },
           { '@type': 'ListItem', position: 3, name: dep.nom, item: url },
         ],
       },
@@ -423,7 +430,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         </section>
 
         {rd && <RefonteQuartiers r={rd} />}
-        {rf && <><PunQuartiers r={rf} />{(s === 'cafards' || s === 'souris' || s === 'puces') && <CafEspeces r={rf} />}{plus && <><PlusChiffres p={plus} /><PlusSignes p={plus} /></>}<PunLocal r={rf} />{plus && <PlusGuide p={plus} />}</>}
+        {rf && <><PunQuartiers r={rf} />{(s === 'cafards' || s === 'souris' || s === 'puces' || s === 'mites') && <CafEspeces r={rf} />}{plus && <><PlusChiffres p={plus} /><PlusSignes p={plus} /></>}<PunLocal r={rf} />{plus && <PlusGuide p={plus} />}</>}
         {ctx && <RefonteSignes {...ctx} />}
         {b && <DeratPourquoi b={b} />}
         {CHANTIERS[s].length > 0 && <div id="nos-chantiers"><PhotosChantiers photos={CHANTIERS[s]} titre={`Nos chantiers ${nid ? 'de destruction de nids' : `de ${c.label.toLowerCase()}`} en photos`} intro={`Photos prises par nos techniciens lors de vraies interventions, en Île-de-France.`} fond="#0d0d0d" /></div>}
@@ -511,7 +518,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {plus && <PlusChoisir p={plus} />}
         <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} atout={s === 'punaises' ? ATOUT_PUNAISES : undefined} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
-        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : s === 'punaises' ? 'Urgence punaises de lit' : s === 'cafards' ? 'Urgence cafards' : s === 'souris' ? 'Urgence souris' : s === 'puces' ? 'Urgence puces' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
+        {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : s === 'punaises' ? 'Urgence punaises de lit' : s === 'cafards' ? 'Urgence cafards' : s === 'souris' ? 'Urgence souris' : s === 'puces' ? 'Urgence puces' : s === 'mites' ? 'Urgence mites' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
         <AvisDefilants depart={(d.length + s.length) * 3} />
         {rf?.blocs && (
           <>
