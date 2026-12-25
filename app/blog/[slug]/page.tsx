@@ -417,7 +417,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             {tv && (
               <div id="video" style={{ marginTop: '28px', scrollMarginTop: '90px' }}><VideosEnHaut videos={a.videos!} titre="" sansFond pageActuelle={`/blog/${a.slug}`} grand natif enteteH2 /></div>
             )}
-            {(a.videos || a.mediasEnHaut) && (
+            {(a.videos || a.mediasEnHaut) && !!a.photos?.length && (
               <div style={{ marginTop: '20px' }}>
                 <VignettesChantier photos={a.photos} centre={recit} texte="Photos du chantier" />
               </div>

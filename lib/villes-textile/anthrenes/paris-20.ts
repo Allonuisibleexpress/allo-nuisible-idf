@@ -36,7 +36,7 @@ const x: FicheTextile = {
     { t: 'p', x: "Détail utile : des peaux d’anthrènes se trouvent parfois sur des cadavres de cafards, que les larves nettoient. L’université du Kentucky en montre une photo. Si vous avez traité des blattes l’an dernier sans ramasser les insectes morts derrière la cuisinière, vous avez peut-être nourri les suivants." },
     { t: 'h2', x: "Notre intervention, racontée depuis le palier" },
     { t: 'ul', items: [
-      "**Sur le palier** : le technicien enfile des surchaussures et regarde votre liste d’objets immobiles.",
+      "**Sur le palier** : le technicien lit avec vous votre liste d’objets immobiles.",
       "**Dans l’entrée** : porte-manteaux, bas de penderie, coffre à chaussures doublées.",
       "**Dans la chambre** : lit écarté, couette ouverte, dessus d’armoire à l’escabeau.",
       "**Dans le séjour** : tapis retourné, canapé basculé, étagères basses, lampes.",
