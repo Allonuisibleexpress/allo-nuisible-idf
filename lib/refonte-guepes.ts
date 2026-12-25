@@ -16116,9 +16116,9 @@ export const REFONTE_GUEPES: Record<string, RefontePun> = {
           photo: { src: '/villes/bagneux/petit-bois.jpg', alt: 'Un sentier de terre sous les arbres du Petit Bois de Bagneux, bordé de lierre et d’arbustes', legende: 'Le sentier du **Petit Bois**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Petit_Bois_-_Bagneux_(FR92)_-_2023-08-01_-_1.jpg' },
         },
         {
-          nom: 'Le jardin Ilan-Halimi',
-          texte: 'Wikipédia range ce jardin parmi les espaces verts dont la ville recense les arbres. La photo montre une allée bétonnée entre une ganivelle de châtaignier, un massif de fleurs roses, des marronniers et un grand conifère, au pied d’immeubles récents. Les massifs fleuris attirent les ouvrières en quête de nectar ; la colonie, elle, peut être logée sous une loggia ou dans un coffre de volet tout proche.',
-          photo: { src: '/villes/bagneux/jardin-ilan-halimi.jpg', alt: 'Allée bétonnée du jardin Ilan-Halimi entre une ganivelle, des fleurs roses, des marronniers et des immeubles', legende: 'L’allée du **jardin Ilan-Halimi**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Jardin_Ilan_Halimi_-_Bagneux_(FR92)_-_2023-08-01_-_1.jpg' },
+          nom: 'Le clos des Brugnauts',
+          texte: 'Des rangs de vigne en pleine ville : c’est ce que montre la photo de ce clos. Quand un fruit mûr s’ouvre, des guêpes viennent s’y nourrir, sans que leur nid soit pour autant dans la parcelle. Suivez plutôt la ligne de vol : la colonie peut être logée dans un muret, sous une tuile ou dans le coffre de volet d’une maison voisine. Si les ouvrières entrent et sortent toujours par le même trou, gardez vos distances et envoyez-nous une photo.',
+          photo: { src: '/villes/bagneux/clos-brugnauts.jpg', alt: 'Les rangs de vigne du clos des Brugnauts à Bagneux', legende: 'Les vignes du **clos des Brugnauts**.', credit: 'Chabe01', licence: 'CC BY-SA 4.0', page: W + 'Vignes_Clos_Brugnauts_-_Bagneux_(FR92)_-_2023-07-30_-_1.jpg' },
         },
         {
           nom: 'Une maison de ville et son jardinet',
@@ -27028,7 +27028,7 @@ export const REFONTE_GUEPES: Record<string, RefontePun> = {
         ],
       },
       attente: {
-        titre: 'Drancy : que faire en attendant notre exterminateur',
+        titre: 'Drancy : que faire en attendant notre technicien',
         faire: [
           'Garder closes les **fenêtres** côté nid.',
           'Rentrer **enfants** et animaux.',
@@ -27077,12 +27077,12 @@ export const REFONTE_GUEPES: Record<string, RefontePun> = {
         note: 'Le guide complet : [que faire face à un nid de guêpes](/blog/nid-de-guepes-que-faire).',
       },
       urgence: {
-        titre: 'Urgence guêpes à Drancy : un exterminateur 7 jours sur 7',
+        titre: 'Urgence guêpes à Drancy : un technicien 7 jours sur 7',
         intro: 'Guêpes dans la maison, piqûres répétées, allergie connue : nous partons en priorité.',
         items: [
           { t: 'Une photo suffit', x: 'Par WhatsApp, même prise de loin.' },
           { t: 'Notre société de désinsectisation, à Saint-Maurice', x: 'Puis l’A86 jusqu’à Drancy.' },
-          { t: 'Un exterminateur protégé de la tête aux pieds', x: 'Combinaison intégrale, perche, échelle.' },
+          { t: 'Un technicien protégé de la tête aux pieds', x: 'Combinaison intégrale, perche, échelle.' },
           { t: 'Une entreprise de désinsectisation engagée', x: 'Trois mois de suivi après passage.' },
         ],
       },

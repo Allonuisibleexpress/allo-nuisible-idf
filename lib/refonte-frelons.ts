@@ -32846,10 +32846,10 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         "Le plus gros des deux est le **frelon européen**, brun-roux et jaune. Il ne construit pas au grand jour : un conduit de cheminée, le grenier d’une meulière, un tronc évidé lui conviennent mieux. Si un gros insecte se cogne le soir au carreau éclairé, c’est qu’il chasse encore.",
         'Les **guêpes** commune et germanique bâtissent un nid gris en fibres de bois mâchées. Destruction de nid de guêpes et de frelons à Drancy ; la colonie culmine fin août.',
         "Les toits de meulière ont mille interstices. Quand une **ardoise**, une feuille de zinc ou une ventilation voit passer des insectes toute la journée, les combles hébergent un nid. Ne sortez ni mousse ni mastic : une issue bouchée en fait ouvrir une autre, quelquefois vers une chambre.",
-        "Un plan national, une déclinaison par chaque préfet : voilà l’organisation voulue par la **loi du 14 mars 2025** contre le frelon asiatique. Notre compte rendu écrit, remis après intervention, garde la mémoire du vôtre : date, espèce, emplacement et produit utilisé.",
+        "Un plan national, une déclinaison par chaque préfet : voilà l’organisation voulue par la **loi du 14 mars 2025** contre le frelon asiatique. Notre compte rendu écrit, remis après intervention, précise la date, l’espèce, l’emplacement et le produit utilisé.",
         "Fête en plein air, boisson sucrée, guêpe avalée de travers : une piqûre dans la gorge ou la bouche justifie le **15** ou le **112**, tout comme un visage enflé, une gêne pour respirer ou des piqûres multiples, d’après l’Assurance maladie. Le reste du temps, une piqûre isolée demande eau, savon et froid, dans cet ordre.",
-        "Le travail se joue à l’entrée du nid. Protégé par une tenue intégrale, l’**exterminateur de frelons** y dépose l’insecticide professionnel, en se servant d’une perche, d’une échelle ou de la fenêtre d’un logement. Les ouvrières passent dessus en rentrant et contaminent la reine.",
-        "Que vous habitiez un pavillon ou une tour de la Muette, les **tarifs** suivent l’accès. Photo à l’appui, nous annonçons **89 € TTC** pour un nid facile à atteindre, **149 € TTC** s’il faut une perche, **199 € TTC** en toiture, dans une cheminée ou des combles. Nacelle : devis. Garantie du nid traité : **3 mois**.",
+        "Le travail se joue à l’entrée du nid. Protégé par une tenue intégrale, notre **technicien anti-frelons** y dépose l’insecticide professionnel, en se servant d’une perche, d’une échelle ou de la fenêtre d’un logement. Les ouvrières passent dessus en rentrant et contaminent la reine.",
+        "Que vous habitiez un pavillon ou un immeuble, les **tarifs** suivent l’accès. Photo à l’appui, nous annonçons **89 € TTC** pour un nid facile à atteindre, **149 € TTC** s’il faut une perche, **199 € TTC** en toiture, dans une cheminée ou des combles. Nacelle : devis. Garantie du nid traité : **3 mois**.",
         "Pavillon ou jardin privé, la réponse des autorités est la même : la destruction d’un nid se confie à une entreprise de désinsectisation. Des réponses ministérielles parues à l’Assemblée nationale le disent, et réservent le **18** et le **112** aux urgences vitales.",
         "Les cours de pavillons et les jardins partagés accumulent pots, planches et bois. Une reine fécondée s’y glisse à l’automne, comme dans une cave ou un store replié, puis en sort au printemps pour nicher. En choisissant de **ranger en février**, vous passez avant elle.",
       ],
@@ -32864,7 +32864,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
       ],
     },
     cas: {
-      titre: 'Drancy : six situations réglées par notre exterminateur de frelons',
+      titre: 'Drancy : six situations réglées par notre technicien anti-frelons',
       cas: [
         { t: 'Des frelons dans un marronnier, près du parc', x: 'À la perche, depuis le trottoir ou le jardin.' },
         { t: 'Des guêpes sous la toiture d’une meulière', x: 'Par les combles, tuiles en place.' },
@@ -32993,12 +32993,12 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         note: 'Pour approfondir : [nid de guêpes, que faire ?](/blog/nid-de-guepes-que-faire).',
       },
       urgence: {
-        titre: 'Urgence guêpes à Drancy : un exterminateur 7j/7',
+        titre: 'Urgence guêpes à Drancy : un technicien 7j/7',
         intro: 'Piqûres, allergie, guêpes dans la maison ou un commerce : nous partons sans attendre, 7j/7.',
         items: [
           { t: 'Prix sur photo', x: 'Même prise de loin.' },
           { t: 'Une société de désinsectisation à Saint-Maurice', x: 'Par l’A86.' },
-          { t: 'Un exterminateur de frelons équipé', x: 'Combinaison, perche, nacelle.' },
+          { t: 'Un technicien anti-frelons équipé', x: 'Combinaison, perche, nacelle.' },
           { t: 'Une entreprise de désinsectisation garantie', x: '3 mois sur le nid.' },
         ],
       },
