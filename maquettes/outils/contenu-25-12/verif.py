@@ -13,10 +13,12 @@ URLS |= {'/professionnels/' + s for s in 'restaurants hotels commerces-alimentai
 URLS |= {'/blog/' + s for s in 'cafard-ou-blatte-difference petit-insecte-noir-cuisine larve-punaise-de-lit poisson-d-argent-dans-le-lit scutigere-veloce-maison surmulot-rat-brun mite-alimentaire-paquet-ferme insectes-xylophages-bois-maison'.split()}
 INTERDITS = ['naturel', 'non toxique', 'non-toxique', 'sans danger', 'inoffensif', 'sans risque', '100 %', 'éradication garantie', 'résultat garanti', 'techniciens disponibles', 'n°1', 'numéro 1', 'leader']
 CONCURRENTS = ['express', 'urgences nuisibles', 'rentokil', 'docteur nuisible', 'm3d', 'kosmos', 'anticimex', 'ecolab', 'flybusters', 'badbugs', 'super nuisible']
-def lire(f):
-    p = subprocess.run([NODE, f'{H}/lire.cjs', f], capture_output=True, text=True, env={**os.environ, 'NODE_PATH': f'{R}/node_modules'})
-    if p.returncode: raise SystemExit(f'{f} : ERREUR de syntaxe\n{p.stderr[-1500:]}')
-    return json.loads(p.stdout)
+DOSSIERS = glob.glob('lib/pros/*.ts') + glob.glob('lib/service-complement/*.ts') + glob.glob('app/blog/nouveaux/*.ts') + glob.glob('lib/blog-complements/*.ts') + glob.glob('lib/villes-textile/*/*.ts')
+FICHIERS = [os.path.relpath(f) for f in sys.argv[1:]]
+_tous = sorted({f for f in DOSSIERS if os.path.basename(f) not in ('index.ts', 'types.ts')} | set(FICHIERS))
+_p = subprocess.run([NODE, f'{H}/lire-tout.cjs'], input='\n'.join(_tous), capture_output=True, text=True, env={**os.environ, 'NODE_PATH': f'{R}/node_modules'})
+if _p.returncode: raise SystemExit(_p.stderr[-1500:])
+LUS = json.loads(_p.stdout)
 def textes(o, cle=''):
     if isinstance(o, str):
         if cle not in ('t', 'src', 'href', 'url', 'page', 'slug', 'credit', 'licence', 'ogImage', 'tone', 'date', 'maj', 'org', 'source', 'label'): yield o
@@ -30,9 +32,10 @@ def grammes(l):
     for t in l:
         w = mots(t); s |= {hash(' '.join(w[i:i+8])) & 0xffffffffffff for i in range(len(w) - 7)}
     return s
-mauvais = 0
-for f in sys.argv[1:]:
-    o = lire(f); err, av = [], []
+GRAMMES = {f: grammes(textes(o)) for f, o in LUS.items() if '__erreur' not in o}
+def controle(f):
+    o = LUS[f]; err, av = [], []
+    if '__erreur' in o: return True, f"{f} : ERREUR de syntaxe\n{o['__erreur']}" 
     T = list(textes(o)); tout = '\n'.join(T); low = tout.lower(); brut = open(f).read()
     genre = 'pro' if 'lib/pros' in f else 'service' if 'service-complement' in f else 'blog' if 'nouveaux' in f else 'suite' if 'blog-compl' in f else 'ville'
     if '—' in tout or ' – ' in tout: err.append('tiret long')
@@ -80,13 +83,17 @@ for f in sys.argv[1:]:
         info.append(f"recopie {'autre site' if 'express' in site else 'notre site'} {c:.1f} %")
         if c > lim: err.append(f'recopie {c:.1f} % (maximum {lim}) ; surtout {sorted(pages.items(), key=lambda x: -x[1])[:4]}')
     autres = {}
-    for a in glob.glob('lib/pros/*.ts') + glob.glob('lib/service-complement/*.ts') + glob.glob('app/blog/nouveaux/*.ts') + glob.glob('lib/blog-complements/*.ts') + (glob.glob('lib/villes-textile/*/*.ts') if genre == 'ville' else []):
-        if os.path.abspath(a) == os.path.abspath(f) or os.path.basename(a) in ('index.ts', 'types.ts'): continue
-        try: c = len(g & grammes(textes(lire(a))))
-        except SystemExit: continue
-        if 100 * c / max(1, len(g)) > 2: err.append(f'recopie {100*c/len(g):.1f} % avec {a}')
-    mauvais += bool(err)
-    print(f"{f} : {'OK' if not err else 'ERREURS'} · {n} mots · {nh} H2 · {nt} tableaux · {ni} photos · {len(o['faq'])} questions · {len(src)} sources · répétitions {pr:.1f} % · {' · '.join(info)}")
-    for e in err: print('   ERREUR', e)
-    for a in av: print('   avert.', a)
-sys.exit(bool(mauvais))
+    for a, ga in GRAMMES.items():
+        if a == f or ('villes-textile' in a and genre != 'ville'): continue
+        c = 100 * len(g & ga) / max(1, len(g))
+        if c > 2: err.append(f'recopie {c:.1f} % avec {a}')
+    lignes = [f"{f} : {'OK' if not err else 'ERREURS'} · {n} mots · {nh} H2 · {nt} tableaux · {ni} photos · {len(o['faq'])} questions · {len(src)} sources · répétitions {pr:.1f} % · {' · '.join(info)}"]
+    lignes += [f'   ERREUR {e}' for e in err] + [f'   avert. {a}' for a in av]
+    return bool(err), '\n'.join(lignes)
+if __name__ == '__main__':
+    import multiprocessing as mp
+    if len(FICHIERS) > 4:
+        with mp.get_context('fork').Pool(4) as p: R_ = p.map(controle, FICHIERS)
+    else: R_ = [controle(f) for f in FICHIERS]
+    for _, t in R_: print(t)
+    sys.exit(any(b for b, _ in R_))
