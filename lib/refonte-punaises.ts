@@ -36535,7 +36535,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         'La veille au soir, tout doit être en place : draps et housses sortis d’un cycle à 60 °C, vêtements propres à l’abri de leurs sacs fermés, peluches au congélateur, lits à distance des murs ([la check-list](/blog/preparer-logement-traitement-punaises-de-lit)).',
         'Nous écrivons le **tarif** avant de nous déplacer : pour un studio ou un T1, **290 € TTC**, les deux interventions comprises ; pour un pavillon, un chiffrage gratuit.',
         'Pour choisir une **entreprise de désinsectisation** à Drancy, demandez la carte Certibiocide, un devis qui prévoit le second passage et une attestation de fin. Un prix bas annoncé au téléphone qui s’envole sur place doit vous alerter ([les arnaques](/blog/arnaques-deratisation-nuisibles)).',
-        'Drancy touche Bobigny, Bondy, La Courneuve, Le Blanc-Mesnil et Le Bourget. La limite communale n’arrête pas l’insecte. Si un parent se gratte de l’autre côté, notre **exterminateur de punaises de lit** réserve la même journée aux deux logements, et l’**élimination** est complète.',
+        'Drancy touche Bobigny, Bondy, La Courneuve, Le Blanc-Mesnil et Le Bourget. La limite communale n’arrête pas l’insecte. Si un parent se gratte de l’autre côté, notre **technicien anti-punaises de lit** réserve la même journée aux deux logements, et l’**élimination** est complète.',
       ],
     },
     intervention: {
@@ -36548,7 +36548,7 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
       ],
     },
     cas: {
-      titre: 'Pavillons, cités-jardins, tours : notre exterminateur de punaises de lit dans les rues de Drancy',
+      titre: 'Pavillons, cités-jardins, tours : notre technicien anti-punaises de lit dans les rues de Drancy',
       cas: [
         { t: 'Maison en meulière', x: 'Planchers et escaliers à la vapeur.' },
         { t: 'Cité-jardin', x: 'Maisons mitoyennes visitées le même jour.' },
@@ -36680,12 +36680,12 @@ export const REFONTE_PUNAISES: Record<string, RefontePun> = {
         note: 'Elles ne viennent pas toutes seules : [voici comment on attrape des punaises de lit](/blog/comment-attrape-t-on-des-punaises-de-lit).',
       },
       urgence: {
-        titre: 'Urgence punaises de lit à Drancy : un exterminateur sans délai',
+        titre: 'Urgence punaises de lit à Drancy : un technicien sans délai',
         intro: 'Un enfant qui ne dort plus, des piqûres chaque nuit, un emménagement imminent : nous vous envoyons un technicien au plus vite, semaine et week-end, sans majoration.',
         items: [
           { t: 'Un avis sur photo', x: 'Par WhatsApp, avec un prix ferme.' },
           { t: 'Le second passage compris', x: 'À Drancy, le forfait le comprend ; pour un pavillon, le chiffrage est gratuit.' },
-          { t: 'L’exterminateur de punaises de lit qui connaît les neuf quartiers de Drancy', x: 'Technicien Certibiocide, pavillons et grands ensembles.' },
+          { t: 'Le technicien anti-punaises de lit qui connaît les neuf quartiers de Drancy', x: 'Technicien Certibiocide, pavillons et grands ensembles.' },
           { t: 'Une société de désinsectisation à l’écoute', x: 'Notre entreprise de désinsectisation suit chaque dossier drancéen jusqu’à la fin de la garantie.' },
         ],
       },

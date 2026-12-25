@@ -51,7 +51,7 @@ const fiche: RefontePun = {
       {
         nom: 'Les résidences et les grands ensembles, du nord au sud',
         texte: 'Wikipédia situe la cité des Musiciens au nord, les ensembles Abbé-Grégoire-Mirabeau-Lincoln et Tertres-Cuverons au sud. **Ce que cela change :** l’échelle. Un locataire peut nous montrer ses fourmis, mais l’immeuble a un gestionnaire, et lui seul peut commander un traitement des gaines ou de la cage d’escalier. Le prix se calcule alors pour un groupe de logements. Votre rôle consiste à fournir l’étage, la pièce et les photos.',
-        photo: photoVille('bagneux', 'jardin-ilan-halimi.jpg', 'Allée bétonnée du jardin Ilan-Halimi entre une ganivelle, des fleurs roses, des marronniers et des immeubles', 'Le **jardin Ilan-Halimi**, entre arbres et immeubles : pour une résidence, on chiffre un ensemble de logements et non une pelouse.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Jardin_Ilan_Halimi_-_Bagneux_(FR92)_-_2023-08-01_-_1.jpg'),
+        photo: photoVille('bagneux', 'espace-leo-ferre.jpg', 'L’allée de l’espace Léo-Ferré entre des haies taillées et des arbres, devant un bâtiment de brique claire', 'L’**espace Léo-Ferré**, entre haies et immeubles : pour une résidence, on chiffre un ensemble de logements et non une pelouse.', 'Chabe01', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Square_L%C3%A9o_Ferr%C3%A9_-_Bagneux_(FR92)_-_2023-07-30_-_1.jpg'),
       },
       {
         nom: 'Autour du terminus Bagneux - Lucie Aubrac',
