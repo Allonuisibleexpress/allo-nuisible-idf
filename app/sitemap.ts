@@ -1,3 +1,4 @@
+import { ficheTextile } from '@/lib/villes-textile'
 import { SECTEURS_PRO } from '@/lib/pros'
 import { REFONTE_DERATISATION } from '@/lib/refonte-deratisation'
 import { REFONTE_DERAT_DEP } from '@/lib/refonte-deratisation-departements'
@@ -49,8 +50,8 @@ const MAJ_VILLE: Record<string, (s: string) => string | undefined> = {
   souris: (s) => refonteSouris(s)?.maj ?? CONFIG_SOURIS.maj,
   fourmis: (s) => refonteFourmis(s)?.maj ?? CONFIG_FOURMIS.maj,
   puces: (s) => refontePuces(s)?.maj ?? CONFIG_PUCES.maj,
-  acariens: () => CONFIG_ACARIENS.maj,
-  anthrenes: () => CONFIG_ANTHRENES.maj,
+  acariens: (s) => ficheTextile(`/acariens/${s}`)?.maj ?? CONFIG_ACARIENS.maj,
+  anthrenes: (s) => ficheTextile(`/anthrenes/${s}`)?.maj ?? CONFIG_ANTHRENES.maj,
   'chenilles-processionnaires': (s) => refonteChenilles(s)?.maj ?? CONFIG_CHENILLES.maj,
   'destruction-nid-frelon': (s) => refonteFrelons(s)?.maj ?? CONFIG_FRELONS.maj,
   'destruction-nid-guepes': (s) => refonteGuepes(s)?.maj ?? CONFIG_GUEPES.maj,

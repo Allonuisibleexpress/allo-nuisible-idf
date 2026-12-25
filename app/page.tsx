@@ -3,6 +3,8 @@ import { SignaturePage } from '@/components/DatesPage'
 import FaqLien from '@/components/FaqLien'
 import { ENTREPRISE } from '@/lib/entreprise'
 import { pageMetadata } from '@/lib/seo'
+import SectionsTexte from '@/components/SectionsTexte'
+import { GUIDE_ACCUEIL } from '@/lib/accueil-guide'
 import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
 import NosNuisibles from '@/components/NosNuisibles'
@@ -123,6 +125,7 @@ export default function Home() {
         <PourquoiNous />
         <AvantApres />
         <PhotosChantiers photos={['cryoFoyer', 'litCryo', 'nidGuepes', 'toit']} />
+        <SectionsTexte blocs={GUIDE_ACCUEIL} />
         <AvisDefilants fond="#111" />
 
         {/* FAQ */}
