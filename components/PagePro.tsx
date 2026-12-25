@@ -41,7 +41,7 @@ export default function PagePro({ f, voisins }: { f: FichePro; voisins: FichePro
         <section className="pt-8 md:pt-12 pb-14 px-4 text-center pro-haut">
           <div className="max-w-4xl mx-auto">
             <nav aria-label="Fil d'Ariane" className="text-xs text-white/60 mb-6"><a href="/" className="hover:text-white">Accueil</a> / <a href="/professionnels" className="hover:text-white">Professionnels</a> / <span className="text-white/80">{f.nom}</span></nav>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-[1.05] mb-5 tracking-tight">{f.h1} <span className="text-[#F0562A]">{f.h1Orange}</span></h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-[1.05] mb-5 tracking-tight">{f.h1.replace(/ :$/, '\u00a0:')} <span className="text-[#F0562A]">{f.h1Orange}</span></h1>
             <p className="text-xs text-white/60 mb-5">Rédigé par <a href="/auteur/houssem-hattab" rel="author" className="underline">{GERANT_NOM}</a>, gérant d’Allo Nuisible IDF. <DatesTexte chemin={chemin} maj={f.maj} /></p>
             <p className="text-lg text-white/75 max-w-2xl mx-auto mb-8 leading-relaxed">{enrichi(f.accroche)}</p>
             {appel}

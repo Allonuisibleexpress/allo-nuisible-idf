@@ -57,7 +57,7 @@ const fiche: FicheTextile = {
     { t: "p", x: "Nous pouvons établir un plan de pièges, former l’équipe à reconnaître une mue et intervenir hors ouverture, sur devis. Aucune pulvérisation n’est faite sur une œuvre. Son traitement relève d’un restaurateur, et nous travaillons sur le local, pas sur la pièce exposée." },
 
     { t: "h2", x: "Pourquoi le problème revient, et comment couper court" },
-    { t: "p", x: "Trois oublis reviennent toujours dans le raisonnement : le grenier que l’on a jugé « trop haut », le sac de l’aspirateur gardé au placard, le nid d’oiseaux que l’on pensait vide de tout. Un nid occupé ne se touche pas ; on attend le départ des jeunes, puis on nettoie et on ferme l’accès." },
+    { t: "p", x: "Trois oublis reviennent toujours dans le raisonnement : le grenier que l’on a jugé « trop haut », le sac de l’aspirateur gardé au placard, le nid d’oiseaux que l’on pensait vide de tout. Le nid d’un oiseau protégé ne se retire pas sans autorisation, même vide ; on assainit alors le côté intérieur et on ferme le passage vers les pièces." },
     { t: "p", x: "Côté habitudes, préférez une boîte hermétique à un coffre en cèdre : l’université de Californie juge ce bois peu fiable, car son huile s’évapore avec le temps. Les poils et débris de rongeurs nourrissent aussi les larves ; en cas de doute, lisez [souris à Vitry-sur-Seine](/souris/vitry-sur-seine). Plus au nord, les lofts et ateliers ont leur page dédiée : [anthrènes à Ivry-sur-Seine](/anthrenes/ivry-sur-seine)." },
   ],
   faq: [

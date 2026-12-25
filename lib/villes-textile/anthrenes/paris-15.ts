@@ -73,6 +73,7 @@ const x: FicheTextile = {
     { label: "Université de Californie, UC IPM, Carpet Beetles (en anglais)", url: "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7436.html" },
     { label: "Université du Kentucky, Carpet Beetles (en anglais)", url: "https://entomology.ca.uky.edu/ef601" },
     { label: "Wikipédia, 15e arrondissement de Paris", url: "https://fr.wikipedia.org/wiki/15e_arrondissement_de_Paris" },
+    { label: "Arrêté du 29 octobre 2009, oiseaux protégés (AIDA, Ineris)", url: "https://aida.ineris.fr/reglementation/arrete-291009-fixant-liste-oiseaux-proteges-lensemble-territoire-modalites" },
   ],
 }
 export default x

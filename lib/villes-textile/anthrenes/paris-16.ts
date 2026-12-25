@@ -68,6 +68,7 @@ const x: FicheTextile = {
     { label: "Université du Kentucky, Carpet Beetles (en anglais)", url: "https://entomology.ca.uky.edu/ef601" },
     { label: "Université du Colorado, Dermestid Beetles (en anglais)", url: "https://extension.colostate.edu/topic-areas/insects/carpet-beetles-5-549/" },
     { label: "Wikipédia, 16e arrondissement de Paris", url: "https://fr.wikipedia.org/wiki/16e_arrondissement_de_Paris" },
+    { label: "Arrêté du 29 octobre 2009, oiseaux protégés (AIDA, Ineris)", url: "https://aida.ineris.fr/reglementation/arrete-291009-fixant-liste-oiseaux-proteges-lensemble-territoire-modalites" },
   ],
 }
 export default x
