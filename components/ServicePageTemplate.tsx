@@ -217,7 +217,7 @@ export default function ServicePageTemplate({ data, chemin, signature }: { data:
               </p>
               {data.chantier && (
                 <div className="-mt-4 mb-8">
-                  <VignettesChantier photos={data.chantier.photos} centre texte={data.chantier.vignettes ?? 'Un de nos chantiers en images'} />
+                  <VignettesChantier photos={data.chantier.photos} ancre={data.chantier.photos?.length ? '#chantier-en-images' : '#videos-chantier'} centre texte={data.chantier.vignettes ?? 'Un de nos chantiers en images'} />
                 </div>
               )}
 
