@@ -34,6 +34,7 @@ function riche(t: string) {
     return s
   })
 }
+import { DEPS_MITES } from '@/lib/refonte-mites-dep/liste'
 const DEPS = [['val-de-marne', 'Val-de-Marne'], ['paris', 'Paris'], ['hauts-de-seine', 'Hauts-de-Seine'], ['seine-saint-denis', 'Seine-Saint-Denis'], ['essonne', 'Essonne'], ['yvelines', 'Yvelines'], ['seine-et-marne', 'Seine-et-Marne'], ['val-d-oise', 'Val-d’Oise']]
 
 export default function PagePrixNuisible({ params }: { params: { nuisible: string } }) {
@@ -319,7 +320,7 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
               <p className="text-white/65 mb-6">Le prix est le même dans toute l’Île-de-France. Chaque page ville détaille le contexte local et nos interventions sur place.</p>
               {p.depBase && (
                 <ul className="flex flex-wrap justify-center gap-2 mb-5">
-                  {DEPS.map(([s, n]) => <li key={s}><a href={`${p.depBase}/${s}`} className="inline-block text-sm font-bold text-white/85 hover:text-white rounded-full px-4 py-2 cs-carte" >{n}</a></li>)}
+                  {DEPS.filter(([s]) => p.depBase !== '/mites' || DEPS_MITES.some((x) => x === s)).map(([s, n]) => <li key={s}><a href={`${p.depBase}/${s}`} className="inline-block text-sm font-bold text-white/85 hover:text-white rounded-full px-4 py-2 cs-carte" >{n}</a></li>)}
                 </ul>
               )}
               <ul className="flex flex-wrap justify-center gap-1.5">

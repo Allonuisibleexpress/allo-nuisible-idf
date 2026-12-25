@@ -34,6 +34,7 @@ const services = [
   { label: 'Nettoyage syndrome de Diogène', href: '/services/nettoyage-diogene' },
   { label: 'Chenilles processionnaires', href: '/services/chenilles-processionnaires' },
   { label: 'Acariens', href: '/services/acariens' },
+  { label: 'Mites', href: '/services/mites' },
   { label: 'Anthrènes', href: '/services/anthrenes' },
   { label: 'Traitements sans produit chimique', href: '/services/traitements-sans-produit-chimique' },
 ]

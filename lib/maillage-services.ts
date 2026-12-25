@@ -1,5 +1,6 @@
 // Maillage des pages services (12/11/2026) : pages département du nuisible, tous les articles du blog sur le sujet,
 // et les autres services. Calculé côté serveur et passé au modèle (seuls les liens sont envoyés au navigateur).
+import { DEPS_MITES } from '@/lib/refonte-mites-dep/liste'
 import { ARTICLES } from '@/app/blog/articles'
 
 type Bloc = { title: string; links: Array<{ href: string; label: string }> }
@@ -12,7 +13,7 @@ const SERVICES: { path: string; base?: string; nom: string; themes: string[] }[]
   { path: '/services/cafards-blattes', base: '/cafards', nom: 'Cafards', themes: ['Cafards'] },
   { path: '/services/puces', base: '/puces', nom: 'Puces', themes: ['Puces'] },
   { path: '/services/souris', base: '/souris', nom: 'Souris', themes: ['Rongeurs'] },
-  { path: '/services/mites', nom: 'Mites', themes: [] },
+  { path: '/services/mites', base: '/mites', nom: 'Mites', themes: [] },
   { path: '/services/fourmis', nom: 'Fourmis', themes: ['Fourmis'] },
   { path: '/services/acariens', nom: 'Acariens', themes: ['Acariens'] },
   { path: '/services/anthrenes', nom: 'Anthrènes', themes: ['Insectes'] },
@@ -67,7 +68,7 @@ export function maillageService(path: string): Bloc[] {
   const s = SERVICES.find((x) => x.path === path)
   if (!s) return []
   const blocs: Bloc[] = []
-  if (s.base) blocs.push({ title: `${s.nom} par département`, links: DEPS.map(([d, n]) => ({ href: `${s.base}/${d}`, label: `${s.nom} : ${n}` })) })
+  if (s.base) blocs.push({ title: `${s.nom} par département`, links: DEPS.filter(([d]) => s.base !== '/mites' || DEPS_MITES.some((x) => x === d)).map(([d, n]) => ({ href: `${s.base}/${d}`, label: `${s.nom} : ${n}` })) })
   const articles = ARTICLES.filter((a) => s.themes.includes(a.category)).sort((a, b) => b.date.localeCompare(a.date))
   if (articles.length) blocs.push({ title: `Tous nos articles : ${s.nom.toLowerCase()}`, links: articles.map((a) => ({ href: `/blog/${a.slug}`, label: a.seoTitle })) })
   if (VOISINS[path]) blocs.push(VOISINS[path])
