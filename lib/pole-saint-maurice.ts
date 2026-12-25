@@ -19,7 +19,7 @@ export const FAMILLES: Record<Famille, string> = {
   zones: 'Tous nos services',
 }
 
-const TOUT: Famille[] = ['zones', 'deratisation', 'punaises-de-lit', 'cafards', 'souris', 'fourmis', 'acariens', 'puces', 'destruction-nid-frelon', 'destruction-nid-guepes', 'anthrenes']
+const TOUT: Famille[] = ['zones', 'deratisation', 'punaises-de-lit', 'cafards', 'souris', 'fourmis', 'acariens', 'puces', 'mites', 'destruction-nid-frelon', 'destruction-nid-guepes', 'anthrenes']
 export const POLE: { slug: string; nom: string; km: number; pages: Famille[] }[] = [
   { slug: 'saint-maurice', nom: 'Saint-Maurice', km: 0, pages: TOUT },
   { slug: 'maisons-alfort', nom: 'Maisons-Alfort', km: 1.8, pages: TOUT },
@@ -35,7 +35,7 @@ export const POLE: { slug: string; nom: string; km: number; pages: Famille[] }[]
   { slug: 'saint-maur-des-fosses', nom: 'Saint-Maur-des-Fossés', km: 4.2, pages: [...TOUT, 'chenilles-processionnaires'] },
   { slug: 'fontenay-sous-bois', nom: 'Fontenay-sous-Bois', km: 4.3, pages: TOUT },
   { slug: 'vitry-sur-seine', nom: 'Vitry-sur-Seine', km: 4.7, pages: TOUT.filter((f) => f !== 'destruction-nid-frelon') },
-  { slug: 'villejuif', nom: 'Villejuif', km: 6.6, pages: ['zones', 'deratisation', 'punaises-de-lit', 'souris', 'fourmis', 'acariens', 'puces', 'destruction-nid-guepes', 'anthrenes'] },
+  { slug: 'villejuif', nom: 'Villejuif', km: 6.6, pages: ['zones', 'deratisation', 'punaises-de-lit', 'souris', 'fourmis', 'acariens', 'puces', 'mites', 'destruction-nid-guepes', 'anthrenes'] },
 ]
 
 export function lienPole(f: Famille, slug: string) {

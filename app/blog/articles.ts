@@ -2465,7 +2465,7 @@ export const ARTICLES: Article[] = [
     category: 'Insectes',
     readMin: 12,
     tldr: "La mite alimentaire (en général la pyrale des fruits secs, Plodia interpunctella) a des ailes bicolores, gris pâle à la base et cuivrées au bout ; elle vole dans les pièces éclairées et ses larves vivent dans la farine, les céréales, les fruits secs ou le chocolat. La mite des vêtements (Tineola bisselliella) est beige doré, uniforme, fuit la lumière et ses larves mangent la laine, la soie, la fourrure et les plumes. Selon l'université du Kentucky, un petit papillon vu dans une cuisine bien éclairée est plus probablement une mite alimentaire. Le traitement n'est pas le même : on jette les aliments infestés dans un cas, on lave, on congèle ou on fait nettoyer les textiles dans l'autre.",
-    service: { href: '/services/desinfection', label: 'Désinsectisation en Île-de-France, devis gratuit' },
+    service: { href: '/services/mites', label: 'Traitement des mites en Île-de-France, dès 120 €' },
     ogImage: '/identifier/plodia.jpg',
     blocks: [
       { t: 'p', x: "Un petit papillon s'envole quand vous ouvrez un placard. Est-ce une **mite alimentaire**, venue d'un paquet de farine ou de céréales, ou une **mite des vêtements**, qui grignote vos pulls en laine ? La question n'a rien d'anodin : les deux insectes se ressemblent au premier coup d'œil, mais **ils ne mangent pas la même chose, ne se cachent pas au même endroit et ne se traitent pas de la même façon**. Se tromper, c'est vider la cuisine alors que le foyer est dans la penderie, ou l'inverse." },
@@ -2547,7 +2547,7 @@ export const ARTICLES: Article[] = [
         "vous n'arrivez pas à savoir **quel insecte** est en cause (mite, anthrène, autre) ;",
         "le foyer semble venir d'un **endroit inaccessible** : grenier, faux plafond, conduit, nid d'oiseau dans un mur.",
       ] },
-      { t: 'p', x: "Chez Allo Nuisible IDF, nos techniciens certifiés Certibiocide identifient l'espèce, cherchent le foyer et traitent les plinthes, les bords de moquette et les recoins, jamais les vêtements eux-mêmes. Le prix est donné **sur devis gratuit** ; vous trouverez des repères sur notre page [tarifs de désinfection et désinsectisation](/tarifs/desinfection) et le détail de l'intervention sur la page [désinfection et désinsectisation](/services/desinfection). Pour un doute sur l'insecte, notre outil [identifier un nuisible](/identifier-nuisible) compare les espèces les plus courantes, et notre article [insecte marron dans la maison](/blog/insecte-marron-maison) aide à écarter les confusions." },
+      { t: 'p', x: "Chez Allo Nuisible IDF, nos techniciens certifiés Certibiocide identifient l'espèce, cherchent le foyer et traitent les plinthes, les bords de moquette et les recoins, jamais les vêtements eux-mêmes. Le prix est donné **sur devis gratuit** ; vous trouverez des repères sur notre page [tarifs de désinfection et désinsectisation](/tarifs/mites) et le détail de l'intervention sur la page [désinfection et désinsectisation](/services/mites). Pour un doute sur l'insecte, notre outil [identifier un nuisible](/identifier-nuisible) compare les espèces les plus courantes, et notre article [insecte marron dans la maison](/blog/insecte-marron-maison) aide à écarter les confusions." },
       { t: 'callout', tone: 'ok', title: 'Le bon réflexe', x: "Avant de traiter, **posez-vous deux questions** : où ai-je vu le papillon (cuisine éclairée ou placard sombre) ? Et de quelle couleur sont ses ailes (deux tons ou uniformes) ? En règle générale, ces deux indices suffisent à savoir s'il faut **vider les placards de la cuisine** ou **sortir les lainages**." },
     ],
     faq: [
@@ -15699,7 +15699,7 @@ export const ARTICLES: Article[] = [
     category: 'Insectes',
     readMin: 10,
     tldr: "La mite des vêtements est un petit papillon beige doré. L'adulte ne mange presque rien : ce sont ses larves qui trouent la laine, le cachemire, la soie et la fourrure, surtout les textiles rangés sales. Elle arrive généralement avec des vêtements, des tapis ou des meubles d'occasion. Sans traitement, elle gagne les autres placards, les tapis et les fauteuils, et détruit des pièces de valeur. Pour en finir : trier, laver à 60 °C ou congeler deux semaines à -18 °C, aspirer et traiter les cachettes. Pour ne plus en avoir : ranger propre, fermé, et surveiller.",
-    service: { href: '/services/desinfection', label: 'Désinfection et désinsectisation en Île-de-France' },
+    service: { href: '/services/mites', label: 'Traitement des mites en Île-de-France, dès 120 €' },
     blocks: [
       { t: 'p', x: "Un trou dans votre pull en cachemire préféré, de petits papillons beiges qui s'envolent quand vous ouvrez le placard : ce sont des **mites des vêtements**. Ce guide reprend tout : **d'où elles viennent**, comment elles vivent, **ce qui se passe si on ne traite pas**, comment **s'en débarrasser** et comment **ne plus jamais en avoir**. Les mites de la cuisine sont d'autres insectes : voir notre article sur [les mites alimentaires](/blog/mites-alimentaires-cuisine)." },
       { t: 'h2', x: "Qui est vraiment la mite des vêtements ?" },
@@ -15819,7 +15819,7 @@ export const ARTICLES: Article[] = [
     category: 'Insectes',
     readMin: 8,
     tldr: "Les mites alimentaires sont de petits papillons, habituellement la pyrale des fruits secs (Plodia interpunctella). Elles arrivent, dans presque tous les cas, avec un aliment acheté déjà infesté : farine, céréales, fruits secs, chocolat, épices ou graines pour animaux. Sans traitement, elles gagnent tous les placards, gâchent les provisions et s'installent dans les fentes et au plafond. Pour en finir : jeter les aliments touchés, vider, aspirer et laver les placards, traiter les cachettes. Pour ne plus en avoir : bocaux hermétiques et piège de surveillance.",
-    service: { href: '/services/desinfection', label: 'Désinfection et désinsectisation en Île-de-France' },
+    service: { href: '/services/mites', label: 'Traitement des mites en Île-de-France, dès 120 €' },
     blocks: [
       { t: 'p', x: "De petits papillons qui volettent dans la cuisine le soir, des **fils de soie** dans un paquet de farine, de **petites chenilles** dans les rainures du placard ou au plafond : ce sont des **mites alimentaires**. Ce guide reprend tout : **d'où elles viennent**, comment elles vivent, **ce qui se passe si on ne traite pas**, comment **s'en débarrasser** et comment **ne plus jamais en avoir**. Elles ne touchent pas aux vêtements : pour les trous dans les pulls, voir [les mites des vêtements](/blog/mites-vetements-origine-traitement-prevention)." },
       { t: 'h2', x: "Qui sont ces papillons de la cuisine ?" },

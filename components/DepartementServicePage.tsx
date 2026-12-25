@@ -220,7 +220,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
   const autresDeps = DEP_SLUGS.filter((x) => x !== d && pageDepExiste(s, x))
   // Articles du blog sur le même nuisible (13/11/2026)
   const CAT: Record<string, string> = { deratisation: 'Rongeurs', souris: 'Rongeurs', punaises: 'Punaises de lit', frelons: 'Guêpes et frelons', guepes: 'Guêpes et frelons', cafards: 'Cafards', puces: 'Puces', mites: 'Mites' }
-  const articlesDep = ARTICLES.filter((x) => x.category === CAT[s]).sort((x, y) => y.date.localeCompare(x.date)).slice(0, 9)
+  const articlesDep = ARTICLES.filter((x) => (s === 'mites' ? x.slug.startsWith('mites-') || x.slug === 'anthrenes-origine-traitement' : x.category === CAT[s])).sort((x, y) => y.date.localeCompare(x.date)).slice(0, 9)
   const autresServices = (Object.keys(SERVICES_DEP) as ServiceDep[]).filter((x) => x !== s && pageDepExiste(x, d))
   const villesProches = villes.slice(0, 6).map((v) => v.nom)
   // Villes autour de notre base de Saint-Maurice (18/11/2026), mises en avant sur toutes les pages département
