@@ -85,7 +85,7 @@ export const PRIX_GUEPES: PagePrix = {
   ],
   quiPaie: [
     'Un nid dans votre jardin ou sur votre maison est à la charge du **propriétaire** ou de l’**occupant**. En location, cela se discute selon l’emplacement : un nid dans la toiture relève plutôt du propriétaire.',
-    'En **copropriété**, un nid dans les parties communes (toiture, arbres du jardin commun) est à la charge du syndic. Sur la **voie publique** ou dans un parc, c’est la **mairie**. Le frelon asiatique est classé danger sanitaire de 2e catégorie, et certaines communes participent au coût.',
+    'En **copropriété**, un nid dans les parties communes (toiture, arbres du jardin commun) est à la charge du syndic. Sur la **voie publique** ou dans un parc, c’est la **mairie**. Le frelon asiatique est une espèce exotique envahissante, et certaines communes participent au coût.',
   ],
   deroule: [
     { t: 'Appel ou photo', x: 'Vous décrivez le nid ou envoyez une photo prise de loin : nous vous donnons le prix.' },

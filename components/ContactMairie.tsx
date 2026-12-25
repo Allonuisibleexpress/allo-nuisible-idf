@@ -162,7 +162,7 @@ export default function ContactMairie({ slug, service, a }: { slug: string; serv
   if (!m) return null
   const t = TEXTES[service === 'guepes' ? 'frelons' : service]
   const titre = pick(slug + service, [
-    `Un problème de ${t.nuisible} ${a} ? N’hésitez pas à contacter votre mairie`,
+    `Un problème ${/^[aeiouhéè]/i.test(t.nuisible) ? 'd’' : 'de '}${t.nuisible} ${a} ? N’hésitez pas à contacter votre mairie`,
     `${t.nuisible.charAt(0).toUpperCase() + t.nuisible.slice(1)} ${a} : pensez aussi à votre mairie`,
     `${t.nuisible.charAt(0).toUpperCase() + t.nuisible.slice(1)} : le rôle de votre mairie ${a}`,
   ])

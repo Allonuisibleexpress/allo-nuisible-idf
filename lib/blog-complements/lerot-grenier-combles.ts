@@ -1,0 +1,128 @@
+import type { ComplementArticle } from './types'
+
+const complement: ComplementArticle = {
+  blocks: [
+    { t: 'h2', x: "Peut-on tuer un lérot ? Son vrai statut, texte par texte" },
+    { t: 'p', x: "Non, ne le tuez pas : **le lérot est une espèce qui disparaît d'une partie de l'Europe**, et il existe une façon simple de récupérer votre grenier sans lui faire de mal. Son statut est souvent mal expliqué, parce que quatre textes se superposent et ne disent pas la même chose. Voici ce que chacun contient réellement, avec sa portée." },
+    { t: 'table', head: ["Texte ou liste", "Ce qui est écrit pour le lérot", "Ce que cela change pour vous"], rows: [
+      ["Liste rouge mondiale (UICN, évaluation 2024)", "Vulnérable", "L'espèce est menacée à l'échelle de son aire, l'Europe"],
+      ["Liste rouge de France (2017)", "Préoccupation mineure, tendance inconnue", "Encore présent chez nous, mais personne ne sait dire s'il recule"],
+      ["Liste rouge de Franche-Comté (2011)", "Quasi menacé", "La situation varie beaucoup d'une région à l'autre"],
+      ["Convention de Berne, annexe III", "Toute la famille des gliridés y figure", "Les États doivent encadrer sa capture et sa mise à mort"],
+      ["Directive européenne Habitats", "Non mentionné", "Pas de protection stricte par ce texte"],
+    ] },
+    { t: 'p', x: "La **convention de Berne** mérite une explication. Signée en 1979, elle classe les animaux dans plusieurs annexes. L'annexe III, celle du lérot, du loir et du muscardin, demande aux pays signataires de maintenir les populations hors de danger. Son article 8 leur demande aussi d'interdire les moyens de capture ou de mise à mort non sélectifs, et l'annexe IV en donne la liste : le **poison et les appâts empoisonnés** y sont écrits noir sur blanc, à côté des collets et du gazage." },
+    { t: 'p', x: "En clair, le lérot n'a pas en France la protection intégrale d'une chauve-souris, mais il n'est pas non plus un nuisible au sens de la loi. La Ligue pour la protection des oiseaux le résume ainsi : **ni classé nuisible, ni protégé**. Notre position est plus simple que le droit : nous ne posons ni raticide, ni plaque de glu, ni piège mortel pour un lérot. Un doute sur un cas particulier, un chantier par exemple ? La direction départementale des territoires ou l'Office français de la biodiversité sont les bons interlocuteurs." },
+    { t: 'callout', tone: 'info', title: "Une disparition en silence", x: "Selon l'encyclopédie Wikipédia en allemand, l'aire occupée par le lérot en 2015 ne représentait plus que 49 % de celle de 1978. Il est considéré comme éteint en Lituanie, en Finlande et en Slovaquie. La France, l'Espagne, l'Italie et le Portugal font partie de ses derniers bastions." },
+
+    { t: 'h2', x: "Quand boucher les trous sans enfermer l'animal ? Le calendrier mois par mois" },
+    { t: 'p', x: "**Deux fenêtres dans l'année : de la mi-avril à la mi-mai, puis de début septembre à la mi-octobre.** Ce sont les périodes données pour le lérot par un guide destiné aux propriétaires, publié avec l'appui de la déléguée à la protection animale du Land de Hesse, en Allemagne. En dehors de ces semaines, vous risquez d'emmurer un dormeur ou une portée." },
+    { t: 'img', src: '/blog/lerot-endormi-dans-son-nid.jpg', alt: "Lérot endormi, roulé en boule dans un nid de fibres et de laine, la queue rabattue sur la tête", legende: "Un **lérot endormi** en décembre, la queue rabattue sur le masque noir. Dans cet état, il ne peut pas fuir : fermer la sortie le condamne.", credit: 'Markbenecke', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Sleeping_gartenschlaefer_Eliomys_quercinus_Rodentia_Gliridae_Cologne_Germany_Dec_2020_Westfriedhof_Cemetery_IMG_2684.jpg' },
+    { t: 'table', head: ["Période", "Ce que fait le lérot", "Ce que vous pouvez faire"], rows: [
+      ["Mi-octobre à mars", "Il dort, avec de brefs réveils", "Rien dans son coin. Photographier les accès, préparer les travaux"],
+      ["Début avril", "Il se réveille amaigri et cherche à manger", "Ranger, retirer la nourriture, observer ses sorties"],
+      ["Mi-avril à mi-mai", "Accouplements, pas encore de petits", "Première fenêtre : fermer après avoir vérifié qu'il est dehors"],
+      ["Fin mai à août", "Naissances et élevage des jeunes", "Ne rien fermer, ne rien déloger"],
+      ["Septembre à mi-octobre", "Il engraisse, les jeunes sont autonomes", "Seconde fenêtre, la plus confortable pour un chantier"],
+    ] },
+    { t: 'p', x: "La femelle porte ses petits **21 à 23 jours** et met le plus souvent au monde quatre à six jeunes, en mai ou en juin. Ils deviennent indépendants vers 50 jours, d'après la société néerlandaise d'étude des mammifères. Si vous fermez en juin, la mère reste dehors et la portée meurt dans l'isolant. C'est cruel, et vous héritez en plus d'une odeur que personne ne pourra atteindre : tout ce qu'il faut savoir sur ce cas se trouve dans [l'article sur le rongeur mort dans un mur](/blog/rat-mort-dans-le-mur-odeur)." },
+    { t: 'p', x: "Autre raison de ne pas se précipiter en hiver : le sommeil coûte très cher à l'animal. Il perd **jusqu'à la moitié de son poids** avant le printemps, et près d'un jeune sur deux ne survit pas à sa première saison froide, selon l'association Pro Natura. Un réveil forcé par un chantier ou par une lampe brûle des réserves qu'il ne pourra pas refaire en janvier." },
+
+    { t: 'h2', x: "Comment fermer les combles pour de bon : 2 cm suffisent à le laisser passer" },
+    { t: 'p', x: "Un lérot se glisse dans **un passage de 2 cm**, prévient le musée de la nature des Grisons, en Suisse. La plupart des propriétaires cherchent un trou gros comme le poing et passent à côté du vrai accès : un jour entre deux tuiles de rive, un bardage qui bâille, une grille absente. Faites le tour par temps clair, depuis l'intérieur, lumière éteinte : chaque point lumineux est un candidat." },
+    { t: 'ol', items: [
+      "**Vérifiez qu'il est sorti.** Étalez un peu de farine devant l'accès en fin de journée. Des empreintes qui partent vers l'extérieur le soir, et aucune qui revient après la pose du dispositif, vous donnent la réponse.",
+      "**Fermez d'abord tous les accès secondaires**, en gardant l'accès principal ouvert. L'animal continue à sortir par son chemin habituel.",
+      "**Posez un passage à sens unique** sur le dernier trou : il pousse, il sort, il ne rentre plus. Laissez-le plusieurs nuits.",
+      "**Contrôlez encore** avec la farine, écoutez deux ou trois soirs, puis remplacez le passage par une fermeture définitive.",
+      "**Coupez les ponts** : les branches au contact du toit, et la plante grimpante sur environ un mètre sous la toiture.",
+    ] },
+    { t: 'table', head: ["Accès", "Fermeture qui tient", "À éviter"], rows: [
+      ["Rive de toit, tuile déplacée", "Tuile remise en place, tôle ou grillage fixé dessous", "Le chiffon tassé"],
+      ["Espace derrière un bardage", "Tôle perforée ou grillage sur toute la longueur", "Un bouchon ponctuel, il contourne"],
+      ["Aération, évent de toiture", "Grille métallique à mailles de 5 mm au plus", "Boucher l'air : la charpente a besoin de respirer"],
+      ["Souche et conduit de cheminée", "Grillage serré, posé par un professionnel", "Obturer un conduit en service"],
+      ["Passage de câble ou de tuyau", "Mortier, collerette métallique", "La mousse employée seule"],
+    ] },
+    { t: 'p', x: "Avant de fermer le dernier trou, regardez **qui d'autre s'en sert**. Le même musée rappelle qu'un accès de toiture peut aussi être celui des martinets ou des chauves-souris. Pour ces dernières, la loi interdit de condamner le gîte. Si vous trouvez au sol des crottes noires qui tombent en poussière brillante, arrêtez tout et relisez [les huit animaux du faux plafond](/blog/bruits-faux-plafond-quel-animal) avant d'aller plus loin." },
+    { t: 'callout', tone: 'warn', title: "Si le toit ne peut pas être rendu étanche", x: "Vieille grange, charpente ouverte, tuiles posées sans écran : le guide allemand le dit franchement, tenir tous les loirs et les lérots à l'écart d'une vieille maison en lisière de bois est presque impossible. Dans ce cas, visez les pièces de vie : plafond étanche, trappe jointive, nourriture hors d'atteinte. Le grenier froid peut rester partagé." },
+
+    { t: 'h2', x: "Crottes de lérot ou crottes de rat ? Le piège qui trompe tout le monde" },
+    { t: 'p', x: "**Une crotte de lérot ressemble beaucoup à une crotte de rat**, et c'est la première cause d'erreur : on voit des grains sombres de 1 cm, on pose du raticide, et l'on vise la mauvaise bête. La société néerlandaise des mammifères décrit des crottes de 2 à 4 mm d'épaisseur, longues de 7 à plus de 15 mm, de forme irrégulière, éparpillées dans les greniers et les cabanes. Leur couleur change avec le menu, du jaune-brun au brun-noir." },
+    { t: 'table', head: ["Indice", "Lérot", "Rat noir"], rows: [
+      ["Longueur des crottes", "7 à plus de 15 mm", "Environ 12 mm"],
+      ["Aspect", "Irrégulières, couleur variable selon le repas", "Fuseaux réguliers, bouts pointus"],
+      ["Fruits entamés", "Pommes et cerises, coupes de 2 à 6 mm", "Toutes sortes d'aliments"],
+      ["Bruits en janvier", "Silence", "Activité chaque nuit"],
+      ["Voix", "Sifflements, claquements, plaintes, gazouillis", "Couinements brefs"],
+      ["Trace d'orteils", "4 devant, 5 derrière, sans marque de griffe", "4 devant, 5 derrière, griffes marquées"],
+    ] },
+    { t: 'p', x: "Ne vous fiez donc jamais à un seul indice. **La saison et la voix** départagent mieux que les crottes. Le meilleur juge reste une petite caméra de chasse posée deux nuits près de l'accès : le masque noir ne laisse aucun doute. Pour les autres rongeurs, nos photos comparées sont dans le guide [crottes de rat ou de souris](/blog/crottes-de-rat-ou-de-souris-reconnaitre)." },
+    { t: 'img', src: '/blog/lerot-branche-la-nuit.jpg', alt: "Lérot sur une branche couverte de lichen la nuit, masque noir autour de l'œil et touffe claire au bout de la queue", legende: "Dehors, la nuit, dans son vrai décor. Remarquez la **grande oreille**, la bande noire qui passe sous l'œil et la **touffe claire** au bout de la queue.", credit: 'Benoit NABHOLZ', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Eliomys_quercinus_273354167.jpg' },
+
+    { t: 'h2', x: "Il dort dans l'isolant et les travaux commencent : que faire ?" },
+    { t: 'p', x: "C'est un cas fréquent quand on refait des combles entre novembre et mars. Vous soulevez un rouleau de laine et vous découvrez une boule de poils froide, la queue sur le nez. **Il n'est pas mort, il hiberne.** Reposez doucement ce que vous venez de soulever, éteignez la lampe, et décalez le chantier de cette zone. Travaillez à l'autre bout du grenier si vous le pouvez, et réservez son coin pour le printemps." },
+    { t: 'ul', items: [
+      "**Ne le prenez pas par la queue.** La peau se détache pour laisser une chance à l'animal face à un prédateur, et elle ne repousse pas.",
+      "**Ne le réchauffez pas**, ne lui donnez ni lait ni graines, ne l'installez pas au salon.",
+      "**Impossible de reporter les travaux ?** Appelez un centre de soins pour la faune sauvage avant de toucher au nid. La LPO oriente les particuliers au 05 46 82 12 34.",
+      "**Un lérot dehors, immobile, en plein jour** est probablement affaibli ou blessé. Mettez des gants, posez-le dans un carton percé, au calme, et téléphonez à ce même centre.",
+    ] },
+    { t: 'p', x: "Prévenez aussi l'artisan qui vient poser l'isolant. Une laine soufflée sur un nid occupé, et l'animal reste prisonnier dessous. Un mot sur le devis suffit : « vérifier l'absence d'animal avant soufflage ». C'est également le bon moment pour faire **colmater les accès**, puisque l'échafaudage ou l'échelle sont déjà là." },
+
+    { t: 'h2', x: "Lui offrir un logement dehors pour récupérer le vôtre" },
+    { t: 'p', x: "Fermer la maison règle votre problème, pas le sien. Un lérot chassé d'un grenier cherche un autre abri à proximité : son territoire d'été mesure environ **150 mètres de diamètre**. S'il ne trouve rien, il testera à nouveau votre toiture, ou celle du voisin. Le musée des Grisons conseille donc de proposer d'abord un abri de remplacement, plutôt que de déplacer l'animal." },
+    { t: 'ul', items: [
+      "**Les dimensions conseillées** : environ 61 cm de haut, 30 cm de large, 21 cm de profondeur, avec une entrée de 5 à 6 cm de diamètre. Un nichoir à étourneau peut dépanner.",
+      "**L'emplacement** : à deux mètres de haut au moins, sur un arbre d'au moins 15 cm de diamètre, à plus de 2,50 m de la maison.",
+      "**Le détail qui change tout** : l'entrée tournée vers le tronc. L'animal grimpe à l'écorce et entre à couvert. Prévoyez quatre petites cales pour laisser l'espace du passage.",
+      "**Autour** : une haie variée, un vieux fruitier, un tas de bois. C'est ce qui lui manque dans les jardins trop nets.",
+      "**Le piège à éviter** : un récupérateur d'eau sans couvercle. Des lérots s'y noient, signale une association allemande de protection de la nature.",
+    ] },
+    { t: 'p', x: "Vous y gagnez aussi. Le lérot mange des insectes, des mille-pattes, des escargots et des limaces. Quant à ses réserves d'hiver, **il les porte sur lui, sous forme de graisse** : la société néerlandaise des mammifères précise qu'il ne constitue pas de garde-manger. Un tas de noisettes ou de graines dans un coin du grenier désigne donc plutôt un autre rongeur, souris ou mulot par exemple, et mérite une vérification." },
+
+    { t: 'h2', x: "Où vit le lérot en Île-de-France ? Ce que montrent les relevés" },
+    { t: 'p', x: "L'atlas de l'Agence régionale de la biodiversité réunit **171 observations** de lérot en Île-de-France, entre 1967 et 2026, transmises par 76 observateurs. C'est peu pour une région entière. Cela ne prouve pas qu'il soit rare : il vit la nuit et personne ne pense à signaler l'animal de son grenier. Mais cela rend chaque donnée utile." },
+    { t: 'p', x: "Les secteurs cités dessinent une carte parlante : massifs de **Fontainebleau** et de **Rambouillet**, vallée de Chevreuse, Vexin français, Bassée, coteaux de La Roche-Guyon. Plus surprenant, l'atlas le mentionne aussi en banlieue dense, au parc du Sausset, à La Courneuve, au plateau d'Avron ou près du fort de Noisy. Un pavillon de Seine-Saint-Denis bordé de friches n'est donc pas à l'abri d'une visite." },
+    { t: 'p', x: "Vous avez une photo nette ? Signalez-la sur une plateforme naturaliste comme Biodiv'îdF ou Faune-France. Et si votre enquête mène finalement au rat ou à la souris, ce qui reste le cas le plus courant en ville, nos pages locales vous donnent la marche à suivre : [dératisation en Seine-et-Marne](/deratisation/seine-et-marne), [dans les Yvelines](/deratisation/yvelines) ou [en Essonne](/deratisation/essonne)." },
+
+    { t: 'h2', x: "Ce que fait notre technicien quand c'est un lérot, et ce qu'il refuse de faire" },
+    { t: 'p', x: "Un appel pour un bruit au plafond ne débouche pas toujours sur un traitement. Le technicien commence par **identifier l'animal** : heure des bruits, crottes, accès, photo ou vidéo. S'il s'agit d'un lérot, il vous le dit et le travail change de nature. Il n'y a plus de dératisation à vendre, mais un bâtiment à refermer au bon moment." },
+    { t: 'table', head: ["Ce que nous proposons", "Ce que nous ne faisons pas"], rows: [
+      ["Reconnaître l'espèce avant tout devis", "Poser un raticide « au cas où »"],
+      ["Repérer les accès et planifier la fermeture", "Fermer en juin ou en plein hiver"],
+      ["Colmater au grillage, au mortier ou à la tôle", "Piéger, blesser ou tuer un lérot"],
+      ["Nettoyer et désinfecter le grenier une fois vide", "Déranger une colonie de chauves-souris"],
+      ["Traiter les rats ou les souris s'il y en a aussi", "Vous promettre que la forêt n'enverra plus personne"],
+    ] },
+    { t: 'p', x: "La [désinfection des combles](/services/desinfection) commence à partir de 150 € TTC, la fermeture des accès est établie sur devis gratuit. Si des rats partagent les lieux, la [dératisation](/services/deratisation) démarre dès 120 € TTC, avec des méthodes choisies pour épargner le lérot : pièges placés sous coffret, [solutions sans raticide](/blog/deratisation-sans-mort-aux-rats), fermeture immédiate côté cuisine. Une entreprise de dératisation qui vous propose du poison sans être montée voir n'a pas fait son travail." },
+  ],
+  faq: [
+    { q: "Le lérot est-il menacé de disparition ?", a: "À l'échelle mondiale, l'Union internationale pour la conservation de la nature le classe vulnérable depuis son évaluation de 2024. En France, la liste rouge de 2017 le range en préoccupation mineure, avec une tendance inconnue. Il a déjà disparu de plusieurs pays d'Europe du Nord et de l'Est." },
+    { q: "Ai-je le droit d'attraper un lérot et de le relâcher en forêt ?", a: "Nous le déconseillons. L'animal retrouve son chemin sur plusieurs kilomètres, risque de mourir dans un lieu qu'il ne connaît pas, et une femelle déplacée laisse ses petits derrière elle. Mieux vaut le laisser sortir seul, fermer ensuite et installer un nichoir dans le jardin. Pour tout cas particulier, interrogez l'Office français de la biodiversité." },
+    { q: "Combien de lérots peuvent vivre dans un grenier ?", a: "Rarement un seul à l'automne. La portée compte en général quatre à six jeunes, et la mère peut rester avec eux jusqu'aux premiers froids. Plusieurs adultes dorment parfois ensemble en hiver. D'où l'intérêt de contrôler plusieurs nuits avant de refermer." },
+    { q: "Pourquoi n'entend-on plus rien depuis novembre ?", a: "Parce qu'il dort très probablement sur place. Le silence ne veut pas dire qu'il est parti. Attendez la mi-avril, vérifiez ses sorties, puis fermez. Si des bruits continuent chaque nuit en décembre ou en janvier, cherchez plutôt une souris, un rat ou une fouine." },
+    { q: "Le lérot transmet-il des maladies ?", a: "Comme tout animal sauvage, il peut mordre si on le saisit et ses crottes salissent l'isolant. Portez des gants et un masque, aérez, humidifiez les crottes avant de les ramasser et lavez-vous les mains. En cas de morsure, demandez conseil à un médecin." },
+    { q: "Mon chat a rapporté un lérot vivant, que faire ?", a: "Isolez le chat, mettez des gants et placez l'animal dans un carton percé, au calme et à température douce. Contactez ensuite un centre de soins pour la faune sauvage, et demandez-lui avant de donner à manger ou à boire. Une morsure de chat peut être grave même quand elle se voit à peine." },
+    { q: "Peut-il ronger les fils électriques ?", a: "Oui, c'est un rongeur et il peut entamer une gaine. Une lumière qui clignote ou un disjoncteur qui saute dans la partie du grenier qu'il occupe justifie un contrôle par un électricien, avant même de s'occuper de l'animal." },
+    { q: "Les odeurs fortes, poivre, lavande ou vinaigre, le font-elles fuir ?", a: "Le musée de la nature des Grisons les cite comme des essais possibles, à répéter longtemps, sans garantie. Elles peuvent aider à le faire sortir au bon moment de l'année. Sans fermeture des accès derrière, il revient." },
+    { q: "Quelle différence entre un lérot et un muscardin ?", a: "La taille et l'habitat. Le muscardin a le gabarit d'une souris, un pelage roux doré, et vit dans les haies et les sous-bois. On ne le trouve pas dans les maisons. Il est protégé en France, contrairement au lérot, qui porte un masque noir et une touffe au bout de la queue." },
+    { q: "L'assurance habitation rembourse-t-elle l'isolant abîmé ?", a: "Cela dépend du contrat. Les dégâts causés par des animaux qui vivent dans le bâtiment sont souvent exclus. Prenez des photos datées, demandez une réponse écrite à votre assureur et faites établir un devis de remise en état avant de jeter quoi que ce soit." },
+  ],
+  sources: [
+    { label: "UICN France, Muséum et SFEPM : liste rouge des mammifères de France métropolitaine, 2017 (lérot : préoccupation mineure)", url: 'https://cdnfiles1.biolovision.net/www.faune-france.org/userfiles/FauneFrance/FFEnSavoirPlus/liste-rouge-mammiferes-de-france-metropolitaine2017.pdf' },
+    { label: "LPO, liste rouge des vertébrés de Franche-Comté : fiche du lérot (quasi menacé, ni nuisible ni protégé)", url: 'https://cdnfiles1.biolovision.net/franche-comte.lpo.fr/userfiles/publications/MonographiesLR/LrotListerougeFC.pdf' },
+    { label: "EUR-Lex, convention de Berne : articles 7 et 8, annexes III (gliridés) et IV (moyens interdits)", url: 'https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:21979A0919(01)' },
+    { label: "Wikipédia (anglais), Garden dormouse (classement UICN de 2024 : vulnérable)", url: 'https://en.wikipedia.org/wiki/Garden_dormouse' },
+    { label: "Wikipédia (allemand), Gartenschläfer (aire réduite à 49 % de celle de 1978, pays où il a disparu)", url: 'https://de.wikipedia.org/wiki/Gartenschl%C3%A4fer' },
+    { label: "Land de Hesse, guide sur les loirs et lérots dans les maisons (périodes d'intervention)", url: 'https://tierschutz.hessen.de/sites/tierschutz.hessen.de/files/2022-11/bilchleitfaden_1.pdf' },
+    { label: "Musée de la nature des Grisons, loirs et lérots dans les bâtiments, 2024 (passage de 2 cm, mailles, nichoir)", url: 'https://naturmuseum.gr.ch/de/Angebote/Documents/Wenn%20Schl%C3%A4fer%20auf%20den%20Dachstock%20kegeln_20240930.pdf' },
+    { label: "Société néerlandaise d'étude des mammifères, fiche du lérot (crottes, reproduction, territoire, statuts)", url: 'https://www.zoogdiervereniging.nl/zoogdiersoorten/eikelmuis' },
+    { label: "Pro Natura, le lérot animal de l'année 2022 (hibernation, perte de poids, survie des jeunes)", url: 'https://www.pronatura.ch/fr/animal-de-l-annee-2022-lerot' },
+    { label: "ARB Île-de-France, atlas Biodiv'îdF : 171 observations de lérot dans la région", url: 'https://geonature.arb-idf.fr/atlas/espece/61618' },
+    { label: "BUND, fiche du lérot (récupérateurs d'eau à couvrir, pas de raticide au jardin)", url: 'https://www.bund.net/themen/tiere-pflanzen/tiere/saeugetiere/gartenschlaefer/' },
+    { label: "LPO, secourir un animal sauvage en détresse", url: 'https://www.lpo.fr/la-lpo-en-actions/agir-pour-la-faune-en-detresse/secourir-un-animal-sauvage' },
+  ],
+}
+
+export default complement

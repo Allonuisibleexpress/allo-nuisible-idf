@@ -1,5 +1,7 @@
 import { VILLES_MITES } from '@/lib/villes-mites'
 import { refonteMites } from '@/lib/refonte-mites'
+import { ficheTextile } from '@/lib/villes-textile'
+import { SECTEURS_PRO } from '@/lib/pros'
 import { REFONTE_DERATISATION } from '@/lib/refonte-deratisation'
 import { REFONTE_DERAT_DEP } from '@/lib/refonte-deratisation-departements'
 import { PAGES_PRIX } from '@/lib/prix-nuisibles'
@@ -52,8 +54,8 @@ const MAJ_VILLE: Record<string, (s: string) => string | undefined> = {
   fourmis: (s) => refonteFourmis(s)?.maj ?? CONFIG_FOURMIS.maj,
   puces: (s) => refontePuces(s)?.maj ?? CONFIG_PUCES.maj,
   mites: (s) => refonteMites(s)?.maj,
-  acariens: () => CONFIG_ACARIENS.maj,
-  anthrenes: () => CONFIG_ANTHRENES.maj,
+  acariens: (s) => ficheTextile(`/acariens/${s}`)?.maj ?? CONFIG_ACARIENS.maj,
+  anthrenes: (s) => ficheTextile(`/anthrenes/${s}`)?.maj ?? CONFIG_ANTHRENES.maj,
   'chenilles-processionnaires': (s) => refonteChenilles(s)?.maj ?? CONFIG_CHENILLES.maj,
   'destruction-nid-frelon': (s) => refonteFrelons(s)?.maj ?? CONFIG_FRELONS.maj,
   'destruction-nid-guepes': (s) => refonteGuepes(s)?.maj ?? CONFIG_GUEPES.maj,
@@ -99,6 +101,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...modif(p.startsWith('/barometre') ? MAJ_BAROMETRE : majFixe(p || '/')),
       changeFrequency: 'weekly' as const,
       priority: p === '' ? 1 : 0.7,
+    })),
+    // 25/12/2026 : une page par secteur professionnel
+    ...SECTEURS_PRO.map((s) => ({
+      url: `${BASE}/professionnels/${s.slug}`,
+      ...modif(datesPage(`/professionnels/${s.slug}`, s.maj).maj),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
     })),
     ...services.map((s) => ({
       url: `${BASE}/services/${s}`,

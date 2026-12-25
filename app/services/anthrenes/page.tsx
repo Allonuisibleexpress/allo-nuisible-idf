@@ -198,7 +198,7 @@ const data: ServiceData = {
           '**Aspirez régulièrement** sous les meubles, le long des plinthes et sous les tapis.',
           '**Rangez les lainages propres** dans des housses ou des boîtes fermées.',
           '**Posez des moustiquaires** au printemps dans les pièces où sont stockés les textiles.',
-          '**Faites retirer les nids d’oiseaux abandonnés**, hors période de nidification (les nids occupés sont protégés).',
+          '**Faites retirer les nids d’oiseaux abandonnés**, après identification de l’oiseau : le nid d’une espèce protégée (moineau, martinet, hirondelle) ne s’enlève pas sans autorisation, même vide.',
           '**Inspectez les tapis et lainages d’occasion** avant de les faire entrer.',
         ],
       },
@@ -232,5 +232,5 @@ export const metadata = pageMetadata({
 })
 
 export default function AnthrenesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'anthrenes', secteur: secteurService('/services/anthrenes') }} signature={<SignaturePage chemin="/services/anthrenes" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/anthrenes" data={{ ...data, urgenceSection: 'anthrenes', secteur: secteurService('/services/anthrenes') }} signature={<SignaturePage chemin="/services/anthrenes" nom={data.metaTitle} />} />
 }

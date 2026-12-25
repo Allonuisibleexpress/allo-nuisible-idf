@@ -1,0 +1,80 @@
+// Texte de la page /professionnels (25/12/2026) : ce qui est commun à tous les établissements ; le détail de chaque métier
+// est dans lib/pros/<secteur>.ts. Prix toujours sur devis. Aucun délai ni résultat de contrôle promis.
+import type { BlocPro } from '@/lib/pros/types'
+
+export const BLOCS_PROS: BlocPro[] = [
+  { t: 'h2', x: 'Un nuisible vient d’être vu dans votre établissement : que faire maintenant ?' },
+  { t: 'p', x: 'Isolez l’endroit, prenez une photo et appelez-nous au 07 68 07 72 19. Une photo nette et l’heure de l’observation font souvent gagner la visite de repérage : une crotte, une mue ou un insecte entier suffisent à savoir de quoi il s’agit. Tant que le nuisible n’est pas identifié, **aucun produit ne doit être pulvérisé**. Une bombe du commerce disperse les cafards dans les gaines et repousse les punaises de lit vers la pièce d’à côté, ce qui agrandit la zone à traiter.' },
+  { t: 'ol', items: [
+    '**Fermez la zone** au public et au personnel si l’activité le permet, sans déplacer les meubles.',
+    '**Notez** le lieu exact, l’heure, le nombre d’individus et le nom de la personne qui a vu.',
+    '**Mettez à l’abri** la marchandise ou le linge exposé, dans des bacs ou des sacs fermés, et étiquetez-les.',
+    '**Prévenez** la personne responsable : chef de cuisine, gouvernante, gardien, directeur, syndic.',
+    '**Appelez une société de désinsectisation ou de dératisation** et envoyez les photos : vous recevez un premier avis et un devis gratuit.',
+  ] },
+  { t: 'h2', x: 'Quel nuisible, dans quel métier ? Le tableau pour s’orienter' },
+  { t: 'p', x: 'Chaque activité attire son propre nuisible, parce qu’elle offre une nourriture, une chaleur ou une cachette différente. Ce tableau donne le premier endroit à contrôler ; la page de votre secteur détaille ensuite chaque zone.' },
+  { t: 'table', head: ['Établissement', 'À surveiller d’abord', 'Premier endroit à contrôler', 'Contrainte principale'], rows: [
+    ['[Restaurant](/professionnels/restaurants)', 'Cafards, souris, rats', 'Moteurs des frigos, dessous de plonge', 'Intervenir cuisine fermée'],
+    ['[Commerce alimentaire](/professionnels/commerces-alimentaires)', 'Souris, insectes des denrées', 'Réserve et zone de livraison', 'Protéger le stock'],
+    ['[Hôtel](/professionnels/hotels)', 'Punaises de lit', 'Tête de lit et sommier', 'Discrétion, chambre à remettre en service'],
+    ['[Copropriété](/professionnels/coproprietes)', 'Rats, cafards', 'Local poubelles, caves, colonnes', 'Coordonner les logements'],
+    ['[Ehpad](/professionnels/ehpad)', 'Punaises de lit, cafards', 'Chambre, office, lingerie', 'Personnes fragiles'],
+    ['[Crèche](/professionnels/creches)', 'Souris, fourmis', 'Biberonnerie, dortoir', 'Enfants au sol, sans biocide d’abord'],
+    ['[École](/professionnels/ecoles)', 'Rats, guêpes, chenilles', 'Cantine et cour', 'Vacances scolaires'],
+    ['[Bureaux](/professionnels/bureaux)', 'Souris, punaises de lit', 'Faux plafond, coin repas', 'Soir ou week-end'],
+    ['[Entrepôt](/professionnels/entrepots)', 'Rats, souris, pigeons', 'Quais et portes', 'Grandes surfaces, engins'],
+  ] },
+  { t: 'h2', x: 'Ce que la réglementation demande, établissement par établissement' },
+  { t: 'p', x: 'Il n’existe pas une règle unique qui imposerait le même contrat à tout le monde. L’obligation dépend de ce que vous faites. Dès que des **aliments** sont préparés, stockés ou vendus, le règlement européen 852/2004 s’applique : il demande des méthodes adéquates pour lutter contre les organismes nuisibles. Il fixe un résultat et laisse à l’exploitant le choix des moyens, à condition de pouvoir les montrer.' },
+  { t: 'p', x: 'Pour les **salariés**, l’employeur est tenu à une obligation générale de sécurité (article L. 4121-1 du Code du travail) : il évalue les risques et prend les mesures nécessaires. Une infestation de punaises de lit dans un vestiaire ou des déjections de rongeurs dans une réserve entrent dans cette évaluation. Le personnel de ménage est le premier exposé, il doit savoir quoi signaler et quoi ne pas balayer à sec.' },
+  { t: 'p', x: 'Pour les **parties communes** d’un immeuble, c’est le syndic qui organise l’intervention au nom des copropriétaires. Pour un **bâtiment public**, c’est la collectivité propriétaire : notre page [mairies et collectivités](/mairies-collectivites) lui est réservée.' },
+  { t: 'h2', x: 'Comment se déroule le traitement dans un lieu qui ne peut pas s’arrêter' },
+  { t: 'h3', x: 'Le repérage, avec la personne qui connaît les lieux' },
+  { t: 'p', x: 'Le technicien commence par écouter celui qui ouvre et ferme le bâtiment. Il suit ensuite l’eau, la chaleur et les passages de tuyaux, lampe en main, et note chaque trace sur un plan. Ce repérage sert à choisir l’horaire autant que le produit : un fournil ne se traite pas à trois heures du matin, une salle de classe pas un jour d’école.' },
+  { t: 'h3', x: 'L’intervention, sur l’horaire qui vous gêne le moins' },
+  { t: 'p', x: 'Tôt le matin, après la fermeture, le dimanche ou un jour férié : **le prix ne change pas**. Le véhicule peut être discret (banalisé) si vous le demandez. Les zones traitées sont indiquées, avec l’heure à laquelle elles redeviennent accessibles, selon l’étiquette du produit employé.' },
+  { t: 'h3', x: 'Le contrôle, puis la fermeture des accès' },
+  { t: 'p', x: 'Un traitement sans contrôle laisse un doute. Le passage suivant compare les captures, les traces et les consommations au plan de départ. Les trous repérés sont fermés avec des matériaux que les rongeurs ne percent pas. C’est cette étape qui évite de payer deux fois le même problème.' },
+  { t: 'h2', x: 'Avec ou sans produit : comment nous choisissons' },
+  { t: 'p', x: 'Le choix part des personnes présentes et de ce qui est stocké. Dans une crèche ou un Ehpad, les pièges, le froid et la vapeur passent en premier. Dans une cuisine, le gel appât déposé dans les fentes évite la pulvérisation près des plans de travail. Dans une cave ou un parking, des postes d’appâtage fermés à clé peuvent être nécessaires. Les techniciens sont titulaires du **Certibiocide**, le certificat exigé pour employer les biocides professionnels.' },
+  { t: 'table', head: ['Situation', 'Méthode envisagée', 'Ce qu’il faut prévoir'], rows: [
+    ['Rongeurs près de personnes fragiles', '[Pièges et Ekomille, sans raticide](/services/deratisation-ecologique)', 'Relevés réguliers des captures'],
+    ['Rongeurs en cave ou en extérieur', '[Postes sécurisés et colmatage](/services/deratisation)', 'Accès aux locaux fermés'],
+    ['Cafards en cuisine', '[Gel appât ciblé](/services/cafards-blattes)', 'Nettoyage des graisses avant, pas après'],
+    ['Punaises de lit en chambre', '[Froid, vapeur ou insecticide](/services/punaises-de-lit)', 'Deux passages, linge ensaché'],
+    ['Pigeons sur une façade', '[Pics et filets](/services/pigeons)', 'Accès en hauteur, autorisation éventuelle'],
+    ['Nid de frelons ou de guêpes', '[Destruction du nid](/services/guepes-frelons)', 'Périmètre fermé au public'],
+  ] },
+  { t: 'h2', x: 'Ponctuel, trimestriel ou mensuel : quelle fréquence choisir ?' },
+  { t: 'p', x: 'Un passage unique suffit quand la cause est connue et supprimée : un nid, une palette livrée infestée, un trou rebouché. Un contrat devient utile quand la cause revient chaque semaine, comme les livraisons, les bagages des clients ou les poubelles d’un immeuble. Trois questions aident à trancher.' },
+  { t: 'ul', items: [
+    '**Y a-t-il des aliments sur place ?** Si oui, une surveillance suivie est plus facile à présenter lors d’un contrôle qu’une intervention isolée.',
+    '**Le bâtiment est-il mitoyen d’un chantier, d’un marché ou d’une berge ?** Les rongeurs se déplacent, vos voisins comptent autant que votre propreté.',
+    '**Combien de personnes entrent chaque jour ?** Plus il y a de passages et de sacs, plus l’introduction d’un insecte est probable.',
+  ] },
+  { t: 'p', x: 'Commencer par un rythme mensuel pendant une infestation, puis passer au trimestriel quand les relevés sont vides, évite de payer des visites inutiles. Le nombre de points à contrôler, la surface, l’accès et le nuisible déterminent le devis, qui reste gratuit.' },
+  { t: 'h2', x: 'Le dossier à garder : cinq documents qui parlent pour vous' },
+  { t: 'p', x: 'Le jour d’un contrôle, on vous demandera moins ce que vous avez payé que ce que vous avez fait. Un classeur (ou un dossier partagé) tenu à jour répond en deux minutes.' },
+  { t: 'table', head: ['Document', 'Ce qu’il montre', 'Qui le fournit'], rows: [
+    ['Plan des dispositifs', 'Où sont les postes et les pièges, numérotés', 'Le technicien, au premier passage'],
+    ['Rapport d’intervention', 'Zones, méthode, produits, recommandations', 'Nous, après chaque passage'],
+    ['Attestation', 'La date et l’objet de l’intervention', 'Nous, après chaque passage'],
+    ['Fiches des produits', 'Précautions et composition', 'Remises avec le rapport, si un biocide est utilisé'],
+    ['Journal des observations', 'Ce que votre équipe a vu, et quand', 'Vous : une ligne par observation'],
+  ] },
+  { t: 'h2', x: 'Quatre erreurs qui coûtent plus cher que le traitement' },
+  { t: 'ul', items: [
+    '**Attendre la fin de la saison.** Une souris en octobre devient une famille en hiver, bien au chaud derrière la chambre froide.',
+    '**Traiter une seule pièce** quand le mur est commun avec un voisin : les insectes contournent.',
+    '**Jeter la preuve.** Sans l’insecte ni la photo, le dératiseur repart de zéro.',
+    '**Demander au personnel de se débrouiller.** L’usage de biocides professionnels exige une formation et un certificat.',
+  ] },
+  { t: 'h2', x: 'Toute l’Île-de-France, depuis Saint-Maurice' },
+  { t: 'p', x: 'Notre base est à Saint-Maurice, à la sortie de Paris. Nous intervenons dans [le Val-de-Marne](/zones/val-de-marne), [à Paris](/zones/paris), [dans les Hauts-de-Seine](/zones/hauts-de-seine), [en Seine-Saint-Denis](/zones/seine-saint-denis) et dans les quatre départements de la grande couronne. Une enseigne ou un gestionnaire qui a plusieurs adresses garde un seul interlocuteur, avec un rapport séparé pour chaque site.' },
+]
+
+export const SOURCES_PROS = [
+  { label: 'Règlement (CE) n° 852/2004, hygiène des denrées alimentaires (EUR-Lex)', url: 'https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02004R0852-20210324' },
+  { label: 'Évaluation des risques professionnels, article L. 4121-1 du Code du travail (INRS)', url: 'https://www.inrs.fr/demarche/evaluation-risques-professionnels/ce-qu-il-faut-retenir.html' },
+]

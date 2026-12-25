@@ -204,7 +204,7 @@ export const VILLES_ANTHRENES: VilleAnthrenes[] = [
     "À Nogent-sur-Marne, les maisons et les villas des coteaux de la Marne ont des combles et des jardins fleuris : les anthrènes adultes butinent au printemps, puis pondent à l'intérieur.",
     "Nous vérifions les combles, les tapis et les dressings, et vous conseillons pour les nids d'oiseaux sous la toiture.",
   ], ['Le Perreux-sur-Marne', 'Fontenay-sous-Bois', 'Joinville-le-Pont', 'Vincennes'],
-  { q: 'Faut-il retirer un nid d’oiseaux sous ma toiture ?', a: 'Un nid abandonné peut nourrir des larves d’anthrènes pendant longtemps. Il se retire hors période de nidification, car les oiseaux et leurs nids occupés sont protégés.' }),
+  { q: 'Faut-il retirer un nid d’oiseaux sous ma toiture ?', a: 'Un nid abandonné peut nourrir des larves d’anthrènes pendant longtemps. Faites d’abord identifier l’oiseau : le nid d’une espèce protégée (moineau, martinet, hirondelle) ne s’enlève pas sans autorisation, même vide.' }),
   ville('Créteil', 'à Créteil', 'creteil', D94, [
     "À Créteil, des grands ensembles du Mont-Mesly aux pavillons du Vieux Créteil, nous traitons les anthrènes aussi bien en appartement qu'en maison.",
     "Autour du lac et de la Marne, les oiseaux sont nombreux : en maison, les combles et les nids sous la toiture sont souvent le point de départ.",
