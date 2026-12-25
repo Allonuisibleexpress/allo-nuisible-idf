@@ -66,5 +66,5 @@ export const metadata = pageMetadata({
 })
 
 export default function MitesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'mites', secteur: secteurService('/services/mites') }} signature={<SignaturePage chemin="/services/mites" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/mites" data={{ ...data, urgenceSection: 'mites', secteur: secteurService('/services/mites') }} signature={<SignaturePage chemin="/services/mites" nom={data.metaTitle} />} />
 }
