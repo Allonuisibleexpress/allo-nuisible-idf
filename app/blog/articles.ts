@@ -14146,10 +14146,10 @@ const TOUS: Article[] = [
     blocks: [
       { t: 'p', x: "Un nid dans une haie est **le plus dangereux pour les passants** : il est à hauteur d'homme et on ne le voit pas. Un coup de taille-haie, un enfant qui récupère un ballon, et la colonie attaque." },
       { t: 'h2', x: "Derrière une école, en fin de journée" },
-      { t: 'p', x: "Un nid de frelons s'était installé dans la végétation **à l'arrière d'une école**. Nous sommes intervenus **en fin de journée**, quand les frelons sont rentrés au nid et que l'école est vide : le traitement touche toute la colonie, sans risque pour les enfants. Les deux premières photos montrent le technicien devant la haie et le nid caché au cœur des branches." },
+      { t: 'p', x: "Un nid de frelons s'était installé dans la végétation **à l'arrière d'une école**. Nous sommes intervenus **en fin de journée**, quand les frelons sont rentrés au nid et que l'école est vide : le traitement touche toute la colonie, en l'absence des enfants. Les deux premières photos montrent le technicien devant la haie et le nid caché au cœur des branches." },
       { t: 'h2', x: "Caché dans le buisson d'un jardin" },
       { t: 'p', x: "Autre chantier, même piège : un **énorme nid** dans un buisson de jardin. Le technicien a traité le nid au pulvérisateur, puis l'a **retiré** une fois l'activité arrêtée. La dernière photo le montre, nid en main, dans le jardin." },
-      { t: 'h2', x: "Notre méthode, sans risque pour les riverains" },
+      { t: 'h2', x: "Notre méthode, avec une zone tenue à distance des riverains" },
       { t: 'ul', items: [
         "**Tenue de protection complète** : combinaison, voile, gants.",
         "**Traitement de préférence en fin de journée**, quand la colonie est au nid.",
@@ -14198,8 +14198,6 @@ const TOUS: Article[] = [
       { q: "Pourquoi intervenir en fin de journée ?", a: "Les frelons sont rentrés au nid : le traitement atteint toute la colonie et moins d'individus restent à l'extérieur." },
       { q: "Intervenez-vous pour les écoles et les collectivités ?", a: "Oui. Nous adaptons l'horaire pour intervenir sans enfants sur place et remettons un compte rendu." },
       { q: "Le nid doit-il être retiré ?", a: "Quand c'est possible, oui : on évite ainsi qu'il reste dans la haie et que quelqu'un s'y blesse en taillant." },
-      { q: "Pourquoi intervenir en fin de journée ?", a: "Le soir, presque tous les frelons sont rentrés au nid : le traitement atteint toute la colonie." },
-      { q: "Que faire en cas de piqûres multiples ?", a: "Appelez le 15, surtout en cas de malaise, de gonflement du visage ou de gêne respiratoire." },
     ],
     sources: [
       { label: 'Muséum national d’Histoire naturelle, le frelon asiatique (cycle du nid)', url: 'https://frelonasiatique.mnhn.fr/home' },

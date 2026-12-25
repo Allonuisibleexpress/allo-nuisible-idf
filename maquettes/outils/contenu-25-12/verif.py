@@ -13,6 +13,9 @@ URLS |= {'/professionnels/' + s for s in 'restaurants hotels commerces-alimentai
 URLS |= {'/blog/' + s for s in 'cafard-ou-blatte-difference petit-insecte-noir-cuisine larve-punaise-de-lit poisson-d-argent-dans-le-lit scutigere-veloce-maison surmulot-rat-brun mite-alimentaire-paquet-ferme insectes-xylophages-bois-maison'.split()}
 INTERDITS = ['naturel', 'non toxique', 'non-toxique', 'sans danger', 'inoffensif', 'sans risque', '100 %', 'éradication garantie', 'résultat garanti', 'techniciens disponibles', 'n°1', 'numéro 1', 'leader']
 CONCURRENTS = ['express', 'urgences nuisibles', 'rentokil', 'docteur nuisible', 'm3d', 'kosmos', 'anticimex', 'ecolab', 'flybusters', 'badbugs', 'super nuisible']
+# Récits de chantier : suite plus courte (rien n'est inventé sur le chantier)
+RECITS = {'souris-airbnb-saint-maur-des-fosses', 'nid-frelons-sous-toiture-echafaudage', 'nid-guepes-sous-tuile-essonne', 'nid-guepes-gretz-armainvilliers', 'punaises-de-lit-traitement-insecticide-appartement',
+          'trois-rongeurs-captures-plaques-glu', 'cryogenie-punaises-de-lit-sommier', 'nid-frelons-asiatiques-12-metres-nacelle-champigny-sur-marne', 'nids-frelons-buissons-haies-intervention'}
 DOSSIERS = glob.glob('lib/pros/*.ts') + glob.glob('lib/service-complement/*.ts') + glob.glob('app/blog/nouveaux/*.ts') + glob.glob('lib/blog-complements/*.ts') + glob.glob('lib/villes-textile/*/*.ts')
 FICHIERS = [os.path.relpath(f) for f in sys.argv[1:]]
 _tous = sorted({f for f in DOSSIERS if os.path.basename(f) not in ('index.ts', 'types.ts')} | set(FICHIERS))
@@ -50,6 +53,7 @@ def controle(f):
         if not os.path.exists('public' + i): err.append(f'image absente {i}')
     n = sum(len(mots(t)) for t in T)
     mini = {'pro': 6500, 'service': 3000, 'blog': 5000, 'suite': 2500, 'ville': 2000}[genre]
+    if genre == 'suite' and os.path.basename(f)[:-3] in RECITS: mini = 1500
     if n < mini: err.append(f'{n} mots écrits, minimum {mini}')
     blocs = o.get('blocs') or o.get('blocks') or []
     nt = sum(b['t'] == 'table' for b in blocs); ni = sum(b['t'] == 'img' for b in blocs); nh = sum(b['t'] == 'h2' for b in blocs)
