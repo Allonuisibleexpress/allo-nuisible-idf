@@ -38,6 +38,7 @@ const VILLES_PAR_THEME: Record<string, { base: string; mot: string; villes: { sl
   'Cafards': { base: '/cafards', mot: 'Cafards', villes: VILLES_CAFARDS },
   'Fourmis': { base: '/fourmis', mot: 'Fourmis', villes: VILLES_FOURMIS },
   'Puces': { base: '/puces', mot: 'Puces', villes: VILLES_PUCES },
+  'Anthrènes': { base: '/anthrenes', mot: 'Anthrènes', villes: VILLES_ANTHRENES },
   'Acariens': { base: '/acariens', mot: 'Acariens', villes: VILLES_ACARIENS },
   'Chenilles processionnaires': { base: '/chenilles-processionnaires', mot: 'Chenilles', villes: VILLES_CHENILLES },
   'Guêpes et frelons': { base: '/destruction-nid-frelon', mot: 'Nid de frelons', villes: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)) },
@@ -79,10 +80,19 @@ function villesTournantes<T extends { slug: string }>(villes: T[], cle: string, 
 const estRongeurs = (x: { slug: string; service: { href: string } }) => RONGEURS.test(x.slug) || x.service.href.includes('deratisation')
 const parlePunaises = (x: { slug: string; service: { href: string } }) => /punaises?-de-lit|punaises-des-bois/.test(x.slug) || x.service.href.includes('punaises-de-lit') || x.service.href.includes('cryogenie')
 const parleGuepes = (slug: string) => /guepe/.test(slug)
+// 25/12/2026 : articles « quel insecte ? » très lus, sans thème de pages ville jusqu'ici
+const THEMES_EN_PLUS: Record<string, string[]> = {
+  'anthrenes-origine-traitement': ['Anthrènes'],
+  'mites-vetements-origine-traitement-prevention': ['Anthrènes'],
+  'insecte-marron-maison': ['Punaises de lit', 'Cafards'],
+  'insecte-noir-maison': ['Cafards', 'Puces', 'Fourmis'],
+  'araignee-violoniste-france': ['Cafards'],
+  'moucherons-cuisine': ['Cafards'],
+}
 // Thèmes de pages ville affichés sous un article : un article guêpes montre les pages guêpes (et frelons s'il parle aussi des frelons)
 function themesVilles(a: { slug: string; category: string; service: { href: string } }): string[] {
   const base = a.category === 'Guêpes et frelons' && parleGuepes(a.slug) ? ['Nids de guêpes', ...(/frelon/.test(a.slug) ? [a.category] : [])] : [a.category]
-  return [...base, ...(a.category !== 'Punaises de lit' && parlePunaises(a) ? ['Punaises de lit'] : [])]
+  return Array.from(new Set([...base, ...(THEMES_EN_PLUS[a.slug] ?? []), ...(a.category !== 'Punaises de lit' && parlePunaises(a) ? ['Punaises de lit'] : [])]))
 }
 function groupeTheme(cat: string): string[] {
   if (cat === 'Punaises de lit') return ARTICLES.filter((x) => x.category === cat || parlePunaises(x)).map((x) => x.slug)
@@ -95,13 +105,13 @@ function villesTheme(cat: string, article: string) {
   if (!t) return null
   const liste = villesTournantes(t.villes, article, groupeTheme(cat))
   // 11/12/2026 (demande de l'utilisateur) : chaque article punaises lie Boulogne-Billancourt et 3 villes phares du 92 en rotation
-  if (cat !== 'Punaises de lit') return { ...t, liste }
+  if (cat !== 'Punaises de lit') return { ...t, liste: avecPhares(t.villes, article, groupeTheme(cat), liste) }
   const phares = PHARES_92.map((s) => t.villes.find((v) => v.slug === s)).filter((v): v is { slug: string; nom: string } => !!v)
   const boulogne = phares.filter((v) => v.slug === BOULOGNE)
   // 11/12/2026 : et Créteil + 2 villes phares du 94 en rotation
   const phares94 = PHARES_94.map((s) => t.villes.find((v) => v.slug === s)).filter((v): v is { slug: string; nom: string } => !!v)
   const fixes = [...boulogne, ...rotation(phares.filter((v) => v.slug !== BOULOGNE), article + '-phares', 3), ...phares94.filter((v) => v.slug === CRETEIL), ...rotation(phares94.filter((v) => v.slug !== CRETEIL), article + '-phares94', 2)]
-  return { ...t, liste: [...fixes, ...liste.filter((v) => !fixes.some((f) => f.slug === v.slug))] }
+  return { ...t, liste: avecPhares(t.villes, article, groupeTheme(cat), [...fixes, ...liste.filter((v) => !fixes.some((f) => f.slug === v.slug))]) }
 }
 import IdentifierRongeur from '@/components/blog/IdentifierRongeur'
 import EchelleCrottes from '@/components/blog/EchelleCrottes'
@@ -110,10 +120,29 @@ import { BoutonWhatsApp } from '@/components/LienWhatsApp'
 import SourcePrefereeGoogle, { SourcePrefereeGoogleHaut } from '@/components/SourcePrefereeGoogle'
 import { PHARES_92, BOULOGNE } from '@/lib/phares-92'
 import { PHARES_94, CRETEIL } from '@/lib/phares-94'
+import { PHARES_FIXES, GRANDES_VILLES, SECTEURS_AISES } from '@/lib/phares-blog'
+import { VILLES_ANTHRENES } from '@/lib/villes-anthrenes'
 
 // Maillage blog → pages dératisation par ville (12/11/2026) : sur chaque article rongeurs,
 // les départements et les villes où nos pages sont déjà vues par Google.
 const RONGEURS = /(^|-)(rats?|souris|rongeurs?|lerot|deratisation|mulot|campagnol)(-|$)/
+// 25/12/2026 : sous chaque article, Paris 15e, Paris 16e et Boulogne, puis 5 des plus grandes villes et 3 secteurs aisés en
+// rotation (uniquement les villes qui ont une page pour ce nuisible).
+function phares<T extends { slug: string }>(villes: T[], article: string, groupe: string[]): T[] {
+  const trouver = (slugs: string[]) => slugs.map((s) => villes.find((v) => v.slug === s)).filter((v): v is T => !!v)
+  const g = [...groupe].sort()
+  const i = g.includes(article) ? g.indexOf(article) : hacherBlog(article)
+  const tour = (l: T[], n: number) => Array.from({ length: Math.min(n, l.length) }, (_, k) => l[(i * n + k) % l.length])
+  return [...trouver(PHARES_FIXES), ...tour(trouver(GRANDES_VILLES), 5), ...tour(trouver(SECTEURS_AISES), 3)]
+}
+function avecPhares<T extends { slug: string }>(villes: T[], article: string, groupe: string[], liste: T[]): T[] {
+  const p = phares(villes, article, groupe)
+  return [...p, ...liste.filter((v) => !p.some((x) => x.slug === v.slug))]
+}
+function villesDerat(article: string) {
+  const groupe = ARTICLES.filter(estRongeurs).map((x) => x.slug)
+  return avecPhares(VILLES_DERATISATION, article, groupe, villesTournantes(VILLES_DERATISATION, article, groupe))
+}
 const DERAT_DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['seine-saint-denis', 'Seine-Saint-Denis (93)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']]
 
 export function generateStaticParams() {
@@ -483,7 +512,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 ))}
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', justifyContent: 'center' }}>
-                {villesTournantes(VILLES_DERATISATION, a.slug, ARTICLES.filter(estRongeurs).map((x) => x.slug)).map(({ slug: s, nom: n }) => (
+                {villesDerat(a.slug).map(({ slug: s, nom: n }) => (
                   <a key={s} href={`/deratisation/${s}`} style={{ fontSize: '13px', color: 'rgba(255,255,255,0.75)', padding: '6px 13px', borderRadius: '99px', border: '1px solid rgba(255,255,255,0.14)', textDecoration: 'none' }}>Dératisation {n}</a>
                 ))}
               </div>
