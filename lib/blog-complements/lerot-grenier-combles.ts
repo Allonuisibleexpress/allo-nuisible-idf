@@ -12,7 +12,7 @@ const complement: ComplementArticle = {
       ["Directive européenne Habitats", "Non mentionné", "Pas de protection stricte par ce texte"],
     ] },
     { t: 'p', x: "La **convention de Berne** mérite une explication. Signée en 1979, elle classe les animaux dans plusieurs annexes. L'annexe III, celle du lérot, du loir et du muscardin, demande aux pays signataires de maintenir les populations hors de danger. Son article 8 leur demande aussi d'interdire les moyens de capture ou de mise à mort non sélectifs, et l'annexe IV en donne la liste : le **poison et les appâts empoisonnés** y sont écrits noir sur blanc, à côté des collets et du gazage." },
-    { t: 'p', x: "En clair, le lérot n'a pas en France la protection intégrale d'une chauve-souris, mais il n'est pas non plus un nuisible au sens de la loi. La Ligue pour la protection des oiseaux parle d'un **statut ambigu**. Notre position est plus simple que le droit : nous ne posons ni raticide, ni plaque de glu, ni piège mortel pour un lérot. Un doute sur un cas particulier, un chantier par exemple ? La direction départementale des territoires ou l'Office français de la biodiversité sont les bons interlocuteurs." },
+    { t: 'p', x: "En clair, le lérot n'a pas en France la protection intégrale d'une chauve-souris, mais il n'est pas non plus un nuisible au sens de la loi. La Ligue pour la protection des oiseaux le résume ainsi : **ni classé nuisible, ni protégé**. Notre position est plus simple que le droit : nous ne posons ni raticide, ni plaque de glu, ni piège mortel pour un lérot. Un doute sur un cas particulier, un chantier par exemple ? La direction départementale des territoires ou l'Office français de la biodiversité sont les bons interlocuteurs." },
     { t: 'callout', tone: 'info', title: "Une disparition en silence", x: "Selon l'encyclopédie Wikipédia en allemand, l'aire occupée par le lérot en 2015 ne représentait plus que 49 % de celle de 1978. Il est considéré comme éteint en Lituanie, en Finlande et en Slovaquie. La France, l'Espagne, l'Italie et le Portugal font partie de ses derniers bastions." },
 
     { t: 'h2', x: "Quand boucher les trous sans enfermer l'animal ? Le calendrier mois par mois" },
@@ -79,7 +79,7 @@ const complement: ComplementArticle = {
       "**Autour** : une haie variée, un vieux fruitier, un tas de bois. C'est ce qui lui manque dans les jardins trop nets.",
       "**Le piège à éviter** : un récupérateur d'eau sans couvercle. Des lérots s'y noient, signale une association allemande de protection de la nature.",
     ] },
-    { t: 'p', x: "Vous y gagnez aussi. Le lérot mange des insectes, des mille-pattes, des escargots et des limaces, y compris les grosses que presque personne ne veut. Quant à ses réserves d'hiver, **il les porte sur lui, sous forme de graisse** : la société néerlandaise des mammifères précise qu'il ne constitue pas de garde-manger. Un tas de noisettes ou de graines dans un coin du grenier désigne donc plutôt un autre rongeur, souris ou mulot par exemple, et mérite une vérification." },
+    { t: 'p', x: "Vous y gagnez aussi. Le lérot mange des insectes, des mille-pattes, des escargots et des limaces. Quant à ses réserves d'hiver, **il les porte sur lui, sous forme de graisse** : la société néerlandaise des mammifères précise qu'il ne constitue pas de garde-manger. Un tas de noisettes ou de graines dans un coin du grenier désigne donc plutôt un autre rongeur, souris ou mulot par exemple, et mérite une vérification." },
 
     { t: 'h2', x: "Où vit le lérot en Île-de-France ? Ce que montrent les relevés" },
     { t: 'p', x: "L'atlas de l'Agence régionale de la biodiversité réunit **171 observations** de lérot en Île-de-France, entre 1967 et 2026, transmises par 76 observateurs. C'est peu pour une région entière. Cela ne prouve pas qu'il soit rare : il vit la nuit et personne ne pense à signaler l'animal de son grenier. Mais cela rend chaque donnée utile." },
@@ -111,7 +111,7 @@ const complement: ComplementArticle = {
   ],
   sources: [
     { label: "UICN France, Muséum et SFEPM : liste rouge des mammifères de France métropolitaine, 2017 (lérot : préoccupation mineure)", url: 'https://cdnfiles1.biolovision.net/www.faune-france.org/userfiles/FauneFrance/FFEnSavoirPlus/liste-rouge-mammiferes-de-france-metropolitaine2017.pdf' },
-    { label: "LPO, liste rouge des vertébrés de Franche-Comté : fiche du lérot (quasi menacé, statut ambigu)", url: 'https://cdnfiles1.biolovision.net/franche-comte.lpo.fr/userfiles/publications/MonographiesLR/LrotListerougeFC.pdf' },
+    { label: "LPO, liste rouge des vertébrés de Franche-Comté : fiche du lérot (quasi menacé, ni nuisible ni protégé)", url: 'https://cdnfiles1.biolovision.net/franche-comte.lpo.fr/userfiles/publications/MonographiesLR/LrotListerougeFC.pdf' },
     { label: "EUR-Lex, convention de Berne : articles 7 et 8, annexes III (gliridés) et IV (moyens interdits)", url: 'https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:21979A0919(01)' },
     { label: "Wikipédia (anglais), Garden dormouse (classement UICN de 2024 : vulnérable)", url: 'https://en.wikipedia.org/wiki/Garden_dormouse' },
     { label: "Wikipédia (allemand), Gartenschläfer (aire réduite à 49 % de celle de 1978, pays où il a disparu)", url: 'https://de.wikipedia.org/wiki/Gartenschl%C3%A4fer' },

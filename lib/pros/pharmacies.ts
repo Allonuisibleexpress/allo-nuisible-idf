@@ -46,7 +46,7 @@ const pharmacies: FichePro = {
       ['Odeur d’urine tenace au sous-sol', 'Rat ou souris', 'Trappes, regards, soupirail'],
       ['Points noirs sur une couture de siège', 'Punaise de lit possible', 'Chaises d’attente, espace de confidentialité'],
     ] },
-    { t: 'p', x: 'Gardez un échantillon dans un pilulier fermé, avec la date et l’endroit. L’outil [identifier un nuisible](/identifier-nuisible) donne une première piste, et un dératiseur confirme sur photo. Pour une crotte isolée, l’espèce se lit à la taille et à la forme. L’urgence dépend de l’endroit : derrière un présentoir de brosses à dents ou dans le préparatoire, la décision n’est pas la même.' },
+    { t: 'p', x: 'Gardez un échantillon dans un pilulier fermé, avec la date et l’endroit. L’outil [identifier un nuisible](/identifier-nuisible) donne une première piste, et un dératiseur confirme sur photo avant de choisir le traitement. Pour une crotte isolée, l’espèce se lit à la taille et à la forme. L’urgence dépend de l’endroit : derrière un présentoir de brosses à dents ou dans le préparatoire, la décision n’est pas la même.' },
     { t: 'img', src: '/blog/crottes-souris-placard.jpg', alt: 'Crottes de souris dispersées au fond d’un placard, dans l’angle d’une cloison', legende: 'Des **crottes de souris** au fond d’un placard. En officine, cherchez la même chose sous la tablette du bas, derrière les cartons qui touchent le mur.', credit: 'NY State IPM Program at Cornell University', licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:House_Mouse_Droppings_(10069590893).jpg' },
 
     { t: 'h2', x: 'La stégobie des pharmacies : l’insecte qui porte le nom de votre métier' },
@@ -98,6 +98,30 @@ const pharmacies: FichePro = {
     { t: 'p', x: 'Beaucoup d’officines rangent leur surstock en bas. Le code autorise même un lieu de stockage séparé, à proximité et dans le quartier, à condition qu’il soit fermé au public, sans enseigne ni vitrine. Son ajout se déclare au préalable à l’agence régionale de santé et au conseil régional de l’Ordre. Ces locaux annexes cumulent les défauts : on y descend peu, la lumière est faible et personne ne sait qui a rebouché quoi.' },
     { t: 'p', x: 'Commencez par surélever. Une palette plastique ou une étagère dont la première tablette est à quinze centimètres du sol permet de voir et de nettoyer dessous. Décollez les rayonnages du mur de la largeur d’une main. Remplacez les cartons ouverts par des bacs à couvercle. Puis fermez : grille sur le soupirail, bas de porte métallique, joints autour des tuyaux. La souris passe dans un jour de 6 mm, autant dire sous une porte de cave ordinaire.' },
     { t: 'p', x: 'Si les traces reviennent après ces travaux, la source se trouve probablement ailleurs : local poubelles, restaurant mitoyen, colonne d’eaux usées. Prévenez le syndic par écrit, avec photos, car lui seul peut faire traiter les parties communes. Notre page [copropriétés](/professionnels/coproprietes) explique cette coordination, et l’article [rats dans une cave d’immeuble](/blog/rats-cave-immeuble) décrit les points d’entrée les plus fréquents.' },
+
+    { t: 'h2', x: 'Titulaire, préparateur, livreur : ce que chacun peut remarquer' },
+    { t: 'p', x: 'Personne ne voit toute l’officine. Le titulaire connaît les murs, le préparateur connaît les tiroirs, l’agent d’entretien connaît les plinthes. Donnez à chacun un signal précis et un interlocuteur unique. Un cahier au comptoir, visible des clients, n’est pas le bon endroit : préférez la messagerie interne ou le logiciel qualité.' },
+    { t: 'table', head: ['Fonction', 'Signal à connaître', 'Réaction attendue'], rows: [
+      ['Pharmacien titulaire', 'Incident répété au même endroit', 'Demander un traitement et un plan de colmatage'],
+      ['Pharmacien adjoint', 'Boîte percée au moment de délivrer', 'Écarter la boîte, vérifier les voisines'],
+      ['Préparateur', 'Poudre qui bouge, trou net dans un sachet', 'Arrêter la préparation, garder le sachet'],
+      ['Rayonniste', 'Crottes sous une tablette, carton grignoté', 'Photo avant nettoyage'],
+      ['Livreur', 'Animal aperçu près du sas', 'Le dire à l’équipe du matin'],
+      ['Agent d’entretien', 'Insectes morts, toujours au même coin', 'Conserver un spécimen dans un flacon'],
+    ] },
+    { t: 'p', x: 'Un nouvel arrivant devrait recevoir ces consignes le premier jour, avec les codes et les clés. Expliquez aussi pourquoi on ne pulvérise rien soi-même : un produit pris en rayon peut souiller un plan de travail, disperser les insectes et compliquer le traitement du technicien. Le bon réflexe tient en trois mots : photographier, isoler, prévenir.' },
+
+    { t: 'h2', x: 'Reprise, transfert ou travaux : le moment idéal pour repartir sain' },
+    { t: 'p', x: 'Racheter une officine, c’est aussi racheter sa cave. Avant la signature, demandez les rapports des années précédentes et descendez avec une lampe. Un plafond fraîchement repeint, des sachets d’appât anciens ou une forte odeur de désodorisant méritent une question directe. Les traces trouvées avant la vente se négocient ; celles découvertes un mois après se paient.' },
+    { t: 'p', x: 'Pour un transfert, l’entreprise de désinsectisation peut passer dans les nouveaux murs **avant** le montage du mobilier. Tout est alors accessible : gaines, pieds de cloison, arrivées d’eau. Fermer un trou autour d’un tuyau prend quelques minutes quand la pièce est vide, et une demi-journée quand un robot de plusieurs mètres se trouve devant. Faites noter ces passages sur le plan remis par l’agenceur.' },
+    { t: 'ul', items: [
+      '**Avant le déménagement** : trier les stocks secs, jeter les plantes périmées, ne pas emporter les vieux cartons.',
+      '**Pendant les travaux** : aucun médicament dans une zone ouverte, déchets évacués chaque soir, bas des portes protégés.',
+      '**À la réception du chantier** : test de lumière sous les portes, contrôle des faux plafonds, photos des colmatages.',
+      '**Le premier mois** : quelques pièges de surveillance, car les travaux déplacent souvent les rongeurs du voisinage.',
+    ] },
+    { t: 'p', x: 'Des vibrations, une dalle ouverte ou un réseau d’eaux usées modifié dans l’immeuble suffisent à faire apparaître des animaux là où il n’y en avait pas. Si un chantier démarre chez votre voisin, notez l’état de vos locaux avec des photos datées. Vous disposerez d’un point de comparaison en cas de discussion.' },
+    { t: 'img', src: '/blog/contrat-signature-stylo.jpg', alt: 'Contrat imprimé posé sur un bureau, stylo plume ouvert sur la zone de signature', legende: 'Avant de **signer une reprise**, réclamez les rapports d’intervention des années précédentes, cave comprise.', credit: 'Blogtrepreneur', licence: 'CC BY 2.0', page: 'https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg' },
 
     { t: 'h2', x: 'Livraisons de nuit et cartons : fermer la porte aux passagers clandestins' },
     { t: 'p', x: 'Une officine reçoit des bacs et des colis toute la journée, parfois avant l’aube. Lorsque des livraisons arrivent en dehors des heures d’ouverture, l’officine doit disposer d’un dispositif qui les isole. Ce sas est souvent un simple placard sur rue. Sa porte prend les chocs, son joint s’use, et un bac posé au sol y reste jusqu’au matin.' },
@@ -182,7 +206,7 @@ const pharmacies: FichePro = {
 
     { t: 'h2', x: 'Vendre des pièges au comptoir n’est pas traiter l’officine' },
     { t: 'p', x: 'Vous conseillez peut-être déjà vos clients sur les souris, les poux ou les punaises de lit. La tentation est grande de prendre deux boîtes en rayon et de régler la question soi-même. Pour une souris isolée, un piège mécanique bien placé contre le mur peut suffire à l’attraper. Il ne dira pas par où elle est entrée, ni s’il en reste derrière le robot. Et les produits réservés aux professionnels ne s’achètent ni ne s’emploient sans certificat.' },
-    { t: 'p', x: 'Votre comptoir est en revanche un excellent poste d’observation du quartier. Trois patients du même immeuble qui montrent des piqûres alignées au réveil, c’est un signal que personne d’autre ne voit. Orientez-les vers leur médecin pour la peau et vers une [recherche de punaises de lit](/blog/comment-savoir-si-on-a-des-punaises-de-lit) pour le logement. Proposez-leur aussi d’apporter une **photo** plutôt que l’insecte, ou alors dans un flacon fermé : un drap secoué dans l’espace de confidentialité n’est une bonne idée pour personne.' },
+    { t: 'p', x: 'Votre comptoir est en revanche un excellent poste d’observation du quartier, bien avant qu’une société de désinsectisation soit appelée. Trois patients du même immeuble qui montrent des piqûres alignées au réveil, c’est un signal que personne d’autre ne voit. Orientez-les vers leur médecin pour la peau et vers une [recherche de punaises de lit](/blog/comment-savoir-si-on-a-des-punaises-de-lit) pour le logement. Proposez-leur aussi d’apporter une **photo** plutôt que l’insecte, ou alors dans un flacon fermé : un drap secoué dans l’espace de confidentialité n’est une bonne idée pour personne.' },
     { t: 'table', head: ['Ce que dit le patient', 'Ce que vous pouvez conseiller', 'Ce qu’il vaut mieux éviter'], rows: [
       ['« J’ai apporté le drap »', 'Le garder dans son sac fermé, montrer une photo', 'Le déplier sur le comptoir'],
       ['« Mon chat rapporte des souris »', 'Chercher les entrées, demander l’avis du vétérinaire', 'Proposer un raticide sans parler du chat'],
@@ -242,7 +266,7 @@ const pharmacies: FichePro = {
     ] },
 
     { t: 'h2', x: 'Pharmacies d’Île-de-France : des immeubles denses et des caves partagées' },
-    { t: 'p', x: 'Le panorama 2025 de l’Ordre permet de situer votre officine. Les pharmacies franciliennes sont nombreuses, mais elles desservent chacune plus d’habitants que la moyenne nationale. Davantage de passages, c’est aussi davantage de sacs, de poussettes et de livraisons.' },
+    { t: 'p', x: 'Le panorama 2025 de l’Ordre permet de situer votre officine. Les pharmacies franciliennes sont nombreuses, mais elles desservent chacune plus d’habitants que la moyenne nationale. Ce chiffre ne dit rien du risque de nuisibles, il rappelle seulement que beaucoup de monde dépend de votre réserve.' },
     { t: 'table', head: ['Département', 'Officines en 2025', 'Part de la région'], rows: [
       ['Paris', '849', '25,2 %'],
       ['Hauts-de-Seine', '442', '13,1 %'],
@@ -292,7 +316,7 @@ const pharmacies: FichePro = {
     { q: 'Peut-on congeler des plantes sèches suspectes ?', a: 'Pour un usage domestique, l’université du Kentucky cite quatre jours à environ moins 18 °C pour des bouquets secs ou des graines. En officine, un lot infesté destiné à des patients ne se récupère pas : il se retire et se trace.' },
     { q: 'Les souris montent-elles jusqu’aux étagères hautes ?', a: 'Oui, elles grimpent sur les surfaces rugueuses et suivent les câbles. Un rayonnage métallique lisse, éloigné du mur, leur complique la tâche. Regardez aussi le dessus des armoires, rarement dépoussiéré.' },
     { q: 'Faut-il jeter les blouses rangées dans un placard infesté ?', a: 'Non, un lavage suivi d’un séchage complet suffit en général après un passage de souris. Portez des gants pour les sortir et ne les secouez pas. Le placard doit être nettoyé à l’humide avant d’y remettre du linge propre.' },
-    { q: 'Le laboratoire de vaccination a-t-il des règles différentes ?', a: 'L’espace de vaccination demande un point d’eau, un rangement réfrigéré et l’élimination des déchets de soins. Pour les nuisibles, retenez l’essentiel : collecteurs fermés, sol dégagé, aucune nourriture et un fauteuil facile à inspecter.' },
+    { q: 'L’espace de vaccination demande-t-il des précautions particulières ?', a: 'Il comporte un point d’eau, un rangement réfrigéré et un circuit pour les déchets de soins. Pour les nuisibles, retenez l’essentiel : collecteurs fermés, sol dégagé, aucune nourriture et un fauteuil facile à inspecter.' },
     { q: 'Intervenez-vous pour une pharmacie de garde ?', a: 'Oui, la nuit, le dimanche et les jours fériés, sans majoration. Dites-nous quelle partie doit rester en service. Le travail commence par la cave ou la réserve pendant que la délivrance continue de l’autre côté.' },
     { q: 'Comment choisir une entreprise de désinsectisation pour une officine ?', a: 'Demandez le Certibiocide, l’assurance, un rapport type et la façon dont elle protège la confidentialité. Un exterminateur sérieux pose des questions sur vos préparations et vos patients avant de parler de produit. Il accepte aussi d’être accompagné.' },
   ],
