@@ -23,7 +23,7 @@ for f in att:
         if sorted(set(re.findall(r'\]\(([^)]*)\)', x))) != sorted(set(re.findall(r'\]\(([^)]*)\)', y))): e.append(f'{i} liens différents')
         if y.count('**') % 2: e.append(f'{i} gras mal fermé')
         if '—' in y or ' – ' in y or re.search('[\U0001F300-\U0001FAFF]', y): e.append(f'{i} tiret long ou emoji')
-        if re.search(r'non toxique|sans danger|naturel|inoffensif|techniciens disponibles', y, re.I): e.append(f'{i} mot interdit')
+        if re.search(r'non toxique|sans danger|naturel|inoffensif|techniciens disponibles', re.sub('histoire naturelle', '', y, flags=re.I), re.I): e.append(f'{i} mot interdit')
         g = gr(y)
         r = [' '.join(k) for k in g if c[k] > 3]
         if len(r) > .25 * max(1, len(g)): e.append(f'{i} répété dans plus de 3 villes : « {r[0]} »')

@@ -1,6 +1,7 @@
 // 25/12/2026 : modèle rendu côté serveur (page plus légère) ; les réponses de la FAQ sont écrites dans la page
 // (<details>), donc lues par Google et les assistants IA sans clic.
 import SectionsTexte from '@/components/SectionsTexte'
+import LiensSecteursPro from '@/components/LiensSecteursPro'
 import { COMPLEMENTS_SERVICE } from '@/lib/service-complement'
 import BoutonAppelFlottant from '@/components/BoutonAppelFlottant'
 import UrgenceNuisible, { type FamilleUrgence } from '@/components/UrgenceNuisible'
@@ -504,6 +505,7 @@ export default function ServicePageTemplate({ data, chemin, signature }: { data:
             </div>
           </div>
         </section>
+        <LiensSecteursPro />
         {(data.sources || complement?.sources) && <SourcesOfficielles bloc={{ ...data.sources, items: [...(data.sources?.items ?? []), ...(complement?.sources ?? []).filter((s) => !data.sources?.items.some((x) => x.href === s.href))] }} />}
 
         {/* ── CTA FINAL ── */}

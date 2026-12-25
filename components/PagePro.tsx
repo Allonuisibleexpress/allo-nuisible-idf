@@ -1,4 +1,5 @@
 // Page d'un secteur professionnel (25/12/2026) : rendu serveur, aucune partie interactive propre à la page.
+import LiensSecteursPro from '@/components/LiensSecteursPro'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
@@ -66,6 +67,7 @@ export default function PagePro({ f, voisins }: { f: FichePro; voisins: FichePro
             <p className="mt-6"><a href="/professionnels" className="font-bold underline underline-offset-4 text-[#F0562A]">Tous nos secteurs professionnels</a></p>
           </div>
         </section>
+        <LiensSecteursPro sauf={f.slug} titre="Tous les secteurs, en un clic" />
         <SourcesOfficielles bloc={f.sources} />
         <section className="py-16 px-4 text-center bg-[#080808]">
           <h2 className="text-3xl sm:text-4xl font-black text-white mb-4 leading-tight max-w-3xl mx-auto">{f.ctaTitre}</h2>

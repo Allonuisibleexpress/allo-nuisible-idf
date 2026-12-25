@@ -8,10 +8,10 @@ const article: Article = {
   slug: 'cafard-ou-blatte-difference',
   title: "Cafard ou blatte : quelle différence ? Un seul insecte, deux noms, et 30 espèces en France dont 4 seulement à traiter",
   seoTitle: "Cafard ou blatte : quelle différence ? 4 espèces à traiter",
-  description: "Cafard et blatte désignent le même insecte. La vraie différence est entre les 4 espèces des maisons et les blattes de jardin : tableaux et photos pour trancher.",
+  description: "Cafard et blatte désignent le même insecte. La vraie différence est entre les 4 espèces des maisons et les blattes de jardin : photos et tableaux.",
   date: '2026-12-25',
   category: 'Cafards',
-  readMin: 30,
+  readMin: 29,
   tldr: "Il n'y a aucune différence entre un cafard et une blatte : ce sont deux noms du même insecte. « Blatte » est le mot des scientifiques, « cafard » celui de la conversation. Cancrelat, coquerelle et ravet désignent la même famille. La différence qui compte se joue entre les espèces. La France métropolitaine compte 30 espèces de blattes, mais quatre seulement posent problème dans les logements : la germanique, l'orientale, l'américaine et la rayée. Celles-là fuient la lumière, se reproduisent chez vous et demandent un traitement. Les autres vivent dehors, sortent en plein jour, meurent vite à l'intérieur : un verre, une feuille de papier, et on les remet au jardin.",
   service: { href: '/services/cafards-blattes', label: 'Cafards chez vous ? Traitement dès 120 € TTC, garantie 1 an' },
   ogImage: '/blog/blatte-germanique-adulte.jpg',
@@ -64,12 +64,12 @@ const article: Article = {
     { t: 'p', x: "**Trente en France métropolitaine**, selon le référentiel TAXREF, la liste officielle des espèces tenue par le Muséum de Paris. Nous l'avons interrogé le 25 décembre 2026, en écartant les termites, qui sont classés dans le même ordre que les blattes. Le détail est surprenant : sur ces trente espèces, **vingt-quatre sont sauvages** et n'ont rien à faire dans une cuisine." },
     { t: 'table', head: ['Statut dans la liste', 'Nombre d’espèces', 'Exemples'], rows: [
       ['Sauvages, présentes aussi ailleurs', '16', 'Blattes des bois, des haies et des jardins'],
-      ['Sauvages, propres à la France ou presque', '8', 'Espèces à petite aire, surtout du Midi et des îles'],
+      ['Sauvages, propres à la France ou presque', '8', 'Espèces dont l’aire de vie est très réduite'],
       ['Introduites par l’homme', '4', 'Blatte américaine, blatte rayée'],
       ['D’origine inconnue pour la France', '2', 'Blatte germanique, blatte orientale'],
       ['Total', '30', 'Hors termites et hors espèces douteuses'],
     ] },
-    { t: 'p', x: "Regardez l'avant-dernière ligne. Les deux cafards les plus connus des Français sont classés « cryptogènes » : installés depuis si longtemps auprès de l'homme que l'on ne sait plus trancher sur leur arrivée. À l'échelle du monde, le groupe compte environ **6 000 espèces**. Moins de **1 %** croisent la route des humains, et quatre ou cinq seulement sont devenues des nuisibles présents partout." },
+    { t: 'p', x: "Regardez l'avant-dernière ligne. Les deux cafards les plus connus des Français y sont classés « cryptogènes » : on ne sait pas établir s'ils sont arrivés seuls ou transportés par l'homme. À l'échelle du monde, le groupe compte environ **6 000 espèces**. Moins de **1 %** croisent la route des humains, et quatre ou cinq seulement sont devenues des nuisibles présents partout." },
     { t: 'p', x: "Autrement dit, la blatte type n'est pas l'habituée des éviers. C'est un petit insecte de forêt qui mange des feuilles mortes, sert de repas aux oiseaux et aux lézards, et ne verra jamais une plinthe. Le cafard des maisons est l'**exception** de la famille." },
 
     { t: 'h2', x: "Quels sont les 4 cafards qui infestent les maisons ?" },
@@ -101,7 +101,7 @@ const article: Article = {
       "**Blatte orientale** : son berceau serait la région de la **mer Noire et de la mer Caspienne**, un Orient assez proche.",
       "**Cafard du Nord** : ce surnom d'une petite blatte des bois lui va mieux, elle supporte bien les pays froids.",
     ] },
-    { t: 'p', x: "Cette géographie a une conséquence pratique. Des insectes venus de régions chaudes ne passent pas l'hiver francilien sur un balcon. S'ils sont là en janvier, c'est qu'ils ont trouvé **chez vous, ou chez un voisin**, la chaleur qui leur manque. À l'inverse, une blatte trouvée dehors en plein mois de juillet appartient le plus souvent à une espèce du pays." },
+    { t: 'p', x: "Cette géographie a une conséquence pratique. Des insectes venus de régions chaudes supportent mal l'hiver francilien sur un balcon. S'ils sont là en janvier, c'est qu'ils ont trouvé **chez vous, ou chez un voisin**, la chaleur qui leur manque. À l'inverse, une blatte trouvée dehors en plein mois de juillet appartient le plus souvent à une espèce du pays." },
 
     { t: 'h2', x: "Blatte de jardin ou cafard de maison : comment faire la différence ?" },
     { t: 'p', x: "**Regardez l'heure, puis la nuque.** Une blatte qui se promène en plein jour sur un mur ou un rideau, et qui se laisse attraper, vient presque toujours du dehors. Un insecte qui détale quand vous allumez, vers une fente qu'il connaît, habite chez vous. La plaque située derrière la tête, le **collet**, confirme ensuite le verdict." },
@@ -109,7 +109,7 @@ const article: Article = {
       ['Moment de la rencontre', 'De jour, ou le soir près d’une lampe', 'La nuit, au moment où l’on allume'],
       ['Réaction à la lumière', 'Elle s’en approche ou l’ignore', 'Il fuit et disparaît dans une fente'],
       ['Capture sous un verre', 'Facile', 'Difficile, il est très rapide'],
-      ['Collet', 'Uni, au bord transparent', 'Deux traits noirs, ou sombre, ou bandes claires'],
+      ['Collet', 'Uni, au bord clair ou transparent', 'Deux traits noirs, ou sombre, ou bandes claires'],
       ['Lieu', 'Fenêtre, rideau, terrasse, véranda', 'Cuisine, salle de bain, derrière un appareil'],
       ['Saison', 'Surtout de juin à août', 'Toute l’année, hiver compris'],
       ['Traces laissées', 'Aucune', 'Grains noirs comme du café moulu, mues, oothèques'],
@@ -120,7 +120,7 @@ const article: Article = {
     { t: 'img', src: '/blog/blatte-de-jardin-rousse-sur-un-mur.jpg', alt: "Blatte de jardin rousse (Ectobius pallidus) posée sur un mur de crépi, collet uni au bord transparent", legende: "Une **blatte de jardin** (Ectobius pallidus) sur un crépi. Elle est rousse, son collet est **uni**, sans aucun trait noir.", credit: 'Rudolphous', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Grenchen_-_Bleke_kakkerlak_(Ectobius_pallidus)_on_wall.jpg' },
 
     { t: 'h2', x: "Quelles sont les blattes à laisser vivre dans le jardin ?" },
-    { t: 'p', x: "**Toutes celles qui vivent dans les feuilles, les haies et les pelouses.** Ce sont des recycleuses : elles grignotent des végétaux en décomposition et nourrissent à leur tour insectes, reptiles et oiseaux. L'office suisse de l'environnement le dit clairement, une blatte forestière entrée par erreur doit être **remise dehors**, pas écrasée." },
+    { t: 'p', x: "**Toutes celles qui vivent dans les feuilles, les haies et les pelouses.** Ce sont des recycleuses : elles grignotent des végétaux en décomposition et nourrissent à leur tour insectes, reptiles et oiseaux. L'office suisse de l'environnement le dit clairement, une blatte forestière entrée par erreur doit simplement être **remise dehors**." },
     { t: 'h3', x: "La blatte variable, la nouvelle venue des villes" },
     { t: 'p', x: "Si vous avez vu une petite blatte claire sur une façade d'Île-de-France l'été dernier, il s'agit probablement d'elle. Ce petit groupe d'espèces, du genre **Planuncus**, remonte vers le nord depuis 2005 environ. Il a été noté en Allemagne en 2007, en Grande-Bretagne en 2011, en Belgique en 2012, et il est désormais partout en France. Il apprécie les parcs, les jardins de ville et les murs des bâtiments." },
     { t: 'p', x: "Ses ailes couvrent à peine le bout du ventre et un trait blanchâtre passe entre ses yeux. Les jeunes sont **noirs avec une bande blanche en travers**, un dessin qui inquiète beaucoup de monde. Elle s'égare parfois à l'intérieur, mais elle ne s'y reproduit vraisemblablement pas et n'est pas considérée comme un nuisible domestique." },
@@ -147,7 +147,7 @@ const article: Article = {
     { t: 'p', x: "Le calendrier confirme cette lecture. Sur les 1 032 observations franciliennes de blattes variables, **735 datent de juin, juillet ou août**, avec un sommet en juillet. Si vos rencontres se concentrent sur ces trois mois, fenêtres ouvertes, puis s'arrêtent net à l'automne, l'hypothèse du jardin devient très sérieuse." },
 
     { t: 'h2', x: "Que faire si une blatte de jardin entre chez vous ?" },
-    { t: 'p', x: "**La remettre dehors, et rien d'autre.** Aucun traitement n'est utile, puisque l'insecte ne fonde pas de colonie à l'intérieur. Pulvériser un produit dans un salon pour une visiteuse d'été vous exposerait à un biocide sans aucun bénéfice. Une société de désinsectisation sérieuse doit vous le dire, même si cela lui coûte une vente." },
+    { t: 'p', x: "**La remettre dehors, et rien d'autre.** Il n'y a aucune urgence : aucun traitement n'est utile, puisque l'insecte ne fonde pas de colonie à l'intérieur. Pulvériser un produit dans un salon pour une visiteuse d'été vous exposerait à un biocide sans aucun bénéfice. Une société de désinsectisation sérieuse doit vous le dire, même si cela lui coûte une vente." },
     { t: 'ol', items: [
       "**Capturez-la** sous un verre, glissez une carte postale dessous, puis relâchez-la près d'une haie ou d'un tas de feuilles.",
       "**Photographiez-la avant**, collet bien visible : si une autre apparaît, vous pourrez comparer.",
@@ -156,7 +156,7 @@ const article: Article = {
       "**Dégagez le pied des murs** : feuilles mortes, paillis et pots serrés contre une porte-fenêtre leur servent d'abri.",
       "**Placez un piège collant** dans la cuisine pendant une semaine, pour vérifier que rien d'autre ne circule la nuit.",
     ] },
-    { t: 'callout', tone: 'ok', title: 'Bonne nouvelle pour les rez-de-jardin', x: "Croiser deux ou trois petites blattes rousses en juillet, près de la baie vitrée, sans aucune trace dans les placards, n'est **pas une infestation**. Le logement n'est pas sale et vos voisins ne sont pas en cause." },
+    { t: 'callout', tone: 'ok', title: 'Bonne nouvelle pour les rez-de-jardin', x: "Pas d'urgence ici. Croiser deux ou trois petites blattes rousses en juillet, près de la baie vitrée, sans aucune trace dans les placards, n'est **pas une infestation**. Le logement n'est pas sale et vos voisins ne sont pas en cause." },
 
     { t: 'h2', x: "Que faire si c'est un cafard de maison ?" },
     { t: 'p', x: "**Agir vite, mais dans le bon ordre.** Les quatre espèces domestiques ne repartent pas toutes seules, car votre logement leur offre ce que l'extérieur leur refuse. L'erreur classique consiste à vider un aérosol sur le premier individu : ses congénères se dispersent, et les traces qui auraient permis de localiser le foyer sont perdues." },
@@ -165,7 +165,7 @@ const article: Article = {
     { t: 'h3', x: "Ensuite, couper l'eau et le couvert" },
     { t: 'p', x: "Réparez le joint qui goutte, videz la gamelle du chien le soir, sortez la poubelle, passez l'aspirateur sous les meubles. Ces gestes ne tueront pas une colonie. Ils rendent en revanche l'**appât** bien plus attirant, puisque l'insecte n'a plus d'autre choix. Côté linge ou objets d'occasion, l'office suisse recommande un lavage à **60 °C** ou un passage au congélateur à **-18 °C**." },
     { t: 'h3', x: "Enfin, choisir un traitement qui atteint le nid" },
-    { t: 'p', x: "L'université de Californie est nette : les **gels appâts** réussissent mieux que les pulvérisations contre les cafards, à condition d'attendre une semaine ou davantage. Les bombes de pièce sont déconseillées, car le produit n'entre pas dans les fentes. Nous avons testé la logique de ces produits point par point dans l'article sur le [fumigène anti-cafard](/blog/fumigene-anti-cafard). Quant aux recettes de grand-mère, le tri est fait dans [cafards et remèdes maison](/blog/cafards-remedes-maison-acide-borique-bicarbonate)." },
+    { t: 'p', x: "L'université de Californie est nette : les **gels appâts** réussissent mieux que les pulvérisations contre les cafards, à condition d'attendre une semaine ou davantage. Les bombes de pièce sont déconseillées, car le produit n'entre pas dans les fentes. Le détail, produit par produit, se trouve dans l'article sur le [fumigène anti-cafard](/blog/fumigene-anti-cafard). Quant aux recettes de grand-mère, le tri est fait dans [cafards et remèdes maison](/blog/cafards-remedes-maison-acide-borique-bicarbonate)." },
     { t: 'img', src: '/chantiers/cafards-morts-sol-cuisine.jpg', alt: "Dizaines de cafards morts sur le sol d'une cuisine après un traitement contre les blattes", legende: "Des dizaines de **cafards morts** sur un sol de cuisine. Une blatte de jardin ne se retrouve jamais dans un tel nombre à l'intérieur.", credit: 'Allo Nuisible IDF', licence: 'photo de chantier' },
 
     { t: 'h2', x: "Pourquoi l'espèce change-t-elle le traitement ?" },
@@ -177,7 +177,7 @@ const article: Article = {
       ['Rayée', 'Meubles, cadres, appareils électriques', 'Gel réparti dans toutes les pièces', 'Selon le contrôle des pièges'],
       ['Blatte de jardin', 'Aucune', 'Aucun traitement', 'Non'],
     ] },
-    { t: 'p', x: "La blatte rayée illustre bien le piège. Un traitement limité à la cuisine peut la manquer complètement, puisqu'elle s'installe volontiers derrière un cadre, dans une commode ou dans un boîtier. À l'opposé, la germanique se tient au plus près de l'eau et des moteurs. Un mauvais diagnostic donne l'impression que « le produit ne marche pas », alors qu'il a seulement été posé **au mauvais endroit**. Nous détaillons ce cas dans [gel anti-cafard inefficace](/blog/gel-anti-cafard-ne-marche-pas)." },
+    { t: 'p', x: "La blatte rayée illustre bien le piège. Un traitement limité à la cuisine peut la manquer complètement, puisqu'elle s'installe volontiers derrière un cadre, dans une commode ou dans un boîtier. Un technicien qui la soupçonne place donc ses pièges jusque dans la chambre. À l'opposé, la germanique se tient au plus près de l'eau et des moteurs. Un mauvais diagnostic donne l'impression que « le produit ne marche pas », alors qu'il a seulement été posé **au mauvais endroit**. Nous détaillons ce cas dans [gel anti-cafard inefficace](/blog/gel-anti-cafard-ne-marche-pas)." },
 
     { t: 'h2', x: "Avoir des cafards veut-il dire que le logement est sale ?" },
     { t: 'p', x: "**Non, et la source officielle suisse le précise : leur présence n'a pas de rapport avec la propreté.** Un cafard arrive dans un carton, un appareil d'occasion, une valise, ou depuis la gaine d'un voisin. Il reste s'il trouve de la chaleur, un peu d'eau et une fente. Une cuisine impeccable offre les trois." },
@@ -192,8 +192,8 @@ const article: Article = {
     ] },
 
     { t: 'h2', x: "Quand appeler une entreprise de désinsectisation ?" },
-    { t: 'p', x: "**Dès que l'espèce est domestique et que vous en voyez plus d'une.** Un individu isolé peut être arrivé dans un sac de courses ; un second, quelques jours après, indique déjà un point de reproduction proche. Appelez en **urgence** si vous en croisez en plein jour dans la cuisine, si des jeunes de tailles différentes circulent, ou si un nourrisson ou une personne asthmatique vit dans la pièce touchée. En cas de gêne respiratoire, consultez un médecin, et composez le 15 si elle est forte." },
-    { t: 'p', x: "Allo Nuisible IDF est une **société de désinsectisation** installée à Saint-Maurice, dans le Val-de-Marne. Envoyez une photo de l'insecte au **07 68 07 72 19** : nous répondons en 5 minutes, 7 jours sur 7 et 24 heures sur 24, sans majoration. S'il s'agit d'une blatte de jardin, nous vous le disons et l'échange s'arrête là. Un **exterminateur** qui vend un passage pour une Ectobius ne vous rend pas service." },
+    { t: 'p', x: "**Dès que l'espèce est domestique et que vous en voyez plus d'une.** Un individu isolé peut être arrivé dans un sac de courses ; un second, quelques jours après, peut révéler un point de reproduction tout proche. Appelez en **urgence** si vous en croisez en plein jour dans la cuisine, si des jeunes de tailles différentes circulent, ou si un nourrisson ou une personne asthmatique vit dans la pièce touchée. En cas de gêne respiratoire, consultez un médecin, et composez le 15 si elle est forte." },
+    { t: 'p', x: "Allo Nuisible IDF est une **société de désinsectisation** installée à Saint-Maurice, dans le Val-de-Marne. Envoyez une photo de l'insecte au **07 68 07 72 19** : nous répondons en 5 minutes, 7 jours sur 7 et 24 heures sur 24, sans majoration. S'il s'agit d'une blatte de jardin, nous vous le disons et l'échange s'arrête là. Un **exterminateur** qui vend un passage pour une Ectobius ne vous rend pas service ; un bon technicien vous montre l'insecte et explique son verdict." },
     { t: 'h3', x: "Comment se passe l'intervention" },
     { t: 'ol', items: [
       "**Identification** : le technicien confirme l'espèce sur place, à partir de l'insecte, des traces ou des pièges.",
@@ -203,8 +203,8 @@ const article: Article = {
       "**Attestation et rapport** : remis après le passage, utiles face à un bailleur ou à un syndic.",
     ] },
     { t: 'p', x: "Le traitement des cafards commence **dès 120 € TTC**, avec une **garantie d'un an** ; le détail figure sur la page [tarifs cafards](/tarifs/cafards). Nos techniciens détiennent le **Certibiocide**, et l'entreprise est couverte par une assurance professionnelle. Pour un restaurant, un hôtel ou une copropriété, le prix est établi sur devis gratuit. Le déroulé complet se trouve sur la page [traitement des cafards et blattes](/services/cafards-blattes)." },
-    { t: 'p', x: "Nous nous déplaçons dans toute l'Île-de-France : [cafards à Paris 18e](/cafards/paris-18), [à Créteil](/cafards/creteil), [à Vincennes](/cafards/vincennes), comme dans les communes de la grande couronne. Un **dératiseur** de l'équipe peut contrôler le sous-sol lors de la même visite, car caves, gaines et locaux poubelles servent souvent de passage à plusieurs nuisibles." },
-    { t: 'callout', tone: 'warn', title: 'Avant d’acheter un produit', x: "Vérifiez l'espèce **avant** de dépenser. Un insecticide utilisé contre une blatte de jardin ne sert à rien. Utilisé à l'aveugle contre une germanique, il disperse la colonie. En cas d'ingestion ou de projection dans les yeux, appelez sans attendre un **centre antipoison** ou le 15." },
+    { t: 'p', x: "Nous nous déplaçons dans toute l'Île-de-France : [cafards à Paris 18e](/cafards/paris-18), [à Créteil](/cafards/creteil), [à Vincennes](/cafards/vincennes), comme dans les communes de la grande couronne. Si la situation tourne à l'urgence, un restaurant avant l'ouverture ou un logement rendu le lendemain, dites-le dès le premier message. Un **dératiseur** de l'équipe peut contrôler le sous-sol lors de la même visite, car caves, gaines et locaux poubelles servent souvent de passage à plusieurs nuisibles." },
+    { t: 'callout', tone: 'warn', title: 'Avant d’acheter un produit', x: "Vérifiez l'espèce **avant** de dépenser, que vous fassiez appel à un exterminateur ou que vous traitiez vous-même. Un insecticide utilisé contre une blatte de jardin ne sert à rien. Utilisé à l'aveugle contre une germanique, il disperse la colonie. En cas d'ingestion ou de projection dans les yeux, appelez sans attendre un **centre antipoison** ou le 15." },
 
     { t: 'h2', x: "En résumé : cafard, blatte, et la seule question utile" },
     { t: 'p', x: "Dites cafard ou blatte, à votre goût : le dictionnaire vous donne raison dans les deux cas. Demandez-vous plutôt si l'insecte **fuit la lumière**, s'il porte des **marques sur la nuque** et s'il laisse des **traces**. Trois oui, et il faut un traitement. Trois non, et il faut une fenêtre ouverte. Entre les deux, une photo suffit à lever le doute, et l'outil [identifier un nuisible](/identifier-nuisible) vous guide en quelques clics." },

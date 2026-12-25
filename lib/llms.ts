@@ -27,6 +27,7 @@ import { PAGES_PRIX } from '@/lib/prix-nuisibles'
 import { FAQ_GENERALE } from '@/lib/faq-generale'
 import { FAQ_SERVICES, NOMS_FAQ_SERVICES, FAMILLE_SAISON } from '@/lib/faq-services'
 import { SAISONS_FAQ } from '@/lib/saisons-faq'
+import { SECTEURS_PRO } from '@/lib/pros'
 
 const U = 'https://allonuisibleidf.fr'
 const DEPS: [string, string, string][] = [
@@ -81,7 +82,7 @@ const SERVICES = `## Services et prix (TTC, à partir de)
 - [Chenilles processionnaires](${U}/services/chenilles-processionnaires) : dès 89 € (nid en hauteur dès 149 €).
 - [Pigeons](${U}/services/pigeons) : dès 150 €.
 - [Désinfection](${U}/services/desinfection) : dès 150 €.
-- [Professionnels](${U}/professionnels) : restaurants, commerces, copropriétés, hôtels ; contrats de suivi, attestations.
+- [Professionnels](${U}/professionnels) : ${SECTEURS_PRO.map((x) => `[${x.nom}](${U}/professionnels/${x.slug})`).join(', ')} ; contrats de suivi, attestations.
 - [Tous les tarifs 2027, avec le prix moyen du marché](${U}/tarifs)
 - [Prix 2027 punaises de lit : dès 290 €, 2 passages inclus](${U}/tarifs/punaises-de-lit)
 - [Prix 2027 dératisation rats et souris : dès 120 €](${U}/tarifs/deratisation)
@@ -317,7 +318,7 @@ function dossierPunaises() {
     `#### Cryogénie : questions fréquentes`, CRYO_FAQ.map((f) => `- ${f.q} ${f.a}`).join('\n'),
     art('cryogenie-punaises-de-lit'), art('vapeur-seche-punaises-de-lit'), art('punaises-de-lit-sans-insecticide'), art('insecticide-punaises-de-lit'),
     art('detection-canine-punaises-de-lit'), art('traiter-vetements-punaises-de-lit'), art('terre-de-diatomee-punaises-de-lit'), art('acariens-ou-punaises-de-lit'),
-    art('punaises-de-lit-airbnb-que-faire-voyageur'), art('punaises-de-lit-airbnb-location-courte-duree'),
+    art('larve-punaise-de-lit'), art('punaises-de-lit-airbnb-que-faire-voyageur'), art('punaises-de-lit-airbnb-location-courte-duree'),
   ].filter(Boolean).map(n2).join('\n\n')
 }
 
@@ -328,23 +329,34 @@ function dossierRongeurs() {
     `### Les dispositifs sans raticide\n\n${DISPOSITIFS_SANS_BIOCIDE.map((d) => `- ${d.nom} : ${d.texte}`).join('\n')}`,
     `### Une dératisation écologique, étape par étape\n\n${ETAPES_DERAT_ECO.map((e, i) => `${i + 1}. ${e.titre} : ${e.texte}`).join('\n')}`,
     methodesMd(METHODES_DERATISATION), guideMd(GUIDE_DERATISATION),
-    art('deratisation-sans-mort-aux-rats'), art('rat-ou-souris-comment-reconnaitre'), art('rat-mode-de-vie'), art('reproduction-des-rats'), art('souris-par-ou-entrent-elles'), art('rat-dans-les-murs-cloisons'),
+    art('deratisation-sans-mort-aux-rats'), art('rat-ou-souris-comment-reconnaitre'), art('rat-mode-de-vie'), art('reproduction-des-rats'), art('souris-par-ou-entrent-elles'), art('rat-dans-les-murs-cloisons'), art('surmulot-rat-brun'),
   ].filter(Boolean).map(n2).join('\n\n')
 }
 
 function dossiersAutres() {
   return [
     `## Les autres nuisibles : méthodes et conseils`,
-    `### Cafards et blattes (dès 120 € TTC, 2 passages, garantie 1 an)`, methodesMd(METHODES_CAFARDS), guideMd(GUIDE_CAFARDS),
+    `### Cafards et blattes (dès 120 € TTC, 2 passages, garantie 1 an)`, methodesMd(METHODES_CAFARDS), guideMd(GUIDE_CAFARDS), art('cafard-ou-blatte-difference'),
     `### Nids de guêpes et de frelons (dès 89 € TTC, intervention sous 1 heure, perche jusqu'à 23 m, garantie 3 mois)`, methodesMd(METHODES_FRELONS), guideMd(GUIDE_FRELONS),
     `### Fourmis (dès 120 € TTC, résultat sous 48 heures)`, methodesMd(METHODES_FOURMIS), guideMd(GUIDE_FOURMIS),
     `### Puces (dès 120 € TTC)`, methodesMd(METHODES_PUCES), guideMd(GUIDE_PUCES), art('cycle-de-vie-puce'),
     `### Acariens (dès 120 € TTC, sans produit possible)`, methodesMd(METHODES_ACARIENS), guideMd(GUIDE_ACARIENS),
     `### Anthrènes (dès 120 € TTC, sans produit possible)`, art('cycle-de-vie-anthrene'),
+    `### Petites bêtes de la maison : les reconnaître`, art('petit-insecte-noir-cuisine'), art('poisson-d-argent-dans-le-lit'), art('scutigere-veloce-maison'), art('mite-alimentaire-paquet-ferme'), art('insectes-xylophages-bois-maison'),
   ].filter(Boolean).map(n2).join('\n\n')
 }
 
+// 25/12/2026 : une fiche par secteur professionnel (l'essentiel, les chiffres sourcés et les questions fréquentes)
+function dossierPros() {
+  return [
+    `## Professionnels : dératisation et désinsectisation par secteur`,
+    ...SECTEURS_PRO.map((x) => [`### ${x.nom} (${U}/professionnels/${x.slug})`, x.resume, x.enBref.map((l) => `- ${l}`).join('\n'),
+      `#### Chiffres sourcés`, x.chiffres.items.map((c) => `- ${c.valeur} ${c.texte} (${c.source}, ${c.href})`).join('\n'),
+      `#### Questions fréquentes`, x.faq.map((f) => `- ${f.q} ${f.a}`).join('\n')].join('\n\n')),
+  ].map(n2).join('\n\n')
+}
+
 export function llmsComplet() {
-  return [INTRO, majComplet(), FAITS, ECO_COURT, ECO_DETAIL, SERVICES, faqTxt(), faqComplete(), dossierPunaises(), dossierRongeurs(), dossiersAutres(), poleTxt(), departementsTxt(),
+  return [INTRO, majComplet(), FAITS, ECO_COURT, ECO_DETAIL, SERVICES, faqTxt(), faqComplete(), dossierPunaises(), dossierRongeurs(), dossiersAutres(), dossierPros(), poleTxt(), departementsTxt(),
     `## Toutes nos pages par ville\n\n${villesTxt()}`, `## Tous nos articles\n\n${tousArticles()}`].join('\n\n') + '\n'
 }
