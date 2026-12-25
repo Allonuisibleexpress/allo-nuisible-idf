@@ -63,6 +63,7 @@ Gras `**…**`, liens `[texte](/chemin)`. `photoVille('<slug>', …)` avec le sl
 - **Ne laisse jamais entendre qu'un produit du commerce suffit** (bombe, boules, sachets, pièges achetés) : le conseil de gestes (tri, lavage, bocaux) est permis.
 - Mots-clés à placer sans forcer : **urgence** (3 au moins), **traitement** (15 au moins), **société de désinsectisation** (2 au moins), **exterminateur** (2 au moins, dont le
   titre de `cas`), et « se débarrasser des mites », « traitement anti-mites », « élimination ».
+- Exception : jamais « exterminateur » sur une page de Drancy (lieu d'internement et de déportation) ; écrire « technicien ».
 - FAQ : **20 questions écrites pour la ville**, 8 au moins propres à elle, réparties entre mites alimentaires et mites des vêtements, puis des générales sans redite. Vers la fin, une
   question sur les communes voisines avec liens `/mites/<voisine>` **réellement limitrophes** : la liste donnée par infos.py, et aucune autre.
 - Liens permis : pages de la ville listées par infos.py (dont `/anthrenes/<slug>` si elle existe), pages `/mites/`, `/services/mites`, `/tarifs/mites`, `/identifier-nuisible`,

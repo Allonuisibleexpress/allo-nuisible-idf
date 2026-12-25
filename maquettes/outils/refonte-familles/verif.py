@@ -65,7 +65,7 @@ for slug in cibles:
         if p.replace(' ', '').replace('\u202f', '').replace('\xa0', '') not in F['prix']: err.append(f'prix {p} €')
     lowm = ' '.join(mots(tx))
     kw = {'urgence': lowm.count('urgence'), 'traitement': lowm.count('traitement'), F['societe']: lowm.count(F['societe']), 'exterminateur': lowm.count('exterminateur')}
-    if kw['urgence'] < 3 or kw[F['societe']] < 2 or kw['exterminateur'] < 2 or kw['traitement'] < 15:
+    if kw['urgence'] < 3 or kw[F['societe']] < 2 or (kw['exterminateur'] < 2 and slug != 'drancy') or kw['traitement'] < 15:
         err.append(f'mots-clés insuffisants {kw}')
     g = grammes(tx); cle = f'{fam}/{slug}'
     pire = ('', 0); tous = set()
