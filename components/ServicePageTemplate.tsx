@@ -1,5 +1,7 @@
 // 25/12/2026 : modèle rendu côté serveur (page plus légère) ; les réponses de la FAQ sont écrites dans la page
 // (<details>), donc lues par Google et les assistants IA sans clic.
+import SectionsTexte from '@/components/SectionsTexte'
+import { COMPLEMENTS_SERVICE } from '@/lib/service-complement'
 import BoutonAppelFlottant from '@/components/BoutonAppelFlottant'
 import UrgenceNuisible, { type FamilleUrgence } from '@/components/UrgenceNuisible'
 import FaqLien from '@/components/FaqLien'
@@ -159,7 +161,8 @@ export function schemaService(data: Pick<ServiceData, 'heroTitle' | 'heroHighlig
 
 export default function ServicePageTemplate({ data, chemin, signature }: { data: ServiceData; chemin: string; signature?: React.ReactNode }) {
   const famille = FAMILLE_SAISON[chemin.split('/').pop() ?? '']
-  const faq = [...data.faq, ...(famille ? SAISONS_FAQ[famille].filter((f) => !data.faq.some((x) => x.q === f.q)) : [])]
+  const complement = COMPLEMENTS_SERVICE[chemin.split('/').pop() ?? '']
+  const faq = [...data.faq, ...(complement?.faq ?? []), ...(famille ? SAISONS_FAQ[famille].filter((f) => !data.faq.some((x) => x.q === f.q)) : [])]
 
   return (
     <>
@@ -392,6 +395,7 @@ export default function ServicePageTemplate({ data, chemin, signature }: { data:
         {/* ── PRICING ── */}
         {data.guide && <GuideDetaille guide={data.guide} />}
         {data.contenu && <ContenuNuisible data={data.contenu} slug="ile-de-france" a="en Île-de-France" nom="Île-de-France" partie={2} />}
+        {complement && <SectionsTexte blocs={complement.blocs} />}
 
         <section className="py-16 md:py-24 px-4" style={{ background: '#080808' }}>
           <div className="max-w-5xl mx-auto">
@@ -500,7 +504,7 @@ export default function ServicePageTemplate({ data, chemin, signature }: { data:
             </div>
           </div>
         </section>
-        {data.sources && <SourcesOfficielles bloc={data.sources} />}
+        {(data.sources || complement?.sources) && <SourcesOfficielles bloc={{ ...data.sources, items: [...(data.sources?.items ?? []), ...(complement?.sources ?? []).filter((s) => !data.sources?.items.some((x) => x.href === s.href))] }} />}
 
         {/* ── CTA FINAL ── */}
         <section className="relative py-20 px-4 overflow-hidden" style={{ background: ACCENT }}>

@@ -284,3 +284,27 @@ footer a.flex.text-sm { display: flex; padding-top: 4px; padding-bottom: 4px; }
 /* Questions des pages services (25/12/2026) */
 .faq-service { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); }
 .faq-service[open] { background: rgba(232,68,26,0.06); border-color: rgba(232,68,26,0.25); }
+/* Pages professionnels par secteur (25/12/2026) : tout le style est ici, pas dans chaque page, pour des pages légères */
+.pro-haut, .pro-haut2 { background: #080808; }
+.pro-haut { background-image: radial-gradient(ellipse 80% 55% at 50% -10%, rgba(232,68,26,0.15) 0%, transparent 65%); }
+.pro-bref { background: rgba(232,68,26,0.07); border: 1px solid rgba(232,68,26,0.25); }
+.pro-texte { color: rgba(255,255,255,0.76); line-height: 1.75; @apply text-base md:text-lg; }
+.pro-texte > * + * { margin-top: 1rem; }
+.pro-texte > h2 { @apply text-2xl md:text-3xl lg:text-4xl font-black text-white text-center leading-tight; margin-bottom: 1.5rem; }
+.pro-h3 { @apply text-xl md:text-2xl font-black text-white text-center leading-snug pt-5; }
+.pro-ul, .pro-ol { padding-left: 1.4rem; }
+.pro-ul { list-style: disc; } .pro-ol { list-style: decimal; }
+.pro-ul li, .pro-ol li { margin-top: 0.5rem; }
+.pro-ul li::marker, .pro-ol li::marker { color: #F0562A; font-weight: 900; }
+.pro-note { border-radius: 1rem; padding: 1.1rem 1.25rem; border: 1px solid; }
+.pro-alerte { background: rgba(232,68,26,0.1); border-color: rgba(232,68,26,0.4); }
+.pro-ok { background: rgba(63,178,127,0.1); border-color: rgba(63,178,127,0.4); }
+.pro-info { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.14); }
+.pro-img img { width: 100%; max-height: 520px; object-fit: cover; border-radius: 1rem; }
+.pro-img figcaption { font-size: 0.875rem; text-align: center; margin-top: 0.5rem; }
+.pro-table { overflow-x: auto; border-radius: 1rem; background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.08); }
+.pro-table table { width: 100%; font-size: 0.9rem; line-height: 1.55; }
+.pro-table th, .pro-table td { padding: 0.75rem 1rem; text-align: left; vertical-align: top; }
+.pro-table thead th { color: #F0562A; }
+.pro-table tbody tr { border-top: 1px solid rgba(255,255,255,0.1); }
+.pro-table tbody th { color: #fff; min-width: 8.5rem; }

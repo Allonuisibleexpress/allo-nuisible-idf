@@ -1,3 +1,4 @@
+import { SECTEURS_PRO } from '@/lib/pros'
 import { REFONTE_DERATISATION } from '@/lib/refonte-deratisation'
 import { REFONTE_DERAT_DEP } from '@/lib/refonte-deratisation-departements'
 import { PAGES_PRIX } from '@/lib/prix-nuisibles'
@@ -94,6 +95,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...modif(p.startsWith('/barometre') ? MAJ_BAROMETRE : majFixe(p || '/')),
       changeFrequency: 'weekly' as const,
       priority: p === '' ? 1 : 0.7,
+    })),
+    // 25/12/2026 : une page par secteur professionnel
+    ...SECTEURS_PRO.map((s) => ({
+      url: `${BASE}/professionnels/${s.slug}`,
+      ...modif(datesPage(`/professionnels/${s.slug}`, s.maj).maj),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
     })),
     ...services.map((s) => ({
       url: `${BASE}/services/${s}`,

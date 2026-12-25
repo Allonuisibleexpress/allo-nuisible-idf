@@ -4,6 +4,8 @@ import { ARTICLES_AOUTATS } from './articles-aoutats'
 import { ARTICLES_AIRBNB } from './articles-airbnb'
 import { ARTICLES_PUCES_PIQURES } from './articles-puces-piqures'
 import { ARTICLES_VOISIN_OCCASION } from './articles-voisin-occasion'
+import { ARTICLES_NOUVEAUX } from './nouveaux'
+import { COMPLEMENTS_BLOG } from '@/lib/blog-complements'
 import { ARTICLES_PIGEON_PLAFOND } from './articles-pigeon-plafond'
 // Articles du blog Allo Nuisible IDF.
 // Sujets choisis par l'utilisateur (il a levé le 31/10/2026 la contrainte liée au blog d'allonuisibleexpress.fr).
@@ -44,7 +46,8 @@ export interface Article {
   ogImage?: string // image de partage propre à l'article (sinon image du site)
 }
 
-export const ARTICLES: Article[] = [
+const TOUS: Article[] = [
+  ...ARTICLES_NOUVEAUX,
   ...ARTICLES_PIGEON_PLAFOND,
   ...ARTICLES_VOISIN_OCCASION,
   // ── 18/12/2026 : le rat taupier (campagnol terrestre), 14 800 recherches par mois selon AnswerThePublic.
@@ -16603,5 +16606,12 @@ export const ARTICLES: Article[] = [
     cta: { title: 'Des larves velues ou des trous dans vos lainages ?', text: "Nos techniciens certifiés Certibiocide trouvent le foyer et traitent avec ou sans insecticide (vapeur sèche, cryogénie). Devis gratuit, garantie 1 an, Paris, Val-de-Marne et Hauts-de-Seine." },
   },
 ]
+
+// 25/12/2026 : suite ajoutée à certains articles (lib/blog-complements), temps de lecture recalculé (200 mots par minute)
+const motsBlocs = (b: Block[]) => JSON.stringify(b).split(/\s+/).length
+export const ARTICLES: Article[] = TOUS.map((a) => {
+  const c = COMPLEMENTS_BLOG[a.slug]
+  return c ? { ...a, readMin: a.readMin + Math.round(motsBlocs(c.blocks) / 200), blocks: [...a.blocks, ...c.blocks], faq: [...a.faq, ...c.faq], sources: [...a.sources, ...c.sources.filter((s) => !a.sources.some((x) => x.url === s.url))] } : a
+})
 
 export const getArticle = (slug: string) => ARTICLES.find((a) => a.slug === slug)
