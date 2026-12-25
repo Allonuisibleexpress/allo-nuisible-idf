@@ -30,7 +30,7 @@ const fiche: RefontePun = {
       {
         nom: 'Le centre ancien, et ce qui se passe dessous',
         texte: 'Certains immeubles du quartier de la cathédrale remontent au **XVe siècle**, et les sous-sols y rejoignent d’anciennes carrières. Une cave de ce genre est fraîche, sombre, rarement visitée. Un **tapis** ou une malle de lainages que l’on y descend échappe à tout contrôle, et l’université du Kentucky range justement le vieux tapis de cave parmi les foyers de la mite des vêtements. Là-haut, dans l’appartement, on accuse l’armoire. Nous demandons d’abord la clé d’en bas.',
-        photo: photoVille('pontoise', 'moineaux.jpg', 'La place des Moineaux à Pontoise, gradins de pierre, maisons colorées et clocher de la cathédrale au-dessus des toits', 'La **place des Moineaux** : au cœur du centre ancien, l’inspection contre les mites inclut la cave et ce qu’elle garde.', 'P.poschadel', 'CC BY-SA 2.0 FR', 'https://commons.wikimedia.org/wiki/File:Pontoise_(95),_place_des_Moineaux.jpg'),
+        photo: photoVille('pontoise', 'rue-coutellerie.jpg', 'Immeuble blanc à oriel et persiennes bleues de la rue de la Coutellerie à Pontoise, contre un pan de rempart en moellons', 'Un **immeuble contre le rempart**, rue de la Coutellerie : au cœur du centre ancien, l’inspection contre les mites inclut la cave et ce qu’elle garde.', 'P.poschadel', 'CC BY-SA 2.0 FR', 'https://commons.wikimedia.org/wiki/File:Pontoise_(95),_rue_de_la_Coutellerie.jpg'),
       },
       {
         nom: 'Saint-Jean et la Justice, l’affaire des maisons bourgeoises',
