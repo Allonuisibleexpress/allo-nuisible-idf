@@ -138,5 +138,5 @@ export const metadata = pageMetadata({
 })
 
 export default function CryogeniePage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/cryogenie-punaises-de-lit') }} signature={<SignaturePage chemin="/services/cryogenie-punaises-de-lit" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/cryogenie-punaises-de-lit" data={{ ...data, secteur: secteurService('/services/cryogenie-punaises-de-lit') }} signature={<SignaturePage chemin="/services/cryogenie-punaises-de-lit" nom={data.metaTitle} />} />
 }

@@ -105,7 +105,7 @@ const SITUATIONS: Record<Exclude<FamilleVille, 'guepes'>, { titre: (a: string) =
       { t: (a) => `Pulls troués au fond du placard ${a}`, x: 'Les larves fuient la lumière : les lainages rangés sans être lavés sont leurs préférés.' },
       { t: (a) => `Petits insectes ronds sur la fenêtre ${a}`, x: 'Des adultes sur les vitres au printemps signalent en général des larves dans le logement.' },
       { t: (a) => `Anthrènes dans le lit ${a}`, x: 'Couette ou oreillers en plumes : la larve velue n’est pas une punaise de lit, elle ne pique pas.', lien: { href: '/blog/anthrenes-origine-traitement', label: 'Anthrène ou punaise ?' } },
-      { t: (a) => `Nid d’oiseaux sous la toiture ${a}`, x: 'Un nid abandonné nourrit les larves pendant longtemps : il se retire hors période de nidification.' },
+      { t: (a) => `Nid d’oiseaux sous la toiture ${a}`, x: 'Un nid abandonné nourrit les larves pendant longtemps : faites identifier l’oiseau avant d’y toucher, car certaines espèces sont protégées, nid vide compris.' },
     ],
   },
   acariens: {

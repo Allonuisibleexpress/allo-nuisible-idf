@@ -3,6 +3,9 @@
 // vrai chantier confié par une mairie (logement très encombré à Maisons-Alfort), ce que nous fournissons.
 // Pas de chiffre inventé, pas d'engagement non confirmé (pas de délai de paiement, pas de plateforme citée).
 import { SignaturePage } from '@/components/DatesPage'
+import SectionsTexte from '@/components/SectionsTexte'
+import { SourcesOfficielles } from '@/components/ChiffresSources'
+import complement from '@/lib/service-complement/mairies-collectivites'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FaqBloc from '@/components/FaqBloc'
@@ -22,7 +25,7 @@ export const metadata = pageMetadata({
 const SITUATIONS = [
   { t: 'Rats sur l’espace public', h: '/services/deratisation', x: 'Square, berges, abords d’un marché ou d’une école : la commune est compétente sur le domaine public. Nous posons des **postes d’appâtage sécurisés et numérotés**, ou des pièges sans raticide près des aires de jeux, puis nous assurons le suivi avec un **registre des passages**.' },
   { t: 'Logement très encombré ou insalubre', h: '/blog/deratisation-logement-syndrome-diogene', x: 'À **Maisons-Alfort**, une mairie nous a confié un logement envahi par les déchets et par les rats. Dératisation d’abord, puis débarras, nettoyage et désinfection, en lien avec les services municipaux. Le récit complet, photos et vidéos à l’appui, est sur notre blog.' },
-  { t: 'Nids de frelons asiatiques', h: '/services/guepes-frelons', x: 'Le frelon asiatique est classé **danger sanitaire de 2e catégorie** depuis 2012. Nous détruisons les nids dans les arbres des parcs, les cours d’école, les cimetières et les toitures de bâtiments publics, à la perche jusqu’à 23 m, en général sous 1 heure.' },
+  { t: 'Nids de frelons asiatiques', h: '/services/guepes-frelons', x: 'Le frelon asiatique est une **espèce exotique envahissante**, inscrite sur la liste européenne. Nous détruisons les nids dans les arbres des parcs, les cours d’école, les cimetières et les toitures de bâtiments publics, à la perche jusqu’à 23 m, en général sous 1 heure.' },
   { t: 'Chenilles processionnaires', h: '/services/chenilles-processionnaires', x: 'Depuis 2022, les chenilles processionnaires du pin et du chêne figurent dans le **Code de la santé publique** parmi les espèces nuisibles à la santé humaine. Retrait des nids en hiver, écopièges sur les troncs des parcs, des écoles et des résidences.' },
   { t: 'Pigeons sur les bâtiments publics', h: '/services/pigeons', x: 'Mairie, gymnase, église, préau, halle de marché : **pics, filets et nettoyage des fientes**, des barrières physiques qui ne tuent pas les oiseaux.' },
   { t: 'Punaises de lit dans un hébergement', h: '/services/punaises-de-lit', x: 'Foyer, résidence, centre d’hébergement d’urgence : traitement **chambre par chambre**, possible **sans insecticide** par cryogénie. Nous avons traité les lits à barreaux d’un établissement pour tout-petits par le froid.' },
@@ -133,7 +136,9 @@ export default function MairiesPage() {
           </div>
         </section>
 
-        <FaqBloc titre="Questions des collectivités" items={FAQ} page="/mairies-collectivites" />
+        <SectionsTexte blocs={complement.blocs} />
+        <FaqBloc titre="Questions des collectivités" items={[...FAQ, ...complement.faq]} page="/mairies-collectivites" />
+        <SourcesOfficielles bloc={{ items: complement.sources }} />
         <SignaturePage chemin="/mairies-collectivites" />
       </main>
       <Footer />

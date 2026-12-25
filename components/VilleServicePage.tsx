@@ -5,6 +5,8 @@ import UrgenceNuisible, { familleDepuisBase } from '@/components/UrgenceNuisible
 import { filDepartement } from '@/lib/departements-services'
 import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from '@/components/icones'
 import { VILLES_PUCES } from '@/lib/villes-puces'
+import SectionsTexte from '@/components/SectionsTexte'
+import { ficheTextile } from '@/lib/villes-textile'
 import MaillageVille from '@/components/MaillageVille'
 import { voisinesGaranties } from '@/lib/centres-villes'
 import { premierePhrase } from '@/lib/maillage'
@@ -146,6 +148,8 @@ function inline(text: string) {
 }
 
 export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes: Ville[]; c: VilleServiceConfig; r?: RefontePun }) {
+  // 25/12/2026 : acariens et anthrènes, texte écrit pour la ville à la place des blocs communs
+  const tx = ficheTextile(`${c.basePath}/${v.slug}`)
   const brut = (t: string) => t.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
   const url = `${SITE_URL}${c.basePath}/${v.slug}`
   const filDep = filDepartement(c.basePath, v.code)
@@ -183,10 +187,10 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
   // 18/11/2026 : au moins 8 questions, complétées par des questions locales (lib/faq-locale.ts)
   const faq8 = r ? r.faq : [...faqBase, ...faqLocaleFamille(v, profilFaq.famille, profilFaq.tarifs, faqBase)]
   // 18/12/2026 : FAQ portées à 18 questions (lib/faq-elargie.ts) quand la page n'en avait que 8
-  const faq = r ? faq8 : [...faq8, ...faqElargie(profilFaq.famille as Parameters<typeof faqElargie>[0], { slug: v.slug, nom: v.nom, a: v.a, code: v.code }, faq8)]
+  const faq = tx ? [v.faq[0], ...(v.faqPlus ?? []), ...tx.faq] : r ? faq8 : [...faq8, ...faqElargie(profilFaq.famille as Parameters<typeof faqElargie>[0], { slug: v.slug, nom: v.nom, a: v.a, code: v.code }, faq8)]
   const db = rang % Math.max(1, c.enBref.length)
-  const enBref = [`Intervention ${v.a} (${v.departement}, ${v.code}) et dans les communes voisines : ${v.proches.slice(0, 4).join(', ')}.`, ...[...c.enBref.slice(db), ...c.enBref.slice(0, db)].slice(0, 3)]
-  const majIso = r?.maj ?? c.maj
+  const enBref = tx ? tx.enBref : [`Intervention ${v.a} (${v.departement}, ${v.code}) et dans les communes voisines : ${v.proches.slice(0, 4).join(', ')}.`, ...[...c.enBref.slice(db), ...c.enBref.slice(0, db)].slice(0, 3)]
+  const majIso = r?.maj ?? tx?.maj ?? c.maj
   const chemin = `${c.basePath}/${v.slug}`
 
   const jsonLd = {
@@ -278,7 +282,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             {v.contexte.map((p) => (
               <p key={p.slice(0, 24)} className="text-white/70 leading-relaxed mb-4">{inline(p)}</p>
             ))}
-            <h3 className="text-lg md:text-xl font-black text-white mt-10 mb-4">{c.cachettes.titre} {v.a}</h3>
+            {!tx && <><h3 className="text-lg md:text-xl font-black text-white mt-10 mb-4">{c.cachettes.titre} {v.a}</h3>
             <ul className="grid sm:grid-cols-2 gap-3 text-left">
               {cachettes.map((l) => (
                 <li key={l} className="flex items-center gap-2.5 rounded-xl px-4 py-3 text-white/80 text-sm cs-carte" >
@@ -286,7 +290,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
                 </li>
               ))}
             </ul>
-            {rang % 2 === 1 && <p className="text-white/60 text-sm mt-4">{c.cachettes.signes}</p>}
+            {rang % 2 === 1 && <p className="text-white/60 text-sm mt-4">{c.cachettes.signes}</p>}</>}
           </div>
         </section>
 
@@ -329,7 +333,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <PunBloc b={r.blocs.pourquoi} sur="Nos engagements" bg="#0d0d0d" />
             <PunAttenteVille r={r} />
           </>
-        ) : (
+        ) : tx ? <SectionsTexte blocs={tx.blocs} /> : (
           <>
             <SituationsVille famille={profil.famille} slug={v.slug} a={v.a} />
             <EtapesVille slug={v.slug} a={v.a} titre={profil.etapesTitre(v.a)} etapes={profil.etapes} />
@@ -352,7 +356,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <PunBloc b={r.blocs.prevention} sur="Prévention" />
             <PunQuiPaie r={r} />
           </>
-        ) : (<>
+        ) : tx ? null : (<>
         {/* ── CONTENU DÉTAILLÉ ── */}
         {sections && (
           <section className="py-14 md:py-20 px-4" style={{ background: '#0a0a0a' }}>
@@ -576,7 +580,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             </div>
             <p className="text-white/60 text-xs uppercase tracking-widest mb-2">Sources</p>
             <ul className="space-y-1">
-              {[...(r?.sources ?? []), ...c.sources].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).map((s) => (
+              {[...(r?.sources ?? []), ...(tx?.sources ?? []), ...c.sources].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer" className="k-lu">{s.label}</a>
                 </li>

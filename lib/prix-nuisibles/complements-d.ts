@@ -121,7 +121,7 @@ export const COMPLEMENTS_D: Record<string, C> = {
   ],
   desinfection: [
     { titre: 'Le prix d’une désinfection, poste par poste', paras: [
-      'Pour un studio dont l’état ne demande qu’une désinfection des surfaces, le prix démarre à **150 €**, attestation comprise. Au-delà, le devis détaille chaque poste : la surface à désinfecter, le besoin de traiter l’air en plus des surfaces, le nettoyage préalable, le débarras et l’évacuation des déchets, et l’éventuel traitement des nuisibles.',
+      'Pour un studio dont l’état ne demande qu’une désinfection des surfaces, le prix démarre à **150 €**, attestation comprise. Au-delà, le devis détaille chaque poste : la surface à désinfecter, le besoin d’une nébulisation pour atteindre les recoins, le nettoyage préalable, le débarras et l’évacuation des déchets, et l’éventuel traitement des nuisibles.',
       'Cette décomposition vous permet de savoir exactement ce que vous payez, et de choisir ce que vous faites vous-même (par exemple le tri et une partie du débarras) pour réduire la facture.',
     ] },
   ],

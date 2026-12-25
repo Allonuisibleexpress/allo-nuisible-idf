@@ -68,5 +68,5 @@ export const metadata = pageMetadata({
 })
 
 export default function PucesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'puces', secteur: secteurService('/services/puces') }} signature={<SignaturePage chemin="/services/puces" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/puces" data={{ ...data, urgenceSection: 'puces', secteur: secteurService('/services/puces') }} signature={<SignaturePage chemin="/services/puces" nom={data.metaTitle} />} />
 }

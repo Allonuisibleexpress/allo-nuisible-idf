@@ -67,5 +67,5 @@ export const metadata = pageMetadata({
 })
 
 export default function ChenillesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'chenilles', secteur: secteurService('/services/chenilles-processionnaires') }} signature={<SignaturePage chemin="/services/chenilles-processionnaires" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/chenilles-processionnaires" data={{ ...data, urgenceSection: 'chenilles', secteur: secteurService('/services/chenilles-processionnaires') }} signature={<SignaturePage chemin="/services/chenilles-processionnaires" nom={data.metaTitle} />} />
 }

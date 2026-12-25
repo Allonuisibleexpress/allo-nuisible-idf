@@ -124,6 +124,15 @@ for fb in ['app/blog/articles.ts', 'app/blog/articles-insectes-araignees.ts']:
                 if avant: blog[avant[-1]] = d
 # 24/12/2026 : page prix punaises, contenu propre dans ses fichiers (le modèle commun aux 11 pages prix ne suffit pas)
 maj['/tarifs/punaises-de-lit'] = max(d for d in [maj.get('/tarifs/punaises-de-lit')] + [git('log', '-1', '--format=%as', '--invert-grep', '--grep=^Technique :', '--', f'lib/prix-nuisibles/{x}.ts').strip() for x in ('punaises', 'punaises-plus')] if d)
+# 25/12/2026 : textes ajoutés dans des fichiers à part (services complétés, articles allongés)
+def jour(f): return git('log', '-1', '--format=%as', '--invert-grep', '--grep=^Technique :', '--', f).strip()
+for dossier, cible in (('lib/service-complement', maj), ('lib/blog-complements', blog)):
+    for x in sorted(os.listdir(dossier)):
+        s = x[:-3]
+        if s in ('index', 'types') or not x.endswith('.ts'): continue
+        cle = s if cible is blog else '/' + s if s == 'mairies-collectivites' else '/services/' + s
+        d = jour(f'{dossier}/{x}')
+        if d: cible[cle] = max(d, cible.get(cle) or '')
 json.dump({'pub': pub, 'maj': maj, 'blog': blog}, open('lib/dates-pages.json', 'w'), ensure_ascii=False, indent=0, sort_keys=True)
 manq = [u for u in urls if (not u.startswith('/blog/') or os.path.exists('app' + u + '/page.tsx')) and u not in pub]
 os.makedirs('/private/tmp/claude-501/s/164254526589/scratchpad/eeat', exist_ok=True); json.dump(sans, open('/private/tmp/claude-501/s/164254526589/scratchpad/eeat/sans.json', 'w')); print('repli sur la date du fichier :', len(sans))

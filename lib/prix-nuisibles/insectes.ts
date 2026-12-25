@@ -223,7 +223,7 @@ export const PRIX_DESINFECTION: PagePrix = {
     { situation: 'Maison, local professionnel', prix: 'sur devis', inclus: 'Selon la surface et la contamination' },
     { situation: 'Logement très encombré', prix: 'sur devis', inclus: 'Dératisation, débarras, nettoyage, désinfection' },
   ],
-  inclus: ['La **désinfection** des surfaces et de l’air avec des produits biocides professionnels.', 'L’**équipement** de protection du technicien.', 'L’**attestation** de désinfection.'],
+  inclus: ['La **désinfection** des surfaces avec des produits biocides professionnels.', 'L’**équipement** de protection du technicien.', 'L’**attestation** de désinfection.'],
   nonInclus: ['Le **débarras** et l’évacuation des déchets : sur devis.', 'Les **travaux** de remise en état (peinture, sols).'],
   facteurs: [
     { t: '1. La surface', x: 'Un studio ou une maison : le temps de traitement n’est pas le même.' },

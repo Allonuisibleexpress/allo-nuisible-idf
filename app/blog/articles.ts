@@ -4,6 +4,8 @@ import { ARTICLES_AOUTATS } from './articles-aoutats'
 import { ARTICLES_AIRBNB } from './articles-airbnb'
 import { ARTICLES_PUCES_PIQURES } from './articles-puces-piqures'
 import { ARTICLES_VOISIN_OCCASION } from './articles-voisin-occasion'
+import { ARTICLES_NOUVEAUX } from './nouveaux'
+import { COMPLEMENTS_BLOG } from '@/lib/blog-complements'
 import { ARTICLES_PIGEON_PLAFOND } from './articles-pigeon-plafond'
 // Articles du blog Allo Nuisible IDF.
 // Sujets choisis par l'utilisateur (il a levé le 31/10/2026 la contrainte liée au blog d'allonuisibleexpress.fr).
@@ -17,7 +19,7 @@ export type Block =
   | { t: 'ol'; items: string[] }
   | { t: 'callout'; tone: 'warn' | 'ok' | 'info'; title: string; x: string }
   | { t: 'table'; head: string[]; rows: string[][] }
-  | { t: 'img'; src: string; alt: string; legende: string; credit: string; licence: string; page: string } // photo libre (Wikimedia), crédit affiché
+  | { t: 'img'; src: string; alt: string; legende: string; credit: string; licence?: string; page?: string } // photo libre (page source) ou photo de chantier (sans page)
   | { t: 'cycle' } // infographie du cycle de vie de la punaise de lit (components/CyclePunaises)
   | { t: 'quiz' } // test « Quel animal est chez moi ? » (components/blog/IdentifierRongeur)
   | { t: 'crottes' } // échelle des crottes avec pièce de 1 € (components/blog/EchelleCrottes)
@@ -44,7 +46,8 @@ export interface Article {
   ogImage?: string // image de partage propre à l'article (sinon image du site)
 }
 
-export const ARTICLES: Article[] = [
+const TOUS: Article[] = [
+  ...ARTICLES_NOUVEAUX,
   ...ARTICLES_PIGEON_PLAFOND,
   ...ARTICLES_VOISIN_OCCASION,
   // ── 18/12/2026 : le rat taupier (campagnol terrestre), 14 800 recherches par mois selon AnswerThePublic.
@@ -10040,7 +10043,7 @@ export const ARTICLES: Article[] = [
       ] },
       { t: 'img', src: '/identifier/mus.jpg', alt: "Souris domestique", legende: "Pour comparer : la **souris domestique**, bien plus petite que le lérot et sans masque noir.", credit: "Ahunt", licence: 'CC0', page: 'https://commons.wikimedia.org/wiki/File:House_mouse_(Mus_musculus)_2732.jpg' },
       { t: 'h2', x: "Pourquoi le lérot fait un tel vacarme" },
-      { t: 'p', x: "Le lérot est **nocturne** et se déplace sur l'isolant et les poutres : dans des combles, chaque pas résonne. Avant l'hiver, il fait des **réserves** et prépare son nid, ce qui explique les bruits de grattement et de « course » au-dessus des chambres à l'automne. Il peut aussi **ronger** des gaines électriques et salir l'isolant." },
+      { t: 'p', x: "Le lérot est **nocturne** et se déplace sur l'isolant et les poutres : dans des combles, chaque pas résonne. Avant l'hiver, il mange beaucoup pour prendre de la **graisse** et prépare son nid, ce qui explique les bruits de grattement et de « course » au-dessus des chambres à l'automne. Il peut aussi **ronger** des gaines électriques et salir l'isolant." },
       { t: 'h2', x: "Ce que nous faisons, dans le respect de la loi" },
       { t: 'p', x: "Chaque intervention commence par une **identification** de l'animal (photos, crottes, traces) : on ne traite pas un lérot ou un loir comme un rat. Nous adaptons ensuite la méthode à l'espèce et à la réglementation, en privilégiant le **retrait des sources de nourriture** et la **fermeture des accès** une fois l'animal sorti. Si l'analyse montre qu'il s'agit en réalité de rats ou de souris, nous les traitons par une [dératisation](/services/deratisation) classique ou sans raticide." },
       { t: 'p', x: "Si ce sont des rats ou des souris, voyez nos pages dératisation près des bois et des grands jardins : [Paris 16e](/deratisation/paris-16), [Versailles](/deratisation/versailles), [Rueil-Malmaison](/deratisation/rueil-malmaison), [Saint-Germain-en-Laye](/deratisation/saint-germain-en-laye), [Le Chesnay-Rocquencourt](/deratisation/le-chesnay-rocquencourt) et [Saint-Maur-des-Fossés](/deratisation/saint-maur-des-fosses)." },
@@ -12994,7 +12997,7 @@ export const ARTICLES: Article[] = [
         "**Aspirez régulièrement** sous les meubles, le long des plinthes et sous les tapis, et videz l'aspirateur dehors.",
         "**Rangez les lainages propres** dans des housses ou des boîtes fermées : les larves recherchent les textiles tachés et les poils.",
         "**Posez des moustiquaires** aux fenêtres des pièces où sont stockés les textiles.",
-        "**Faites retirer les nids d'oiseaux abandonnés** sous la toiture ou dans les combles, hors période de nidification (les oiseaux et leurs nids occupés sont protégés).",
+        "**Faites retirer les nids d'oiseaux abandonnés** sous la toiture ou dans les combles, après identification de l’oiseau : le nid d’une espèce protégée (moineau, martinet, hirondelle) ne s’enlève pas sans autorisation, même vide.",
         "**Retirez les insectes morts** des luminaires et des rebords de fenêtre.",
         "**Inspectez les tapis et lainages d'occasion** avant de les faire entrer, et lavez-les ou faites-les traiter au moindre doute.",
       ] },
@@ -13841,7 +13844,7 @@ export const ARTICLES: Article[] = [
       { t: 'img', src: '/identifier/columba.jpg', alt: "Pigeon biset posé", legende: "Le **pigeon biset**, celui des villes : il revient se poser et nicher là où il a déjà ses habitudes, d'où l'importance de protéger le balcon après le nettoyage.", credit: "Luc Viatour", licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Columba_livia_Luc_Viatour.jpg' },
       { t: 'h2', x: "Pics, filet ou dispositif électrique : que choisir ?" },
       { t: 'table', head: ["Solution", "Pour quoi", "Ce qu’il faut savoir"], rows: [
-        ["Pics anti-pose en inox", "Rebords, garde-corps, corniches, appuis de fenêtre", "Empêchent physiquement de se poser, sans blesser l’oiseau"],
+        ["Pics anti-pose en inox", "Rebords, garde-corps, corniches, appuis de fenêtre", "Empêchent physiquement de se poser, si la pose est solide et contrôlée"],
         ["Filet sur mesure", "Balcon, loggia, cour, courette", "Ferme tout l’espace ; demande l’accord du syndic en copropriété"],
         ["Dispositif électrique", "Façades, rebords visibles", "Très discret, envoie une petite décharge dissuasive"],
       ] },
@@ -13888,7 +13891,7 @@ export const ARTICLES: Article[] = [
     ],
     faq: [
       { q: "Combien coûte un dépigeonnage de balcon ?", a: "À partir de 150 € TTC chez Allo Nuisible IDF, nettoyage des fientes inclus, devis gratuit." },
-      { q: "Les pics blessent-ils les pigeons ?", a: "Non. Les pics empêchent physiquement les oiseaux de se poser, sans les blesser." },
+      { q: "Les pics blessent-ils les pigeons ?", a: "Bien posés, ils empêchent les oiseaux de se poser sans chercher à les piquer. Mal fixés, tordus ou encombrés de fientes, ils peuvent en blesser : la pose doit être solide et contrôlée." },
       { q: "Combien de temps durent les protections ?", a: "Nos pics sont en inox galvanisé et prévus pour durer des années ; les filets se vérifient de temps en temps." },
       { q: "Le filet empêche-t-il de profiter du balcon ?", a: "Non. Les mailles sont fines et discrètes : on garde la vue et l'aération, seuls les pigeons ne passent plus." },
       { q: "Faut-il l'accord de la copropriété ?", a: "Pour un filet visible en façade, il est prudent de vérifier le règlement de copropriété ou de prévenir le syndic avant la pose." },
@@ -16577,7 +16580,7 @@ export const ARTICLES: Article[] = [
         "**Aspirez régulièrement** sous les meubles, le long des plinthes et sous les tapis.",
         "**Rangez les lainages propres**, dans des housses ou des boîtes fermées : les larves préfèrent les textiles tachés.",
         "**Posez des moustiquaires** au printemps, surtout dans les pièces où sont stockés les textiles.",
-        "**Faites retirer les nids d'oiseaux abandonnés** sous la toiture, hors période de nidification (les nids occupés sont protégés).",
+        "**Faites retirer les nids d'oiseaux abandonnés** sous la toiture, après identification de l’oiseau : le nid d’une espèce protégée (moineau, martinet, hirondelle) ne s’enlève pas sans autorisation, même vide.",
         "**Retirez les insectes morts** des luminaires et des rebords de fenêtre.",
         "**Inspectez les tapis et lainages d'occasion** avant de les faire entrer.",
       ] },
@@ -16603,5 +16606,12 @@ export const ARTICLES: Article[] = [
     cta: { title: 'Des larves velues ou des trous dans vos lainages ?', text: "Nos techniciens certifiés Certibiocide trouvent le foyer et traitent avec ou sans insecticide (vapeur sèche, cryogénie). Devis gratuit, garantie 1 an, Paris, Val-de-Marne et Hauts-de-Seine." },
   },
 ]
+
+// 25/12/2026 : suite ajoutée à certains articles (lib/blog-complements), temps de lecture recalculé (200 mots par minute)
+const motsBlocs = (b: Block[]) => JSON.stringify(b).split(/\s+/).length
+export const ARTICLES: Article[] = TOUS.map((a) => {
+  const c = COMPLEMENTS_BLOG[a.slug]
+  return c ? { ...a, readMin: a.readMin + Math.round(motsBlocs(c.blocks) / 200), blocks: [...a.blocks, ...c.blocks], faq: [...a.faq, ...c.faq], sources: [...a.sources, ...c.sources.filter((s) => !a.sources.some((x) => x.url === s.url))] } : a
+})
 
 export const getArticle = (slug: string) => ARTICLES.find((a) => a.slug === slug)
