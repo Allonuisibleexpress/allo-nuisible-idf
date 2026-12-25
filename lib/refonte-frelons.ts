@@ -4726,7 +4726,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
       { valeur: '306 ha', texte: 'de forêt de Notre-Dame sur la commune (Wikipédia) : la lisière borde le quartier des Bruyères.', source: wiki('Sucy-en-Brie', 'environnement') },
       { valeur: '51,5 %', texte: 'des logements sont des maisons (Wikipédia) : la moitié de la ville a son jardin, ses haies et ses abris.', source: wiki('Sucy-en-Brie', 'logement') },
       { valeur: '64,3 %', texte: 'des ménages sont propriétaires (Insee, 2023) : en maison, l’occupant décide et commande lui-même.', source: insee('94071', 'Sucy-en-Brie') },
-      { valeur: '2e catégorie', texte: 'le frelon asiatique est classé danger sanitaire de 2e catégorie pour l’abeille domestique (arrêté du 26 décembre 2012), rappelle la ville.', source: { label: 'Ville de Sucy-en-Brie, Sensibiliser et lutter contre les espèces invasives : les frelons asiatiques (fiche, février 2022)', url: 'https://ville-sucy.fr/sites/default/files/media/downloads/17.02.22%20FRELON%20ASIATIQUE_0.pdf' } },
+      { valeur: '2e catégorie', texte: 'c’était le classement du frelon asiatique comme danger sanitaire pour l’abeille domestique, de 2012 à 2022, encore cité par la ville.', source: { label: 'Ville de Sucy-en-Brie, Sensibiliser et lutter contre les espèces invasives : les frelons asiatiques (fiche, février 2022)', url: 'https://ville-sucy.fr/sites/default/files/media/downloads/17.02.22%20FRELON%20ASIATIQUE_0.pdf' } },
     ],
     quartiers: {
       titre: 'Guêpes et frelons à Sucy-en-Brie : du bois Notre-Dame au Grand-Val',
@@ -4767,7 +4767,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
     local: {
       titre: 'Sucy-en-Brie : la ville s’engage contre le frelon asiatique',
       paras: [
-        'La **ville de Sucy-en-Brie** a publié une fiche pour sensibiliser et informer les particuliers et les inciter à lutter contre la prolifération du frelon asiatique. Elle rappelle que l’espèce est classée **danger sanitaire de deuxième catégorie** pour l’abeille domestique sur tout le territoire (arrêté du 26 décembre 2012), et qu’elle figure sur la liste européenne des espèces exotiques envahissantes préoccupantes.',
+        'La **ville de Sucy-en-Brie** a publié une fiche pour sensibiliser et informer les particuliers et les inciter à lutter contre la prolifération du frelon asiatique. Elle cite le classement de l’espèce comme **danger sanitaire** pour l’abeille domestique (arrêté du 26 décembre 2012, classement retiré en 2022), et rappelle qu’elle figure sur la liste européenne des espèces exotiques envahissantes préoccupantes.',
         'Le **frelon asiatique**, que le Muséum national d’Histoire naturelle signale en France depuis 2004, construit au printemps un petit nid abrité, puis une grosse sphère perchée en été. À Sucy, entre la forêt, les parcs de châteaux et les berges du Morbras, ses nids d’été se découvrent en octobre, à la chute des feuilles.',
         'La **forêt de Notre-Dame**, forêt domaniale, s’étend sur neuf communes et 306 hectares à Sucy, rappelle Wikipédia. Le quartier des **Bruyères**, sur le plateau, en est voisin : jardins en lisière, grands chênes, abris de bois. Les frelons y chassent toute la belle saison.',
         'Les **anciens parcs de châteaux** du centre, Chaumoncel, Halévy, Montaleau, sont aujourd’hui des promenades publiques, selon Wikipédia. Leurs arbres anciens sont des cimes de choix pour les nids de frelons ; la mairie, gestionnaire, les fait traiter.',
@@ -4834,7 +4834,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
       { q: 'Ma maison est en lisière du bois Notre-Dame : suis-je plus exposé ?', a: 'Les lisières attirent le frelon asiatique : surveillez vos grands arbres à l’automne et envoyez-nous la photo au moindre nid actif.' },
       { q: 'Un nid dans un arbre de la forêt : qui le traite ?', a: 'Le gestionnaire de la forêt domaniale ; signalez-le-lui.' },
       { q: 'Et au parc du Morbras ?', a: 'Le Département, gestionnaire de ce parc.' },
-      { q: 'Pourquoi la ville parle-t-elle du frelon asiatique ?', a: 'C’est une espèce exotique envahissante classée danger sanitaire pour l’abeille domestique ; la ville incite les habitants à lutter contre sa prolifération.' },
+      { q: 'Pourquoi la ville parle-t-elle du frelon asiatique ?', a: 'C’est une espèce exotique envahissante, prédatrice de l’abeille domestique ; la ville incite les habitants à lutter contre sa prolifération.' },
       { q: 'Comment reconnaître un frelon asiatique ?', a: 'Corps noir, un seul anneau orangé, pattes jaunes au bout ([le guide](/blog/frelon-asiatique-tout-savoir)).' },
       { q: 'Des guêpes sortent d’un trou dans ma pelouse : que faire ?', a: 'Ne tondez plus autour, éloignez les enfants et envoyez-nous la photo : c’est un nid enterré.' },
       { q: 'Faut-il quitter la maison pendant le traitement ?', a: 'Non : restez à l’intérieur, la fenêtre qui donne sur le nid fermée.' },
