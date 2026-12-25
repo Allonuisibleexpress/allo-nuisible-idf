@@ -125,7 +125,7 @@ const plus: PunPlus = {
     criteres: [
       { t: 'La question du voisin', x: 'Vous a-t-on demandé si un mur, un comble ou un palier est partagé ? Sans cela, la moitié du problème peut rester dehors.' },
       { t: 'La ligne du second passage', x: 'Elle doit apparaître noir sur blanc. Les **deux passages** sont compris dans notre prix, à 10 à 15 jours l’un de l’autre.' },
-      { t: 'Le choix de la technique', x: 'Le froid n’est pas la réponse à tout, la vapeur non plus. L’exterminateur doit relier chaque outil à une matière de votre logement.' },
+      { t: 'Le choix de la technique', x: 'Le froid n’est pas la réponse à tout, la vapeur non plus. Le technicien doit relier chaque outil à une matière de votre logement.' },
       { t: 'La carte professionnelle', x: 'Le **Certibiocide** autorise l’usage d’insecticides réservés aux professionnels. Une photo du certificat peut vous être envoyée avant la visite.' },
       { t: 'Le prix de départ', x: 'Un tarif d’appel sans surface précise n’engage à rien. Le nôtre est clair : dès **290 € TTC** pour un studio ou un T1.' },
       { t: 'Le lendemain de la garantie', x: 'Demandez qui rappeler en cas de retour, et ce qui est couvert. Un an de garantie écrite, avec attestation : c’est notre engagement.' },

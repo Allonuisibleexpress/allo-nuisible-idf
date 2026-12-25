@@ -32848,7 +32848,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         'Des insectes qui passent sous une **ardoise**, sous une feuille de zinc ou par une ventilation de toit signalent un nid dans les combles. Ne bouchez pas le passage : la colonie chercherait une autre issue, parfois vers l’intérieur.',
         'La **loi du 14 mars 2025** organise un plan national contre le frelon asiatique, décliné par chaque préfet. Après notre passage, vous recevez un compte rendu écrit : espèce, emplacement, date et produit utilisé.',
         'L’Assurance maladie recommande d’appeler le **15** ou le **112** pour une piqûre dans la bouche ou la gorge, des piqûres multiples, un visage qui enfle ou une gêne respiratoire. Pour une piqûre isolée : eau, savon, puis froid.',
-        'En tenue intégrale, notre **exterminateur de frelons** dépose un insecticide professionnel dans l’orifice du nid, à la perche, à l’échelle ou depuis une fenêtre. Les ouvrières qui rentrent le portent jusqu’à la reine.',
+        'En tenue intégrale, notre **technicien anti-frelons** dépose un insecticide professionnel dans l’orifice du nid, à la perche, à l’échelle ou depuis une fenêtre. Les ouvrières qui rentrent le portent jusqu’à la reine.',
         'Nos **tarifs** sont annoncés sur photo : **89 € TTC** pour un nid accessible, **149 € TTC** à la perche, **199 € TTC** en toiture, combles ou cheminée ; nacelle sur devis. Le nid traité est garanti **3 mois**.',
         'Le **18** et le **112** sont réservés aux urgences vitales. Des réponses ministérielles publiées par l’Assemblée nationale le rappellent : un nid chez un particulier se confie à une entreprise de désinsectisation.',
         'Les futures reines passent l’hiver dans le repli d’un store, une pile de pots, un tas de bois ou une cave. **Ranger en février** leur retire ces refuges, d’où partent les nids du printemps suivant.',
@@ -32864,7 +32864,7 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
       ],
     },
     cas: {
-      titre: 'Drancy : six situations réglées par notre exterminateur de frelons',
+      titre: 'Drancy : six situations réglées par notre technicien anti-frelons',
       cas: [
         { t: 'Des frelons dans un marronnier, près du parc', x: 'À la perche, depuis le trottoir ou le jardin.' },
         { t: 'Des guêpes sous la toiture d’une meulière', x: 'Par les combles, tuiles en place.' },
@@ -32993,12 +32993,12 @@ export const REFONTE_FRELONS: Record<string, RefontePun> = {
         note: 'Pour approfondir : [nid de guêpes, que faire ?](/blog/nid-de-guepes-que-faire).',
       },
       urgence: {
-        titre: 'Urgence guêpes à Drancy : un exterminateur 7j/7',
+        titre: 'Urgence guêpes à Drancy : un technicien 7j/7',
         intro: 'Piqûres, allergie, guêpes dans la maison ou un commerce : nous partons sans attendre, 7j/7.',
         items: [
           { t: 'Prix sur photo', x: 'Même prise de loin.' },
           { t: 'Une société de désinsectisation à Saint-Maurice', x: 'Par l’A86.' },
-          { t: 'Un exterminateur de frelons équipé', x: 'Combinaison, perche, nacelle.' },
+          { t: 'Un technicien anti-frelons équipé', x: 'Combinaison, perche, nacelle.' },
           { t: 'Une entreprise de désinsectisation garantie', x: '3 mois sur le nid.' },
         ],
       },
