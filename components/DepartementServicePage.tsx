@@ -13,7 +13,7 @@ import Footer from '@/components/Footer'
 import BandeauDevis from '@/components/BandeauDevis'
 import AvisDefilants from '@/components/AvisDefilants'
 import SituationsVille from '@/components/SituationsVille'
-import { EtapesVille, TarifsVille, WHATSAPP, schemaPrestataire, schemaOffre } from '@/components/VilleBlocs'
+import { ATOUT_PUNAISES, EtapesVille, TarifsVille, WHATSAPP, schemaPrestataire, schemaOffre } from '@/components/VilleBlocs'
 import { NOTE_GOOGLE, FICHE_GOOGLE_URL } from '@/lib/avis-google'
 import { DEPS, SERVICES_DEP, DEP_SLUGS, pageDepExiste, type DepSlug, type ServiceDep } from '@/lib/departements-services'
 import { codePostal } from '@/lib/codes-postaux'
@@ -509,7 +509,7 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
         {b && <DeratApres b={b} />}
 
         {plus && <PlusChoisir p={plus} />}
-        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
+        <TarifsVille titre={`Quel prix pour ${OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} ${dep.dans} (${dep.code}) ?`} prix={c.prix} objet={OBJET_PRIX[s === 'punaises' ? 'punaises-de-lit' : nid ? 'guepes-frelons' : s as Exclude<ServiceDep, 'guepes'>]} lieu={dep.dans} intro={b ? b.prix : rf?.blocs ? rf.blocs.tarifsIntro : 'Le devis est gratuit et le prix est fixé avant l’intervention, le même dans tout le département.'} lignes={c.tarifs} atout={s === 'punaises' ? ATOUT_PUNAISES : undefined} note={`Prix TTC. Garantie ${s === 'frelons' ? '3 mois' : '1 an'} sur nos traitements.`} />
 
         {rf?.blocs && <PunBloc b={rf.blocs.urgence} sur={s === 'guepes' ? 'Urgence nid de guêpes' : s === 'punaises' ? 'Urgence punaises de lit' : s === 'cafards' ? 'Urgence cafards' : s === 'souris' ? 'Urgence souris' : s === 'puces' ? 'Urgence puces' : 'Urgence guêpes et frelons'} bg="#0d0d0d" />}
         <AvisDefilants depart={(d.length + s.length) * 3} />

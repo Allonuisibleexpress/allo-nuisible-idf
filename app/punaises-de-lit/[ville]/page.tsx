@@ -33,7 +33,7 @@ import CryoParis16Lien, { VOISINES_PARIS_16 } from '@/components/CryoParis16Lien
 import { Phone, ArrowRight, MapPin, Check, BookOpen, ShieldCheck } from '@/components/icones'
 import Navbar from '@/components/Navbar'
 import { avecPrix } from '@/components/PrixGros'
-import { HeroVille, TarifsVille, AutresServicesVille, titreGoogle, phraseDistance, schemaPrestataire, schemaOffre } from '@/components/VilleBlocs'
+import { ATOUT_PUNAISES, HeroVille, TarifsVille, AutresServicesVille, titreGoogle, phraseDistance, schemaPrestataire, schemaOffre } from '@/components/VilleBlocs'
 import { autresServicesVille } from '@/lib/services-ville'
 import { codePostal } from '@/lib/codes-postaux'
 import { saisonVille } from '@/lib/saisons-faq'
@@ -317,6 +317,7 @@ export default function PunaisesVillePage({ params }: { params: { ville: string 
             { label: 'T2 ou T3', prix: 'sur devis', detail: 'Insecticide, cryogénie ou vapeur sèche' },
             { label: 'T4, maison ou forte infestation', prix: 'sur devis', detail: 'Prix confirmé après inspection' },
           ]}
+          atout={ATOUT_PUNAISES}
           note="Prix TTC. Garantie 1 an sur nos traitements." />
 
         {/* Avis Google d'un client de cette ville, s'il y en a un */}

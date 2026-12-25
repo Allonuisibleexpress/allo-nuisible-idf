@@ -188,7 +188,10 @@ export function EtapesVille({ slug, a, titre, etapes }: { slug: string; a: strin
 
 // 03/12/2026 : le H2 est la question exacte tapée dans Google (« Quel prix pour une dératisation à Vitry-sur-Seine ? »),
 // suivie du prix de départ bien visible et d'une réponse directe en une phrase (format repris par Google en extrait).
-export function TarifsVille({ titre, intro, lignes, note, prix, objet, lieu }: { titre: string; intro: string; lignes: { label: string; prix: string; detail: string }[]; note: string; prix?: string; objet?: string; lieu?: string }) {
+// Condition confirmée par le gérant le 25/12/2026, pour les punaises de lit uniquement
+export const ATOUT_PUNAISES = 'Devis et déplacement gratuits. Si le technicien ne trouve aucune punaise de lit, vous ne payez rien.'
+
+export function TarifsVille({ titre, intro, lignes, note, prix, objet, lieu, atout }: { atout?: string; titre: string; intro: string; lignes: { label: string; prix: string; detail: string }[]; note: string; prix?: string; objet?: string; lieu?: string }) {
   const reponse = prix && objet && lieu ? `${objet.charAt(0).toUpperCase()}${objet.slice(1)} ${lieu} coûte à partir de ${prix} TTC.` : null
   return (
     <section id="prix" className="py-14 md:py-20 px-4" style={{ background: '#080808' }}>
@@ -223,6 +226,7 @@ export function TarifsVille({ titre, intro, lignes, note, prix, objet, lieu }: {
             </tbody>
           </table>
         </div>
+        {atout && <p className="text-white font-bold mt-6">{atout}</p>}
         <p className="text-white/55 text-sm mt-5">{note}</p>
       </div>
     </section>
