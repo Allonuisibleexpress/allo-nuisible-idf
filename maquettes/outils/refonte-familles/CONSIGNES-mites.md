@@ -51,6 +51,10 @@ Gras `**…**`, liens `[texte](/chemin)`. `photoVille('<slug>', …)` avec le sl
   marchés, des commerces, des transports, des maisons, des caves, des greniers de CETTE ville. **Change aussi l'angle, l'ordre des idées, les titres (H2), les exemples et
   les questions d'une ville à l'autre**, même dans ton propre lot. Titres : mot-clé « mites » + la ville, code postal là où le modèle l'a.
 - **Aucun fait inventé** : ni rue, ni commerce, ni marché, ni chantier (« nous avons traité tel immeuble »). Un exemple s'annonce « situation type » ou « imaginons ».
+- **Habitudes des habitants** : jamais présentées comme un fait quand elles sont déduites du bâti ou du lieu (« on range en hauteur », « l'abri ferme d'octobre à avril »).
+  Écris une possibilité : « si vous rangez… », « quand un abri reste fermé… ».
+- **Cas** : aucune date, aucun étage précis, aucun détail qui ferait croire à un vrai chantier ; chaque cas reste au présent ou au conditionnel, annoncé comme type ou imaginé.
+- Conseils pratiques : seulement les gestes prévus dans ces consignes.
 - **Aucune société, aucun média, aucune personne nommés**, aucun concurrent évoqué. Crédits photo exceptés. Universités et organismes publics permis.
 - Pas de tiret long « — » ni « – ». Pas d'emoji. Seul « − » (signe moins) pour les températures.
 - **Mots interdits** (contrôlés) : naturel, non toxique, sans danger, inoffensif, sans risque, écologique, bio, « jour même », « 100 % », « prix ferme », « pas un euro de plus »,
