@@ -2,7 +2,7 @@
 const ts = require('typescript'), fs = require('fs'), path = require('path')
 const [, , D] = process.argv, F = 'lib/refonte-frelons.ts', s = fs.readFileSync(F, 'utf8'), sf = ts.createSourceFile(F, s, 99, true)
 const R = {}
-for (const l of fs.readdirSync(D)) for (const f of fs.readdirSync(path.join(D, l))) if (f.endsWith('.json') && !f.endsWith('.out.json')) {
+for (const l of fs.readdirSync(D).filter((x) => x.startsWith('lot-'))) for (const f of fs.readdirSync(path.join(D, l))) if (f.endsWith('.json') && !f.endsWith('.out.json')) {
   const o = path.join(D, l, f.replace('.json', '.out.json')); if (!fs.existsSync(o)) continue
   R[f.slice(0, -5)] = { a: JSON.parse(fs.readFileSync(path.join(D, l, f))).a_reecrire, b: JSON.parse(fs.readFileSync(o)), i: 0 }
 }

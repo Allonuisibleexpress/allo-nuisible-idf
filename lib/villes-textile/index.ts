@@ -91,52 +91,57 @@ import v87 from './anthrenes/charenton-le-pont'
 import v88 from './anthrenes/chennevieres-sur-marne'
 import v89 from './anthrenes/chevilly-larue'
 import v90 from './anthrenes/choisy-le-roi'
-import v91 from './anthrenes/creteil'
-import v92 from './anthrenes/fontenay-sous-bois'
-import v93 from './anthrenes/fresnes'
-import v94 from './anthrenes/gentilly'
-import v95 from './anthrenes/issy-les-moulineaux'
-import v96 from './anthrenes/ivry-sur-seine'
-import v97 from './anthrenes/joinville-le-pont'
-import v98 from './anthrenes/l-hay-les-roses'
-import v99 from './anthrenes/la-queue-en-brie'
-import v100 from './anthrenes/le-kremlin-bicetre'
-import v101 from './anthrenes/le-perreux-sur-marne'
-import v102 from './anthrenes/le-plessis-trevise'
-import v103 from './anthrenes/les-lilas'
-import v104 from './anthrenes/limeil-brevannes'
-import v105 from './anthrenes/maisons-alfort'
-import v106 from './anthrenes/mandres-les-roses'
-import v107 from './anthrenes/marolles-en-brie'
-import v108 from './anthrenes/neuilly-sur-seine'
-import v109 from './anthrenes/nogent-sur-marne'
-import v110 from './anthrenes/noiseau'
-import v111 from './anthrenes/orly'
-import v112 from './anthrenes/ormesson-sur-marne'
-import v113 from './anthrenes/paris-11'
-import v114 from './anthrenes/paris-12'
-import v115 from './anthrenes/paris-15'
-import v116 from './anthrenes/paris-16'
-import v117 from './anthrenes/paris-17'
-import v118 from './anthrenes/paris-20'
-import v119 from './anthrenes/paris-5'
-import v120 from './anthrenes/paris-7'
-import v121 from './anthrenes/perigny'
-import v122 from './anthrenes/rungis'
-import v123 from './anthrenes/saint-mande'
-import v124 from './anthrenes/saint-maur-des-fosses'
-import v125 from './anthrenes/saint-maurice'
-import v126 from './anthrenes/santeny'
-import v127 from './anthrenes/sucy-en-brie'
-import v128 from './anthrenes/thiais'
-import v129 from './anthrenes/valenton'
-import v130 from './anthrenes/villecresnes'
-import v131 from './anthrenes/villejuif'
-import v132 from './anthrenes/villeneuve-le-roi'
-import v133 from './anthrenes/villeneuve-saint-georges'
-import v134 from './anthrenes/villiers-sur-marne'
-import v135 from './anthrenes/vincennes'
-import v136 from './anthrenes/vitry-sur-seine'
+import v91 from './anthrenes/clamart'
+import v92 from './anthrenes/courbevoie'
+import v93 from './anthrenes/creteil'
+import v94 from './anthrenes/fontenay-sous-bois'
+import v95 from './anthrenes/fresnes'
+import v96 from './anthrenes/gentilly'
+import v97 from './anthrenes/issy-les-moulineaux'
+import v98 from './anthrenes/ivry-sur-seine'
+import v99 from './anthrenes/joinville-le-pont'
+import v100 from './anthrenes/l-hay-les-roses'
+import v101 from './anthrenes/la-queue-en-brie'
+import v102 from './anthrenes/le-kremlin-bicetre'
+import v103 from './anthrenes/le-perreux-sur-marne'
+import v104 from './anthrenes/le-plessis-trevise'
+import v105 from './anthrenes/les-lilas'
+import v106 from './anthrenes/levallois-perret'
+import v107 from './anthrenes/limeil-brevannes'
+import v108 from './anthrenes/maisons-alfort'
+import v109 from './anthrenes/mandres-les-roses'
+import v110 from './anthrenes/marolles-en-brie'
+import v111 from './anthrenes/montrouge'
+import v112 from './anthrenes/neuilly-sur-seine'
+import v113 from './anthrenes/nogent-sur-marne'
+import v114 from './anthrenes/noiseau'
+import v115 from './anthrenes/orly'
+import v116 from './anthrenes/ormesson-sur-marne'
+import v117 from './anthrenes/paris-11'
+import v118 from './anthrenes/paris-12'
+import v119 from './anthrenes/paris-15'
+import v120 from './anthrenes/paris-16'
+import v121 from './anthrenes/paris-17'
+import v122 from './anthrenes/paris-20'
+import v123 from './anthrenes/paris-5'
+import v124 from './anthrenes/paris-7'
+import v125 from './anthrenes/perigny'
+import v126 from './anthrenes/rueil-malmaison'
+import v127 from './anthrenes/rungis'
+import v128 from './anthrenes/saint-mande'
+import v129 from './anthrenes/saint-maur-des-fosses'
+import v130 from './anthrenes/saint-maurice'
+import v131 from './anthrenes/santeny'
+import v132 from './anthrenes/sucy-en-brie'
+import v133 from './anthrenes/thiais'
+import v134 from './anthrenes/valenton'
+import v135 from './anthrenes/villecresnes'
+import v136 from './anthrenes/villejuif'
+import v137 from './anthrenes/villeneuve-le-roi'
+import v138 from './anthrenes/villeneuve-saint-georges'
+import v139 from './anthrenes/villiers-sur-marne'
+import v140 from './anthrenes/vincennes'
+import v141 from './anthrenes/vitry-sur-seine'
 
 const FICHES: Record<string, FicheTextile | undefined> = {
   '/acariens/ablon-sur-seine': v0,
@@ -230,51 +235,56 @@ const FICHES: Record<string, FicheTextile | undefined> = {
   '/anthrenes/chennevieres-sur-marne': v88,
   '/anthrenes/chevilly-larue': v89,
   '/anthrenes/choisy-le-roi': v90,
-  '/anthrenes/creteil': v91,
-  '/anthrenes/fontenay-sous-bois': v92,
-  '/anthrenes/fresnes': v93,
-  '/anthrenes/gentilly': v94,
-  '/anthrenes/issy-les-moulineaux': v95,
-  '/anthrenes/ivry-sur-seine': v96,
-  '/anthrenes/joinville-le-pont': v97,
-  '/anthrenes/l-hay-les-roses': v98,
-  '/anthrenes/la-queue-en-brie': v99,
-  '/anthrenes/le-kremlin-bicetre': v100,
-  '/anthrenes/le-perreux-sur-marne': v101,
-  '/anthrenes/le-plessis-trevise': v102,
-  '/anthrenes/les-lilas': v103,
-  '/anthrenes/limeil-brevannes': v104,
-  '/anthrenes/maisons-alfort': v105,
-  '/anthrenes/mandres-les-roses': v106,
-  '/anthrenes/marolles-en-brie': v107,
-  '/anthrenes/neuilly-sur-seine': v108,
-  '/anthrenes/nogent-sur-marne': v109,
-  '/anthrenes/noiseau': v110,
-  '/anthrenes/orly': v111,
-  '/anthrenes/ormesson-sur-marne': v112,
-  '/anthrenes/paris-11': v113,
-  '/anthrenes/paris-12': v114,
-  '/anthrenes/paris-15': v115,
-  '/anthrenes/paris-16': v116,
-  '/anthrenes/paris-17': v117,
-  '/anthrenes/paris-20': v118,
-  '/anthrenes/paris-5': v119,
-  '/anthrenes/paris-7': v120,
-  '/anthrenes/perigny': v121,
-  '/anthrenes/rungis': v122,
-  '/anthrenes/saint-mande': v123,
-  '/anthrenes/saint-maur-des-fosses': v124,
-  '/anthrenes/saint-maurice': v125,
-  '/anthrenes/santeny': v126,
-  '/anthrenes/sucy-en-brie': v127,
-  '/anthrenes/thiais': v128,
-  '/anthrenes/valenton': v129,
-  '/anthrenes/villecresnes': v130,
-  '/anthrenes/villejuif': v131,
-  '/anthrenes/villeneuve-le-roi': v132,
-  '/anthrenes/villeneuve-saint-georges': v133,
-  '/anthrenes/villiers-sur-marne': v134,
-  '/anthrenes/vincennes': v135,
-  '/anthrenes/vitry-sur-seine': v136,
+  '/anthrenes/clamart': v91,
+  '/anthrenes/courbevoie': v92,
+  '/anthrenes/creteil': v93,
+  '/anthrenes/fontenay-sous-bois': v94,
+  '/anthrenes/fresnes': v95,
+  '/anthrenes/gentilly': v96,
+  '/anthrenes/issy-les-moulineaux': v97,
+  '/anthrenes/ivry-sur-seine': v98,
+  '/anthrenes/joinville-le-pont': v99,
+  '/anthrenes/l-hay-les-roses': v100,
+  '/anthrenes/la-queue-en-brie': v101,
+  '/anthrenes/le-kremlin-bicetre': v102,
+  '/anthrenes/le-perreux-sur-marne': v103,
+  '/anthrenes/le-plessis-trevise': v104,
+  '/anthrenes/les-lilas': v105,
+  '/anthrenes/levallois-perret': v106,
+  '/anthrenes/limeil-brevannes': v107,
+  '/anthrenes/maisons-alfort': v108,
+  '/anthrenes/mandres-les-roses': v109,
+  '/anthrenes/marolles-en-brie': v110,
+  '/anthrenes/montrouge': v111,
+  '/anthrenes/neuilly-sur-seine': v112,
+  '/anthrenes/nogent-sur-marne': v113,
+  '/anthrenes/noiseau': v114,
+  '/anthrenes/orly': v115,
+  '/anthrenes/ormesson-sur-marne': v116,
+  '/anthrenes/paris-11': v117,
+  '/anthrenes/paris-12': v118,
+  '/anthrenes/paris-15': v119,
+  '/anthrenes/paris-16': v120,
+  '/anthrenes/paris-17': v121,
+  '/anthrenes/paris-20': v122,
+  '/anthrenes/paris-5': v123,
+  '/anthrenes/paris-7': v124,
+  '/anthrenes/perigny': v125,
+  '/anthrenes/rueil-malmaison': v126,
+  '/anthrenes/rungis': v127,
+  '/anthrenes/saint-mande': v128,
+  '/anthrenes/saint-maur-des-fosses': v129,
+  '/anthrenes/saint-maurice': v130,
+  '/anthrenes/santeny': v131,
+  '/anthrenes/sucy-en-brie': v132,
+  '/anthrenes/thiais': v133,
+  '/anthrenes/valenton': v134,
+  '/anthrenes/villecresnes': v135,
+  '/anthrenes/villejuif': v136,
+  '/anthrenes/villeneuve-le-roi': v137,
+  '/anthrenes/villeneuve-saint-georges': v138,
+  '/anthrenes/villiers-sur-marne': v139,
+  '/anthrenes/vincennes': v140,
+  '/anthrenes/vitry-sur-seine': v141,
 }
 export const ficheTextile = (chemin: string) => FICHES[chemin]
