@@ -61,6 +61,8 @@ Gras `**…**`, liens `[texte](/chemin)`. `photoVille('<slug>', …)` avec le sl
   « éradication définitive », « passage(s) inclus », **souvent, la plupart, nombreux, beaucoup, fréquent, majorité, presque toujours, volontiers, et toute suite « tant d »**
   (« autant de », « important de », « pourtant de », « montant de »…). Aucun autre prix que 120 €.
 - **Ne laisse jamais entendre qu'un produit du commerce suffit** (bombe, boules, sachets, pièges achetés) : le conseil de gestes (tri, lavage, bocaux) est permis.
+- **Pas de coulisses** : jamais « nos sources ne le disent pas », « le dossier », « la fiche » ; dire « rien ne permet de l’affirmer ». Jamais de comparaison entre les mites et une guerre, des bombardements
+  ou un drame qui a touché la ville. Chiffres de logement : la valeur Insee la plus récente (`maquettes/outils/punaises-plus/insee.json`). La garantie d’un an n’a aucune condition.
 - Mots-clés à placer sans forcer : **urgence** (3 au moins), **traitement** (15 au moins), **société de désinsectisation** (2 au moins), **exterminateur** (2 au moins, dont le
   titre de `cas`), et « se débarrasser des mites », « traitement anti-mites », « élimination ».
 - Photos : jamais de cimetière, de mémorial, de lieu de culte ni de lieu portant le nom d'une victime (par exemple jardin-ilan-halimi.jpg à Bagneux).
