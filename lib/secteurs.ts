@@ -5,6 +5,7 @@ import { VILLES_PUNAISES } from '@/lib/villes-punaises'
 import { VILLES_DERATISATION } from '@/lib/villes-deratisation'
 import { VILLES_CAFARDS } from '@/lib/villes-cafards'
 import { VILLES_PUCES } from '@/lib/villes-puces'
+import { DEPS_MITES } from '@/lib/refonte-mites-dep/liste'
 import { VILLES_MITES } from '@/lib/villes-mites'
 import { VILLES_FOURMIS } from '@/lib/villes-fourmis'
 import { VILLES_ACARIENS } from '@/lib/villes-acariens'
@@ -65,7 +66,7 @@ export function secteurService(path: string): Secteur | undefined {
         .sort(alpha)
       return {
         code: d.code, nom: d.nom, villes,
-        pageDep: s.depBase ? { href: `${s.depBase}/${d.slug}`, label: `${s.service} : tout le département ${d.nom === 'Paris' ? 'de Paris' : `(${d.code})`}` } : undefined,
+        pageDep: s.depBase && (s.depBase !== '/mites' || DEPS_MITES.some((x) => x === d.slug)) ? { href: `${s.depBase}/${d.slug}`, label: `${s.service} : tout le département ${d.nom === 'Paris' ? 'de Paris' : `(${d.code})`}` } : undefined,
       }
     }).filter((d) => d.villes.length || d.pageDep)
     return { service: s.service, deps }

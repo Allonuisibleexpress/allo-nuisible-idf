@@ -11,6 +11,7 @@ export const PRIX_MITES: PagePrix = {
   garantie: '1 an',
   service: '/services/mites',
   famille: 'mites',
+  depBase: '/mites',
   intro: [
     'Un traitement contre les mites coûte **dès 120 € TTC** chez Allo Nuisible IDF pour une pièce, cuisine ou penderie : identification de l’espèce, **recherche du foyer** et traitement compris. Pour un logement complet, des combles, une boutique ou une réserve de restaurant, le prix est donné **sur devis gratuit**.',
     'Le mot « mites » recouvre deux insectes. La **mite alimentaire** vit dans les provisions, la **mite des vêtements** dans la laine et les tapis. Le prix de départ est le même ; ce qui le fait évoluer, c’est le temps nécessaire pour trouver la source et le nombre d’endroits à traiter.',
