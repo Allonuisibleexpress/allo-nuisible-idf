@@ -1,0 +1,1571 @@
+{
+"ablon-sur-seine": [
+"athis-mons",
+"vigneux-sur-seine",
+"villeneuve-le-roi"
+],
+"acheres": [
+"carrieres-sous-poissy",
+"conflans-sainte-honorine",
+"herblay-sur-seine",
+"maisons-laffitte",
+"poissy",
+"saint-germain-en-laye"
+],
+"alfortville": [
+"charenton-le-pont",
+"choisy-le-roi",
+"creteil",
+"ivry-sur-seine",
+"maisons-alfort",
+"vitry-sur-seine"
+],
+"antony": [
+"bourg-la-reine",
+"chatenay-malabry",
+"fresnes",
+"l-hay-les-roses",
+"massy",
+"sceaux"
+],
+"arcueil": [
+"bagneux",
+"cachan",
+"gentilly",
+"le-kremlin-bicetre",
+"montrouge",
+"villejuif"
+],
+"argenteuil": [
+"bezons",
+"colombes",
+"cormeilles-en-parisis",
+"epinay-sur-seine",
+"gennevilliers",
+"l-ile-saint-denis",
+"saint-gratien",
+"sannois",
+"sartrouville"
+],
+"asnieres-sur-seine": [
+"bois-colombes",
+"clichy",
+"colombes",
+"courbevoie",
+"gennevilliers",
+"l-ile-saint-denis",
+"levallois-perret",
+"saint-ouen-sur-seine"
+],
+"athis-mons": [
+"ablon-sur-seine",
+"savigny-sur-orge",
+"vigneux-sur-seine",
+"villeneuve-le-roi"
+],
+"aubervilliers": [
+"la-courneuve",
+"pantin",
+"paris-18",
+"paris-19",
+"saint-denis"
+],
+"aulnay-sous-bois": [
+"bondy",
+"gonesse",
+"le-blanc-mesnil",
+"les-pavillons-sous-bois",
+"livry-gargan",
+"sevran",
+"villepinte"
+],
+"avon": [
+"fontainebleau"
+],
+"bagneux": [
+"arcueil",
+"bourg-la-reine",
+"cachan",
+"chatillon",
+"fontenay-aux-roses",
+"montrouge",
+"sceaux"
+],
+"bagnolet": [
+"les-lilas",
+"montreuil",
+"paris-20",
+"romainville"
+],
+"bezons": [
+"argenteuil",
+"colombes",
+"houilles",
+"nanterre",
+"sartrouville"
+],
+"bobigny": [
+"bondy",
+"drancy",
+"la-courneuve",
+"noisy-le-sec",
+"pantin",
+"romainville"
+],
+"bois-colombes": [
+"asnieres-sur-seine",
+"colombes",
+"courbevoie",
+"la-garenne-colombes"
+],
+"bois-d-arcy": [
+"les-clayes-sous-bois",
+"montigny-le-bretonneux",
+"saint-cyr-l-ecole"
+],
+"boissy-saint-leger": [
+"bonneuil-sur-marne",
+"limeil-brevannes",
+"marolles-en-brie",
+"sucy-en-brie",
+"villecresnes"
+],
+"bondy": [
+"aulnay-sous-bois",
+"bobigny",
+"drancy",
+"le-blanc-mesnil",
+"les-pavillons-sous-bois",
+"noisy-le-sec",
+"rosny-sous-bois",
+"villemomble"
+],
+"bonneuil-sur-marne": [
+"boissy-saint-leger",
+"creteil",
+"limeil-brevannes",
+"saint-maur-des-fosses",
+"sucy-en-brie"
+],
+"boulogne-billancourt": [
+"issy-les-moulineaux",
+"meudon",
+"paris-15",
+"paris-16",
+"saint-cloud",
+"sevres"
+],
+"bourg-la-reine": [
+"antony",
+"bagneux",
+"cachan",
+"l-hay-les-roses",
+"sceaux"
+],
+"brie-comte-robert": [
+"combs-la-ville",
+"perigny"
+],
+"bry-sur-marne": [
+"champigny-sur-marne",
+"le-perreux-sur-marne",
+"neuilly-plaisance",
+"noisy-le-grand",
+"villiers-sur-marne"
+],
+"bussy-saint-georges": [],
+"cachan": [
+"arcueil",
+"bagneux",
+"bourg-la-reine",
+"l-hay-les-roses",
+"villejuif"
+],
+"carrieres-sous-poissy": [
+"acheres",
+"poissy"
+],
+"cergy": [
+"eragny-sur-oise",
+"osny",
+"pontoise",
+"vaureal"
+],
+"champigny-sur-marne": [
+"bry-sur-marne",
+"chennevieres-sur-marne",
+"joinville-le-pont",
+"le-perreux-sur-marne",
+"le-plessis-trevise",
+"nogent-sur-marne",
+"saint-maur-des-fosses",
+"villiers-sur-marne"
+],
+"champs-sur-marne": [
+"chelles",
+"gournay-sur-marne",
+"noisiel",
+"noisy-le-grand"
+],
+"charenton-le-pont": [
+"alfortville",
+"ivry-sur-seine",
+"maisons-alfort",
+"paris-12",
+"paris-13",
+"saint-maurice"
+],
+"chatenay-malabry": [
+"antony",
+"clamart",
+"le-plessis-robinson",
+"sceaux"
+],
+"chatillon": [
+"bagneux",
+"clamart",
+"fontenay-aux-roses",
+"malakoff",
+"montrouge"
+],
+"chatou": [
+"le-vesinet",
+"nanterre",
+"rueil-malmaison"
+],
+"chaville": [
+"meudon",
+"sevres",
+"velizy-villacoublay",
+"ville-d-avray",
+"viroflay"
+],
+"chelles": [
+"champs-sur-marne",
+"coubron",
+"gagny",
+"gournay-sur-marne",
+"montfermeil",
+"noisiel",
+"vaires-sur-marne"
+],
+"chennevieres-sur-marne": [
+"champigny-sur-marne",
+"la-queue-en-brie",
+"le-plessis-trevise",
+"ormesson-sur-marne",
+"saint-maur-des-fosses",
+"sucy-en-brie"
+],
+"chevilly-larue": [
+"fresnes",
+"l-hay-les-roses",
+"rungis",
+"thiais",
+"vitry-sur-seine"
+],
+"choisy-le-roi": [
+"alfortville",
+"creteil",
+"orly",
+"thiais",
+"valenton",
+"villeneuve-saint-georges",
+"vitry-sur-seine"
+],
+"clamart": [
+"chatenay-malabry",
+"chatillon",
+"fontenay-aux-roses",
+"issy-les-moulineaux",
+"le-plessis-robinson",
+"malakoff",
+"meudon",
+"vanves",
+"velizy-villacoublay"
+],
+"claye-souilly": [
+"mitry-mory",
+"villeparisis"
+],
+"clichy": [
+"asnieres-sur-seine",
+"levallois-perret",
+"paris-17",
+"saint-ouen-sur-seine"
+],
+"clichy-sous-bois": [
+"coubron",
+"gagny",
+"le-raincy",
+"livry-gargan",
+"montfermeil"
+],
+"colombes": [
+"argenteuil",
+"asnieres-sur-seine",
+"bezons",
+"bois-colombes",
+"gennevilliers",
+"la-garenne-colombes",
+"nanterre"
+],
+"combs-la-ville": [
+"brie-comte-robert",
+"lieusaint",
+"moissy-cramayel"
+],
+"conflans-sainte-honorine": [
+"acheres",
+"eragny-sur-oise",
+"herblay-sur-seine"
+],
+"corbeil-essonnes": [
+"evry-courcouronnes"
+],
+"cormeilles-en-parisis": [
+"argenteuil",
+"franconville",
+"maisons-laffitte",
+"montigny-les-cormeilles",
+"sannois",
+"sartrouville"
+],
+"coubron": [
+"chelles",
+"clichy-sous-bois",
+"livry-gargan",
+"montfermeil",
+"vaujours"
+],
+"coulommiers": [],
+"courbevoie": [
+"asnieres-sur-seine",
+"bois-colombes",
+"la-garenne-colombes",
+"levallois-perret",
+"nanterre",
+"neuilly-sur-seine",
+"puteaux"
+],
+"creteil": [
+"alfortville",
+"bonneuil-sur-marne",
+"choisy-le-roi",
+"limeil-brevannes",
+"maisons-alfort",
+"saint-maur-des-fosses",
+"valenton"
+],
+"dammarie-les-lys": [
+"fontainebleau",
+"le-mee-sur-seine",
+"melun"
+],
+"deuil-la-barre": [
+"epinay-sur-seine",
+"montmagny",
+"montmorency"
+],
+"domont": [
+"montmorency"
+],
+"drancy": [
+"bobigny",
+"bondy",
+"la-courneuve",
+"le-blanc-mesnil",
+"le-bourget"
+],
+"dugny": [
+"garges-les-gonesse",
+"la-courneuve",
+"le-blanc-mesnil",
+"le-bourget",
+"stains"
+],
+"eaubonne": [
+"ermont",
+"saint-gratien",
+"soisy-sous-montmorency"
+],
+"elancourt": [
+"maurepas",
+"plaisir",
+"trappes"
+],
+"epinay-sur-seine": [
+"argenteuil",
+"deuil-la-barre",
+"l-ile-saint-denis",
+"montmagny",
+"saint-denis",
+"saint-gratien",
+"villetaneuse"
+],
+"eragny-sur-oise": [
+"cergy",
+"conflans-sainte-honorine",
+"herblay-sur-seine",
+"pontoise",
+"saint-ouen-l-aumone"
+],
+"ermont": [
+"eaubonne",
+"franconville",
+"saint-gratien",
+"saint-leu-la-foret",
+"sannois"
+],
+"evry-courcouronnes": [
+"corbeil-essonnes",
+"ris-orangis"
+],
+"fontainebleau": [
+"avon",
+"dammarie-les-lys"
+],
+"fontenay-aux-roses": [
+"bagneux",
+"chatillon",
+"clamart",
+"le-plessis-robinson",
+"sceaux"
+],
+"fontenay-sous-bois": [
+"le-perreux-sur-marne",
+"montreuil",
+"neuilly-plaisance",
+"nogent-sur-marne",
+"paris-12",
+"rosny-sous-bois",
+"vincennes"
+],
+"franconville": [
+"cormeilles-en-parisis",
+"ermont",
+"montigny-les-cormeilles",
+"sannois",
+"taverny"
+],
+"fresnes": [
+"antony",
+"chevilly-larue",
+"l-hay-les-roses",
+"rungis"
+],
+"gagny": [
+"chelles",
+"clichy-sous-bois",
+"le-raincy",
+"montfermeil",
+"neuilly-sur-marne",
+"villemomble"
+],
+"garches": [
+"marnes-la-coquette",
+"rueil-malmaison",
+"saint-cloud",
+"vaucresson"
+],
+"garges-les-gonesse": [
+"dugny",
+"sarcelles",
+"stains"
+],
+"gennevilliers": [
+"argenteuil",
+"asnieres-sur-seine",
+"colombes",
+"l-ile-saint-denis",
+"villeneuve-la-garenne"
+],
+"gentilly": [
+"arcueil",
+"le-kremlin-bicetre",
+"montrouge",
+"paris-13",
+"paris-14"
+],
+"gonesse": [
+"aulnay-sous-bois",
+"goussainville",
+"le-blanc-mesnil",
+"tremblay-en-france",
+"villepinte",
+"villiers-le-bel"
+],
+"gournay-sur-marne": [
+"champs-sur-marne",
+"chelles",
+"neuilly-sur-marne",
+"noisy-le-grand"
+],
+"goussainville": [
+"gonesse"
+],
+"guyancourt": [
+"montigny-le-bretonneux",
+"saint-cyr-l-ecole",
+"versailles"
+],
+"herblay-sur-seine": [
+"acheres",
+"conflans-sainte-honorine",
+"eragny-sur-oise",
+"montigny-les-cormeilles",
+"saint-ouen-l-aumone"
+],
+"houilles": [
+"bezons",
+"sartrouville"
+],
+"issy-les-moulineaux": [
+"boulogne-billancourt",
+"clamart",
+"meudon",
+"paris-15",
+"paris-16",
+"vanves"
+],
+"ivry-sur-seine": [
+"alfortville",
+"charenton-le-pont",
+"le-kremlin-bicetre",
+"paris-13",
+"villejuif",
+"vitry-sur-seine"
+],
+"joinville-le-pont": [
+"champigny-sur-marne",
+"maisons-alfort",
+"nogent-sur-marne",
+"paris-12",
+"saint-maur-des-fosses",
+"saint-maurice"
+],
+"jouy-le-moutier": [
+"vaureal"
+],
+"l-hay-les-roses": [
+"antony",
+"bourg-la-reine",
+"cachan",
+"chevilly-larue",
+"fresnes",
+"villejuif"
+],
+"l-ile-saint-denis": [
+"argenteuil",
+"asnieres-sur-seine",
+"epinay-sur-seine",
+"gennevilliers",
+"saint-denis",
+"saint-ouen-sur-seine",
+"villeneuve-la-garenne"
+],
+"la-celle-saint-cloud": [
+"le-chesnay-rocquencourt",
+"rueil-malmaison",
+"vaucresson"
+],
+"la-courneuve": [
+"aubervilliers",
+"bobigny",
+"drancy",
+"dugny",
+"le-bourget",
+"pantin",
+"saint-denis",
+"stains"
+],
+"la-garenne-colombes": [
+"bois-colombes",
+"colombes",
+"courbevoie",
+"nanterre"
+],
+"la-queue-en-brie": [
+"chennevieres-sur-marne",
+"le-plessis-trevise",
+"noiseau",
+"ormesson-sur-marne",
+"pontault-combault",
+"santeny",
+"sucy-en-brie"
+],
+"lagny-sur-marne": [
+"montevrain"
+],
+"le-blanc-mesnil": [
+"aulnay-sous-bois",
+"bondy",
+"drancy",
+"dugny",
+"gonesse",
+"le-bourget"
+],
+"le-bourget": [
+"drancy",
+"dugny",
+"la-courneuve",
+"le-blanc-mesnil"
+],
+"le-chesnay-rocquencourt": [
+"la-celle-saint-cloud",
+"vaucresson",
+"versailles"
+],
+"le-kremlin-bicetre": [
+"arcueil",
+"gentilly",
+"ivry-sur-seine",
+"paris-13",
+"villejuif"
+],
+"le-mee-sur-seine": [
+"dammarie-les-lys",
+"melun"
+],
+"le-perreux-sur-marne": [
+"bry-sur-marne",
+"champigny-sur-marne",
+"fontenay-sous-bois",
+"neuilly-plaisance",
+"nogent-sur-marne"
+],
+"le-plessis-robinson": [
+"chatenay-malabry",
+"clamart",
+"fontenay-aux-roses",
+"sceaux"
+],
+"le-plessis-trevise": [
+"champigny-sur-marne",
+"chennevieres-sur-marne",
+"la-queue-en-brie",
+"noisy-le-grand",
+"pontault-combault",
+"villiers-sur-marne"
+],
+"le-pre-saint-gervais": [
+"les-lilas",
+"pantin",
+"paris-19",
+"paris-20"
+],
+"le-raincy": [
+"clichy-sous-bois",
+"gagny",
+"les-pavillons-sous-bois",
+"livry-gargan",
+"villemomble"
+],
+"le-vesinet": [
+"chatou"
+],
+"les-clayes-sous-bois": [
+"bois-d-arcy",
+"plaisir",
+"trappes"
+],
+"les-lilas": [
+"bagnolet",
+"le-pre-saint-gervais",
+"pantin",
+"paris-19",
+"paris-20",
+"romainville"
+],
+"les-mureaux": [
+"verneuil-sur-seine"
+],
+"les-pavillons-sous-bois": [
+"aulnay-sous-bois",
+"bondy",
+"le-raincy",
+"livry-gargan",
+"villemomble"
+],
+"levallois-perret": [
+"asnieres-sur-seine",
+"clichy",
+"courbevoie",
+"neuilly-sur-seine",
+"paris-17"
+],
+"lieusaint": [
+"combs-la-ville",
+"moissy-cramayel",
+"savigny-le-temple"
+],
+"limay": [
+"mantes-la-jolie",
+"mantes-la-ville"
+],
+"limeil-brevannes": [
+"boissy-saint-leger",
+"bonneuil-sur-marne",
+"creteil",
+"valenton",
+"villecresnes"
+],
+"livry-gargan": [
+"aulnay-sous-bois",
+"clichy-sous-bois",
+"coubron",
+"le-raincy",
+"les-pavillons-sous-bois",
+"sevran",
+"vaujours"
+],
+"lognes": [
+"noisiel",
+"torcy"
+],
+"maisons-alfort": [
+"alfortville",
+"charenton-le-pont",
+"creteil",
+"joinville-le-pont",
+"saint-maur-des-fosses",
+"saint-maurice"
+],
+"maisons-laffitte": [
+"acheres",
+"cormeilles-en-parisis",
+"saint-germain-en-laye",
+"sartrouville"
+],
+"malakoff": [
+"chatillon",
+"clamart",
+"montrouge",
+"paris-14",
+"paris-15",
+"vanves"
+],
+"mandres-les-roses": [
+"perigny",
+"santeny",
+"villecresnes"
+],
+"mantes-la-jolie": [
+"limay",
+"mantes-la-ville"
+],
+"mantes-la-ville": [
+"limay",
+"mantes-la-jolie"
+],
+"marly-le-roi": [],
+"marnes-la-coquette": [
+"garches",
+"saint-cloud",
+"vaucresson",
+"versailles",
+"ville-d-avray"
+],
+"marolles-en-brie": [
+"boissy-saint-leger",
+"santeny",
+"sucy-en-brie",
+"villecresnes"
+],
+"massy": [
+"antony",
+"palaiseau"
+],
+"maurepas": [
+"elancourt"
+],
+"meaux": [],
+"melun": [
+"dammarie-les-lys",
+"le-mee-sur-seine"
+],
+"meudon": [
+"boulogne-billancourt",
+"chaville",
+"clamart",
+"issy-les-moulineaux",
+"sevres",
+"velizy-villacoublay"
+],
+"mitry-mory": [
+"claye-souilly",
+"tremblay-en-france",
+"villeparisis"
+],
+"moissy-cramayel": [
+"combs-la-ville",
+"lieusaint",
+"savigny-le-temple"
+],
+"montereau-fault-yonne": [],
+"montevrain": [
+"lagny-sur-marne"
+],
+"montfermeil": [
+"chelles",
+"clichy-sous-bois",
+"coubron",
+"gagny"
+],
+"montigny-le-bretonneux": [
+"bois-d-arcy",
+"guyancourt",
+"saint-cyr-l-ecole",
+"trappes"
+],
+"montigny-les-cormeilles": [
+"cormeilles-en-parisis",
+"franconville",
+"herblay-sur-seine"
+],
+"montmagny": [
+"deuil-la-barre",
+"epinay-sur-seine",
+"saint-denis",
+"sarcelles",
+"villetaneuse"
+],
+"montmorency": [
+"deuil-la-barre",
+"domont",
+"saint-brice-sous-foret",
+"soisy-sous-montmorency"
+],
+"montreuil": [
+"bagnolet",
+"fontenay-sous-bois",
+"noisy-le-sec",
+"paris-20",
+"romainville",
+"rosny-sous-bois",
+"saint-mande",
+"vincennes"
+],
+"montrouge": [
+"arcueil",
+"bagneux",
+"chatillon",
+"gentilly",
+"malakoff",
+"paris-14"
+],
+"nanterre": [
+"bezons",
+"chatou",
+"colombes",
+"courbevoie",
+"la-garenne-colombes",
+"puteaux",
+"rueil-malmaison",
+"suresnes"
+],
+"nemours": [],
+"neuilly-plaisance": [
+"bry-sur-marne",
+"fontenay-sous-bois",
+"le-perreux-sur-marne",
+"neuilly-sur-marne",
+"noisy-le-grand",
+"rosny-sous-bois",
+"villemomble"
+],
+"neuilly-sur-marne": [
+"gagny",
+"gournay-sur-marne",
+"neuilly-plaisance",
+"noisy-le-grand",
+"villemomble"
+],
+"neuilly-sur-seine": [
+"courbevoie",
+"levallois-perret",
+"paris-16",
+"paris-17",
+"puteaux"
+],
+"nogent-sur-marne": [
+"champigny-sur-marne",
+"fontenay-sous-bois",
+"joinville-le-pont",
+"le-perreux-sur-marne",
+"paris-12"
+],
+"noiseau": [
+"la-queue-en-brie",
+"ormesson-sur-marne",
+"sucy-en-brie"
+],
+"noisiel": [
+"champs-sur-marne",
+"chelles",
+"lognes",
+"torcy",
+"vaires-sur-marne"
+],
+"noisy-le-grand": [
+"bry-sur-marne",
+"champs-sur-marne",
+"gournay-sur-marne",
+"le-plessis-trevise",
+"neuilly-plaisance",
+"neuilly-sur-marne",
+"pontault-combault",
+"villiers-sur-marne"
+],
+"noisy-le-sec": [
+"bobigny",
+"bondy",
+"montreuil",
+"romainville",
+"rosny-sous-bois"
+],
+"orly": [
+"choisy-le-roi",
+"thiais",
+"villeneuve-le-roi",
+"villeneuve-saint-georges"
+],
+"ormesson-sur-marne": [
+"chennevieres-sur-marne",
+"la-queue-en-brie",
+"noiseau",
+"sucy-en-brie"
+],
+"osny": [
+"cergy",
+"pontoise"
+],
+"ozoir-la-ferriere": [
+"pontault-combault",
+"roissy-en-brie"
+],
+"palaiseau": [
+"massy"
+],
+"pantin": [
+"aubervilliers",
+"bobigny",
+"la-courneuve",
+"le-pre-saint-gervais",
+"les-lilas",
+"paris-19",
+"romainville"
+],
+"paris-1": [
+"paris-2",
+"paris-3",
+"paris-4",
+"paris-6",
+"paris-7",
+"paris-8",
+"paris-9"
+],
+"paris-10": [
+"paris-11",
+"paris-18",
+"paris-19",
+"paris-2",
+"paris-3",
+"paris-9"
+],
+"paris-11": [
+"paris-10",
+"paris-12",
+"paris-20",
+"paris-3",
+"paris-4"
+],
+"paris-12": [
+"charenton-le-pont",
+"fontenay-sous-bois",
+"joinville-le-pont",
+"nogent-sur-marne",
+"paris-11",
+"paris-13",
+"paris-20",
+"paris-4",
+"paris-5",
+"saint-mande",
+"saint-maurice",
+"vincennes"
+],
+"paris-13": [
+"charenton-le-pont",
+"gentilly",
+"ivry-sur-seine",
+"le-kremlin-bicetre",
+"paris-12",
+"paris-14",
+"paris-5"
+],
+"paris-14": [
+"gentilly",
+"malakoff",
+"montrouge",
+"paris-13",
+"paris-15",
+"paris-5",
+"paris-6",
+"vanves"
+],
+"paris-15": [
+"boulogne-billancourt",
+"issy-les-moulineaux",
+"malakoff",
+"paris-14",
+"paris-16",
+"paris-6",
+"paris-7",
+"vanves"
+],
+"paris-16": [
+"boulogne-billancourt",
+"issy-les-moulineaux",
+"neuilly-sur-seine",
+"paris-15",
+"paris-17",
+"paris-7",
+"paris-8",
+"puteaux",
+"saint-cloud",
+"suresnes"
+],
+"paris-17": [
+"clichy",
+"levallois-perret",
+"neuilly-sur-seine",
+"paris-16",
+"paris-18",
+"paris-8",
+"paris-9",
+"saint-ouen-sur-seine"
+],
+"paris-18": [
+"aubervilliers",
+"paris-10",
+"paris-17",
+"paris-19",
+"paris-9",
+"saint-denis",
+"saint-ouen-sur-seine"
+],
+"paris-19": [
+"aubervilliers",
+"le-pre-saint-gervais",
+"les-lilas",
+"pantin",
+"paris-10",
+"paris-18",
+"paris-20"
+],
+"paris-2": [
+"paris-1",
+"paris-10",
+"paris-3",
+"paris-9"
+],
+"paris-20": [
+"bagnolet",
+"le-pre-saint-gervais",
+"les-lilas",
+"montreuil",
+"paris-11",
+"paris-12",
+"paris-19",
+"saint-mande"
+],
+"paris-3": [
+"paris-1",
+"paris-10",
+"paris-11",
+"paris-2",
+"paris-4"
+],
+"paris-4": [
+"paris-1",
+"paris-11",
+"paris-12",
+"paris-3",
+"paris-5"
+],
+"paris-5": [
+"paris-12",
+"paris-13",
+"paris-14",
+"paris-4",
+"paris-6"
+],
+"paris-6": [
+"paris-1",
+"paris-14",
+"paris-15",
+"paris-5",
+"paris-7"
+],
+"paris-7": [
+"paris-1",
+"paris-15",
+"paris-16",
+"paris-6",
+"paris-8"
+],
+"paris-8": [
+"paris-1",
+"paris-16",
+"paris-17",
+"paris-7",
+"paris-9"
+],
+"paris-9": [
+"paris-1",
+"paris-10",
+"paris-17",
+"paris-18",
+"paris-2",
+"paris-8"
+],
+"perigny": [
+"brie-comte-robert",
+"mandres-les-roses"
+],
+"plaisir": [
+"elancourt",
+"les-clayes-sous-bois",
+"trappes"
+],
+"poissy": [
+"acheres",
+"carrieres-sous-poissy",
+"saint-germain-en-laye"
+],
+"pontault-combault": [
+"la-queue-en-brie",
+"le-plessis-trevise",
+"noisy-le-grand",
+"ozoir-la-ferriere",
+"roissy-en-brie"
+],
+"pontoise": [
+"cergy",
+"eragny-sur-oise",
+"osny",
+"saint-ouen-l-aumone"
+],
+"puteaux": [
+"courbevoie",
+"nanterre",
+"neuilly-sur-seine",
+"paris-16",
+"suresnes"
+],
+"rambouillet": [],
+"ris-orangis": [
+"evry-courcouronnes"
+],
+"roissy-en-brie": [
+"ozoir-la-ferriere",
+"pontault-combault"
+],
+"romainville": [
+"bagnolet",
+"bobigny",
+"les-lilas",
+"montreuil",
+"noisy-le-sec",
+"pantin"
+],
+"rosny-sous-bois": [
+"bondy",
+"fontenay-sous-bois",
+"montreuil",
+"neuilly-plaisance",
+"noisy-le-sec",
+"villemomble"
+],
+"rueil-malmaison": [
+"chatou",
+"garches",
+"la-celle-saint-cloud",
+"nanterre",
+"saint-cloud",
+"suresnes",
+"vaucresson"
+],
+"rungis": [
+"chevilly-larue",
+"fresnes",
+"thiais"
+],
+"saint-brice-sous-foret": [
+"montmorency",
+"sarcelles"
+],
+"saint-cloud": [
+"boulogne-billancourt",
+"garches",
+"marnes-la-coquette",
+"paris-16",
+"rueil-malmaison",
+"sevres",
+"suresnes",
+"ville-d-avray"
+],
+"saint-cyr-l-ecole": [
+"bois-d-arcy",
+"guyancourt",
+"montigny-le-bretonneux",
+"versailles"
+],
+"saint-denis": [
+"aubervilliers",
+"epinay-sur-seine",
+"l-ile-saint-denis",
+"la-courneuve",
+"montmagny",
+"paris-18",
+"saint-ouen-sur-seine",
+"sarcelles",
+"stains",
+"villetaneuse"
+],
+"saint-fargeau-ponthierry": [],
+"saint-germain-en-laye": [
+"acheres",
+"maisons-laffitte",
+"poissy"
+],
+"saint-gratien": [
+"argenteuil",
+"eaubonne",
+"epinay-sur-seine",
+"ermont",
+"sannois",
+"soisy-sous-montmorency"
+],
+"saint-leu-la-foret": [
+"ermont",
+"taverny"
+],
+"saint-mande": [
+"montreuil",
+"paris-12",
+"paris-20",
+"vincennes"
+],
+"saint-maur-des-fosses": [
+"bonneuil-sur-marne",
+"champigny-sur-marne",
+"chennevieres-sur-marne",
+"creteil",
+"joinville-le-pont",
+"maisons-alfort",
+"sucy-en-brie"
+],
+"saint-maurice": [
+"charenton-le-pont",
+"joinville-le-pont",
+"maisons-alfort",
+"paris-12"
+],
+"saint-ouen-l-aumone": [
+"eragny-sur-oise",
+"herblay-sur-seine",
+"pontoise"
+],
+"saint-ouen-sur-seine": [
+"asnieres-sur-seine",
+"clichy",
+"l-ile-saint-denis",
+"paris-17",
+"paris-18",
+"saint-denis"
+],
+"sainte-genevieve-des-bois": [],
+"sannois": [
+"argenteuil",
+"cormeilles-en-parisis",
+"ermont",
+"franconville",
+"saint-gratien"
+],
+"santeny": [
+"la-queue-en-brie",
+"mandres-les-roses",
+"marolles-en-brie",
+"sucy-en-brie",
+"villecresnes"
+],
+"sarcelles": [
+"garges-les-gonesse",
+"montmagny",
+"saint-brice-sous-foret",
+"saint-denis",
+"stains",
+"villiers-le-bel"
+],
+"sartrouville": [
+"argenteuil",
+"bezons",
+"cormeilles-en-parisis",
+"houilles",
+"maisons-laffitte"
+],
+"savigny-le-temple": [
+"lieusaint",
+"moissy-cramayel"
+],
+"savigny-sur-orge": [
+"athis-mons",
+"viry-chatillon"
+],
+"sceaux": [
+"antony",
+"bagneux",
+"bourg-la-reine",
+"chatenay-malabry",
+"fontenay-aux-roses",
+"le-plessis-robinson"
+],
+"sevran": [
+"aulnay-sous-bois",
+"livry-gargan",
+"vaujours",
+"villepinte"
+],
+"sevres": [
+"boulogne-billancourt",
+"chaville",
+"meudon",
+"saint-cloud",
+"ville-d-avray"
+],
+"soisy-sous-montmorency": [
+"eaubonne",
+"montmorency",
+"saint-gratien"
+],
+"stains": [
+"dugny",
+"garges-les-gonesse",
+"la-courneuve",
+"saint-denis",
+"sarcelles"
+],
+"sucy-en-brie": [
+"boissy-saint-leger",
+"bonneuil-sur-marne",
+"chennevieres-sur-marne",
+"la-queue-en-brie",
+"marolles-en-brie",
+"noiseau",
+"ormesson-sur-marne",
+"saint-maur-des-fosses",
+"santeny"
+],
+"suresnes": [
+"nanterre",
+"paris-16",
+"puteaux",
+"rueil-malmaison",
+"saint-cloud"
+],
+"taverny": [
+"franconville",
+"saint-leu-la-foret"
+],
+"thiais": [
+"chevilly-larue",
+"choisy-le-roi",
+"orly",
+"rungis",
+"vitry-sur-seine"
+],
+"torcy": [
+"lognes",
+"noisiel",
+"vaires-sur-marne"
+],
+"trappes": [
+"elancourt",
+"les-clayes-sous-bois",
+"montigny-le-bretonneux",
+"plaisir"
+],
+"tremblay-en-france": [
+"gonesse",
+"mitry-mory",
+"vaujours",
+"villeparisis",
+"villepinte"
+],
+"vaires-sur-marne": [
+"chelles",
+"noisiel",
+"torcy"
+],
+"valenton": [
+"choisy-le-roi",
+"creteil",
+"limeil-brevannes",
+"villeneuve-saint-georges"
+],
+"vanves": [
+"clamart",
+"issy-les-moulineaux",
+"malakoff",
+"paris-14",
+"paris-15"
+],
+"vaucresson": [
+"garches",
+"la-celle-saint-cloud",
+"le-chesnay-rocquencourt",
+"marnes-la-coquette",
+"rueil-malmaison",
+"versailles"
+],
+"vaujours": [
+"coubron",
+"livry-gargan",
+"sevran",
+"tremblay-en-france",
+"villeparisis",
+"villepinte"
+],
+"vaureal": [
+"cergy",
+"jouy-le-moutier"
+],
+"velizy-villacoublay": [
+"chaville",
+"clamart",
+"meudon",
+"versailles",
+"viroflay"
+],
+"verneuil-sur-seine": [
+"les-mureaux"
+],
+"versailles": [
+"guyancourt",
+"le-chesnay-rocquencourt",
+"marnes-la-coquette",
+"saint-cyr-l-ecole",
+"vaucresson",
+"velizy-villacoublay",
+"ville-d-avray",
+"viroflay"
+],
+"vigneux-sur-seine": [
+"ablon-sur-seine",
+"athis-mons",
+"villeneuve-le-roi",
+"villeneuve-saint-georges"
+],
+"ville-d-avray": [
+"chaville",
+"marnes-la-coquette",
+"saint-cloud",
+"sevres",
+"versailles",
+"viroflay"
+],
+"villecresnes": [
+"boissy-saint-leger",
+"limeil-brevannes",
+"mandres-les-roses",
+"marolles-en-brie",
+"santeny"
+],
+"villejuif": [
+"arcueil",
+"cachan",
+"ivry-sur-seine",
+"l-hay-les-roses",
+"le-kremlin-bicetre",
+"vitry-sur-seine"
+],
+"villemomble": [
+"bondy",
+"gagny",
+"le-raincy",
+"les-pavillons-sous-bois",
+"neuilly-plaisance",
+"neuilly-sur-marne",
+"rosny-sous-bois"
+],
+"villeneuve-la-garenne": [
+"gennevilliers",
+"l-ile-saint-denis"
+],
+"villeneuve-le-roi": [
+"ablon-sur-seine",
+"athis-mons",
+"orly",
+"vigneux-sur-seine",
+"villeneuve-saint-georges"
+],
+"villeneuve-saint-georges": [
+"choisy-le-roi",
+"orly",
+"valenton",
+"vigneux-sur-seine",
+"villeneuve-le-roi"
+],
+"villeparisis": [
+"claye-souilly",
+"mitry-mory",
+"tremblay-en-france",
+"vaujours"
+],
+"villepinte": [
+"aulnay-sous-bois",
+"gonesse",
+"sevran",
+"tremblay-en-france",
+"vaujours"
+],
+"villetaneuse": [
+"epinay-sur-seine",
+"montmagny",
+"saint-denis"
+],
+"villiers-le-bel": [
+"gonesse",
+"sarcelles"
+],
+"villiers-sur-marne": [
+"bry-sur-marne",
+"champigny-sur-marne",
+"le-plessis-trevise",
+"noisy-le-grand"
+],
+"vincennes": [
+"fontenay-sous-bois",
+"montreuil",
+"paris-12",
+"saint-mande"
+],
+"viroflay": [
+"chaville",
+"velizy-villacoublay",
+"versailles",
+"ville-d-avray"
+],
+"viry-chatillon": [
+"savigny-sur-orge"
+],
+"vitry-sur-seine": [
+"alfortville",
+"chevilly-larue",
+"choisy-le-roi",
+"ivry-sur-seine",
+"thiais",
+"villejuif"
+]
+}

@@ -32,6 +32,8 @@ for base in ['deratisation','punaises-de-lit','cafards','souris','fourmis','puce
     if f'/{base}/{slug}' in urls: print(f'/{base}/{slug}')
 print(f"\n## Toutes les pages {F['base']}/ existantes (choisir les voisines réelles, voir « Communes limitrophes » du dossier)")
 print(' '.join(sorted(x for x in urls if x.startswith(F['base'] + '/'))))
+voisines = json.load(open(f'{H}/voisines.json')).get(slug, []) if os.path.exists(f'{H}/voisines.json') else []
+print('\n## Communes réellement limitrophes (contours officiels) : seules voisines à lier\n' + ' '.join(voisines))
 print('\n## Photos de la ville (public/villes/%s) : crédits trouvés dans lib/' % slug)
 txt = {f: open(f, encoding='utf-8').read() for f in glob.glob(f'{R}/lib/**/*.ts', recursive=True)}
 helpers = {}
