@@ -56,7 +56,7 @@ import { refonteSourisDep } from '@/lib/refonte-souris-dep'
 // 24/12/2026 : pages puces + département (mêmes blocs)
 import { refontePucesDep } from '@/lib/refonte-puces-dep'
 // 25/12/2026 : pages mites + département (mêmes blocs)
-import { refonteMitesDep } from '@/lib/refonte-mites-dep'
+import { refonteMitesDep } from '@/lib/refonte-mites'
 import { VILLES_MITES } from '@/lib/villes-mites'
 import { CafEspeces } from '@/components/RefonteCafards'
 import { sourceInseeCommune } from '@/lib/punaises-plus/type'
