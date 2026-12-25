@@ -266,7 +266,7 @@ function renderBlock(b: Block, idx: number) {
           <img src={b.src} alt={b.alt} loading="lazy" style={{ width: '100%', borderRadius: '14px', display: 'block' }} />
           <figcaption style={{ fontSize: '14px', lineHeight: 1.6, color: 'rgba(255,255,255,0.75)', marginTop: '10px' }}>{inline(b.legende, k)}</figcaption>
           <p style={{ fontSize: '11px', color: 'rgba(255,255,255,0.6)', marginTop: '4px' }}>
-            Photo : {b.credit}, <a href={b.page} target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>{b.licence}</a>, Wikimedia Commons
+            Photo : {b.credit}{b.page ? <>, <a href={b.page} target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>{b.licence}</a></> : b.licence ? `, ${b.licence}` : ''}{b.page?.includes('wikimedia.org') && ', Wikimedia Commons'}
           </p>
         </figure>
       )
