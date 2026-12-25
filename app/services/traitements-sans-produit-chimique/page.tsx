@@ -173,5 +173,5 @@ export const metadata = pageMetadata({
 })
 
 export default function TraitementsSansProduitPage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/traitements-sans-produit-chimique') }} signature={<SignaturePage chemin="/services/traitements-sans-produit-chimique" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/traitements-sans-produit-chimique" data={{ ...data, secteur: secteurService('/services/traitements-sans-produit-chimique') }} signature={<SignaturePage chemin="/services/traitements-sans-produit-chimique" nom={data.metaTitle} />} />
 }

@@ -113,5 +113,5 @@ export const metadata = pageMetadata({
 })
 
 export default function PunaisesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'punaises', secteur: secteurService('/services/punaises-de-lit') }} signature={<SignaturePage chemin="/services/punaises-de-lit" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/punaises-de-lit" data={{ ...data, urgenceSection: 'punaises', secteur: secteurService('/services/punaises-de-lit') }} signature={<SignaturePage chemin="/services/punaises-de-lit" nom={data.metaTitle} />} />
 }

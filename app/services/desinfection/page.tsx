@@ -70,5 +70,5 @@ export const metadata = pageMetadata({
 })
 
 export default function DesinfectionPage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/desinfection') }} signature={<SignaturePage chemin="/services/desinfection" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/desinfection" data={{ ...data, secteur: secteurService('/services/desinfection') }} signature={<SignaturePage chemin="/services/desinfection" nom={data.metaTitle} />} />
 }

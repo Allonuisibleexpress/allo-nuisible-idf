@@ -156,5 +156,5 @@ export const metadata = pageMetadata({
 })
 
 export default function NettoyageDiogenePage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/nettoyage-diogene') }} signature={<SignaturePage chemin="/services/nettoyage-diogene" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/nettoyage-diogene" data={{ ...data, secteur: secteurService('/services/nettoyage-diogene') }} signature={<SignaturePage chemin="/services/nettoyage-diogene" nom={data.metaTitle} />} />
 }

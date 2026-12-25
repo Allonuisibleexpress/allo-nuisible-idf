@@ -232,5 +232,5 @@ export const metadata = pageMetadata({
 })
 
 export default function AnthrenesPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'anthrenes', secteur: secteurService('/services/anthrenes') }} signature={<SignaturePage chemin="/services/anthrenes" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/anthrenes" data={{ ...data, urgenceSection: 'anthrenes', secteur: secteurService('/services/anthrenes') }} signature={<SignaturePage chemin="/services/anthrenes" nom={data.metaTitle} />} />
 }

@@ -1,8 +1,7 @@
-'use client'
-
-import { useState, useEffect } from 'react'
+// 25/12/2026 : modèle rendu côté serveur (page plus légère) ; les réponses de la FAQ sont écrites dans la page
+// (<details>), donc lues par Google et les assistants IA sans clic.
+import BoutonAppelFlottant from '@/components/BoutonAppelFlottant'
 import UrgenceNuisible, { type FamilleUrgence } from '@/components/UrgenceNuisible'
-import { usePathname } from 'next/navigation'
 import FaqLien from '@/components/FaqLien'
 import { FICHE_GOOGLE_URL } from '@/lib/avis-google'
 import { SAISONS_FAQ } from '@/lib/saisons-faq'
@@ -113,38 +112,20 @@ export interface ServiceData {
   }
 }
 
-function FaqItem({ q, a }: { q: string; a: string }) {
-  const [open, setOpen] = useState(false)
-  const page = usePathname()
+function FaqItem({ q, a, page }: { q: string; a: string; page: string }) {
   return (
-    <div
-      className="rounded-2xl overflow-hidden transition-all duration-200"
-      style={{
-        background: open ? 'rgba(232,68,26,0.06)' : 'rgba(255,255,255,0.03)',
-        border: `1px solid ${open ? 'rgba(232,68,26,0.25)' : 'rgba(255,255,255,0.08)'}`,
-      }}
-    >
-      <button
-        type="button"
-        onClick={() => setOpen(!open)}
-        className="w-full flex items-center justify-between px-6 py-5 text-left"
-        aria-expanded={open}
-      >
-        <span className="font-bold text-white text-sm pr-4 leading-snug">{q}</span>
-        <div
-          className="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300"
-          style={{ background: open ? ACCENT : 'rgba(255,255,255,0.08)' }}
-        >
-          <ChevronDown className={`w-4 h-4 text-white transition-transform duration-300 ${open ? 'rotate-180' : ''}`} />
-        </div>
-      </button>
-      {open && (
-        <div className="px-6 pb-5 text-sm leading-relaxed" style={{ color: 'rgba(255,255,255,0.72)' }}>
-          {a}
-          <div><FaqLien wa q={q} a={a} ctx={{ page }} /></div>
-        </div>
-      )}
-    </div>
+    <details className="faq-service group rounded-2xl overflow-hidden">
+      <summary className="w-full flex items-center justify-between px-6 py-5 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+        <h3 className="font-bold text-white text-sm pr-4 leading-snug">{q}</h3>
+        <span aria-hidden="true" className="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 transition-colors duration-300 bg-white/10 group-open:bg-[#E8441A]">
+          <ChevronDown className="w-4 h-4 text-white transition-transform duration-300 group-open:rotate-180" />
+        </span>
+      </summary>
+      <div className="px-6 pb-5 text-sm leading-relaxed" style={{ color: 'rgba(255,255,255,0.72)' }}>
+        {a}
+        <div><FaqLien wa q={q} a={a} ctx={{ page }} /></div>
+      </div>
+    </details>
   )
 }
 
@@ -176,51 +157,14 @@ export function schemaService(data: Pick<ServiceData, 'heroTitle' | 'heroHighlig
   }
 }
 
-export default function ServicePageTemplate({ data, signature }: { data: ServiceData; signature?: React.ReactNode }) {
-  const chemin = usePathname() ?? ''
+export default function ServicePageTemplate({ data, chemin, signature }: { data: ServiceData; chemin: string; signature?: React.ReactNode }) {
   const famille = FAMILLE_SAISON[chemin.split('/').pop() ?? '']
   const faq = [...data.faq, ...(famille ? SAISONS_FAQ[famille].filter((f) => !data.faq.some((x) => x.q === f.q)) : [])]
-  const [floatVisible, setFloatVisible] = useState(false)
-
-  useEffect(() => {
-    let ticking = false
-    const onScroll = () => {
-      if (!ticking) {
-        requestAnimationFrame(() => {
-          const nearBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 140
-          setFloatVisible(window.scrollY > 400 && !nearBottom)
-          ticking = false
-        })
-        ticking = true
-      }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaService(data, chemin, faq)) }} />
-      {/* Bouton flottant */}
-      <a
-        href={PHONE_HREF}
-        aria-label="Appeler maintenant"
-        style={{
-          position: 'fixed', bottom: '1.5rem', left: '50%',
-          transform: floatVisible ? 'translateX(-50%) translateY(0)' : 'translateX(-50%) translateY(24px)',
-          opacity: floatVisible ? 1 : 0,
-          pointerEvents: floatVisible ? 'auto' : 'none',
-          transition: 'opacity 0.55s cubic-bezier(0.4,0,0.2,1), transform 0.55s cubic-bezier(0.4,0,0.2,1)',
-          zIndex: 55, display: 'inline-flex', alignItems: 'center', gap: '0.6rem',
-          background: ACCENT, color: '#fff', fontWeight: 800, fontSize: '0.875rem',
-          padding: '0.9rem 2rem', borderRadius: '9999px', whiteSpace: 'nowrap',
-          boxShadow: '0 8px 32px rgba(232,68,26,0.45), 0 2px 8px rgba(0,0,0,0.3)',
-          textDecoration: 'none',
-        }}
-      >
-        <Phone style={{ width: '1rem', height: '1rem', flexShrink: 0 }} />
-        Appelez maintenant
-      </a>
+      <BoutonAppelFlottant />
 <BoutonWhatsApp />
 
       <Navbar />
@@ -552,7 +496,7 @@ export default function ServicePageTemplate({ data, signature }: { data: Service
               <h2 className="text-2xl md:text-3xl font-black text-white">{data.titres?.faq ?? 'Questions fréquentes'}</h2>
             </div>
             <div className="space-y-3">
-              {faq.map(({ q, a }) => <FaqItem key={q} q={q} a={a} />)}
+              {faq.map(({ q, a }) => <FaqItem key={q} q={q} a={a} page={chemin} />)}
             </div>
           </div>
         </section>

@@ -76,5 +76,5 @@ export const metadata = pageMetadata({
 })
 
 export default function SourisPage() {
-  return <ServicePageTemplate data={{ ...data, urgenceSection: 'souris', secteur: secteurService('/services/souris') }} signature={<SignaturePage chemin="/services/souris" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/souris" data={{ ...data, urgenceSection: 'souris', secteur: secteurService('/services/souris') }} signature={<SignaturePage chemin="/services/souris" nom={data.metaTitle} />} />
 }

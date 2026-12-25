@@ -110,5 +110,5 @@ export const metadata = pageMetadata({
 })
 
 export default function DeratisationPage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/deratisation') }} signature={<SignaturePage chemin="/services/deratisation" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/deratisation" data={{ ...data, secteur: secteurService('/services/deratisation') }} signature={<SignaturePage chemin="/services/deratisation" nom={data.metaTitle} />} />
 }

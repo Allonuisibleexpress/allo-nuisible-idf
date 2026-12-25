@@ -280,3 +280,7 @@ footer a.flex.text-sm { display: flex; padding-top: 4px; padding-bottom: 4px; }
 .k-xb { @apply text-xs font-bold inline-flex items-center gap-1; }
 .k-lu { @apply text-white/60 text-sm underline hover:text-white; }
 .k-fl { @apply w-4 h-4 text-white/60 group-hover:translate-x-0.5 transition-transform; }
+
+/* Questions des pages services (25/12/2026) */
+.faq-service { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); }
+.faq-service[open] { background: rgba(232,68,26,0.06); border-color: rgba(232,68,26,0.25); }

@@ -76,5 +76,5 @@ export const metadata = pageMetadata({
 })
 
 export default function PigeonsPage() {
-  return <ServicePageTemplate data={{ ...data, secteur: secteurService('/services/pigeons') }} signature={<SignaturePage chemin="/services/pigeons" nom={data.metaTitle} />} />
+  return <ServicePageTemplate chemin="/services/pigeons" data={{ ...data, secteur: secteurService('/services/pigeons') }} signature={<SignaturePage chemin="/services/pigeons" nom={data.metaTitle} />} />
 }
