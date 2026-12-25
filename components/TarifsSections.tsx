@@ -390,6 +390,7 @@ const INDEX: [string, string, string | null][] = [
   ['Frelon européen', 'dès 89 €', '/tarifs/guepes-frelons'],
   ['Guêpe', 'dès 89 €', '/tarifs/guepes-frelons'],
   ['Logement encombré (syndrome de Diogène)', 'sur devis', '/services/nettoyage-diogene'],
+  ['Mite alimentaire et mite des vêtements', 'dès 120 €', '/tarifs/mites'],
   ['Pigeon', 'dès 150 €', '/tarifs/pigeons'],
   ['Poisson d’argent', 'conseil gratuit sur photo', '/blog/poisson-d-argent-maison-causes-solutions'],
   ['Puce du chat et du chien', 'dès 120 €', '/tarifs/puces'],

@@ -141,6 +141,18 @@ const services: FicheTarif[] = [
     guides: [],
   },
   {
+    name: 'Mites', slug: 'mites', href: '/services/mites',
+    tiers: [
+      { label: 'Une pièce', price: '120', details: 'Cuisine ou penderie, recherche du foyer comprise' },
+      { label: 'Logement complet', price: null, details: 'Cuisine, dressings, tapis, combles, cave' },
+      { label: 'Professionnels', price: null, details: 'Restaurants, épiceries, hôtels, boutiques' },
+    ],
+    inclus: ['Identification de l’espèce sur photo', 'Recherche du foyer', 'Traitement des fentes et des cachettes', 'Garantie 1 an'],
+    varie: ['Mite alimentaire ou mite des vêtements', 'Le nombre de pièces', 'Les tapis et textiles fragiles'],
+    conseil: { texte: 'photographiez le papillon avant de tout vider : l’espèce dit où chercher le foyer.', href: '/blog/mites-alimentaires-ou-mites-des-vetements-difference', lienTexte: 'Quelle mite avez-vous ?' },
+    guides: [],
+  },
+  {
     name: 'Acariens', slug: 'acariens', href: '/services/acariens',
     tiers: [
       { label: 'Une chambre', price: '120', details: 'Matelas, sommier et oreillers à la vapeur sèche' },
@@ -177,6 +189,7 @@ const PRIX_GROS = [
   { n: 'Puces', p: '120', href: '/tarifs/puces' },
   { n: 'Chenilles processionnaires', p: '89', href: '/tarifs/chenilles-processionnaires' },
   { n: 'Désinfection', p: '150', href: '/tarifs/desinfection' },
+  { n: 'Mites', p: '120', href: '/tarifs/mites' },
   { n: 'Acariens', p: '120', href: '/tarifs/acariens' },
   { n: 'Anthrènes', p: '120', href: '/tarifs/anthrenes' },
 ]

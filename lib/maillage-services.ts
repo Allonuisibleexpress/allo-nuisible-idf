@@ -12,6 +12,7 @@ const SERVICES: { path: string; base?: string; nom: string; themes: string[] }[]
   { path: '/services/cafards-blattes', base: '/cafards', nom: 'Cafards', themes: ['Cafards'] },
   { path: '/services/puces', base: '/puces', nom: 'Puces', themes: ['Puces'] },
   { path: '/services/souris', base: '/souris', nom: 'Souris', themes: ['Rongeurs'] },
+  { path: '/services/mites', nom: 'Mites', themes: [] },
   { path: '/services/fourmis', nom: 'Fourmis', themes: ['Fourmis'] },
   { path: '/services/acariens', nom: 'Acariens', themes: ['Acariens'] },
   { path: '/services/anthrenes', nom: 'Anthrènes', themes: ['Insectes'] },
@@ -24,12 +25,17 @@ const SERVICES: { path: string; base?: string; nom: string; themes: string[] }[]
 const DEPS: [string, string][] = [['paris', 'Paris'], ['val-de-marne', 'Val-de-Marne (94)'], ['hauts-de-seine', 'Hauts-de-Seine (92)'], ['seine-saint-denis', 'Seine-Saint-Denis (93)'], ['essonne', 'Essonne (91)'], ['yvelines', 'Yvelines (78)'], ['seine-et-marne', 'Seine-et-Marne (77)'], ['val-d-oise', 'Val-d’Oise (95)']]
 const LABELS: Record<string, string> = {
   '/services/deratisation': 'Dératisation rats et souris', '/services/punaises-de-lit': 'Punaises de lit', '/services/cryogenie-punaises-de-lit': 'Punaises de lit : traitement écologique par cryogénie', '/services/deratisation-ecologique': 'Dératisation écologique sans raticide',
-  '/services/cafards-blattes': 'Cafards et blattes', '/services/puces': 'Puces', '/services/souris': 'Souris', '/services/fourmis': 'Fourmis', '/services/acariens': 'Acariens',
+  '/services/cafards-blattes': 'Cafards et blattes', '/services/puces': 'Puces', '/services/mites': 'Mites', '/services/souris': 'Souris', '/services/fourmis': 'Fourmis', '/services/acariens': 'Acariens',
   '/services/chenilles-processionnaires': 'Chenilles processionnaires', '/services/guepes-frelons': 'Guêpes et frelons', '/services/pigeons': 'Pigeons', '/services/desinfection': 'Désinfection', '/services/nettoyage-diogene': 'Nettoyage syndrome de Diogène',
 }
 
 // Liens ciblés vers des sujets voisins (13/11/2026) : seulement quand le rapport est direct pour le lecteur
 const VOISINS: Record<string, Bloc> = {
+  '/services/mites': { title: 'Nos articles sur les mites et les insectes voisins', links: [
+    { href: '/blog/mites-alimentaires-ou-mites-des-vetements-difference', label: 'Mites alimentaires ou mites des vêtements : les 7 différences' },
+    { href: '/blog/mites-alimentaires-cuisine', label: 'Mites alimentaires dans la cuisine : d’où viennent-elles ?' },
+    { href: '/blog/mites-vetements-origine-traitement-prevention', label: 'Mites des vêtements : d’où viennent-elles, comment en finir' },
+    { href: '/services/anthrenes', label: 'Anthrènes : l’autre insecte qui troue la laine' } ] },
   '/services/punaises-de-lit': { title: 'Ne pas confondre avec la punaise de lit', links: [
     { href: '/blog/punaises-des-bois-maison', label: 'Punaises des bois dans la maison : comment s’en débarrasser' },
     { href: '/blog/punaise-colza-invasion-idf-2026', label: 'Punaise de colza : l’invasion estivale en Île-de-France' } ] },

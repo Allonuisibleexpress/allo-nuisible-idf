@@ -10,12 +10,13 @@ import { VILLES_ANTHRENES } from './villes-anthrenes'
 import { VILLES_CHENILLES } from './villes-chenilles'
 import { VILLES_FRELONS, frelonsIndexee } from './villes-frelons'
 import { VILLES_PUCES } from './villes-puces'
+import { VILLES_MITES } from './villes-mites'
 import { VILLES_DIOGENE } from './villes-diogene'
 import { VILLES_GUEPES } from './villes-guepes'
 import { CENTRES, km } from './centres-villes'
 import { DEPS, DEP_SLUGS } from './departements-services'
 
-export type FamilleVille = 'punaises' | 'deratisation' | 'souris' | 'cafards' | 'fourmis' | 'acariens' | 'chenilles' | 'frelons' | 'puces' | 'anthrenes' | 'diogene' | 'guepes'
+export type FamilleVille = 'punaises' | 'deratisation' | 'souris' | 'cafards' | 'fourmis' | 'acariens' | 'chenilles' | 'frelons' | 'puces' | 'mites' | 'anthrenes' | 'diogene' | 'guepes'
 
 const FAMILLES: { id: FamilleVille; base: string; label: string; prix: string; slugs: string[] }[] = [
   { id: 'punaises', base: '/punaises-de-lit', label: 'Punaises de lit', prix: 'dès 290 €', slugs: VILLES_PUNAISES.map((v) => v.slug) },
@@ -24,6 +25,7 @@ const FAMILLES: { id: FamilleVille; base: string; label: string; prix: string; s
   { id: 'cafards', base: '/cafards', label: 'Cafards et blattes', prix: 'dès 120 €', slugs: VILLES_CAFARDS.map((v) => v.slug) },
   { id: 'fourmis', base: '/fourmis', label: 'Fourmis', prix: 'dès 120 €', slugs: VILLES_FOURMIS.map((v) => v.slug) },
   { id: 'puces', base: '/puces', label: 'Puces', prix: 'dès 120 €', slugs: VILLES_PUCES.map((v) => v.slug) },
+  { id: 'mites', base: '/mites', label: 'Mites (cuisine et vêtements)', prix: 'dès 120 €', slugs: VILLES_MITES.map((v) => v.slug) },
   { id: 'acariens', base: '/acariens', label: 'Acariens', prix: 'dès 120 €', slugs: VILLES_ACARIENS.map((v) => v.slug) },
   { id: 'anthrenes', base: '/anthrenes', label: 'Anthrènes', prix: 'dès 120 €', slugs: VILLES_ANTHRENES.map((v) => v.slug) },
   { id: 'chenilles', base: '/chenilles-processionnaires', label: 'Chenilles processionnaires', prix: 'dès 89 €', slugs: VILLES_CHENILLES.map((v) => v.slug) },
@@ -76,7 +78,7 @@ export function villesFamilleDep(code: string): Record<FamilleVille, { slug: str
   const dist = (s: string) => (CENTRES[s] ? km(CENTRES[s], base) : 999)
   const listes: Record<FamilleVille, { slug: string; nom: string; code: string }[]> = {
     punaises: VILLES_PUNAISES, deratisation: VILLES_DERATISATION, souris: VILLES_SOURIS, cafards: VILLES_CAFARDS,
-    fourmis: VILLES_FOURMIS, puces: VILLES_PUCES, acariens: VILLES_ACARIENS, anthrenes: VILLES_ANTHRENES,
+    fourmis: VILLES_FOURMIS, puces: VILLES_PUCES, mites: VILLES_MITES, acariens: VILLES_ACARIENS, anthrenes: VILLES_ANTHRENES,
     chenilles: VILLES_CHENILLES, frelons: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)), diogene: VILLES_DIOGENE, guepes: VILLES_GUEPES,
   }
   const r = {} as Record<FamilleVille, { slug: string; nom: string; href: string }[]>

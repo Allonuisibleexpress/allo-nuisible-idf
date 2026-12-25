@@ -22,7 +22,7 @@ export type ProfilVille = {
 
 const cpTxt = (cp: string) => (cp ? ` (${cp})` : '')
 
-export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'acariens' | 'frelons' | 'puces' | 'anthrenes' | 'guepes', ProfilVille> = {
+export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'acariens' | 'frelons' | 'puces' | 'mites' | 'anthrenes' | 'guepes', ProfilVille> = {
   puces: {
     famille: 'puces', motCle: 'Puces', suffixes: [' : traitement dès 120 €, garanti 1 an', ' : traitement dès 120 €, 7j/7', ' : traitement dès 120 €', ' : traitement 7j/7', ' : traitement', ''],
     heroTitre: 'Traitement contre les puces', prix: '120 €', prixNum: '120',
@@ -47,6 +47,23 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
       { label: 'Appartement', prix: 'dès 120 €', detail: 'Sols, textiles et couchage de l’animal' },
       { label: 'Maison, grand logement', prix: 'sur devis', detail: 'Toutes les pièces, garage et véranda' },
       { label: 'Local professionnel, location meublée', prix: 'sur devis', detail: 'Intervention planifiée, attestation' },
+    ],
+  },
+  // 25/12/2026 : toutes les pages mites ont leur texte écrit pour la ville ; accroches et étapes ne servent que de secours
+  mites: {
+    famille: 'mites', motCle: 'Mites', suffixes: [' : alimentaires et vêtements, dès 120 €', ' : cuisine et vêtements, dès 120 €', ' : traitement dès 120 €, garanti 1 an', ' : traitement dès 120 €', ' : traitement', ''],
+    heroTitre: 'Traitement contre les mites', prix: '120 €', prixNum: '120',
+    prixNote: 'Cuisine ou penderie, recherche du foyer comprise. Devis gratuit.', offre: 'une pièce, mites alimentaires ou des vêtements',
+    description: (a, cp) => `Mites alimentaires ou mites des vêtements ${a}${cpTxt(cp)} : foyer trouvé, larves et cocons traités. Dès 120 € TTC, garantie 1 an.`,
+    accroches: ['Papillons dans la cuisine ou trous dans la laine : nous identifions la mite, trouvons son foyer et le traitons.'],
+    etapesTitre: (a) => `Comment nous éliminons les mites ${a}`,
+    etapes: [['Photo|Une photo suffit pour identifier la mite.'], ['Recherche du foyer|Placards, tapis, penderies, réserves.'], ['Traitement|Aspiration, vapeur sèche, froid ou insecticide ciblé.'], ['Suivi|Pièges de contrôle, garantie d’un an.']],
+    tarifsObjet: 'un traitement contre les mites',
+    tarifsIntro: 'Le devis est gratuit et le prix est fixé avant l’intervention.',
+    tarifs: [
+      { label: 'Une pièce', prix: 'dès 120 €', detail: 'Cuisine ou penderie, recherche du foyer comprise' },
+      { label: 'Logement complet', prix: 'sur devis', detail: 'Cuisine, dressings, tapis, combles et cave' },
+      { label: 'Restaurant, hôtel, boutique', prix: 'sur devis', detail: 'Réserves et locaux, intervention planifiée, attestation' },
     ],
   },
   souris: {

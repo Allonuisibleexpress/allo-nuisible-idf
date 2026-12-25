@@ -39,6 +39,7 @@ const VILLES_PAR_THEME: Record<string, { base: string; mot: string; villes: { sl
   'Fourmis': { base: '/fourmis', mot: 'Fourmis', villes: VILLES_FOURMIS },
   'Puces': { base: '/puces', mot: 'Puces', villes: VILLES_PUCES },
   'Anthrènes': { base: '/anthrenes', mot: 'Anthrènes', villes: VILLES_ANTHRENES },
+  'Mites': { base: '/mites', mot: 'Mites', villes: VILLES_MITES },
   'Acariens': { base: '/acariens', mot: 'Acariens', villes: VILLES_ACARIENS },
   'Chenilles processionnaires': { base: '/chenilles-processionnaires', mot: 'Chenilles', villes: VILLES_CHENILLES },
   'Guêpes et frelons': { base: '/destruction-nid-frelon', mot: 'Nid de frelons', villes: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)) },
@@ -83,7 +84,9 @@ const parleGuepes = (slug: string) => /guepe/.test(slug)
 // 25/12/2026 : articles « quel insecte ? » très lus, sans thème de pages ville jusqu'ici
 const THEMES_EN_PLUS: Record<string, string[]> = {
   'anthrenes-origine-traitement': ['Anthrènes'],
-  'mites-vetements-origine-traitement-prevention': ['Anthrènes'],
+  'mites-vetements-origine-traitement-prevention': ['Mites', 'Anthrènes'],
+  'mites-alimentaires-cuisine': ['Mites'],
+  'mites-alimentaires-ou-mites-des-vetements-difference': ['Mites'],
   'insecte-marron-maison': ['Punaises de lit', 'Cafards'],
   'insecte-noir-maison': ['Cafards', 'Puces', 'Fourmis'],
   'araignee-violoniste-france': ['Cafards'],
@@ -98,6 +101,7 @@ function groupeTheme(cat: string): string[] {
   if (cat === 'Punaises de lit') return ARTICLES.filter((x) => x.category === cat || parlePunaises(x)).map((x) => x.slug)
   if (cat === 'Nids de guêpes') return ARTICLES.filter((x) => parleGuepes(x.slug)).map((x) => x.slug)
   if (cat === 'Guêpes et frelons') return ARTICLES.filter((x) => x.category === cat && (!parleGuepes(x.slug) || /frelon/.test(x.slug))).map((x) => x.slug)
+  if (cat === 'Mites') return ARTICLES.filter((x) => x.slug.startsWith('mites-')).map((x) => x.slug)
   return ARTICLES.filter((x) => x.category === cat).map((x) => x.slug)
 }
 function villesTheme(cat: string, article: string) {
@@ -122,6 +126,7 @@ import { PHARES_92, BOULOGNE } from '@/lib/phares-92'
 import { PHARES_94, CRETEIL } from '@/lib/phares-94'
 import { PHARES_FIXES, GRANDES_VILLES, SECTEURS_AISES } from '@/lib/phares-blog'
 import { VILLES_ANTHRENES } from '@/lib/villes-anthrenes'
+import { VILLES_MITES } from '@/lib/villes-mites'
 
 // Maillage blog → pages dératisation par ville (12/11/2026) : sur chaque article rongeurs,
 // les départements et les villes où nos pages sont déjà vues par Google.

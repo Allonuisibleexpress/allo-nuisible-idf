@@ -7,7 +7,7 @@ export type QR = { q: string; a: string }
 // Famille « saisons » d'une page service, d'après son adresse (questions saisonnières ajoutées à la FAQ)
 export const FAMILLE_SAISON: Record<string, keyof typeof SAISONS_FAQ> = {
   'punaises-de-lit': 'punaises', 'cryogenie-punaises-de-lit': 'punaises', deratisation: 'deratisation', 'cafards-blattes': 'cafards',
-  fourmis: 'fourmis', 'guepes-frelons': 'frelons', 'chenilles-processionnaires': 'chenilles', acariens: 'acariens', puces: 'puces', souris: 'souris',
+  fourmis: 'fourmis', 'guepes-frelons': 'frelons', 'chenilles-processionnaires': 'chenilles', acariens: 'acariens', puces: 'puces', mites: 'mites', souris: 'souris',
 }
 
 export const NOMS_FAQ_SERVICES: Record<string, string> = {
@@ -21,6 +21,7 @@ export const NOMS_FAQ_SERVICES: Record<string, string> = {
   'nettoyage-diogene': 'Nettoyage syndrome de Diogène',
   'pigeons': 'Pigeons',
   'puces': 'Puces',
+  'mites': 'Mites',
   'punaises-de-lit': 'Punaises de lit',
   'souris': 'Souris',
   'traitements-sans-produit-chimique': 'Traitements sans produit chimique',
@@ -126,6 +127,13 @@ export const FAQ_SERVICES: Record<string, QR[]> = {
     { q: 'Les souris sont-elles dangereuses pour la santé ?', a: 'Elles salissent les aliments et les surfaces avec leur urine et leurs crottes, et peuvent transmettre des maladies comme la salmonellose. Elles rongent aussi les câbles électriques. C’est pourquoi on ne laisse pas une infestation s’installer, même avec une seule souris vue.' },
     { q: 'Faut-il quitter le logement pendant le traitement ?', a: 'Non. Les postes d’appâtage sont fermés à clé et les pièges posés hors de portée des enfants et des animaux : vous restez chez vous. Le technicien vous indique où ils se trouvent et comment les surveiller jusqu’au contrôle.' },
     { q: 'Combien coûte un traitement contre les souris ?', a: 'À partir de 120 € TTC pour un appartement, avec le rebouchage des passages et la garantie 1 an. Pour une maison, un commerce ou une copropriété, le prix est sur devis, gratuit. Détail sur notre page [prix d’une dératisation](/tarifs/deratisation).' },
+  ],
+  'mites': [
+    { q: 'Quelles mites traitez-vous ?', a: 'Les deux : la mite alimentaire, qui vit dans la farine, les céréales et les fruits secs, et la mite des vêtements, dont les larves mangent la laine, la soie, la fourrure et les plumes. Une photo suffit pour savoir laquelle vous avez.' },
+    { q: 'Combien coûte un traitement contre les mites ?', a: 'À partir de 120 € TTC pour une pièce, cuisine ou penderie, recherche du foyer comprise. Pour un logement complet ou un professionnel, le prix est fixé sur devis, gratuit.' },
+    { q: 'D’où viennent les mites ?', a: 'La mite alimentaire arrive avec un paquet déjà contaminé. La mite des vêtements vient d’un lainage, d’un tapis ou d’un nid d’oiseau abandonné. Un logement très propre peut être touché.' },
+    { q: 'Mettez-vous du produit dans mes placards à provisions ?', a: 'Jamais sur les denrées. En cuisine, nous privilégions l’aspiration et la vapeur sèche ; si un insecticide est utile, il est appliqué dans les fentes, placards vidés, par un technicien Certibiocide.' },
+    { q: 'Les pièges à mites suffisent-ils ?', a: 'Non. Les pièges à phéromones n’attirent que les mâles d’une seule espèce. Ils servent à surveiller et à vérifier le résultat, pas à supprimer le foyer.' },
   ],
   'puces': [
     { q: 'Comment savoir si j’ai des puces ?', a: 'Piqûres groupées aux chevilles et aux mollets, animal qui se gratte, petits grains noirs dans son pelage qui laissent une trace rouge sur un papier humide : ce sont des excréments de puces.' },

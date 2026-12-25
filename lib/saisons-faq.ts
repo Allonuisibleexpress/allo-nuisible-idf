@@ -57,6 +57,12 @@ export const SAISONS_FAQ: Record<FamilleVille, { q: string; a: string }[]> = {
     { q: 'Y a-t-il une saison pour faire un nettoyage Diogène ?', a: 'Non, nous intervenons toute l’année. En été, la chaleur aggrave les odeurs et l’activité des insectes ; en hiver, les rongeurs cherchent l’abri des logements encombrés. Mieux vaut ne pas attendre.' },
     { q: 'Les nuisibles sont-ils plus actifs en été dans un logement encombré ?', a: 'Les insectes comme les cafards et les mouches se développent plus vite avec la chaleur. Les rats et les souris, eux, sont présents toute l’année.' },
   ],
+  // 25/12/2026 : mites alimentaires et mites des vêtements
+  mites: [
+    { q: 'Y a-t-il une saison des mites ?', a: 'Dehors, la belle saison leur est favorable. Dans un logement chauffé, la mite alimentaire peut se reproduire tout l’hiver, car la température du papillon (environ 20 °C) y est atteinte toute l’année.' },
+    { q: 'Pourquoi découvre-t-on des pulls troués à l’automne ?', a: 'Parce qu’on ressort les lainages rangés au printemps : les larves de la mite des vêtements ont eu tout l’été pour les manger, au calme et dans le noir.' },
+    { q: 'Quand ranger ses lainages pour éviter les mites ?', a: 'Au printemps, mais seulement après les avoir lavés ou fait nettoyer, dans des housses ou des boîtes hermétiques. Les traces de transpiration attirent les larves.' },
+  ],
   // 12/12/2026 : pages « nid de guêpes + ville »
   guepes: [
     { q: 'À quelle saison trouve-t-on des nids de guêpes ?', a: 'Une reine seule fonde le nid au printemps, en avril ou en mai. Il grossit tout l’été et atteint sa taille maximale en fin d’été, quand les guêpes deviennent les plus agressives. La colonie meurt à l’automne et le nid vide n’est jamais réutilisé.' },

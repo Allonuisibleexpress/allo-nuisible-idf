@@ -95,6 +95,10 @@ const TEXTES: Record<Exclude<ServiceLocal, 'guepes'>, Texte> = {
       ],
     ],
   },
+  mites: {
+    nuisible: 'mites',
+    points: () => [LOCATAIRE, ['Des mites dans un logement privé ne relèvent pas de la mairie : voyez votre propriétaire ou votre syndic.']],
+  },
   anthrenes: {
     nuisible: 'anthrènes',
     points: (a) => [

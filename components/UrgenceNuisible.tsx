@@ -6,7 +6,7 @@
 import { Siren, ShieldCheck, Clock, SprayCan } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 
-export type FamilleUrgence = 'punaises' | 'cafards' | 'souris' | 'frelons' | 'fourmis' | 'puces' | 'acariens' | 'anthrenes' | 'chenilles'
+export type FamilleUrgence = 'punaises' | 'cafards' | 'souris' | 'frelons' | 'fourmis' | 'puces' | 'mites' | 'acariens' | 'anthrenes' | 'chenilles'
 
 type F = {
   nuisible: string // « les punaises de lit »
@@ -80,6 +80,15 @@ const FAMILLES: Record<FamilleUrgence, F> = {
     situations: 'Des piqûres aux chevilles après un emménagement, des puces au retour de vacances, un chien ou un chat infesté',
     plus: 'Environ **95 %** des puces vivent dans le logement (œufs, larves, cocons) : traiter l’animal seul ne suffit pas.',
   },
+  mites: {
+    nuisible: 'les mites', court: 'mites', urgenceMot: 'urgence mites', societe: 'société de désinsectisation',
+    extTitre: 'exterminateur certifié', socTitre: 'société de désinsectisation',
+    exterminateur: 'exterminateur de mites', traitement: 'traitement anti-mites', elimination: 'élimination des larves, des œufs et des cocons',
+    methode: 'recherche du foyer, aspiration, puis vapeur sèche, froid ou insecticide ciblé dans les fentes selon l’espèce', delai: 'rapidement, 7j/7',
+    prix: '120 €', garantie: '1 an', tarifs: '/tarifs/mites', service: '/services/mites',
+    situations: 'Des larves dans les paquets de céréales, des papillons qui reviennent après un grand tri, des manteaux et des tapis troués',
+    plus: 'Les papillons ne font aucun dégât : ce sont les **larves** qui mangent. Tant que leur **foyer** reste en place, de nouveaux papillons sortent.',
+  },
   acariens: {
     nuisible: 'les acariens', court: 'acariens', urgenceMot: 'intervention rapide contre les acariens', societe: 'société de désinsectisation',
     extTitre: 'spécialiste certifié', socTitre: 'société de désinsectisation',
@@ -115,7 +124,7 @@ const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(25
 
 export const familleDepuisBase = (base: string): FamilleUrgence | null => ({
   '/punaises-de-lit': 'punaises', '/cafards': 'cafards', '/souris': 'souris', '/destruction-nid-frelon': 'frelons', '/destruction-nid-guepes': 'frelons', '/fourmis': 'fourmis',
-  '/puces': 'puces', '/acariens': 'acariens', '/anthrenes': 'anthrenes', '/chenilles-processionnaires': 'chenilles',
+  '/puces': 'puces', '/mites': 'mites', '/acariens': 'acariens', '/anthrenes': 'anthrenes', '/chenilles-processionnaires': 'chenilles',
 } as Record<string, FamilleUrgence>)[base] ?? null
 
 export default function UrgenceNuisible({ famille, slug, a, cp, variante }: { famille: FamilleUrgence; slug: string; a: string; cp?: string; variante?: number }) {

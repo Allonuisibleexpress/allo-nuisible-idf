@@ -1,0 +1,85 @@
+// Page prix /tarifs/mites (25/12/2026) : dès 120 € TTC (confirmé par le gérant), le reste sur devis.
+import type { PagePrix } from './types'
+
+export const PRIX_MITES: PagePrix = {
+  slug: 'mites',
+  nom: 'mites',
+  titreSeo: 'Prix traitement mites 2027 : dès 120 € TTC',
+  description: 'Combien coûte un traitement contre les mites en Île-de-France en 2027 ? Cuisine ou penderie dès 120 € TTC, logement complet sur devis, sans majoration.',
+  h1: 'Prix 2027 d’un traitement contre les mites',
+  prixDes: '120 €',
+  garantie: '1 an',
+  service: '/services/mites',
+  famille: 'mites',
+  intro: [
+    'Un traitement contre les mites coûte **dès 120 € TTC** chez Allo Nuisible IDF pour une pièce, cuisine ou penderie : identification de l’espèce, **recherche du foyer** et traitement compris. Pour un logement complet, des combles, une boutique ou une réserve de restaurant, le prix est donné **sur devis gratuit**.',
+    'Le mot « mites » recouvre deux insectes. La **mite alimentaire** vit dans les provisions, la **mite des vêtements** dans la laine et les tapis. Le prix de départ est le même ; ce qui le fait évoluer, c’est le temps nécessaire pour trouver la source et le nombre d’endroits à traiter.',
+  ],
+  enBref: [
+    { q: 'Combien coûte un traitement contre les mites ?', r: 'Dès 120 € TTC pour une pièce, cuisine ou penderie. Logement complet : sur devis gratuit.' },
+    { q: 'Le prix est-il le même pour les deux mites ?', r: 'Oui, dès 120 € TTC pour la mite alimentaire comme pour la mite des vêtements.' },
+    { q: 'La recherche du foyer est-elle comprise ?', r: 'Oui : c’est la base du traitement, pour les deux espèces.' },
+    { q: 'Est-ce plus cher le soir ou le week-end ?', r: 'Non, aucune majoration la nuit, le week-end ni les jours fériés.' },
+    { q: 'Y a-t-il une garantie ?', r: 'Oui, 1 an.' },
+  ],
+  grille: [
+    { situation: 'Une pièce : cuisine ou penderie', prix: 'dès 120 €', inclus: 'Identification, recherche du foyer, traitement, garantie 1 an' },
+    { situation: 'Logement complet', prix: 'sur devis', inclus: 'Cuisine, dressings, tapis, combles, cave' },
+    { situation: 'Restaurant, épicerie, réserve', prix: 'sur devis', inclus: 'Contrôle des lots, traitement des fentes, pièges de suivi, attestation' },
+    { situation: 'Hôtel, boutique, atelier', prix: 'sur devis', inclus: 'Moquettes, réserves de textiles, hors heures d’ouverture' },
+  ],
+  inclus: ['L’**identification** de l’insecte sur photo, avant le déplacement.', 'La **recherche du foyer** : paquets, étagères, tapis, penderies.', 'Le **traitement** : aspiration, puis vapeur sèche ou insecticide ciblé dans les fentes.', 'Les **consignes** de tri, de lavage et de rangement.', 'La **garantie 1 an**.'],
+  nonInclus: ['Le **remplacement** des denrées ou des vêtements abîmés.', 'Le **nettoyage à sec** et la réparation des textiles.', 'Le **retrait d’un nid d’oiseau** dans une toiture difficile d’accès : sur devis.'],
+  facteurs: [
+    { t: '1. Le nombre de pièces', x: 'Une cuisine seule reste au prix de départ. Des papillons dans la cuisine, le garage et la cave demandent un devis.' },
+    { t: '2. La facilité à trouver le foyer', x: 'Un paquet de farine infesté se repère vite ; un tapis roulé ou un nid sous les tuiles prend plus de temps.' },
+    { t: '3. Les textiles à protéger', x: 'Fourrures, tapis anciens et laines fines imposent le froid ou une vapeur maîtrisée plutôt qu’un traitement rapide.' },
+    { t: '4. L’usage du lieu', x: 'Une réserve alimentaire se traite denrées isolées, avec un suivi par pièges et une attestation.' },
+  ],
+  methodes: {
+    titre: 'Vapeur, froid, insecticide : ce que chaque méthode change au prix',
+    intro: 'La méthode n’est pas une option que l’on choisit au tarif : elle découle de l’espèce et du support.',
+    lignes: [
+      { methode: 'Aspiration et vapeur sèche', quand: 'Étagères, plinthes, tapis solides', prix: 'dès 120 €' },
+      { methode: 'Insecticide ciblé dans les fentes', quand: 'Larves dispersées, moquettes', prix: 'dès 120 €' },
+      { methode: 'Froid', quand: 'Laine fine, soie, fourrure', prix: 'sur devis' },
+      { methode: 'Pièges de suivi', quand: 'Réserves et commerces', prix: 'sur devis' },
+    ],
+    apres: ['Le détail des méthodes est sur notre page [traitement contre les mites](/services/mites).'],
+  },
+  exemples: [
+    { t: 'Exemple type : papillons dans une cuisine d’appartement', x: 'Un foyer dans les provisions, une pièce à traiter : **dès 120 €**.' },
+    { t: 'Exemple type : manteaux troués dans une penderie', x: 'Penderie et tapis de la chambre, même pièce : **dès 120 €**.' },
+    { t: 'Exemple type : maison avec tapis, combles et nid sous le toit', x: 'Plusieurs zones et un accès en hauteur : **sur devis**.' },
+    { t: 'Exemple type : réserve d’une épicerie', x: 'Lots à isoler, fentes à traiter, pièges à relever : **sur devis**.' },
+  ],
+  soiMeme: ['Trier, jeter ce qui est infesté, aspirer et ranger en bocaux : ces gestes sont utiles avant notre passage et indispensables après.', 'Ce qui coûte cher, c’est de recommencer. Une bombe insecticide vaporisée dans un placard tue des papillons, pas les larves du paquet ni les cocons du plafond, et elle n’a rien à faire près des aliments.'],
+  economiser: [
+    { t: 'Envoyer une bonne photo', x: 'Ailes visibles, insecte posé : l’espèce est connue tout de suite et le devis est juste dès le départ.' },
+    { t: 'Appeler tôt', x: 'La mite alimentaire peut boucler son cycle en 25 jours (université du Kentucky). Une pièce touchée coûte moins qu’un logement entier.' },
+    { t: 'Prévenir les voisins', x: 'Dans un immeuble, traiter le même jour les cuisines concernées évite un second dérangement.' },
+  ],
+  quiPaie: ['Des mites venues avec les courses ou installées dans vos lainages sont en général **à la charge de l’occupant**.', 'Si elles étaient présentes à l’entrée dans les lieux, écrivez au **propriétaire** avec des photos datées : un logement décent ne doit pas être envahi par des animaux nuisibles. Voir [qui paie en location et en copropriété](/blog/nuisibles-location-copropriete-qui-paie).'],
+  deroule: [
+    { t: 'Photo', x: 'Nous identifions la mite et vous donnons le prix.' },
+    { t: 'Inspection', x: 'Le foyer est cherché pièce par pièce.' },
+    { t: 'Traitement', x: 'Aspiration, puis vapeur sèche, froid ou insecticide ciblé.' },
+    { t: 'Suivi', x: 'Pièges de contrôle et garantie 1 an.' },
+  ],
+  pieges: ['Un prix annoncé sans demander **quelle mite** : cuisine et penderie ne se traitent pas pareil.', 'Une pulvérisation proposée **sur les vêtements ou près des denrées**.', 'Des pièges à phéromones vendus comme un **traitement** : ils ne capturent que des mâles.', 'Un supplément découvert à la fin pour le soir ou le dimanche.'],
+  faq: [
+    { q: 'Quel est le prix d’un traitement contre les mites alimentaires ?', a: 'Dès 120 € TTC pour une cuisine, recherche du foyer et garantie d’un an comprises. Plusieurs pièces ou un local professionnel : sur devis gratuit.' },
+    { q: 'Quel est le prix d’un traitement contre les mites des vêtements ?', a: 'Dès 120 € TTC pour une pièce avec penderie. Des tapis anciens, plusieurs dressings ou des combles passent sur devis.' },
+    { q: 'Le devis est-il gratuit ?', a: 'Oui. Une photo sur WhatsApp ou un appel suffit pour connaître le prix avant tout déplacement.' },
+    { q: 'Faut-il payer un second passage ?', a: 'Si des larves neuves apparaissent dans l’année, la garantie joue : nous revenons vérifier et traiter de nouveau si besoin, sans supplément.' },
+    { q: 'Le prix comprend-il le traitement de mes vêtements ?', a: 'Il comprend l’inspection des textiles et les consignes (lavage, froid, nettoyage à sec). Le nettoyage à sec lui-même se règle chez votre teinturier.' },
+    { q: 'Est-ce plus cher la nuit, le week-end ou un jour férié ?', a: 'Non, aucune majoration.' },
+    { q: 'Le prix est-il le même à Paris et en banlieue ?', a: 'Oui : dès 120 € TTC à Paris et dans les sept autres départements d’Île-de-France.' },
+    { q: 'Fournissez-vous une attestation ?', a: 'Oui, pour un bailleur, un syndic ou un contrôle d’hygiène, avec l’espèce identifiée et les zones traitées.' },
+  ],
+  guides: [
+    { href: '/blog/mites-alimentaires-ou-mites-des-vetements-difference', label: 'Les 7 différences entre les deux mites' },
+    { href: '/blog/mites-alimentaires-cuisine', label: 'Mites alimentaires dans la cuisine' },
+    { href: '/blog/mites-vetements-origine-traitement-prevention', label: 'Mites des vêtements : origine et prévention' },
+  ],
+}

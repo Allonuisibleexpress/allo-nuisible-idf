@@ -76,6 +76,7 @@ const SERVICES = `## Services et prix (TTC, à partir de)
 - [Destruction de nid de guêpes et de frelons](${U}/services/guepes-frelons) : dès 89 € (perche dès 149 €, toiture ou cheminée dès 199 €, nacelle sur devis). Perche jusqu'à 23 m. Intervention sous 1 heure. Garantie 3 mois.
 - [Fourmis](${U}/services/fourmis) : dès 120 €, gel appât rapporté à la reine, résultat sous 48 heures. [Les espèces de fourmis](${U}/fourmis).
 - [Puces](${U}/services/puces) : dès 120 €, traitement de tout le logement en lien avec le vétérinaire.
+- [Mites](${U}/services/mites) : dès 120 €, mites alimentaires (cuisine) et mites des vêtements (penderies, tapis), recherche du foyer, vapeur sèche, froid ou insecticide ciblé. Garantie 1 an.
 - [Acariens](${U}/services/acariens) : dès 120 €.
 - [Anthrènes](${U}/services/anthrenes) : dès 120 €.
 - [Chenilles processionnaires](${U}/services/chenilles-processionnaires) : dès 89 € (nid en hauteur dès 149 €).
@@ -91,6 +92,7 @@ const SERVICES = `## Services et prix (TTC, à partir de)
 - [Prix 2027 chenilles processionnaires : dès 89 €](${U}/tarifs/chenilles-processionnaires)
 - [Prix 2027 dépigeonnage : dès 150 €](${U}/tarifs/pigeons)
 - [Prix 2027 puces : dès 120 €](${U}/tarifs/puces)
+- [Prix 2027 mites : dès 120 €](${U}/tarifs/mites)
 - [Prix 2027 acariens : dès 120 €](${U}/tarifs/acariens)
 - [Prix 2027 anthrènes : dès 120 €](${U}/tarifs/anthrenes)
 - [Prix 2027 désinfection : dès 150 €](${U}/tarifs/desinfection)
@@ -117,7 +119,7 @@ function faqTxt() {
 
 const NOMS: Record<string, string> = {
   '/deratisation': 'Dératisation', '/punaises-de-lit': 'Punaises de lit', '/souris': 'Souris', '/cafards': 'Cafards',
-  '/fourmis': 'Fourmis', '/puces': 'Puces', '/acariens': 'Acariens', '/anthrenes': 'Anthrènes',
+  '/fourmis': 'Fourmis', '/puces': 'Puces', '/mites': 'Mites', '/acariens': 'Acariens', '/anthrenes': 'Anthrènes',
   '/chenilles-processionnaires': 'Chenilles processionnaires', '/destruction-nid-frelon': 'Nid de guêpes et de frelons',
   '/nettoyage-diogene': 'Nettoyage syndrome de Diogène', '/destruction-nid-guepes': 'Nid de guêpes',
 }

@@ -29,7 +29,7 @@ const DEP_PAGES = ['75', '94', '92', '93', '91', '78', '77', '95']
 // Articles du blog proposés sur une page ville : uniquement ceux qui parlent du même nuisible
 export const THEME_BLOG: Record<string, string[]> = {
   '/deratisation': ['Rongeurs'], '/souris': ['Rongeurs'], '/punaises-de-lit': ['Punaises de lit'], '/cafards': ['Cafards'],
-  '/fourmis': ['Fourmis'], '/puces': ['Puces'], '/acariens': ['Acariens'], '/chenilles-processionnaires': ['Chenilles processionnaires'],
+  '/fourmis': ['Fourmis'], '/puces': ['Puces'], '/mites': ['Insectes'], '/acariens': ['Acariens'], '/chenilles-processionnaires': ['Chenilles processionnaires'],
   '/destruction-nid-frelon': ['Guêpes et frelons'], '/destruction-nid-guepes': ['Guêpes et frelons'], '/anthrenes': ['Insectes'], '/nettoyage-diogene': ['Conseils'],
 }
 
@@ -41,7 +41,8 @@ export default function MaillageVille({ basePath, mot, code, slug, a, depLien = 
   const dep = DEPS[code]
   const pageDep = dep && depLien && BASES_DEP.includes(basePath) && DEP_PAGES.includes(code) ? `${basePath}/${dep.slug}` : null
   const theme = THEME_BLOG[basePath]
-  const articles = ARTICLES.filter((x) => (theme ?? []).includes(x.category)).sort((x, y) => x.slug.localeCompare(y.slug))
+  // Mites : seulement les articles sur les mites, la rubrique « Insectes » est trop large (25/12/2026)
+  const articles = ARTICLES.filter((x) => (theme ?? []).includes(x.category) && (basePath !== '/mites' || x.slug.startsWith('mites'))).sort((x, y) => x.slug.localeCompare(y.slug))
   const n = Math.min(6, articles.length)
   const d = articles.length ? h(slug) % articles.length : 0
   const choix = [...articles.slice(d), ...articles.slice(0, d)].slice(0, n)

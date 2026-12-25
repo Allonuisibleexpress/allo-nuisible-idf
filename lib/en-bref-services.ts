@@ -79,6 +79,13 @@ export const EN_BREF_SERVICES: Record<string, QR[]> = {
     { q: 'Comment les reconnaître ?', r: 'Larves velues sous les tapis, pulls troués, petits insectes ronds près des fenêtres.' },
     { q: 'Comment les traitez-vous ?', r: 'Nous trouvons le foyer, puis traitons avec ou sans insecticide selon votre choix.' },
   ],
+  mites: [
+    { q: 'Qui appeler pour des mites à Paris et en Île-de-France ?', r: 'Allo Nuisible IDF, société de désinsectisation basée à Saint-Maurice (94), avec des techniciens certifiés Certibiocide. Nous traitons les mites alimentaires et les mites des vêtements.' },
+    { q: 'En combien de temps intervenez-vous ?', r: 'Rapidement, 7j/7, week-end compris. Réponse en 5 minutes par téléphone ou sur WhatsApp.' },
+    { q: 'Combien coûte un traitement contre les mites ?', r: 'Dès 120 € TTC pour une pièce, cuisine ou penderie, garantie 1 an. Logement complet : sur devis gratuit.' },
+    { q: 'Pourquoi les mites reviennent-elles après un tri ?', r: 'Parce qu’un foyer reste en place : paquet oublié, croquettes, tapis, nid d’oiseau, ou cocons dans les trous d’étagère.' },
+    { q: 'Peut-on traiter sans insecticide ?', r: 'Oui, par aspiration, vapeur sèche et froid quand le foyer est délimité. L’insecticide ciblé sert si les larves sont dispersées.' },
+  ],
   puces: [
     { q: 'Qui appeler pour des puces dans un logement en Île-de-France ?', r: 'Allo Nuisible IDF, société de désinsectisation basée à Saint-Maurice (94), avec des techniciens certifiés Certibiocide, à Paris et dans toute l’Île-de-France.' },
     { q: 'En combien de temps intervenez-vous ?', r: 'Rapidement, 7j/7, week-end compris. Réponse en 5 minutes par téléphone ou sur WhatsApp.' },

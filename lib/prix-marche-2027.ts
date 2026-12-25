@@ -62,6 +62,13 @@ export const MARCHE_2027: LigneMarche[] = [
     inclus: 'Une pièce, recherche du foyer et traitement des textiles, garantie 1 an',
     pourquoi: 'Les prix publiés ne distinguent pas les anthrènes : la comparaison porte sur le traitement des mites des textiles, l’insecte le plus proche. Notre prix de départ, pour une pièce, est sous cette moyenne. Plusieurs pièces, des tapis, des dressings ou des combles passent sur devis gratuit.',
   },
+  // 25/12/2026 : mêmes prix relevés que la ligne « anthrènes », qui portait déjà sur le traitement des mites des textiles
+  {
+    slug: 'mites', nuisible: 'Mites (alimentaires et des vêtements)', pour: 'les mites', notre: 120, prix: [99, 180, 200],
+    compare: 'traitement des mites des textiles',
+    inclus: 'Une pièce, cuisine ou penderie, recherche du foyer, garantie 1 an',
+    pourquoi: 'Notre prix de départ est sous la moyenne relevée pour les mites des textiles. Il couvre une pièce, cuisine ou penderie, recherche du foyer comprise. Un logement complet, des combles ou un local professionnel passent sur devis gratuit.',
+  },
   {
     slug: 'desinfection', nuisible: 'Désinfection', pour: 'une désinfection', notre: 150, prix: [],
     inclus: 'Studio ou T1, attestation fournie',

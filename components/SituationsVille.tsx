@@ -79,6 +79,14 @@ const SITUATIONS: Record<Exclude<FamilleVille, 'guepes'>, { titre: (a: string) =
       { t: (a) => `Procession au sol ${a}`, x: 'Une file de chenilles qui traverse le jardin : ne la touchez pas et éloignez enfants et animaux.' },
     ],
   },
+  // 25/12/2026 : secours uniquement, chaque page mites a son texte écrit pour la ville
+  mites: {
+    titre: (a) => `Mites ${a} : les situations types`,
+    liste: [
+      { t: (a) => `Papillons dans la cuisine ${a}`, x: 'Le foyer est dans un aliment : farine, céréales, fruits secs, croquettes.', lien: { href: '/blog/mites-alimentaires-cuisine', label: 'D’où viennent les mites alimentaires' } },
+      { t: (a) => `Lainages troués ${a}`, x: 'Ce sont les larves de la mite des vêtements : penderie, tapis ou nid d’oiseau.', lien: { href: '/blog/mites-vetements-origine-traitement-prevention', label: 'Mites des vêtements' } },
+    ],
+  },
   puces: {
     titre: (a) => `Puces ${a} : les situations les plus courantes`,
     liste: [

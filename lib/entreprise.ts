@@ -20,6 +20,7 @@ const CATALOGUE: { nom: string; service: string; tarif: string; prix: number }[]
   { nom: 'Destruction de nid de guêpes ou de frelons', service: '/services/guepes-frelons', tarif: '/tarifs/guepes-frelons', prix: 89 },
   { nom: 'Traitement des fourmis', service: '/services/fourmis', tarif: '/tarifs/fourmis', prix: 120 },
   { nom: 'Traitement des puces', service: '/services/puces', tarif: '/tarifs/puces', prix: 120 },
+  { nom: 'Traitement des mites (alimentaires et des vêtements)', service: '/services/mites', tarif: '/tarifs/mites', prix: 120 },
   { nom: 'Traitement des acariens', service: '/services/acariens', tarif: '/tarifs/acariens', prix: 120 },
   { nom: 'Traitement des anthrènes', service: '/services/anthrenes', tarif: '/tarifs/anthrenes', prix: 120 },
   { nom: 'Retrait de nids de chenilles processionnaires', service: '/services/chenilles-processionnaires', tarif: '/tarifs/chenilles-processionnaires', prix: 89 },

@@ -1,3 +1,5 @@
+import { VILLES_MITES } from '@/lib/villes-mites'
+import { refonteMites } from '@/lib/refonte-mites'
 import { REFONTE_DERATISATION } from '@/lib/refonte-deratisation'
 import { REFONTE_DERAT_DEP } from '@/lib/refonte-deratisation-departements'
 import { PAGES_PRIX } from '@/lib/prix-nuisibles'
@@ -48,6 +50,7 @@ const MAJ_VILLE: Record<string, (s: string) => string | undefined> = {
   souris: (s) => refonteSouris(s)?.maj ?? CONFIG_SOURIS.maj,
   fourmis: (s) => refonteFourmis(s)?.maj ?? CONFIG_FOURMIS.maj,
   puces: (s) => refontePuces(s)?.maj ?? CONFIG_PUCES.maj,
+  mites: (s) => refonteMites(s)?.maj,
   acariens: () => CONFIG_ACARIENS.maj,
   anthrenes: () => CONFIG_ANTHRENES.maj,
   'chenilles-processionnaires': (s) => refonteChenilles(s)?.maj ?? CONFIG_CHENILLES.maj,
@@ -83,7 +86,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = ['', '/contact', '/faq', '/identifier-nuisible', '/nos-interventions', '/blog', '/tarifs', '/professionnels', '/qui-sommes-nous', '/avis', '/auteur/houssem-hattab', '/mairies-collectivites', '/barometre-des-nuisibles-punaises-de-lit-deratisation-2026', ...PAGES_PRIX.map((p) => `/tarifs/${p.slug}`)]
   const services = [
     'cafards-blattes', 'deratisation', 'desinfection', 'fourmis',
-    'guepes-frelons', 'pigeons', 'punaises-de-lit', 'cryogenie-punaises-de-lit', 'chenilles-processionnaires', 'acariens', 'anthrenes', 'nettoyage-diogene', 'puces', 'souris', 'deratisation-ecologique', 'traitements-sans-produit-chimique',
+    'guepes-frelons', 'pigeons', 'punaises-de-lit', 'cryogenie-punaises-de-lit', 'chenilles-processionnaires', 'acariens', 'anthrenes', 'nettoyage-diogene', 'puces', 'mites', 'souris', 'deratisation-ecologique', 'traitements-sans-produit-chimique',
   ]
   const legacyPosts = ['punaise-colza-invasion-idf-2026']
 
@@ -124,7 +127,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),
-    ...[...VILLES_CAFARDS.map((v) => `/cafards/${v.slug}`), ...VILLES_SOURIS.map((v) => `/souris/${v.slug}`), ...VILLES_FOURMIS.map((v) => `/fourmis/${v.slug}`), '/fourmis', ...VILLES_CHENILLES.map((v) => `/chenilles-processionnaires/${v.slug}`), ...VILLES_ACARIENS.map((v) => `/acariens/${v.slug}`), ...VILLES_ANTHRENES.map((v) => `/anthrenes/${v.slug}`), ...VILLES_GUEPES.map((v) => `/destruction-nid-guepes/${v.slug}`), ...VILLES_PUCES.map((v) => `/puces/${v.slug}`), ...VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)).map((v) => `/destruction-nid-frelon/${v.slug}`), ...VILLES_DIOGENE.map((v) => `/nettoyage-diogene/${v.slug}`)].map((p) => ({
+    ...[...VILLES_CAFARDS.map((v) => `/cafards/${v.slug}`), ...VILLES_SOURIS.map((v) => `/souris/${v.slug}`), ...VILLES_FOURMIS.map((v) => `/fourmis/${v.slug}`), '/fourmis', ...VILLES_CHENILLES.map((v) => `/chenilles-processionnaires/${v.slug}`), ...VILLES_ACARIENS.map((v) => `/acariens/${v.slug}`), ...VILLES_ANTHRENES.map((v) => `/anthrenes/${v.slug}`), ...VILLES_MITES.map((v) => `/mites/${v.slug}`), ...VILLES_GUEPES.map((v) => `/destruction-nid-guepes/${v.slug}`), ...VILLES_PUCES.map((v) => `/puces/${v.slug}`), ...VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)).map((v) => `/destruction-nid-frelon/${v.slug}`), ...VILLES_DIOGENE.map((v) => `/nettoyage-diogene/${v.slug}`)].map((p) => ({
       url: `${BASE}${p}`,
       ...modif(majVille(p)),
       changeFrequency: 'monthly' as const,

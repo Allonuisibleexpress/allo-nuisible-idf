@@ -31,6 +31,13 @@ FAMILLES = {
     'especes': 4,
     'service': '/services/chenilles-processionnaires', 'tarifs': '/tarifs/chenilles-processionnaires',
   },
+  # 25/12/2026 : mites alimentaires et mites des vêtements
+  'mites': {
+    'base': '/mites', 'dossier': 'lib/refonte-mites-villes', 'modele': 'lib/refonte-mites.ts', 'const': 'VILLES_REFONTE_MITES',
+    'societe': 'société de désinsectisation', 'prix': ['120'],
+    'especes': 4,
+    'service': '/services/mites', 'tarifs': '/tarifs/mites',
+  },
 }
 MOTS_INTERDITS = ['naturel', 'non toxique', 'sans danger', 'écolog', ' bio ', 'biologique', 'jour même', 'tenue de ville', 'inoffensi',
   'sans risque', '100 %', 'garanti à vie', 'souvent', 'la plupart', 'nombreu', 'beaucoup', 'fréquent', 'majorit', 'presque toujours',

@@ -6,6 +6,7 @@ import { VILLES_SOURIS } from './villes-souris'
 import { VILLES_CAFARDS } from './villes-cafards'
 import { VILLES_FOURMIS } from './villes-fourmis'
 import { VILLES_PUCES } from './villes-puces'
+import { VILLES_MITES } from './villes-mites'
 import { VILLES_ACARIENS } from './villes-acariens'
 import { VILLES_CHENILLES } from './villes-chenilles'
 import { VILLES_ANTHRENES } from './villes-anthrenes'
@@ -28,6 +29,7 @@ export const VILLES_PAR_SERVICE: Record<string, V[]> = {
   '/cafards': simple(VILLES_CAFARDS as any),
   '/fourmis': simple(VILLES_FOURMIS as any),
   '/puces': simple(VILLES_PUCES as any),
+  '/mites': simple(VILLES_MITES as any),
   '/acariens': simple(VILLES_ACARIENS as any),
   '/chenilles-processionnaires': simple(VILLES_CHENILLES as any),
   '/anthrenes': simple(VILLES_ANTHRENES as any),

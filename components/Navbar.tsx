@@ -22,6 +22,7 @@ const servicePages: Record<string, string> = {
   'Acariens':          '/services/acariens',
   'Anthrènes':         '/services/anthrenes',
   'Puces':             '/services/puces',
+  'Mites':             '/services/mites',
 }
 
 const services = [
@@ -40,6 +41,7 @@ const services = [
   'Acariens',
   'Anthrènes',
   'Puces',
+  'Mites',
 ]
 
 /* Onglet « Écologique » (13/11/2026, demandé par l'utilisateur) : page centrale des traitements sans biocide */

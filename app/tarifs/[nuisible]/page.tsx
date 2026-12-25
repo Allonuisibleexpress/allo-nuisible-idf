@@ -279,8 +279,8 @@ export default function PagePrixNuisible({ params }: { params: { nuisible: strin
         </section>
 
         {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés) ; dératisation : déjà couverte */}
-        {(({ 'punaises-de-lit': 'punaises', cafards: 'cafards', puces: 'puces', fourmis: 'fourmis', acariens: 'acariens', anthrenes: 'anthrenes', 'chenilles-processionnaires': 'chenilles', 'guepes-frelons': 'frelons' }) as Record<string, FamilleUrgence>)[p.slug] && (
-          <UrgenceNuisible famille={(({ 'punaises-de-lit': 'punaises', cafards: 'cafards', puces: 'puces', fourmis: 'fourmis', acariens: 'acariens', anthrenes: 'anthrenes', 'chenilles-processionnaires': 'chenilles', 'guepes-frelons': 'frelons' }) as Record<string, FamilleUrgence>)[p.slug]} slug={`tarifs-${p.slug}`} a="en Île-de-France" variante={2} />
+        {(({ 'punaises-de-lit': 'punaises', cafards: 'cafards', puces: 'puces', mites: 'mites', fourmis: 'fourmis', acariens: 'acariens', anthrenes: 'anthrenes', 'chenilles-processionnaires': 'chenilles', 'guepes-frelons': 'frelons' }) as Record<string, FamilleUrgence>)[p.slug] && (
+          <UrgenceNuisible famille={(({ 'punaises-de-lit': 'punaises', cafards: 'cafards', puces: 'puces', mites: 'mites', fourmis: 'fourmis', acariens: 'acariens', anthrenes: 'anthrenes', 'chenilles-processionnaires': 'chenilles', 'guepes-frelons': 'frelons' }) as Record<string, FamilleUrgence>)[p.slug]} slug={`tarifs-${p.slug}`} a="en Île-de-France" variante={2} />
         )}
         {/* Nos engagements prix */}
         <section className="px-4 py-14" style={{ background: '#0d0d0d' }}>
