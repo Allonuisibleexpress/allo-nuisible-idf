@@ -19,7 +19,7 @@ export type Block =
   | { t: 'ol'; items: string[] }
   | { t: 'callout'; tone: 'warn' | 'ok' | 'info'; title: string; x: string }
   | { t: 'table'; head: string[]; rows: string[][] }
-  | { t: 'img'; src: string; alt: string; legende: string; credit: string; licence: string; page: string } // photo libre (Wikimedia), crédit affiché
+  | { t: 'img'; src: string; alt: string; legende: string; credit: string; licence?: string; page?: string } // photo libre (page source) ou photo de chantier (sans page)
   | { t: 'cycle' } // infographie du cycle de vie de la punaise de lit (components/CyclePunaises)
   | { t: 'quiz' } // test « Quel animal est chez moi ? » (components/blog/IdentifierRongeur)
   | { t: 'crottes' } // échelle des crottes avec pièce de 1 € (components/blog/EchelleCrottes)
