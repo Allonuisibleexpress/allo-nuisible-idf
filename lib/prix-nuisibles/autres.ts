@@ -46,7 +46,7 @@ export const PRIX_PIGEONS: PagePrix = {
   ],
   methodes: {
     titre: 'Pics, filets, fils : les solutions et leur prix',
-    intro: 'Toutes nos solutions sont des barrières physiques : elles ne blessent pas les oiseaux et ne demandent aucun produit.',
+    intro: 'Toutes nos solutions sont des barrières physiques : elles éloignent les oiseaux sans les tuer et ne demandent aucun produit.',
     lignes: [
       { methode: 'Pics inox', quand: 'Rebords, appuis de fenêtre, corniches', prix: 'dès 150 €' },
       { methode: 'Filet anti-pigeons', quand: 'Balcon, loggia, cour, terrasse', prix: 'dès 150 €' },
@@ -88,7 +88,7 @@ export const PRIX_PIGEONS: PagePrix = {
   ],
   faq: [
     { q: 'Quel est le prix d’un filet anti-pigeons pour un balcon ?', a: 'Dès 150 € TTC, pose comprise, pour un balcon standard. Une terrasse est sur devis.' },
-    { q: 'Les pics blessent-ils les pigeons ?', a: 'Non, ils les empêchent seulement de se poser.' },
+    { q: 'Les pics blessent-ils les pigeons ?', a: 'Bien fixés et entretenus, ils les empêchent seulement de se poser. Des pics tordus ou mal posés peuvent blesser : il faut les contrôler.' },
     { q: 'Faut-il l’accord de la copropriété ?', a: 'Pour un filet visible en façade, le règlement de copropriété peut l’exiger : renseignez-vous auprès du syndic.' },
     { q: 'Est-ce plus cher le week-end ?', a: 'Non, aucune majoration.' },
   ],

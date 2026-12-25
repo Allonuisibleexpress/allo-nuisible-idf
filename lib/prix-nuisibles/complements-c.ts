@@ -59,7 +59,7 @@ export const COMPLEMENTS_C: Record<string, C> = {
   desinfection: [
     { titre: 'Dans quels cas faut-il une désinfection ?', paras: [
       'Une désinfection professionnelle se justifie quand le nettoyage habituel ne suffit plus à rendre un lieu sain. C’est le cas après une infestation importante de rongeurs, dont les déjections et l’urine peuvent porter des germes ; après un dégât des eaux qui a laissé des moisissures ; dans un logement très encombré ou insalubre ; après un décès découvert tardivement ; ou dans un local professionnel soumis à des obligations d’hygiène.',
-      'Dans tous ces cas, il s’agit d’abord de retirer ce qui est souillé, puis de nettoyer, et seulement ensuite de désinfecter les surfaces et l’air. Une désinfection appliquée sur des déchets ou de la saleté n’a pas d’effet durable : c’est pourquoi le prix dépend tant de l’état des lieux.',
+      'Dans tous ces cas, il s’agit d’abord de retirer ce qui est souillé, puis de nettoyer, et seulement ensuite de désinfecter les surfaces. Une désinfection appliquée sur des déchets ou de la saleté n’a pas d’effet durable : c’est pourquoi le prix dépend tant de l’état des lieux.',
     ] },
     { titre: 'Le logement très encombré : un chantier en plusieurs étapes', paras: [
       'À Maisons-Alfort, une mairie nous a confié un logement envahi par les déchets et par les rats. Le chantier s’est fait dans l’ordre : **dératisation** d’abord, pour ne pas disperser les rongeurs ; puis **débarras** et évacuation ; puis **nettoyage** ; puis **désinfection** des surfaces. Le récit complet, photos et vidéos à l’appui, est sur notre blog.',
@@ -70,7 +70,7 @@ export const COMPLEMENTS_C: Record<string, C> = {
       'Demandez toujours ce document : une désinfection sans attestation ne vous sera d’aucune aide si l’on vous demande de prouver que le logement ou le local a été traité.',
     ] },
     { titre: 'Les produits utilisés, et les précautions', paras: [
-      'La désinfection se fait avec des **produits biocides professionnels**, appliqués par pulvérisation sur les surfaces ou par nébulisation dans l’air, par un technicien équipé et certifié. Ce sont des produits actifs, qui demandent des précautions : les occupants et les animaux doivent quitter les lieux pendant l’intervention et pendant le temps indiqué par le technicien, puis aérer avant de revenir.',
+      'La désinfection se fait avec des **produits biocides professionnels**, appliqués par pulvérisation sur les surfaces ou par nébulisation dans la pièce vide, par un technicien équipé et certifié. Ce sont des produits actifs, qui demandent des précautions : les occupants et les animaux doivent quitter les lieux pendant l’intervention et pendant le temps indiqué par le technicien, puis aérer avant de revenir.',
       'Nous ne qualifions jamais un biocide de « naturel » ni de « sans danger » : la réglementation l’interdit, et c’est une question d’honnêteté. Le technicien vous explique les consignes adaptées au produit utilisé.',
     ] },
     { titre: 'Désinfection après une infestation de nuisibles', paras: [

@@ -111,7 +111,7 @@ export const FAQ_SERVICES: Record<string, QR[]> = {
     { q: 'Intervenez-vous dans toute l’Île-de-France ?', a: 'Oui, depuis notre base de Saint-Maurice (94), à Paris et dans les huit départements, 7j/7.' },
   ],
   'pigeons': [
-    { q: 'Les pics anti-pigeons font-ils mal aux oiseaux ?', a: 'Non. Les pics empêchent physiquement les pigeons de se poser sans les blesser. Ils ne constituent pas de piège et n\'infligent aucune douleur. C\'est une méthode 100% humaine et légale.' },
+    { q: 'Les pics anti-pigeons font-ils mal aux oiseaux ?', a: 'Ils sont conçus pour empêcher les pigeons de se poser, pas pour les piquer. Tout dépend de la pose : des pics tordus, mal fixés ou encombrés de fientes peuvent blesser un oiseau. Nous les fixons solidement et nous conseillons un contrôle régulier.' },
     { q: 'Les fientes de pigeons sont-elles dangereuses ?', a: 'Oui. Les fientes de pigeon peuvent transmettre la salmonellose, la psittacose et des champignons pathogènes (Cryptococcus, Histoplasma). Elles sont aussi très corrosives pour les façades, toitures et véhicules.' },
     { q: 'Faut-il une autorisation pour installer un filet ?', a: 'En copropriété, une autorisation du syndic et du conseil syndical est généralement nécessaire. Nous pouvons vous fournir un dossier technique pour faciliter cette démarche.' },
     { q: 'Les dispositifs résistent-ils aux intempéries ?', a: 'Oui. Nos pics sont en acier inoxydable galvanisé résistant aux UV, à la pluie et au gel. Les filets sont en polypropylène traité anti-UV avec une durée de vie de 10 à 15 ans.' },

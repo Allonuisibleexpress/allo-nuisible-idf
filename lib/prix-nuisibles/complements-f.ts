@@ -71,7 +71,7 @@ export const COMPLEMENTS_F: Record<string, C> = {
   ],
   desinfection: [
     { titre: 'Les étapes d’une désinfection réussie', paras: [
-      '**Évaluer** : le technicien regarde l’état des lieux, la surface et la cause de la contamination. **Préparer** : débarras et nettoyage si nécessaire, pour que les surfaces soient accessibles et propres. **Désinfecter** : pulvérisation sur les surfaces, nébulisation dans l’air quand c’est utile. **Laisser agir et aérer** : les occupants reviennent après le délai indiqué. **Attester** : remise de l’attestation.',
+      '**Évaluer** : le technicien regarde l’état des lieux, la surface et la cause de la contamination. **Préparer** : débarras et nettoyage si nécessaire, pour que les surfaces soient accessibles et propres. **Désinfecter** : pulvérisation sur les surfaces, nébulisation dans la pièce vide quand c’est utile. **Laisser agir et aérer** : les occupants reviennent après le délai indiqué. **Attester** : remise de l’attestation.',
       'Sauter une étape, par exemple désinfecter sans avoir débarrassé, donne un résultat médiocre. Le devis reprend ces étapes pour que vous sachiez ce qui est fait et ce que vous payez.',
     ] },
     { titre: 'Bailleurs et propriétaires : avant une relocation', paras: [

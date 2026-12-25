@@ -99,7 +99,7 @@ const services: FicheTarif[] = [
       { label: 'T2 ou T3', price: null, details: 'Air et surfaces' },
       { label: 'Maison, local professionnel', price: null, details: 'Selon la surface et la contamination' },
     ],
-    inclus: ['Traitement de l’air et des surfaces', 'Attestation de désinfection', 'Garantie 1 an'],
+    inclus: ['Désinfection de toutes les surfaces', 'Attestation de désinfection', 'Garantie 1 an'],
     varie: ['La taille du logement ou du local', 'Le type de contamination', 'Une désinfection après dératisation'],
     conseil: { texte: 'aérez et retirez ce qui peut l’être avant notre arrivée ; signalez-nous toute personne fragile dans le logement.' },
     guides: [],

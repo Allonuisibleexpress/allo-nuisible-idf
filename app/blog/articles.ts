@@ -13844,7 +13844,7 @@ const TOUS: Article[] = [
       { t: 'img', src: '/identifier/columba.jpg', alt: "Pigeon biset posé", legende: "Le **pigeon biset**, celui des villes : il revient se poser et nicher là où il a déjà ses habitudes, d'où l'importance de protéger le balcon après le nettoyage.", credit: "Luc Viatour", licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Columba_livia_Luc_Viatour.jpg' },
       { t: 'h2', x: "Pics, filet ou dispositif électrique : que choisir ?" },
       { t: 'table', head: ["Solution", "Pour quoi", "Ce qu’il faut savoir"], rows: [
-        ["Pics anti-pose en inox", "Rebords, garde-corps, corniches, appuis de fenêtre", "Empêchent physiquement de se poser, sans blesser l’oiseau"],
+        ["Pics anti-pose en inox", "Rebords, garde-corps, corniches, appuis de fenêtre", "Empêchent physiquement de se poser, si la pose est solide et contrôlée"],
         ["Filet sur mesure", "Balcon, loggia, cour, courette", "Ferme tout l’espace ; demande l’accord du syndic en copropriété"],
         ["Dispositif électrique", "Façades, rebords visibles", "Très discret, envoie une petite décharge dissuasive"],
       ] },
@@ -13891,7 +13891,7 @@ const TOUS: Article[] = [
     ],
     faq: [
       { q: "Combien coûte un dépigeonnage de balcon ?", a: "À partir de 150 € TTC chez Allo Nuisible IDF, nettoyage des fientes inclus, devis gratuit." },
-      { q: "Les pics blessent-ils les pigeons ?", a: "Non. Les pics empêchent physiquement les oiseaux de se poser, sans les blesser." },
+      { q: "Les pics blessent-ils les pigeons ?", a: "Bien posés, ils empêchent les oiseaux de se poser sans chercher à les piquer. Mal fixés, tordus ou encombrés de fientes, ils peuvent en blesser : la pose doit être solide et contrôlée." },
       { q: "Combien de temps durent les protections ?", a: "Nos pics sont en inox galvanisé et prévus pour durer des années ; les filets se vérifient de temps en temps." },
       { q: "Le filet empêche-t-il de profiter du balcon ?", a: "Non. Les mailles sont fines et discrètes : on garde la vue et l'aération, seuls les pigeons ne passent plus." },
       { q: "Faut-il l'accord de la copropriété ?", a: "Pour un filet visible en façade, il est prudent de vérifier le règlement de copropriété ou de prévenir le syndic avant la pose." },

@@ -1,0 +1,168 @@
+// Complément de la page /services/desinfection (25/12/2026). Chaque règle et chaque chiffre a été lu le 25/12/2026 sur la source citée.
+import type { ComplementService } from './types'
+
+const W = 'https://commons.wikimedia.org/wiki/File:'
+
+const desinfection: ComplementService = {
+  blocs: [
+    { t: 'h2', x: "Nettoyage, désinfection, stérilisation : quelle différence ?" },
+    { t: 'p', x: "Le nettoyage enlève la saleté, la désinfection réduit fortement le nombre de microbes, la stérilisation vise leur disparition. Ces trois mots ne sont pas interchangeables, et les confondre coûte cher : on paie une prestation inutile, ou l'on se croit protégé sans l'être. Pour un logement, une cave ou un commerce, vous avez besoin des **deux premiers**. La stérilisation concerne des objets, comme les instruments médicaux, traités dans un appareil fermé." },
+    { t: 'table', head: ['Opération', 'Ce qu’elle fait', 'Ce qui reste ensuite', 'Exemple'], rows: [
+      ['Nettoyage', 'Décolle graisse, poussière et une partie des microbes', 'Des microbes, mais privés de nourriture', 'Sol lavé au détergent puis rincé'],
+      ['Désinfection', 'Abat une famille de microbes à un niveau fixé par une norme', 'Quelques survivants, et les familles non visées', 'Poignées et sols après un passage de rats'],
+      ['Stérilisation', 'Détruit les germes, en appareil', 'Au plus une chance sur un million qu’un germe viable subsiste (norme NF EN 556)', 'Instrument médical passé à l’autoclave'],
+      ['Désodorisation', 'Masque ou neutralise une odeur', 'Tous les microbes', 'Parfum d’ambiance : aucun effet sanitaire'],
+    ] },
+    { t: 'p', x: "Un chiffre aide à comprendre. Pour se dire virucide selon la norme NF EN 14476, un produit doit diviser par **10 000** la quantité de virus testés, soit 99,99 % de moins, explique l'INRS. C'est énorme, et ce n'est pas zéro. Un devis qui promet un logement « stérile » ou « sans aucun microbe » emploie donc un vocabulaire qui ne correspond à aucune désinfection de surface." },
+    { t: 'h3', x: "Faut-il désinfecter souvent chez soi ?" },
+    { t: 'p', x: "Non. L'INRS précise qu'une désinfection ne doit pas être systématique : la plupart des micro-organismes présents sur une surface ne sont pas nuisibles, et entretenir la propreté suffit dans un local sans pollution particulière. On désinfecte quand un **événement** l'impose : déjections d'animaux, eaux usées, sang, corps resté sur place, logement insalubre. Le reste du temps, détergent, chiffon humide et aération font le travail." },
+
+    { t: 'h2', x: "Temps de contact : pourquoi un spray essuyé aussitôt ne sert à rien" },
+    { t: 'p', x: "Le temps de contact est la durée pendant laquelle la surface doit **rester mouillée** par le produit. En dessous, l'effet annoncé sur l'étiquette n'est plus acquis. Il n'existe pas de durée universelle : elle dépend du produit, de sa concentration, du microbe visé et de l'état de la surface. La preuve, voici ce que demandent des sources publiques pour des situations pourtant proches." },
+    { t: 'table', head: ['Situation décrite', 'Durée demandée', 'Source'], rows: [
+      ['Sang ou liquide corporel, après lavage', '2 minutes', 'Région de Peel (santé publique, Canada)'],
+      ['Sang, vomissures ou selles, surface dure', '10 minutes, surface maintenue humide', 'Santé publique de Simcoe Muskoka (Canada)'],
+      ['Essai virucide, surfaces à fort risque', 'Effet exigé en moins de 5 minutes', 'INRS, à propos de la norme NF EN 14476'],
+      ['Logement après une inondation', '30 minutes, puis rinçage', 'ARS Auvergne-Rhône-Alpes'],
+    ] },
+    { t: 'p', x: "Retenez la leçon plutôt que les minutes : c'est **l'étiquette de votre produit** qui commande. Sur un mur vertical, le liquide coule et sèche vite, il faut donc surveiller et réhumidifier. En plein été ou près d'un radiateur, l'évaporation raccourcit encore le contact. C'est une des raisons pour lesquelles le technicien travaille par petites zones, au lieu de mouiller toute une pièce d'un coup." },
+    { t: 'callout', tone: 'info', title: 'Trop peu de produit peut aussi poser problème', x: "Quand la dose ou le temps ne sont pas respectés, les microbes les plus sensibles meurent et **les plus résistants restent**, puis se multiplient. L'INRS conseille d'ailleurs de changer régulièrement de substance active quand on désinfecte souvent." },
+
+    { t: 'h2', x: "Comment lire l'étiquette d'un désinfectant TP2 ?" },
+    { t: 'p', x: "Cherchez quatre informations : le type de produit, l'activité, la norme et le temps de contact. **TP2** désigne les désinfectants pour surfaces, matériaux, équipements et mobilier qui ne touchent pas d'aliments. C'est la famille utilisée dans une cave, une chambre ou un local poubelles. TP3 concerne l'hébergement et le transport d'animaux, TP4 ce qui touche les aliments. Un même bidon peut porter plusieurs mentions." },
+    { t: 'table', head: ['Mot sur l’étiquette', 'Ce qu’il vise', 'Quand il compte'], rows: [
+      ['Bactéricide', 'Bactéries courantes', 'Sols et poignées après des déjections'],
+      ['Virucide', 'Virus testés dans la norme citée', 'Liquides corporels, eaux usées'],
+      ['Levuricide', 'Levures seulement', 'Insuffisant à lui seul contre une moisissure'],
+      ['Fongicide', 'Moisissures et levures', 'Mur ou joint moisi, après nettoyage'],
+      ['Sporicide', 'Spores, formes très résistantes', 'Demande précise, rarement un logement'],
+      ['Bactériostatique', 'Freine sans détruire assez', 'Ne vaut pas désinfection'],
+    ] },
+    { t: 'p', x: "Autre indice utile : la mention « conditions de **propreté** » ou « conditions de **saleté** ». Elle indique si l'essai a été mené avec un peu ou beaucoup de matière organique. Le nettoyage préalable rapproche votre cave du premier cas. Enfin, un biocide autorisé porte un numéro d'autorisation, ou figure dans l'inventaire public BioCID tenu par l'Anses. Pour acheter un désinfectant réservé aux professionnels, il faut un certificat individuel valable cinq ans : notre article explique [ce qu'est le Certibiocide](/blog/certibiocide-c-est-quoi)." },
+    { t: 'img', src: '/blog/gants-nitrile.jpg', alt: "Deux mains protégées par des gants jetables bleus en nitrile, avant la manipulation d'un désinfectant", legende: "Des **gants adaptés au produit** : un désinfectant agit sur le vivant, donc aussi sur la peau, les yeux et les bronches.", credit: 'Praewnaaaaaam', licence: 'CC BY-SA 4.0', page: W + 'Protective_nitrile_gloves.jpg' },
+
+    { t: 'h2', x: "Quelles surfaces peut-on vraiment désinfecter ?" },
+    { t: 'p', x: "Les surfaces **lisses, dures et lavables**. Une matière qui boit l'eau boit aussi le produit, qui n'atteint plus les microbes à la dose prévue. L'agence américaine de l'environnement (EPA) rappelle que beaucoup de désinfectants ne sont pas prévus pour les tissus ou le bois brut. D'où un tri en trois paquets : ce qui se désinfecte, ce qui se lave autrement, ce qui se jette." },
+    { t: 'table', head: ['Surface', 'Possible ?', 'Notre réflexe'], rows: [
+      ['Carrelage, faïence, émail', 'Oui', 'Insister sur les joints, plus poreux que les carreaux'],
+      ['Inox, robinetterie', 'Oui, avec un produit compatible', 'Éviter un contact prolongé avec les produits chlorés, corrosifs'],
+      ['Peinture lessivable, PVC', 'Oui', 'Tester un angle peu visible'],
+      ['Béton brut, brique de cave', 'En partie', 'Brosser humide, traiter, puis laisser sécher'],
+      ['Bois brut, aggloméré gonflé', 'Peu fiable', 'Nettoyer, sécher, remplacer si l’odeur persiste'],
+      ['Plaque de plâtre, laine isolante', 'Non si elle est imbibée', 'Déposer et remplacer'],
+      ['Matelas, canapé, moquette souillés en profondeur', 'Non', 'Évacuer, avec votre accord écrit'],
+      ['Vêtements, rideaux', 'Par lavage en machine', 'Les transporter en sac fermé, sans les secouer'],
+    ] },
+    { t: 'p', x: "Les appareils électroniques forment un cas à part. On ne pulvérise pas dessus : on coupe le courant et on passe une lingette à peine humide, avec un produit admis par le fabricant. Pour un jouet, une gamelle ou un plan de travail, il faut un produit prévu pour cet usage, puis un rinçage si la notice le demande. En cas de doute, le technicien préfère renoncer à une surface plutôt que d'abîmer un objet auquel vous tenez." },
+
+    { t: 'h3', x: "La vapeur peut-elle remplacer un désinfectant ?" },
+    { t: 'p', x: "Parfois, sur une surface non poreuse et avec un appareil **testé selon la norme NF T72-110**. L'INRS décrit une vapeur produite entre 120 et 180 °C, qui dégraisse et évite le nettoyage chimique préalable. Deux limites sont à connaître : un passage trop rapide réduit l'effet, et un jet trop puissant disperse les microbes au lieu de les détruire. Un nettoyeur vapeur ménager sans cette preuve reste un bon outil de nettoyage, rien de plus. De notre côté, nous employons surtout la vapeur sèche contre les punaises de lit." },
+
+    { t: 'h2', x: "Après des rats ou des pigeons : dans quel ordre travailler ?" },
+    { t: 'p', x: "On élimine ou on fait partir l'animal, on ferme son accès, on retire, on nettoie, on désinfecte. Inverser deux étapes revient à recommencer. Le point le plus souvent négligé est le **deuxième** : une cave remise en état mais dont le trou de passage est resté ouvert sera de nouveau souillée en quelques nuits. Notre entreprise de dératisation et de désinfection peut mener les deux chantiers, ce qui évite de coordonner deux équipes." },
+    { t: 'h3', x: "Rongeurs : les endroits que l'on oublie de désinfecter" },
+    { t: 'ul', items: [
+      "**Le dessus du faux plafond**, sous la trappe : la laine isolante souillée se remplace, elle ne se désinfecte pas.",
+      "**Le socle de la cuisine**, derrière la plinthe amovible, où les crottes s'accumulent hors de vue.",
+      "**Le tiroir du four et l'arrière du réfrigérateur**, tièdes et tranquilles.",
+      "**Les cartons d'archives ou de décorations** : on sauve le contenu, on jette le carton.",
+      "**Le trajet de la poubelle** : poignée de porte, bouton d'ascenseur, sol du palier après l'évacuation des sacs.",
+    ] },
+    { t: 'p', x: "Une odeur qui persiste malgré un nettoyage soigné peut venir d'un animal resté dans une cloison. Aucun désinfectant ne la fera disparaître tant que le corps est là : voyez notre article sur le [rat mort dans le mur](/blog/rat-mort-dans-le-mur-odeur). Après une contamination par l'urine, surveillez aussi votre santé, comme l'explique notre dossier sur la [leptospirose en Île-de-France](/blog/leptospirose-ile-de-france-risques-prevention)." },
+    { t: 'h3', x: "Pigeons : faut-il toujours désinfecter la façade ?" },
+    { t: 'p', x: "Non. Le règlement sanitaire du Val-d'Oise dit que les façades souillées sont nettoyées et **éventuellement** désinfectées. La nuance est juste : à l'air libre, un nettoyage humide suffit souvent. En revanche, un comble, une courette fermée ou une cage d'escalier où les oiseaux ont dormi des mois demande les deux étapes, avant la pose des filets et des pics par notre équipe de [dépigeonnage](/services/pigeons)." },
+
+    { t: 'h2', x: "Décès dans un logement : que faire avant la désinfection ?" },
+    { t: 'p', x: "Le nettoyage ne commence jamais avant l'accord des autorités. Un professionnel de santé constate d'abord le décès. S'il est violent ou suspect, la police ou la gendarmerie doit être prévenue, rappelle Service Public, et les lieux restent en l'état. Ensuite seulement, la famille, le bailleur ou le notaire peut faire intervenir une société de désinfection. En attendant, **n'entrez pas pour « ranger un peu »** : fermez, coupez le chauffage si c'est possible, et prévenez le gardien." },
+    { t: 'ol', items: [
+      "**Désignez un interlocuteur unique**, qui remet les clés, valide le devis et répond aux questions.",
+      "**Listez ce qu'il faut retrouver** : papiers d'identité, livret de famille, contrats, photos, bijoux, clés.",
+      "**Fixez la règle pour les objets souillés** : jetés, gardés à part, ou présentés à la famille avant décision.",
+      "**Prévenez le voisinage direct** si une odeur est sortie du logement, sans donner de détails personnels.",
+      "**Demandez une attestation** précisant les pièces traitées : elle servira au bailleur, à l'assurance ou à la vente.",
+    ] },
+    { t: 'p', x: "Sur place, le technicien absorbe et retire d'abord, car les désinfectants fonctionnent mal en présence de sang ou d'autres liquides corporels. Il soulève les revêtements autour de la zone visible : les fluides suivent les joints et les lames de parquet, bien au-delà de la tache. Si le support est atteint en profondeur, il faut le déposer. Aucun parfum ne remplace ce travail, et une odeur masquée revient dès que la pièce se réchauffe." },
+    { t: 'p', x: "Nous savons que cet appel est difficile à passer. Vous pouvez tout régler par téléphone, demander un véhicule banalisé et ne pas être présent. Aucun détail ne sera évoqué dans les parties communes." },
+
+    { t: 'h2', x: "Logement insalubre : qui doit nettoyer, et que peut faire la mairie ?" },
+    { t: 'p', x: "L'occupant est le premier responsable. Le règlement sanitaire du Val-d'Oise (article 23) interdit d'accumuler détritus et déjections. Quand le danger devient grave pour la santé ou le voisinage, il enjoint à l'occupant de faire procéder d'urgence au **déblaiement, au nettoyage, à la désinfection, à la dératisation et à la désinsectisation**. Sans réaction après une mise en demeure, les mesures peuvent être exécutées d'office. Le même texte mentionne le signalement aux services sociaux, car un tel logement cache souvent une personne en détresse." },
+    { t: 'p', x: "L'ordre des mots de ce règlement est aussi celui du chantier : on déblaie avant de nettoyer, on nettoie avant de désinfecter. Une nuance de terrain toutefois : quand des rats sont actifs, le traitement des rongeurs commence **avant** le débarras, pour qu'ils ne se dispersent pas chez les voisins. C'est ce qui a été fait dans le logement de Maisons-Alfort que nous a confié une mairie. Le [déroulé d'un nettoyage Diogène](/services/nettoyage-diogene) est expliqué sur sa propre page." },
+
+    { t: 'h2', x: "Dégât des eaux usées : les bons gestes des premières 48 heures" },
+    { t: 'p', x: "Coupez l'arrivée d'eau et l'électricité de la zone si vous pouvez le faire sans marcher dans l'eau, éloignez enfants et animaux, prenez des photos, puis appelez l'assurance. Une remontée d'égout ou une colonne d'évacuation rompue ne se traite pas comme une fuite d'eau propre : l'eau a apporté des microbes. Le règlement sanitaire du Val-d'Oise (article 35) demande que les locaux souillés par des **eaux et matières usées** soient nettoyés et désinfectés le plus rapidement possible, une fois l'eau retirée." },
+    { t: 'table', head: ['Moment', 'Priorité', 'À éviter'], rows: [
+      ['Première heure', 'Sécurité électrique, fuite arrêtée, photos', 'Descendre dans un sous-sol inondé'],
+      ['Premier jour', 'Eau et boue retirées, gants, bottes et masque', 'Un ventilateur braqué sur des matières sèches'],
+      ['Dans les 5 jours ouvrés', 'Déclaration à l’assurance', 'Jeter des biens sans preuve ni accord'],
+      ['Dès que c’est propre', 'Désinfection des surfaces dures, séchage lancé', 'Refermer une cloison encore humide'],
+      ['Semaines suivantes', 'Mesure de l’humidité, puis travaux', 'Repeindre pour cacher une auréole'],
+    ] },
+    { t: 'p', x: "Le séchage est la partie longue. Un guide public français sur les bâtiments inondés parle de **plusieurs semaines, voire plusieurs mois**. L'EPA conseille d'attendre que murs et planchers affichent **15 % d'humidité ou moins** à l'humidimètre avant de les refaire. Désinfecter un mur gorgé d'eau puis le repeindre enferme l'humidité, et la moisissure revient par-dessous." },
+    { t: 'img', src: '/blog/moisissure-noire-joint.jpg', alt: "Points de moisissure noire au bas d'un mur humide, le long d'un joint de salle de bains", legende: "Des **moisissures au bas d'un mur** : le signe que l'eau est encore là. Tant que le support n'est pas sec, elles reviennent.", credit: 'Tony Webster', licence: 'CC BY-SA 2.0', page: W + 'Moldy_Shower_-_Black_Mold_Growth_in_Bathroom_(46195388355).jpg' },
+    { t: 'p', x: "Côté assurance, gardez les objets abîmés : l'expert peut vouloir les voir. S'ils sont souillés et impossibles à conserver, photographiez-les un par un et demandez un accord écrit avant de les évacuer. Et si l'eau est remontée par les toilettes, vérifiez qu'un rongeur n'a pas suivi le même chemin : cela arrive, comme le raconte notre article sur le [rat dans les toilettes](/blog/rat-dans-les-toilettes)." },
+
+    { t: 'h2', x: "Local poubelles et vide-ordures : à quelle fréquence désinfecter ?" },
+    { t: 'p', x: "Au moins **une fois par an** pour le local, et le conduit de vide-ordures au moins **deux fois par an**, selon le règlement sanitaire du Val-d'Oise (article 79). Le texte va plus loin que ce que beaucoup de copropriétés pratiquent, puisqu'il demande aussi un lavage quotidien des sols et des parois. Chaque département a son règlement : demandez le vôtre à la mairie, puis comparez avec le contrat de ménage de l'immeuble." },
+    { t: 'table', head: ['Élément', 'Ce que demande le texte', 'Qui peut le faire'], rows: [
+      ['Sols et parois du local', 'Nettoyage et lavage quotidiens', 'Gardien ou société de ménage'],
+      ['Bacs', 'Nettoyage après chaque vidage, pas sur la voie publique', 'Gardien ou société de ménage'],
+      ['Local et bacs', 'Désinfection et désinsectisation au moins annuelles', 'Entreprise spécialisée'],
+      ['Conduit de vide-ordures', 'Désinfection, ramonage et nettoyage au moins deux fois par an', 'Entreprise spécialisée'],
+      ['Abords des vidoirs', 'Propreté constante', 'Gardien et habitants'],
+    ] },
+    { t: 'img', src: '/blog/local-poubelles-bacs.jpg', alt: "Local à poubelles d'immeuble avec des bacs verts alignés contre un mur et deux grands conteneurs ouverts qui débordent", legende: "Un local bien rangé d'un côté, mais deux conteneurs **débordent** : ce sont les déchets au sol et les couvercles ouverts qui attirent rats et mouches.", credit: 'Alicia Fagerving', licence: 'CC BY-SA 3.0', page: W + 'Soprum.jpg' },
+    { t: 'p', x: "Un calendrier simple fonctionne bien : une désinfection au printemps, avant les fortes chaleurs, et une autre à l'automne, en même temps que le contrôle des rongeurs. Notre page pour les [copropriétés](/professionnels/coproprietes) montre comment grouper ces passages dans un seul contrat, sur devis." },
+
+    { t: 'h2', x: "Gaine technique, ventilation : peut-on désinfecter un conduit ?" },
+    { t: 'p', x: "Oui, mais seulement après l'avoir **dépoussiéré**. L'INRS réserve la désinfection des réseaux d'air à des cas exceptionnels, par exemple une contamination accidentelle, et précise que la mise en propreté passe d'abord par le retrait des poussières. Envoyer un brouillard de désinfectant dans une ventilation encrassée mouille la crasse et diffuse le produit chez les voisins. Si une société vous le propose sans parler de ramonage, demandez-lui pourquoi." },
+    { t: 'p', x: "Il faut aussi distinguer deux « gaines ». La **gaine technique** est un placard vertical où passent les tuyaux : on y entre par une trappe, on ramasse, on nettoie, on désinfecte, puis on bouche les passages entre étages. Le **conduit de ventilation** transporte de l'air : il relève d'un spécialiste, et il doit rester ouvert. Les cafards adorent la première, et nos techniciens peuvent y combiner [traitement des cafards](/services/cafards-blattes) et remise en propreté." },
+    { t: 'img', src: '/blog/cave-immeuble-couloir.jpg', alt: "Couloir de caves d'immeuble aux murs bruts, avec un tuyau d'évacuation orange qui traverse le mur au plafond", legende: "Dans ce couloir de caves, un **tuyau traverse le mur** : murs poreux et passages mal bouchés réclament plus de temps qu'un sol carrelé.", credit: 'Globetrotter19', licence: 'CC BY-SA 3.0', page: W + 'N%C3%A1ndor_Stra%C3%9Fe_4,_Keller,_Korridor,_2022_Budapest.jpg' },
+
+    { t: 'h2', x: "Ce que la désinfection ne fait pas" },
+    { t: 'p', x: "Elle ne tue pas les insectes, n'éloigne pas les rats, ne répare pas un mur et ne protège pas la pièce pour les mois à venir. Elle agit sur les microbes présents **au moment du passage**. Le dire franchement évite des déceptions, et surtout des dépenses mal placées. Voici les malentendus les plus courants." },
+    { t: 'table', head: ['Idée reçue', 'La réalité', 'La bonne solution'], rows: [
+      ['« Ça tuera aussi les punaises et les cafards »', 'Un désinfectant n’est pas un insecticide', 'Une désinsectisation, puis un nettoyage'],
+      ['« Je serai tranquille six mois »', 'La surface se recontamine dès le premier contact', 'Entretien courant, cause supprimée'],
+      ['« Une lampe UV fera pareil »', 'Elle ne traite que ce qu’elle éclaire, et blesse peau et yeux', 'Usage encadré, hors présence humaine'],
+      ['« Le défroisseur suffit »', 'Aucun protocole ne prouve son effet biocide', 'Appareil vapeur testé selon la norme NF T72-110'],
+      ['« Un film antimicrobien règle tout »', 'L’INRS doute de son effet désinfectant', 'Nettoyage régulier des surfaces touchées'],
+      ['« L’odeur partie, c’est sain »', 'Une odeur masquée ne dit rien des microbes', 'Retrait de la source, puis désinfection'],
+    ] },
+    { t: 'p', x: "Un mot sur la **nébulisation**, très demandée depuis quelques années. L'INRS la décrit comme un protocole lourd, plutôt réservé aux salles propres et aux laboratoires, avec un local rendu étanche. Dans un logement, le chiffon ou la bande imprégnée restent donc la base du travail. La diffusion n'est qu'un complément, dans une pièce vide, déjà nettoyée et bien fermée. Si le technicien vous dit qu'elle est inutile chez vous, c'est plutôt bon signe." },
+    { t: 'callout', tone: 'ok', title: 'Cinq questions à poser avant de signer', x: "Le **nettoyage** est-il compris ? Quel **type de produit** sera utilisé et pour quelle activité ? Quel temps de contact ? Quand pourrai-je **revenir** ? Que mentionnera l'**attestation** ? Une entreprise de désinfection sérieuse répond à tout cela par écrit." },
+    { t: 'p', x: "Une situation en cours, une **urgence** après une remontée d'eaux usées ou la découverte d'un logement souillé ? Appelez le 07 68 07 72 19, à toute heure. Envoyez deux ou trois photos si vous le pouvez : le technicien vous dit s'il faut un traitement professionnel ou si un bon nettoyage suffit. Le devis est gratuit, dès 150 € TTC pour un logement, et le détail figure sur la page des [tarifs de désinfection](/tarifs/desinfection)." },
+  ],
+  faq: [
+    { q: "Le vinaigre blanc désinfecte-t-il ?", a: "Ne comptez pas dessus après des déjections, du sang ou des eaux usées. Le vinaigre détartre, mais seul un produit dont l'étiquette cite une activité (bactéricide, virucide) et une norme peut être tenu pour désinfectant. Et il ne doit jamais rencontrer d'eau de Javel." },
+    { q: "Un produit deux en un, nettoyant et désinfectant, suffit-il ?", a: "Sur une surface peu sale, oui. L'INRS réserve ces produits aux locaux qui ne présentent pas un grand degré de salissure et signale qu'ils laissent des dépôts à la longue. Après des rats ou un dégât des eaux usées, mieux vaut séparer les deux étapes." },
+    { q: "Pourquoi l'eau de Javel perd-elle son efficacité ?", a: "La chaleur, la lumière et la matière organique la dégradent. On la conserve donc à l'abri de la lumière, on la dilue à l'eau froide et on nettoie avant. Un vieux bidon resté au soleil sur un balcon n'offre plus la performance attendue." },
+    { q: "Peut-on désinfecter un matelas taché ?", a: "Pas en profondeur. La housse se lave, une tache superficielle se nettoie, mais la mousse absorbe les liquides là où aucun produit n'agit de façon fiable. Un matelas imprégné d'urine de rongeur, de sang ou d'eaux usées doit être évacué." },
+    { q: "La désinfection laisse-t-elle des traces ou une odeur ?", a: "Une odeur de produit peut persister quelques heures et s'en va en aérant. Des traces blanches apparaissent parfois sur les surfaces sombres : un rinçage les retire, après la fin du temps de contact. Signalez au technicien vos matériaux fragiles, surtout la pierre et les métaux anciens." },
+    { q: "Qui doit payer après un refoulement d'égout ?", a: "Cela dépend de l'endroit où se situe le bouchon ou la rupture : partie privative, colonne de l'immeuble ou réseau public. Déclarez le sinistre à votre assureur et prévenez le syndic le même jour. La recherche de la cause détermine ensuite qui prend en charge les frais." },
+    { q: "Faut-il désinfecter après le passage d'un squat ?", a: "Souvent oui, surtout s'il n'y avait plus d'eau courante ou si des déchets sont restés. Le technicien vérifie d'abord la présence de seringues, d'excréments et de nuisibles. Ne ramassez pas un objet piquant à la main, même avec des gants : utilisez une pince et un contenant rigide." },
+    { q: "Comment protéger les voisins pendant l'intervention ?", a: "Les sacs sont fermés dans le logement avant de sortir, le trajet est protégé et la porte palière reste close. Si une ventilation commune dessert la pièce, sa bouche est masquée pendant l'application d'un produit, puis rouverte aussitôt après." },
+    { q: "Peut-on désinfecter une voiture ou un camion ?", a: "Oui pour les plastiques, le volant et le sol lavable, avec un produit compatible. Les sièges en tissu se nettoient plus qu'ils ne se désinfectent. Si un rongeur est entré dans le véhicule, il faut d'abord trouver le nid et contrôler les câbles." },
+    { q: "La désinfection est-elle obligatoire dans les sanitaires d'une entreprise ?", a: "Oui. Le code du travail, cité par l'INRS, impose de désinfecter les sanitaires au moins une fois par jour, quel que soit le secteur. C'est du ressort de l'entretien courant. Notre intervention concerne les événements ponctuels, comme des rongeurs ou une remontée d'eaux usées." },
+    { q: "Un certificat de désinfection a-t-il une durée de validité ?", a: "Non, car il décrit un état à une date donnée. Il prouve qu'une intervention a eu lieu, pas que le local est resté propre ensuite. Pour un établissement contrôlé, c'est la régularité des passages et des nettoyages qui parle le mieux." },
+    { q: "Peut-on rester dans une autre pièce pendant la désinfection ?", a: "Pour un essuyage limité à une cuisine ou à une cave, c'est parfois possible, porte fermée et aération en place. Le technicien décide selon le produit. Pour une diffusion dans l'air, non : le logement doit être vide. Les personnes asthmatiques ont toujours intérêt à sortir." },
+    { q: "Que faire si je ressens une irritation après une désinfection ?", a: "Sortez, aérez et rincez à l'eau la peau ou les yeux touchés. Appelez un centre antipoison en indiquant le nom du produit, noté sur votre rapport d'intervention. En cas de gêne pour respirer, composez le 15 sans attendre." },
+    { q: "Faut-il refaire une désinfection si les rats reviennent ?", a: "Oui, sur les zones de nouveau souillées, une fois les rongeurs éliminés et l'accès trouvé. Le retour des rats montre surtout qu'un passage est resté ouvert. C'est lui qu'il faut traiter en premier, avant toute nouvelle désinfection." },
+  ],
+  sources: [
+    { org: 'INRS', titre: 'La désinfection des surfaces, brochure ED 6188', href: 'https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6188.pdf', date: 'consulté le 25/12/2026' },
+    { org: 'INRS', titre: 'Désinfection des surfaces de travail : quand et comment ? (octobre 2026)', href: 'https://www.inrs.fr/dam/inrs/PDF/Actes-et-comptes-rendus/Webinaire-D-sinfection-2026-10-05.pdf', date: 'consulté le 25/12/2026' },
+    { org: 'INRS', titre: 'Nettoyage et désinfection en entreprise : vapeur, UV, revêtements', href: 'https://www.inrs.fr/actualites/faq-nettoyage-entreprise', date: 'consulté le 25/12/2026' },
+    { org: 'Inserm', titre: 'Les normes des décontaminants chimiques', href: 'https://pro.inserm.fr/wp-content/uploads/2020/08/Inserm_DrhBCPR_DecontaminantsChimiques_Normes.pdf', date: 'consulté le 25/12/2026' },
+    { org: 'Préfecture du Val-d’Oise', titre: 'Règlement sanitaire départemental, articles 23, 31, 35, 79 et 119', href: 'https://val-doise.gouv.fr/index.php/contenu/telechargement/2216/13888/file/r%C3%A9glement%20sanitaire%20d%C3%A9partementale.pdf', date: 'consulté le 25/12/2026' },
+    { org: 'ARS Auvergne-Rhône-Alpes', titre: 'Intempéries : que faire après une inondation dans son logement', href: 'https://www.auvergne-rhone-alpes.ars.sante.fr/intemperies-comment-se-proteger-en-cas-dinondation-dans-son-logement', date: 'consulté le 25/12/2026' },
+    { org: 'Préfecture de Saône-et-Loire', titre: 'Inondations : remise en état des bâtiments', href: 'https://saone-et-loire.gouv.fr/index.php/contenu/telechargement/10735/132722/file/inondations_remise_en_etat_batiments_cle1d1b1e.pdf', date: 'consulté le 25/12/2026' },
+    { org: 'EPA (États-Unis)', titre: 'Flood Cleanup : nettoyage, séchage et désinfection (en anglais)', href: 'https://www.epa.gov/indoor-air-quality-iaq/flood-cleanup-protect-indoor-air-and-your-health', date: 'consulté le 25/12/2026' },
+    { org: 'Service Public', titre: 'Décès : constat et certificat', href: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F909', date: 'consulté le 25/12/2026' },
+    { org: 'Service Public', titre: 'Assurance habitation : déclaration de sinistre', href: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F3076', date: 'consulté le 25/12/2026' },
+    { org: 'Région de Peel, santé publique (Canada)', titre: 'Le nettoyage du sang et d’autres liquides corporels', href: 'https://peelregion.ca/sites/default/files/2024-04/cleaning-up-blood-fluids-fr.pdf', date: 'consulté le 25/12/2026' },
+    { org: 'Santé publique de Simcoe Muskoka (Canada)', titre: 'Nettoyage du sang et des liquides corporels sur les surfaces dures', href: 'https://www.simcoemuskokahealth.org/docs/default-source/jfy-businesses/cleaningup_blood_bodilyfluids_on_hardsurfacesfr', date: 'consulté le 25/12/2026' },
+    { org: 'Wikipédia', titre: 'Stérilisation (microbiologie), dont la norme NF EN 556', href: 'https://fr.wikipedia.org/wiki/St%C3%A9rilisation_(microbiologie)', date: 'consulté le 25/12/2026' },
+  ],
+}
+
+export default desinfection
