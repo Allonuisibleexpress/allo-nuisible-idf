@@ -7,6 +7,7 @@ import { VILLES_CAFARDS } from '@/lib/villes-cafards'
 import { VILLES_PUCES } from '@/lib/villes-puces'
 import { DEPS_MITES } from '@/lib/refonte-mites-dep/liste'
 import { VILLES_MITES } from '@/lib/villes-mites'
+import { VILLES_PIGEONS } from '@/lib/villes-pigeons'
 import { VILLES_FOURMIS } from '@/lib/villes-fourmis'
 import { VILLES_ACARIENS } from '@/lib/villes-acariens'
 import { VILLES_ANTHRENES } from '@/lib/villes-anthrenes'
@@ -41,6 +42,7 @@ const SERVICES: Record<string, { service: string; base: string; villes: V[]; dep
   '/services/deratisation-ecologique': { service: 'Dératisation', base: '/deratisation', villes: VILLES_DERATISATION, depBase: '/deratisation' },
   '/services/cafards-blattes': { service: 'Cafards', base: '/cafards', villes: VILLES_CAFARDS, depBase: '/cafards' },
   '/services/puces': { service: 'Puces', base: '/puces', villes: VILLES_PUCES, depBase: '/puces' },
+  '/services/pigeons': { service: 'Dépigeonnage', base: '/depigeonnage', villes: VILLES_PIGEONS },
   '/services/mites': { service: 'Mites', base: '/mites', villes: VILLES_MITES, depBase: '/mites' },
   '/services/fourmis': { service: 'Fourmis', base: '/fourmis', villes: VILLES_FOURMIS },
   '/services/acariens': { service: 'Acariens', base: '/acariens', villes: VILLES_ACARIENS },
@@ -66,12 +68,14 @@ export function secteurService(path: string): Secteur | undefined {
         .sort(alpha)
       return {
         code: d.code, nom: d.nom, villes,
-        pageDep: s.depBase && (s.depBase !== '/mites' || DEPS_MITES.some((x) => x === d.slug)) ? { href: `${s.depBase}/${d.slug}`, label: `${s.service} : tout le département ${d.nom === 'Paris' ? 'de Paris' : `(${d.code})`}` } : undefined,
+        pageDep: s.depBase && (s.depBase !== '/mites' || DEPS_MITES.some((x) => x === d.slug)) ? { href: `${s.depBase}/${d.slug}`, label: `${s.service} : tout le département ${d.nom === 'Paris' ? 'de Paris' : `(${d.code})`}` }
+          // 26/12/2026 : pigeons, pas encore de pages dans tous les départements : la zone d'intervention prend le relais
+          : path === '/services/pigeons' && !villes.length ? { href: `/zones/${d.slug}`, label: `Nos interventions : ${d.nom} (${d.code})` } : undefined,
       }
     }).filter((d) => d.villes.length || d.pageDep)
     return { service: s.service, deps }
   }
-  // Services sans pages ville (pigeons, désinfection…) : le client choisit son département
+  // Services sans pages ville (désinfection…) : le client choisit son département
   return {
     service: '',
     deps: DEPS.map((d) => ({ code: d.code, nom: d.nom, villes: [], pageDep: { href: `/zones/${d.slug}`, label: `Nos interventions : ${d.nom} (${d.code})` } })),

@@ -6,7 +6,7 @@
 import { Siren, ShieldCheck, Clock, SprayCan } from '@/components/icones'
 import { enrichi } from '@/components/ArticleService'
 
-export type FamilleUrgence = 'punaises' | 'cafards' | 'souris' | 'frelons' | 'fourmis' | 'puces' | 'mites' | 'acariens' | 'anthrenes' | 'chenilles'
+export type FamilleUrgence = 'punaises' | 'cafards' | 'souris' | 'frelons' | 'fourmis' | 'puces' | 'mites' | 'pigeons' | 'acariens' | 'anthrenes' | 'chenilles'
 
 type F = {
   nuisible: string // « les punaises de lit »
@@ -80,6 +80,15 @@ const FAMILLES: Record<FamilleUrgence, F> = {
     situations: 'Des piqûres aux chevilles après un emménagement, des puces au retour de vacances, un chien ou un chat infesté',
     plus: 'Environ **95 %** des puces vivent dans le logement (œufs, larves, cocons) : traiter l’animal seul ne suffit pas.',
   },
+  pigeons: {
+    nuisible: 'les pigeons', court: 'pigeons', urgenceMot: 'urgence pigeons', societe: 'société de dépigeonnage',
+    extTitre: 'technicien équipé', socTitre: 'société de dépigeonnage',
+    exterminateur: 'technicien en dépigeonnage', traitement: 'traitement anti-pigeons', elimination: 'nettoyage des fientes et fermeture des accès',
+    methode: 'nettoyage humide des fientes, puis pics, filet ou fil tendu selon l’endroit', delai: 'rapidement, 7j/7',
+    prix: '150 €', garantie: '1 an', tarifs: '/tarifs/pigeons', service: '/services/pigeons',
+    situations: 'Un couple qui apporte des brindilles, une entrée d’immeuble glissante, une gouttière bouchée par un nid',
+    plus: 'Nos protections **empêchent de se poser** : elles ne tuent pas et ne blessent pas les oiseaux.',
+  },
   mites: {
     nuisible: 'les mites', court: 'mites', urgenceMot: 'urgence mites', societe: 'société de désinsectisation',
     extTitre: 'exterminateur certifié', socTitre: 'société de désinsectisation',
@@ -124,7 +133,7 @@ const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(25
 
 export const familleDepuisBase = (base: string): FamilleUrgence | null => ({
   '/punaises-de-lit': 'punaises', '/cafards': 'cafards', '/souris': 'souris', '/destruction-nid-frelon': 'frelons', '/destruction-nid-guepes': 'frelons', '/fourmis': 'fourmis',
-  '/puces': 'puces', '/mites': 'mites', '/acariens': 'acariens', '/anthrenes': 'anthrenes', '/chenilles-processionnaires': 'chenilles',
+  '/puces': 'puces', '/mites': 'mites', '/depigeonnage': 'pigeons', '/acariens': 'acariens', '/anthrenes': 'anthrenes', '/chenilles-processionnaires': 'chenilles',
 } as Record<string, FamilleUrgence>)[base] ?? null
 
 export default function UrgenceNuisible({ famille, slug, a, cp, variante }: { famille: FamilleUrgence; slug: string; a: string; cp?: string; variante?: number }) {

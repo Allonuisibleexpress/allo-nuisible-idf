@@ -95,6 +95,10 @@ const TEXTES: Record<Exclude<ServiceLocal, 'guepes'>, Texte> = {
       ],
     ],
   },
+  pigeons: {
+    nuisible: 'pigeons',
+    points: () => [['Des pigeons sur un balcon privé relèvent de l’occupant ou du propriétaire ; sur une façade ou un toit, du syndic.']],
+  },
   mites: {
     nuisible: 'mites',
     points: () => [LOCATAIRE, ['Des mites dans un logement privé ne relèvent pas de la mairie : voyez votre propriétaire ou votre syndic.']],

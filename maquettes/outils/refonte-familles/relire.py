@@ -16,7 +16,7 @@ ALERTES = {
 n = 0
 for s in slugs:
     t = open(f'{D}/{s}.ts', encoding='utf-8').read()
-    hors = set(re.findall(r'\]\(/%s/([a-z0-9-]+)\)' % fam, t)) - {s} - set(V.get(s, []))
+    hors = set(re.findall(r'\]\(/%s/([a-z0-9-]+)\)' % {'pigeons': 'depigeonnage'}.get(fam, fam), t)) - {s} - set(V.get(s, []))
     if hors: print(s, '| non limitrophe :', ', '.join(sorted(hors))); n += 1
     ph = re.findall(r"photoVille\('[^']+', '([^']+)'", t)
     if len(set(ph)) < 5: print(s, '| photos :', ph); n += 1

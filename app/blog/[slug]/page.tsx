@@ -40,6 +40,7 @@ const VILLES_PAR_THEME: Record<string, { base: string; mot: string; villes: { sl
   'Puces': { base: '/puces', mot: 'Puces', villes: VILLES_PUCES },
   'Anthrènes': { base: '/anthrenes', mot: 'Anthrènes', villes: VILLES_ANTHRENES },
   'Mites': { base: '/mites', mot: 'Mites', villes: VILLES_MITES },
+  'Pigeons': { base: '/depigeonnage', mot: 'Dépigeonnage', villes: VILLES_PIGEONS },
   'Acariens': { base: '/acariens', mot: 'Acariens', villes: VILLES_ACARIENS },
   'Chenilles processionnaires': { base: '/chenilles-processionnaires', mot: 'Chenilles', villes: VILLES_CHENILLES },
   'Guêpes et frelons': { base: '/destruction-nid-frelon', mot: 'Nid de frelons', villes: VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)) },
@@ -127,6 +128,7 @@ import { PHARES_94, CRETEIL } from '@/lib/phares-94'
 import { PHARES_FIXES, GRANDES_VILLES, SECTEURS_AISES } from '@/lib/phares-blog'
 import { VILLES_ANTHRENES } from '@/lib/villes-anthrenes'
 import { VILLES_MITES } from '@/lib/villes-mites'
+import { VILLES_PIGEONS } from '@/lib/villes-pigeons'
 
 // Maillage blog → pages dératisation par ville (12/11/2026) : sur chaque article rongeurs,
 // les départements et les villes où nos pages sont déjà vues par Google.

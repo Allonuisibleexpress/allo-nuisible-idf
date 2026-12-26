@@ -58,13 +58,13 @@ const ACCENT = '#E8441A'
 const PHONE = '07 68 07 72 19'
 const PHONE_HREF = 'tel:+33768077219'
 // Prix de départ affichés en gros (alignés sur /tarifs)
-const PRIX_DEPART: Partial<Record<ServiceLocal, string>> = { puces: '120 €', mites: '120 €', cafards: '120 €', souris: '120 €', fourmis: '120 €', acariens: '120 €', anthrenes: '120 €', chenilles: '89 €', frelons: '89 €', guepes: '89 €' }
+const PRIX_DEPART: Partial<Record<ServiceLocal, string>> = { puces: '120 €', mites: '120 €', pigeons: '150 €', cafards: '120 €', souris: '120 €', fourmis: '120 €', acariens: '120 €', anthrenes: '120 €', chenilles: '89 €', frelons: '89 €', guepes: '89 €' }
 // Mot-clé du bandeau « devis gratuit » selon le service
-const MOT_DEVIS: Record<ServiceLocal, string> = { puces: 'traitement des puces', mites: 'traitement des mites', frelons: 'destruction de nid de frelons', guepes: 'destruction de nid de guêpes', fourmis: 'traitement des fourmis', cafards: 'traitement des cafards', souris: 'traitement contre les souris', chenilles: 'chenilles processionnaires', acariens: 'traitement des acariens', anthrenes: 'traitement des anthrènes', punaises: 'punaises de lit', deratisation: 'dératisation', commune: 'nuisibles' }
+const MOT_DEVIS: Record<ServiceLocal, string> = { puces: 'traitement des puces', mites: 'traitement des mites', pigeons: 'dépigeonnage', frelons: 'destruction de nid de frelons', guepes: 'destruction de nid de guêpes', fourmis: 'traitement des fourmis', cafards: 'traitement des cafards', souris: 'traitement contre les souris', chenilles: 'chenilles processionnaires', acariens: 'traitement des acariens', anthrenes: 'traitement des anthrènes', punaises: 'punaises de lit', deratisation: 'dératisation', commune: 'nuisibles' }
 const card = { background: 'rgba(255,255,255,0.035)', border: '1px solid rgba(255,255,255,0.08)' }
 // Angle du texte local (components/ContexteLocal) selon la page service de la famille
 const serviceLocal = (href: string, base?: string): ServiceLocal =>
-  base === '/destruction-nid-guepes' ? 'guepes' : href.includes('puces') ? 'puces' : href.includes('/mites') ? 'mites' : href.includes('anthrenes') ? 'anthrenes' : href.includes('fourmis') ? 'fourmis' : href.includes('guepes-frelons') ? 'frelons' : href.includes('cafards') ? 'cafards' : href.includes('souris') || href.includes('rongeurs') || href.includes('deratisation') ? 'souris' : href.includes('chenilles') ? 'chenilles' : 'acariens'
+  base === '/destruction-nid-guepes' ? 'guepes' : href.includes('puces') ? 'puces' : href.includes('/mites') ? 'mites' : href.includes('/pigeons') ? 'pigeons' : href.includes('anthrenes') ? 'anthrenes' : href.includes('fourmis') ? 'fourmis' : href.includes('guepes-frelons') ? 'frelons' : href.includes('cafards') ? 'cafards' : href.includes('souris') || href.includes('rongeurs') || href.includes('deratisation') ? 'souris' : href.includes('chenilles') ? 'chenilles' : 'acariens'
 
 export type Ville = {
   slug: string
@@ -269,7 +269,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
         {r ? (
           <>
             <PunEssentielVille r={r} />
-            <PunSociete r={r} />
+            <PunSociete r={r} sur={sl === 'pigeons' ? 'Votre société de dépigeonnage' : undefined} />
             <PunQuartiers r={r} />
             <CafEspeces r={r} />
             <PunLocal r={r} />
@@ -341,10 +341,10 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
         )}
 
         <TarifsVille titre={`Quel prix pour ${profil.tarifsObjet} ${v.a}${codePostal(v.slug) ? ` (${codePostal(v.slug)})` : ''} ?`} prix={premierPrix(c.enBref) ?? PRIX_DEPART[sl] ?? undefined} objet={profil.tarifsObjet} lieu={v.a} intro={r?.blocs ? r.blocs.tarifsIntro : profil.tarifsIntro} lignes={profil.tarifs}
-          note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur nos traitements, devis gratuit.${c.basePath === '/destruction-nid-guepes' ? ' Véhicule discret (banalisé) sur demande.' : ''}`} />
+          note={`Prix TTC. Garantie ${c.garantie ?? '1 an'} sur ${c.basePath === '/depigeonnage' ? 'nos poses' : 'nos traitements'}, devis gratuit.${c.basePath === '/destruction-nid-guepes' ? ' Véhicule discret (banalisé) sur demande.' : ''}`} />
 
         {/* 28/11/2026 : urgence, traitement, société, exterminateur (mots-clés demandés, 3 versions par paragraphe) */}
-        {r?.blocs ? <PunBloc b={r.blocs.urgence} sur={({ cafards: 'Urgence cafards', souris: 'Urgence souris', puces: 'Urgence puces', mites: 'Urgence mites', fourmis: 'Urgence fourmis', chenilles: 'Urgence chenilles' } as Partial<Record<ServiceLocal, string>>)[sl] ?? 'Urgence guêpes et frelons'} bg="#0d0d0d" /> : familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
+        {r?.blocs ? <PunBloc b={r.blocs.urgence} sur={({ cafards: 'Urgence cafards', souris: 'Urgence souris', puces: 'Urgence puces', mites: 'Urgence mites', pigeons: 'Urgence pigeons', fourmis: 'Urgence fourmis', chenilles: 'Urgence chenilles' } as Partial<Record<ServiceLocal, string>>)[sl] ?? 'Urgence guêpes et frelons'} bg="#0d0d0d" /> : familleDepuisBase(c.basePath) && <UrgenceNuisible famille={familleDepuisBase(c.basePath)!} slug={v.slug} a={v.a} cp={codePostal(v.slug)} />}
         {avisLocaux.length > 0 && <AvisGoogle ordre={avisLocaux} />}
         <AvisDefilants depart={rang + 3} />
         <GalerieChantiersVille famille={profil.famille} slug={v.slug} a={v.a} />

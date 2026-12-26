@@ -80,6 +80,14 @@ const SITUATIONS: Record<Exclude<FamilleVille, 'guepes'>, { titre: (a: string) =
     ],
   },
   // 25/12/2026 : secours uniquement, chaque page mites a son texte écrit pour la ville
+  // 26/12/2026 : secours uniquement, chaque page pigeons a son texte écrit pour la ville
+  pigeons: {
+    titre: (a) => `Pigeons ${a} : les situations types`,
+    liste: [
+      { t: (a) => `Balcon occupé ${a}`, x: 'Brindilles, fientes, couple qui revient : le filet ferme l’accès une fois le nid vide.', lien: { href: '/blog/nid-de-pigeon-balcon-enlever', label: 'Nid de pigeon : ce que dit la loi' } },
+      { t: (a) => `Rebords salis ${a}`, x: 'Les pics empêchent les oiseaux de se poser, sans les blesser.', lien: { href: '/blog/fientes-de-pigeon-dangers-nettoyage', label: 'Nettoyer les fientes' } },
+    ],
+  },
   mites: {
     titre: (a) => `Mites ${a} : les situations types`,
     liste: [

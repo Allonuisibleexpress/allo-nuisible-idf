@@ -22,6 +22,7 @@ const N: Nuisible[] = [
   { re: /\bcafards?\b|\bblattes?\b/i, base: '/cafards', service: '/services/cafards-blattes', nom: 'Cafards', le: 'les cafards' },
   { re: /\bfourmis?\b/i, base: '/fourmis', service: '/services/fourmis', nom: 'Fourmis', le: 'les fourmis' },
   { re: /\bpuces?\b/i, base: '/puces', service: '/services/puces', nom: 'Puces', le: 'les puces' },
+  { re: /\bpigeons?\b|\bdépigeonnage\b/i, base: '/depigeonnage', service: '/services/pigeons', nom: 'Pigeons', le: 'les pigeons' },
   { re: /\bmites?\b/i, base: '/mites', service: '/services/mites', nom: 'Mites', le: 'les mites' },
   { re: /\bacariens?\b/i, base: '/acariens', service: '/services/acariens', nom: 'Acariens', le: 'les acariens' },
   { re: /\banthr[eè]nes?\b/i, base: '/anthrenes', service: '/services/anthrenes', nom: 'Anthrènes', le: 'les anthrènes' },
