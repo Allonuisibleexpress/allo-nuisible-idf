@@ -66,3 +66,5 @@ Par ville : nombre de mots, recopie, et tout fait écarté par prudence.
   Les 12 kg de fientes par an et l'acidité restent citables (« selon la Ville de Paris »).
 - Promesses déjà retirées à Paris, à ne pas écrire : escalier ou trottoir protégé, sacs doublés, perçages regroupés, balcon témoin, remise pour une pose groupée, dépose et repose du filet, grille de cheminée, passage « tous les jours », vitrines couvertes,
   photos avant/après fournies, fiche technique remise. La garantie de pose est d'**un an**.
+- **Hauteur, confirmé par le propriétaire le 26/12/2026** : l'équipe fait elle-même les toits et les façades, en plus des balcons, fenêtres et cours. On peut l'écrire clairement (« nous intervenons aussi sur les toitures et les façades, sur devis »).
+  Le moyen d'accès reste « étudié au devis, nacelle si besoin » : ni cordiste, ni échafaudage, ni étage maximum, ni délai.
