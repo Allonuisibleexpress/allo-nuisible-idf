@@ -13892,10 +13892,10 @@ const TOUS: Article[] = [
     faq: [
       { q: "Combien coûte un dépigeonnage de balcon ?", a: "À partir de 150 € TTC chez Allo Nuisible IDF, nettoyage des fientes inclus, devis gratuit." },
       { q: "Les pics blessent-ils les pigeons ?", a: "Bien posés, ils empêchent les oiseaux de se poser sans chercher à les piquer. Mal fixés, tordus ou encombrés de fientes, ils peuvent en blesser : la pose doit être solide et contrôlée." },
-      { q: "Combien de temps durent les protections ?", a: "Nos pics sont en inox galvanisé et prévus pour durer des années ; les filets se vérifient de temps en temps." },
+      { q: "Combien de temps durent les protections ?", a: "Nos pics sont en inox et prévus pour durer des années ; les filets se vérifient de temps en temps." },
       { q: "Le filet empêche-t-il de profiter du balcon ?", a: "Non. Les mailles sont fines et discrètes : on garde la vue et l'aération, seuls les pigeons ne passent plus." },
       { q: "Faut-il l'accord de la copropriété ?", a: "Pour un filet visible en façade, il est prudent de vérifier le règlement de copropriété ou de prévenir le syndic avant la pose." },
-      { q: "Les pigeons reviennent-ils après le nettoyage ?", a: "Sans protection, oui : ils retrouvent leur site. C'est pourquoi le filet est posé avant le nettoyage." },
+      { q: "Les pigeons reviennent-ils après le nettoyage ?", a: "Sans protection, oui : ils retrouvent leur site. C'est pourquoi le nettoyage et la pose du filet vont ensemble, dans la même intervention." },
       { q: "Faut-il l'accord du syndic pour un filet ?", a: "En général oui, car le filet modifie l'aspect de la façade. Renseignez-vous auprès du syndic avant la pose." },
       { q: "Peut-on nourrir les pigeons ?", a: "Mieux vaut l'éviter : la nourriture les fait revenir et attire aussi les rats." },
     ],
