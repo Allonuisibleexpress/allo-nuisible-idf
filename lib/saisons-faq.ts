@@ -58,6 +58,10 @@ export const SAISONS_FAQ: Record<FamilleVille, { q: string; a: string }[]> = {
     { q: 'Les nuisibles sont-ils plus actifs en été dans un logement encombré ?', a: 'Les insectes comme les cafards et les mouches se développent plus vite avec la chaleur. Les rats et les souris, eux, sont présents toute l’année.' },
   ],
   // 25/12/2026 : mites alimentaires et mites des vêtements
+  pigeons: [
+    { q: 'Y a-t-il une saison pour les nids de pigeon ?', a: 'Un couple peut mener jusqu’à 7 ou 8 couvées au cours d’une année : en ville, un nid peut apparaître à presque toute période.' },
+    { q: 'Quand poser une protection anti-pigeons ?', a: 'Avant la ponte, dès les premières brindilles. S’il y a des œufs ou des jeunes, la pose attend l’envol.' },
+  ],
   mites: [
     { q: 'Y a-t-il une saison des mites ?', a: 'Dehors, la belle saison leur est favorable. Dans un logement chauffé, la mite alimentaire peut se reproduire tout l’hiver, car la température du papillon (environ 20 °C) y est atteinte toute l’année.' },
     { q: 'Pourquoi découvre-t-on des pulls troués à l’automne ?', a: 'Parce qu’on ressort les lainages rangés au printemps : les larves de la mite des vêtements ont eu tout l’été pour les manger, au calme et dans le noir.' },

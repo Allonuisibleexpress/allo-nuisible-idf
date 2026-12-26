@@ -29,7 +29,7 @@ const DEP_PAGES = ['75', '94', '92', '93', '91', '78', '77', '95']
 // Articles du blog proposés sur une page ville : uniquement ceux qui parlent du même nuisible
 export const THEME_BLOG: Record<string, string[]> = {
   '/deratisation': ['Rongeurs'], '/souris': ['Rongeurs'], '/punaises-de-lit': ['Punaises de lit'], '/cafards': ['Cafards'],
-  '/fourmis': ['Fourmis'], '/puces': ['Puces'], '/mites': ['Insectes'], '/acariens': ['Acariens'], '/chenilles-processionnaires': ['Chenilles processionnaires'],
+  '/fourmis': ['Fourmis'], '/puces': ['Puces'], '/mites': ['Insectes'], '/depigeonnage': ['Pigeons'], '/acariens': ['Acariens'], '/chenilles-processionnaires': ['Chenilles processionnaires'],
   '/destruction-nid-frelon': ['Guêpes et frelons'], '/destruction-nid-guepes': ['Guêpes et frelons'], '/anthrenes': ['Insectes'], '/nettoyage-diogene': ['Conseils'],
 }
 

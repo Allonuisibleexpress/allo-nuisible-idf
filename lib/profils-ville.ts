@@ -22,7 +22,7 @@ export type ProfilVille = {
 
 const cpTxt = (cp: string) => (cp ? ` (${cp})` : '')
 
-export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'acariens' | 'frelons' | 'puces' | 'mites' | 'anthrenes' | 'guepes', ProfilVille> = {
+export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'acariens' | 'frelons' | 'puces' | 'mites' | 'pigeons' | 'anthrenes' | 'guepes', ProfilVille> = {
   puces: {
     famille: 'puces', motCle: 'Puces', suffixes: [' : traitement dès 120 €, garanti 1 an', ' : traitement dès 120 €, 7j/7', ' : traitement dès 120 €', ' : traitement 7j/7', ' : traitement', ''],
     heroTitre: 'Traitement contre les puces', prix: '120 €', prixNum: '120',
@@ -50,6 +50,23 @@ export const PROFILS: Record<'souris' | 'cafards' | 'fourmis' | 'chenilles' | 'a
     ],
   },
   // 25/12/2026 : toutes les pages mites ont leur texte écrit pour la ville ; accroches et étapes ne servent que de secours
+  // 26/12/2026 : pages « Dépigeonnage à [ville] », texte écrit pour chaque ville ; accroches et étapes ne servent que de secours
+  pigeons: {
+    famille: 'pigeons', motCle: 'Dépigeonnage', suffixes: [' : pics et filets anti-pigeons, dès 150 €', ' : pics, filets, balcons, dès 150 €', ' : pics et filets dès 150 €', ' : pics et filets', ' dès 150 €', ''],
+    heroTitre: 'Dépigeonnage', prix: '150 €', prixNum: '150',
+    prixNote: 'Balcon ou rebord, pose comprise. Devis gratuit.', offre: 'un balcon ou un rebord, pose comprise',
+    description: (a, cp) => `Pigeons ${a}${cpTxt(cp)} : nettoyage des fientes, pics et filets sur mesure, sans blesser les oiseaux. Dès 150 € TTC, devis gratuit.`,
+    accroches: ['Balcon, rebord, cour ou toiture : nous nettoyons, puis nous fermons l’accès aux pigeons, sans les blesser.'],
+    etapesTitre: (a) => `Comment nous éloignons les pigeons ${a}`,
+    etapes: [['Photo|Une photo montre l’endroit et la hauteur.'], ['Nettoyage|Fientes humidifiées, retirées, zone désinfectée.'], ['Pose|Pics, filet ou fil tendu.'], ['Garantie|Pose garantie un an.']],
+    tarifsObjet: 'un dépigeonnage',
+    tarifsIntro: 'Le devis est gratuit et le prix est fixé avant la pose.',
+    tarifs: [
+      { label: 'Balcon ou rebord de fenêtre', prix: 'dès 150 €', detail: 'Pics ou filet anti-pigeons, pose comprise' },
+      { label: 'Terrasse, cour, corniches', prix: 'sur devis', detail: 'Filet ou pics sur mesure' },
+      { label: 'Façade, toiture, combles', prix: 'sur devis', detail: 'Étude de l’accès, nacelle si besoin' },
+    ],
+  },
   mites: {
     famille: 'mites', motCle: 'Mites', suffixes: [' : alimentaires et vêtements, dès 120 €', ' : cuisine et vêtements, dès 120 €', ' : traitement dès 120 €, garanti 1 an', ' : traitement dès 120 €', ' : traitement', ''],
     heroTitre: 'Traitement contre les mites', prix: '120 €', prixNum: '120',

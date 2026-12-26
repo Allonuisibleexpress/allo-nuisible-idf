@@ -15,7 +15,7 @@ FAM = {
     'acariens': ['lib/villes-acariens.ts'], 'anthrenes': ['lib/villes-anthrenes.ts'], 'cafards': ['lib/villes-cafards.ts'],
     'chenilles-processionnaires': ['lib/villes-chenilles.ts'], 'deratisation': ['lib/villes-deratisation.ts'],
     'destruction-nid-frelon': ['lib/villes-frelons.ts'], 'destruction-nid-guepes': ['lib/refonte-guepes.ts', 'lib/refonte-guepes-departements.ts'],
-    'fourmis': ['lib/villes-fourmis.ts'], 'nettoyage-diogene': ['lib/refonte-diogene.ts'], 'puces': ['lib/villes-puces.ts'], 'mites': ['lib/refonte-mites-villes/index.ts'],
+    'fourmis': ['lib/villes-fourmis.ts'], 'nettoyage-diogene': ['lib/refonte-diogene.ts'], 'puces': ['lib/villes-puces.ts'], 'mites': ['lib/refonte-mites-villes/index.ts'], 'depigeonnage': ['lib/refonte-pigeons-villes/index.ts'],
     'punaises-de-lit': ['lib/villes-punaises.ts'], 'souris': ['lib/villes-souris.ts'], 'zones': ['lib/communes94.ts'],
 }
 DEPS = ['val-de-marne', 'hauts-de-seine', 'paris', 'seine-saint-denis', 'val-d-oise', 'essonne', 'seine-et-marne', 'yvelines']

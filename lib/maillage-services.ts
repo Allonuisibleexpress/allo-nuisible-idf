@@ -19,7 +19,7 @@ const SERVICES: { path: string; base?: string; nom: string; themes: string[] }[]
   { path: '/services/anthrenes', nom: 'Anthrènes', themes: ['Insectes'] },
   { path: '/services/chenilles-processionnaires', nom: 'Chenilles processionnaires', themes: ['Chenilles processionnaires'] },
   { path: '/services/guepes-frelons', base: '/destruction-nid-frelon', nom: 'Nid de frelons', themes: ['Guêpes et frelons'] },
-  { path: '/services/pigeons', nom: 'Pigeons', themes: ['Pigeons'] },
+  { path: '/services/pigeons', base: '/depigeonnage', nom: 'Pigeons', themes: ['Pigeons'] },
   { path: '/services/desinfection', nom: 'Désinfection', themes: ['Conseils', 'Professionnels'] },
   { path: '/services/nettoyage-diogene', nom: 'Nettoyage Diogène', themes: ['Conseils'] },
 ]

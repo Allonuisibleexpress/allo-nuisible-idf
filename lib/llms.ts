@@ -120,7 +120,7 @@ function faqTxt() {
 
 const NOMS: Record<string, string> = {
   '/deratisation': 'Dératisation', '/punaises-de-lit': 'Punaises de lit', '/souris': 'Souris', '/cafards': 'Cafards',
-  '/fourmis': 'Fourmis', '/puces': 'Puces', '/mites': 'Mites', '/acariens': 'Acariens', '/anthrenes': 'Anthrènes',
+  '/fourmis': 'Fourmis', '/puces': 'Puces', '/mites': 'Mites', '/depigeonnage': 'Dépigeonnage', '/acariens': 'Acariens', '/anthrenes': 'Anthrènes',
   '/chenilles-processionnaires': 'Chenilles processionnaires', '/destruction-nid-frelon': 'Nid de guêpes et de frelons',
   '/nettoyage-diogene': 'Nettoyage syndrome de Diogène', '/destruction-nid-guepes': 'Nid de guêpes',
 }

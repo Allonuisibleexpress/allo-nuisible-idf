@@ -39,6 +39,11 @@ FAMILLES = {
     'service': '/services/mites', 'tarifs': '/tarifs/mites',
   },
 }
+FAMILLES['pigeons'] = {  # 26/12/2026
+    'base': '/depigeonnage', 'dossier': 'lib/refonte-pigeons-villes', 'modele': 'lib/refonte-pigeons.ts', 'const': 'VILLES_REFONTE_PIGEONS',
+    'societe': 'société de dépigeonnage', 'prix': ['150', '135'], 'especes': 4, 'minimums': {'dépigeonnage': 10, 'traitement': 3, 'exterminateur': 1},
+    'service': '/services/pigeons', 'tarifs': '/tarifs/pigeons',
+}
 MOTS_INTERDITS = ['naturel', 'non toxique', 'sans danger', 'écolog', ' bio ', 'biologique', 'jour même', 'tenue de ville', 'inoffensi',
   'sans risque', '100 %', 'garanti à vie', 'souvent', 'la plupart', 'nombreu', 'beaucoup', 'fréquent', 'majorit', 'presque toujours',
   'tant d', 'volontiers', 'prix ferme', 'pas un euro de plus', 'éradication définitive', 'passages inclus', 'passage inclus']

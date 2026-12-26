@@ -1,4 +1,6 @@
 import { VILLES_MITES } from '@/lib/villes-mites'
+import { VILLES_PIGEONS } from '@/lib/villes-pigeons'
+import { refontePigeons } from '@/lib/refonte-pigeons'
 import { refonteMites } from '@/lib/refonte-mites'
 import { ficheTextile } from '@/lib/villes-textile'
 import { SECTEURS_PRO } from '@/lib/pros'
@@ -54,6 +56,7 @@ const MAJ_VILLE: Record<string, (s: string) => string | undefined> = {
   fourmis: (s) => refonteFourmis(s)?.maj ?? CONFIG_FOURMIS.maj,
   puces: (s) => refontePuces(s)?.maj ?? CONFIG_PUCES.maj,
   mites: (s) => refonteMites(s)?.maj,
+  depigeonnage: (s) => refontePigeons(s)?.maj,
   acariens: (s) => ficheTextile(`/acariens/${s}`)?.maj ?? CONFIG_ACARIENS.maj,
   anthrenes: (s) => ficheTextile(`/anthrenes/${s}`)?.maj ?? CONFIG_ANTHRENES.maj,
   'chenilles-processionnaires': (s) => refonteChenilles(s)?.maj ?? CONFIG_CHENILLES.maj,
@@ -138,7 +141,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),
-    ...[...VILLES_CAFARDS.map((v) => `/cafards/${v.slug}`), ...VILLES_SOURIS.map((v) => `/souris/${v.slug}`), ...VILLES_FOURMIS.map((v) => `/fourmis/${v.slug}`), '/fourmis', ...VILLES_CHENILLES.map((v) => `/chenilles-processionnaires/${v.slug}`), ...VILLES_ACARIENS.map((v) => `/acariens/${v.slug}`), ...VILLES_ANTHRENES.map((v) => `/anthrenes/${v.slug}`), ...VILLES_MITES.map((v) => `/mites/${v.slug}`), ...VILLES_GUEPES.map((v) => `/destruction-nid-guepes/${v.slug}`), ...VILLES_PUCES.map((v) => `/puces/${v.slug}`), ...VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)).map((v) => `/destruction-nid-frelon/${v.slug}`), ...VILLES_DIOGENE.map((v) => `/nettoyage-diogene/${v.slug}`)].map((p) => ({
+    ...[...VILLES_CAFARDS.map((v) => `/cafards/${v.slug}`), ...VILLES_SOURIS.map((v) => `/souris/${v.slug}`), ...VILLES_FOURMIS.map((v) => `/fourmis/${v.slug}`), '/fourmis', ...VILLES_CHENILLES.map((v) => `/chenilles-processionnaires/${v.slug}`), ...VILLES_ACARIENS.map((v) => `/acariens/${v.slug}`), ...VILLES_ANTHRENES.map((v) => `/anthrenes/${v.slug}`), ...VILLES_MITES.map((v) => `/mites/${v.slug}`), ...VILLES_PIGEONS.map((v) => `/depigeonnage/${v.slug}`), ...VILLES_GUEPES.map((v) => `/destruction-nid-guepes/${v.slug}`), ...VILLES_PUCES.map((v) => `/puces/${v.slug}`), ...VILLES_FRELONS.filter((v) => frelonsIndexee(v.slug)).map((v) => `/destruction-nid-frelon/${v.slug}`), ...VILLES_DIOGENE.map((v) => `/nettoyage-diogene/${v.slug}`)].map((p) => ({
       url: `${BASE}${p}`,
       ...modif(majVille(p)),
       changeFrequency: 'monthly' as const,

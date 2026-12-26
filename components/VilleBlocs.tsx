@@ -127,7 +127,7 @@ export function HeroVille({ slug, nom, a, titre, accroche, prix, prixNote, fil, 
 
         <ul className="grid grid-cols-2 md:grid-cols-4 gap-2.5 max-w-3xl mx-auto">
           {[
-            { i: Clock, t: '7j/7, en général le jour même' },
+            { i: Clock, t: titre === 'Dépigeonnage' ? '7j/7, soirs et week-ends' : '7j/7, en général le jour même' },
             { i: BadgeCheck, t: 'Techniciens Certibiocide' },
             { i: ShieldCheck, t: `Garantie ${garantie}` },
             { i: MapPin, t: `Basés à ${REPERES[slug]?.km ? `${km(REPERES[slug].km)} km` : 'Saint-Maurice'}` },
