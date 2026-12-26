@@ -10105,7 +10105,7 @@ const TOUS: Article[] = [
         "**Le besoin de ronger** : les incisives des rongeurs poussent en continu, ils usent tout ce qui est à portée.",
       ] },
       { t: 'h2', x: "Réparations : qui paie la facture ?" },
-      { t: 'p', x: "D'après les guides des assureurs (MAIF, Leocare), les dégâts de rongeurs vont **de quelques dizaines à plusieurs centaines d'euros** et ne sont généralement couverts que par une formule **tous risques**. En assurance au tiers, ils sont généralement exclus. Prenez des photos des câbles et des crottes avant réparation : elles servent à la déclaration." },
+      { t: 'p', x: "D'après les guides publiés par des assureurs, les dégâts de rongeurs vont **de quelques dizaines à plusieurs centaines d'euros** et ne sont généralement couverts que par une formule **tous risques**. En assurance au tiers, ils sont généralement exclus. Prenez des photos des câbles et des crottes avant réparation : elles servent à la déclaration." },
       { t: 'img', src: '/identifier/rattus.jpg', alt: "Rat brun Rattus norvegicus", legende: "Le **rat brun**, l'autre suspect quand les câbles d'une voiture sont rongés, surtout près des égouts et des locaux poubelles.", credit: "Charles J. Sharp", licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Brown_rat_(Rattus_norvegicus)_Drenthe_2.jpg' },
       { t: 'h2', x: "Protéger votre voiture pour de bon : les solutions qui marchent" },
       { t: 'ol', items: [
@@ -10147,7 +10147,6 @@ const TOUS: Article[] = [
       { q: "Faut-il dératiser tout le parking ?", a: "Si plusieurs véhicules sont touchés, oui : les rongeurs ont un gîte à proximité. Le traitement doit viser le parking et les locaux annexes." },
     ],
     sources: [
-      { label: 'MAIF, dégâts de rongeurs et assurance auto', url: 'https://www.maif.fr/vehicule-mobilite/guide-assurance-auto/degats-rongeurs' },
     ],
     cta: { title: 'Rongeurs dans votre parking ou votre box ?', text: "On traite la source pour que vos câbles ne soient plus grignotés. Particuliers, copropriétés et entreprises en Île-de-France." },
   },
