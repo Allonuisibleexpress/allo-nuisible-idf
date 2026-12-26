@@ -20,6 +20,15 @@ Lis d'abord `CONSIGNES.md` (même dossier) en entier : faits autorisés, règles
 - Aucun prix au m². Prix « dès X € TTC ».
 - Titres h2 différents de ceux des autres articles, souvent la question exacte. Pas de « Conclusion ».
 
+## Leçons du 1er lot (26/12/2026)
+- Les 16 suites du 1er lot sont en ligne (`lib/blog-complements/`). Lis celles de ton sujet : ne refais ni leurs h2, ni leurs tableaux, ni leurs questions, fais un lien.
+- **Étude citée = conclusion entière.** Si un chiffre semble contredire le suivant, relis la source et dis ce qu'elle conclut vraiment.
+- **Légende = ce que l'on voit sur la photo**, rien de plus. Regarde chaque photo avec Read avant d'écrire son alt et sa légende. Photo libre seulement (Wikimedia, crédit), sans marque, sans visage reconnaissable.
+- Au moins 2 tableaux, même pour un récit.
+- Moins de promesses au nom de l'entreprise : reste sur ce que disent déjà le site et `CONSIGNES.md`. Aucun engagement nouveau sans le signaler dans ton compte rendu.
+- Plaques de glu : seulement à l'intérieur ou sous abri, dans un boîtier, relevées chaque jour.
+- N'écris jamais « sans risque » pour un traitement. Supprime toute photo téléchargée que tu n'utilises pas.
+
 ## Contrôle
 `python3 maquettes/outils/contenu-25-12/verif.py lib/blog-complements/<slug>.ts` : zéro ERREUR. Ensuite relis le fichier entier une fois, comme un client.
 Ne lance ni build, ni commande Git, ni serveur (celui du port 3141 tourne déjà). N'écris que tes fichiers et tes photos.

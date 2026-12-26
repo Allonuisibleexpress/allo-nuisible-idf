@@ -15,7 +15,10 @@ INTERDITS = ['naturel', 'non toxique', 'non-toxique', 'sans danger', 'inoffensif
 CONCURRENTS = ['express', 'urgences nuisibles', 'rentokil', 'docteur nuisible', 'm3d', 'kosmos', 'anticimex', 'ecolab', 'flybusters', 'badbugs', 'super nuisible']
 # Récits de chantier : suite plus courte (rien n'est inventé sur le chantier)
 RECITS = {'souris-airbnb-saint-maur-des-fosses', 'nid-frelons-sous-toiture-echafaudage', 'nid-guepes-sous-tuile-essonne', 'nid-guepes-gretz-armainvilliers', 'punaises-de-lit-traitement-insecticide-appartement',
-          'trois-rongeurs-captures-plaques-glu', 'cryogenie-punaises-de-lit-sommier', 'nid-frelons-asiatiques-12-metres-nacelle-champigny-sur-marne', 'nids-frelons-buissons-haies-intervention'}
+          'trois-rongeurs-captures-plaques-glu', 'cryogenie-punaises-de-lit-sommier', 'nid-frelons-asiatiques-12-metres-nacelle-champigny-sur-marne', 'nids-frelons-buissons-haies-intervention',
+          # 2e lot, 26/12/2026
+          'rat-piege-cuisine-electromenager', 'souris-piege-glu-gite-location', 'punaises-de-lit-vincennes-punaises-mortes', 'punaises-de-lit-paris-12-grosse-infestation', 'nid-frelons-porte-hauteur-perche',
+          'gros-nid-frelons-combles-grenier', 'nid-frelons-cheminee-nogent-sur-marne', 'enorme-nid-frelons-asiatiques-arbre', 'depigeonnage-balcon-filet-nettoyage'}
 DOSSIERS = glob.glob('lib/pros/*.ts') + glob.glob('lib/service-complement/*.ts') + glob.glob('app/blog/nouveaux/*.ts') + glob.glob('lib/blog-complements/*.ts') + glob.glob('lib/villes-textile/*/*.ts')
 FICHIERS = [os.path.relpath(f) for f in sys.argv[1:]]
 _tous = sorted({f for f in DOSSIERS if os.path.basename(f) not in ('index.ts', 'types.ts')} | set(FICHIERS))
