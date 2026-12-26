@@ -133,6 +133,14 @@ for dossier, cible in (('lib/service-complement', maj), ('lib/blog-complements',
         cle = s if cible is blog else '/' + s if s == 'mairies-collectivites' else '/services/' + s
         d = jour(f'{dossier}/{x}')
         if d: cible[cle] = max(d, cible.get(cle) or '')
+# 26/12/2026 : questions ajoutées aux articles (lib/blog-questions.ts), date de chaque article d'après ses propres lignes
+cle = None
+for l in git('blame', '--date=short', '--', 'lib/blog-questions.ts').split('\n'):
+    m = re.match(r"^\S+ .*?(\d{4}-\d\d-\d\d)\s+\d+\) (.*)$", l)
+    if not m: continue
+    k = re.match(r"^  '([\w-]+)': \{", m.group(2))
+    if k: cle = k.group(1)
+    if cle: blog[cle] = max(m.group(1), blog.get(cle) or '')
 json.dump({'pub': pub, 'maj': maj, 'blog': blog}, open('lib/dates-pages.json', 'w'), ensure_ascii=False, indent=0, sort_keys=True)
 manq = [u for u in urls if (not u.startswith('/blog/') or os.path.exists('app' + u + '/page.tsx')) and u not in pub]
 os.makedirs('/private/tmp/claude-501/s/164254526589/scratchpad/eeat', exist_ok=True); json.dump(sans, open('/private/tmp/claude-501/s/164254526589/scratchpad/eeat/sans.json', 'w')); print('repli sur la date du fichier :', len(sans))

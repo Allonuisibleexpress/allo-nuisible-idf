@@ -6,6 +6,7 @@ import { ARTICLES_PUCES_PIQURES } from './articles-puces-piqures'
 import { ARTICLES_VOISIN_OCCASION } from './articles-voisin-occasion'
 import { ARTICLES_NOUVEAUX } from './nouveaux'
 import { COMPLEMENTS_BLOG } from '@/lib/blog-complements'
+import { QUESTIONS_BLOG } from '@/lib/blog-questions'
 import { ARTICLES_PIGEON_PLAFOND } from './articles-pigeon-plafond'
 // Articles du blog Allo Nuisible IDF.
 // Sujets choisis par l'utilisateur (il a levé le 31/10/2026 la contrainte liée au blog d'allonuisibleexpress.fr).
@@ -16600,9 +16601,15 @@ const TOUS: Article[] = [
 
 // 25/12/2026 : suite ajoutée à certains articles (lib/blog-complements), temps de lecture recalculé (200 mots par minute)
 const motsBlocs = (b: Block[]) => JSON.stringify(b).split(/\s+/).length
-export const ARTICLES: Article[] = TOUS.map((a) => {
+const AVEC_COMPLEMENTS: Article[] = TOUS.map((a) => {
   const c = COMPLEMENTS_BLOG[a.slug]
   return c ? { ...a, readMin: a.readMin + Math.round(motsBlocs(c.blocks) / 200), blocks: [...a.blocks, ...c.blocks], faq: [...a.faq, ...c.faq], sources: [...a.sources, ...c.sources.filter((s) => !a.sources.some((x) => x.url === s.url))] } : a
+})
+
+// 26/12/2026 : questions tapées dans Google, une section chacune (lib/blog-questions.ts)
+export const ARTICLES: Article[] = AVEC_COMPLEMENTS.map((a) => {
+  const q = QUESTIONS_BLOG[a.slug]
+  return q ? { ...a, readMin: a.readMin + Math.round(motsBlocs(q.blocks) / 200), blocks: [...a.blocks, ...q.blocks], sources: [...a.sources, ...q.sources.filter((s) => !a.sources.some((x) => x.url === s.url))] } : a
 })
 
 export const getArticle = (slug: string) => ARTICLES.find((a) => a.slug === slug)
