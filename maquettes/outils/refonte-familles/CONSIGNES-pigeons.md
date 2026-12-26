@@ -33,7 +33,7 @@ sans retour à la ligne. Gras `**…**`, liens `[texte](/chemin)`. Dans `chiffre
   corniches, balcons filants, cours, verrières, gares, viaducs, quais, marchés, tours, toits plats, jardins. Mot-clé « dépigeonnage » ou « pigeons » + la ville dans les titres, code postal là où le modèle l'a.
 - **Aucun fait inventé** : ni rue, ni commerce, ni colonie de pigeons (« les pigeons de telle place »), ni chantier, ni proportion (« une fois sur deux »). Dire « un tel décor peut offrir… ». Cas annoncés « situation type », « imaginons ».
 - Habitudes des habitants : jamais affirmées ; écrire « si vous… », « quand un balcon reste vide… ».
-- Jamais tuer, capturer, empoisonner, stériliser, effaroucher avec un rapace : nous ne le proposons pas. Pas de dispositif électrique ni de laser.
+- Jamais tuer, capturer, empoisonner, stériliser, effaroucher avec un rapace : nous ne le proposons pas. Câble électrifié à basse tension : posé par l’équipe (confirmé le 26/12/2026), sur devis, le citer sobrement. Pas de laser ni d’ultrasons.
 - « **exterminateur** » : une fois au moins, uniquement pour dire que ce n'est pas le bon métier (titre de `cas`, reformulé à chaque ville). Jamais « exterminateur » à Drancy.
 - **Aucune société, aucun média, aucune personne nommés** (crédits photo exceptés). Pas de rue ni de lieu portant le nom d'une victime. Aucun rapprochement avec une guerre, un attentat ou un drame.
 - Pas de tiret long « — » ni « – ». Pas d'emoji.
