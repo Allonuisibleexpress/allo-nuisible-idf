@@ -11119,7 +11119,6 @@ const TOUS: Article[] = [
       { q: "Peut-on rester chez soi pendant la cryogénie ?", a: "Oui, en dehors de la pièce en cours de traitement. Il suffit d'aérer quelques minutes après le passage." },
       { q: "La cryogénie convient-elle à une chambre de bébé ?", a: "Oui, c'est l'une des raisons pour lesquelles nos clients la choisissent : aucun produit n'est déposé dans la pièce." },
       { q: "Le froid de l'hiver peut-il tuer les punaises de lit ?", a: "Non. Une pièce non chauffée n'atteint pas une température assez basse assez longtemps. Seul un froid intense, au contact, ou 72 heures au congélateur pour les petits objets, est efficace." },
-      { q: "La cryogénie tue-t-elle aussi les œufs ?", a: "Oui, le choc thermique tue les punaises et leurs œufs au contact. Il faut donc atteindre chaque endroit où ils se cachent." },
       { q: "La cryogénie mouille-t-elle le matelas ?", a: "Non. La neige carbonique passe directement à l'état de gaz : rien ne mouille et il ne reste aucun résidu." },
       { q: "Peut-on faire de la cryogénie soi-même ?", a: "Non. Elle demande un équipement professionnel, et la neige carbonique peut brûler la peau. Le CO2 libéré doit aussi être évacué en aérant." },
       { q: "Combien de passages faut-il ?", a: "En général un traitement complet puis un passage de contrôle, parce que la cryogénie n'agit pas après le passage." },
@@ -12322,9 +12321,7 @@ const TOUS: Article[] = [
       { q: "Une housse anti-acariens suffit-elle ?", a: "Elle aide énormément, surtout si elle enveloppe le matelas sur ses 6 faces, mais elle ne retire pas les acariens déjà présents : un traitement avant la pose est utile." },
       { q: "Faut-il traiter les oreillers ?", a: "Oui, ou les laver à 60 °C si l'étiquette le permet : ce sont des réservoirs à acariens." },
       { q: "Peut-on voir les acariens dans un matelas ?", a: "Non, les acariens de la poussière sont invisibles à l'œil nu. Si vous voyez de petits insectes ou des taches noires sur le matelas, pensez plutôt aux punaises de lit : voir notre article pour faire la différence." },
-      { q: "Une housse anti-acariens suffit-elle ?", a: "Elle est très utile si elle enveloppe le matelas sur ses 6 faces. Associez-la au lavage du linge de lit à 60 °C, à l'aération quotidienne et à une humidité maîtrisée." },
       { q: "Faut-il traiter le matelas d'un enfant allergique ?", a: "C'est en général utile, en plus des gestes de prévention. Nous utilisons alors la vapeur sèche ou la cryogénie, sans produit. Le suivi de l'allergie se fait avec le médecin." },
-      { q: "Combien coûte le traitement d'un matelas ?", a: "À partir de 120 € TTC pour une chambre (matelas, sommier, oreillers) à la vapeur sèche. Le devis est gratuit." },
     ],
     sources: [
       { label: 'Assurance maladie (ameli.fr), vivre au quotidien avec une allergie', url: 'https://www.ameli.fr/assure/sante/themes/allergie/vivre-allergique' },
