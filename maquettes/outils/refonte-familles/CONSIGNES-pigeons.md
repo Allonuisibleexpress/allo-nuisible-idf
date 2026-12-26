@@ -57,3 +57,12 @@ Ne lance **ni build, ni git, ni serveur**, ne touche à **aucun autre fichier** 
 
 ## Compte rendu (court)
 Par ville : nombre de mots, recopie, et tout fait écarté par prudence.
+
+## Petite couronne (26/12/2026, 2e lot)
+- Les 20 pages de Paris sont en ligne : lis aussi une page de Paris au choix pour ne pas la répéter. Liens `/depigeonnage/<voisine>` permis : arrondissements de Paris limitrophes et villes limitrophes de ce lot uniquement :
+  creteil, vitry-sur-seine, saint-maur-des-fosses, champigny-sur-marne, ivry-sur-seine, villejuif, boulogne-billancourt, nanterre, asnieres-sur-seine, colombes, courbevoie, rueil-malmaison, levallois-perret, issy-les-moulineaux,
+  saint-denis, montreuil, aubervilliers, aulnay-sous-bois, drancy, noisy-le-grand.
+- **Hors de Paris** : l'amende de 135 € et le nombre de 23 000 pigeons sont des données de la Ville de Paris. Ne les applique jamais à une autre commune. Pour le nourrissage : article 120 du règlement sanitaire départemental, sans montant.
+  Les 12 kg de fientes par an et l'acidité restent citables (« selon la Ville de Paris »).
+- Promesses déjà retirées à Paris, à ne pas écrire : escalier ou trottoir protégé, sacs doublés, perçages regroupés, balcon témoin, remise pour une pose groupée, dépose et repose du filet, grille de cheminée, passage « tous les jours », vitrines couvertes,
+  photos avant/après fournies, fiche technique remise. La garantie de pose est d'**un an**.
