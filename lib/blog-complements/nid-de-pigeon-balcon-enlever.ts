@@ -1,0 +1,133 @@
+import type { ComplementArticle } from './types'
+
+const complement: ComplementArticle = {
+  blocks: [
+    { t: 'h2', x: "De la première brindille à l'envol : le calendrier d'un nid de pigeon" },
+    { t: 'p', x: "**Comptez six à huit semaines entre le premier œuf et le départ des jeunes.** La femelle pond en général deux œufs, à deux jours d'intervalle. Ils éclosent au bout de 16 à 19 jours, et pas forcément le même matin. Les petits quittent ensuite le nid entre la quatrième et la sixième semaine. Avec ces repères, une simple photo permet de savoir où vous en êtes, et donc quand vous récupérerez votre balcon." },
+    { t: 'img', src: '/blog/pigeonneaux-eclosion-nid-balcon.jpg', alt: "Deux pigeonneaux au duvet jaune tout juste sortis de l'œuf dans un nid de brindilles posé sur un balcon, coquilles blanches à côté", legende: "Des **pigeonneaux qui viennent d'éclore** sur un balcon : duvet jaune, yeux fermés, coquilles encore dans le nid. À partir de ce jour, il reste environ un mois à patienter.", credit: 'MBH', licence: 'CC BY 4.0', page: 'https://commons.wikimedia.org/wiki/File:Bird_nest_on_the_balcony_of_Lomonosov_street,_100,_Krasnoyarsk_03.jpg' },
+    { t: 'table', head: ["Ce que vous voyez", "Où en est le couple", "Temps restant avant l'envol"], rows: [
+      ["Brindilles éparses, deux oiseaux qui tournent", "Il choisit l'endroit", "Rien n'a commencé"],
+      ["Un œuf blanc", "Ponte en cours, le second suit deux jours après", "6 à 8 semaines"],
+      ["Deux œufs, un parent toujours dessus", "Couvaison, 16 à 19 jours", "4 à 8 semaines"],
+      ["Petits jaunes, yeux fermés", "Éclosion toute récente", "4 à 5 semaines"],
+      ["Jeunes sombres, encore du duvet", "Ils grossissent à vue d'œil", "Quelques semaines, à suivre en photo"],
+      ["Jeunes emplumés, de la taille d'un adulte", "Premiers essais d'ailes", "Quelques jours"],
+    ] },
+    { t: 'p', x: "Les deux parents se relaient : le mâle prend souvent la place au milieu de la journée, la femelle le reste du temps. **Un adulte qui ne bouge pas pendant des heures n'est donc ni malade ni coincé**, il couve. Au début, les petits sont nourris avec une bouillie grasse fabriquée dans le jabot des parents, le « lait de pigeon ». Personne ne peut remplacer cela avec du pain ou des graines, ce qui explique pourquoi un petit retiré du nid a si peu de chances." },
+    { t: 'callout', tone: 'warn', title: "Le piège de la deuxième couvée", x: "La femelle commence parfois à couver de nouveaux œufs alors que les premiers petits sont encore nourris par le mâle. Si vous attendez « la semaine prochaine » pour nettoyer, vous risquez de trouver deux œufs frais et de repartir pour deux mois. Prenez le rendez-vous de pose avant l'envol, pas après." },
+
+    { t: 'h2', x: "Biset, ramier ou tourterelle : qui a niché dans votre jardinière ?" },
+    { t: 'p', x: "Regardez **le cou de l'adulte**, c'est l'indice le plus sûr. Une tache blanche de chaque côté : c'est un pigeon ramier, ou palombe. Un fin demi-collier noir sur la nuque et une silhouette beige, plus menue : c'est une tourterelle turque. Des reflets verts et violets, sans blanc ni noir bien dessiné : c'est le pigeon biset, celui des trottoirs. Les jeunes n'ont pas encore ces marques, attendez donc le retour d'un parent." },
+    { t: 'table', head: ["Repère", "Pigeon biset", "Pigeon ramier", "Tourterelle turque"], rows: [
+      ["Au premier regard", "Gris, souvent deux barres noires sur l'aile", "Gros, poitrine rosée, blanc au cou", "Fine, couleur sable, trait noir sur la nuque"],
+      ["Endroit préféré", "Recoin fermé, dessous de climatiseur", "Arbre, de plus en plus les jardinières", "Haie, arbre, balcon ou jardinière"],
+      ["Couvaison", "16 à 19 jours", "17 jours en moyenne", "Environ 16 jours"],
+      ["Départ des jeunes", "25 à 37 jours après l'éclosion", "Autonomes entre 20 et 35 jours", "19 à 21 jours après l'éclosion"],
+      ["Couvées possibles par an", "Jusqu'à 7 ou 8", "Jusqu'à 6 dans les régions chaudes", "Jusqu'à 7 si tout va bien"],
+    ] },
+    { t: 'img', src: '/blog/pigeon-ramier-jeunes-au-nid.jpg', alt: "Pigeon ramier adulte au nid dans un arbre, tache blanche au cou, avec deux jeunes au plumage brun", legende: "Un **pigeon ramier** et ses deux jeunes. L'adulte porte la tache blanche au cou, pas les petits : on identifie donc toujours sur le parent.", credit: 'Krigore', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Common_wood_pigeon_%E2%80%93_Go%C5%82%C4%85b_grzywacz_%E2%80%93_Columba_palumbus.jpg' },
+    { t: 'p', x: "Cette identification a une conséquence concrète. Une tourterelle libère la place en cinq semaines environ, un biset en demande plutôt sept. Et si l'oiseau n'est **pas un pigeon du tout**, tout change : l'hirondelle, le martinet ou le moineau sont protégés, nid compris. Dans ce cas, ne fermez rien et ne retirez rien, même en hiver. La liste des espèces et leur statut se trouvent sur notre page [dépigeonnage en Île-de-France](/services/pigeons)." },
+
+    { t: 'h2', x: "Œufs de pigeon sur le balcon : ce que la loi interdit, mot pour mot" },
+    { t: 'p', x: "Le pigeon n'est pas sur la liste des oiseaux protégés, et beaucoup en concluent qu'on peut jeter ses œufs. **C'est une erreur.** L'article L. 424-10 du code de l'environnement interdit de détruire, d'enlever ou d'endommager intentionnellement les nids et les œufs, sans réserver la règle aux espèces protégées. Le biset, le ramier et la tourterelle turque figurent d'ailleurs tous les trois dans la liste nationale des oiseaux que l'on peut chasser, ce qui les place sous le droit de la chasse, avec ses propres interdits." },
+    { t: 'ul', items: [
+      "**Des dérogations existent**, notamment pour la santé et la sécurité publiques, mais seulement si aucune autre solution ne convient. C'est l'administration qui les accorde, jamais le syndic, le gardien ou une entreprise.",
+      "**La mairie peut réguler** les pigeons de la commune, au titre de la salubrité publique. Ce pouvoir est celui du maire. Il ne se transmet pas à l'habitant du troisième étage.",
+      "**Les œufs factices ou piqués** que vous voyez cités sur internet viennent des pigeonniers municipaux, où des équipes suivent les couples sur la durée. Ce n'est pas un geste à reproduire chez soi.",
+      "**Le nid vide du pigeon des villes** se retire. La Ville de Strasbourg cite même le retrait des nids parmi les mesures attendues des propriétaires et des locataires.",
+    ] },
+    { t: 'p', x: "Le texte ne détaille pas chaque situation de balcon, et nous préférons vous le dire franchement. Pour un cas délicat (nid qui bloque un volet de secours, conduit obstrué, personne très fragile dans le logement), **écrivez à la préfecture** avant d'agir, photos à l'appui, et gardez la réponse. Ces informations sont générales et ne remplacent pas un conseil juridique." },
+
+    { t: 'h2', x: "Partager son balcon six semaines sans l'abîmer ni se fâcher avec le voisin" },
+    { t: 'p', x: "Attendre ne veut pas dire tout laisser faire. **L'objectif est de contenir le nid dans un coin** et d'éviter qu'un second s'installe à côté. Les parents acceptent souvent que vous traversiez le balcon, à condition de rester calme, de ne pas toucher au nid et de leur laisser une trajectoire libre pour entrer et sortir." },
+    { t: 'img', src: '/blog/pigeon-nourrit-petits-jardiniere-balcon.jpg', alt: "Pigeon biset adulte nourrissant ses deux petits au duvet jaune dans une jardinière blanche sur un balcon", legende: "Dans une **jardinière de balcon**, un pigeon nourrit ses deux petits au bec. À ce stade, on ne déplace pas le bac : on libère l'espace autour et on attend.", credit: 'Dzonatanas', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Feral_Pigeon_feeding_squabs,_Lithuania.jpg' },
+    { t: 'ol', items: [
+      "**Photographiez le nid chaque semaine**, à la même distance, sans flash. La date est enregistrée avec l'image : c'est votre calendrier et, plus tard, votre preuve auprès du bailleur.",
+      "**Videz le reste du balcon.** Cartons, étendoir, pots empilés, meuble sans porte : chaque recoin libre est une offre pour un deuxième couple.",
+      "**Protégez le sol** avec un carton ou un vieux drap autour de la zone, sans rien glisser sous le nid. Quand il est sale, humidifiez-le, repliez-le vers l'intérieur et jetez-le dans un sac fermé.",
+      "**Déplacez le linge** et gardez fermée la fenêtre la plus proche. Aérez par une autre pièce.",
+      "**Tenez le chat et le chien à l'intérieur**, ou ne les laissez sortir que sous vos yeux. Un chat sur un garde-corps à la poursuite d'un oiseau, c'est d'abord lui qui risque la chute.",
+      "**Ne mettez ni eau ni graines.** Les parents trouvent seuls de quoi nourrir la nichée. Une gamelle ferait venir d'autres pigeons, puis [les rats au pied de l'immeuble](/blog/nourrir-oiseaux-pigeons-attire-rats).",
+    ] },
+    { t: 'p', x: "Prévenez aussi le voisin du dessous. Un mot dans sa boîte aux lettres, avec la date prévue de l'envol, désamorce la plupart des disputes : « Des pigeons ont niché chez moi, je n'ai pas le droit de retirer les œufs. Le nettoyage et la protection sont prévus vers telle date. » **Une date change tout** : il sait que vous agissez et que cela a une fin." },
+
+    { t: 'h2', x: "Œuf abandonné, petit tombé, parent disparu : les cas où l'on hésite" },
+    { t: 'p', x: "Avant de conclure à un abandon, **observez de loin pendant une journée entière**. Les parents s'éloignent, se relaient, et peuvent rester à distance tant que vous êtes à la fenêtre. Pour les jeunes déjà emplumés, les visites se limitent souvent à quelques repas rapides : on les croit seuls alors qu'ils sont nourris." },
+    { t: 'table', head: ["Situation", "Ce que cela veut dire le plus souvent", "Le bon geste"], rows: [
+      ["Œufs découverts quelques minutes", "Relais entre les parents", "Fermer la fenêtre et s'éloigner"],
+      ["Aucun adulte vu pendant deux jours", "Abandon possible", "Appeler un centre de soins ou la LPO avec une photo"],
+      ["Petit sans plumes tombé du nid", "Il est en danger", "Le reposer dans le nid si vous l'atteignez sans vous pencher"],
+      ["Jeune emplumé qui volette au sol", "Il apprend à voler", "Le laisser, à l'abri des chats"],
+      ["Aile pendante, sang, oiseau couché", "Il est blessé", "Carton percé, calme, puis centre de soins"],
+      ["Adulte mort près du nid", "Un seul parent peut parfois continuer", "Demander conseil avant de toucher aux petits"],
+    ] },
+    { t: 'p', x: "On entend partout qu'un oisillon touché par l'homme sera rejeté. La Ville de Paris le dément : l'odeur humaine **n'empêche pas les parents de s'en occuper**. Mettez des gants, reposez-le, partez. En revanche, ne donnez ni eau, ni pain, ni lait : la Ligue pour la protection des oiseaux le déconseille sans l'avis d'un spécialiste. Et ne gardez pas l'oiseau chez vous, la détention d'un animal sauvage demande une autorisation." },
+
+    { t: 'h2', x: "Locataire, propriétaire, syndic : le bon message à envoyer dès les premiers œufs" },
+    { t: 'p', x: "N'attendez pas l'envol pour écrire. **Six semaines, c'est à peu près le temps qu'il faut pour obtenir un accord**, comparer les devis et caler une date. Le locataire s'occupe en principe du nettoyage courant de son balcon, mais une fixation dans la façade ne peut pas se faire sans le bailleur. Le partage des frais, cas par cas, est expliqué dans [nuisibles en location ou en copropriété : qui paie ?](/blog/nuisibles-location-copropriete-qui-paie)." },
+    { t: 'callout', tone: 'info', title: "Un modèle de message à copier", x: "« Bonjour, un couple de pigeons a niché sur le balcon du logement (adresse, étage). La photo du (date) montre deux œufs. Le code de l'environnement interdit de les retirer : le départ des jeunes est attendu vers le (date). Je demande votre accord écrit pour la pose d'une protection à partir de cette date, afin d'éviter une nouvelle ponte. Je joins un devis et les photos. Merci de me répondre avant le (date). »" },
+    { t: 'p', x: "Ce message fait trois choses utiles : il date le problème, il explique pourquoi vous n'avez pas agi plus tôt, et il demande une réponse précise. **Envoyez-le par e-mail, puis en recommandé** si rien ne vient. Si plusieurs balcons de la même façade ont un nid, signez à plusieurs : le sujet devient collectif et passe en [copropriété](/professionnels/coproprietes), avec un seul devis pour toute la colonne. Quand le propriétaire ou le syndic ne répond pas malgré plusieurs relances, le service d'hygiène de la mairie peut être saisi." },
+    { t: 'p', x: "Logement d'une personne sous tutelle ou curatelle ? Prévenez son représentant dès maintenant, car c'est à lui que **le devis doit être adressé**. Ajoutez une photo et la date estimée de l'envol, pour qu'il ait tout en un seul envoi." },
+
+    { t: 'h2', x: "Le jour de l'envol : récupérer son balcon en une demi-journée" },
+    { t: 'p', x: "**Vérifiez d'abord que le nid est vraiment vide**, à deux moments de la même journée, dont un le soir. Un jeune qui vient de décoller peut encore revenir se poser au même endroit. Regardez aussi derrière les pots : un second nid peut être déjà commencé à un mètre du premier. Aucun œuf, aucun petit, aucun adulte posé ? La fenêtre est ouverte, et elle se referme vite." },
+    { t: 'img', src: '/blog/ancien-nid-pigeon-fientes-balcon.jpg', alt: "Angle de balcon couvert de fientes sèches et de brindilles d'un ancien nid de pigeon de l'année précédente", legende: "Un **ancien nid** réduit à des brindilles sous une couche de fientes. À ce niveau de saleté, on ne balaie pas : on mouille, on ramasse, ou on fait venir une équipe équipée.", credit: 'HTO', licence: 'domaine public', page: 'https://commons.wikimedia.org/wiki/File:Pigeons%27_balcony.JPG' },
+    { t: 'ul', items: [
+      "**Le matin, on retire.** Le nid part en sac fermé, encore humide, avec la terre de la jardinière si elle est souillée. La méthode complète, gants et masque FFP2 compris, est dans [nettoyer des fientes de pigeon sans poussière](/blog/fientes-de-pigeon-dangers-nettoyage).",
+      "**À midi, on laisse sécher.** Une fixation collée sur un support humide ou sale tient mal. C'est aussi le moment de regarder si la gouttière ou l'évacuation du balcon est bouchée par des plumes.",
+      "**L'après-midi, on ferme.** Le filet, les pics ou la grille sont posés avant la tombée du jour, quand les pigeons rentrent.",
+      "**Le soir, on observe.** Le couple va tourner et se poser juste à côté. Notez l'endroit exact : c'est là qu'il manque quelque chose.",
+    ] },
+    { t: 'p', x: "Si vous devez laisser passer une nuit entre le nettoyage et la pose, **supprimez au moins le recoin** : retournez la jardinière, retirez le meuble, plaquez une planche devant le dessous du climatiseur sans gêner sa ventilation. Cela ne remplace pas une protection, mais cela évite de retrouver des brindilles le lendemain. Pour voir le résultat d'un chantier complet, avec les photos, lisez [balcon envahi par les pigeons : nettoyage et filet](/blog/depigeonnage-balcon-filet-nettoyage)." },
+    { t: 'p', x: "Et les petites bêtes ? Un nid qui vient de se vider peut laisser derrière lui des parasites et des larves qui mangent les plumes. Contrôlez l'appui de fenêtre et les plinthes les jours suivants. De petites larves poilues près d'un tapis ou d'un placard font penser aux [anthrènes](/services/anthrenes). Des boutons au réveil méritent une identification avant tout traitement : notre guide [punaise, puce ou moustique](/blog/piqures-punaise-puce-ou-moustique-difference) aide à trier." },
+
+    { t: 'h2', x: "Les 30 jours qui suivent : tester si votre balcon plaît encore" },
+    { t: 'p', x: "Un couple chassé de son site essaie de revenir. **C'est pendant le premier mois que tout se joue.** S'il échoue plusieurs fois, il finit par nicher ailleurs. S'il trouve un seul passage, il recommence comme si de rien n'était. Un contrôle de deux minutes, au bon moment, vaut mieux qu'une grande inspection au bout de six mois." },
+    { t: 'img', src: '/blog/pigeonneaux-pot-de-fleurs-balcon.jpg', alt: "Deux pigeonneaux au duvet jaune et gris serrés dans un grand pot de fleurs entouré de fientes, sur un balcon", legende: "Un simple **pot de fleurs** a suffi à ces deux petits. Un bac à moitié vide, abrité du vent et rarement déplacé, coche toutes les cases.", credit: 'Adityamadhav83', licence: 'CC BY 4.0', page: 'https://commons.wikimedia.org/wiki/File:Feral_Rock_Pigeon_chicks.jpg' },
+    { t: 'table', head: ["Moment", "Ce que vous regardez", "Si vous trouvez quelque chose"], rows: [
+      ["Le lendemain matin", "Brindilles fraîches, fientes sous le point de pose", "Retirer tout de suite, chercher le passage"],
+      ["Première semaine", "Oiseaux posés à côté de la protection", "Compléter la zone oubliée"],
+      ["Deuxième semaine", "Angles du filet, tension, fixations", "Resserrer avant qu'un trou ne s'ouvre"],
+      ["Troisième semaine", "Balcons voisins, étage du dessus", "Prévenir le syndic si le couple s'est déplacé"],
+      ["Un mois", "Plus de passage ni de fientes fraîches", "Contrôle deux fois par an ensuite"],
+    ] },
+    { t: 'p', x: "Quelques habitudes aident à rester tranquille. Plantez les jardinières de façon dense, ou couvrez la terre d'un grillage à plat : le pigeon cherche un creux, pas un massif. Ouvrez le balcon régulièrement, même en hiver. **Un balcon utilisé attire moins qu'un balcon oublié.** Avant de partir en vacances, retirez les brindilles et rangez les coussins, car trois semaines d'absence suffisent largement pour deux œufs." },
+
+    { t: 'h2', x: "Quand nous appeler, et ce que nous pouvons faire avant l'envol" },
+    { t: 'p', x: "Appelez dès que vous voyez des œufs, pas quand tout est couvert de fientes. Nous sommes une société de dépigeonnage basée à Saint-Maurice et nous répondons en 5 minutes, 7j/7. À partir de vos photos, le technicien estime le stade du nid, vous donne **une période de pose réaliste** et prépare le devis pour votre bailleur ou votre syndic. S'il y a des œufs ou des petits, il ne les retire pas : il protège ce qui peut l'être autour, et il revient quand la place est libre." },
+    { t: 'ul', items: [
+      "**Avant l'envol** : identification de l'oiseau, mesures, choix du filet ou des pics, dossier avec photos pour la copropriété.",
+      "**Après l'envol** : retrait du nid vide, nettoyage des fientes, désinfection, pose de la protection dans la foulée.",
+      "**Situations d'urgence** : pigeon coincé derrière un filet, aération bouchée par un nid, oiseau entré dans le logement. Envoyez une photo ou une vidéo, nous vous disons quoi faire en attendant.",
+    ] },
+    { t: 'p', x: "Le traitement d'un balcon ou d'un rebord commence **à partir de 150 € TTC**, nettoyage compris, avec un devis gratuit avant toute intervention. Le détail de ce qui fait varier le montant est sur la page [prix du dépigeonnage](/tarifs/pigeons). Méfiez-vous d'un prestataire qui propose de faire disparaître des œufs le jour même : il vous expose à une infraction pour gagner du temps." },
+  ],
+  faq: [
+    { q: "Combien de temps un pigeon couve-t-il ses œufs ?", a: "Entre 16 et 19 jours pour le pigeon des villes. Les deux parents se relaient sur le nid. Les œufs étant pondus à deux jours d'intervalle, les petits peuvent sortir avec un léger décalage." },
+    { q: "Peut-on déplacer un nid de pigeon de quelques mètres ?", a: "Non, ne le faites pas. Déplacer un nid occupé revient à l'enlever de l'endroit choisi par les parents, qui risquent de ne plus s'en occuper. Attendez l'envol, puis retirez le nid et fermez l'accès." },
+    { q: "Que risque-t-on à jeter des œufs de pigeon ?", a: "Une poursuite est possible, car le code de l'environnement interdit de détruire ou d'enlever intentionnellement les nids et les œufs. Demandez un avis écrit à la préfecture si la situation présente un vrai danger." },
+    { q: "Les pigeons nichent-ils aussi en hiver ?", a: "Oui, le pigeon biset peut pondre à n'importe quelle saison s'il trouve un abri et de la nourriture. La tourterelle turque en est capable aussi. Un balcon n'est donc pas tranquille parce que c'est décembre." },
+    { q: "Comment savoir si un nid de pigeon est abandonné ?", a: "Observez-le de loin, matin, midi et soir, pendant au moins deux jours. Un nid sans œuf, sans petit et sans adulte, avec des brindilles sèches et poussiéreuses, est vide. S'il reste des œufs que personne ne couve, demandez conseil à un centre de soins avant d'y toucher." },
+    { q: "Un pigeon peut-il attaquer quand on approche du nid ?", a: "Il peut gonfler ses plumes, grogner et donner des coups d'aile pour défendre ses petits. Cela surprend plus que cela ne blesse. Reculez simplement, et évitez de laisser un enfant s'approcher seul." },
+    { q: "Peut-on continuer à arroser ses plantes à côté du nid ?", a: "Oui, si vous arrosez doucement au pied des autres pots, sans mouiller le nid. Évitez le jet et les longues séances de jardinage à cet endroit. Les parents s'habituent à une présence calme et régulière." },
+    { q: "Le même couple revient-il l'année suivante ?", a: "Très souvent, et parfois dès les semaines qui suivent. Un même nid peut servir plusieurs fois et devenir plus épais à chaque couvée. C'est pourquoi il faut retirer le nid vide et fermer l'endroit le même jour." },
+    { q: "Peut-on poser un filet pendant que les pigeons nichent ?", a: "Pas devant un nid occupé : les parents ne pourraient plus entrer et les petits mourraient derrière les mailles. On peut en revanche préparer les mesures, commander le filet et protéger une autre partie du balcon." },
+    { q: "Une chouette en plastique empêche-t-elle un couple de nicher ?", a: "Rarement plus de quelques jours. Les pigeons comprennent vite que l'objet ne bouge pas. Un leurre peut gagner un peu de temps avant la pose d'une vraie barrière, il ne la remplace pas." },
+  ],
+  sources: [
+    { label: "AIDA Ineris, code de l'environnement : article L. 424-10 (nids, œufs et dérogations)", url: 'https://aida.ineris.fr/reglementation/livre-iv-patrimoine-naturel-partie-legislative' },
+    { label: "AIDA Ineris, arrêté du 26 juin 1987 : liste des espèces de gibier (biset, ramier, tourterelle turque)", url: 'https://aida.ineris.fr/reglementation/arrete-260687-fixant-liste-especes-gibier-dont-chasse-est-autorisee' },
+    { label: "AIDA Ineris, arrêté du 29 octobre 2009 : liste des oiseaux protégés", url: 'https://aida.ineris.fr/node/33441' },
+    { label: "Assemblée nationale, réponse ministérielle du 10 décembre 2024 sur les pigeons urbains (rôle du maire)", url: 'https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1822.pdf' },
+    { label: "Ville de Strasbourg, les pigeons (retrait des nids, propriétaires et locataires, pigeonniers)", url: 'https://www.strasbourg.eu/les-pigeons' },
+    { label: "Ville de Paris, pigeons : démêlez le vrai du faux (espèces, lieux de nidification)", url: 'https://www.paris.fr/pages/pigeons-demelez-le-vrai-du-faux-sur-ces-oiseaux-des-villes-7515' },
+    { label: "Ville de Paris, comment réagir face à un jeune animal sauvage isolé ?", url: 'https://www.paris.fr/pages/comment-reagir-face-a-un-jeune-animal-sauvage-isole-17506' },
+    { label: "LPO Occitanie, fiche conseils colombidés en détresse, septembre 2024", url: 'https://tarn.lpo.fr/wp-content/uploads/2024/09/FM-Colombdes-2024.pdf' },
+    { label: "Wikipédia, Pigeon biset (ponte, éclosion, envol, nouvelle couvée)", url: 'https://fr.wikipedia.org/wiki/Pigeon_biset' },
+    { label: "Wikipédia, Pigeon ramier (nid, incubation, jeunes)", url: 'https://fr.wikipedia.org/wiki/Pigeon_ramier' },
+    { label: "Wikipédia, Tourterelle turque (nid sur les balcons, incubation, jeunes)", url: 'https://fr.wikipedia.org/wiki/Tourterelle_turque' },
+    { label: "Service-public.fr, réparations et entretien à la charge du locataire", url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F31697' },
+  ],
+}
+
+export default complement
