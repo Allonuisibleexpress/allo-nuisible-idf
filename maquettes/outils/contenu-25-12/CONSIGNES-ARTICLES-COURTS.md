@@ -33,3 +33,8 @@ Lis d'abord `CONSIGNES.md` (même dossier) en entier : faits autorisés, règles
 `python3 maquettes/outils/contenu-25-12/verif.py lib/blog-complements/<slug>.ts` : zéro ERREUR. Ensuite relis le fichier entier une fois, comme un client.
 Ne lance ni build, ni commande Git, ni serveur (celui du port 3141 tourne déjà). N'écris que tes fichiers et tes photos.
 Rends en 8 lignes au plus : fichiers, ligne de contrôle, engagements écrits au nom de l'entreprise à faire confirmer, points non vérifiés.
+
+## Lot 3 (décembre 2026) : répondre aux questions longues
+- Au moins la moitié des h2 et des questions s'écrivent comme une vraie personne les tape ou les dicte, avec sa situation, et la réponse vient **dès la première phrase**, en gras.
+- `lib/blog-questions.ts` et les suites des lots 1 et 2 : ne reprends aucune question déjà traitée, une phrase et un lien suffisent.
+- N'invente jamais une statistique de recherche ni « Google dit que ».
