@@ -28,7 +28,7 @@ export default function VideoCarte({ src, poster, fiche, youtube, pageActuelle, 
         ) : (
           <button type="button" onClick={() => setLecture(true)} className="group absolute inset-0 w-full h-full">
             <span className="sr-only">Lire la vidéo : {fiche.titre}</span>
-            {poster && <img src={poster} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />}
+            {poster && <img src={poster} alt={`Vidéo d’intervention : ${fiche.titre}, ${fiche.lieu}`} loading="lazy" className="absolute inset-0 w-full h-full object-cover" />}
             <span className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.65) 100%)' }} />
             <span aria-hidden="true" className="absolute top-3 left-3 rounded-full px-3 py-1 text-[11px] font-black uppercase tracking-wider backdrop-blur-sm"
               style={{ background: t.badge, color: t.texte, border: `1px solid ${t.bord}` }}>{fiche.badge}</span>

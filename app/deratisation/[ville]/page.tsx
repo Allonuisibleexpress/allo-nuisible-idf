@@ -47,6 +47,7 @@ import AvisGoogle from '@/components/AvisGoogle'
 import { avisVille } from '@/lib/avis-google'
 import MediasChantier from '@/components/MediasChantier'
 import VideosEnHaut from '@/components/VideosEnHaut'
+import LogementsVille from '@/components/LogementsVille'
 import { distanceDe, mentionDistance, deVille } from '@/lib/videos-proches'
 import FaqLien from '@/components/FaqLien'
 import { existePage, depDeCode } from '@/lib/villes-famille'
@@ -288,6 +289,8 @@ export default function DeratisationVillePage({ params }: { params: { ville: str
             <RefonteSociete r={r} />
             <PhotoNuisibleVille basePath="/deratisation" a={r ? '' : v.a} />
             <RefonteQuartiers r={r} />
+            {/* paris-16 : page en 1re position, à ne pas modifier */}
+            {v.slug !== 'paris-16' && <LogementsVille slug={v.slug} nom={v.nom} a={v.a} famille="rats" />}
             <RefonteSignes r={r} slug={v.slug} nom={v.nom} a={v.a} cp={codePostal(v.slug)} b={b} />
             {b && <DeratPourquoi b={b} />}
           </>

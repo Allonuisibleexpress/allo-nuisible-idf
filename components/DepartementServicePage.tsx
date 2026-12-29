@@ -64,6 +64,7 @@ import { PlusSignes, PlusChiffres, PlusLogements, PlusGuide, PlusCalendrier, Plu
 import { PunSociete, PunQuartiers, PunIntervention, PunCas, PunQuiPaie, PunLocal, PunBloc, PunEssentielVille, PunAttenteVille } from '@/components/RefontePunaises'
 import { enrichi } from '@/components/ArticleService'
 import VideosEnHaut from '@/components/VideosEnHaut'
+import { videosNidsDep } from '@/lib/videos-proches'
 import { MiniaturesChantier } from '@/components/ContenuNuisible'
 import { CHANTIER_DIOGENE, VIDEO_CRYO_TETE_DE_LIT, ARTICLE_CRYO_TETE_DE_LIT } from '@/lib/photos-chantiers'
 const LE_DEP: Record<DepSlug, string> = { paris: 'Paris', 'val-de-marne': 'le Val-de-Marne', 'hauts-de-seine': 'les Hauts-de-Seine', 'seine-saint-denis': 'la Seine-Saint-Denis', essonne: 'l’Essonne', yvelines: 'les Yvelines', 'seine-et-marne': 'la Seine-et-Marne', 'val-d-oise': 'le Val-d’Oise' }
@@ -380,6 +381,12 @@ export default function DepartementServicePage({ s, d }: { s: ServiceDep; d: Dep
             titre={`Punaises de lit ${dep.dans} (${dep.code}) : notre intervention en vidéo`}
             intro={`Chez une cliente de Paris 16e, tout le logement a été traité par cryogénie, sans produits chimiques ni biocide : la vidéo montre la tête de lit en bois, joint par joint. La méthode est la même partout ${dep.dans}.`}
             lien={{ href: ARTICLE_CRYO_TETE_DE_LIT, label: 'Lire le récit de l’intervention' }} />
+        )}
+        {/* 29/12/2026 : chantiers filmés de guêpes et de frelons, données VideoObject */}
+        {(s === 'guepes' || s === 'frelons') && (
+          <VideosEnHaut videos={videosNidsDep(s).videos} mentions={videosNidsDep(s).mentions}
+            titre={`Destruction de nid de ${s === 'guepes' ? 'guêpes' : 'frelons'} ${dep.dans} (${dep.code}) : nos interventions en vidéo`}
+            intro={`Vrais chantiers filmés par nos techniciens en Île-de-France. La méthode est la même partout ${dep.dans}.`} />
         )}
         <BandeauDevis slug={d + s} mot={c.label.toLowerCase()} a={dep.dans} prix={c.prix} />
         {ctx && <RefonteEssentiel {...ctx} />}

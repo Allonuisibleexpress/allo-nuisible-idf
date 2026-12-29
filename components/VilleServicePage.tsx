@@ -16,6 +16,7 @@ import BandeauDevis from '@/components/BandeauDevis'
 import Footer from '@/components/Footer'
 import ContexteLocal from '@/components/ContexteLocal'
 import ChiffresVille from '@/components/ChiffresVille'
+import LogementsVille from '@/components/LogementsVille'
 import { PucesBloc1, PucesBloc2, melange } from '@/components/PucesVilleExtra'
 import ContactMairie from '@/components/ContactMairie'
 import type { ServiceLocal } from '@/components/ContexteLocal'
@@ -30,6 +31,7 @@ import GalerieChantiersVille, { photosChantierVille } from '@/components/Galerie
 import { MiniaturesChantier } from '@/components/ContenuNuisible'
 import MediasChantier from '@/components/MediasChantier'
 import VideosEnHaut from '@/components/VideosEnHaut'
+import { deVille, videosNids } from '@/lib/videos-proches'
 import FaqLien from '@/components/FaqLien'
 import { existePage, depDeCode } from '@/lib/villes-famille'
 import { CHANTIERS_VILLE } from '@/lib/photos-chantiers'
@@ -173,6 +175,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
   ][rang % 3]
   const sl = serviceLocal(c.pilier.href, c.basePath)
   const profil = PROFILS[sl as keyof typeof PROFILS]
+  const nids = c.basePath === '/destruction-nid-guepes' ? videosNids('guepes', v.slug, v.nom, v.a) : c.basePath === '/destruction-nid-frelon' ? videosNids('frelons', v.slug, v.nom, v.a) : null
   const avisLocaux = sl === 'souris' || sl === 'cafards' ? avisVille(sl, v.slug) : []
   // FAQ : la question propre à la ville, puis 2 questions générales en rotation
   const generales = v.faq.slice(1)
@@ -263,6 +266,12 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
         {(CHANTIERS_VILLE[sl]?.[v.slug]?.videos?.length ?? 0) > 0 && (
           <VideosEnHaut videos={CHANTIERS_VILLE[sl][v.slug].videos!} titre={`Notre chantier ${v.a} en vidéo`} lien={CHANTIERS_VILLE[sl][v.slug].lien} />
         )}
+        {/* 29/12/2026 : guêpes et frelons, chantiers filmés les plus proches (lieu et distance réels), données VideoObject */}
+        {!(CHANTIERS_VILLE[sl]?.[v.slug]?.videos?.length) && nids && (
+          <VideosEnHaut videos={nids.videos} titre={`${c.basePath.includes('guepes') ? 'Destruction de nid de guêpes' : 'Destruction de nid de frelons'} : nos interventions en vidéo près ${deVille(v.nom)}`}
+            intro={nids.surPlace ? undefined : `Nous n’avons pas encore filmé d’intervention ${v.a}. Voici nos chantiers filmés les plus proches : la méthode est la même chez vous.`}
+            mentions={nids.mentions} />
+        )}
 
         <BandeauDevis slug={v.slug} mot={MOT_DEVIS[sl]} a={v.a} prix={premierPrix(c.enBref) ?? PRIX_DEPART[sl] ?? null} />
 
@@ -273,6 +282,7 @@ export default function VilleServicePage({ v, villes, c, r }: { v: Ville; villes
             <PunQuartiers r={r} />
             <CafEspeces r={r} />
             <PunLocal r={r} />
+            {(c.basePath === '/destruction-nid-guepes' || c.basePath === '/destruction-nid-frelon') && <LogementsVille slug={v.slug} nom={v.nom} a={v.a} famille={c.basePath.includes('guepes') ? 'guepes' : 'frelons'} />}
           </>
         ) : (<>
         {/* ── CONTEXTE LOCAL ── */}
