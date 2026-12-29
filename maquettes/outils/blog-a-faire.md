@@ -54,3 +54,20 @@ Cocher [x] quand l'article est en ligne, avec la date et le slug.
 - [x] 14/12 demenagement-ne-pas-emmener-nuisibles (Déménagement : ne pas emmener les nuisibles)
 - [x] 16/12 mites-alimentaires-ou-mites-des-vetements-difference (Mites alimentaires ou mites des vêtements : la différence)
 - [x] 16/12 poisson-d-argent-maison-causes-solutions (Poisson d'argent dans la maison)
+
+## À faire (ajoutés le 23/12, validés par l'utilisateur)
+
+EXIGENCES (demande de l'utilisateur du 23/12 : « très très bien faits, beaucoup de mots et de contenu ainsi que des photos »).
+Elles remplacent les minimums de la tâche planifiée (2 000 mots, 4 à 6 photos) :
+- viser au moins 5 000 mots dans la page, comme les articles renforcés le 22/12 (aoûtats, bébé cafard, œufs de punaises) ; du contenu utile et sourcé, jamais de remplissage ni de répétition ;
+- viser 8 à 10 photos différentes, chacune regardée avant usage, légendée et créditée, placées tout au long du texte ; vraies photos de chantier d'abord quand elles correspondent au sujet ;
+- au moins 4 tableaux, un « En bref » en haut, des intertitres percutants, des étapes concrètes, les erreurs à éviter, FAQ de 12 à 15 questions ;
+- si les sources ou les photos fiables manquent pour atteindre ces objectifs, publier moins long plutôt que d'inventer, et le dire dans le rapport ;
+- la qualité passe avant le nombre : si 2 articles à ce niveau ne tiennent pas dans un passage, n'en publier qu'un et laisser l'autre non coché.
+
+- [x] 24/12 punaises-de-lit-chez-le-voisin-que-faire (Punaises de lit chez le voisin : que faire)
+- [x] 24/12 meuble-occasion-punaises-de-lit-inspection (Meuble d'occasion : éviter d'y ramener des punaises de lit)
+- [x] 25/12 fientes-de-pigeon-dangers-nettoyage (Fientes de pigeon : risques pour la santé et nettoyage)
+- [x] 25/12 bruits-faux-plafond-quel-animal (Bruits dans le faux plafond : quel animal)
+- [x] 26/12 cafards-refrigerateur-electromenager (Cafards dans le réfrigérateur et l'électroménager)
+- [x] 29/12 punaises-de-lit-logement-etudiant (Punaises de lit en logement étudiant)
