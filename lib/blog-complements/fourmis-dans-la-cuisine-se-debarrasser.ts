@@ -1,0 +1,128 @@
+import type { ComplementArticle } from './types'
+
+const complement: ComplementArticle = {
+  blocks: [
+    { t: 'h2', x: "J'ai trouvé des fourmis dans le sucre, la farine ou le miel : faut-il tout jeter ?" },
+    { t: 'p', x: "**Jetez ce qui est ouvert et envahi, gardez ce qui est resté fermé, et lavez l'extérieur des emballages.** Une fourmi ne vit pas dans votre paquet de sucre : elle vient se servir et repart. Mais avant d'arriver là, elle a marché sur le sol, dans la poubelle ou le long d'un tuyau. L'université du Kentucky et l'agence allemande de l'environnement le disent toutes les deux : les fourmis souillent les aliments sur lesquels elles passent." },
+    { t: 'p', x: "Une étude publiée en 2018 par l'université de Maurice a mesuré ce risque sur 50 fourmis ramassées dans des cuisines. Des coliformes ont été trouvés sur 52 % d'entre elles, Escherichia coli sur 18 %, des salmonelles sur 8 % et des listerias sur 6 %. Les auteurs concluent que ces fourmis **peuvent transporter des bactéries** d'une surface à une autre. Il s'agissait de deux espèces tropicales, sous un autre climat : l'étude ne prouve pas que quelqu'un est tombé malade, ni que vos fourmis portent la même chose. Elle suffit à justifier un tri." },
+    { t: 'table', head: ["Aliment", "Ce que nous conseillons", "Pourquoi"], rows: [
+      ["Sucre, farine, semoule ouverts", "Jeter le paquet envahi", "Impossible de trier les grains touchés"],
+      ["Miel, confiture, sirop ouverts", "Jeter s'il y a des fourmis dedans", "Elles s'engluent et y restent"],
+      ["Pot fermé, fourmis dehors", "Garder, laver le pot et le couvercle", "Le contenu n'a pas été touché"],
+      ["Gâteau, pain, plat sans couvercle", "Jeter", "Aliment mangé tel quel, sans cuisson"],
+      ["Fruits et légumes entiers", "Laver, éplucher, couper l'abîmé", "La peau protège si elle est intacte"],
+      ["Croquettes du chien ou du chat", "Jeter la gamelle, vérifier le sac", "Un sac ouvert peut nourrir la file"],
+    ] },
+    { t: 'p', x: "Ce tableau donne des repères de prudence, pas une règle sanitaire officielle. Si une personne fragile ou un bébé mange à la maison, soyez plus strict : dans le doute, on jette. Et si les intrus sont des coléoptères bruns ou de petits papillons, l'histoire change, car eux se reproduisent dans les paquets : voyez les [mites alimentaires en cuisine](/blog/mites-alimentaires-cuisine)." },
+    { t: 'img', src: '/blog/fourmis-autour-goutte-de-miel.jpg', alt: "Une quinzaine de petites fourmis rousses rangées autour d'une goutte de miel", legende: "Des fourmis alignées autour d'une goutte de miel. Une seule goutte sous un pot suffit à occuper toute une équipe d'ouvrières.", credit: "Balaram Mahalder", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Ant_and_honey1.jpg" },
+
+    { t: 'h2', x: "J'ai tout nettoyé et elles reviennent chaque matin au même endroit" },
+    { t: 'p', x: "**Votre ménage n'est pas en cause : elles reviennent parce que la colonie, elle, n'a pas bougé.** Chaque matin, de nouvelles éclaireuses repartent du même nid, passent par la même fente et retombent sur le même plan de travail. Laver la piste aide surtout au tout début, quand quelques fourmis seulement ont trouvé le chemin. Une fois la route bien installée, l'éponge ne fait que retarder la file." },
+    { t: 'p', x: "Il reste parfois une source que l'on ne voit pas, parce qu'elle ne ressemble pas à de la nourriture. L'université de Californie conseille de laver **l'extérieur des bocaux** et de rincer les canettes avant de les mettre au tri. L'agence allemande de l'environnement ajoute les bouteilles sucrées stockées en attendant d'être rapportées. Dans une cuisine francilienne, cela donne une petite liste à vérifier un soir, lampe à la main :" },
+    { t: 'ul', items: [
+      "Le dessous du pot de miel et de la bouteille de sirop, et le rond collant laissé sur l'étagère.",
+      "Le bac de tri, avec ses canettes, ses briques de jus et ses pots de yaourt non rincés.",
+      "Le tiroir ramasse-miettes du grille-pain et le bas de la machine à café.",
+      "Le joint entre le plan de travail et la crédence, où le sucre fondu s'infiltre.",
+      "Le seau à compost et l'eau qui stagne dessous.",
+      "Le sol sous la chaise haute d'un enfant et derrière la poubelle.",
+    ] },
+    { t: 'p', x: "Si tout est propre et que la file persiste après quelques jours, arrêtez de frotter. **Notez plutôt l'heure et le point exact où elles apparaissent** : cette information est la plus utile au technicien, car elle mène à l'entrée, et l'entrée mène au nid." },
+    { t: 'callout', tone: 'info', title: "Pourquoi maintenant, alors qu'hier il n'y en avait pas ?", x: "Une invasion soudaine peut s'expliquer par la météo ou par la disparition d'une autre source de nourriture. L'université de Californie cite le temps chaud et sec, ainsi que les sols inondés, qui poussent les fourmis vers les bâtiments. Une fourmi seule est généralement une éclaireuse : c'est le bon moment pour chercher par où elle est entrée." },
+
+    { t: 'h2', x: "Elles sortent du lave-vaisselle, d'une prise ou du four : est-ce que le nid est dedans ?" },
+    { t: 'p', x: "**Pas forcément : il peut être derrière, dessous, ou plus loin dans le mur.** Les fourmis suivent les fils et les tuyaux comme des rails (université de Californie). Un appareil encastré leur offre un passage caché, de la chaleur et parfois un peu d'eau. L'université du Kentucky signale aussi des nids installés derrière des appareils, des placards, des encadrements ou sous une dalle. Le point de sortie donne donc une direction, pas une adresse." },
+    { t: 'table', head: ["Elles sortent de", "Ce que cela suggère", "À faire, sans démonter"], rows: [
+      ["Joint ou bas du lave-vaisselle", "Passage le long des tuyaux d'eau", "Nettoyer le filtre, chercher une fuite"],
+      ["Prise ou interrupteur", "Circulation dans la gaine du mur", "Ne rien injecter, photographier"],
+      ["Dessous du four", "Miettes grasses, chaleur", "Appareil froid, nettoyer le sol autour"],
+      ["Socle de la bouilloire", "Humidité et tiédeur", "Débrancher, vider, déplacer"],
+      ["Trou de tuyau sous l'évier", "Entrée depuis une gaine ou un voisin", "Repérer, sans boucher avant traitement"],
+      ["Joint de carrelage au sol", "Nid possible sous la dalle", "Regarder s'il y a du sable rejeté"],
+    ] },
+    { t: 'p', x: "Une espèce mérite une attention particulière près des appareils : la **fourmi pharaon**. L'agence allemande de l'environnement indique qu'elle installe son couvain entre 22 et 30 °C, près des tuyaux d'eau chaude et du chauffage, et qu'elle peut entrer dans des ordinateurs, des téléviseurs ou des prises, avec un risque de court-circuit." },
+    { t: 'img', src: '/blog/fourmis-pharaon-bas-de-meuble.jpg', alt: "De nombreuses petites fourmis rousses rassemblées sous une bande décollée, au bas d'un panneau blanc", legende: "Des fourmis pharaons dans une habitation, à découvert après le décollement d'une bande au bas d'un panneau. Elles tiennent dans un espace de quelques millimètres.", credit: "Exorbic", licence: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:Pharaoameisen.jpg" },
+    { t: 'callout', tone: 'warn', title: "Jamais d'aérosol dans une prise ou un appareil", x: "Un insecticide en bombe peut être inflammable, et une prise reste sous tension. Ne pulvérisez ni liquide ni aérosol dans une prise, un four ou un lave-vaisselle. Si des fourmis sortent d'un tableau électrique ou si une prise grésille, coupez le courant et faites venir un électricien avant le traitement." },
+
+    { t: 'h2', x: "Quelques fourmis dans la cuisine en plein mois de janvier, est-ce normal ?" },
+    { t: 'p', x: "**Non, des fourmis actives en plein hiver font penser à un nid au chaud, dans le bâtiment.** La fourmi noire des jardins niche à l'extérieur et ses incursions se produisent surtout au printemps, quand la nourriture manque encore dehors (agence allemande de l'environnement). En janvier, une petite file régulière raconte donc autre chose, même si elle ne compte que dix ouvrières." },
+    { t: 'p', x: "Regardez d'abord la taille et la couleur. **Minuscules et jaunâtres, environ 2 mm**, attirées par le jambon ou les croquettes autant que par le sucre : la fourmi pharaon est la première suspecte. Elle voyage avec des marchandises et peut gagner les logements voisins. N'essayez rien vous-même : l'agence allemande confie cette espèce aux professionnels, et notre page [service fourmis](/services/fourmis) détaille le protocole." },
+    { t: 'p', x: "**Bicolores, 2,5 à 4 mm, tête et ventre bruns, milieu plus clair** : il peut s'agir de Lasius brunneus, discrète et méconnue. Elle niche dans le bois et les isolants. L'agence allemande la présente comme la première responsable des dégâts de fourmis dans les bâtiments en Allemagne. Ses fourmis ailées peuvent apparaître à l'intérieur plus tôt que d'habitude dans l'année. Si vous en voyez, lisez aussi [fourmis volantes dans la maison](/blog/fourmis-volantes-maison)." },
+    { t: 'img', src: '/blog/fourmi-brune-lasius-brunneus-puceron.jpg', alt: "Fourmi Lasius brunneus au corps bicolore, brun clair au milieu et brun foncé à l'arrière, près d'un puceron sur une tige", legende: "Lasius brunneus auprès d'un puceron. Le milieu du corps est plus clair que l'arrière, un détail visible sur une photo nette.", credit: "Gilles San Martin", licence: "CC BY-SA 2.0", page: "https://commons.wikimedia.org/wiki/File:Lasius_brunneus_(53144284980).jpg" },
+
+    { t: 'h2', x: "Il y a du sable ou de la sciure au pied du mur : le nid est-il chez moi ?" },
+    { t: 'p', x: "**Un petit tas qui se reforme après le passage de l'aspirateur est l'un des meilleurs indices d'un nid tout proche.** Les ouvrières creusent, puis sortent les déblais. Leur nature renseigne sur l'endroit où elles travaillent. Attention, une trace isolée peut aussi venir d'un joint qui s'effrite ou d'un insecte du bois. C'est la répétition qui compte." },
+    { t: 'table', head: ["Ce que vous ramassez", "Piste la plus probable", "Urgence"], rows: [
+      ["Sable fin près d'un joint de sol", "Nid sous la dalle ou la terrasse", "À traiter avant le printemps"],
+      ["Billes ou miettes de polystyrène", "Galeries dans un isolant", "Rapide, l'isolant se dégrade"],
+      ["Débris de bois avec cocons vides", "Fourmis installées dans un bois", "Rapide, chercher l'humidité"],
+      ["Poudre de bois et trous ronds", "Plutôt un insecte du bois", "Identifier avant d'agir"],
+      ["Rien du tout, mais une file", "Nid sans doute à l'extérieur", "Suivre la file dehors"],
+    ] },
+    { t: 'p', x: "Pour la poudre accompagnée de trous ronds, comparez avec notre guide des [insectes xylophages dans une maison](/blog/insectes-xylophages-bois-maison). Pour les fourmis, prenez **trois jours d'observation** : aspirez, photographiez le sol propre, puis reprenez la même photo le lendemain et le surlendemain, à la même heure. Un tas qui revient au même endroit indique la sortie. Une file qui passe sous la porte sans laisser de débris oriente vers l'extérieur." },
+    { t: 'img', src: '/blog/nid-fourmis-sable-joint-pierre.jpg', alt: "Petit monticule de sable rejeté par des fourmis entre deux dalles d'un trottoir", legende: "Du sable remonté par des fourmis dans un joint entre deux dalles. Le même petit tas contre une façade ou une terrasse signale un nid à quelques pas de la cuisine.", credit: "Stephan Sprinz", licence: "CC BY 4.0", page: "https://commons.wikimedia.org/wiki/File:Ameisennest_in_einer_Steinfuge.jpg" },
+
+    { t: 'h2', x: "J'ai lu qu'un mélange de sucre et de borax les tue, mais j'ai un enfant de deux ans" },
+    { t: 'p', x: "**Ne le faites pas : un appât maison sucré est aussi attirant pour un enfant ou un chien que pour une fourmi.** Dans son bulletin Vigil'Anses de mai 2025, l'Agence de sécurité sanitaire a recensé 260 appels aux centres antipoison liés à des produits préparés à la maison, entre janvier 2016 et novembre 2024. Plus d'un tiers concernait des enfants de 1 à 6 ans. L'agence déconseille la fabrication d'appâts contre les insectes et les souris, précisément à cause du risque d'ingestion." },
+    { t: 'p', x: "L'ingrédient pose problème à lui seul. L'Anses rappelle que **l'acide borique est toxique pour la fertilité et pour l'enfant à naître**, et qu'il ne devrait pas être manipulé par les particuliers. Le borax est de la même famille chimique. Nous avons détaillé ce que valent ces poudres dans l'article sur les [remèdes maison contre les cafards](/blog/cafards-remedes-maison-acide-borique-bicarbonate) : le raisonnement vaut pour les fourmis." },
+    { t: 'p', x: "Il y a aussi une raison pratique. Un mélange trop fort tue l'ouvrière avant qu'elle rentre, un mélange trop faible nourrit la colonie. Vous prenez le risque sans obtenir le résultat. **Nous ne donnons donc aucune recette**, et nous vous déconseillons celles qui circulent, même présentées comme anciennes ou douces." },
+    { t: 'callout', tone: 'warn', title: "Un enfant ou un animal a touché un appât", x: "Retirez ce qui reste dans la bouche, gardez l'emballage et ne faites pas vomir. Appelez le centre antipoison au 01 45 42 59 59, joignable 24h/24, ou le 15 ou le 112 si la personne va mal (114 pour les personnes sourdes ou malentendantes). Pour un animal, appelez votre vétérinaire sans attendre les symptômes." },
+
+    { t: 'h2', x: "Mon appât est posé et rien ne change, ou elles l'ignorent" },
+    { t: 'p', x: "**Voir plus de fourmis les premiers jours est normal, les voir contourner l'appât ne l'est pas.** Un appât attire : l'université du Kentucky prévient que l'activité augmente d'abord, le temps que les ouvrières se passent le mot. En revanche, si elles passent à côté sans s'arrêter, il ne correspond pas à ce qu'elles cherchent, ou il est mal placé." },
+    { t: 'p', x: "Les fourmis changent de goût au fil de l'année. Le couvain a besoin de protéines, les adultes préfèrent le sucre : une colonie en pleine croissance peut donc bouder un gel sucré. C'est l'une des raisons pour lesquelles un produit acheté au hasard déçoit. **Le technicien identifie l'espèce** et choisit l'appât d'après elle, au lieu d'ajouter du produit." },
+    { t: 'p', x: "Trois gestes sabotent aussi un appât pourtant bien choisi :" },
+    { t: 'ul', items: [
+      "**Laver le plan de travail à l'endroit de la piste.** Nettoyez le reste de la cuisine, pas les abords de l'appât.",
+      "**Pulvériser un insecticide à côté.** Les ouvrières meurent ou évitent la zone, et rien ne revient au nid.",
+      "**Laisser une concurrence plus appétissante.** Un pot de confiture entrouvert gagne toujours contre un gel.",
+    ] },
+    { t: 'p', x: "Après l'un de nos passages, le résultat est en général visible sous 48 h. Si une activité persiste, appelez-nous plutôt que de compléter avec un autre produit : le mélange de méthodes brouille tout, et la garantie d'un an est faite pour cela." },
+
+    { t: 'h2', x: "Elles sont arrivées avec un pot de basilic ou des bûches : que faire de la plante ?" },
+    { t: 'p', x: "**Sortez le pot de la cuisine, posez-le sur une soucoupe d'eau et regardez ce qui en sort.** L'université de Californie classe les plantes en pot parmi les cachettes possibles d'un nid. Un basilic de supermarché reste rarement assez longtemps pour cela. Un citronnier rentré du balcon en octobre, lui, peut héberger une colonie entière sous sa motte." },
+    { t: 'p', x: "Regardez aussi sous les feuilles. Santé Canada recommande de vérifier la présence de pucerons sur les plantes d'intérieur, car leur miellat nourrit les fourmis. Une plante collante au toucher est un garde-manger. **Traiter les fourmis en laissant les pucerons revient à fermer une porte sur deux.** N'arrosez jamais une plante aromatique avec un insecticide : vous allez la manger." },
+    { t: 'p', x: "Pour le bois de chauffage, l'agence allemande de l'environnement conseille de contrôler les bûches et les branches avant de les rentrer. Gardez la réserve dehors, surélevée et loin de la façade, et ne rentrez que ce que vous brûlez dans la journée. Si une colonie se réveille dans le panier à bûches, ressortez-le tout de suite : ce nid-là n'a pas encore eu le temps de devenir le vôtre." },
+    { t: 'img', src: '/blog/fourmi-pharaon-cristal-de-sucre.jpg', alt: "Fourmi pharaon rousse à l'arrière plus sombre, les pattes posées sur un cristal de sucre", legende: "Une fourmi pharaon contre un cristal de sucre. Le grain, à peine visible à l'œil nu, donne l'échelle : elle est presque aussi petite que ce qu'elle mange.", credit: "Julian.szulc", licence: "CC BY 3.0", page: "https://commons.wikimedia.org/wiki/File:Monomorium_pharaonis_worker_with_sugar_crystal.jpg" },
+
+    { t: 'h2', x: "Quand appeler, et que préparer avant la visite du technicien" },
+    { t: 'p', x: "**Appelez sans attendre dans quatre cas** : des fourmis minuscules et jaunes, des débris qui se reforment, des fourmis qui sortent d'une installation électrique, ou une cuisine professionnelle. Dans un restaurant, une file en salle est une **urgence**, et notre page [nuisibles en restauration](/professionnels/restaurants) décrit la marche à suivre. Pour les autres situations, une semaine de file au même endroit suffit à justifier un appel." },
+    { t: 'ol', items: [
+      "**Capturez deux ou trois fourmis** dans un petit sachet fermé ou un tube. L'université du Kentucky conseille ce prélèvement, car l'espèce décide du traitement.",
+      "**Laissez la file en place** la veille et le jour même. Une cuisine lavée à grande eau ne montre plus rien.",
+      "**Dégagez l'accès** sous l'évier et au bas des meubles, sans démonter les plinthes.",
+      "**Signalez les produits déjà utilisés**, avec leur nom ou une photo de l'étiquette.",
+      "**Prévenez-nous** pour un jeune enfant, une grossesse, un animal ou un aquarium.",
+    ] },
+    { t: 'h3', x: "Je suis locataire et mon voisin en a aussi : qui doit agir ?" },
+    { t: 'p', x: "**Prévenez par écrit votre bailleur ou le syndic dès que deux logements sont touchés.** Un logement décent doit être exempt d'animaux nuisibles et de parasites, rappelle service-public.fr. Et une colonie qui circule dans une gaine se moque des cloisons : si un seul appartement est traité, elle se replie chez l'autre. La question de la facture a sa propre page, [qui paie en location ou en copropriété](/blog/nuisibles-location-copropriete-qui-paie)." },
+    { t: 'p', x: "Avant d'écrire, réunissez quatre choses : une photo nette des fourmis avec une pièce de monnaie à côté, le point de sortie, la date de la première file et la liste des voisins concernés. Un message factuel obtient une réponse plus vite qu'une colère. Pour un immeuble entier, notre page destinée aux [copropriétés et syndics](/professionnels/coproprietes) explique comment organiser un passage commun." },
+
+    { t: 'p', x: "Notre **société de désinsectisation**, basée à Saint-Maurice (94), intervient 7j/7 et 24h/24 dans toute l'Île-de-France, sans majoration le soir ni le week-end. Un **exterminateur de fourmis** sérieux cherche le nid avant d'ouvrir sa mallette. Le devis est gratuit, le traitement est proposé à partir de 120 € TTC ([le détail des prix](/tarifs/fourmis)), et vous recevez une attestation avec le rapport d'intervention. Envoyez une photo ou appelez le 07 68 07 72 19 : réponse en 5 minutes. Nous nous déplaçons par exemple à [Vincennes](/fourmis/vincennes), à [Saint-Maur-des-Fossés](/fourmis/saint-maur-des-fosses) et à [Ivry-sur-Seine](/fourmis/ivry-sur-seine)." },
+  ],
+  faq: [
+    { q: "J'ai mangé un gâteau avec des fourmis dedans, est-ce grave ?", a: "Arrêtez d'en manger, jetez le reste et surveillez comment vous vous sentez. Le souci vient surtout de ce que les fourmis ont pu déposer sur l'aliment, et nous ne pouvons pas en juger à distance. En cas de fièvre, de vomissements ou de diarrhée, ou si la personne est un nourrisson, une femme enceinte ou une personne fragile, demandez conseil à un médecin ou à un pharmacien." },
+    { q: "Je pars trois semaines en vacances et il y a une file dans la cuisine : que faire avant de partir ?", a: "Videz la poubelle et le tri, mettez le sucre et les gâteaux au réfrigérateur ou en bocal à joint, lavez la gamelle et essuyez l'évier. Ne laissez aucun appât bricolé. Si la file est installée depuis plusieurs jours, faites traiter avant le départ : une colonie tranquille pendant trois semaines a tout le temps de trouver une autre pièce." },
+    { q: "Des fourmis noires se promènent dans mon réfrigérateur, comment est-ce possible ?", a: "Le froid les ralentit mais ne les empêche pas d'entrer. Elles passent par un joint de porte usé ou sale, par exemple pour une coulure sucrée. Lavez le joint et le bac du bas, jetez les aliments ouverts qui sont touchés, puis regardez derrière l'appareil, où le moteur tiède peut abriter leur passage." },
+    { q: "Puis-je préparer le biberon de mon bébé sur un plan de travail où passent des fourmis ?", a: "Changez d'endroit tant que la file n'est pas supprimée. Gardez la boîte de lait fermée, rangez biberons et tétines dans un contenant clos, et lavez la surface à l'eau et au savon avant chaque préparation. N'utilisez aucun insecticide à proximité et signalez la présence du bébé au technicien dès l'appel." },
+    { q: "Pourquoi y a-t-il des fourmis chez moi et pas chez ma voisine du dessus ?", a: "Une colonie ne visite pas tout l'immeuble : elle exploite le trajet le plus court entre son nid et une source régulière. Votre fenêtre, votre gaine ou votre balcon se trouve sur sa route. Cela ne dit rien de la propreté de votre cuisine, et la situation peut s'inverser après des travaux ou un simple changement de météo." },
+    { q: "J'emménage demain et je découvre des fourmis dans la cuisine vide, dois-je le signaler ?", a: "Oui, faites-le noter sur l'état des lieux avec une photo datée, puis confirmez par écrit au bailleur. Une cuisine vide est aussi le meilleur moment pour un traitement : les placards sont accessibles et aucun aliment n'est exposé." },
+    { q: "Faut-il reboucher la fissure d'où sortent les fourmis dès maintenant ?", a: "Non, attendez la fin du traitement. Une sortie bouchée trop tôt oblige la colonie à en ouvrir une autre, parfois dans une pièce voisine, et l'on perd le seul repère fiable. Marquez l'endroit avec un morceau de ruban adhésif posé à côté, puis rebouchez quand plus aucune fourmi ne passe." },
+    { q: "Mes fourmis mordent quand je nettoie, est-ce une espèce différente ?", a: "Plusieurs espèces peuvent mordre ou piquer quand on les dérange. Gardez quelques individus dans un sachet fermé pour les faire identifier. Si la peau gonfle fortement, si la respiration devient difficile ou si un malaise survient, appelez le 15 ou le 112." },
+    { q: "Je suis en colocation et personne ne nettoie : le traitement servira-t-il à quelque chose ?", a: "Oui, si trois règles tiennent pendant quelques jours : aliments sucrés fermés, poubelle sortie chaque soir, aucun produit pulvérisé près des points d'appât. Affichez ces trois consignes sur le réfrigérateur. Le reste du ménage compte, mais il ne décide pas du résultat à lui seul." },
+  ],
+  sources: [
+    { label: "Université de Californie (UC IPM), Ants : éclaireuses, météo, plantes en pot, appâts", url: "https://ipm.ucanr.edu/home-and-landscape/ants/" },
+    { label: "Université du Kentucky, Ant Control for Householders (ENTFACT-619)", url: "https://entomology.mgcafe.uky.edu/ef619" },
+    { label: "Agence allemande de l'environnement (UBA), fourmi noire des jardins", url: "https://www.umweltbundesamt.de/schwarze-wegameise" },
+    { label: "Agence allemande de l'environnement (UBA), fourmis du bois et des isolants", url: "https://www.umweltbundesamt.de/holzameise" },
+    { label: "Agence allemande de l'environnement (UBA), fourmi pharaon", url: "https://www.umweltbundesamt.de/ameisen-pharaoameise" },
+    { label: "AIMS Microbiology (2018), université de Maurice : bactéries portées par des fourmis de cuisine", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6604928/" },
+    { label: "Anses, Vigil'Anses n° 25 (mai 2025) : intoxications par des produits faits maison", url: "https://vigilanses.anses.fr/sites/default/files/VigilAnses_N25_DIY.pdf" },
+    { label: "Santé.fr, produits faits maison : numéros d'urgence et centre antipoison", url: "https://www.sante.fr/enbref-6-conseils-pour-faire-vos-produits-maison-en-toute-securite" },
+    { label: "Santé Canada, fourmis : conseils de prévention", url: "https://www.canada.ca/fr/sante-canada/services/conseils-pour-controle-parasites/fourmis.html" },
+    { label: "Service-public.fr, logement décent", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2042" },
+  ],
+}
+
+export default complement
