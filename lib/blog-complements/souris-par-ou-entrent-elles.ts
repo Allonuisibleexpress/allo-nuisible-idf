@@ -1,0 +1,138 @@
+import type { ComplementArticle } from './types'
+
+const complement: ComplementArticle = {
+  blocks: [
+    { t: 'h2', x: "6 mm ou 1 cm : quelle est la vraie taille d'un trou de souris ?" },
+    { t: 'p', x: "**Les deux chiffres sont justes, parce qu'ils ne décrivent pas la même ouverture.** L'université de Californie distingue la fente et le trou : une souris s'aplatit sous un jour de 6 mm de haut, mais il lui faut près de 1 cm de large pour traverser une ouverture. L'université du Nebraska est plus sévère et parle d'un trou à peine plus grand que 6 mm. Celle du Kentucky retient une image : moins que le diamètre d'une petite pièce de 18 mm." },
+    { t: 'p', x: "Pour vos travaux, gardez la valeur la plus stricte et **fermez tout ce qui dépasse 6 mm**. Un jeune sorti du nid est plus fin qu'un adulte, et un bord de plastique ou de bois s'agrandit à coups de dents. Voici comment convertir ces millimètres en objets que vous avez déjà dans un tiroir." },
+    { t: 'table', head: ["Ce qui passe dans l'ouverture", "Taille approximative", "Ce que vous décidez"], rows: [
+      ["Une carte bancaire, rien de plus", "Moins de 1 mm", "Rien à faire contre les souris"],
+      ["Deux pièces de 2 € empilées", "Un peu plus de 4 mm", "À surveiller, à fermer si le bord est en bois ou en plastique"],
+      ["Un crayon ordinaire", "7 mm environ", "À fermer : une souris peut passer"],
+      ["Un petit doigt", "Plus de 1 cm", "À fermer en priorité"],
+      ["Deux doigts côte à côte", "Environ 3 cm", "À fermer avec du métal : un rat passe aussi"],
+    ] },
+    { t: 'p', x: "Mesurez aux deux extrémités et au milieu. Une porte peut être ajustée côté serrure et laisser 1 cm côté gonds, parce que le sol n'est pas droit. Notez chaque mesure avec une photo : la liste servira à acheter le bon matériau, ou à montrer au technicien ce qui a déjà été repéré." },
+
+    { t: 'h2', x: "J'ai des souris mais je ne trouve aucun trou : par où sont-elles entrées ?" },
+    { t: 'p', x: "**Par un passage caché derrière un meuble, par une porte laissée ouverte, ou dans un carton.** L'absence de trou visible ne veut pas dire que la maison est étanche. Avant de démonter quoi que ce soit, partez des traces à l'intérieur et remontez vers le mur : une souris s'éloigne rarement à plus de 9 mètres de son nid (université de Californie), ce qui limite la zone à fouiller." },
+    { t: 'ol', items: [
+      "**Dessinez un plan simple** du logement et marquez chaque crotte, chaque paquet percé, chaque bruit entendu.",
+      "**Cherchez le point le plus chargé.** Le passage se trouve en général entre ce point et le mur, le sol ou la gaine les plus proches.",
+      "**Regardez à ras de terre**, joue contre le sol, avec une lampe posée à plat. Les fentes sous les plinthes ne se voient pas debout.",
+      "**Repérez les bords salis.** Le pelage dépose un film brun et gras autour d'une ouverture utilisée chaque nuit (université Cornell).",
+      "**Levez la tête.** Haut des placards, dessus des tuyaux, faux plafond : Cornell demande d'inspecter du plus bas au plus haut.",
+      "**Finissez dehors**, face au même mur. Un tuyau visible dans la pièce ressort bien quelque part.",
+    ] },
+    { t: 'p', x: "Un détail aide à classer les ouvertures. Selon l'université d'État de l'Oregon, la souris profite des trous **déjà présents** et perce mal, à la différence du rat. Si vous trouvez un orifice aux bords frais et large de plusieurs centimètres, pensez donc d'abord au rat, et comparez les indices avec notre page [rat ou souris, comment les reconnaître](/blog/rat-ou-souris-comment-reconnaitre)." },
+
+    { t: 'h2', x: "Par où entrent les souris dans un appartement, au 1er comme au 5e étage ?" },
+    { t: 'p', x: "**Par les colonnes de tuyaux et de câbles, puis par la porte palière.** En étage, ne cherchez pas d'abord du côté de la fenêtre. La souris suit un tuyau, un câble ou un mur rugueux depuis la cave, traverse le plancher là où le percement est trop large, et débouche derrière vos toilettes ou votre évier. Le tableau indique où commencer selon votre étage." },
+    { t: 'table', head: ["Votre logement", "Premier suspect", "Question à poser autour de vous"], rows: [
+      ["Rez-de-chaussée sur rue", "Seuil de la porte, vitrine ou soupirail voisin", "Y a-t-il un commerce alimentaire à côté ?"],
+      ["Rez-de-chaussée sur cour", "Local à poubelles, porte de cour qui ferme mal", "Qui sort les bacs, et quand ?"],
+      ["Étage courant", "Gaine technique, tour des tuyaux des toilettes", "Le voisin du dessous entend-il gratter ?"],
+      ["Dernier étage", "Combles, passage de câbles et d'antenne", "Le grenier est-il accessible à tous ?"],
+      ["Au-dessus d'un restaurant", "Conduit d'extraction, faux plafond du local", "Le commerce a-t-il un suivi contre les rongeurs ?"],
+      ["Résidence récente", "Doublages, prises et trappes de visite", "D'autres lots ont-ils signalé la même chose ?"],
+    ] },
+    { t: 'p', x: "Une astuce de Cornell montre l'intérêt de regarder l'immeuble entier : avec un appât de contrôle sans poison, qui rend les crottes fluorescentes, on peut retrouver au deuxième étage la trace de souris nourries au sous-sol. Fermer chez vous reste utile, mais **si la colonne n'est pas traitée, la pression continue** derrière la cloison. Écrivez au syndic avec vos photos et l'emplacement exact des tuyaux concernés." },
+    { t: 'callout', tone: 'warn', title: "Gaine commune : ne la bourrez pas vous-même", x: "Une gaine technique peut contenir du gaz, de l'électricité et des protections contre l'incendie. Vous pouvez signaler un vide autour d'un tuyau, pas décider seul du produit à y mettre. Demandez au syndic de le faire fermer avec un matériau adapté à la paroi." },
+
+    { t: 'h2', x: "Comment boucher le tour d'un tuyau pour qu'une souris ne repasse pas ?" },
+    { t: 'p', x: "**Avec deux couches : un bourrage métallique bien tassé, puis un mastic ou un mortier qui le bloque.** L'une arrête les dents, l'autre arrête l'air et empêche de tirer le bourrage. L'université de Caroline du Nord le constate : posée seule, la maille finit par être poussée de côté et la souris se faufile entre le métal et le bord." },
+    { t: 'ol', items: [
+      "**Vérifiez que le passage ne sert plus.** Une boule de papier glissée le soir doit être encore en place trois matins de suite.",
+      "**Nettoyez à l'humide**, avec des gants, puis laissez sécher. Un mastic n'accroche pas sur la poussière grasse.",
+      "**Coupez la maille** de cuivre ou d'inox un peu plus longue que nécessaire.",
+      "**Enfoncez-la au tournevis plat**, en tournant autour du tuyau, jusqu'à sentir une vraie résistance.",
+      "**Recouvrez** de mastic si le vide est fin, de mortier s'il est large, en débordant sur le mur.",
+      "**Écrivez la date au crayon** à côté. Au prochain contrôle, vous saurez ce qui est ancien et ce qui a bougé.",
+    ] },
+    { t: 'p', x: "La **laine d'acier** dépanne, mais elle rouille et brûle : gardez-la pour un endroit sec, loin d'une prise ou d'une flamme. Sous un évier, préférez le cuivre ou l'inox. Pour un trou dont le fond est vide, une plaque de métal vissée sur ses quatre côtés tient mieux qu'un bouchon. La résistance de chaque matière est comparée dans notre page [dératisation écologique, sans biocide](/services/deratisation-ecologique)." },
+    { t: 'img', src: '/blog/rouleau-laine-acier.jpg', alt: "Rouleau de laine d'acier grise en partie déroulé sur un fond clair", legende: "Un rouleau de **laine d'acier**. On en coupe une bande, on la tasse dans le vide, puis on la bloque : seule et à l'humidité, elle rouille.", credit: 'Johan', licence: 'CC BY-SA 3.0', page: 'https://commons.wikimedia.org/wiki/File:Steel-wool.jpg' },
+
+    { t: 'h2', x: "Peut-on boucher une grille d'aération pour empêcher les souris d'entrer ?" },
+    { t: 'p', x: "**Non, jamais : on la remplace ou on la double, on ne la ferme pas.** L'agence régionale de santé d'Île-de-France rappelle qu'il ne faut pas obstruer les entrées et sorties d'air, en particulier dans la cuisine, la salle d'eau et la chaufferie. Un appareil à gaz, à bois ou à fioul qui manque d'air peut produire du monoxyde de carbone, un gaz sans odeur et parfois mortel." },
+    { t: 'p', x: "La bonne réponse est une grille métallique fixée par des vis, avec des mailles de 6 mm. Il existe un compromis à connaître : l'université du Nebraska prévient qu'une maille aussi fine **réduit nettement le passage de l'air**. Demandez donc une grille plus grande que l'ouverture d'origine, et brossez-la à chaque changement de saison, car la poussière la colmate." },
+    { t: 'ul', items: [
+      "**Aération basse de cuisine ou de chaufferie** : avis d'un chauffagiste avant toute modification, surtout avec une chaudière raccordée à la ventilation.",
+      "**Bouche de VMC** : elle se nettoie, elle ne se grillage pas. Si une souris en sort, le passage est dans le conduit ou les combles.",
+      "**Sortie de sèche-linge** : un clapet qui se referme seul. Un grillage retient les peluches, ce qui augmente le risque d'incendie (Nebraska).",
+      "**Soupirail de cave** : cadre métallique vissé, démontable pour l'entretien.",
+    ] },
+    { t: 'img', src: '/blog/grille-soupirail-fonte-trottoir.jpg', alt: "Grille de soupirail en fonte ajourée, au ras d'un trottoir et contre une marche en pierre", legende: "Une **grille de soupirail en fonte**, au ras du trottoir. Ses découpes laissent passer l'air, mais elles sont larges : une maille fine se fixe derrière, côté cave.", credit: 'Stratoswift', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:1073,_1075_Chauss%C3%A9e_de_Wavre_01.jpg' },
+
+    { t: 'h2', x: "Bas de porte, garage, baie vitrée : comment supprimer un jour de 1 cm" },
+    { t: 'p', x: "**Relevez le seuil avant de changer la porte.** L'université du Nebraska fait remarquer qu'il est parfois plus simple de surélever le sol que de modifier le battant. L'objectif est un espace de moins de 6 mm sur toute la largeur. Un profilé métallique vissé ou une barre de seuil y suffisent quand le sol est droit ; un sol creusé demande d'abord une reprise au mortier." },
+    { t: 'table', head: ["Ouverture", "Le défaut habituel", "La correction durable"], rows: [
+      ["Porte palière", "Joint arraché dans un angle", "Bas de porte rigide, repris jusqu'aux montants"],
+      ["Porte de garage basculante", "Caoutchouc écrasé, sol en pente", "Joint renforcé d'une maille métallique, seuil rapporté"],
+      ["Porte de cave en bois", "Bas de porte rongé ou pourri", "Bande de tôle vissée sur le chant et les deux faces"],
+      ["Baie coulissante", "Trous d'évacuation d'eau, joint brosse usé", "Brosse neuve ; ne fermez pas l'évacuation de l'eau"],
+      ["Porte ouverte pour aérer", "Aucun défaut : elle est ouverte", "Ferme-porte, ou moustiquaire à maille métallique"],
+    ] },
+    { t: 'img', src: '/blog/porte-garage-blanche-bas-de-porte.jpg', alt: "Porte de garage blanche à panneaux horizontaux, fermée, avec une bande sombre au ras du sol", legende: "Une **porte de garage** fermée. Tout se joue sur la bande sombre du bas : contrôlez-la sur toute la largeur, angles compris, et dégagez les plantes sur le côté.", credit: 'Santeri Viinamäki', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Garage_door_20180630.jpg' },
+    { t: 'p', x: "Un joint contre les courants d'air n'est pas un joint contre les rongeurs. L'université de Caroline du Nord insiste sur cette différence : le modèle prévu pour les rongeurs contient une **maille métallique** sous la brosse ou le caoutchouc. Demandez-le au moment de l'achat, car les deux se ressemblent en rayon. Et ne négligez pas le plus simple : l'université de Pennsylvanie rappelle que des souris entrent comme vous, par la porte." },
+
+    { t: 'h2', x: "Une souris peut-elle arriver dans un carton, un meuble ou une livraison ?" },
+    { t: 'p', x: "**Oui, et cela arrive même dans un logement bien fermé.** L'université du Nebraska cite les cartons et les appareils ménagers parmi les moyens de transport d'un rongeur, et celle de Californie décrit des souris introduites avec des marchandises emballées ou un véhicule de livraison. Pensez-y quand les premières crottes apparaissent juste après un déménagement ou une grosse livraison, dans un logement en bon état et sans voisin touché." },
+    { t: 'ul', items: [
+      "**Cartons sortis d'une cave ou d'un garde-meuble** : ouvrez-les dehors, sur le palier ou au garage, jamais dans la chambre.",
+      "**Électroménager d'occasion** : regardez le dos, le dessous et l'isolant avant de le faire entrer.",
+      "**Sacs de croquettes, graines et terreau** : cherchez un coin percé et contrôlez le fond.",
+      "**Bois de chauffage** : rentrez la quantité du jour, pas la réserve de l'hiver.",
+      "**Canapé ou sommier récupéré** : retournez-le et passez la lampe sous la toile. Le même geste révèle aussi des punaises de lit.",
+    ] },
+    { t: 'p', x: "Dans ce scénario, reboucher ne sert à rien tant que l'animal est là. Posez vite des pièges près de l'endroit où le colis a été ouvert, selon la méthode de notre guide [où poser un piège à souris](/blog/ou-poser-piege-a-souris). Une souris arrivée depuis peu reste près de ce point, ce qui facilite la capture." },
+
+    { t: 'h2', x: "Fibre, climatisation, plombier : les trous que les travaux laissent derrière eux" },
+    { t: 'p', x: "**Contrôlez le mur avant de signer la fin du chantier.** Un câble de quelques millimètres passe dans un trou de perceuse bien plus large, et le vide restant suffit à une souris. Les passages les plus oubliés sont le boîtier de fibre, la liaison d'une climatisation, l'arrivée d'eau d'un lave-vaisselle déplacé et l'ancien conduit qui ne sert plus." },
+    { t: 'callout', tone: 'info', title: "La phrase à faire écrire sur le devis", x: "« Tout percement traversant un mur, un plancher ou une cloison est rebouché des deux côtés, avec un bourrage métallique et un mastic ou un mortier adapté à la paroi. Photos remises avant fermeture des coffrages. » Cette ligne prend une minute à ajouter et évite de rechercher le passage derrière un meuble fixé." },
+    { t: 'p', x: "Des travaux chez le voisin comptent aussi. Un plancher ouvert ou une cave vidée déplace les animaux qui y vivaient. Si les premières crottes apparaissent pendant un chantier dans l'immeuble, donnez cette date au dératiseur : elle oriente la recherche vers la cloison mitoyenne et la gaine la plus proche. Pour un achat récent, notre liste [nuisibles à vérifier avant d'acheter](/blog/nuisibles-verifier-avant-achat-logement) complète ce contrôle." },
+
+    { t: 'h2', x: "Tout est bouché : comment savoir s'il reste une entrée ?" },
+    { t: 'p', x: "**En cherchant des crottes neuves sur un sol propre, pendant quatre semaines.** Cornell le résume bien : après nettoyage, toute crotte nouvelle indique que la lutte n'a pas encore abouti. Ajoutez des témoins simples aux endroits refermés, et relevez-les à date fixe plutôt qu'au hasard." },
+    { t: 'table', head: ["Moment", "Contrôle à faire", "Si vous trouvez une trace"], rows: [
+      ["Le jour du rebouchage", "Photo de chaque point, sol nettoyé", "Sans objet : c'est votre référence"],
+      ["Jours 1 à 7", "Coup d'œil le matin, pièges encore en place", "Une souris était restée dedans : on piège, on ne rebouche pas plus"],
+      ["Semaines 2 à 4", "Deux relevés par semaine, bas de porte compris", "Cherchez un passage à moins de 9 m de la trace"],
+      ["Après des travaux", "Tour des tuyaux et câbles touchés", "Reprenez le percement"],
+      ["Septembre et février", "Joints, grilles, seuils, mastic fendu", "Remplacez avant les nuits froides"],
+    ] },
+    { t: 'p', x: "Restons honnêtes : aucune fermeture ne rend une maison étanche pour toujours. L'université du Nebraska l'écrit clairement, un bâtiment protégé peut être rongé ailleurs ou recevoir une souris dans un colis. Le rebouchage **réduit fortement les entrées**, et la surveillance fait le reste. Dehors, une bande de gravier dégagée au pied des murs, sans herbes ni bois empilé, aide à voir une trace fraîche." },
+
+    { t: 'h2', x: "Locataire, propriétaire, syndic : qui doit boucher le trou ?" },
+    { t: 'p', x: "**Le locataire entretient, le propriétaire répare le bâtiment, le syndic s'occupe des parties communes.** Service-public range par exemple parmi les réparations du locataire les trous qu'il a lui-même faits en accrochant un cadre, ainsi que les plinthes à refixer. Un mur percé par un ancien tuyau, une grille cassée en façade ou un vide dans la gaine commune relèvent d'une autre logique : écrivez avant d'agir." },
+    { t: 'p', x: "Joignez trois éléments à votre courrier : une photo avec une règle, l'emplacement et la date des premières crottes. Le partage des frais selon chaque situation est détaillé dans [nuisibles en location, qui paie ?](/blog/nuisibles-location-copropriete-qui-paie). Un rapport d'intervention qui nomme les accès trouvés donne du poids à la demande." },
+
+    { t: 'h2', x: "Quand confier la recherche des accès à une entreprise de dératisation ?" },
+    { t: 'p', x: "**Dès que les traces reviennent après un premier rebouchage, ou que le passage se trouve hors de votre portée.** Une gaine fermée, un vide derrière une cuisine posée, une toiture ou une façade demandent du matériel et de l'habitude. Un nourrisson, un câble rongé ou un commerce alimentaire dans le même bâtiment en font une urgence souris." },
+    { t: 'p', x: "Notre exterminateur suit l'ordre inverse de l'animal : il part des traces, remonte au nid, capture, puis ferme les accès avec un matériau adapté. Le [traitement contre les souris](/services/souris) commence dès 120 € TTC pour un appartement, avec devis gratuit et garantie 1 an. Vos photos des ouvertures, envoyées par WhatsApp au 07 68 07 72 19, permettent de préparer la visite. Si vous entendez surtout gratter dans une cloison, lisez d'abord [souris dans les murs](/blog/souris-dans-les-murs-cloisons)." },
+  ],
+  faq: [
+    { q: "Une souris peut-elle entrer par une fenêtre ouverte ?", a: "Oui, si un mur rugueux, une plante grimpante, un câble ou une branche mène jusqu'au rebord. Taillez ce qui touche la façade et posez une moustiquaire à maille métallique aux fenêtres basses que vous laissez ouvertes la nuit." },
+    { q: "Les souris entrent-elles par les toilettes comme les rats ?", a: "C'est le rat qui est connu pour franchir un siphon et remonter une canalisation. Pour une souris trouvée aux toilettes, regardez plutôt le tour du tuyau d'évacuation et la trappe de la gaine technique, juste derrière la cuvette." },
+    { q: "Une souris peut-elle passer par la VMC ?", a: "Elle peut circuler dans les combles autour des conduits et ressortir par un raccord mal fixé. Ne bouchez pas la bouche d'extraction. Faites contrôler le caisson et les gaines, puis nettoyer le réseau si des crottes y sont trouvées." },
+    { q: "Le plâtre ou l'enduit suffit-il pour boucher un trou de souris ?", a: "Non, pas seul. Ces matières s'effritent sous les dents dès qu'un bord dépasse. Utilisez-les en finition, par-dessus une maille métallique bien tassée ou une plaque vissée." },
+    { q: "À quelle hauteur une souris peut-elle entrer ?", a: "Il n'y a pas de hauteur à l'abri. L'université du Nebraska décrit un saut vertical de 25 à 45 cm selon ses fiches, et une bonne grimpeuse sur le bois, la brique ou le béton. Un trou au niveau du plafond se ferme comme un trou au sol." },
+    { q: "Faut-il reboucher de l'intérieur ou de l'extérieur ?", a: "Des deux côtés quand c'est possible. L'extérieur empêche l'entrée dans le mur, l'intérieur empêche la sortie dans la pièce. Si vous ne pouvez faire qu'un côté, commencez par la façade, une fois les souris capturées." },
+    { q: "Combien de temps faut-il pour trouver l'entrée d'une souris ?", a: "Cela dépend des meubles à déplacer plus que de la surface. Commencez par la pièce qui a le plus de crottes. Si rien n'apparaît, attendez deux nuits sur un sol propre : l'emplacement des nouvelles traces réduit la zone de recherche." },
+    { q: "Une odeur de menthe ou d'ammoniaque devant le trou empêche-t-elle les souris d'entrer ?", a: "Non, ce n'est pas une protection fiable. L'université de Caroline du Nord note que ces produits s'évaporent vite et peuvent gêner les pièges et les appâts. Un trou parfumé reste un trou." },
+    { q: "Peut-on boucher un trou de souris un dimanche en attendant le technicien ?", a: "Laissez plutôt le passage visible et posez un témoin en papier : il montrera si le trou sert encore. Protégez la nourriture, fermez la porte de la pièce et prenez des photos. Notre société répond aussi le dimanche, sans majoration." },
+    { q: "Les souris reviennent-elles toujours par le même trou ?", a: "Elles mémorisent leurs trajets et les reprennent chaque nuit. C'est utile pour les pièges, posés le long de ce chemin. Une fois l'accès fermé, surveillez les points voisins, car elles cherchent un autre passage à proximité." },
+  ],
+  sources: [
+    { label: "Université de Californie (UC IPM), House Mouse : taille des ouvertures, distance du nid, souris livrées avec des marchandises", url: 'https://ipm.ucanr.edu/PMG/PESTNOTES/pn7483.html' },
+    { label: "Université du Nebraska, G1530 : construction à l'épreuve des rongeurs (seuils, grilles, sèche-linge, limites)", url: 'https://extensionpubs.unl.edu/publication/g1530/html/view' },
+    { label: "Université du Nebraska, G1105 : Controlling House Mice (trou de 6 mm, maille de cuivre ou d'inox)", url: 'https://extensionpubs.unl.edu/publication/g1105/na/html/view' },
+    { label: "Université d'État de Caroline du Nord : fermeture des accès, bas de porte, limites de la laine d'acier et des répulsifs", url: 'https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-mice' },
+    { label: "Université d'État de l'Oregon : la souris utilise des trous existants", url: 'https://solvepestproblems.oregonstate.edu/rodents-wildlife/mice' },
+    { label: "Université Cornell, Managing Mice and Rats : inspection, traces grasses, crottes nouvelles", url: 'https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/managing-mice-and-rats' },
+    { label: "Université d'État de Pennsylvanie : souris et lutte intégrée (entrée par la porte)", url: 'https://extension.psu.edu/is-there-a-mouse-in-the-house-eliminate-mice-with-ipm' },
+    { label: "Université du Kentucky, ENTFACT-617 : Control of Mice", url: 'https://entomology.ca.uky.edu/ef617' },
+    { label: "Agence régionale de santé Île-de-France : monoxyde de carbone, ne pas obstruer les entrées d'air", url: 'https://www.iledefrance.ars.sante.fr/monoxyde-de-carbone-1' },
+    { label: "Service-public : réparations à la charge du locataire", url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F31697' },
+  ],
+}
+export default complement
