@@ -1,0 +1,115 @@
+import type { ComplementArticle } from './types'
+
+const complement: ComplementArticle = {
+  blocks: [
+    { t: 'h2', x: "À quelle heure sort un rat ? Sa nuit, heure par heure" },
+    { t: 'p', x: "**Le rat sort peu après la tombée de la nuit et fait l'essentiel de ses courses avant minuit.** C'est ce qu'observe le service de la faune de l'État de Washington. Une revue scientifique, qui rassemble 37 études sur les rats des villes, situe deux pics d'activité : les deux à trois heures qui suivent le coucher du soleil, puis les deux à trois heures qui précèdent son lever. Entre les deux, l'animal ralentit, sans s'arrêter tout à fait." },
+    { t: 'p', x: "Ces horaires suivent le soleil, pas votre montre. En décembre, la nuit tombe en fin d'après-midi : un rat peut donc traverser la cour pendant que vous rentrez du travail, sans que ce soit un comportement anormal. En juin, le même animal attend la fin de soirée. Avant de conclure à une sortie « en plein jour », vérifiez l'heure du coucher du soleil." },
+    { t: 'table', head: ["Moment", "Ce que fait le rat", "Ce que vous pouvez faire"], rows: [
+      ["Dernière heure avant la nuit", "Il se réveille, se toilette, reste à l'abri", "Rentrer les gamelles, fermer les poubelles"],
+      ["2 à 3 heures après le coucher du soleil", "Première sortie, la plus active : manger, boire", "Écouter sans bruit, noter la pièce et l'heure"],
+      ["Milieu de la nuit", "Allers-retours plus espacés, nourriture mise de côté", "Laisser la lumière éteinte, ne rien déplacer"],
+      ["2 à 3 heures avant le lever du soleil", "Seconde sortie, puis retour au nid", "Relever les traces fraîches au réveil"],
+      ["Journée", "Repos en groupe, courtes sorties possibles", "Inspecter, photographier, nettoyer"],
+    ] },
+    { t: 'p', x: "Deux détails de cette revue aident à lire ce que vous entendez. Dans l'une des études, les mâles quittaient le terrier **une à deux heures avant les femelles** du même secteur. Dans une autre, les rats bruns cessaient de se déplacer sous la pluie. Une soirée silencieuse un jour d'averse ne prouve donc pas que la cour est vide : recommencez l'écoute par temps sec." },
+
+    { t: 'h2', x: "Combien d'heures dort un rat, et que fait-il de ses journées ?" },
+    { t: 'p', x: "**Jusqu'à 14 heures sur 24**, d'après la page de Wikipédia consacrée au sommeil des animaux. Ce repos est découpé en morceaux, pris surtout dans la journée. Le reste du temps se passe au nid : toilettage, soins aux petits, rangement des provisions, disputes. Un rat adulte n'est donc dehors qu'une petite partie de sa vie, et ce que vous voyez de lui se résume à quelques secondes." },
+    { t: 'p', x: "Le nid est choisi pour trois raisons : du noir, du calme et un trajet court jusqu'à la nourriture. Dans un logement, cela désigne le volume derrière les meubles bas de cuisine, le coffrage d'une baignoire, une gaine technique ou un doublage de cloison. Cherchez là où personne ne passe la main, plutôt qu'au milieu d'une pièce. Notre guide [rat dans les murs et cloisons](/blog/rat-dans-les-murs-cloisons) détaille ces cachettes et la façon de les vérifier." },
+
+    { t: 'h2', x: "Jusqu'où va un rat la nuit ? Bien moins loin que vous ne l'imaginez" },
+    { t: 'p', x: "**En ville, ses déplacements habituels tiennent en 10 à 20 mètres.** La revue citée plus haut réunit ces mesures, faites en capturant puis en recapturant des rats marqués. À Baltimore, aux États-Unis, le domaine d'un surmulot formait un cercle de 30 à 45 mètres de diamètre. Quand l'abri et la nourriture sont au même endroit, l'animal n'a aucune raison d'aller plus loin." },
+    { t: 'table', head: ["Où", "Distance relevée", "Ce que cela signifie pour vous"], rows: [
+      ["Rue et cour d'immeuble", "10 à 20 m par déplacement", "Le nid est tout près de ce que vous avez vu"],
+      ["Parc urbain", "25 m en moyenne", "Haies et massifs voisins à contrôler"],
+      ["Égouts de Londres", "Jusqu'à 77 m", "Plusieurs immeubles d'une même rue concernés"],
+      ["Égouts de Copenhague", "Jusqu'à 200 m en une journée", "Le réseau sert de couloir entre bâtiments"],
+      ["Installation d'un jeune", "45 m en moyenne entre parents et petits", "Les voisins immédiats sont les premiers exposés"],
+    ] },
+    { t: 'p', x: "Vous lirez ailleurs, y compris sur notre page [surmulot ou rat brun](/blog/surmulot-rat-brun), des distances de 30 à 150 mètres. Les deux sont vraies : ce second chiffre désigne le rayon qu'un rat peut couvrir pour se nourrir quand la nourriture est éloignée du nid. Les 10 à 20 mètres décrivent l'ordinaire, dans un quartier où il trouve tout sur place." },
+    { t: 'p', x: "**La rue est sa vraie frontière.** Les études réunies dans la revue citent la chaussée comme l'obstacle le plus courant. Dans l'une d'elles, qui suivait des empreintes dans la neige, les traversées allaient d'une par jour à une tous les 66 jours, selon la nourriture disponible. Les analyses génétiques nuancent : des mâles passent bien d'un pâté de maisons à l'autre, notamment pour rejoindre des femelles. Pour vous, la règle pratique est simple. Interrogez d'abord les voisins du même côté de la rue, mur contre mur, avant ceux d'en face." },
+    { t: 'img', src: '/blog/rat-traine-boite-grillage.jpg', alt: "Rat brun passant sous un grillage et tenant par le bord une boîte en plastique transparente", legende: "Un rat brun **tire une boîte alimentaire** vers le bas d'un grillage. Une barquette fermée posée dehors reste à sa portée.", credit: 'Chuck Homler, Focus On Wildlife', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus)_also_called_Norway_Rat_or_Common_Rat_-with_food_container_-_Mathias_Baldwin_Park,_Philadelphia,_Pennsylvania,_USA.jpg' },
+
+    { t: 'h2', x: "Des croquettes disparaissent chaque nuit : où le rat les emporte-t-il ?" },
+    { t: 'p', x: "**Dans une cachette sombre, à quelques mètres de la gamelle.** Le rat ne mange pas toujours sur place. Il transporte et stocke de la nourriture dans des recoins, note le service de la faune de l'État de Washington. Vous retrouvez alors des croquettes dans une botte, des pâtes derrière le lave-linge ou des noix dans une boîte à outils, sans jamais voir l'animal." },
+    { t: 'p', x: "Cette habitude a trois conséquences concrètes, rarement expliquées :" },
+    { t: 'ul', items: [
+      "**Un placard propre ne prouve rien.** La réserve peut nourrir l'animal plusieurs jours après que vous avez tout rangé. Tant qu'elle existe, il s'intéresse moins à ce que contient un piège.",
+      "**Un raticide en vrac voyage.** Des grains posés à découvert peuvent finir dans un tiroir, un jouet ou la niche du chien. C'est l'une des raisons d'utiliser des postes fermés où l'appât est fixé. Si votre animal a pu en avaler, lisez tout de suite [raticide, chien et chat](/blog/raticide-chien-chat-risques).",
+      "**Une réserve oubliée attire d'autres nuisibles.** Une fois les rats partis, ces restes profitent aux mites alimentaires et aux petits coléoptères du placard.",
+    ] },
+    { t: 'p', x: "Quand vous découvrez un de ces dépôts, photographiez-le avant de le vider : il indique un trajet et la proximité d'un nid. Mettez ensuite des gants, ramassez le tout dans un sac fermé et jetez-le aux ordures. Ne redonnez jamais ces croquettes à votre animal, elles ont pu être souillées par de l'urine." },
+
+    { t: 'h2', x: "Comment un rat perçoit votre maison dans le noir" },
+    { t: 'p', x: "**Il la sent, la touche et l'écoute bien plus qu'il ne la voit.** Sa vue est estimée à 20/600 (Wikipédia, en anglais) : il lui faudrait être à six mètres d'un objet pour le distinguer comme un humain le ferait à 180 mètres. Il confond le rouge et le vert, mais perçoit une partie des ultraviolets, invisibles pour nous. Placez-vous à sa hauteur, au ras du sol, et votre appartement devient une carte d'odeurs et de parois." },
+    { t: 'table', head: ["Sens", "Ce qu'il en tire", "Conséquence chez vous"], rows: [
+      ["Odorat", "Reconnaît son groupe, son territoire et la nourriture", "Un sol propre à l'œil garde ses repères : lavez au produit ménager, pas à l'eau seule"],
+      ["Moustaches et poils du corps", "Suivent les murs dans l'obscurité", "Un meuble collé au mur devient un tunnel"],
+      ["Ouïe", "Capte des sons jusqu'à 80 000 Hz selon certaines sources", "Il vous entend approcher bien avant que vous ne le voyiez"],
+      ["Vue", "Repère un mouvement, distingue mal un objet immobile", "Restez immobile : il peut passer près de vous sans vous remarquer"],
+      ["Goût", "Garde en mémoire une saveur et remarque un changement", "Un appât modifié ou éventé est délaissé"],
+    ] },
+    { t: 'img', src: '/blog/rat-brun-moustaches-herbe.jpg', alt: "Rat brun de face dans l'herbe, avec de grands yeux noirs, des oreilles arrondies et de fines moustaches", legende: "Un rat brun **de face, dans l'herbe**. Ses fines moustaches lui servent à suivre les parois là où ses yeux ne suffisent pas.", credit: 'Dunpharlain', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus).jpg' },
+    { t: 'p', x: "L'urine joue un rôle de balisage : le rat reconnaît son territoire à cette odeur et retrouve un chemin qu'il a marqué. Un nouvel arrivant peut donc être guidé vers le passage de l'ancien occupant. Le nettoyage d'une plinthe ou d'un passage de tuyau, avec des gants, fait partie du traitement au même titre que le rebouchage." },
+
+    { t: 'h2', x: "Pourquoi un rat mange l'appât le lundi et n'y touche plus le jeudi" },
+    { t: 'p', x: "**Parce qu'il a relié ce goût à un malaise.** Le rat est capable de faire ce lien même quand les effets arrivent plusieurs heures après le repas. Ce mécanisme, l'aversion gustative, est étudié depuis les années 1950. Il est d'autant plus utile à l'animal qu'il **ne peut pas vomir** : incapable de rejeter un aliment toxique, il a appris à ne pas recommencer." },
+    { t: 'p', x: "Les recettes maison échouent sur ce point. Plâtre, bicarbonate, éponge frite ou mélange trop amer : si le premier rat est malade sans mourir, il délaisse ensuite ce qui a le même goût. Vous avez perdu du temps, et rendu la suite plus difficile. Les appâts professionnels sont conçus pour éviter ce signal, avec des effets différés et une saveur constante." },
+    { t: 'p', x: "Les congénères renseignent aussi. Un rat apprend quels aliments existent dans les environs **en sentant l'haleine** d'un autre qui vient d'en manger, puis il choisit de préférence cette nourriture. L'habitude d'un seul peut ainsi devenir celle du groupe, pour vos poubelles comme pour un appât bien accepté. D'où une règle que l'on néglige : un produit entamé puis retiré, remplacé par un autre trois jours plus tard, casse la confiance que le groupe commençait à prendre." },
+    { t: 'img', src: '/blog/rat-poulailler-piege-grains.jpg', alt: "Rat brun courant dans un enclos couvert de grains, juste à côté d'un piège à mâchoires noir posé au sol", legende: "Dans un **poulailler**, un rat court à côté d'un piège. Le sol est couvert de grains : face à un tel buffet, un appât n'a rien d'exceptionnel.", credit: 'Cymbella', licence: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_.jpg' },
+
+    { t: 'h2', x: "Cris, courses, bagarres : que se passe-t-il derrière la cloison ?" },
+    { t: 'p', x: "**Des disputes, des jeux ou l'arrivée d'un étranger.** Les rats se poursuivent, se bousculent et se dressent face à face comme des boxeurs. Dans le jeu, chacun vise la nuque de l'autre ; dans une vraie bagarre, les coups portent vers l'arrière du corps. Vous, de l'autre côté du placo, entendez des galops courts, des chocs et des couinements aigus." },
+    { t: 'p', x: "Une partie de la conversation vous échappe, car elle se tient en ultrasons. Les rats en émettent face à un danger, pendant l'accouplement, et même pendant le jeu : des chercheurs ont décrit de petits gazouillis, comparés à un rire, quand on les chatouille. Une cloison silencieuse pour vous ne l'est donc pas forcément pour votre chien, qui fixe le mur ou gratte la plinthe sans raison apparente. Prenez ce comportement au sérieux." },
+    { t: 'p', x: "Des cris répétés plusieurs nuits de suite méritent un appel. Ils peuvent indiquer que la place se fait rare, que des groupes se disputent le même passage ou que des femelles sont courtisées. Si le bruit vient d'en haut, d'autres animaux sont possibles : comparez avec notre page [bruits dans le faux plafond](/blog/bruits-faux-plafond-quel-animal)." },
+
+    { t: 'h2', x: "Travaux, haie taillée, cave vidée : pourquoi les rats apparaissent juste après" },
+    { t: 'p', x: "**Parce que vous avez supprimé leur abri, pas les rats.** Dans l'une des études réunies par la revue de 2019, tailler la végétation et retirer des débris a rendu les rats bruns plus actifs, agrandi leur domaine et les a poussés dans des endroits qu'ils ne visitaient pas auparavant. C'est exactement ce que décrivent les gens qui « n'avaient jamais eu de rats avant les travaux »." },
+    { t: 'p', x: "Il ne faut pas renoncer au rangement pour autant, il faut le placer au bon moment. Voici l'ordre qui évite de déplacer le problème vers la cuisine ou vers le voisin :" },
+    { t: 'ol', items: [
+      "**Repérez d'abord.** Terriers, crottes et passages sont visibles tant que rien n'a bougé. Faites des photos datées.",
+      "**Faites traiter avant de débarrasser.** Les dispositifs se posent sur des trajets connus. Un grand ménage la veille efface les pistes et disperse le groupe.",
+      "**Débarrassez par zones**, en commençant par le côté opposé au bâtiment, pour ne pas pousser les animaux vers les murs.",
+      "**Fermez les accès**, puis surveillez. La revue cite un cas de retour des rats **quatre semaines** seulement après une campagne d'élimination.",
+    ] },
+    { t: 'p', x: "L'obligation d'agir dès que des rongeurs sont constatés vaut aussi pour les démolitions et les chantiers, comme l'écrit par exemple le règlement sanitaire départemental de Seine-et-Marne. Si un immeuble voisin est en travaux, demandez par écrit au maître d'ouvrage ou au syndic ce qui a été fait. Vous trouverez le cadre légal dans [dératisation obligatoire et règlement sanitaire](/blog/deratisation-obligatoire-reglement-sanitaire)." },
+
+    { t: 'h2', x: "Se servir de ses habitudes contre lui : le plan sur deux semaines" },
+    { t: 'p', x: "**Observer trois jours, traiter sans rien changer pendant une dizaine de jours, fermer ensuite.** Tout ce qui précède conduit à cette méthode : un animal routinier, méfiant, qui vit à quelques mètres et sort à heure fixe se combat avec de la régularité. L'université du Nebraska conseille d'ailleurs d'habituer les rats aux pièges en les posant d'abord désarmés." },
+    { t: 'table', head: ["Jours", "Chez vous", "Côté technicien"], rows: [
+      ["1 à 3", "Noter heures, pièces et traces, sans déplacer les meubles", "Diagnostic : espèce, nid probable, accès, points d'eau"],
+      ["3 ou 4", "Retirer nourriture et eau accessibles, le soir même", "Pose des pièges ou des postes sécurisés le long des murs"],
+      ["5 à 10", "Ne toucher à rien, signaler tout bruit nouveau", "Dispositifs laissés en place, le temps que la méfiance tombe"],
+      ["10 à 14", "Nettoyer les traces au fur et à mesure pour repérer les neuves", "Contrôle, déplacement si besoin, relevé des captures"],
+      ["Ensuite", "Garder les bonnes habitudes du soir", "Fermeture des accès quand l'activité a cessé"],
+    ] },
+    { t: 'p', x: "Ce calendrier est un repère, la durée réelle dépend du lieu et de la taille du groupe : voyez [combien de temps dure une dératisation](/blog/deratisation-combien-de-temps-resultat). Notre entreprise de dératisation intervient 7j/7 et 24h/24 dans toute l'Île-de-France, avec des pièges mécaniques ou connectés, des postes fermés à clé, ou un piège multicapture sans raticide. Un exterminateur sérieux vous interrogera sur ces habitudes avant de parler de produit." },
+    { t: 'callout', tone: 'warn', title: "Quand ne pas attendre trois jours", x: "Traitez la situation comme une **urgence** si un rat circule dans une chambre d'enfant, si un câble ou un tuyau de gaz est rongé, ou si quelqu'un a été mordu. Pour une odeur de gaz, sortez et appelez le numéro d'urgence de votre distributeur. Pour une morsure, lavez à l'eau et au savon, puis consultez un médecin le jour même." },
+  ],
+  faq: [
+    { q: "Laisser la lumière allumée empêche-t-il les rats de venir ?", a: "Pas durablement. Une lumière soudaine peut les faire fuir, mais un rat qui trouve à manger s'adapte et passe par les zones d'ombre, derrière les meubles ou le long des plinthes. Gardez l'éclairage pour observer, pas pour traiter." },
+    { q: "Et une radio allumée toute la nuit ?", a: "L'effet s'use vite. L'université du Nebraska précise que les rats s'habituent rapidement aux sons répétés. La radio risque surtout de couvrir les bruits qui vous auraient aidé à situer l'animal." },
+    { q: "Un rat peut-il monter sur un lit ?", a: "Il en est capable, surtout si une couette touche le sol, mais il évite les espaces découverts et la présence humaine. Retirez toute nourriture de la chambre, décollez le lit du mur, relevez les draps et fermez la porte en attendant l'intervention." },
+    { q: "Si je bouge les meubles, le rat va-t-il partir ?", a: "Non, il va changer de trajet. Il connaît par cœur l'emplacement des obstacles et explore plus prudemment quand tout a changé. Déplacer les meubles juste avant un traitement fait perdre les repères utiles au technicien." },
+    { q: "Combien de temps un rat survit-il sans eau ?", a: "Nous n'avons pas trouvé de durée fiable pour un rat sauvage, donc nous n'en donnons pas. Ce qui est établi : il doit boire régulièrement, sauf si sa nourriture est très humide. Un robinet qui goutte ou un bac de condensation lui suffit." },
+    { q: "Un rat se souvient-il d'un piège ?", a: "Oui. D'après l'université de Californie, un rat qui a déclenché un piège sans être pris devient très difficile à capturer de cette façon. Mieux vaut des pièges solides, bien placés et armés au bon moment que des essais répétés." },
+    { q: "Les rats quittent-ils une maison d'eux-mêmes ?", a: "C'est peu probable tant qu'ils y trouvent nourriture, eau et abri : les études montrent un fort attachement au lieu. Un départ apparent correspond plutôt à un changement de cachette ou à une nouvelle source de nourriture à côté." },
+    { q: "Peut-on suivre un rat avec une caméra ?", a: "Oui, une caméra à vision nocturne posée au sol, face à un mur, montre l'espèce, l'heure et le sens du passage. Laissez-la plusieurs nuits, car le rat peut se méfier d'un objet nouveau. Transmettez la vidéo, elle fait gagner du temps au diagnostic." },
+    { q: "Le rat est-il un animal sale ?", a: "Il passe une bonne partie de son temps à se nettoyer, et ses congénères le toilettent aussi. Cela ne change rien au risque : son urine peut contenir la bactérie de la leptospirose alors qu'il paraît en pleine santé." },
+    { q: "Un appartement en étage est-il à l'abri ?", a: "Non. Le rat noir vit en hauteur et le rat brun sait suivre une colonne, un tuyau ou une gaine. En étage, regardez d'abord les passages de canalisations sous l'évier et derrière les toilettes, puis prévenez le syndic." },
+  ],
+  sources: [
+    { label: "Revue scientifique de 2019 sur les déplacements des rats en ville, 37 études (Frontiers in Ecology and Evolution) : horaires, distances, rues, égouts, effets des travaux", url: 'https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00013/full' },
+    { label: "Service de la faune de l'État de Washington, Rats : repas avant minuit, provisions, trajets, poils tactiles", url: 'https://wdfw.wa.gov/species-habitats/living/species-facts/rats' },
+    { label: "Université de Californie (UC IPM), Rats : mémoire des lieux, méfiance, pièges déclenchés", url: 'https://ipm.ucanr.edu/home-and-landscape/rats/' },
+    { label: "Université du Nebraska, Controlling Rats : pièges posés désarmés, habitude aux sons", url: 'https://extensionpubs.unl.edu/publication/g1737/2007/html/view' },
+    { label: "Wikipédia, Rat brun : odorat, marquage par l'urine, ouïe, vue, goût", url: 'https://fr.wikipedia.org/wiki/Rat_brun' },
+    { label: "Wikipédia (en anglais), Brown rat : acuité visuelle, couleurs, ultrasons, jeu et bagarres", url: 'https://en.wikipedia.org/wiki/Brown_rat' },
+    { label: "Wikipédia (en anglais), Conditioned taste aversion : goût, malaise, absence de vomissement", url: 'https://en.wikipedia.org/wiki/Conditioned_taste_aversion' },
+    { label: "Wikipédia (en anglais), Sleep in animals : durée de sommeil du rat", url: 'https://en.wikipedia.org/wiki/Sleep_in_animals' },
+    { label: "Étude de 2017 sur l'apprentissage des aliments par l'haleine d'un congénère (Europe PMC)", url: 'https://europepmc.org/article/MED/28686584' },
+    { label: "Règlement sanitaire départemental de Seine-et-Marne, article 118 (ARS Île-de-France)", url: 'https://www.iledefrance.ars.sante.fr/media/674/download' },
+  ],
+}
+export default complement
