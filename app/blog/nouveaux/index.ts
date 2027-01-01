@@ -11,10 +11,12 @@ import a7 from './mite-alimentaire-paquet-ferme'
 import a8 from './morsure-rat-souris-que-faire'
 import a9 from './petit-insecte-noir-cuisine'
 import a10 from './poisson-d-argent-dans-le-lit'
-import a11 from './punaises-de-lit-logement-etudiant'
-import a12 from './raticide-le-plus-efficace'
-import a13 from './scutigere-veloce-maison'
-import a14 from './souris-hiver-hibernent-elles'
-import a15 from './surmulot-rat-brun'
+import a11 from './punaises-de-lit-chat-risques-precautions'
+import a12 from './punaises-de-lit-logement-etudiant'
+import a13 from './raticide-le-plus-efficace'
+import a14 from './scutigere-veloce-maison'
+import a15 from './souris-hiver-hibernent-elles'
+import a16 from './surmulot-rat-brun'
+import a17 from './urine-de-rat-danger-odeur-nettoyage'
 
-export const ARTICLES_NOUVEAUX: Article[] = [a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15]
+export const ARTICLES_NOUVEAUX: Article[] = [a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17]
